@@ -138,3 +138,34 @@ node GKB/adapter/gre-evidence-navigator.mjs compare \
 ```
 
 The text view shows each statement with its source, version context, Samantha verification status, and triage information where available. Conflict statements remain separate and are never ranked. Use the default JSON output when another program needs structured records. This is a local reviewer-facing CLI, not yet a player-facing application or Samantha runtime integration.
+
+
+## GRE controlled import preview
+
+The GRE review log is append-only. The controlled preview reads the complete JSONL history and uses the **latest decision per stagingRecordId**. An earlier APPROVE superseded by a later REJECT or DEFER is not included.
+
+After downloading the matching `gre-staging.json` artifact and committing reviewer decisions to `decisions.jsonl`, run from `GKB/runtime`:
+
+```sh
+npm run preview:gre-import -- \
+  ../staging/gre-import/gre-staging.json \
+  ../staging/gre-review/decisions.jsonl \
+  ../staging/gre-import/gre-controlled-import-preview.json
+```
+
+The preview:
+- validates every decision against the shared review-decision schema;
+- rejects missing staging references and malformed dates;
+- includes only latest APPROVE decisions;
+- blocks GRE conflict envelopes from becoming canonical claims;
+- validates each approved claim through the GRE canonical normalizer and canonical claim schema;
+- enforces a maximum batch of 25;
+- reports APPROVE/REJECT/DEFER/PENDING counts and preserves claim provenance.
+
+It produces `SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW` only. It does **not** write `GKB/domains/`, approve anything automatically, or decide that a claim is VERIFIED. A separate explicit, reviewed ingestion operation is still required before canonical files can change. The CI empty-log preview is only a wiring smoke test, not a real approval.
+
+Test with:
+
+```sh
+npm run test:gre-controlled-import-preview
+```
