@@ -75,6 +75,12 @@ export function renderGreCandidateReviewPacket(envelope,decisions=[]){
       lines.push('- Evidence '+(i+1)+': '+evidence,'  - Traceability: **'+(check?.status??'NOT_CHECKED')+'**');
       if(check){
         lines.push('  - Section: '+(check.section??'unresolved')+'; type index: '+(check.typeIndex??'unresolved')+'; type found in source: '+(check.typeFound??false));
+        const typeSourceIds=Array.isArray(check.typeSourceIds)?check.typeSourceIds:[];
+        if(typeSourceIds.length){
+          lines.push('  - Type index source(s):');
+          for(const typeSource of sources.filter(item=>typeSourceIds.includes(item.sourceId)))
+            lines.push('    - '+typeSource.sourceId+' — '+(typeSource.sourceName??'Name not stated')+'; type: '+(typeSource.sourceType??'UNKNOWN')+'; version: '+(typeSource.sourceVersion??'not stated')+'; reference: '+(typeSource.sourceReference??'not stated'));
+        }else lines.push('  - Type index source(s): not found in referenced source records.');
         lines.push('  - Subject anchor: '+(check.subjectAnchor??'not resolved')+'; found: '+(check.subjectFound??false)+'; technical-term overlap: '+(check.termCoverage??0));
         if(check.missingTerms?.length)lines.push('  - Terms not located in section: '+check.missingTerms.join(', '));
         if(check.reason)lines.push('  - Note: '+check.reason);
