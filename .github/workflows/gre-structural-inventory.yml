@@ -5,6 +5,10 @@ on:
   push:
     branches:
       - gre-gkb-reconciled
+      - GKB
+    paths:
+      - 'GKB/**'
+      - '.github/workflows/gre-structural-inventory.yml'
   pull_request:
     branches:
       - GKB
