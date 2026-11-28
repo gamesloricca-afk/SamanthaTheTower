@@ -255,3 +255,16 @@ Run from `GKB/runtime`:
 ```sh
 npm run test:gre-candidate-review-integration
 ```
+
+
+### Canonical relationship traversal
+
+Inspect explicitly stored, typed relationships between canonical claims from `GKB/runtime`:
+
+```sh
+npm run inspect:canonical-relationships -- --claim GKB-ENEMIES-0003
+npm run inspect:canonical-relationships -- --claim GKB-ENEMIES-0003 --depth 3
+npm run inspect:canonical-relationships -- --claim GKB-ENEMIES-0003 --type GATES --json
+```
+
+The read-only traversal follows only directed edges actually stored in claim records. It preserves each edge's own verification status, reports missing targets and unsupported relationship declarations, and does not invent reverse edges or infer mechanics. `--depth` is limited to 1–10; `--type` accepts the registered relationship vocabulary; `--status` filters edge verification status.
