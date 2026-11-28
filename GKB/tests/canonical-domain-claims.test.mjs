@@ -44,11 +44,30 @@ for(const file of files){
 }
 const enemies=files.filter(file=>path.relative(domainsRoot,file).split(path.sep)[0]==='enemies');
 assert.ok(enemies.length>=1,'Enemies example domain must contain at least one canonical record');
+const records=files.map(file=>JSON.parse(fs.readFileSync(file,'utf8')));
+const byId=new Map(records.map(record=>[record.claimId,record]));
+const fleetConflictIds=[
+  'GKB-ENEMIES-0003',
+  'GKB-ENEMIES-0004',
+  'GKB-ENEMIES-0005'
+];
+const fleetConflict=fleetConflictIds.map(id=>byId.get(id));
+assert.ok(fleetConflict.every(Boolean),'all source-specific Fleet population claims must exist');
+assert.ok(fleetConflict.every(record=>record.verificationStatus==='CONFLICTING'),'Fleet population reports must remain conflicting');
+assert.ok(fleetConflict.every(record=>record.conflict?.conflictId==='GKB-CONFLICT-ENEMIES-FLEET-NORMAL-CAP-001'),'Fleet population reports must share the same conflict ID');
+assert.ok(fleetConflict.every(record=>record.conflict?.status==='OPEN'),'Fleet population conflict must remain open');
+for(const record of fleetConflict){
+  assert.ok(record.provenance.length>0,'each Fleet report must retain source provenance');
+  assert.ok(record.relatedClaims?.length===2,'each Fleet report must link the other source claims');
+  assert.ok(fleetConflictIds.filter(id=>id!==record.claimId).every(id=>record.relatedClaims.includes(id)),'Fleet report must link every competing claim');
+}
 console.log(JSON.stringify({
   test:'Canonical Domain Claim Records',
   status:'PASSED',
   recordCount:files.length,
   enemiesRecordCount:enemies.length,
+  fleetConflictSourceClaims:fleetConflict.length,
+  fleetConflictPreserved:true,
   uniqueClaimIds:true,
   registeredDomainsOnly:true,
   schemaValidated:true
