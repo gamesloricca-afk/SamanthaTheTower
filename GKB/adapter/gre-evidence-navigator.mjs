@@ -268,7 +268,7 @@ export function buildEvidenceIndex({ greStaging = null, sdkAssertions = null, sd
 export function searchEvidence(index, { query = '', sourceFamily = '', domain = '', limit = 100, offset = 0 } = {}) {
   const q = norm(query), family = norm(sourceFamily), d = norm(domain);
   if (!q) return { results: [], totalMatches: 0, resultCount: 0, message: 'A non-empty query is required.' };
-  const terms = q.split(/\\s+/).filter(Boolean);
+  const terms = q.split(/\s+/).filter(Boolean);
   const matches = index.entries.filter(entry => {
     const sourceDetails = (entry.sources ?? []).map(source => [
       source.sourceId, source.sourceName, source.sourceType, source.sourceTypeLabel,
