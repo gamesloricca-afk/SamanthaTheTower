@@ -118,6 +118,16 @@ npm run publish:canonical -- --publish ../staging/controlled-import-preview.json
 
 For a GRE preview, pass its `gre-controlled-import-preview.json` path instead. The report path must not already exist. The publisher accepts only the two generated preview formats, requires an embedded `APPROVE` decision, rebuilds the claim from its preserved staging record and review decision, validates the canonical schema, and never overwrites an existing claim ID. A label supplied for a registered domain is normalized to that domain's canonical ID while the submitted label is retained in `sourceRecord.publisherDomainMapping`. A successful structural publish does not promote `EXTERNAL-UNVERIFIED` to `VERIFIED`.
 
+### Consolidated validation
+
+Run every package `test:*` script in deterministic order with one command, from `GKB/runtime`:
+
+```sh
+npm run validate:gkb
+```
+
+The runner executes each declared test entry point directly with Node.js, continues after individual failures, and prints a JSON summary with passed/failed checks and a non-zero exit code if any check fails. It performs tests only; it does not publish claims or modify canonical records. CI's GKB PR Regression remains the broader repository workflow and also runs compatibility and SDK checks.
+
 ## 5. Runtime and tests
 
 Run commands from `GKB/runtime`:
@@ -129,6 +139,8 @@ npm run test:canonical-domain-registry
 npm run test:canonical-records
 npm run test:canonical-publisher
 npm run test:canonical-search
+npm run test:gkb-validation-runner
+npm run validate:gkb
 npm run test:phase-3
 npm run test:gre-staging
 npm run test:gre-review
@@ -149,7 +161,7 @@ Keep the next work focused:
 2. **Controlled publishing:** add the missing explicit write step after preview, with schema validation, duplicate protection, and a reviewable diff. No automatic approval.
 3. **Search and retrieval:** a read-only CLI now searches canonical claims by text, domain, subject, source, and status, returning provenance and conflict context.
 4. **Source presentation:** improve grouped presentation of two or more differing fan-made reports side by side without choosing a winner.
-5. **Operational checks:** add one straightforward command/workflow to validate canonical files and run the relevant tests.
+5. **Operational checks:** `npm run validate:gkb` now runs every package `test:*` script in one command; CI continues to run the broader regression and compatibility checks.
 
 Do not build a dashboard, a new database service, or another metadata subsystem before these basic operations work.
 
