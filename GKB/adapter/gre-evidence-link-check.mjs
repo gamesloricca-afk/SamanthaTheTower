@@ -2,14 +2,19 @@
  * Conservative evidence-link checks for staged GRE claims.
  * Checks source/section/type/term traceability only; never judges semantic entailment.
  */
-const STOP_WORDS=new Set(['The','the','This','that','with','from','into','and','for','are','was','were','has','have','metadata','export','declares','declared','records','recorded','fields','field','methods','method','selected','complete','listed','list','followed','section','type','audit','GRE','enum','struct','members','member','inspected']);
+const STOP_WORDS=new Set(['The','the','This','that','with','from','into','and','for','are','was','were','has','have','metadata','export','declares','declared','records','recorded','fields','field','methods','method','selected','complete','listed','list','followed','section','type','audit','GRE','enum','struct','members','member','inspected','declaration','declarations']);
 function nonEmpty(value){return typeof value==='string'&&value.trim().length>0;}
 function extractSection(markdown,sectionNumber){
   const lines=markdown.split(/\r?\n/);
   const start=lines.findIndex(line=>new RegExp('^#{1,6}\\s*'+String(sectionNumber)+'(?:[.)\\s:-]|$)','i').test(line.trim()));
   if(start<0)return null;
+  const startHeading=lines[start].match(/^(#{1,6})\s+/);
+  const startLevel=startHeading?startHeading[1].length:6;
   let end=lines.length;
-  for(let i=start+1;i<lines.length;i++)if(/^#{1,6}\s+/.test(lines[i])){end=i;break;}
+  for(let i=start+1;i<lines.length;i++){
+    const heading=lines[i].match(/^(#{1,6})\s+/);
+    if(heading&&heading[1].length<=startLevel){end=i;break;}
+  }
   return lines.slice(start,end).join('\n');
 }
 function technicalTerms(text){
@@ -48,12 +53,13 @@ export function checkGreEvidenceLinks(envelope){
       const typeIndex=Number(typeMatch[1]);
       const typeFound=new RegExp('\\bType\\s*#?\\s*'+typeIndex+'\\b','i').test(section);
       const subject=nonEmpty(record?.subject)?record.subject.trim():'';
-      const subjectFound=subject.length>0&&section.toLowerCase().includes(subject.toLowerCase());
+      const subjectAnchor=technicalTerms(subject)[0]??subject.split(/\s+/)[0]??'';
+      const subjectFound=subjectAnchor.length>0&&section.toLowerCase().includes(subjectAnchor.toLowerCase());
       const terms=technicalTerms(record?.claimText??'');
       const matchedTerms=terms.filter(term=>section.toLowerCase().includes(term.toLowerCase()));
       const termCoverage=terms.length?matchedTerms.length/terms.length:0;
       const status=typeFound&&subjectFound&&termCoverage>=0.6?'LINKED':'PARTIAL';
-      return {evidenceIndex:index,status,sourceId:source.sourceId,section:Number(sectionMatch[1]),typeIndex,typeFound,subjectFound,termCoverage:Number(termCoverage.toFixed(3)),matchedTerms,missingTerms:terms.filter(term=>!matchedTerms.includes(term)),reason:status==='LINKED'?'Source locator, section, type index, subject, and technical-term overlap were found. Semantic support still requires human review.':'One or more traceability checks were not satisfied; inspect the source manually.'};
+      return {evidenceIndex:index,status,sourceId:source.sourceId,section:Number(sectionMatch[1]),typeIndex,typeFound,subjectAnchor,subjectFound,termCoverage:Number(termCoverage.toFixed(3)),matchedTerms,missingTerms:terms.filter(term=>!matchedTerms.includes(term)),reason:status==='LINKED'?'Source locator, section, type index, subject anchor, and technical-term overlap were found. Semantic support still requires human review.':'One or more traceability checks were not satisfied; inspect the source manually.'};
     });
     const linked=evidenceResults.filter(x=>x.status==='LINKED').length;
     const partial=evidenceResults.filter(x=>x.status==='PARTIAL').length;
