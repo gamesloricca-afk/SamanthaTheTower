@@ -17,6 +17,7 @@ assert.match(packet,/DamageReductionResult/);
 assert.match(packet,/MiniBossController/);
 assert.match(packet,/NOT ASSESSED/);
 assert.match(packet,/PENDING HUMAN REVIEW/);
+assert.match(packet,/Classification: OBJECTIVE/);
 assert.match(packet,/does not mean the evidence semantically proves the full claim/i);
 assert.match(packet,/metadata v39/);
 const deferred={stagingRecordId:envelope.records[0].stagingId,decision:'DEFER',reviewer:'packet-test-reviewer',reviewedAt:'2026-11-29',note:'Need a second source check.'};
