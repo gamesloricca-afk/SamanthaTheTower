@@ -139,7 +139,7 @@ Planned work:
 - Search does not treat staged or unapproved records as canonical.
 - Tests cover matching, no-result, and basic filter cases.
 
-**Status:** IN PROGRESS — a read-only CLI now searches canonical claim files by text, domain, subject, source, and verification status. It returns provenance, applicable game version, conflict/related-claim context, limitations, and the canonical file path. Synthetic tests cover filters, no-result, deterministic order, limits, conflict preservation, and exclusion of staging data. Awaiting full regression verification.
+**Status:** COMPLETE — the read-only CLI searches only canonical domain claim files by text, domain, subject, source, and verification status. Results include claim text, classification, applicable game version, provenance, conflict/related-claim context, limitations, and canonical file path. Synthetic tests cover filters, no-result, deterministic order, limits, conflict preservation, and exclusion of staging data.
 
 ### Stage 4 — Conflict Display
 
@@ -189,7 +189,7 @@ Planned work:
 |---|---|---|
 | 1. Canonical Storage | COMPLETE | Existing schema/registry inspection |
 | 2. Controlled Publishing | COMPLETE | Stage 1 |
-| 3. Search | IN PROGRESS | Stage 1 |
+| 3. Search | COMPLETE | Stage 1 |
 | 4. Conflict Display | NOT STARTED | Stages 1 and 3 |
 | 5. Validation | NOT STARTED | Stages 1–4 |
 
@@ -217,9 +217,11 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 
 | 2026-11-29 | 3. Search — implementation | Added `adapter/canonical-search.mjs`, a read-only CLI that scans only domain claim folders, plus synthetic tests and package scripts `search:canonical` / `test:canonical-search`. Documented filters and output in GKB README. No canonical records were changed. | Commits: `a67887989de87937ac74298a4cf4489b8b750e18`, `a0603c85337b6601b3a9ee99339933e2218acb64`, `07da1006f32cda3a2b7a22fd70f11db6a22ddb2e`, `6632ee25dbf97c3dca3c5d7d102ef4b52cb89a57` | Pending branch regression. |
 
+| 2026-11-29 | 3. Search — verified | Full GKB PR Regression passed; all package test scripts, including `test:canonical-search`, passed. Origin/SDK compatibility and GRE structural metadata inventory also passed for the implementation/documentation commit. Search reads canonical claim files only; it does not include staging or preview records. | Code/docs commit: `6632ee25dbf97c3dca3c5d7d102ef4b52cb89a57`; progress record: `05b20b2dd6f2ab6dc8851335150126499966f743` | GKB PR Regression `46168527900` SUCCESS; Origin and SDK Compatibility `46168527847` SUCCESS; GRE Structural Metadata Inventory `46168527887` SUCCESS. |
+
 ## Immediate next action
 
-Complete Stage 3 verification on the current GKB branch head. Check the canonical search test and full GKB PR Regression workflow. If they pass, mark Stage 3 complete. Then begin Stage 4 — Conflict Display, using the existing source-specific conflict records; do not rank sources or choose a winner.
+Stage 3 is complete. Begin **Stage 4 — Conflict Display**: when search returns claims sharing a conflict ID, present them together while preserving each claim's own wording, provenance, game/source version, verification status, and limitations. Do not rank sources, choose a winner, or merge their claims into one statement.
 
 ---
 
