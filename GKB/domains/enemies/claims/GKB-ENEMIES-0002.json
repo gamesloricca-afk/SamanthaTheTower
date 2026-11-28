@@ -4,27 +4,27 @@
   "subject": "Enemy category structure",
   "claim": "The existing GKB Enemies reference groups enemies into Normal Enemies, Boss, Elite, and Fleet.",
   "classification": "OBJECTIVE",
-  "verificationStatus": "USER-PROVIDED",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
   "applicableGameVersion": null,
   "lastReviewedAt": null,
   "provenance": [
     {
-      "sourceType": "OTHER",
-      "sourceName": "Samantha GKB — ENEMY_MECHANICS.md (draft)",
-      "sourceReference": "GKB/ENEMY_MECHANICS.md#3-enemy-classification",
-      "sourceVersion": "1.2.0",
+      "sourceType": "COMMUNITY",
+      "sourceName": "Tower Hub — Enemies (reference cited by the GKB draft)",
+      "sourceReference": "https://tower-advisor.vercel.app/wiki/enemy/enemies",
+      "sourceVersion": null,
       "sdkPackage": null,
       "sdkVersion": null,
       "publicationDate": null,
       "retrievedAt": "2026-11-28",
-      "evidence": "Section 3 of the existing draft lists Normal Enemies, Boss, Elite, and Fleet as four groups.",
+      "evidence": "GKB/ENEMY_MECHANICS.md §3 groups enemies into Normal Enemies, Boss, Elite, and Fleet, and lists Tower Hub — Enemies as a community reference.",
       "limitations": [
-        "This record describes the classification used by the existing Samantha draft; it is not an independent confirmation of the game's complete enemy taxonomy.",
-        "The source document is marked Draft — Pending Owner Approval."
+        "The cited Tower Hub page was not independently re-opened during this Stage 1 implementation.",
+        "The claim is retained as an external community-reported classification, not an official developer taxonomy."
       ]
     }
   ],
   "limitations": [
-    "Descriptive record of the current GKB draft structure, not a claim that the developer formally defines exactly four top-level categories."
+    "Candidate record transcribed from the existing GKB draft; verify the cited community page before changing its status."
   ]
 }
