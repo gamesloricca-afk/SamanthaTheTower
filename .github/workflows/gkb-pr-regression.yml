@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - gre-gkb-reconciled
+      - GKB
     paths:
       - 'GKB/**'
       - '.github/workflows/gkb-pr-regression.yml'
