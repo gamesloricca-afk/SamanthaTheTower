@@ -32,6 +32,18 @@ function latestDecisionMap(decisions){
   for(const decision of decisions)latest.set(decision.stagingRecordId,decision);
   return latest;
 }
+function sourceProvenance(source){
+  const fields=[
+    ['game version',source.gameVersion??'unknown'],
+    ['metadata format',source.metadataFormatVersion??'not stated'],
+    ['publication date',source.publicationDate??'not stated'],
+    ['retrieved at',source.retrievedAt??'not stated'],
+    ['branch',source.branchRef??'not stated'],
+    ['inspected commit',source.inspectedCommit??'not stated'],
+    ['binary SHA-256',source.binaryIdentitySha256??'not stated']
+  ];
+  return '  - Provenance: '+fields.map(([label,value])=>label+': '+value).join('; ');
+}
 export function renderGreCandidateReviewPacket(envelope,decisions=[]){
   const trace=checkGreEvidenceLinks(envelope),traceById=new Map(trace.records.map(item=>[item.sourceClaimId,item]));
   const queue=summarizeGreReviewQueue(envelope,decisions),queueById=new Map(queue.map(item=>[item.stagingRecordId,item]));
@@ -60,15 +72,20 @@ export function renderGreCandidateReviewPacket(envelope,decisions=[]){
         if(!linked.record){lines.push('- '+linked.id+': linked source claim is not present in this staging envelope.');continue;}
         lines.push('- **'+linked.id+'** — '+(linked.record.claimText??'No claim text supplied.'));
         const linkedRefs=new Set(linked.record.sourceReferences??[]);
-        for(const source of linked.record.resolvedSources??[])if(linkedRefs.has(source.sourceId))
+        for(const source of linked.record.resolvedSources??[])if(linkedRefs.has(source.sourceId)){
           lines.push('  - '+source.sourceId+' — '+(source.sourceName??'Name not stated')+'; type: '+(source.sourceType??'UNKNOWN')+'; version: '+(source.sourceVersion??'not stated'));
+          lines.push(sourceProvenance(source));
+        }
       }
       if(record.recordKind==='GRE_CONFLICT')lines.push('- No source is selected as correct; compare each statement in its own source/version context.');
       lines.push('');
     }
     lines.push('**Source records**','');
     const refs=new Set(record.sourceReferences??[]);
-    for(const source of record.resolvedSources??[])if(refs.has(source.sourceId))lines.push('- **'+source.sourceId+'** — '+(source.sourceName??'Name not stated')+'; type: '+(source.sourceType??'UNKNOWN')+'; version: '+(source.sourceVersion??'not stated')+'; reference: '+(source.sourceReference??'not stated'));
+    for(const source of record.resolvedSources??[])if(refs.has(source.sourceId)){
+      lines.push('- **'+source.sourceId+'** — '+(source.sourceName??'Name not stated')+'; type: '+(source.sourceType??'UNKNOWN')+'; version: '+(source.sourceVersion??'not stated')+'; reference: '+(source.sourceReference??'not stated'));
+      lines.push(sourceProvenance(source));
+    }
     lines.push('','**Evidence references and traceability**','');
     for(let i=0;i<(record.evidence??[]).length;i++){
       const evidence=record.evidence[i],check=traceRecord?.evidence?.[i];
