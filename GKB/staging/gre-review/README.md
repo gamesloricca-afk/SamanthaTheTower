@@ -179,3 +179,7 @@ Test with:
 ```sh
 npm run test:gre-controlled-import-preview
 ```
+
+### Review packet provenance
+
+Generated candidate review packets display the provenance fields already present in each resolved source record: game version, metadata format version, publication/retrieval dates, source branch, inspected commit, and binary identity SHA-256. Missing values remain explicitly marked as unknown or not stated. These fields identify the inspected source snapshot; they do not establish game-version applicability or behavioral correctness.
