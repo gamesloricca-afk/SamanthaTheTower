@@ -24,7 +24,7 @@ const base={
   limitations:[]
 };
 write('enemies','SEARCH-001',{
-  ...base,claimId:'SEARCH-001',subject:'Fleet population cap',
+  ...base,applicableGameVersion:'v28.3',claimId:'SEARCH-001',subject:'Fleet population cap',
   claim:'Source A reports Fleet does not count toward Normal cap.',
   verificationStatus:'CONFLICTING',
   conflict:{conflictId:'CONFLICT-FLEET-CAP',status:'OPEN',note:'Sources disagree.',relatedClaimIds:['SEARCH-002']},
@@ -61,6 +61,10 @@ const bySource=searchCanonicalClaims({domainsRoot,source:'towerstats'});
 assert.deepEqual(bySource.results.map(item=>item.claimId),['SEARCH-002']);
 const byStatus=searchCanonicalClaims({domainsRoot,status:'CONFLICTING'});
 assert.equal(byStatus.totalMatches,2);
+const byGameVersion=searchCanonicalClaims({domainsRoot,gameVersion:'v28.3'});
+assert.deepEqual(byGameVersion.results.map(item=>item.claimId),['SEARCH-001']);
+assert.equal(byGameVersion.filters.gameVersion,'v28.3');
+assert.equal(searchCanonicalClaims({domainsRoot,gameVersion:'v29'}).totalMatches,0,'unknown or different game versions are not silently included');
 const noResults=searchCanonicalClaims({domainsRoot,query:'does-not-exist'});
 assert.equal(noResults.totalMatches,0);
 assert.deepEqual(noResults.results,[]);
@@ -94,6 +98,7 @@ console.log(JSON.stringify({
   subjectFilter:true,
   sourceFilter:true,
   statusFilter:true,
+  exactGameVersionFilter:true,
   noResult:true,
   conflictAndProvenanceReturned:true,
   groupedConflictPresentation:true,

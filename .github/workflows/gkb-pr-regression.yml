@@ -6,6 +6,7 @@ on:
     branches:
       - gre-gkb-reconciled
       - GKB
+      - 'gkb/**'
     paths:
       - 'GKB/**'
       - '.github/workflows/gkb-pr-regression.yml'
@@ -49,20 +50,6 @@ jobs:
           npm ci --ignore-scripts --no-audit --no-fund
           npm ls thetowersdk ajv --depth=0
 
-      - name: Automatically triage staged GRE candidate envelopes
-        working-directory: GKB/runtime
-        shell: bash
-        run: |
-          mapfile -d '' candidate_files < <(find ../staging -type f -path '*/candidate-claims/gre-staging.json' -print0)
-          if (( ${#candidate_files[@]} == 0 )); then
-            echo "No GRE candidate-claim envelopes found; nothing to triage."
-          else
-            for candidate_file in "${candidate_files[@]}"; do
-              echo "===== GRE candidate triage: ${candidate_file} ====="
-              node ../adapter/gre-candidate-review.mjs "${candidate_file}"
-            done
-          fi
-
       - name: Run consolidated GKB validation
         working-directory: GKB/runtime
         run: npm run validate:gkb
@@ -70,6 +57,25 @@ jobs:
       - name: Automatically triage all staged GRE candidate envelopes
         working-directory: GKB/runtime
         run: npm run review:gre-candidates:all
+
+      - name: Summarize GRE human review queues
+        working-directory: GKB/runtime
+        run: npm run review:gre-candidate-queues
+
+      - name: Generate human review packets for all staged GRE candidates
+        working-directory: GKB/runtime
+        run: |
+          npm run review:gre-candidate-packet -- \
+            ../staging \
+            ../reports/gre-candidate-review-packets
+
+      - name: Upload GRE candidate human review packets
+        uses: actions/upload-artifact@v4
+        with:
+          name: gre-candidate-human-review-packets
+          path: GKB/reports/gre-candidate-review-packets/
+          if-no-files-found: error
+          retention-days: 14
 
       - name: Run GKB origin compatibility self-test
         run: node GKB/adapter/origin-compatibility.mjs

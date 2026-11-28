@@ -192,6 +192,9 @@ Planned work:
 | 3. Search | COMPLETE | Stage 1 |
 | 4. Conflict Display | COMPLETE | Stages 1 and 3 |
 | 5. Validation | COMPLETE | Stages 1–4 |
+| 6. GRE candidate review pipeline | COMPLETE | Stages 1–5 |
+| 7. Canonical intelligence and coverage | IN PROGRESS | Stages 1–6 |
+| 8. Version-aware canonical retrieval | IN PROGRESS | Stages 1–5 |
 
 Use only these progress labels:
 
@@ -225,10 +228,99 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 
 | 2026-11-29 | 5. Validation — implementation | Added a consolidated runner and focused discovery tests; package command `validate:gkb` runs every `test:*` script deterministically and reports individual outcomes. Updated GKB README and replaced the duplicated package-test loop in the GKB PR Regression workflow with `npm run validate:gkb`. No canonical data writes are performed. | Commits: `617f0d282574416dc5473edd569af586f54ed198`, `3146d0966ac6c8250db943ae7c0afb06211c9ec6`, `ca4224eedf6ef3eb76104c9e18ed3686c0e177b5`, `d3f4ed50d9041febd100eb587a0f73549f2d9504`, `f164beb6d6d872596230b4b0556402ea445a8d32` | GKB PR Regression `46169013480` SUCCESS; consolidated `validate:gkb` ran 35 test scripts: 35 passed, 0 failed; Origin/SDK Compatibility `46169013505` SUCCESS. |
 
+
+
+### Stage 6 — GRE candidate review pipeline
+
+**Objective:** Make the staged GRE candidate path operational from structural intake through human review, non-writing preview, and explicitly authorized publishing.
+
+**Included capabilities:**
+
+1. Batch structural triage of every staged candidate-claims JSON envelope.
+2. Conservative evidence traceability checks for cited source labels, audit sections, type indices, subject anchors, and technical-term overlap.
+3. Human review packets containing candidate statements, source/version context, cited source excerpts, limitations, and traceability results.
+4. Read-only review-queue summaries using append-only review-decisions JSONL histories.
+5. Explicit APPROVE, REJECT, and DEFER decisions with reviewer/date metadata.
+6. Non-writing canonical previews rebuilt from the original staged record and explicit approval.
+7. Explicit publisher tests against temporary storage, including duplicate/no-overwrite behavior.
+
+**Safety boundaries:**
+
+- LINKED means the source locator and textual anchors were found; it does not mean the evidence semantically proves the claim.
+- Human reviewers assess meaning and scope.
+- No automatic decisions, verification promotion, source ranking, or conflict resolution.
+- Preserve source types as UNKNOWN until attribution is assessed.
+- Keep metadata format version separate from game release version.
+- Tests use synthetic decisions and temporary canonical storage. Do not publish real Domain 02 candidates without explicit review and authorization.
+
+**Completion criteria:**
+
+- All staged candidate envelopes are triaged without stopping on an individual malformed file.
+- Every packet and queue summary preserves source-specific context.
+- Decision history is append-only and latest decisions project correctly into previews.
+- APPROVE requires a valid canonical mapping; VERIFIED requires reviewer-supplied evidence.
+- Preview is non-writing; publishing is separate and never overwrites an existing claim ID.
+- Full GKB regression passes on the final branch head.
+
+**Status:** COMPLETE — PR #6 was merged into GKB (merge commit `7bd48eb1d277b9803188e43a1c35cc8e25f2da8b`) and provides batch structural triage. PR #7 adds conservative evidence traceability, per-candidate human review packets, append-only review-queue summaries, and end-to-end Domain 02 review → preview → explicit publish tests using synthetic decisions and temporary storage. The integration test confirms source metadata versions remain separate from the unknown game release version, source types remain `UNKNOWN`, verification status is not auto-promoted, `VERIFIED` without reviewer evidence is rejected, and duplicate publishing does not overwrite an existing claim. Latest verified PR #7 code head: `6e2218dfd52f81825c6ad0f1c04e799847f23b51`. GKB PR Regression run `46176260279` passed 42 package test scripts; GRE Staging Adapter run `46176260288` passed. Batch triage found 4 candidate claims across 2 sources, with 4/4 evidence references traceable, 0 attention items, and 0 automatic decisions/writes. Queue summary showed all 4 claims pending human review. No real Domain 02 decisions or canonical publishing have occurred.
+
+### Stage 7 — Canonical intelligence and coverage
+
+**Objective:** Make the existing canonical library easier to explore and make its current storage coverage visible without implying that empty domains contain no game knowledge.
+
+**Included capabilities:**
+
+1. Read-only traversal of explicitly stored, directed claim relationships.
+2. Relationship-type and verification-status filters, bounded traversal depth, cycle safety, and visible missing targets/unsupported declarations.
+3. A canonical coverage inventory across all registered domains.
+4. Per-domain claim and subject counts, verification-status breakdown, provenance gaps, relationship counts, and conflict-linked claim counts.
+5. Clear distinction between canonical coverage and staged/review-pending information.
+
+**Safety boundaries:**
+
+- Never infer reciprocal relationships or undocumented mechanics.
+- Preserve each relationship's own verification status.
+- Empty canonical domains mean only that no canonical claim files are stored there.
+- Do not rank sources or interpret coverage counts as source quality or game completeness.
+- Keep staging, review decisions, and previews outside canonical coverage.
+
+**Completion criteria:**
+
+- Relationship traversal is read-only, deterministic, bounded, and tested for cycles, filters, and missing targets.
+- Coverage report reads registered canonical domains only and reports provenance/coverage gaps.
+- Empty-domain interpretation is explicitly limited to storage coverage.
+- Full consolidated GKB validation and CI pass.
+
+**Status:** COMPLETE — PR #8 adds directed canonical relationship traversal with bounded depth, type/status filters, cycle handling, and visible missing targets; synced regression run `46175793764` passed. PR #9 adds the canonical coverage inventory; synced regression run `46176204490` passed 43 package tests and reported 20 registered domains, 1 populated domain, 19 domains without canonical records, and 5 canonical claims across 3 subjects. Both PRs are open, clean, and stacked on PR #7; no canonical records were changed.
+
+
+
+### Stage 8 — Version-aware canonical retrieval
+
+**Objective:** Let Samantha retrieve canonical claims for an exact game release version without confusing it with metadata, source, or SDK versions.
+
+**Included capability:**
+
+- Add an exact `--game-version` filter to canonical search, matching only `applicableGameVersion`.
+- When a version filter is supplied, claims with unknown or different game versions are not silently included.
+- Keep source version and SDK version searchable/displayed as provenance fields, separate from game version.
+
+**Completion criteria:**
+
+- Programmatic and CLI filters accept an exact game-version value.
+- Results report the applied game-version filter.
+- Tests cover exact match, different version, and unknown version exclusion.
+- Search remains canonical-only and preserves conflict context without ranking sources.
+
+**Status:** COMPLETE — implemented on PR #7 branch `gkb/evidence-link-checker`. The exact `--game-version` filter matches only `applicableGameVersion`; claims with unknown or different game versions are excluded when the filter is supplied. Source and SDK version provenance remain separate. Focused canonical-search tests and GKB PR Regression run `46175794795` passed 42 package test scripts on commit `59a8e0e072bc86a39ea5023e5c9c33eed513fb8d`. PR #7 remains open for integration; no canonical claim records were changed.
+
 ## Immediate next action
 
-The five implementation stages are complete. Next, choose a small set of additional source-backed claims for one domain and process them through staging, review, preview, and explicit publishing. Do not bulk-import. Preserve each fan-made source claim separately and retain any disagreement.
+Stages 7 and 8 are implemented and CI-verified on their feature branches. The existing conflict-group search already provides source-by-source comparison, so a separate comparison subsystem is unnecessary unless a concrete use case appears. Next, expand one domain at a time only after the staging scope is authorized and source evidence is ready. The four Domain 02 candidates remain pending human review; do not create real decisions or publish claims without explicit review and authorization. Do not bulk-import. Preserve fan-made disagreements side by side.
+
 
 ---
 
 **Operating principle:** build a small, traceable knowledge library first. Keep source disagreements visible. Add only the next capability that Samantha and players can actually use.
+
+| 2026-11-29 | 8. Version-aware canonical retrieval | Added an exact game-version filter to canonical search. When specified, only claims with the exact applicable game version match; unknown or different versions are excluded. Source/SDK version fields remain separate. | PR #7 branch commit `59a8e0e072bc86a39ea5023e5c9c33eed513fb8d` | GKB PR Regression `46175794795`: 42 package tests passed, 0 failed. PR remains open; no canonical data changed. |

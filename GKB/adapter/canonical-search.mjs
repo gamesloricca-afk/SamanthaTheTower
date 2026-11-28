@@ -45,6 +45,7 @@ function matches(record,filters){
     if(!normalize(sourceText).includes(normalize(filters.source)))return false;
   }
   if(filters.status&&normalize(record.verificationStatus)!==normalize(filters.status))return false;
+  if(filters.gameVersion&&normalize(record.applicableGameVersion)!==normalize(filters.gameVersion))return false;
   if(filters.query){
     const provenance=(record.provenance??[]).map(source=>[
       source.sourceName,source.sourceReference,source.sourceVersion,source.sdkPackage,
@@ -83,9 +84,10 @@ export function searchCanonicalClaims({
   subject='',
   source='',
   status='',
+  gameVersion='',
   limit=100
 }={}){
-  for(const [name,value] of Object.entries({query,domain,subject,source,status})){
+  for(const [name,value] of Object.entries({query,domain,subject,source,status,gameVersion})){
     if(typeof value!=='string')throw new TypeError(name+' filter must be a string');
   }
   if(!Number.isInteger(limit)||limit<1||limit>1000)throw new RangeError('limit must be an integer from 1 to 1000');
@@ -107,7 +109,7 @@ export function searchCanonicalClaims({
     ids.add(record.claimId);
     const projected=projectResult(record,item.relativeFile);
     allRecords.push(projected);
-    if(matches(record,{query,domain,subject,source,status}))matchesFound.push(projected);
+    if(matches(record,{query,domain,subject,source,status,gameVersion}))matchesFound.push(projected);
   }
   const sortClaims=(a,b)=>a.domain.localeCompare(b.domain)||a.claimId.localeCompare(b.claimId);
   matchesFound.sort(sortClaims);
@@ -131,7 +133,7 @@ export function searchCanonicalClaims({
   return {
     format:'SAMANTHA_GKB_CANONICAL_SEARCH_RESULTS',
     formatVersion:1,
-    filters:{query,domain,subject,source,status},
+    filters:{query,domain,subject,source,status,gameVersion},
     totalMatches:matchesFound.length,
     returnedCount:results.length,
     truncated:matchesFound.length>limit,
@@ -145,7 +147,7 @@ function parseArgs(args){
   for(let index=0;index<args.length;index++){
     const arg=args[index];
     if(arg==='--json'){json=true;continue;}
-    const map={'--query':'query','--domain':'domain','--subject':'subject','--source':'source','--status':'status','--limit':'limit'};
+    const map={'--query':'query','--domain':'domain','--subject':'subject','--source':'source','--status':'status','--game-version':'gameVersion','--limit':'limit'};
     const key=map[arg];
     if(!key)throw new Error('Unknown argument: '+arg);
     const value=args[++index];
@@ -163,6 +165,7 @@ function usage(){
     '  --subject <text>  Subject contains text',
     '  --source <text>   Source name/reference/version contains text',
     '  --status <status> Exact verification status',
+    '  --game-version <version> Exact applicable game version',
     '  --limit <number>  Maximum results (1-1000; default 100)',
     '  --json            Emit the complete result object as JSON'
   ].join('\n'));

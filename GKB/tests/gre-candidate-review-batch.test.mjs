@@ -20,6 +20,13 @@ try{
   assert.equal(report.counts.needsAttention,1);
   assert.equal(report.counts.claims,4);
   assert.equal(report.counts.sources,2);
+  assert.equal(report.counts.evidence,4);
+  assert.equal(report.counts.evidenceLinked,4);
+  assert.equal(report.counts.evidencePartial,0);
+  assert.equal(report.counts.evidenceUnresolved,0);
+  const validResult=report.results.find(x=>x.evidenceLinks);
+  assert.ok(validResult,'valid candidate report should include evidence-link results');
+  assert.ok(validResult.evidenceLinks.records.every(x=>x.status==='TRACEABLE_WITH_MANUAL_SEMANTIC_REVIEW'));
   assert.equal(report.counts.decisionsCreated,0);
   assert.equal(report.counts.automaticApprovals,0);
   assert.equal(report.counts.canonicalWrites,0);

@@ -91,10 +91,11 @@ Search reads only `domains/<domain-id>/claims/*.json`. It does not search stagin
 npm run search:canonical -- --query Fleet
 npm run search:canonical -- --domain enemies --subject Fleet
 npm run search:canonical -- --source Towerstats --status CONFLICTING
+npm run search:canonical -- --game-version v28.3
 npm run search:canonical -- --query Fleet --json
 ```
 
-Supported filters are `--query`, `--domain` (exact canonical domain ID), `--subject` (substring), `--source` (source name/reference/version substring), and `--status` (exact verification status). Use `--limit` to bound the number displayed. Results include claim text, classification, verification status, applicable game version, provenance, conflict/related-claim information, limitations, and canonical file path. Text output groups claims sharing a conflict ID and prints every source-specific statement separately; if a filter matches only one member, the other members are shown as conflict context. JSON output includes `conflictGroups` with matched/context labels and missing referenced IDs. No source is ranked or selected as correct.
+Supported filters are `--query`, `--domain` (exact canonical domain ID), `--subject` (substring), `--source` (source name/reference/version substring), and `--status` (exact verification status), plus `--game-version` (exact `applicableGameVersion`). A game-version filter excludes claims with unknown or different game versions; source and SDK versions remain separate provenance fields. Use `--limit` to bound the number displayed. Results include claim text, classification, verification status, applicable game version, provenance, conflict/related-claim information, limitations, and canonical file path. Text output groups claims sharing a conflict ID and prints every source-specific statement separately; if a filter matches only one member, the other members are shown as conflict context. JSON output includes `conflictGroups` with matched/context labels and missing referenced IDs. No source is ranked or selected as correct.
 
 ## 4. Simple operating workflow
 
@@ -199,3 +200,66 @@ npm run review:gre-candidates:all
 ```
 
 The batch report summarizes file, claim, and source counts plus readiness totals. A malformed or structurally invalid candidate is reported as `NEEDS_ATTENTION`; it does not stop the remaining files from being inspected. The CI workflow runs this batch command so new candidate envelopes are included without adding a hard-coded path. This remains structural triage only; decisions and canonical publishing stay explicit and separate.
+
+
+### GRE evidence-link checks
+
+The batch candidate triage also checks whether each staged evidence reference can be traced to preserved source text. It resolves the cited source label, section heading, and GRE type index, then reports `LINKED`, `PARTIAL`, `UNRESOLVED`, or `MANUAL_REVIEW_REQUIRED`.
+
+`LINKED` means only that the expected traceability markers were found. It does **not** mean the evidence semantically proves every part of the claim. Reviewers must still read the source in context and assess the claim meaning. The checker never approves/rejects a candidate, changes verification status, chooses between sources, resolves conflicts, or writes canonical claims.
+
+Run the focused test from `GKB/runtime`:
+
+```sh
+npm run test:gre-evidence-link-check
+```
+
+
+### GRE candidate evidence review packet
+
+Generate human-readable packets for every JSON candidate envelope under `candidate-claims` in the staging tree, plus an aggregate `index.json` report. The packet includes each candidate statement, its source records and version context, the cited audit section, the preserved source section text, and the conservative evidence traceability result. When a GRE conflict record links multiple source claims, the packet displays each linked claim and its source separately without selecting a winner. If a sibling review-decisions.jsonl exists, the packet displays the latest recorded decision, reviewer, date, and note; it does not create or change decisions. Semantic support remains a human assessment. It does not approve/reject candidates, resolve source disagreements, change verification status, or write canonical claims.
+
+Run from `GKB/runtime`:
+
+```sh
+npm run review:gre-candidate-packet -- ../staging ../reports/gre-candidate-review-packets
+npm run test:gre-candidate-review-packet
+```
+
+
+### Domain 02 GRE candidate review flow
+
+The staged Domain 02 candidate envelope can use the existing append-only GRE decision log and controlled-import preview. No decision is pre-filled or inferred. A reviewer records `APPROVE`, `REJECT`, or `DEFER` with reviewer/date metadata; only the latest decision per staging record is used by preview. `APPROVE` requires an explicit canonical mapping and is schema-checked before it is appended. Preview remains non-writing and preserves the source metadata version separately from the unknown game release version.
+
+Example commands from `GKB/runtime` (use a real reviewer identity/date and review each candidate individually):
+
+```sh
+npm run review:gre -- decide ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/candidate-claims/gre-staging.json ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/review-decisions.jsonl GRE-D02-CAND-GRE-D02-ENEMYTYPE-DECLARATION-01 APPROVE "reviewer-id" YYYY-MM-DD "Reviewed against preserved GRE evidence" '{"claimId":"GKB-ENEMIES-0006","domain":"enemies","subject":"EnemyType","claim":"<reviewer-authored claim>","classification":"OBJECTIVE","verificationStatus":"EXTERNAL-UNVERIFIED"}'
+npm run preview:gre-import -- ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/candidate-claims/gre-staging.json ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/review-decisions.jsonl ../reports/gre-domain-02-preview.json
+```
+
+The example claim ID and wording are illustrative only; confirm uniqueness and author the canonical claim after human review. Do not run the example command with placeholder reviewer/date values. Publishing remains a separate explicit operation.
+
+Focused integration test:
+
+```sh
+npm run test:gre-domain-02-review-flow
+```
+
+
+### GRE candidate review-to-preview integration
+
+The Domain 02 candidate envelope can use the existing append-only GRE review decision log and controlled-import preview. A recorded `APPROVE` is validated and projected into a non-writing preview; a later `DEFER` or `REJECT` supersedes the earlier decision for preview purposes while preserving the history. The integration test uses synthetic decisions and an isolated temporary canonical directory. It verifies the full decision-to-preview-to-explicit-publisher path, duplicate/no-overwrite behavior, unknown source types, metadata version, game-version uncertainty, provenance, and preservation of `EXTERNAL-UNVERIFIED` status. It never writes to the repository's canonical domain files or publishes the real staged candidates.
+
+Run from `GKB/runtime`:
+
+```sh
+npm run test:gre-candidate-review-integration
+```
+
+
+### GRE candidate review queue overview
+
+Use `npm run review:gre-candidate-queues` from `GKB/runtime` to see pending, approved, rejected, and deferred candidate counts across all staged GRE candidate envelopes. The command reads an optional sibling `review-decisions.jsonl` beside each `candidate-claims/*.json` file, validates the decision history through the existing preview builder, and reports the latest decision per staging record. Missing decision logs mean all records remain pending. Malformed logs or invalid references are reported as `NEEDS_ATTENTION`. This is read-only: it creates no decisions and writes no canonical claims.
+
+Focused test: `npm run test:gre-candidate-review-queue`.
