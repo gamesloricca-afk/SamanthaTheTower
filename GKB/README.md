@@ -224,3 +224,23 @@ Run from `GKB/runtime`:
 npm run review:gre-candidate-packet -- ../staging ../reports/gre-candidate-review-packets
 npm run test:gre-candidate-review-packet
 ```
+
+
+### Domain 02 GRE candidate review flow
+
+The staged Domain 02 candidate envelope can use the existing append-only GRE decision log and controlled-import preview. No decision is pre-filled or inferred. A reviewer records `APPROVE`, `REJECT`, or `DEFER` with reviewer/date metadata; only the latest decision per staging record is used by preview. `APPROVE` requires an explicit canonical mapping and is schema-checked before it is appended. Preview remains non-writing and preserves the source metadata version separately from the unknown game release version.
+
+Example commands from `GKB/runtime` (use a real reviewer identity/date and review each candidate individually):
+
+```sh
+npm run review:gre -- decide ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/candidate-claims/gre-staging.json ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/review-decisions.jsonl GRE-D02-CAND-GRE-D02-ENEMYTYPE-DECLARATION-01 APPROVE "reviewer-id" YYYY-MM-DD "Reviewed against preserved GRE evidence" '{"claimId":"GKB-ENEMIES-0006","domain":"enemies","subject":"EnemyType","claim":"<reviewer-authored claim>","classification":"OBJECTIVE","verificationStatus":"EXTERNAL-UNVERIFIED"}'
+npm run preview:gre-import -- ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/candidate-claims/gre-staging.json ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/review-decisions.jsonl ../reports/gre-domain-02-preview.json
+```
+
+The example claim ID and wording are illustrative only; confirm uniqueness and author the canonical claim after human review. Do not run the example command with placeholder reviewer/date values. Publishing remains a separate explicit operation.
+
+Focused integration test:
+
+```sh
+npm run test:gre-domain-02-review-flow
+```
