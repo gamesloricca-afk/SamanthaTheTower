@@ -15,6 +15,8 @@ on:
       - 'GKB/tests/gre-staging.test.mjs'
       - 'GKB/tests/gre-review.test.mjs'
       - 'GKB/adapter/gre-review.mjs'
+      - 'GKB/adapter/gre-controlled-import-preview.mjs'
+      - 'GKB/tests/gre-controlled-import-preview.test.mjs'
       - 'GKB/staging/gre-source-snapshot/**'
       - 'GKB/runtime/package.json'
       - 'GKB/runtime/package-lock.json'
@@ -64,9 +66,15 @@ jobs:
           npm run test:gre-staging
           npm run test:gre-reviewed-claim
           npm run test:gre-review
+          npm run test:gre-controlled-import-preview
       - name: Generate GRE staging preview
         working-directory: GKB/runtime
         run: npm run stage:gre-evidence -- ../staging/gre-source-snapshot/TestAccount-62ae508f ../staging/gre-import 2026-11-27
+      - name: Generate empty GRE controlled import preview
+        working-directory: GKB/runtime
+        run: |
+          : > ../staging/gre-import/decisions-empty.jsonl
+          npm run preview:gre-import -- ../staging/gre-import/gre-staging.json ../staging/gre-import/decisions-empty.jsonl ../staging/gre-import/gre-controlled-import-preview.json
       - name: Generate GRE review packet
         working-directory: GKB/runtime
         run: npm run review:gre -- packet ../staging/gre-import/gre-staging.json ../staging/gre-import/gre-review-packet.md
@@ -79,5 +87,6 @@ jobs:
             GKB/staging/gre-import/gre-review-queue.json
             GKB/staging/gre-import/gre-import-report.json
             GKB/staging/gre-import/gre-review-packet.md
+            GKB/staging/gre-import/gre-controlled-import-preview.json
           if-no-files-found: error
           retention-days: 30
