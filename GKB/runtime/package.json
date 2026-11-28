@@ -67,7 +67,9 @@
     "review:gre-candidates": "node ../adapter/gre-candidate-review.mjs",
     "test:gre-candidate-review-batch": "node ../tests/gre-candidate-review-batch.test.mjs",
     "review:gre-candidates:all": "node ../adapter/gre-candidate-review-batch.mjs ../staging",
-    "test:gre-evidence-link-check": "node ../tests/gre-evidence-link-check.test.mjs"
+    "test:gre-evidence-link-check": "node ../tests/gre-evidence-link-check.test.mjs",
+    "review:gre-candidate-packet": "node ../adapter/gre-candidate-review-packet.mjs",
+    "test:gre-candidate-review-packet": "node ../tests/gre-candidate-review-packet.test.mjs"
   },
   "dependencies": {
     "ajv": "8.17.1",
