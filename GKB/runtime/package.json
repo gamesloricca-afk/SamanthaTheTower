@@ -52,6 +52,8 @@
     "stage:gre-evidence": "node ../adapter/gre-staging.mjs",
     "test:gre-reviewed-claim": "node ../tests/gre-reviewed-claim-normalizer.test.mjs",
     "test:gre-review": "node ../tests/gre-review.test.mjs",
+    "test:gre-controlled-import-preview": "node ../tests/gre-controlled-import-preview.test.mjs",
+    "preview:gre-import": "node ../adapter/gre-controlled-import-preview.mjs",
     "review:gre": "node ../adapter/gre-review.mjs",
     "test:sdk-assertion-triage": "node ../tests/sdk-assertion-triage.test.mjs"
   },
