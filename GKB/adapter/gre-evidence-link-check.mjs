@@ -4,14 +4,13 @@
  */
 const STOP_WORDS=new Set(['The','the','This','that','with','from','into','and','for','are','was','were','has','have','metadata','export','declares','declared','records','recorded','fields','field','methods','method','selected','complete','listed','list','followed','section','type','audit','GRE','enum','struct','members','member','inspected']);
 function nonEmpty(value){return typeof value==='string'&&value.trim().length>0;}
-function escapeRegExp(value){return value.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
 function extractSection(markdown,sectionNumber){
-  const lines=markdown.split(/\\r?\\n/);
-  const start=lines.findIndex(line=>new RegExp('^#{1,6}\\s*(?:Section\\s*)?'+escapeRegExp(String(sectionNumber))+'(?:[.)\\s:-]|$)','i').test(line.trim()));
+  const lines=markdown.split(/\r?\n/);
+  const start=lines.findIndex(line=>new RegExp('^#{1,6}\\s*'+String(sectionNumber)+'(?:[.)\\s:-]|$)','i').test(line.trim()));
   if(start<0)return null;
   let end=lines.length;
-  for(let i=start+1;i<lines.length;i++)if(/^#{1,6}\\s+/.test(lines[i])){end=i;break;}
-  return lines.slice(start,end).join('\\n');
+  for(let i=start+1;i<lines.length;i++)if(/^#{1,6}\s+/.test(lines[i])){end=i;break;}
+  return lines.slice(start,end).join('\n');
 }
 function technicalTerms(text){
   const tokens=text.match(/[A-Za-z][A-Za-z0-9_]*/g)??[];
@@ -20,9 +19,7 @@ function technicalTerms(text){
     (/[a-z][A-Z]/.test(token)||/^[A-Z][A-Za-z0-9_]*$/.test(token))
   ))];
 }
-function sourceText(source){
-  return source?.sourceRecord?.rawMarkdown??source?.rawMarkdown??'';
-}
+function sourceText(source){return source?.sourceRecord?.rawMarkdown??source?.rawMarkdown??'';}
 export function checkGreEvidenceLinks(envelope){
   const records=Array.isArray(envelope?.records)?envelope.records:[];
   const results=[];
@@ -32,9 +29,9 @@ export function checkGreEvidenceLinks(envelope){
     const sources=resolved.filter(source=>refs.has(source?.sourceId));
     const evidenceResults=(Array.isArray(record?.evidence)?record.evidence:[]).map((evidence,index)=>{
       if(!nonEmpty(evidence))return {evidenceIndex:index,status:'UNRESOLVED',reason:'Evidence text is empty.'};
-      const sectionMatch=evidence.match(/\\bsection\\s+(\\d+)\\b/i);
-      const typeMatch=evidence.match(/\\btype\\s*#?\\s*(\\d+)\\b/i);
-      const auditMatch=evidence.match(/GRE\\s+Audit\\s+\\d+/i);
+      const sectionMatch=evidence.match(/\bsection\s+(\d+)\b/i);
+      const typeMatch=evidence.match(/\btype\s*#?\s*(\d+)\b/i);
+      const auditMatch=evidence.match(/GRE\s+Audit\s+\d+/i);
       if(!sectionMatch||!typeMatch)return {evidenceIndex:index,status:'MANUAL_REVIEW_REQUIRED',reason:'No parseable section number and type index; source semantics require human inspection.'};
       let candidates=sources;
       if(auditMatch){
