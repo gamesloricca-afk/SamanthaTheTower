@@ -160,7 +160,7 @@ Planned work:
 - Differences are visible and no source is automatically selected as correct.
 - Tests cover at least one multi-source disagreement.
 
-**Status:** IN PROGRESS — canonical search now groups matching claims by shared conflict ID and includes all canonical members of that conflict, even when a search filter matched only one member. Each source-specific claim retains its wording, provenance, version context, verification status, and limitations. Missing referenced claim IDs are reported. The output explicitly states that no source is selected as correct. Awaiting regression verification.
+**Status:** COMPLETE — canonical search groups matching claims by shared conflict ID and includes all canonical members of that conflict, even when a search filter matched only one member. Each source-specific claim retains its wording, provenance, version context, verification status, and limitations. Missing referenced claim IDs are reported. The output explicitly states that no source is selected as correct.
 
 ### Stage 5 — Validation
 
@@ -181,7 +181,7 @@ Planned work:
 - The output identifies the checks performed.
 - The workflow does not modify canonical data as a side effect.
 
-**Status:** NOT STARTED — final stage; depends on the preceding implementation.
+**Status:** IN PROGRESS — added `adapter/gkb-validation.mjs` and `npm run validate:gkb`. It discovers all package `test:*` scripts in deterministic order, runs each directly with Node.js, continues to collect failures, emits a JSON summary, and returns a failing exit code when any test fails. Added focused tests for test discovery and command safety. Awaiting full runner and CI verification.
 
 ## Progress tracker
 
@@ -190,8 +190,8 @@ Planned work:
 | 1. Canonical Storage | COMPLETE | Existing schema/registry inspection |
 | 2. Controlled Publishing | COMPLETE | Stage 1 |
 | 3. Search | COMPLETE | Stage 1 |
-| 4. Conflict Display | IN PROGRESS | Stages 1 and 3 |
-| 5. Validation | NOT STARTED | Stages 1–4 |
+| 4. Conflict Display | COMPLETE | Stages 1 and 3 |
+| 5. Validation | IN PROGRESS | Stages 1–4 |
 
 Use only these progress labels:
 
@@ -221,9 +221,13 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 
 | 2026-11-29 | 4. Conflict Display — implementation | Extended canonical search with `conflictGroups`. When a filtered result belongs to a conflict, all canonical claims sharing that conflict ID are shown, with `matched`/context labels; source-specific wording and provenance remain separate. Missing referenced claim IDs are surfaced. Added tests for source-filter context and no-source-ranking behavior; updated README. | Commits: `c5981d09bace3356434f6fc5e8b76b89eb54d866`, `583b46c97700dc6e1308997b6dd2c695b3099380`, `25ccf202eadb4289d0ea2c193c0eeee77c058d8e` | Pending branch regression. |
 
+| 2026-11-29 | 4. Conflict Display — verified | Corrected an escaped-newline syntax error in the new conflict test. Full GKB PR Regression, Origin/SDK Compatibility, and GRE Structural Metadata Inventory then passed. The source-filter test confirms that the other source remains visible as conflict context. | Fix commit: `d3761e43149fdf89f385373de1e641e56d27de84` | GKB PR Regression `46168807046` SUCCESS; Origin and SDK Compatibility `46168807042` SUCCESS; GRE Structural Metadata Inventory `46168807048` SUCCESS. |
+
+| 2026-11-29 | 5. Validation — implementation | Added a consolidated runner and focused discovery tests; package command `validate:gkb` runs every `test:*` script deterministically and reports individual outcomes. Updated GKB README. No canonical data writes are performed. | Commits: `617f0d282574416dc5473edd569af586f54ed198`, `3146d0966ac6c8250db943ae7c0afb06211c9ec6`, `ca4224eedf6ef3eb76104c9e18ed3686c0e177b5`, `d3f4ed50d9041febd100eb587a0f73549f2d9504` | Pending full `validate:gkb` and CI verification. |
+
 ## Immediate next action
 
-Complete Stage 4 verification on the current GKB branch head. Confirm that a search matching only one source still displays every canonical member of that conflict as context, without ranking or choosing a winner. Once regression passes, mark Stage 4 complete. Then begin Stage 5 — Validation: inventory existing checks and add one simple command/workflow that runs canonical record, publisher, search/conflict, and relevant existing regression tests.
+Complete Stage 5 verification. Run `npm run validate:gkb` and the GKB PR Regression workflow on the latest branch head. Confirm all `test:*` scripts pass and that the runner exits non-zero on a failing test (covered by runner design and tests). Then mark the implementation plan complete; do not bulk-import additional claims as part of this task.
 
 ---
 
