@@ -18,7 +18,7 @@ try{
   assert.equal(one.edges[0].verificationStatus,'HYPOTHESIS');
   const deep=traverseCanonicalRelationships({domainsRoot:root,claimId:'REL-001',maxDepth:3});
   assert.equal(deep.counts.nodes,3);
-  assert.equal(deep.counts.edges,3);
+  assert.equal(deep.counts.edges,4,'the closing edge back to an already visited node is still reported');
   assert.equal(deep.nodes.find(x=>x.claimId==='REL-003').depth,2);
   const filtered=traverseCanonicalRelationships({domainsRoot:root,claimId:'REL-001',type:'GATES'});
   assert.equal(filtered.counts.edges,1);
