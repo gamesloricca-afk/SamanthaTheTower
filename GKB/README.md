@@ -244,3 +244,14 @@ Focused integration test:
 ```sh
 npm run test:gre-domain-02-review-flow
 ```
+
+
+### GRE candidate review-to-preview integration
+
+The Domain 02 candidate envelope can use the existing append-only GRE review decision log and controlled-import preview. A recorded `APPROVE` is validated and projected into a non-writing preview; a later `DEFER` or `REJECT` supersedes the earlier decision for preview purposes while preserving the history. The integration test uses synthetic decisions only and verifies that unknown source types, metadata version, game-version uncertainty, provenance, and `EXTERNAL-UNVERIFIED` status remain intact. It does not publish canonical claims.
+
+Run from `GKB/runtime`:
+
+```sh
+npm run test:gre-candidate-review-integration
+```
