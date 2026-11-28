@@ -60,7 +60,9 @@
     "test:canonical-publisher": "node ../tests/canonical-publisher.test.mjs",
     "publish:canonical": "node ../adapter/canonical-publisher.mjs",
     "test:canonical-search": "node ../tests/canonical-search.test.mjs",
-    "search:canonical": "node ../adapter/canonical-search.mjs"
+    "search:canonical": "node ../adapter/canonical-search.mjs",
+    "test:gkb-validation-runner": "node ../tests/gkb-validation-runner.test.mjs",
+    "validate:gkb": "node ../adapter/gkb-validation.mjs"
   },
   "dependencies": {
     "ajv": "8.17.1",
