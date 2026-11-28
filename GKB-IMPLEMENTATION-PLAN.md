@@ -118,7 +118,7 @@ Planned work:
 - Existing canonical records are not silently overwritten.
 - Tests cover successful publishing and rejection cases.
 
-**Status:** NOT STARTED — blocked until Stage 1 storage format is established.
+**Status:** COMPLETE — an explicit publisher now accepts the SDK and GRE preview formats, rebuilds each claim from its preserved staging record and embedded APPROVE decision, validates the canonical claim schema and registered domain, rejects tampered/unapproved/invalid claims, prevents duplicate IDs and overwrites, normalizes registered domain labels to canonical IDs while retaining the submitted label, and produces per-record created/skipped/rejected results. Preview generation remains non-writing.
 
 ### Stage 3 — Search
 
@@ -188,7 +188,7 @@ Planned work:
 | Stage | Status | Depends on |
 |---|---|---|
 | 1. Canonical Storage | COMPLETE | Existing schema/registry inspection |
-| 2. Controlled Publishing | NOT STARTED | Stage 1 |
+| 2. Controlled Publishing | COMPLETE | Stage 1 |
 | 3. Search | NOT STARTED | Stage 1 |
 | 4. Conflict Display | NOT STARTED | Stages 1 and 3 |
 | 5. Validation | NOT STARTED | Stages 1–4 |
@@ -209,9 +209,11 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 | 2026-11-28 | Plan | Created this staged implementation plan. | 8637047ec27958a6f2f155a7173cf5cfe1a4eb01 | Not run |
 | 2026-11-28 | 1. Canonical Storage | Completed Enemies canonical example with five claim records. Verified the Fleet Support spawn-cap statement against v28.3 patch notes; verified only that Tower Hub's opened guide states the four-category grouping; added three source-specific conflicting records for Fleet/Normal cap reports (including two different Tower Hub page snapshots and Towerstats); added explicit test assertions for conflict preservation. | Commits: `2717b439cf4859628623af89884451160547158a`, `0ba7fa0c5c7ac42a78467f7dfe4e1bc6572d8e52`, `a5555ffacddf44fc4f02510e7d8c60169a839d14`, `fc604358666698975fa4227e6e599ca44a6845d6`, `254885d0e283c921f99c4a30d0ff4983f0afffa6`, `2478f85c666e1af3baa2a7b59c44298b813b717e` | Focused canonical-record test and all `test:*` scripts passed in GKB PR Regression run `46166504789` on commit `2478f85c666e1af3baa2a7b59c44298b813b717e`; origin/SDK compatibility workflow was also triggered for the same commit. |
 
+| 2026-11-28 | 2. Controlled Publishing | Added an explicit publisher for SDK/GRE previews, source-and-approval reconstruction checks, schema/domain validation, duplicate/no-overwrite protection, bounded batch handling, domain-label normalization, publish reports, and synthetic tests. No real claims were published. | Commits: `81c5142a305e1ca90cba0b702583975413e172b9`, `8a66846e8cf41891b85b968c6f7e71c591592a41`, `cbcb36f468829cf1e1af7c0bc41a18440dcdd85f`, `98df0915510b5d7f82408dafbc7ebbda6790d690` | GKB PR Regression run `46167785661`: all package `test:*` scripts passed, including the new canonical publisher tests; origin compatibility, TypeScript origin parser, origin mapping, SDK schema inspection, and SDK knowledge graph validation steps also passed. |
+
 ## Immediate next action
 
-Stage 1 is complete. The next planned task is **Stage 2 — Controlled Publishing**: inspect the existing GRE approved-preview output and decision format, then design the smallest explicit publish operation with schema/domain validation, duplicate protection, safe no-overwrite behavior, and a clear report. Preview must remain non-writing. Do not begin Stage 3 during Stage 2.
+Stages 1 and 2 are complete. The next planned task is **Stage 3 — Search**: add one small CLI search over canonical claim files, returning source, version, verification status, and related conflicts. Search canonical storage only; do not include staging records as canonical results. Do not begin conflict presentation or consolidated validation before the basic search is working.
 
 ---
 
