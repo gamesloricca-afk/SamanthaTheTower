@@ -1,0 +1,43 @@
+{
+  "claimId": "GKB-ENEMIES-0004",
+  "domain": "enemies",
+  "subject": "Fleet contribution to Normal enemy population cap",
+  "claim": "The opened Tower Hub Enemies page copy, marked last verified 2026-07-29, states that Fleet enemies count toward the Normal enemy cap.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "CONFLICTING",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-28",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "Tower Hub — Enemies (opened page copy)",
+      "sourceReference": "https://www.tower-hub.com/wiki/enemy/enemies",
+      "sourceVersion": "Opened page copy marked Last verified 2026-07-29",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-28",
+      "evidence": "The opened page states: “Fleet Enemies count toward the Normal enemy cap.”",
+      "limitations": [
+        "The opened page copy showed a last-verified date of 2026-07-29, which differs from the search-indexed snapshot of the same URL.",
+        "This record documents the source's report, not a developer-confirmed game mechanic."
+      ]
+    }
+  ],
+  "conflict": {
+    "conflictId": "GKB-CONFLICT-ENEMIES-FLEET-NORMAL-CAP-001",
+    "status": "OPEN",
+    "note": "Community source snapshots disagree on whether Fleet enemies count toward the Normal enemy population cap. Preserve each report separately; no source is selected as correct.",
+    "relatedClaimIds": [
+      "GKB-ENEMIES-0003",
+      "GKB-ENEMIES-0005"
+    ]
+  },
+  "relatedClaims": [
+    "GKB-ENEMIES-0003",
+    "GKB-ENEMIES-0005"
+  ],
+  "limitations": [
+    "This is a separately preserved page snapshot, not a resolution of the conflicting later-indexed wording."
+  ]
+}
