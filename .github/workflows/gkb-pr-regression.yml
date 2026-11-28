@@ -1,0 +1,97 @@
+name: Samantha - GKB PR Regression
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - gre-gkb-reconciled
+    paths:
+      - 'GKB/**'
+      - '.github/workflows/gkb-pr-regression.yml'
+  pull_request:
+    branches:
+      - GKB
+    paths:
+      - 'GKB/**'
+      - '.github/workflows/gkb-pr-regression.yml'
+      - '.github/workflows/gre-structural-inventory.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gkb-pr-regression-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gkb-regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Checkout PR head (or dispatched/pushed commit)
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: GKB/runtime/package-lock.json
+
+      - name: Verify Node.js and install pinned runtime dependencies
+        working-directory: GKB/runtime
+        run: |
+          node --version
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm ls thetowersdk ajv --depth=0
+
+      - name: Run every package test script
+        working-directory: GKB/runtime
+        shell: bash
+        run: |
+          node <<'NODE'
+          const { spawnSync } = require("node:child_process");
+          const pkg = require("./package.json");
+          const tests = Object.keys(pkg.scripts || {})
+            .filter((name) => name.startsWith("test:"))
+            .sort();
+
+          if (tests.length === 0) {
+            console.error("No test:* scripts were found.");
+            process.exit(1);
+          }
+
+          console.log(`Running ${tests.length} package test scripts:`);
+          for (const name of tests) {
+            console.log(`\n===== npm run ${name} =====`);
+            const result = spawnSync("npm", ["run", name], {
+              stdio: "inherit",
+              env: process.env
+            });
+            if (result.error) throw result.error;
+            if (result.status !== 0) {
+              console.error(`FAILED: ${name} (status ${result.status})`);
+              process.exit(result.status || 1);
+            }
+          }
+          console.log(`\nAll ${tests.length} package test scripts passed.`);
+          NODE
+
+      - name: Run GKB origin compatibility self-test
+        run: node GKB/adapter/origin-compatibility.mjs
+
+      - name: Run TypeScript origin declaration parser tests
+        run: node GKB/adapter/typescript-origin-parser.mjs
+
+      - name: Run source origin mapping self-test
+        run: node GKB/adapter/origin-mapping.mjs
+
+      - name: Inspect SDK JSON Schema dialect
+        run: node GKB/adapter/inspect-sdk-schema-dialect.mjs
+
+      - name: Validate actual SDK knowledge graph
+        working-directory: GKB/runtime
+        run: node ../adapter/validate-sdk-knowledge-graph.mjs
