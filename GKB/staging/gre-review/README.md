@@ -147,7 +147,7 @@ node GKB/adapter/gre-evidence-navigator.mjs compare \
   --gre-staging path/to/gre-staging.json
 ```
 
-The text view shows each statement with its source, version context, Samantha verification status, and triage information where available. Conflict statements remain separate and are never ranked. Use the default JSON output when another program needs structured records. This is a local reviewer-facing CLI, not yet a player-facing application or Samantha runtime integration.
+The text view shows each statement with its classification, source attribution, source type/version, game version, publication/retrieval dates, and snapshot identifiers where available. Missing linked claim IDs are called out. Conflict statements remain separate and are never ranked. Search treats query words as an order-independent AND match across claim content and source provenance. Use `--limit N --offset N` to page through up to 500 results per request; JSON remains structured and includes `totalMatches`, `hasMore`, and `nextOffset`. Use the default JSON output when another program needs structured records. This is a local reviewer-facing CLI, not yet a player-facing application or Samantha runtime integration.
 
 
 ## GRE controlled import preview

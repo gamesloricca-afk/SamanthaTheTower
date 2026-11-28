@@ -33,12 +33,18 @@ export async function validateSourceComparison(fixture, schemaPath = new URL('..
     if (!validateClaim(claim)) {
       errors.push(`${claim.claimId}: ${ajv.errorsText(validateClaim.errors)}`);
     }
-    const provenance = claim.provenance?.[0];
-    for (const field of ['sourceReference', 'sourceVersion', 'publicationDate', 'retrievedAt']) {
-      if (provenance?.[field] === null || provenance?.[field] === undefined || provenance?.[field] === '') {
-        warnings.push({ claimId: claim.claimId, field: `provenance.${field}`, issue: 'MISSING_OR_UNKNOWN' });
-      }
+    const provenanceRecords = Array.isArray(claim.provenance) ? claim.provenance : [];
+    if (provenanceRecords.length === 0) {
+      warnings.push({ claimId: claim.claimId, field: 'provenance', issue: 'NO_SOURCE_RECORDS' });
     }
+    provenanceRecords.forEach((provenance, sourceIndex) => {
+      for (const field of ['sourceReference', 'sourceVersion', 'publicationDate', 'retrievedAt']) {
+        if (provenance?.[field] === null || provenance?.[field] === undefined || provenance?.[field] === '') {
+          warnings.push({ claimId: claim.claimId, sourceIndex, sourceName: provenance?.sourceName ?? null,
+            field: `provenance.${field}`, issue: 'MISSING_OR_UNKNOWN' });
+        }
+      }
+    });
     if (claim.applicableGameVersion === null || claim.applicableGameVersion === undefined || claim.applicableGameVersion === '') {
       warnings.push({ claimId: claim.claimId, field: 'applicableGameVersion', issue: 'MISSING_OR_UNKNOWN' });
     }
@@ -50,9 +56,19 @@ export async function validateSourceComparison(fixture, schemaPath = new URL('..
     const group = byConflict.get(claim.conflict.conflictId) ?? [];
     group.push(claim);
     byConflict.set(claim.conflict.conflictId, group);
-    for (const relatedId of claim.conflict.relatedClaimIds ?? []) {
-      if (!fixture.claims.some(item => item.claimId === relatedId)) {
+    const relatedIds = claim.conflict.relatedClaimIds ?? [];
+    if (new Set(relatedIds).size !== relatedIds.length) {
+      errors.push(`${claim.claimId}: duplicate related claim reference`);
+    }
+    if (relatedIds.includes(claim.claimId)) {
+      errors.push(`${claim.claimId}: claim cannot be related to itself`);
+    }
+    for (const relatedId of relatedIds) {
+      const relatedClaim = fixture.claims.find(item => item.claimId === relatedId);
+      if (!relatedClaim) {
         errors.push(`${claim.claimId}: related claim not found: ${relatedId}`);
+      } else if (relatedClaim.conflict?.conflictId !== claim.conflict.conflictId) {
+        errors.push(`${claim.claimId}: related claim belongs to a different conflict: ${relatedId}`);
       }
     }
   }

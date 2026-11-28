@@ -7,14 +7,14 @@ import {
 const gre = {
   format: 'SAMANTHA_GKB_GRE_STAGING', formatVersion: 1,
   sourceSnapshot: { repository: 'example/repo', branch: 'TestAccount', commit: 'abc123', retrievedAt: '2026-11-28' },
-  sources: [{ sourceId: 'SRC-B', sourceName: 'Community test B metadata', sourceTypeLabel: 'Forum', sourceReference: 'https://example.invalid/b', sourceVersion: 'post B', publicationDate: '2026-11-27', retrievedAt: '2026-11-28' }],
+  sources: [{ sourceId: 'SRC-B', sourceName: 'Community test B metadata', sourceTypeLabel: 'Forum', sourceReference: 'https://example.invalid/b', sourceVersion: 'post B', publicationDate: '2026-11-27', retrievedAt: '2026-11-28', authorOrMaintainer: 'Maintainer B', branchRef: 'main', inspectedCommit: 'commit-b', metadataFormatVersion: 'v2', license: 'MIT' }],
   records: [
     { recordKind: 'GRE_CLAIM', sourceClaimId: 'CLM-A', stagingId: 's-a', subject: 'Land Mine Stun',
       claimText: 'Land Mine Stun affects target X', claimType: 'OBJECTIVE', sourceVerificationLabel: 'UNVERIFIED',
-      sourceReferences: ['SRC-A'], resolvedSources: [{ sourceId: 'SRC-A', sourceName: 'Community test A', sourceType: 'UNKNOWN', sourceReference: 'https://example.invalid/a', sourceVersion: 'post A' }], sourceConflictIds: ['CNF-1'], domainCandidates: ['combat-mechanics'],
+      sourceReferences: ['SRC-A'], resolvedSources: [{ sourceId: 'SRC-A', sourceName: 'Community test A', sourceType: 'UNKNOWN', sourceReference: 'https://example.invalid/a', sourceVersion: 'post A', sourceTypeLabel: 'Reddit', authorOrMaintainer: 'Author A', gameVersion: 'v29', publicationDate: '2026-11-26', retrievedAt: '2026-11-28', branchRef: 'wiki-main', inspectedCommit: 'commit-a', metadataFormatVersion: 'v3', license: 'CC-BY-SA' }], sourceConflictIds: ['CNF-1'], domainCandidates: ['combat-mechanics'],
       sourceRecord: { relativePath: 'claims/CLM-A.md' }, sourceSnapshot: { retrievedAt: '2026-11-28' } },
     { recordKind: 'GRE_CLAIM', sourceClaimId: 'CLM-B', stagingId: 's-b', subject: 'Land Mine Stun',
-      claimText: 'Land Mine Stun does not affect target X', claimType: 'OBJECTIVE',
+      claimText: 'Land Mine Stun does not affect target X', claimType: 'SENTIMENT',
       sourceVerificationLabel: 'UNVERIFIED', sourceReferences: ['SRC-B'], sourceConflictIds: ['CNF-1'],
       domainCandidates: ['combat-mechanics'], sourceRecord: { relativePath: 'claims/CLM-B.md' } },
     { recordKind: 'GRE_CONFLICT', sourceConflictId: 'CNF-1', stagingId: 'c-1',
@@ -67,10 +67,10 @@ assert.equal(sdkEvidence.registryVersion, '1.0.0');
 assert.equal(sdkEvidence.sdkReadAgainstVersion, 'v28.3.0');
 assert.equal(sdkEvidence.originMappingStatus, 'UNMAPPED_REQUIRES_REVIEW');
 assert.deepEqual(sdkEvidence.rawOrigins, [{ path: '$.origin', value: 'wiki' }]);
-assert.equal(searchEvidence(index, { query: 'land mine stun' }).resultCount, 4);
+assert.equal(searchEvidence(index, { query: 'land mine stun' }).resultCount, 4);\nassert.equal(searchEvidence(index, { query: 'stun mine land' }).resultCount, 4, 'multi-word search is order independent');\nassert.equal(searchEvidence(index, { query: 'maintainer b' }).resultCount, 1, 'search includes source provenance');\nassert.equal(searchEvidence(index, { query: 'commit b' }).resultCount, 1, 'search includes inspected commit');
 const comparison = compareEvidenceConflict(index, 'CNF-1');
 assert.equal(comparison.found, true);
-assert.equal(comparison.statements.length, 2);
+assert.equal(comparison.statements.length, 2);\nassert.deepEqual(comparison.unresolvedClaimIds, []);\nassert.equal(comparison.statements[1].classification, 'SENTIMENT');
 assert.equal(comparison.statements[0].verificationStatus, 'EXTERNAL-UNVERIFIED');
 assert.equal(comparison.statements[0].sources.length, 1);
 assert.ok(['SRC-A','SRC-B'].includes(comparison.statements[0].sources[0].sourceId));
@@ -86,7 +86,7 @@ const textConflict = formatEvidenceConflict(comparison, 'CNF-1');
 assert.match(textConflict, /Separate source statements: 2/);
 assert.match(textConflict, /No source is ranked and no winner is selected/);
 assert.match(textConflict, /Land Mine Stun affects target X/);
-assert.match(textConflict, /Land Mine Stun does not affect target X/);
+assert.match(textConflict, /Land Mine Stun does not affect target X/);\nassert.match(textConflict, /Classification: SENTIMENT/);\nassert.match(textConflict, /Publication date: 2026-11-27/);\nassert.match(textConflict, /Retrieved at: 2026-11-28/);\nassert.match(textConflict, /Author\\/maintainer: Maintainer B/);\nassert.match(textConflict, /Inspected commit: commit-b/);\nassert.match(textConflict, /Metadata format: v2/);\nassert.match(textConflict, /License: MIT/);
 assert.equal(searchEvidence(index, { query: 'land mine', sourceFamily: 'sdk' }).resultCount, 1);
 assert.throws(() => buildEvidenceIndex({ greStaging: { format: 'wrong', records: [] } }), /Unsupported GRE staging format/);
 assert.throws(() => buildEvidenceIndex({ sdkAssertions: sdk, sdkTriage: { format: 'wrong', records: [] } }), /Unsupported SDK triage format/);
