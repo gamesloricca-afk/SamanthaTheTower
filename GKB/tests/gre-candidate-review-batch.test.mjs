@@ -24,7 +24,9 @@ try{
   assert.equal(report.counts.evidenceLinked,4);
   assert.equal(report.counts.evidencePartial,0);
   assert.equal(report.counts.evidenceUnresolved,0);
-  assert.ok(report.results[0].evidenceLinks.records.every(x=>x.status==='TRACEABLE_WITH_MANUAL_SEMANTIC_REVIEW'));
+  const validResult=report.results.find(x=>x.evidenceLinks);
+  assert.ok(validResult,'valid candidate report should include evidence-link results');
+  assert.ok(validResult.evidenceLinks.records.every(x=>x.status==='TRACEABLE_WITH_MANUAL_SEMANTIC_REVIEW'));
   assert.equal(report.counts.decisionsCreated,0);
   assert.equal(report.counts.automaticApprovals,0);
   assert.equal(report.counts.canonicalWrites,0);
