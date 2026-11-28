@@ -70,7 +70,7 @@ Keep source statements separate. Community/fanmade sources are not official deve
 - Keep unreviewed information in GRE Evidence staging.
 - Promote nothing to GKB automatically; promotion requires a separate review/approval.
 
-**Status: BLOCKED until evidence review and GKB compatibility checks are complete.**
+**Status: Compatibility review completed for the twelve D04 claims (GKB-COMPAT-01). Implementation remains blocked pending branch-strategy review and a small GRE-to-review transform.**
 
 ## Workspace layout
 
@@ -107,7 +107,7 @@ A VERIFIED status must describe what was verified and within which source/versio
 
 Start here: [Domain 04 — Combat Mechanics](domains/04-combat-mechanics/README.md).
 
-Latest reports: [D04-01 — Damage Reduction Pipeline](reports/D04-01_damage-reduction-pipeline.md), [D04-02 — Land Mine Behavior](reports/D04-02_land-mine-behavior.md), and [D04-03 — GRE Rubric Review of the Twelve Existing Claims](reports/D04-03_gre_rubric_review_12_claims.md). None of these investigations has promoted a universal mechanic into GKB.
+Latest reports: [D04-01 — Damage Reduction Pipeline](reports/D04-01_damage-reduction-pipeline.md), [D04-02 — Land Mine Behavior](reports/D04-02_land-mine-behavior.md), [D04-03 — GRE Rubric Review of the Twelve Existing Claims](reports/D04-03_gre_rubric_review_12_claims.md), and [GKB-COMPAT-01 — GKB Compatibility Review of the Twelve Claims](reports/GKB-COMPAT-01_gre-d04-12-claim-compatibility.md). None of these investigations has promoted a universal mechanic into GKB.
 
 Existing structural/content references:
 - [GRE Domain 04 JSON](../1/04_combat_mechanics.json)
@@ -149,3 +149,13 @@ A domain investigation is not complete merely because all declarations have been
 - Existing claim verification statuses changed: **none**.
 
 “Review complete” means the source statement, SDK implementation, or metadata declaration was assessed within its stated scope. It does not mean the underlying gameplay proposition is verified in a live game. SOURCE-SUPPORTED is not a substitute for the GKB verification status.
+
+
+## GKB compatibility checkpoint — 2026-11-28
+
+- Twelve D04 claims reviewed against the canonical GKB schema and current review workflow on branch `GKB`.
+- Result: **STRUCTURALLY COMPATIBLE WITH A CONTROLLED TRANSFORM — NOT DIRECTLY IMPORTABLE**.
+- The canonical claim schema can represent the claims, provenance, limitations, and open conflict. The current SDK staging importer cannot consume GRE Markdown records directly.
+- Branches `GKB` and `TestAccount` are diverged (260 commits ahead / 350 behind); no merge or cross-branch copy was performed.
+- No canonical records generated, no claims imported, no verification statuses changed, and no conflict resolved.
+- Full field mapping and per-claim assessment: [GKB-COMPAT-01](reports/GKB-COMPAT-01_gre-d04-12-claim-compatibility.md).
