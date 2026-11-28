@@ -349,8 +349,8 @@ function sourceDetails(source) {
     ['Source version', source.sourceVersion],
     ['Game version', source.gameVersion],
     ['Metadata format', source.metadataFormatVersion],
-    ['Published', source.publicationDate],
-    ['Retrieved', source.retrievedAt],
+    ['Publication date', source.publicationDate],
+    ['Retrieved at', source.retrievedAt],
     ['Branch', source.branchRef],
     ['Inspected commit', source.inspectedCommit],
     ['License', source.license]
