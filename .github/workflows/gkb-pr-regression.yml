@@ -49,6 +49,20 @@ jobs:
           npm ci --ignore-scripts --no-audit --no-fund
           npm ls thetowersdk ajv --depth=0
 
+      - name: Automatically triage staged GRE candidate envelopes
+        working-directory: GKB/runtime
+        shell: bash
+        run: |
+          mapfile -d '' candidate_files < <(find ../staging -type f -path '*/candidate-claims/gre-staging.json' -print0)
+          if (( ${#candidate_files[@]} == 0 )); then
+            echo "No GRE candidate-claim envelopes found; nothing to triage."
+          else
+            for candidate_file in "${candidate_files[@]}"; do
+              echo "===== GRE candidate triage: ${candidate_file} ====="
+              node ../adapter/gre-candidate-review.mjs "${candidate_file}"
+            done
+          fi
+
       - name: Run consolidated GKB validation
         working-directory: GKB/runtime
         run: npm run validate:gkb
