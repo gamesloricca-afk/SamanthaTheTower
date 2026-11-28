@@ -4,7 +4,7 @@
   "subject": "Fleet Support Enemies spawn cap",
   "claim": "Support Enemies that spawn alongside Fleet have a separate spawn cap.",
   "classification": "OBJECTIVE",
-  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "verificationStatus": "VERIFIED",
   "applicableGameVersion": "v28.3",
   "lastReviewedAt": null,
   "provenance": [
@@ -17,14 +17,14 @@
       "sdkVersion": null,
       "publicationDate": null,
       "retrievedAt": "2026-11-28",
-      "evidence": "GKB/ENEMY_MECHANICS.md §9.1 attributes the separate Support Enemy spawn cap to the v28.3 developer patch notes.",
+      "evidence": "The v28.3 developer patch notes state: “The Support Enemies that spawn alongside Fleets now have their own spawn cap, so they are less likely to not spawn.” The source directly supports the separate-cap claim.",
       "limitations": [
-        "The cited patch-note page was not independently re-opened during this Stage 1 implementation.",
-        "The evidence text is transcribed from the existing GKB draft document, not a verbatim quotation from the patch notes."
+        "The patch notes confirm a separate spawn cap but do not state its numeric value.",
+        "This claim does not establish how the main Fleet population is counted against the Normal Enemy population cap."
       ]
     }
   ],
   "limitations": [
-    "Candidate canonical record created from the existing Enemies draft; retain EXTERNAL-UNVERIFIED until the cited source is directly inspected."
+    "Verified only within the scope explicitly stated by the v28.3 patch notes; do not infer a numeric cap or a rule for the main Fleet population."
   ]
 }
