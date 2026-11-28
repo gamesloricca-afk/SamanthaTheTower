@@ -94,7 +94,7 @@ Planned work:
 
 **Not included in this stage:** publishing automation, general search, a conflict UI, or the final consolidated workflow.
 
-**Status:** IN PROGRESS — storage layout and two example claim records are committed; focused test execution and final review remain.
+**Status:** IN PROGRESS — storage layout and two example claim records are committed; the official Fleet Support spawn-cap claim is now VERIFIED from the v28.3 patch notes, and the current GKB PR Regression workflow passes. The Tower Hub category reference remains inaccessible, and source-disagreement representation still needs a final review.
 
 ### Stage 2 — Controlled Publishing
 
@@ -207,11 +207,11 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 | Date | Stage | Change / result | Commit or PR | Checks |
 |---|---|---|---|---|
 | 2026-11-28 | Plan | Created this staged implementation plan. | 8637047ec27958a6f2f155a7173cf5cfe1a4eb01 | Not run |
-| 2026-11-28 | 1. Canonical Storage | Added two Enemies example claim records under the agreed JSON layout; added a focused schema/domain test and `test:canonical-records` package script. | 1f40a0244af86fa1e8637f02a4692247de2d4202; 62c3fb96eb8625082c28f2cb06aee1f6313b92f3; bf53e71dd9af6ea354b62926e3a2aaca30178f36; cef6b269059ba2834838b65a066a3be23b7ffa62; 93b04b135ca1d21b91446e25e82787c917292905; ef5df8a32b04c0a26b85cbfc30a29b91dee900e0; 7efb0ece0c04b75a788f89eb9935b0dc0dbb072e | NOT RUN in this task; verify through GKB regression CI before marking Stage 1 complete |
+| 2026-11-28 | 1. Canonical Storage | Added two Enemies example claim records and a schema/domain test. Directly inspected the official v28.3 patch notes and upgraded `GKB-ENEMIES-0001` to VERIFIED within the source's stated scope. `GKB-ENEMIES-0002` remains EXTERNAL-UNVERIFIED because the cited Tower Hub page could not be fetched. | 1f40a0244af86fa1e8637f02a4692247de2d4202; 62c3fb96eb8625082c28f2cb06aee1f6313b92f3; bf53e71dd9af6ea354b62926e3a2aaca30178f36; cef6b269059ba2834838b65a066a3be23b7ffa62; 93b04b135ca1d21b91446e25e82787c917292905; ef5df8a32b04c0a26b85cbfc30a29b91dee900e0; 7efb0ece0c04b75a788f89eb9935b0dc0dbb072e; 2717b439cf4859628623af89884451160547158a | GKB PR Regression passed on current commit `2717b439cf4859628623af89884451160547158a` (workflow run `46166200638`); all `test:*` scripts and subsequent regression steps succeeded. Origin/SDK compatibility workflow was still running at last check. |
 
 ## Immediate next action
 
-Continue **Stage 1 only**: run the focused canonical-record test and the relevant GKB regression checks; inspect the two source references directly before upgrading either claim status. Resolve any test failures or schema/layout issues. Do not begin Stage 2 until Stage 1 completion criteria are met.
+Continue **Stage 1 only**: inspect an accessible source for the second Enemies category claim, and review the Fleet main-population disagreement in the draft so that competing fan-made reports are preserved as separate source claims if they are promoted into canonical storage. The current GKB PR Regression run passes. Do not begin Stage 2 until the remaining Stage 1 review is complete.
 
 ---
 
