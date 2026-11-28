@@ -94,7 +94,7 @@ npm run search:canonical -- --source Towerstats --status CONFLICTING
 npm run search:canonical -- --query Fleet --json
 ```
 
-Supported filters are `--query`, `--domain` (exact canonical domain ID), `--subject` (substring), `--source` (source name/reference/version substring), and `--status` (exact verification status). Use `--limit` to bound the number displayed. Results include claim text, classification, verification status, applicable game version, provenance, conflict/related-claim information, limitations, and canonical file path. JSON output is available with `--json`.
+Supported filters are `--query`, `--domain` (exact canonical domain ID), `--subject` (substring), `--source` (source name/reference/version substring), and `--status` (exact verification status). Use `--limit` to bound the number displayed. Results include claim text, classification, verification status, applicable game version, provenance, conflict/related-claim information, limitations, and canonical file path. Text output groups claims sharing a conflict ID and prints every source-specific statement separately; if a filter matches only one member, the other members are shown as conflict context. JSON output includes `conflictGroups` with matched/context labels and missing referenced IDs. No source is ranked or selected as correct.
 
 ## 4. Simple operating workflow
 
