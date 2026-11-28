@@ -58,7 +58,9 @@
     "test:sdk-assertion-triage": "node ../tests/sdk-assertion-triage.test.mjs",
     "test:canonical-records": "node ../tests/canonical-domain-claims.test.mjs",
     "test:canonical-publisher": "node ../tests/canonical-publisher.test.mjs",
-    "publish:canonical": "node ../adapter/canonical-publisher.mjs"
+    "publish:canonical": "node ../adapter/canonical-publisher.mjs",
+    "test:canonical-search": "node ../tests/canonical-search.test.mjs",
+    "search:canonical": "node ../adapter/canonical-search.mjs"
   },
   "dependencies": {
     "ajv": "8.17.1",
