@@ -67,6 +67,10 @@ jobs:
         working-directory: GKB/runtime
         run: npm run validate:gkb
 
+      - name: Automatically triage all staged GRE candidate envelopes
+        working-directory: GKB/runtime
+        run: npm run review:gre-candidates:all
+
       - name: Run GKB origin compatibility self-test
         run: node GKB/adapter/origin-compatibility.mjs
 
