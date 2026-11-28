@@ -58,6 +58,10 @@ jobs:
         working-directory: GKB/runtime
         run: npm run review:gre-candidates:all
 
+      - name: Summarize GRE human review queues
+        working-directory: GKB/runtime
+        run: npm run review:gre-candidate-queues
+
       - name: Generate human review packets for all staged GRE candidates
         working-directory: GKB/runtime
         run: |
