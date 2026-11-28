@@ -35,7 +35,7 @@ export function renderGreCandidateReviewPacket(envelope,decisions=[]){
     lines.push('## '+(record.sourceClaimId??record.stagingId??'Unidentified candidate'),'');
     lines.push('- Staging ID: '+(record.stagingId??'not stated'));
     lines.push('- Subject: '+(record.subject??'not stated'));
-    lines.push('- Classification: '+(record.classification??'not stated'));
+    lines.push('- Classification: '+(record.classification??record.classificationCandidate??'not stated'));
     lines.push('- Candidate status: '+(record.reviewStatus??record.status??'not stated'));
     lines.push('- Applicable game version: '+(record.applicableGameVersion??'unknown'));
     lines.push('- Latest review decision: **'+(queueItem?.decision??'PENDING')+'**');
