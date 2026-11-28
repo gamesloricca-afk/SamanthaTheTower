@@ -262,7 +262,39 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 
 **Status:** COMPLETE — PR #6 was merged into GKB (merge commit `7bd48eb1d277b9803188e43a1c35cc8e25f2da8b`) and provides batch structural triage. PR #7 adds conservative evidence traceability, per-candidate human review packets, append-only review-queue summaries, and end-to-end Domain 02 review → preview → explicit publish tests using synthetic decisions and temporary storage. The integration test confirms source metadata versions remain separate from the unknown game release version, source types remain `UNKNOWN`, verification status is not auto-promoted, `VERIFIED` without reviewer evidence is rejected, and duplicate publishing does not overwrite an existing claim. Final verified PR #7 head: `f5c6efbf03c62d8c041203e98f4fe5576456cc0a`. GKB PR Regression run `46175223350` passed 42 package test scripts; GRE Staging Adapter run `46175223359` passed. Batch triage found 4 candidate claims across 2 sources, with 4/4 evidence references traceable, 0 attention items, and 0 automatic decisions/writes. Queue summary showed all 4 claims pending human review. No real Domain 02 decisions or canonical publishing have occurred.
 
+### Stage 7 — Canonical intelligence and coverage
+
+**Objective:** Make the existing canonical library easier to explore and make its current storage coverage visible without implying that empty domains contain no game knowledge.
+
+**Included capabilities:**
+
+1. Read-only traversal of explicitly stored, directed claim relationships.
+2. Relationship-type and verification-status filters, bounded traversal depth, cycle safety, and visible missing targets/unsupported declarations.
+3. A canonical coverage inventory across all registered domains.
+4. Per-domain claim and subject counts, verification-status breakdown, provenance gaps, relationship counts, and conflict-linked claim counts.
+5. Clear distinction between canonical coverage and staged/review-pending information.
+
+**Safety boundaries:**
+
+- Never infer reciprocal relationships or undocumented mechanics.
+- Preserve each relationship's own verification status.
+- Empty canonical domains mean only that no canonical claim files are stored there.
+- Do not rank sources or interpret coverage counts as source quality or game completeness.
+- Keep staging, review decisions, and previews outside canonical coverage.
+
+**Completion criteria:**
+
+- Relationship traversal is read-only, deterministic, bounded, and tested for cycles, filters, and missing targets.
+- Coverage report reads registered canonical domains only and reports provenance/coverage gaps.
+- Empty-domain interpretation is explicitly limited to storage coverage.
+- Full consolidated GKB validation and CI pass.
+
+**Status:** IN PROGRESS — PR #8 (gkb/canonical-relationship-traversal) adds directed relationship traversal and tests; its GKB regression run 46174684216 passed. PR #9 (gkb/knowledge-coverage-report) adds the canonical coverage inventory; GKB regression run 46175124082 passed 43 package tests and reported 20 registered domains, 1 populated domain, 19 domains without canonical records, and 5 canonical claims across 3 subjects. Both PRs remain open and stacked on PR #7; no canonical records were changed.
+
 ## Immediate next action
+
+Complete Stage 7 by finishing integration of PRs #8 and #9, then add a simple claim-comparison view if it provides value beyond the existing conflict-group search. Do not merge or publish source claims merely to increase coverage. After Stage 7, continue with a small, source-backed domain expansion only when its source evidence and scope are ready; do not bulk-import. Preserve fan-made disagreements side by side.
+
 
 Finish Stage 6 and verify the complete review pipeline on the final GKB branch head. Afterward, continue with a small, source-backed expansion of one domain through staging, review, preview, and explicit publishing. Do not bulk-import. Preserve each fan-made source claim separately and retain any disagreement.
 
