@@ -192,6 +192,7 @@ Planned work:
 | 3. Search | COMPLETE | Stage 1 |
 | 4. Conflict Display | COMPLETE | Stages 1 and 3 |
 | 5. Validation | COMPLETE | Stages 1–4 |
+| 6. GRE candidate review pipeline | IN PROGRESS | Stages 1–5 |
 
 Use only these progress labels:
 
@@ -225,9 +226,45 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 
 | 2026-11-29 | 5. Validation — implementation | Added a consolidated runner and focused discovery tests; package command `validate:gkb` runs every `test:*` script deterministically and reports individual outcomes. Updated GKB README and replaced the duplicated package-test loop in the GKB PR Regression workflow with `npm run validate:gkb`. No canonical data writes are performed. | Commits: `617f0d282574416dc5473edd569af586f54ed198`, `3146d0966ac6c8250db943ae7c0afb06211c9ec6`, `ca4224eedf6ef3eb76104c9e18ed3686c0e177b5`, `d3f4ed50d9041febd100eb587a0f73549f2d9504`, `f164beb6d6d872596230b4b0556402ea445a8d32` | GKB PR Regression `46169013480` SUCCESS; consolidated `validate:gkb` ran 35 test scripts: 35 passed, 0 failed; Origin/SDK Compatibility `46169013505` SUCCESS. |
 
+
+
+### Stage 6 — GRE candidate review pipeline
+
+**Objective:** Make the staged GRE candidate path operational from structural intake through human review, non-writing preview, and explicitly authorized publishing.
+
+**Included capabilities:**
+
+1. Batch structural triage of every staged candidate-claims JSON envelope.
+2. Conservative evidence traceability checks for cited source labels, audit sections, type indices, subject anchors, and technical-term overlap.
+3. Human review packets containing candidate statements, source/version context, cited source excerpts, limitations, and traceability results.
+4. Read-only review-queue summaries using append-only review-decisions JSONL histories.
+5. Explicit APPROVE, REJECT, and DEFER decisions with reviewer/date metadata.
+6. Non-writing canonical previews rebuilt from the original staged record and explicit approval.
+7. Explicit publisher tests against temporary storage, including duplicate/no-overwrite behavior.
+
+**Safety boundaries:**
+
+- LINKED means the source locator and textual anchors were found; it does not mean the evidence semantically proves the claim.
+- Human reviewers assess meaning and scope.
+- No automatic decisions, verification promotion, source ranking, or conflict resolution.
+- Preserve source types as UNKNOWN until attribution is assessed.
+- Keep metadata format version separate from game release version.
+- Tests use synthetic decisions and temporary canonical storage. Do not publish real Domain 02 candidates without explicit review and authorization.
+
+**Completion criteria:**
+
+- All staged candidate envelopes are triaged without stopping on an individual malformed file.
+- Every packet and queue summary preserves source-specific context.
+- Decision history is append-only and latest decisions project correctly into previews.
+- APPROVE requires a valid canonical mapping; VERIFIED requires reviewer-supplied evidence.
+- Preview is non-writing; publishing is separate and never overwrites an existing claim ID.
+- Full GKB regression passes on the final branch head.
+
+**Status:** IN PROGRESS — PR #6 merged into GKB (merge commit 7bd48eb1d277b9803188e43a1c35cc8e25f2da8b) and provides batch structural triage. PR #7 is an open draft targeting GKB; it adds evidence traceability, review packets, queue summaries, and Domain 02 review/preview/publisher integration tests. A previous regression on commit 3104fbfe96b00de2a39498a05180f1a90a20ae99 passed 41 package tests; the newer head 11988de4d5c908bf04cc926daeb587ccd1b4df08 has a pending workflow run and is not yet verified. No real Domain 02 decisions or canonical publishing have occurred.
+
 ## Immediate next action
 
-The five implementation stages are complete. Next, choose a small set of additional source-backed claims for one domain and process them through staging, review, preview, and explicit publishing. Do not bulk-import. Preserve each fan-made source claim separately and retain any disagreement.
+Finish Stage 6 and verify the complete review pipeline on the final GKB branch head. Afterward, continue with a small, source-backed expansion of one domain through staging, review, preview, and explicit publishing. Do not bulk-import. Preserve each fan-made source claim separately and retain any disagreement.
 
 ---
 
