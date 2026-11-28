@@ -291,7 +291,8 @@ export function searchEvidence(index, { query = '', sourceFamily = '', domain = 
     ].join(' '));
     const familyMatch = !family || norm(entry.sourceFamily).includes(family);
     const domainMatch = !d || (Array.isArray(entry.domain) ? entry.domain : [entry.domain]).some(x => norm(x).includes(d));
-    return terms.every(term => haystack.includes(term)) && familyMatch && domainMatch;
+    const haystackTerms = new Set(haystack.split(' '));
+    return terms.every(term => term.length === 1 ? haystackTerms.has(term) : haystack.includes(term)) && familyMatch && domainMatch;
   });
   const safeLimit = Math.max(1, Math.min(500, Number(limit) || 100));
   const safeOffset = Math.max(0, Math.floor(Number(offset) || 0));
