@@ -94,7 +94,7 @@ Planned work:
 
 **Not included in this stage:** publishing automation, general search, a conflict UI, or the final consolidated workflow.
 
-**Status:** NOT STARTED
+**Status:** IN PROGRESS — storage layout and two example claim records are committed; focused test execution and final review remain.
 
 ### Stage 2 — Controlled Publishing
 
@@ -187,7 +187,7 @@ Planned work:
 
 | Stage | Status | Depends on |
 |---|---|---|
-| 1. Canonical Storage | NOT STARTED | Existing schema/registry inspection |
+| 1. Canonical Storage | IN PROGRESS | Existing schema/registry inspection |
 | 2. Controlled Publishing | NOT STARTED | Stage 1 |
 | 3. Search | NOT STARTED | Stage 1 |
 | 4. Conflict Display | NOT STARTED | Stages 1 and 3 |
@@ -206,11 +206,12 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 
 | Date | Stage | Change / result | Commit or PR | Checks |
 |---|---|---|---|---|
-| 2026-11-28 | Plan | Created this staged implementation plan. No implementation stage started. | To be recorded after commit | Not run |
+| 2026-11-28 | Plan | Created this staged implementation plan. | 8637047ec27958a6f2f155a7173cf5cfe1a4eb01 | Not run |
+| 2026-11-28 | 1. Canonical Storage | Added two Enemies example claim records under the agreed JSON layout; added a focused schema/domain test and `test:canonical-records` package script. | 1f40a0244af86fa1e8637f02a4692247de2d4202; 62c3fb96eb8625082c28f2cb06aee1f6313b92f3; bf53e71dd9af6ea354b62926e3a2aaca30178f36; cef6b269059ba2834838b65a066a3be23b7ffa62; 93b04b135ca1d21b91446e25e82787c917292905; ef5df8a32b04c0a26b85cbfc30a29b91dee900e0 | NOT RUN in this task; verify through GKB regression CI before marking Stage 1 complete |
 
 ## Immediate next action
 
-Start **Stage 1 only**: inspect the schema, domain registry, and related tests in detail; confirm the canonical path; then create and validate the small Enemies example. Do not begin Stage 2 until Stage 1 completion criteria are met.
+Continue **Stage 1 only**: run the focused canonical-record test and the relevant GKB regression checks; inspect the two source references directly before upgrading either claim status. Resolve any test failures or schema/layout issues. Do not begin Stage 2 until Stage 1 completion criteria are met.
 
 ---
 
