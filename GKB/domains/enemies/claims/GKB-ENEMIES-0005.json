@@ -1,0 +1,43 @@
+{
+  "claimId": "GKB-ENEMIES-0005",
+  "domain": "enemies",
+  "subject": "Fleet contribution to Normal enemy population cap",
+  "claim": "The Towerstats Enemies guide reports that Fleet enemies count toward the Normal enemy cap.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "CONFLICTING",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-28",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "Towerstats — The Tower Enemies guide",
+      "sourceReference": "https://towerstats.org/guide/enemies/",
+      "sourceVersion": "Updated 2026-11-19",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-28",
+      "evidence": "The indexed guide states: “Fleet enemies count against the normal enemy cap.”",
+      "limitations": [
+        "The page could not be opened directly during this review; the statement is taken from its indexed search result.",
+        "This record documents a community guide's report, not a developer-confirmed game mechanic."
+      ]
+    }
+  ],
+  "conflict": {
+    "conflictId": "GKB-CONFLICT-ENEMIES-FLEET-NORMAL-CAP-001",
+    "status": "OPEN",
+    "note": "Community source snapshots disagree on whether Fleet enemies count toward the Normal enemy population cap. Preserve each report separately; no source is selected as correct.",
+    "relatedClaimIds": [
+      "GKB-ENEMIES-0003",
+      "GKB-ENEMIES-0004"
+    ]
+  },
+  "relatedClaims": [
+    "GKB-ENEMIES-0003",
+    "GKB-ENEMIES-0004"
+  ],
+  "limitations": [
+    "The source page was not directly accessible for a full content review."
+  ]
+}
