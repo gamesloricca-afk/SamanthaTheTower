@@ -51,7 +51,8 @@ export function checkGreEvidenceLinks(envelope){
       const section=extractSection(sourceText(source),sectionMatch[1]);
       if(!section)return {evidenceIndex:index,status:'UNRESOLVED',reason:'Referenced section heading was not found in preserved source text.',sourceId:source.sourceId,section:Number(sectionMatch[1])};
       const typeIndex=Number(typeMatch[1]);
-      const typeFound=new RegExp('\\bType\\s*#?\\s*'+typeIndex+'\\b','i').test(section);
+      const typeSourceIds=sources.filter(item=>new RegExp('\\bType\\s*#?\\s*'+typeIndex+'\\b','i').test(sourceText(item))).map(item=>item.sourceId);
+      const typeFound=typeSourceIds.length>0;
       const subject=nonEmpty(record?.subject)?record.subject.trim():'';
       const subjectAnchor=technicalTerms(subject)[0]??subject.split(/\s+/)[0]??'';
       const subjectFound=subjectAnchor.length>0&&section.toLowerCase().includes(subjectAnchor.toLowerCase());
@@ -59,7 +60,7 @@ export function checkGreEvidenceLinks(envelope){
       const matchedTerms=terms.filter(term=>section.toLowerCase().includes(term.toLowerCase()));
       const termCoverage=terms.length?matchedTerms.length/terms.length:0;
       const status=typeFound&&subjectFound&&termCoverage>=0.6?'LINKED':'PARTIAL';
-      return {evidenceIndex:index,status,sourceId:source.sourceId,section:Number(sectionMatch[1]),typeIndex,typeFound,subjectAnchor,subjectFound,termCoverage:Number(termCoverage.toFixed(3)),matchedTerms,missingTerms:terms.filter(term=>!matchedTerms.includes(term)),reason:status==='LINKED'?'Source locator, section, type index, subject anchor, and technical-term overlap were found. Semantic support still requires human review.':'One or more traceability checks were not satisfied; inspect the source manually.'};
+      return {evidenceIndex:index,status,sourceId:source.sourceId,section:Number(sectionMatch[1]),typeIndex,typeFound,typeSourceIds,subjectAnchor,subjectFound,termCoverage:Number(termCoverage.toFixed(3)),matchedTerms,missingTerms:terms.filter(term=>!matchedTerms.includes(term)),reason:status==='LINKED'?'Source locator, section, type index, subject anchor, and technical-term overlap were found. Semantic support still requires human review.':'One or more traceability checks were not satisfied; inspect the source manually.'};
     });
     const linked=evidenceResults.filter(x=>x.status==='LINKED').length;
     const partial=evidenceResults.filter(x=>x.status==='PARTIAL').length;
