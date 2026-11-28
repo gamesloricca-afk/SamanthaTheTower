@@ -262,3 +262,12 @@ npm run test:gre-candidate-review-integration
 Use `npm run review:gre-candidate-queues` from `GKB/runtime` to see pending, approved, rejected, and deferred candidate counts across all staged GRE candidate envelopes. The command reads an optional sibling `review-decisions.jsonl` beside each `candidate-claims/*.json` file, validates the decision history through the existing preview builder, and reports the latest decision per staging record. Missing decision logs mean all records remain pending. Malformed logs or invalid references are reported as `NEEDS_ATTENTION`. This is read-only: it creates no decisions and writes no canonical claims.
 
 Focused test: `npm run test:gre-candidate-review-queue`.
+
+
+### Canonical coverage inventory
+
+Run `npm run report:canonical-coverage` from `GKB/runtime` to see how many canonical claim records exist in each registered domain, their verification-status breakdown, distinct subjects, provenance gaps, relationship counts, and conflict-linked claim counts. This report reads canonical domain claim files only; staging, review queues, and previews are excluded.
+
+A domain with no canonical records is reported as `NO_CANONICAL_RECORDS`. This is a storage coverage observation only—not a conclusion that the domain has no game mechanics or that its knowledge is complete. The report never ranks sources or assesses claim truth.
+
+Focused test: `npm run test:canonical-coverage-report`.
