@@ -77,11 +77,24 @@ The GRE Evidence Navigator and Metadata Explorer are command-line tools and evid
 
 ### Important current limitation
 
-The repository currently has a domain registry and selected catalog/documentation files, but it does **not** yet contain a complete set of canonical domain claim files or a simple player-facing retrieval interface.
+The repository has a domain registry and a small initial set of canonical claim files. It does **not** yet contain a complete set of populated canonical domain claims or a player-facing application interface.
 
-The controlled import adapters currently generate previews. They do not write approved claims into canonical domain files. The presence of staged records or a passing structural triage report does not mean those records have entered canonical GKB.
+Controlled import adapters generate non-writing previews. The separate explicit publisher can write approved preview claims into canonical domain files. Staged records and previews are not canonical claims; passing structural checks does not establish that a game mechanic is true.
 
 The explicit publisher is `adapter/canonical-publisher.mjs`. It accepts the SDK and GRE controlled-preview formats, rebuilds each claim from its embedded source staging record and `APPROVE` decision, validates the canonical schema/domain, and writes one file per claim without overwriting existing claim IDs. Preview generation remains non-writing. Publishing is invoked only with the explicit `--publish` flag; the publisher is limited to 25 claims per batch and emits created/skipped/rejected results.
+
+### Canonical search
+
+Search reads only `domains/<domain-id>/claims/*.json`. It does not search staging, review queues, previews, or reports. Run from `GKB/runtime`:
+
+```sh
+npm run search:canonical -- --query Fleet
+npm run search:canonical -- --domain enemies --subject Fleet
+npm run search:canonical -- --source Towerstats --status CONFLICTING
+npm run search:canonical -- --query Fleet --json
+```
+
+Supported filters are `--query`, `--domain` (exact canonical domain ID), `--subject` (substring), `--source` (source name/reference/version substring), and `--status` (exact verification status). Use `--limit` to bound the number displayed. Results include claim text, classification, verification status, applicable game version, provenance, conflict/related-claim information, limitations, and canonical file path. JSON output is available with `--json`.
 
 ## 4. Simple operating workflow
 
@@ -113,6 +126,9 @@ Run commands from `GKB/runtime`:
 npm ci
 npm run test:claim-schema
 npm run test:canonical-domain-registry
+npm run test:canonical-records
+npm run test:canonical-publisher
+npm run test:canonical-search
 npm run test:phase-3
 npm run test:gre-staging
 npm run test:gre-review
@@ -131,8 +147,8 @@ Keep the next work focused:
 
 1. **Canonical storage:** define a simple, consistent file layout for claims by domain and add the first reviewed canonical records.
 2. **Controlled publishing:** add the missing explicit write step after preview, with schema validation, duplicate protection, and a reviewable diff. No automatic approval.
-3. **Search and retrieval:** provide one small CLI/API that searches canonical claims by words, domain, subject, and source, and returns provenance/status/conflicts.
-4. **Source presentation:** ensure answers can show two or more differing fan-made reports side by side without choosing a winner.
+3. **Search and retrieval:** a read-only CLI now searches canonical claims by text, domain, subject, source, and status, returning provenance and conflict context.
+4. **Source presentation:** improve grouped presentation of two or more differing fan-made reports side by side without choosing a winner.
 5. **Operational checks:** add one straightforward command/workflow to validate canonical files and run the relevant tests.
 
 Do not build a dashboard, a new database service, or another metadata subsystem before these basic operations work.
