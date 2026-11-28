@@ -91,10 +91,11 @@ Search reads only `domains/<domain-id>/claims/*.json`. It does not search stagin
 npm run search:canonical -- --query Fleet
 npm run search:canonical -- --domain enemies --subject Fleet
 npm run search:canonical -- --source Towerstats --status CONFLICTING
+npm run search:canonical -- --game-version v28.3
 npm run search:canonical -- --query Fleet --json
 ```
 
-Supported filters are `--query`, `--domain` (exact canonical domain ID), `--subject` (substring), `--source` (source name/reference/version substring), and `--status` (exact verification status). Use `--limit` to bound the number displayed. Results include claim text, classification, verification status, applicable game version, provenance, conflict/related-claim information, limitations, and canonical file path. Text output groups claims sharing a conflict ID and prints every source-specific statement separately; if a filter matches only one member, the other members are shown as conflict context. JSON output includes `conflictGroups` with matched/context labels and missing referenced IDs. No source is ranked or selected as correct.
+Supported filters are `--query`, `--domain` (exact canonical domain ID), `--subject` (substring), `--source` (source name/reference/version substring), and `--status` (exact verification status), plus `--game-version` (exact `applicableGameVersion`). A game-version filter excludes claims with unknown or different game versions; source and SDK versions remain separate provenance fields. Use `--limit` to bound the number displayed. Results include claim text, classification, verification status, applicable game version, provenance, conflict/related-claim information, limitations, and canonical file path. Text output groups claims sharing a conflict ID and prints every source-specific statement separately; if a filter matches only one member, the other members are shown as conflict context. JSON output includes `conflictGroups` with matched/context labels and missing referenced IDs. No source is ranked or selected as correct.
 
 ## 4. Simple operating workflow
 
@@ -216,7 +217,7 @@ npm run test:gre-evidence-link-check
 
 ### GRE candidate evidence review packet
 
-Generate human-readable packets for every JSON candidate envelope under `candidate-claims` in the staging tree, plus an aggregate `index.json` report. The packet includes each candidate statement, its source records and version context, the cited audit section, the preserved source section text, and the conservative evidence traceability result. It explicitly leaves semantic support and the review decision pending for a human reviewer. It does not approve/reject candidates, resolve source disagreements, change verification status, or write canonical claims.
+Generate human-readable packets for every JSON candidate envelope under `candidate-claims` in the staging tree, plus an aggregate `index.json` report. The packet includes each candidate statement, its source records and version context, the cited audit section, the preserved source section text, and the conservative evidence traceability result. If a sibling review-decisions.jsonl exists, the packet displays the latest recorded decision, reviewer, date, and note; it does not create or change decisions. Semantic support remains a human assessment. It does not approve/reject candidates, resolve source disagreements, change verification status, or write canonical claims.
 
 Run from `GKB/runtime`:
 
