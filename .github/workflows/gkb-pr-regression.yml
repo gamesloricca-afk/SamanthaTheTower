@@ -49,37 +49,9 @@ jobs:
           npm ci --ignore-scripts --no-audit --no-fund
           npm ls thetowersdk ajv --depth=0
 
-      - name: Run every package test script
+      - name: Run consolidated GKB validation
         working-directory: GKB/runtime
-        shell: bash
-        run: |
-          node <<'NODE'
-          const { spawnSync } = require("node:child_process");
-          const pkg = require("./package.json");
-          const tests = Object.keys(pkg.scripts || {})
-            .filter((name) => name.startsWith("test:"))
-            .sort();
-
-          if (tests.length === 0) {
-            console.error("No test:* scripts were found.");
-            process.exit(1);
-          }
-
-          console.log(`Running ${tests.length} package test scripts:`);
-          for (const name of tests) {
-            console.log(`\n===== npm run ${name} =====`);
-            const result = spawnSync("npm", ["run", name], {
-              stdio: "inherit",
-              env: process.env
-            });
-            if (result.error) throw result.error;
-            if (result.status !== 0) {
-              console.error(`FAILED: ${name} (status ${result.status})`);
-              process.exit(result.status || 1);
-            }
-          }
-          console.log(`\nAll ${tests.length} package test scripts passed.`);
-          NODE
+        run: npm run validate:gkb
 
       - name: Run GKB origin compatibility self-test
         run: node GKB/adapter/origin-compatibility.mjs
