@@ -70,6 +70,17 @@ assert.equal(limited.returnedCount,1);
 assert.equal(limited.truncated,true);
 assert.equal(text.results[0].conflict.conflictId,'CONFLICT-FLEET-CAP');
 assert.equal(text.results[0].provenance[0].sourceName,'Tower Hub — Enemies');
+assert.equal(text.conflictGroups.length,1);
+assert.equal(text.conflictGroups[0].conflictId,'CONFLICT-FLEET-CAP');
+assert.deepEqual(text.conflictGroups[0].claims.map(item=>item.claimId),['SEARCH-001','SEARCH-002']);
+assert.deepEqual(text.conflictGroups[0].matchedClaimIds,['SEARCH-001','SEARCH-002']);
+assert.equal(text.conflictGroups[0].missingRelatedClaimIds.length,0);
+assert.equal(text.conflictGroups[0].claims[0].claim,'Source A reports Fleet does not count toward Normal cap.');
+assert.equal(text.conflictGroups[0].claims[1].claim,'Source B reports Fleet counts toward Normal cap.');
+assert.equal(bySource.conflictGroups[0].claims.length,2,'source filter still displays the other source report as conflict context');
+assert.deepEqual(bySource.conflictGroups[0].matchedClaimIds,['SEARCH-002']);
+assert.equal(bySource.conflictGroups[0].claims.find(item=>item.claimId==='SEARCH-001').matched,false);
+assert.equal(searchCanonicalClaims({domainsRoot,query:'Attack speed'}).conflictGroups.length,0);
 assert.throws(()=>searchCanonicalClaims({domainsRoot,limit:0}),/limit/);
 assert.throws(()=>searchCanonicalClaims({domainsRoot,query:null}),/must be a string/);
 
@@ -84,7 +95,7 @@ console.log(JSON.stringify({
   sourceFilter:true,
   statusFilter:true,
   noResult:true,
-  conflictAndProvenanceReturned:true,
+  conflictAndProvenanceReturned:true,\n  groupedConflictPresentation:true,\n  filteredConflictContextPreserved:true,\n  noSourceRanking:true,
   deterministicOrder:true,
   limitHandling:true
 },null,2));
