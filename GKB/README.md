@@ -199,3 +199,16 @@ npm run review:gre-candidates:all
 ```
 
 The batch report summarizes file, claim, and source counts plus readiness totals. A malformed or structurally invalid candidate is reported as `NEEDS_ATTENTION`; it does not stop the remaining files from being inspected. The CI workflow runs this batch command so new candidate envelopes are included without adding a hard-coded path. This remains structural triage only; decisions and canonical publishing stay explicit and separate.
+
+
+### GRE evidence-link checks
+
+The batch candidate triage also checks whether each staged evidence reference can be traced to preserved source text. It resolves the cited source label, section heading, and GRE type index, then reports `LINKED`, `PARTIAL`, `UNRESOLVED`, or `MANUAL_REVIEW_REQUIRED`.
+
+`LINKED` means only that the expected traceability markers were found. It does **not** mean the evidence semantically proves every part of the claim. Reviewers must still read the source in context and assess the claim meaning. The checker never approves/rejects a candidate, changes verification status, chooses between sources, resolves conflicts, or writes canonical claims.
+
+Run the focused test from `GKB/runtime`:
+
+```sh
+npm run test:gre-evidence-link-check
+```
