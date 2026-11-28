@@ -118,7 +118,7 @@ Planned work:
 - Existing canonical records are not silently overwritten.
 - Tests cover successful publishing and rejection cases.
 
-**Status:** COMPLETE — an explicit publisher now accepts the SDK and GRE preview formats, rebuilds each claim from its preserved staging record and embedded APPROVE decision, validates the canonical claim schema and registered domain, rejects tampered/unapproved/invalid claims, prevents duplicate IDs and overwrites, normalizes registered domain labels to canonical IDs while retaining the submitted label, and produces per-record created/skipped/rejected results. Preview generation remains non-writing.
+**Status:** IN PROGRESS — the publisher and synthetic tests are implemented. The first full regression run passed on the implementation commit, but a subsequent documentation-only syntax correction exposed a malformed CLI usage string in CI. The string has been corrected; Stage 2 remains open until the latest branch-head regression run passes.
 
 ### Stage 3 — Search
 
@@ -188,7 +188,7 @@ Planned work:
 | Stage | Status | Depends on |
 |---|---|---|
 | 1. Canonical Storage | COMPLETE | Existing schema/registry inspection |
-| 2. Controlled Publishing | COMPLETE | Stage 1 |
+| 2. Controlled Publishing | IN PROGRESS | Stage 1 |
 | 3. Search | NOT STARTED | Stage 1 |
 | 4. Conflict Display | NOT STARTED | Stages 1 and 3 |
 | 5. Validation | NOT STARTED | Stages 1–4 |
@@ -211,9 +211,11 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 
 | 2026-11-28 | 2. Controlled Publishing | Added an explicit publisher for SDK/GRE previews, source-and-approval reconstruction checks, schema/domain validation, duplicate/no-overwrite protection, bounded batch handling, domain-label normalization, publish reports, and synthetic tests. No real claims were published. | Commits: `81c5142a305e1ca90cba0b702583975413e172b9`, `8a66846e8cf41891b85b968c6f7e71c591592a41`, `cbcb36f468829cf1e1af7c0bc41a18440dcdd85f`, `98df0915510b5d7f82408dafbc7ebbda6790d690` | GKB PR Regression run `46167785661`: all package `test:*` scripts passed, including the new canonical publisher tests; origin compatibility, TypeScript origin parser, origin mapping, SDK schema inspection, and SDK knowledge graph validation steps also passed. |
 
+| 2026-11-28 | 2. Controlled Publishing — CI correction | Latest regression on commit `9d324ce4951068c026359826dac5ab3b5b156dbb` failed at module parsing because the CLI usage array had a missing quote. Corrected the usage string in commit `222a53e7a65a5973fc39d378ea1f627564da8f47`; no publisher logic or test assertions changed. Awaiting a clean regression run on the corrected branch head. | `222a53e7a65a5973fc39d378ea1f627564da8f47` | Failure details: run `46167906433`; new publisher tests had not executed because the module could not parse. Earlier implementation run `46167785661` passed all package tests. |
+
 ## Immediate next action
 
-Stages 1 and 2 are complete. The next planned task is **Stage 3 — Search**: add one small CLI search over canonical claim files, returning source, version, verification status, and related conflicts. Search canonical storage only; do not include staging records as canonical results. Do not begin conflict presentation or consolidated validation before the basic search is working.
+Finish Stage 2 verification on the corrected branch head. Once the full GKB PR Regression workflow passes, mark Controlled Publishing complete. Then begin **Stage 3 — Search**: add one small CLI search over canonical claim files, returning source, version, verification status, and related conflicts. Search canonical storage only; do not include staging records as canonical results.
 
 ---
 
