@@ -179,3 +179,15 @@ Do not build a dashboard, a new database service, or another metadata subsystem 
 ---
 
 **Current focus: turn the existing schemas, source records, staging, and review tools into a small canonical knowledge library that Samantha can search and use.**
+
+### Automated GRE candidate triage
+
+Run a read-only structural review of a staged GRE candidate-claim envelope from `GKB/runtime`:
+
+```sh
+npm run review:gre-candidates -- ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/candidate-claims/gre-staging.json
+```
+
+The triage checks envelope format, source registry completeness, unique claim/staging IDs, source-reference resolution, binary identity consistency, required evidence and limitations, domain/classification/status fields, and preservation of unknown fields. It reports `READY_FOR_HUMAN_REVIEW`, `READY_FOR_HUMAN_REVIEW_WITH_NOTES`, or `NEEDS_ATTENTION`. Warnings remain visible; unknown fields are not removed.
+
+This is administrative/structural automation only. It does not judge whether a claim is true, rank fan-made sources, resolve disagreements, create APPROVE/REJECT/DEFER decisions, change verification statuses, or write canonical claims. Human review and the existing explicit controlled-publishing gate remain required.
