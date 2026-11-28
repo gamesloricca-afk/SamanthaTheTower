@@ -200,7 +200,7 @@ function usage(){
   console.log([
     'Samantha GKB explicit canonical publisher',
     'Usage:',
-    '  node ../adapter/canonical-publisher.mjs --publish <preview.json> [--report <report.json>',
+    '  node ../adapter/canonical-publisher.mjs --publish <preview.json> [--report <report.json>],
     'Only supported, explicitly approved, source-rebuildable preview claims can be written.',
     'Existing canonical claim IDs are never overwritten.'
   ].join('\n'));
