@@ -291,7 +291,7 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 - Empty-domain interpretation is explicitly limited to storage coverage.
 - Full consolidated GKB validation and CI pass.
 
-**Status:** IN PROGRESS — PR #8 (gkb/canonical-relationship-traversal) adds directed relationship traversal and tests; its GKB regression run 46174684216 passed. PR #9 (gkb/knowledge-coverage-report) adds the canonical coverage inventory; GKB regression run 46175124082 passed 43 package tests and reported 20 registered domains, 1 populated domain, 19 domains without canonical records, and 5 canonical claims across 3 subjects. Both PRs remain open and stacked on PR #7; no canonical records were changed.
+**Status:** COMPLETE — PR #8 adds directed canonical relationship traversal with bounded depth, type/status filters, cycle handling, and visible missing targets; synced regression run `46175793764` passed. PR #9 adds the canonical coverage inventory; synced regression run `46176204490` passed 43 package tests and reported 20 registered domains, 1 populated domain, 19 domains without canonical records, and 5 canonical claims across 3 subjects. Both PRs are open, clean, and stacked on PR #7; no canonical records were changed.
 
 
 
@@ -316,7 +316,7 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 
 ## Immediate next action
 
-Complete Stage 7 by integrating PRs #8 and #9. Stage 8 implementation is complete on PR #7; retain the exact-version behavior. A separate claim-comparison view should be omitted if the existing conflict-group search already meets the need. Do not merge or publish source claims merely to increase coverage. After these capabilities, continue with a small, source-backed domain expansion only when its source evidence and scope are ready; do not bulk-import. Preserve fan-made disagreements side by side.
+Stages 7 and 8 are implemented and CI-verified on their feature branches. The existing conflict-group search already provides source-by-source comparison, so a separate comparison subsystem is unnecessary unless a concrete use case appears. Next, expand one domain at a time only after the staging scope is authorized and source evidence is ready. The four Domain 02 candidates remain pending human review; do not create real decisions or publish claims without explicit review and authorization. Do not bulk-import. Preserve fan-made disagreements side by side.
 
 
 ---
