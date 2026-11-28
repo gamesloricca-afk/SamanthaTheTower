@@ -248,7 +248,7 @@ npm run test:gre-domain-02-review-flow
 
 ### GRE candidate review-to-preview integration
 
-The Domain 02 candidate envelope can use the existing append-only GRE review decision log and controlled-import preview. A recorded `APPROVE` is validated and projected into a non-writing preview; a later `DEFER` or `REJECT` supersedes the earlier decision for preview purposes while preserving the history. The integration test uses synthetic decisions only and verifies that unknown source types, metadata version, game-version uncertainty, provenance, and `EXTERNAL-UNVERIFIED` status remain intact. It does not publish canonical claims.
+The Domain 02 candidate envelope can use the existing append-only GRE review decision log and controlled-import preview. A recorded `APPROVE` is validated and projected into a non-writing preview; a later `DEFER` or `REJECT` supersedes the earlier decision for preview purposes while preserving the history. The integration test uses synthetic decisions and an isolated temporary canonical directory. It verifies the full decision-to-preview-to-explicit-publisher path, duplicate/no-overwrite behavior, unknown source types, metadata version, game-version uncertainty, provenance, and preservation of `EXTERNAL-UNVERIFIED` status. It never writes to the repository's canonical domain files or publishes the real staged candidates.
 
 Run from `GKB/runtime`:
 
