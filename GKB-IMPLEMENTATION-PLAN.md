@@ -192,7 +192,9 @@ Planned work:
 | 3. Search | COMPLETE | Stage 1 |
 | 4. Conflict Display | COMPLETE | Stages 1 and 3 |
 | 5. Validation | COMPLETE | Stages 1–4 |
-| 6. GRE candidate review pipeline | IN PROGRESS | Stages 1–5 |
+| 6. GRE candidate review pipeline | COMPLETE | Stages 1–5 |
+| 7. Canonical intelligence and coverage | IN PROGRESS | Stages 1–6 |
+| 8. Version-aware canonical retrieval | IN PROGRESS | Stages 1–5 |
 
 Use only these progress labels:
 
@@ -291,11 +293,34 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 
 **Status:** IN PROGRESS — PR #8 (gkb/canonical-relationship-traversal) adds directed relationship traversal and tests; its GKB regression run 46174684216 passed. PR #9 (gkb/knowledge-coverage-report) adds the canonical coverage inventory; GKB regression run 46175124082 passed 43 package tests and reported 20 registered domains, 1 populated domain, 19 domains without canonical records, and 5 canonical claims across 3 subjects. Both PRs remain open and stacked on PR #7; no canonical records were changed.
 
+
+
+### Stage 8 — Version-aware canonical retrieval
+
+**Objective:** Let Samantha retrieve canonical claims for an exact game release version without confusing it with metadata, source, or SDK versions.
+
+**Included capability:**
+
+- Add an exact `--game-version` filter to canonical search, matching only `applicableGameVersion`.
+- When a version filter is supplied, claims with unknown or different game versions are not silently included.
+- Keep source version and SDK version searchable/displayed as provenance fields, separate from game version.
+
+**Completion criteria:**
+
+- Programmatic and CLI filters accept an exact game-version value.
+- Results report the applied game-version filter.
+- Tests cover exact match, different version, and unknown version exclusion.
+- Search remains canonical-only and preserves conflict context without ranking sources.
+
+**Status:** IN PROGRESS — implemented on PR #7 branch `gkb/evidence-link-checker`; focused canonical-search tests and GKB PR Regression run `46175794795` passed 42 package test scripts on commit `59a8e0e072bc86a39ea5023e5c9c33eed513fb8d`. PR #7 remains open; no canonical claim records were changed.
+
 ## Immediate next action
 
-Complete Stage 7 by finishing integration of PRs #8 and #9, then add a simple claim-comparison view if it provides value beyond the existing conflict-group search. Do not merge or publish source claims merely to increase coverage. After Stage 7, continue with a small, source-backed domain expansion only when its source evidence and scope are ready; do not bulk-import. Preserve fan-made disagreements side by side.
+Complete Stage 7 by integrating PRs #8 and #9, and finish Stage 8 by integrating the version-aware retrieval change in PR #7. A separate claim-comparison view should be omitted if the existing conflict-group search already meets the need. Do not merge or publish source claims merely to increase coverage. After these capabilities, continue with a small, source-backed domain expansion only when its source evidence and scope are ready; do not bulk-import. Preserve fan-made disagreements side by side.
 
 
 ---
 
 **Operating principle:** build a small, traceable knowledge library first. Keep source disagreements visible. Add only the next capability that Samantha and players can actually use.
+
+| 2026-11-29 | 8. Version-aware canonical retrieval | Added an exact game-version filter to canonical search. When specified, only claims with the exact applicable game version match; unknown or different versions are excluded. Source/SDK version fields remain separate. | PR #7 branch commit `59a8e0e072bc86a39ea5023e5c9c33eed513fb8d` | GKB PR Regression `46175794795`: 42 package tests passed, 0 failed. PR remains open; no canonical data changed. |
