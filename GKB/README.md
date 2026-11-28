@@ -255,3 +255,10 @@ Run from `GKB/runtime`:
 ```sh
 npm run test:gre-candidate-review-integration
 ```
+
+
+### GRE candidate review queue overview
+
+Use `npm run review:gre-candidate-queues` from `GKB/runtime` to see pending, approved, rejected, and deferred candidate counts across all staged GRE candidate envelopes. The command reads an optional sibling `review-decisions.jsonl` beside each `candidate-claims/*.json` file, validates the decision history through the existing preview builder, and reports the latest decision per staging record. Missing decision logs mean all records remain pending. Malformed logs or invalid references are reported as `NEEDS_ATTENTION`. This is read-only: it creates no decisions and writes no canonical claims.
+
+Focused test: `npm run test:gre-candidate-review-queue`.
