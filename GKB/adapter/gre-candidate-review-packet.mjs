@@ -78,7 +78,7 @@ export function renderGreCandidateReviewPacket(envelope,decisions=[]){
         const typeSourceIds=Array.isArray(check.typeSourceIds)?check.typeSourceIds:[];
         if(typeSourceIds.length){
           lines.push('  - Type index source(s):');
-          for(const typeSource of sources.filter(item=>typeSourceIds.includes(item.sourceId)))
+          for(const typeSource of (record.resolvedSources??[]).filter(item=>refs.has(item.sourceId)&&typeSourceIds.includes(item.sourceId)))
             lines.push('    - '+typeSource.sourceId+' — '+(typeSource.sourceName??'Name not stated')+'; type: '+(typeSource.sourceType??'UNKNOWN')+'; version: '+(typeSource.sourceVersion??'not stated')+'; reference: '+(typeSource.sourceReference??'not stated'));
         }else lines.push('  - Type index source(s): not found in referenced source records.');
         lines.push('  - Subject anchor: '+(check.subjectAnchor??'not resolved')+'; found: '+(check.subjectFound??false)+'; technical-term overlap: '+(check.termCoverage??0));
