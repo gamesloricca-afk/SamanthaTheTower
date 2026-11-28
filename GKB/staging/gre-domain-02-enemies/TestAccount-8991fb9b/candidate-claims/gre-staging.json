@@ -1,0 +1,750 @@
+{
+  "format": "SAMANTHA_GKB_GRE_STAGING",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+    "retrievedAt": "2026-11-29"
+  },
+  "sources": [
+    {
+      "sourceId": "SRC-GRE-D02-TESTACCOUNT-8991FB9B",
+      "sourceName": "GRE Domain 02 Enemies metadata export",
+      "sourceType": "UNKNOWN",
+      "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/1/02_enemies.md",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39",
+      "metadataFormatVersion": "v39",
+      "branchRef": "TestAccount",
+      "inspectedCommit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+      "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "gameVersion": null,
+      "sourceRecord": {
+        "relativePath": "source/02_enemies.md",
+        "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+        "auditReference": "audit/03_domain_02_enemies.md",
+        "auditStatus": "CONTENT REVIEWED; behavioral verification incomplete"
+      },
+      "limitations": [
+        "Metadata format v39 is not a verified game release version.",
+        "The source notes that names are not proof of runtime behavior.",
+        "The source is a repository metadata export; source type remains UNKNOWN pending attribution review."
+      ]
+    }
+  ],
+  "records": [
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "GRE-D02-ENEMYTYPE-DECLARATION-01",
+      "stagingId": "GRE-D02-CAND-GRE-D02-ENEMYTYPE-DECLARATION-01",
+      "domainSourceLabel": "02 Enemies",
+      "domainCandidate": "enemies",
+      "domainCandidates": [
+        "enemies"
+      ],
+      "domainLabel": "02 Enemies",
+      "subject": "EnemyType enum declaration",
+      "claimText": "The inspected metadata export declares an EnemyType enum with the members None, Basic, Fast, Tank, Boss, Ranged, Protector, Vampire, ScatterMain, ScatterChild, Ray, Saboteur, Commander, and Overcharge.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": null,
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "Assembly-CSharp.dll metadata v39; TestAccount commit 8991fb9bcfbe309b4d41ec17b021886cec825e58",
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "2026-11-29",
+      "sourceReferences": [
+        "SRC-GRE-D02-TESTACCOUNT-8991FB9B"
+      ],
+      "evidence": [
+        "GRE Audit 03, section 2: “The metadata directly declares these enum member names” followed by the EnemyType member list. Type #317."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This candidate describes a declaration recorded in the inspected metadata only.",
+        "It does not establish live runtime behavior, activation conditions, or current game-version applicability.",
+        "Decoded numeric assignments are intentionally excluded from this claim; the audit classifies them as DECODED_CANDIDATE."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "source/02_enemies.md",
+        "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+        "auditReference": "audit/03_domain_02_enemies.md",
+        "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+        "metadataFormatVersion": "v39",
+        "typeIndex": 317
+      },
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-D02-TESTACCOUNT-8991FB9B",
+          "sourceName": "GRE Domain 02 Enemies metadata export",
+          "sourceType": "UNKNOWN",
+          "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/1/02_enemies.md",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39",
+          "metadataFormatVersion": "v39",
+          "branchRef": "TestAccount",
+          "inspectedCommit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+          "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-29",
+          "gameVersion": null,
+          "sourceRecord": {
+            "relativePath": "source/02_enemies.md",
+            "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+            "auditReference": "audit/03_domain_02_enemies.md",
+            "auditStatus": "CONTENT REVIEWED; behavioral verification incomplete"
+          },
+          "limitations": [
+            "Metadata format v39 is not a verified game release version.",
+            "The source notes that names are not proof of runtime behavior.",
+            "The source is a repository metadata export; source type remains UNKNOWN pending attribution review."
+          ]
+        }
+      ],
+      "resolvedConflicts": [],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+        "retrievedAt": "2026-11-29"
+      },
+      "stagingStatus": "PENDING_REVIEW"
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "GRE-D02-FLEETTYPE-DECLARATION-01",
+      "stagingId": "GRE-D02-CAND-GRE-D02-FLEETTYPE-DECLARATION-01",
+      "domainSourceLabel": "02 Enemies",
+      "domainCandidate": "enemies",
+      "domainCandidates": [
+        "enemies"
+      ],
+      "domainLabel": "02 Enemies",
+      "subject": "FleetType enum declaration",
+      "claimText": "The inspected metadata export declares a FleetType enum with the members Saboteur, Commander, and Overcharge.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": null,
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "Assembly-CSharp.dll metadata v39; TestAccount commit 8991fb9bcfbe309b4d41ec17b021886cec825e58",
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "2026-11-29",
+      "sourceReferences": [
+        "SRC-GRE-D02-TESTACCOUNT-8991FB9B"
+      ],
+      "evidence": [
+        "GRE Audit 03, section 2: FleetType member list. Type #318."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This candidate describes a declaration recorded in the inspected metadata only.",
+        "It does not establish live runtime behavior, activation conditions, or current game-version applicability.",
+        "Decoded numeric assignments are intentionally excluded from this claim; the audit classifies them as DECODED_CANDIDATE."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "source/02_enemies.md",
+        "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+        "auditReference": "audit/03_domain_02_enemies.md",
+        "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+        "metadataFormatVersion": "v39",
+        "typeIndex": 318
+      },
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-D02-TESTACCOUNT-8991FB9B",
+          "sourceName": "GRE Domain 02 Enemies metadata export",
+          "sourceType": "UNKNOWN",
+          "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/1/02_enemies.md",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39",
+          "metadataFormatVersion": "v39",
+          "branchRef": "TestAccount",
+          "inspectedCommit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+          "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-29",
+          "gameVersion": null,
+          "sourceRecord": {
+            "relativePath": "source/02_enemies.md",
+            "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+            "auditReference": "audit/03_domain_02_enemies.md",
+            "auditStatus": "CONTENT REVIEWED; behavioral verification incomplete"
+          },
+          "limitations": [
+            "Metadata format v39 is not a verified game release version.",
+            "The source notes that names are not proof of runtime behavior.",
+            "The source is a repository metadata export; source type remains UNKNOWN pending attribution review."
+          ]
+        }
+      ],
+      "resolvedConflicts": [],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+        "retrievedAt": "2026-11-29"
+      },
+      "stagingStatus": "PENDING_REVIEW"
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "GRE-D02-DAMAGE-REDUCTION-RESULT-FIELDS-01",
+      "stagingId": "GRE-D02-CAND-GRE-D02-DAMAGE-REDUCTION-RESULT-FIELDS-01",
+      "domainSourceLabel": "02 Enemies",
+      "domainCandidate": "enemies",
+      "domainCandidates": [
+        "enemies"
+      ],
+      "domainLabel": "02 Enemies",
+      "subject": "DamageReductionResult field declarations",
+      "claimText": "The inspected metadata export records 11 fields on DamageReductionResult: finalDamage, chainThunderBlocked, chronoFieldBlocked, flameBotBlocked, magicOrbBlocked, primordialCollapseBlocked, defensePercentBlocked, defenseAbsoluteBlocked, bastionBlocked, bastionPoolUsed, and incomingDamage.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": null,
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "Assembly-CSharp.dll metadata v39; TestAccount commit 8991fb9bcfbe309b4d41ec17b021886cec825e58",
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "2026-11-29",
+      "sourceReferences": [
+        "SRC-GRE-D02-TESTACCOUNT-8991FB9B"
+      ],
+      "evidence": [
+        "GRE Audit 03, section 4: “The struct declares 11 fields” followed by the complete field list. Type #309."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This candidate describes a declaration recorded in the inspected metadata only.",
+        "It does not establish live runtime behavior, activation conditions, or current game-version applicability.",
+        "The field names do not establish field units, whether fields overlap, the order of operations, caps, or a final-damage equation."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "source/02_enemies.md",
+        "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+        "auditReference": "audit/03_domain_02_enemies.md",
+        "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+        "metadataFormatVersion": "v39",
+        "typeIndex": 309
+      },
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-D02-TESTACCOUNT-8991FB9B",
+          "sourceName": "GRE Domain 02 Enemies metadata export",
+          "sourceType": "UNKNOWN",
+          "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/1/02_enemies.md",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39",
+          "metadataFormatVersion": "v39",
+          "branchRef": "TestAccount",
+          "inspectedCommit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+          "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-29",
+          "gameVersion": null,
+          "sourceRecord": {
+            "relativePath": "source/02_enemies.md",
+            "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+            "auditReference": "audit/03_domain_02_enemies.md",
+            "auditStatus": "CONTENT REVIEWED; behavioral verification incomplete"
+          },
+          "limitations": [
+            "Metadata format v39 is not a verified game release version.",
+            "The source notes that names are not proof of runtime behavior.",
+            "The source is a repository metadata export; source type remains UNKNOWN pending attribution review."
+          ]
+        }
+      ],
+      "resolvedConflicts": [],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+        "retrievedAt": "2026-11-29"
+      },
+      "stagingStatus": "PENDING_REVIEW"
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "GRE-D02-MINIBOSS-CONTROLLER-DECLARATIONS-01",
+      "stagingId": "GRE-D02-CAND-GRE-D02-MINIBOSS-CONTROLLER-DECLARATIONS-01",
+      "domainSourceLabel": "02 Enemies",
+      "domainCandidate": "enemies",
+      "domainCandidates": [
+        "enemies"
+      ],
+      "domainLabel": "02 Enemies",
+      "subject": "MiniBossController declarations",
+      "claimText": "The inspected metadata export records MiniBossController with the fields ignoreRemoteConfig, miniBossSetups, tournamentMiniBossSetups, maxWave, miniBossDrops, and miniBossSpawns; it also records methods InitializeMiniBossSpawns(int seed, bool forTournament), TryAddMiniBoss(int chance, int doubleChance, int wave), GetMiniBossChance(int tier, int wave) -> float, GetRandomMiniBoss() -> MiniBossType, TryParseConfigArray(string key) -> Newtonsoft.Json.Linq.JArray, UpdateChancesFromRemoteConfig(), and UpdateDropsFromRemoteConfig().",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": null,
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "Assembly-CSharp.dll metadata v39; TestAccount commit 8991fb9bcfbe309b4d41ec17b021886cec825e58",
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "2026-11-29",
+      "sourceReferences": [
+        "SRC-GRE-D02-TESTACCOUNT-8991FB9B"
+      ],
+      "evidence": [
+        "GRE Audit 03, section 5: complete listed MiniBossController field names and selected method signatures. Type #634."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This candidate describes a declaration recorded in the inspected metadata only.",
+        "It does not establish live runtime behavior, activation conditions, or current game-version applicability.",
+        "The declarations do not establish chance curves, randomization, drop values, remote-config contents, tournament behavior, or whether these methods are invoked in a live build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "source/02_enemies.md",
+        "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+        "auditReference": "audit/03_domain_02_enemies.md",
+        "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+        "metadataFormatVersion": "v39",
+        "typeIndex": 634
+      },
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-D02-TESTACCOUNT-8991FB9B",
+          "sourceName": "GRE Domain 02 Enemies metadata export",
+          "sourceType": "UNKNOWN",
+          "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/1/02_enemies.md",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39",
+          "metadataFormatVersion": "v39",
+          "branchRef": "TestAccount",
+          "inspectedCommit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+          "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-29",
+          "gameVersion": null,
+          "sourceRecord": {
+            "relativePath": "source/02_enemies.md",
+            "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+            "auditReference": "audit/03_domain_02_enemies.md",
+            "auditStatus": "CONTENT REVIEWED; behavioral verification incomplete"
+          },
+          "limitations": [
+            "Metadata format v39 is not a verified game release version.",
+            "The source notes that names are not proof of runtime behavior.",
+            "The source is a repository metadata export; source type remains UNKNOWN pending attribution review."
+          ]
+        }
+      ],
+      "resolvedConflicts": [],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+        "retrievedAt": "2026-11-29"
+      },
+      "stagingStatus": "PENDING_REVIEW"
+    }
+  ],
+  "reviewQueue": {
+    "format": "SAMANTHA_GKB_REVIEW_QUEUE",
+    "formatVersion": 1,
+    "records": [
+      {
+        "stagingRecordId": "GRE-D02-CAND-GRE-D02-ENEMYTYPE-DECLARATION-01",
+        "recordKind": "GRE_CLAIM",
+        "sourceSubject": "EnemyType enum declaration",
+        "sourcePredicate": null,
+        "sourceValue": "The inspected metadata export declares an EnemyType enum with the members None, Basic, Fast, Tank, Boss, Ranged, Protector, Vampire, ScatterMain, ScatterChild, Ray, Saboteur, Commander, and Overcharge.",
+        "sourceVerification": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+        "decision": "PENDING",
+        "canonical": null,
+        "sourceContext": {
+          "recordKind": "GRE_CLAIM",
+          "sourceClaimId": "GRE-D02-ENEMYTYPE-DECLARATION-01",
+          "stagingId": "GRE-D02-CAND-GRE-D02-ENEMYTYPE-DECLARATION-01",
+          "domainSourceLabel": "02 Enemies",
+          "domainCandidate": "enemies",
+          "domainCandidates": [
+            "enemies"
+          ],
+          "domainLabel": "02 Enemies",
+          "subject": "EnemyType enum declaration",
+          "claimText": "The inspected metadata export declares an EnemyType enum with the members None, Basic, Fast, Tank, Boss, Ranged, Protector, Vampire, ScatterMain, ScatterChild, Ray, Saboteur, Commander, and Overcharge.",
+          "classificationCandidate": "OBJECTIVE",
+          "sourceVerificationLabel": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+          "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "sourceGameVersion": null,
+          "sourceSdkVersion": null,
+          "sourceMetadataVersion": "v39",
+          "sourceVersionRef": "Assembly-CSharp.dll metadata v39; TestAccount commit 8991fb9bcfbe309b4d41ec17b021886cec825e58",
+          "sourcePublicationDate": null,
+          "sourceAccessDate": "2026-11-29",
+          "sourceReferences": [
+            "SRC-GRE-D02-TESTACCOUNT-8991FB9B"
+          ],
+          "evidence": [
+            "GRE Audit 03, section 2: “The metadata directly declares these enum member names” followed by the EnemyType member list. Type #317."
+          ],
+          "relatedSourceClaimIds": [],
+          "sourceConflictIds": [],
+          "limitations": [
+            "This candidate describes a declaration recorded in the inspected metadata only.",
+            "It does not establish live runtime behavior, activation conditions, or current game-version applicability.",
+            "Decoded numeric assignments are intentionally excluded from this claim; the audit classifies them as DECODED_CANDIDATE."
+          ],
+          "unknownMetadataFields": [],
+          "sourceRecord": {
+            "relativePath": "source/02_enemies.md",
+            "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+            "auditReference": "audit/03_domain_02_enemies.md",
+            "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+            "metadataFormatVersion": "v39",
+            "typeIndex": 317
+          },
+          "resolvedSources": [
+            {
+              "sourceId": "SRC-GRE-D02-TESTACCOUNT-8991FB9B",
+              "sourceName": "GRE Domain 02 Enemies metadata export",
+              "sourceType": "UNKNOWN",
+              "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/1/02_enemies.md",
+              "sourceVersion": "Assembly-CSharp.dll metadata v39",
+              "metadataFormatVersion": "v39",
+              "branchRef": "TestAccount",
+              "inspectedCommit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+              "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+              "publicationDate": null,
+              "retrievedAt": "2026-11-29",
+              "gameVersion": null,
+              "sourceRecord": {
+                "relativePath": "source/02_enemies.md",
+                "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+                "auditReference": "audit/03_domain_02_enemies.md",
+                "auditStatus": "CONTENT REVIEWED; behavioral verification incomplete"
+              },
+              "limitations": [
+                "Metadata format v39 is not a verified game release version.",
+                "The source notes that names are not proof of runtime behavior.",
+                "The source is a repository metadata export; source type remains UNKNOWN pending attribution review."
+              ]
+            }
+          ],
+          "resolvedConflicts": [],
+          "sourceSnapshot": {
+            "repository": "gamesloricca-afk/SamanthaTheTower",
+            "branch": "TestAccount",
+            "commit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+            "retrievedAt": "2026-11-29"
+          },
+          "stagingStatus": "PENDING_REVIEW"
+        }
+      },
+      {
+        "stagingRecordId": "GRE-D02-CAND-GRE-D02-FLEETTYPE-DECLARATION-01",
+        "recordKind": "GRE_CLAIM",
+        "sourceSubject": "FleetType enum declaration",
+        "sourcePredicate": null,
+        "sourceValue": "The inspected metadata export declares a FleetType enum with the members Saboteur, Commander, and Overcharge.",
+        "sourceVerification": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+        "decision": "PENDING",
+        "canonical": null,
+        "sourceContext": {
+          "recordKind": "GRE_CLAIM",
+          "sourceClaimId": "GRE-D02-FLEETTYPE-DECLARATION-01",
+          "stagingId": "GRE-D02-CAND-GRE-D02-FLEETTYPE-DECLARATION-01",
+          "domainSourceLabel": "02 Enemies",
+          "domainCandidate": "enemies",
+          "domainCandidates": [
+            "enemies"
+          ],
+          "domainLabel": "02 Enemies",
+          "subject": "FleetType enum declaration",
+          "claimText": "The inspected metadata export declares a FleetType enum with the members Saboteur, Commander, and Overcharge.",
+          "classificationCandidate": "OBJECTIVE",
+          "sourceVerificationLabel": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+          "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "sourceGameVersion": null,
+          "sourceSdkVersion": null,
+          "sourceMetadataVersion": "v39",
+          "sourceVersionRef": "Assembly-CSharp.dll metadata v39; TestAccount commit 8991fb9bcfbe309b4d41ec17b021886cec825e58",
+          "sourcePublicationDate": null,
+          "sourceAccessDate": "2026-11-29",
+          "sourceReferences": [
+            "SRC-GRE-D02-TESTACCOUNT-8991FB9B"
+          ],
+          "evidence": [
+            "GRE Audit 03, section 2: FleetType member list. Type #318."
+          ],
+          "relatedSourceClaimIds": [],
+          "sourceConflictIds": [],
+          "limitations": [
+            "This candidate describes a declaration recorded in the inspected metadata only.",
+            "It does not establish live runtime behavior, activation conditions, or current game-version applicability.",
+            "Decoded numeric assignments are intentionally excluded from this claim; the audit classifies them as DECODED_CANDIDATE."
+          ],
+          "unknownMetadataFields": [],
+          "sourceRecord": {
+            "relativePath": "source/02_enemies.md",
+            "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+            "auditReference": "audit/03_domain_02_enemies.md",
+            "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+            "metadataFormatVersion": "v39",
+            "typeIndex": 318
+          },
+          "resolvedSources": [
+            {
+              "sourceId": "SRC-GRE-D02-TESTACCOUNT-8991FB9B",
+              "sourceName": "GRE Domain 02 Enemies metadata export",
+              "sourceType": "UNKNOWN",
+              "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/1/02_enemies.md",
+              "sourceVersion": "Assembly-CSharp.dll metadata v39",
+              "metadataFormatVersion": "v39",
+              "branchRef": "TestAccount",
+              "inspectedCommit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+              "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+              "publicationDate": null,
+              "retrievedAt": "2026-11-29",
+              "gameVersion": null,
+              "sourceRecord": {
+                "relativePath": "source/02_enemies.md",
+                "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+                "auditReference": "audit/03_domain_02_enemies.md",
+                "auditStatus": "CONTENT REVIEWED; behavioral verification incomplete"
+              },
+              "limitations": [
+                "Metadata format v39 is not a verified game release version.",
+                "The source notes that names are not proof of runtime behavior.",
+                "The source is a repository metadata export; source type remains UNKNOWN pending attribution review."
+              ]
+            }
+          ],
+          "resolvedConflicts": [],
+          "sourceSnapshot": {
+            "repository": "gamesloricca-afk/SamanthaTheTower",
+            "branch": "TestAccount",
+            "commit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+            "retrievedAt": "2026-11-29"
+          },
+          "stagingStatus": "PENDING_REVIEW"
+        }
+      },
+      {
+        "stagingRecordId": "GRE-D02-CAND-GRE-D02-DAMAGE-REDUCTION-RESULT-FIELDS-01",
+        "recordKind": "GRE_CLAIM",
+        "sourceSubject": "DamageReductionResult field declarations",
+        "sourcePredicate": null,
+        "sourceValue": "The inspected metadata export records 11 fields on DamageReductionResult: finalDamage, chainThunderBlocked, chronoFieldBlocked, flameBotBlocked, magicOrbBlocked, primordialCollapseBlocked, defensePercentBlocked, defenseAbsoluteBlocked, bastionBlocked, bastionPoolUsed, and incomingDamage.",
+        "sourceVerification": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+        "decision": "PENDING",
+        "canonical": null,
+        "sourceContext": {
+          "recordKind": "GRE_CLAIM",
+          "sourceClaimId": "GRE-D02-DAMAGE-REDUCTION-RESULT-FIELDS-01",
+          "stagingId": "GRE-D02-CAND-GRE-D02-DAMAGE-REDUCTION-RESULT-FIELDS-01",
+          "domainSourceLabel": "02 Enemies",
+          "domainCandidate": "enemies",
+          "domainCandidates": [
+            "enemies"
+          ],
+          "domainLabel": "02 Enemies",
+          "subject": "DamageReductionResult field declarations",
+          "claimText": "The inspected metadata export records 11 fields on DamageReductionResult: finalDamage, chainThunderBlocked, chronoFieldBlocked, flameBotBlocked, magicOrbBlocked, primordialCollapseBlocked, defensePercentBlocked, defenseAbsoluteBlocked, bastionBlocked, bastionPoolUsed, and incomingDamage.",
+          "classificationCandidate": "OBJECTIVE",
+          "sourceVerificationLabel": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+          "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "sourceGameVersion": null,
+          "sourceSdkVersion": null,
+          "sourceMetadataVersion": "v39",
+          "sourceVersionRef": "Assembly-CSharp.dll metadata v39; TestAccount commit 8991fb9bcfbe309b4d41ec17b021886cec825e58",
+          "sourcePublicationDate": null,
+          "sourceAccessDate": "2026-11-29",
+          "sourceReferences": [
+            "SRC-GRE-D02-TESTACCOUNT-8991FB9B"
+          ],
+          "evidence": [
+            "GRE Audit 03, section 4: “The struct declares 11 fields” followed by the complete field list. Type #309."
+          ],
+          "relatedSourceClaimIds": [],
+          "sourceConflictIds": [],
+          "limitations": [
+            "This candidate describes a declaration recorded in the inspected metadata only.",
+            "It does not establish live runtime behavior, activation conditions, or current game-version applicability.",
+            "The field names do not establish field units, whether fields overlap, the order of operations, caps, or a final-damage equation."
+          ],
+          "unknownMetadataFields": [],
+          "sourceRecord": {
+            "relativePath": "source/02_enemies.md",
+            "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+            "auditReference": "audit/03_domain_02_enemies.md",
+            "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+            "metadataFormatVersion": "v39",
+            "typeIndex": 309
+          },
+          "resolvedSources": [
+            {
+              "sourceId": "SRC-GRE-D02-TESTACCOUNT-8991FB9B",
+              "sourceName": "GRE Domain 02 Enemies metadata export",
+              "sourceType": "UNKNOWN",
+              "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/1/02_enemies.md",
+              "sourceVersion": "Assembly-CSharp.dll metadata v39",
+              "metadataFormatVersion": "v39",
+              "branchRef": "TestAccount",
+              "inspectedCommit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+              "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+              "publicationDate": null,
+              "retrievedAt": "2026-11-29",
+              "gameVersion": null,
+              "sourceRecord": {
+                "relativePath": "source/02_enemies.md",
+                "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+                "auditReference": "audit/03_domain_02_enemies.md",
+                "auditStatus": "CONTENT REVIEWED; behavioral verification incomplete"
+              },
+              "limitations": [
+                "Metadata format v39 is not a verified game release version.",
+                "The source notes that names are not proof of runtime behavior.",
+                "The source is a repository metadata export; source type remains UNKNOWN pending attribution review."
+              ]
+            }
+          ],
+          "resolvedConflicts": [],
+          "sourceSnapshot": {
+            "repository": "gamesloricca-afk/SamanthaTheTower",
+            "branch": "TestAccount",
+            "commit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+            "retrievedAt": "2026-11-29"
+          },
+          "stagingStatus": "PENDING_REVIEW"
+        }
+      },
+      {
+        "stagingRecordId": "GRE-D02-CAND-GRE-D02-MINIBOSS-CONTROLLER-DECLARATIONS-01",
+        "recordKind": "GRE_CLAIM",
+        "sourceSubject": "MiniBossController declarations",
+        "sourcePredicate": null,
+        "sourceValue": "The inspected metadata export records MiniBossController with the fields ignoreRemoteConfig, miniBossSetups, tournamentMiniBossSetups, maxWave, miniBossDrops, and miniBossSpawns; it also records methods InitializeMiniBossSpawns(int seed, bool forTournament), TryAddMiniBoss(int chance, int doubleChance, int wave), GetMiniBossChance(int tier, int wave) -> float, GetRandomMiniBoss() -> MiniBossType, TryParseConfigArray(string key) -> Newtonsoft.Json.Linq.JArray, UpdateChancesFromRemoteConfig(), and UpdateDropsFromRemoteConfig().",
+        "sourceVerification": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+        "decision": "PENDING",
+        "canonical": null,
+        "sourceContext": {
+          "recordKind": "GRE_CLAIM",
+          "sourceClaimId": "GRE-D02-MINIBOSS-CONTROLLER-DECLARATIONS-01",
+          "stagingId": "GRE-D02-CAND-GRE-D02-MINIBOSS-CONTROLLER-DECLARATIONS-01",
+          "domainSourceLabel": "02 Enemies",
+          "domainCandidate": "enemies",
+          "domainCandidates": [
+            "enemies"
+          ],
+          "domainLabel": "02 Enemies",
+          "subject": "MiniBossController declarations",
+          "claimText": "The inspected metadata export records MiniBossController with the fields ignoreRemoteConfig, miniBossSetups, tournamentMiniBossSetups, maxWave, miniBossDrops, and miniBossSpawns; it also records methods InitializeMiniBossSpawns(int seed, bool forTournament), TryAddMiniBoss(int chance, int doubleChance, int wave), GetMiniBossChance(int tier, int wave) -> float, GetRandomMiniBoss() -> MiniBossType, TryParseConfigArray(string key) -> Newtonsoft.Json.Linq.JArray, UpdateChancesFromRemoteConfig(), and UpdateDropsFromRemoteConfig().",
+          "classificationCandidate": "OBJECTIVE",
+          "sourceVerificationLabel": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+          "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "sourceGameVersion": null,
+          "sourceSdkVersion": null,
+          "sourceMetadataVersion": "v39",
+          "sourceVersionRef": "Assembly-CSharp.dll metadata v39; TestAccount commit 8991fb9bcfbe309b4d41ec17b021886cec825e58",
+          "sourcePublicationDate": null,
+          "sourceAccessDate": "2026-11-29",
+          "sourceReferences": [
+            "SRC-GRE-D02-TESTACCOUNT-8991FB9B"
+          ],
+          "evidence": [
+            "GRE Audit 03, section 5: complete listed MiniBossController field names and selected method signatures. Type #634."
+          ],
+          "relatedSourceClaimIds": [],
+          "sourceConflictIds": [],
+          "limitations": [
+            "This candidate describes a declaration recorded in the inspected metadata only.",
+            "It does not establish live runtime behavior, activation conditions, or current game-version applicability.",
+            "The declarations do not establish chance curves, randomization, drop values, remote-config contents, tournament behavior, or whether these methods are invoked in a live build."
+          ],
+          "unknownMetadataFields": [],
+          "sourceRecord": {
+            "relativePath": "source/02_enemies.md",
+            "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+            "auditReference": "audit/03_domain_02_enemies.md",
+            "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+            "metadataFormatVersion": "v39",
+            "typeIndex": 634
+          },
+          "resolvedSources": [
+            {
+              "sourceId": "SRC-GRE-D02-TESTACCOUNT-8991FB9B",
+              "sourceName": "GRE Domain 02 Enemies metadata export",
+              "sourceType": "UNKNOWN",
+              "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/1/02_enemies.md",
+              "sourceVersion": "Assembly-CSharp.dll metadata v39",
+              "metadataFormatVersion": "v39",
+              "branchRef": "TestAccount",
+              "inspectedCommit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+              "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+              "publicationDate": null,
+              "retrievedAt": "2026-11-29",
+              "gameVersion": null,
+              "sourceRecord": {
+                "relativePath": "source/02_enemies.md",
+                "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nSelected methods include `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `ApplyStun`, `Spawn`, and `Activate`.\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\n",
+                "auditReference": "audit/03_domain_02_enemies.md",
+                "auditStatus": "CONTENT REVIEWED; behavioral verification incomplete"
+              },
+              "limitations": [
+                "Metadata format v39 is not a verified game release version.",
+                "The source notes that names are not proof of runtime behavior.",
+                "The source is a repository metadata export; source type remains UNKNOWN pending attribution review."
+              ]
+            }
+          ],
+          "resolvedConflicts": [],
+          "sourceSnapshot": {
+            "repository": "gamesloricca-afk/SamanthaTheTower",
+            "branch": "TestAccount",
+            "commit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+            "retrievedAt": "2026-11-29"
+          },
+          "stagingStatus": "PENDING_REVIEW"
+        }
+      }
+    ]
+  },
+  "report": {
+    "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+    "formatVersion": 1,
+    "sourceSnapshot": {
+      "repository": "gamesloricca-afk/SamanthaTheTower",
+      "branch": "TestAccount",
+      "commit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+      "retrievedAt": "2026-11-29"
+    },
+    "counts": {
+      "claimsParsed": 4,
+      "sourcesParsed": 1,
+      "conflictsParsed": 0,
+      "recordsStaged": 4,
+      "pending": 4,
+      "automaticApprovals": 0,
+      "canonicalWrites": 0
+    },
+    "status": "STAGED_NOT_REVIEWED",
+    "limitations": [
+      "Four declaration-only candidate records were prepared from the staged Domain 02 metadata and audit.",
+      "No decoded numeric candidates or runtime hypotheses were converted into claims.",
+      "No review decisions have been recorded and no canonical records have been written."
+    ]
+  }
+}
