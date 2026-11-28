@@ -18,6 +18,15 @@ function evidenceSource(record,evidence){
   const sources=(record.resolvedSources??[]).filter(source=>refs.has(source.sourceId));
   return label?sources.find(source=>(source.sourceName??'').toLowerCase().includes(label)):sources[0];
 }
+function relatedConflictClaims(record,envelope){
+  const ids=new Set(record.relatedSourceClaimIds??[]);
+  for(const conflictId of record.sourceConflictIds??[]){
+    const conflict=(record.resolvedConflicts??[]).find(item=>item.sourceConflictId===conflictId);
+    for(const id of conflict?.relatedSourceClaimIds??[])ids.add(id);
+  }
+  ids.delete(record.sourceClaimId);
+  return [...ids].map(id=>({id,record:(envelope.records??[]).find(item=>item.sourceClaimId===id)}));
+}
 function latestDecisionMap(decisions){
   const latest=new Map();
   for(const decision of decisions)latest.set(decision.stagingRecordId,decision);
@@ -43,6 +52,20 @@ export function renderGreCandidateReviewPacket(envelope,decisions=[]){
     if(decision?.decision==='APPROVE'&&decision.canonical)lines.push('  - Canonical mapping: '+decision.canonical.domain+' / '+decision.canonical.subject+'; claim ID: '+decision.canonical.claimId,'  - Proposed verification status: '+(decision.canonical.verificationStatus??'EXTERNAL-UNVERIFIED'));
     lines.push('');
     lines.push('**Candidate statement**','',record.claimText??'No claim text supplied.','');
+    const linkedClaims=relatedConflictClaims(record,envelope);
+    if(record.recordKind==='GRE_CONFLICT'||linkedClaims.length){
+      lines.push('**Source conflict reports (kept separately)**','');
+      if(record.conflictState)lines.push('- Conflict state: '+record.conflictState);
+      for(const linked of linkedClaims){
+        if(!linked.record){lines.push('- '+linked.id+': linked source claim is not present in this staging envelope.');continue;}
+        lines.push('- **'+linked.id+'** — '+(linked.record.claimText??'No claim text supplied.'));
+        const linkedRefs=new Set(linked.record.sourceReferences??[]);
+        for(const source of linked.record.resolvedSources??[])if(linkedRefs.has(source.sourceId))
+          lines.push('  - '+source.sourceId+' — '+(source.sourceName??'Name not stated')+'; type: '+(source.sourceType??'UNKNOWN')+'; version: '+(source.sourceVersion??'not stated'));
+      }
+      if(record.recordKind==='GRE_CONFLICT')lines.push('- No source is selected as correct; compare each statement in its own source/version context.');
+      lines.push('');
+    }
     lines.push('**Source records**','');
     const refs=new Set(record.sourceReferences??[]);
     for(const source of record.resolvedSources??[])if(refs.has(source.sourceId))lines.push('- **'+source.sourceId+'** — '+(source.sourceName??'Name not stated')+'; type: '+(source.sourceType??'UNKNOWN')+'; version: '+(source.sourceVersion??'not stated')+'; reference: '+(source.sourceReference??'not stated'));
