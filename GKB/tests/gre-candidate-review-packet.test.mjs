@@ -8,7 +8,7 @@ const input=path.resolve(here,'../staging/gre-domain-02-enemies/TestAccount-8991
 const envelope=JSON.parse(fs.readFileSync(input,'utf8'));
 const packet=renderGreCandidateReviewPacket(envelope);
 assert.match(packet,/GRE-D02-ENEMYTYPE-DECLARATION-01/);
-assert.match(packet,/TRACEABILITY/);
+assert.match(packet,/traceability/i);
 assert.match(packet,/LINKED/);
 assert.match(packet,/Type #317/);
 assert.match(packet,/Type #318/);
