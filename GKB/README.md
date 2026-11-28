@@ -216,11 +216,11 @@ npm run test:gre-evidence-link-check
 
 ### GRE candidate evidence review packet
 
-Generate a human-readable packet for staged candidate-claim envelopes. The packet includes each candidate statement, its source records and version context, the cited audit section, the preserved source section text, and the conservative evidence traceability result. It explicitly leaves semantic support and the review decision pending for a human reviewer. It does not approve/reject candidates, resolve source disagreements, change verification status, or write canonical claims.
+Generate human-readable packets for every JSON candidate envelope under `candidate-claims` in the staging tree, plus an aggregate `index.json` report. The packet includes each candidate statement, its source records and version context, the cited audit section, the preserved source section text, and the conservative evidence traceability result. It explicitly leaves semantic support and the review decision pending for a human reviewer. It does not approve/reject candidates, resolve source disagreements, change verification status, or write canonical claims.
 
 Run from `GKB/runtime`:
 
 ```sh
-npm run review:gre-candidate-packet -- ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/candidate-claims/gre-staging.json ../reports/gre-domain-02-review-packet.md
+npm run review:gre-candidate-packet -- ../staging ../reports/gre-candidate-review-packets
 npm run test:gre-candidate-review-packet
 ```
