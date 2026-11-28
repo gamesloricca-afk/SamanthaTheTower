@@ -181,7 +181,7 @@ Planned work:
 - The output identifies the checks performed.
 - The workflow does not modify canonical data as a side effect.
 
-**Status:** IN PROGRESS — added `adapter/gkb-validation.mjs` and `npm run validate:gkb`. It discovers all package `test:*` scripts in deterministic order, runs each directly with Node.js, continues to collect failures, emits a JSON summary, and returns a failing exit code when any test fails. Added focused tests for test discovery and command safety. Awaiting full runner and CI verification.
+**Status:** COMPLETE — `adapter/gkb-validation.mjs` and `npm run validate:gkb` discover all package `test:*` scripts in deterministic order, run each directly with Node.js, continue to collect failures, emit a JSON summary, and return a failing exit code when any test fails. The GKB PR Regression workflow now uses this single command. Focused runner tests and the full workflow passed.
 
 ## Progress tracker
 
@@ -191,7 +191,7 @@ Planned work:
 | 2. Controlled Publishing | COMPLETE | Stage 1 |
 | 3. Search | COMPLETE | Stage 1 |
 | 4. Conflict Display | COMPLETE | Stages 1 and 3 |
-| 5. Validation | IN PROGRESS | Stages 1–4 |
+| 5. Validation | COMPLETE | Stages 1–4 |
 
 Use only these progress labels:
 
@@ -223,11 +223,11 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 
 | 2026-11-29 | 4. Conflict Display — verified | Corrected an escaped-newline syntax error in the new conflict test. Full GKB PR Regression, Origin/SDK Compatibility, and GRE Structural Metadata Inventory then passed. The source-filter test confirms that the other source remains visible as conflict context. | Fix commit: `d3761e43149fdf89f385373de1e641e56d27de84` | GKB PR Regression `46168807046` SUCCESS; Origin and SDK Compatibility `46168807042` SUCCESS; GRE Structural Metadata Inventory `46168807048` SUCCESS. |
 
-| 2026-11-29 | 5. Validation — implementation | Added a consolidated runner and focused discovery tests; package command `validate:gkb` runs every `test:*` script deterministically and reports individual outcomes. Updated GKB README and replaced the duplicated package-test loop in the GKB PR Regression workflow with `npm run validate:gkb`. No canonical data writes are performed. | Commits: `617f0d282574416dc5473edd569af586f54ed198`, `3146d0966ac6c8250db943ae7c0afb06211c9ec6`, `ca4224eedf6ef3eb76104c9e18ed3686c0e177b5`, `d3f4ed50d9041febd100eb587a0f73549f2d9504`, `f164beb6d6d872596230b4b0556402ea445a8d32` | Pending full `validate:gkb` and CI verification. |
+| 2026-11-29 | 5. Validation — implementation | Added a consolidated runner and focused discovery tests; package command `validate:gkb` runs every `test:*` script deterministically and reports individual outcomes. Updated GKB README and replaced the duplicated package-test loop in the GKB PR Regression workflow with `npm run validate:gkb`. No canonical data writes are performed. | Commits: `617f0d282574416dc5473edd569af586f54ed198`, `3146d0966ac6c8250db943ae7c0afb06211c9ec6`, `ca4224eedf6ef3eb76104c9e18ed3686c0e177b5`, `d3f4ed50d9041febd100eb587a0f73549f2d9504`, `f164beb6d6d872596230b4b0556402ea445a8d32` | GKB PR Regression `46169013480` SUCCESS; consolidated `validate:gkb` ran 35 test scripts: 35 passed, 0 failed; Origin/SDK Compatibility `46169013505` SUCCESS. |
 
 ## Immediate next action
 
-Complete Stage 5 verification. Run `npm run validate:gkb` and the GKB PR Regression workflow on the latest branch head. Confirm all `test:*` scripts pass and that the runner exits non-zero on a failing test (covered by runner design and tests). Then mark the implementation plan complete; do not bulk-import additional claims as part of this task.
+The five implementation stages are complete. Next, choose a small set of additional source-backed claims for one domain and process them through staging, review, preview, and explicit publishing. Do not bulk-import. Preserve each fan-made source claim separately and retain any disagreement.
 
 ---
 
