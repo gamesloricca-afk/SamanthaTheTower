@@ -160,7 +160,7 @@ Planned work:
 - Differences are visible and no source is automatically selected as correct.
 - Tests cover at least one multi-source disagreement.
 
-**Status:** NOT STARTED — depends on Stages 1 and 3.
+**Status:** IN PROGRESS — canonical search now groups matching claims by shared conflict ID and includes all canonical members of that conflict, even when a search filter matched only one member. Each source-specific claim retains its wording, provenance, version context, verification status, and limitations. Missing referenced claim IDs are reported. The output explicitly states that no source is selected as correct. Awaiting regression verification.
 
 ### Stage 5 — Validation
 
@@ -190,7 +190,7 @@ Planned work:
 | 1. Canonical Storage | COMPLETE | Existing schema/registry inspection |
 | 2. Controlled Publishing | COMPLETE | Stage 1 |
 | 3. Search | COMPLETE | Stage 1 |
-| 4. Conflict Display | NOT STARTED | Stages 1 and 3 |
+| 4. Conflict Display | IN PROGRESS | Stages 1 and 3 |
 | 5. Validation | NOT STARTED | Stages 1–4 |
 
 Use only these progress labels:
@@ -219,9 +219,11 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 
 | 2026-11-29 | 3. Search — verified | Full GKB PR Regression passed; all package test scripts, including `test:canonical-search`, passed. Origin/SDK compatibility and GRE structural metadata inventory also passed for the implementation/documentation commit. Search reads canonical claim files only; it does not include staging or preview records. | Code/docs commit: `6632ee25dbf97c3dca3c5d7d102ef4b52cb89a57`; progress record: `05b20b2dd6f2ab6dc8851335150126499966f743` | GKB PR Regression `46168527900` SUCCESS; Origin and SDK Compatibility `46168527847` SUCCESS; GRE Structural Metadata Inventory `46168527887` SUCCESS. |
 
+| 2026-11-29 | 4. Conflict Display — implementation | Extended canonical search with `conflictGroups`. When a filtered result belongs to a conflict, all canonical claims sharing that conflict ID are shown, with `matched`/context labels; source-specific wording and provenance remain separate. Missing referenced claim IDs are surfaced. Added tests for source-filter context and no-source-ranking behavior; updated README. | Commits: `c5981d09bace3356434f6fc5e8b76b89eb54d866`, `583b46c97700dc6e1308997b6dd2c695b3099380`, `25ccf202eadb4289d0ea2c193c0eeee77c058d8e` | Pending branch regression. |
+
 ## Immediate next action
 
-Stage 3 is complete. Begin **Stage 4 — Conflict Display**: when search returns claims sharing a conflict ID, present them together while preserving each claim's own wording, provenance, game/source version, verification status, and limitations. Do not rank sources, choose a winner, or merge their claims into one statement.
+Complete Stage 4 verification on the current GKB branch head. Confirm that a search matching only one source still displays every canonical member of that conflict as context, without ranking or choosing a winner. Once regression passes, mark Stage 4 complete. Then begin Stage 5 — Validation: inventory existing checks and add one simple command/workflow that runs canonical record, publisher, search/conflict, and relevant existing regression tests.
 
 ---
 
