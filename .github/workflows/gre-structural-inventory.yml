@@ -1,0 +1,121 @@
+name: Samantha - GRE Structural Metadata Inventory
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - gre-gkb-reconciled
+  pull_request:
+    branches:
+      - GKB
+    paths:
+      - 'GKB/adapter/gre-staging.mjs'
+      - 'GKB/adapter/gre-structural-inventory.mjs'
+      - 'GKB/adapter/gre-structural-lookup.mjs'
+      - 'GKB/adapter/gre-metadata-explorer.mjs'
+      - 'GKB/adapter/gre-evidence-navigator.mjs'
+      - 'GKB/tests/gre-staging.test.mjs'
+      - 'GKB/tests/gre-structural-inventory.test.mjs'
+      - 'GKB/tests/gre-structural-lookup.test.mjs'
+      - 'GKB/tests/gre-metadata-explorer.test.mjs'
+      - 'GKB/tests/gre-evidence-navigator.test.mjs'
+      - '.github/workflows/gre-structural-inventory.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  gre-structural-inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout integration branch
+        uses: actions/checkout@v5
+      - name: Checkout pinned GRE source snapshot
+        uses: actions/checkout@v5
+        with:
+          repository: gamesloricca-afk/SamanthaTheTower
+          ref: 62ae508f3473231b81d27903bdf63e899bb739be
+          path: source-gre
+          persist-credentials: false
+      - name: Verify source commit
+        working-directory: source-gre
+        run: |
+          test "$(git rev-parse HEAD)" = "62ae508f3473231b81d27903bdf63e899bb739be"
+      - name: Checkout pinned SDK staging source
+        uses: actions/checkout@v5
+        with:
+          repository: gamesloricca-afk/SamanthaTheTower
+          ref: 70598235b4ac2fc8783d1a051736fdd17e3aaf53
+          path: source-sdk
+          persist-credentials: false
+      - name: Verify SDK source commit
+        working-directory: source-sdk
+        run: |
+          test "$(git rev-parse HEAD)" = "70598235b4ac2fc8783d1a051736fdd17e3aaf53"
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+      - name: Install pinned GKB runtime dependencies
+        run: npm ci --prefix GKB/runtime --ignore-scripts
+      - name: Install pinned SDK source runtime dependencies
+        run: npm ci --prefix source-sdk/GKB/runtime --ignore-scripts
+      - name: Test pinned SDK assertion staging adapter
+        run: node source-sdk/GKB/tests/sdk-assertion-staging.test.mjs
+      - name: Test pinned SDK assertion triage
+        run: node source-sdk/GKB/tests/sdk-assertion-triage.test.mjs
+      - name: Run GRE staging tests
+        run: node GKB/tests/gre-staging.test.mjs
+      - name: Generate pinned GRE claim staging
+        run: node GKB/adapter/gre-staging.mjs GKB/staging/gre-source-snapshot/TestAccount-62ae508f "$RUNNER_TEMP/gre-staging"
+      - name: Generate pinned TheTowerSDK assertion staging
+        run: node source-sdk/GKB/adapter/sdk-assertion-staging.mjs
+      - name: Triage pinned TheTowerSDK assertions
+        run: node source-sdk/GKB/adapter/sdk-assertion-triage.mjs
+      - name: Preserve SDK staging artifacts for combined index
+        run: |
+          mkdir -p "$RUNNER_TEMP/sdk-source"
+          cp source-sdk/GKB/staging/sdk-assertions.json "$RUNNER_TEMP/sdk-source/sdk-assertions.json"
+          cp source-sdk/GKB/staging/sdk-assertion-triage.json "$RUNNER_TEMP/sdk-source/sdk-assertion-triage.json"
+          cp source-sdk/GKB/staging/sdk-assertion-manual-review-queue.json "$RUNNER_TEMP/sdk-source/sdk-assertion-manual-review-queue.json"
+      - name: Run structural inventory tests
+        run: node GKB/tests/gre-structural-inventory.test.mjs
+      - name: Generate complete GRE structural inventory
+        run: node GKB/adapter/gre-structural-inventory.mjs source-gre "$RUNNER_TEMP/gre-structural-inventory"
+      - name: Test structural lookup and claim references
+        run: node GKB/tests/gre-structural-lookup.test.mjs
+      - name: Test GRE metadata explorer
+        run: node GKB/tests/gre-metadata-explorer.test.mjs
+      - name: Test cross-source evidence navigator
+        run: node GKB/tests/gre-evidence-navigator.test.mjs
+      - name: Build searchable method index and claim references
+        run: node GKB/adapter/gre-structural-lookup.mjs build "$RUNNER_TEMP/gre-structural-inventory" GKB/staging/gre-source-snapshot/TestAccount-62ae508f
+      - name: Build GRE evidence index
+        run: |
+          node GKB/adapter/gre-evidence-navigator.mjs build \
+            --out "$RUNNER_TEMP/gre-structural-inventory/gre-evidence-index.json" \
+            --gre-staging "$RUNNER_TEMP/gre-staging/gre-staging.json" \
+            --sdk-assertions "$RUNNER_TEMP/sdk-source/sdk-assertions.json" \
+            --sdk-triage "$RUNNER_TEMP/sdk-source/sdk-assertion-triage.json" \
+            --gre-dir "$RUNNER_TEMP/gre-structural-inventory"
+      - name: Upload inventory, staging, search index, evidence index, and reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: samantha-gre-structural-inventory-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/gre-structural-inventory/gre-types.jsonl
+            ${{ runner.temp }}/gre-structural-inventory/gre-methods.jsonl
+            ${{ runner.temp }}/gre-structural-inventory/gre-domain-memberships.jsonl
+            ${{ runner.temp }}/gre-structural-inventory/gre-structural-inventory-report.json
+            ${{ runner.temp }}/gre-structural-inventory/gre-method-search-index.jsonl
+            ${{ runner.temp }}/gre-structural-inventory/gre-claim-method-links.jsonl
+            ${{ runner.temp }}/gre-structural-inventory/gre-structural-lookup-report.json
+            ${{ runner.temp }}/gre-structural-inventory/gre-evidence-index.json
+            ${{ runner.temp }}/gre-staging/gre-staging.json
+            ${{ runner.temp }}/gre-staging/gre-import-report.json
+            ${{ runner.temp }}/sdk-source/sdk-assertions.json
+            ${{ runner.temp }}/sdk-source/sdk-assertion-triage.json
+            ${{ runner.temp }}/sdk-source/sdk-assertion-manual-review-queue.json
+          if-no-files-found: error
+          retention-days: 30
