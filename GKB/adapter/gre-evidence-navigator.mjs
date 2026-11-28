@@ -366,6 +366,9 @@ export function formatEvidenceSearch(result) {
     lines.push('', '[' + (index + 1) + '] ' + entry.sourceFamily + ' — ' + (entry.subject ?? entry.evidenceId));
     if (entry.statement) lines.push('Statement: ' + entry.statement);
     lines.push('Source: ' + sourceSummary(entry));
+    for (const source of entry.sources ?? []) {
+      for (const detail of sourceDetails(source)) lines.push('  ' + detail);
+    }
     if (entry.gameVersion) lines.push('Game version: ' + entry.gameVersion);
     if (entry.sdkVersion) lines.push('SDK version: ' + entry.sdkVersion);
     lines.push('Samantha status: ' + (entry.verificationStatus ?? 'NOT_RECORDED'));
