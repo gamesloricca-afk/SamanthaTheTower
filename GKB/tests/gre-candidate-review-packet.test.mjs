@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {renderGreCandidateReviewPacket} from '../adapter/gre-candidate-review-packet.mjs';
+import {generateGreCandidateReviewPackets,renderGreCandidateReviewPacket} from '../adapter/gre-candidate-review-packet.mjs';
 const here=path.dirname(fileURLToPath(import.meta.url));
 const input=path.resolve(here,'../staging/gre-domain-02-enemies/TestAccount-8991fb9b/candidate-claims/gre-staging.json');
 const envelope=JSON.parse(fs.readFileSync(input,'utf8'));
@@ -18,4 +19,24 @@ assert.match(packet,/NOT ASSESSED/);
 assert.match(packet,/PENDING HUMAN REVIEW/);
 assert.match(packet,/does not mean the evidence semantically proves the full claim/i);
 assert.match(packet,/metadata v39/);
-console.log(JSON.stringify({test:'GRE candidate review packet',status:'PASSED',claims:envelope.records.length,containsSourceSections:true,containsTraceability:true,semanticReviewRequired:true,decisionsCreated:0,canonicalWrites:0},null,2));
+
+const temp=fs.mkdtempSync(path.join(os.tmpdir(),'gre-candidate-packets-'));
+try{
+  const staging=path.join(temp,'staging');
+  const candidateDir=path.join(staging,'domain-02','candidate-claims');
+  const output=path.join(temp,'output');
+  fs.mkdirSync(candidateDir,{recursive:true});
+  fs.writeFileSync(path.join(candidateDir,'valid.json'),JSON.stringify(envelope));
+  fs.writeFileSync(path.join(candidateDir,'malformed.json'),'{invalid');
+  fs.writeFileSync(path.join(staging,'unrelated.json'),'{}');
+  const report=generateGreCandidateReviewPackets(staging,output);
+  assert.equal(report.counts.files,2);
+  assert.equal(report.counts.generated,1);
+  assert.equal(report.counts.needsAttention,1);
+  assert.equal(report.counts.claims,4);
+  assert.ok(fs.existsSync(path.join(output,'domain-02','candidate-claims','valid.md')));
+  assert.ok(fs.existsSync(path.join(output,'index.json')));
+  const saved=JSON.parse(fs.readFileSync(path.join(output,'index.json'),'utf8'));
+  assert.equal(saved.counts.generated,1);
+}finally{fs.rmSync(temp,{recursive:true,force:true});}
+console.log(JSON.stringify({test:'GRE candidate review packet',status:'PASSED',claims:envelope.records.length,batchFiles:2,generated:1,malformedHandled:1,unrelatedFilesIgnored:true,containsSourceSections:true,containsTraceability:true,semanticReviewRequired:true,decisionsCreated:0,canonicalWrites:0},null,2));
