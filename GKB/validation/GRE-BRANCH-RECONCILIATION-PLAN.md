@@ -128,4 +128,11 @@ The existing `GRE/AUDIT/52_gkb_gre_sdk_integration_readiness.md` records an olde
 - GRE staging adapter workflow now runs on relevant pushes to `GKB`, in addition to PR checks and manual dispatch.
 - GRE structural inventory workflow now runs on `GKB` pushes affecting GKB content, in addition to integration-branch pushes and PR checks.
 
-**NOT YET VERIFIED:** the newly added post-merge push-triggered workflows must complete successfully on the resulting GKB commit. PR-head tests passed before merge, but are not a substitute for observing these post-merge runs.
+**VERIFIED:** the newly added push-triggered workflows completed successfully after the merge.
+
+- GKB PR Regression on final validation commit `2aa5569603925b6c52e661eec2f2d0ff35297022`: PASS ([run 46161684887](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46161684887)). The job ran every package `test:*` script and completed the SDK knowledge-graph validation.
+- GRE Structural Metadata Inventory on the same commit: PASS ([run 46161684917](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46161684917)).
+- GKB Origin and SDK Compatibility on the same commit: PASS ([run 46161684933](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46161684933)).
+- GRE Staging Adapter after enabling the GKB push trigger: PASS ([run 46161676699](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46161676699), commit `266e33c13b1623edbed7a05e83620019150cb33c`). The GRE staging code and source snapshot were unchanged by later CI/documentation-only commits.
+
+All four workflow results are successful. These checks validate code structure, schemas, staging, and compatibility; they do not establish the truth of any game-mechanics assertion.
