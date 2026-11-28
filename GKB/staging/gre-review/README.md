@@ -20,6 +20,16 @@ This directory is reserved for reviewer-authored GRE decisions. The generated st
 
 5. Commit the append-only `decisions.jsonl` to the integration branch so the reviewer, date, note, and each decision revision remain traceable in Git history.
 
+## Explicit canonical publishing
+
+After generating and inspecting a GRE controlled-import preview, canonical writes require a separate explicit command. Run from `GKB/runtime`:
+
+```sh
+npm run publish:canonical -- --publish ../staging/gre-import/gre-controlled-import-preview.json --report ../reports/gre-canonical-publish-report.json
+```
+
+Choose a new report filename for each run; the report command does not overwrite an existing report. The publisher rechecks the embedded APPROVE decision by rebuilding the claim from its preserved GRE staging record, validates the canonical schema and domain, limits the batch to 25, and refuses duplicate IDs or overwrites. It does not change verification status. Review and preview remain non-writing operations.
+
 ## Decision log rules
 
 - Allowed decisions: `APPROVE`, `REJECT`, `DEFER`.
