@@ -191,3 +191,11 @@ npm run review:gre-candidates -- ../staging/gre-domain-02-enemies/TestAccount-89
 The triage checks envelope format, source registry completeness, unique claim/staging IDs, source-reference resolution, binary identity consistency, required evidence and limitations, domain/classification/status fields, and preservation of unknown fields. It reports `READY_FOR_HUMAN_REVIEW`, `READY_FOR_HUMAN_REVIEW_WITH_NOTES`, or `NEEDS_ATTENTION`. Warnings remain visible; unknown fields are not removed.
 
 This is administrative/structural automation only. It does not judge whether a claim is true, rank fan-made sources, resolve disagreements, create APPROVE/REJECT/DEFER decisions, change verification statuses, or write canonical claims. Human review and the existing explicit controlled-publishing gate remain required.
+
+Batch triage of every staged GRE candidate envelope under `GKB/staging/**/candidate-claims/*.json`:
+
+```sh
+npm run review:gre-candidates:all
+```
+
+The batch report summarizes file, claim, and source counts plus readiness totals. A malformed or structurally invalid candidate is reported as `NEEDS_ATTENTION`; it does not stop the remaining files from being inspected. The CI workflow runs this batch command so new candidate envelopes are included without adding a hard-coded path. This remains structural triage only; decisions and canonical publishing stay explicit and separate.
