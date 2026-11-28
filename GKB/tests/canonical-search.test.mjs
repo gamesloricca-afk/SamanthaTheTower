@@ -1,0 +1,90 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
+
+const temporary=fs.mkdtempSync(path.join(os.tmpdir(),'samantha-canonical-search-'));
+const domainsRoot=path.join(temporary,'domains');
+const stagingRoot=path.join(temporary,'staging');
+function write(domain,id,record){
+  const directory=path.join(domainsRoot,domain,'claims');
+  fs.mkdirSync(directory,{recursive:true});
+  fs.writeFileSync(path.join(directory,id+'.json'),JSON.stringify(record,null,2));
+}
+const base={
+  domain:'enemies',classification:'OBJECTIVE',applicableGameVersion:null,
+  provenance:[{
+    sourceType:'COMMUNITY',sourceName:'Tower Hub — Enemies',
+    sourceReference:'https://example.invalid/enemies',sourceVersion:'snapshot-2026-11',
+    publicationDate:null,retrievedAt:'2026-11-28',
+    evidence:'Example source evidence.',limitations:['Example source limitation.']
+  }],
+  limitations:[]
+};
+write('enemies','SEARCH-001',{
+  ...base,claimId:'SEARCH-001',subject:'Fleet population cap',
+  claim:'Source A reports Fleet does not count toward Normal cap.',
+  verificationStatus:'CONFLICTING',
+  conflict:{conflictId:'CONFLICT-FLEET-CAP',status:'OPEN',note:'Sources disagree.',relatedClaimIds:['SEARCH-002']},
+  relatedClaims:['SEARCH-002']
+});
+write('enemies','SEARCH-002',{
+  ...base,claimId:'SEARCH-002',subject:'Fleet population cap',
+  claim:'Source B reports Fleet counts toward Normal cap.',
+  verificationStatus:'CONFLICTING',
+  provenance:[{...base.provenance[0],sourceName:'Towerstats'}],
+  conflict:{conflictId:'CONFLICT-FLEET-CAP',status:'OPEN',note:'Sources disagree.',relatedClaimIds:['SEARCH-001']},
+  relatedClaims:['SEARCH-001']
+});
+write('workshop','SEARCH-003',{
+  ...base,domain:'workshop',claimId:'SEARCH-003',subject:'Attack speed',
+  claim:'Attack speed research increases attack speed.',verificationStatus:'EXTERNAL-UNVERIFIED',
+  provenance:[{...base.provenance[0],sourceName:'SDK catalog',sdkPackage:'thetowersdk',sdkVersion:'0.14.1'}]
+});
+fs.mkdirSync(stagingRoot,{recursive:true});
+fs.writeFileSync(path.join(stagingRoot,'not-canonical.json'),JSON.stringify({claimId:'STAGED-001',claim:'Fleet staged data'}));
+
+const all=searchCanonicalClaims({domainsRoot});
+assert.equal(all.totalMatches,3);
+assert.equal(all.results.length,3);
+assert.ok(all.results.every(item=>!item.claimId.startsWith('STAGED')));
+assert.equal(all.results[0].claimId,'SEARCH-001','results are deterministically sorted');
+const text=searchCanonicalClaims({domainsRoot,query:'fleet'});
+assert.equal(text.totalMatches,2);
+const byDomain=searchCanonicalClaims({domainsRoot,domain:'ENEMIES'});
+assert.equal(byDomain.totalMatches,2);
+const bySubject=searchCanonicalClaims({domainsRoot,subject:'population CAP'});
+assert.equal(bySubject.totalMatches,2);
+const bySource=searchCanonicalClaims({domainsRoot,source:'towerstats'});
+assert.deepEqual(bySource.results.map(item=>item.claimId),['SEARCH-002']);
+const byStatus=searchCanonicalClaims({domainsRoot,status:'CONFLICTING'});
+assert.equal(byStatus.totalMatches,2);
+const noResults=searchCanonicalClaims({domainsRoot,query:'does-not-exist'});
+assert.equal(noResults.totalMatches,0);
+assert.deepEqual(noResults.results,[]);
+const limited=searchCanonicalClaims({domainsRoot,limit:1});
+assert.equal(limited.totalMatches,3);
+assert.equal(limited.returnedCount,1);
+assert.equal(limited.truncated,true);
+assert.equal(text.results[0].conflict.conflictId,'CONFLICT-FLEET-CAP');
+assert.equal(text.results[0].provenance[0].sourceName,'Tower Hub — Enemies');
+assert.throws(()=>searchCanonicalClaims({domainsRoot,limit:0}),/limit/);
+assert.throws(()=>searchCanonicalClaims({domainsRoot,query:null}),/must be a string/);
+
+fs.rmSync(temporary,{recursive:true,force:true});
+console.log(JSON.stringify({
+  test:'Samantha GKB Canonical Search',
+  status:'PASSED',
+  canonicalOnly:true,
+  querySearch:true,
+  domainFilter:true,
+  subjectFilter:true,
+  sourceFilter:true,
+  statusFilter:true,
+  noResult:true,
+  conflictAndProvenanceReturned:true,
+  deterministicOrder:true,
+  limitHandling:true
+},null,2));
