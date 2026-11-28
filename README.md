@@ -143,6 +143,59 @@ When multiple fan-made sources provide different values or explanations:
 
 Source authority and publication date should be recorded separately. Newer information is not automatically more authoritative.
 
+### 3.4 GRE — Game Reverse Engineering
+
+GRE investigates game mechanics by examining available code, metadata, documentation, and other traceable technical evidence. Its purpose is to assess claims and explain what each inspected source supports—not to manufacture certainty where evidence is unavailable.
+
+#### 3.4.1 Evidence Levels
+
+GRE must distinguish these evidence levels:
+
+1. **Declarations and metadata** — classes, methods, properties, parameters, constants, signatures, and data structures. These establish what the inspected source declares, not necessarily what the game does.
+2. **Source implementation and control flow** — the logic present in the inspected code, including visible conditions, call order, calculations, and dependencies. This supports conclusions about that source implementation only.
+3. **Live runtime behavior** — behavior observed or measured in an identified running game version under documented conditions. This requires access to the relevant live game build and a reproducible test or observation.
+
+Evidence at one level must not be presented as proof of a higher level. In particular, declarations do not prove execution, and static source inspection does not by itself prove behavior in the live game.
+
+#### 3.4.2 No Live Game Access
+
+When Samantha does not have access to a live game version, GRE must state that runtime behavior was **NOT TESTED** or is **UNVERIFIABLE with the available evidence**.
+
+This limitation does not invalidate source inspection. GRE may still document what an SDK, repository, decompiled source, or other inspected material declares or implements. However:
+
+- An SDK implementation proves only what that inspected SDK version contains or does.
+- SDK behavior must not automatically be treated as identical to the live game's behavior.
+- A source-level calculation or call sequence must not be described as experimentally confirmed in-game.
+- Runtime-dependent conditions, timing, server-side behavior, and actual game outcomes remain unconfirmed unless supported by suitable runtime evidence.
+- Missing runtime access must be recorded as a limitation, not filled with assumptions.
+
+#### 3.4.3 GRE Finding Outcomes
+
+GRE reports should use simple, descriptive outcomes:
+
+- **SOURCE-SUPPORTED** — the stated conclusion is directly supported by the inspected source at the identified evidence level.
+- **CONFLICTING** — inspected sources or documented observations provide different claims; preserve each source and its evidence.
+- **INCONCLUSIVE** — the available material does not establish the claim.
+- **RUNTIME-NOT-TESTED** — live behavior has not been tested or observed.
+
+These are GRE assessment outcomes, not replacements for the GKB claim verification statuses. A source-supported GRE finding does not automatically make a GKB claim **VERIFIED**.
+
+#### 3.4.4 Provenance and Reporting
+
+Every material GRE finding should preserve, where available:
+
+- Finding ID and related claim IDs.
+- Inspected source name, URL or repository, exact version or commit, and inspection date.
+- Game version/build context, separately from SDK or tool version.
+- Relevant file paths, symbols, code locations, and supporting excerpts.
+- Evidence level and reasoning.
+- Conditions, assumptions, unknowns, and limitations.
+- Conflicting sources or findings.
+
+If the inspected material does not identify a game version/build, record it as unknown. Do not infer that the source corresponds to the current live game.
+
+GRE findings do not silently rewrite GKB claims. Conflicting fan-made sources should remain visible with their respective provenance; Samantha does not need to select one as correct merely because a conflict exists.
+
 ---
 
 ## 4. Player Account Input
