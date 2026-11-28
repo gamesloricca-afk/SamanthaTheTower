@@ -90,6 +90,7 @@ export function searchCanonicalClaims({
   }
   if(!Number.isInteger(limit)||limit<1||limit>1000)throw new RangeError('limit must be an integer from 1 to 1000');
   const matchesFound=[];
+  const allRecords=[];
   const ids=new Set();
   for(const item of walkCanonicalClaims(domainsRoot)){
     let record;
@@ -104,18 +105,38 @@ export function searchCanonicalClaims({
       throw new Error('Canonical filename does not match claimId: '+item.relativeFile);
     if(ids.has(record.claimId))throw new Error('Duplicate canonical claimId found during search: '+record.claimId);
     ids.add(record.claimId);
-    if(matches(record,{query,domain,subject,source,status}))
-      matchesFound.push(projectResult(record,item.relativeFile));
+    const projected=projectResult(record,item.relativeFile);
+    allRecords.push(projected);
+    if(matches(record,{query,domain,subject,source,status}))matchesFound.push(projected);
   }
-  matchesFound.sort((a,b)=>a.domain.localeCompare(b.domain)||a.claimId.localeCompare(b.claimId));
+  const sortClaims=(a,b)=>a.domain.localeCompare(b.domain)||a.claimId.localeCompare(b.claimId);
+  matchesFound.sort(sortClaims);
+  allRecords.sort(sortClaims);
+  const results=matchesFound.slice(0,limit);
+  const matchedIds=new Set(results.map(record=>record.claimId));
+  const conflictIds=new Set(results.map(record=>record.conflict?.conflictId).filter(Boolean));
+  const conflictGroups=[...conflictIds].sort().map(conflictId=>{
+    const claims=allRecords.filter(record=>record.conflict?.conflictId===conflictId);
+    const referencedIds=new Set(claims.flatMap(record=>record.conflict?.relatedClaimIds??[]));
+    const presentIds=new Set(claims.map(record=>record.claimId));
+    return {
+      conflictId,
+      status:claims[0]?.conflict?.status??'UNKNOWN',
+      note:claims[0]?.conflict?.note??null,
+      matchedClaimIds:claims.filter(record=>matchedIds.has(record.claimId)).map(record=>record.claimId),
+      claims:claims.map(record=>({...record,matched:matchedIds.has(record.claimId)})),
+      missingRelatedClaimIds:[...referencedIds].filter(id=>!presentIds.has(id)).sort()
+    };
+  });
   return {
     format:'SAMANTHA_GKB_CANONICAL_SEARCH_RESULTS',
     formatVersion:1,
     filters:{query,domain,subject,source,status},
     totalMatches:matchesFound.length,
-    returnedCount:Math.min(matchesFound.length,limit),
+    returnedCount:results.length,
     truncated:matchesFound.length>limit,
-    results:matchesFound.slice(0,limit)
+    results,
+    conflictGroups
   };
 }
 function parseArgs(args){
@@ -154,8 +175,8 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
     else if(result.results.length===0)console.log('No canonical claims matched the supplied filters.');
     else{
       console.log('Canonical claims: '+result.returnedCount+'/'+result.totalMatches+(result.truncated?' (limited)':''));
-      for(const record of result.results){
-        console.log('\n['+record.claimId+'] '+record.domain+' — '+record.verificationStatus);
+      const printRecord=(record,contextOnly=false)=>{
+        console.log('\n['+record.claimId+'] '+record.domain+' — '+record.verificationStatus+(contextOnly?' (conflict context)':''));
         console.log('Subject: '+record.subject);
         console.log('Claim: '+record.claim);
         console.log('Classification: '+record.classification);
@@ -169,15 +190,24 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
           if(source.evidence)console.log('Evidence: '+source.evidence);
           for(const limitation of source.limitations??[])console.log('Source limitation: '+limitation);
         }
-        if(record.conflict){
-          console.log('Conflict: '+record.conflict.conflictId+' ['+record.conflict.status+']');
-          if(record.conflict.note)console.log('Conflict note: '+record.conflict.note);
-          console.log('Related claims: '+record.conflict.relatedClaimIds.join(', '));
-        }
+        if(record.conflict?.relatedClaimIds?.length)console.log('Related claims: '+record.conflict.relatedClaimIds.join(', '));
         if(record.relatedClaims.length&&!record.conflict)console.log('Related claims: '+record.relatedClaims.join(', '));
         for(const limitation of record.limitations)console.log('Limitation: '+limitation);
         console.log('File: '+record.file);
+      };
+      const groupedIds=new Set();
+      for(const group of result.conflictGroups){
+        console.log('\n=== SOURCE CONFLICT: '+group.conflictId+' ['+group.status+'] ===');
+        if(group.note)console.log(group.note);
+        console.log('Each source report is shown separately; no source is selected as correct.');
+        for(const record of group.claims){
+          groupedIds.add(record.claimId);
+          printRecord(record,!record.matched);
+        }
+        if(group.missingRelatedClaimIds.length)
+          console.log('Referenced claims not found in canonical storage: '+group.missingRelatedClaimIds.join(', '));
       }
+      for(const record of result.results)if(!groupedIds.has(record.claimId))printRecord(record);
       if(result.truncated)console.log('\nUse --limit to display more results.');
     }
   }catch(error){
