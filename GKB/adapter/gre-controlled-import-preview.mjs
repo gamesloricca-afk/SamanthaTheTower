@@ -17,13 +17,13 @@ const decisionSchema=JSON.parse(fs.readFileSync(path.join(ROOT,'schema/review-de
 const validateDecision=new Ajv2020({allErrors:true,strict:false,validateFormats:false}).compile(decisionSchema);
 
 function validDate(value){
-  if(typeof value!=='string'||!/^\\d{4}-\\d{2}-\\d{2}$/.test(value))return false;
+  if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;
   const date=new Date(value+'T00:00:00.000Z');
   return !Number.isNaN(date.getTime())&&date.toISOString().slice(0,10)===value;
 }
 export function parseGreDecisionLog(text){
   if(typeof text!=='string')throw new TypeError('Decision log must be UTF-8 text');
-  return text.split(/\\r?\\n/).filter(line=>line.trim()).map((line,index)=>{
+  return text.split(/\r?\n/).filter(line=>line.trim()).map((line,index)=>{
     try{return JSON.parse(line);}
     catch(error){throw new Error('Invalid GRE decision JSONL at line '+(index+1)+': '+error.message);}
   });
@@ -93,7 +93,7 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
     const decisions=parseGreDecisionLog(fs.readFileSync(decisionsPath,'utf8'));
     const preview=buildGreControlledImportPreview({staging,decisions});
     fs.mkdirSync(path.dirname(path.resolve(outputPath)),{recursive:true});
-    fs.writeFileSync(outputPath,JSON.stringify(preview,null,2)+'\\n');
+    fs.writeFileSync(outputPath,JSON.stringify(preview,null,2)+'\n');
     console.log(JSON.stringify({
       status:'PREVIEW_READY',decisionHistoryCount:preview.decisionHistoryCount,
       latestDecisionCount:preview.latestDecisionCount,approvedCount:preview.approvedCount,
