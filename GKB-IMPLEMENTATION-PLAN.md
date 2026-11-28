@@ -94,7 +94,7 @@ Planned work:
 
 **Not included in this stage:** publishing automation, general search, a conflict UI, or the final consolidated workflow.
 
-**Status:** IN PROGRESS — storage layout and two example claim records are committed; the official Fleet Support spawn-cap claim is now VERIFIED from the v28.3 patch notes, and the current GKB PR Regression workflow passes. The Tower Hub category reference remains inaccessible, and source-disagreement representation still needs a final review.
+**Status:** COMPLETE — canonical storage is established; five Enemies claim records validate against the existing schema; the Fleet population disagreement is preserved as three source-specific `CONFLICTING` records linked by one open conflict; and the focused canonical-record test plus the full GKB PR Regression workflow pass. The enemy-category claim records exactly what the opened Tower Hub guide states, without presenting it as an official developer taxonomy.
 
 ### Stage 2 — Controlled Publishing
 
@@ -187,7 +187,7 @@ Planned work:
 
 | Stage | Status | Depends on |
 |---|---|---|
-| 1. Canonical Storage | IN PROGRESS | Existing schema/registry inspection |
+| 1. Canonical Storage | COMPLETE | Existing schema/registry inspection |
 | 2. Controlled Publishing | NOT STARTED | Stage 1 |
 | 3. Search | NOT STARTED | Stage 1 |
 | 4. Conflict Display | NOT STARTED | Stages 1 and 3 |
@@ -207,11 +207,11 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 | Date | Stage | Change / result | Commit or PR | Checks |
 |---|---|---|---|---|
 | 2026-11-28 | Plan | Created this staged implementation plan. | 8637047ec27958a6f2f155a7173cf5cfe1a4eb01 | Not run |
-| 2026-11-28 | 1. Canonical Storage | Added two Enemies example claim records and a schema/domain test. Directly inspected the official v28.3 patch notes and upgraded `GKB-ENEMIES-0001` to VERIFIED within the source's stated scope. `GKB-ENEMIES-0002` remains EXTERNAL-UNVERIFIED because the cited Tower Hub page could not be fetched. | 1f40a0244af86fa1e8637f02a4692247de2d4202; 62c3fb96eb8625082c28f2cb06aee1f6313b92f3; bf53e71dd9af6ea354b62926e3a2aaca30178f36; cef6b269059ba2834838b65a066a3be23b7ffa62; 93b04b135ca1d21b91446e25e82787c917292905; ef5df8a32b04c0a26b85cbfc30a29b91dee900e0; 7efb0ece0c04b75a788f89eb9935b0dc0dbb072e; 2717b439cf4859628623af89884451160547158a | GKB PR Regression passed on current commit `2717b439cf4859628623af89884451160547158a` (workflow run `46166200638`); all `test:*` scripts and subsequent regression steps succeeded. Origin/SDK compatibility workflow also passed (workflow run `46166200635`). |
+| 2026-11-28 | 1. Canonical Storage | Completed Enemies canonical example with five claim records. Verified the Fleet Support spawn-cap statement against v28.3 patch notes; verified only that Tower Hub's opened guide states the four-category grouping; added three source-specific conflicting records for Fleet/Normal cap reports (including two different Tower Hub page snapshots and Towerstats); added explicit test assertions for conflict preservation. | Commits: `2717b439cf4859628623af89884451160547158a`, `0ba7fa0c5c7ac42a78467f7dfe4e1bc6572d8e52`, `a5555ffacddf44fc4f02510e7d8c60169a839d14`, `fc604358666698975fa4227e6e599ca44a6845d6`, `254885d0e283c921f99c4a30d0ff4983f0afffa6`, `2478f85c666e1af3baa2a7b59c44298b813b717e` | Focused canonical-record test and all `test:*` scripts passed in GKB PR Regression run `46166504789` on commit `2478f85c666e1af3baa2a7b59c44298b813b717e`; origin/SDK compatibility workflow was also triggered for the same commit. |
 
 ## Immediate next action
 
-Continue **Stage 1 only**: inspect an accessible source for the second Enemies category claim, and review the Fleet main-population disagreement in the draft so that competing fan-made reports are preserved as separate source claims if they are promoted into canonical storage. The current GKB PR Regression run passes. Do not begin Stage 2 until the remaining Stage 1 review is complete.
+Stage 1 is complete. The next planned task is **Stage 2 — Controlled Publishing**: inspect the existing GRE approved-preview output and decision format, then design the smallest explicit publish operation with schema/domain validation, duplicate protection, safe no-overwrite behavior, and a clear report. Preview must remain non-writing. Do not begin Stage 3 during Stage 2.
 
 ---
 
