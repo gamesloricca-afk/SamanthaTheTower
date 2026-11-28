@@ -53,7 +53,9 @@ assert.throws(()=>buildGreControlledImportPreview({staging,decisions:[badConflic
 assert.throws(()=>buildGreControlledImportPreview({staging,decisions:[{...approve,stagingRecordId:'missing'}]}),/references missing GRE staging record/);
 assert.throws(()=>parseGreDecisionLog('{"broken":\n'),/Invalid GRE decision JSONL at line 1/);
 assert.throws(()=>buildGreControlledImportPreview({staging,decisions:[{...approve,reviewedAt:'2026-02-30'}]}),/Invalid reviewedAt date/);
-assert.throws(()=>buildGreControlledImportPreview({staging,decisions:[approve, {...approve,canonical:{...canonical,claimId:'TEST-GRE-CONTROLLED-001'}}]}),/Duplicate canonical claimId/);
+const secondRecord=staging.records.find(item=>item.recordKind==='GRE_CLAIM'&&item.sourceClaimId==='CLM-D04-DR-003');
+const secondApprove={...approve,stagingRecordId:secondRecord.stagingId};
+assert.throws(()=>buildGreControlledImportPreview({staging,decisions:[approve,secondApprove]}),/Duplicate canonical claimId/);
 
 const batchRecords=Array.from({length:26},(_,index)=>({...record,stagingId:'synthetic-stage-'+index}));
 const batchStaging={...staging,records:batchRecords};
