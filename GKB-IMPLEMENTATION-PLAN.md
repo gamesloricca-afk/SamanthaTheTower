@@ -207,7 +207,7 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 | Date | Stage | Change / result | Commit or PR | Checks |
 |---|---|---|---|---|
 | 2026-11-28 | Plan | Created this staged implementation plan. | 8637047ec27958a6f2f155a7173cf5cfe1a4eb01 | Not run |
-| 2026-11-28 | 1. Canonical Storage | Added two Enemies example claim records under the agreed JSON layout; added a focused schema/domain test and `test:canonical-records` package script. | 1f40a0244af86fa1e8637f02a4692247de2d4202; 62c3fb96eb8625082c28f2cb06aee1f6313b92f3; bf53e71dd9af6ea354b62926e3a2aaca30178f36; cef6b269059ba2834838b65a066a3be23b7ffa62; 93b04b135ca1d21b91446e25e82787c917292905; ef5df8a32b04c0a26b85cbfc30a29b91dee900e0 | NOT RUN in this task; verify through GKB regression CI before marking Stage 1 complete |
+| 2026-11-28 | 1. Canonical Storage | Added two Enemies example claim records under the agreed JSON layout; added a focused schema/domain test and `test:canonical-records` package script. | 1f40a0244af86fa1e8637f02a4692247de2d4202; 62c3fb96eb8625082c28f2cb06aee1f6313b92f3; bf53e71dd9af6ea354b62926e3a2aaca30178f36; cef6b269059ba2834838b65a066a3be23b7ffa62; 93b04b135ca1d21b91446e25e82787c917292905; ef5df8a32b04c0a26b85cbfc30a29b91dee900e0; 7efb0ece0c04b75a788f89eb9935b0dc0dbb072e | NOT RUN in this task; verify through GKB regression CI before marking Stage 1 complete |
 
 ## Immediate next action
 
