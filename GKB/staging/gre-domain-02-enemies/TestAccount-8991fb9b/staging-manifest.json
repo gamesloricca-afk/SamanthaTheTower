@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0",
+  "stagingId": "GRE-D02-TESTACCOUNT-8991FB9B",
+  "status": "STAGED_NOT_REVIEWED",
+  "purpose": "Read-only evidence handoff for GKB Domain 02 (Enemies).",
+  "source": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+    "sourceBinaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+    "metadataFormat": "v39",
+    "gameReleaseVersion": "NOT_IDENTIFIED"
+  },
+  "target": {
+    "branch": "GKB",
+    "baseCommit": "460c99a74970a5677f087a4f1eddf4ce2ddba8c4",
+    "path": "GKB/staging/gre-domain-02-enemies/TestAccount-8991fb9b"
+  },
+  "artifacts": [
+    {
+      "sourcePath": "GRE/1/02_enemies.json",
+      "stagedPath": "GKB/staging/gre-domain-02-enemies/TestAccount-8991fb9b/source/02_enemies.json",
+      "blobSha": "4e2419bbb156bac83e343ffdc9a5a7dcff3ae4b0",
+      "bytes": 299937
+    },
+    {
+      "sourcePath": "GRE/1/02_enemies.md",
+      "stagedPath": "GKB/staging/gre-domain-02-enemies/TestAccount-8991fb9b/source/02_enemies.md",
+      "blobSha": "73674dd08de172fc4da63a6524d4a2ffb3bc2610",
+      "bytes": 8253
+    },
+    {
+      "sourcePath": "GRE/AUDIT/03_domain_02_enemies.md",
+      "stagedPath": "GKB/staging/gre-domain-02-enemies/TestAccount-8991fb9b/audit/03_domain_02_enemies.md",
+      "blobSha": "b0c4c9217832857f491d215f19b4eae3cb3e7ab0",
+      "bytes": 14611
+    },
+    {
+      "sourcePath": "GRE/AUDIT/41_domain_02_enemies_complete_structural_inventory.md",
+      "stagedPath": "GKB/staging/gre-domain-02-enemies/TestAccount-8991fb9b/audit/41_domain_02_enemies_complete_structural_inventory.md",
+      "blobSha": "b35dae9dd655508a6c0395fc7fedc0c7025d5b4c",
+      "bytes": 3838
+    }
+  ],
+  "handling": {
+    "copiedWithoutModification": true,
+    "canonicalClaimsModified": false,
+    "reviewQueueModified": false,
+    "publishExecuted": false,
+    "branchMergeExecuted": false,
+    "mainModified": false,
+    "testAccountModified": false
+  },
+  "limitations": [
+    "GRE evidence represents metadata declarations and decoded candidates; it does not establish runtime behavior.",
+    "Metadata format v39 is not a verified game release version.",
+    "Decoded numeric values remain candidates unless independently validated.",
+    "No mechanic, formula, cap, ordering rule, or relationship is asserted by this staging operation."
+  ],
+  "nextStep": "Prepare small source-specific claim envelopes for human review; keep declaration facts separate from decoded candidates and runtime hypotheses."
+}
