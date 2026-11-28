@@ -59,7 +59,7 @@ assert.equal(preview.claims.length,1);
 assert.equal(preview.claims[0].claimId,canonical.claimId);
 assert.equal(preview.claims[0].verificationStatus,'EXTERNAL-UNVERIFIED');
 assert.equal(preview.claims[0].provenance[0].sourceType,'UNKNOWN');
-assert.equal(preview.claims[0].provenance[0].sourceVersion,'v39');
+assert.equal(preview.claims[0].provenance[0].sourceVersion,'Assembly-CSharp.dll metadata v39');
 assert.equal(preview.claims[0].sourceRecord.greStagingEnvelope.stagingId,approved.stagingId);
 assert.equal(preview.claims[0].sourceRecord.reviewDecision.decision,'APPROVE');
 assert.equal(preview.canonicalWrites,0);
