@@ -280,4 +280,13 @@ The new code and workflow changes are committed to the integration branch. **VER
 - Added `test:gre-controlled-import-preview` and `preview:gre-import` package scripts, synthetic tests, reviewer instructions, and a GRE workflow smoke step using an empty decision log.
 - No real reviewer decisions were added. The workflow's empty-log preview is a wiring test only.
 
-**Status:** IMPLEMENTED; CI validation pending for the latest GKB commit. Canonical ingestion remains a separate future operation requiring explicit authorization and its own tests.
+**Status: VERIFIED — CI PASSED.**
+
+- GRE staging adapter + review + controlled preview tests and empty-log preview artifact: PASS ([run 46162345484](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46162345484), commit `bc18257652463a3b001001716bb9d703cc87e20e`).
+- Full GKB package regression, including the new `test:gre-controlled-import-preview`: PASS ([run 46162362591](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46162362591), commit `adb1d90983c049e06a3df898f27aa2c525fb66fa`).
+- GRE structural inventory: PASS ([run 46162362586](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46162362586), same commit).
+- GKB Origin and SDK Compatibility: PASS ([run 46162362573](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46162362573), same commit).
+
+The controlled preview tests cover latest-decision projection (including APPROVE superseded by DEFER), conflict-envelope blocking, invalid/missing references, calendar dates, duplicate canonical IDs, and the 25-record batch limit. The successful GRE workflow also generated an empty-log preview; this proves the workflow wiring only, not any real approval.
+
+Canonical ingestion remains a separate future operation requiring explicit authorization and its own tests. No real GRE decision was appended and no canonical domain file was written.
