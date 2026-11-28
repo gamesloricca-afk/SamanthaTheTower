@@ -443,7 +443,7 @@ function main() {
   } else if (command === 'search') {
     const result = searchEvidence(index, {
       query: options.query ?? '', sourceFamily: options.source ?? '', domain: options.domain ?? '',
-      limit: Number(options.limit) || 100
+      limit: Number(options.limit) || 100, offset: Number(options.offset) || 0
     });
     console.log(options.format === 'text' ? formatEvidenceSearch(result) : JSON.stringify(result, null, 2));
   } else if (command === 'compare') {

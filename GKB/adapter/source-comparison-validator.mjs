@@ -67,7 +67,7 @@ export async function validateSourceComparison(fixture, schemaPath = new URL('..
       const relatedClaim = fixture.claims.find(item => item.claimId === relatedId);
       if (!relatedClaim) {
         errors.push(`${claim.claimId}: related claim not found: ${relatedId}`);
-      } else if (relatedClaim.conflict?.conflictId !== claim.conflict.conflictId) {
+      } else if (claim.conflict.status !== 'NOT_COMPARABLE' && relatedClaim.conflict?.conflictId !== claim.conflict.conflictId) {
         errors.push(`${claim.claimId}: related claim belongs to a different conflict: ${relatedId}`);
       }
     }
