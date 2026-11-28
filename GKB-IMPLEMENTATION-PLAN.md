@@ -312,11 +312,11 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 - Tests cover exact match, different version, and unknown version exclusion.
 - Search remains canonical-only and preserves conflict context without ranking sources.
 
-**Status:** IN PROGRESS — implemented on PR #7 branch `gkb/evidence-link-checker`; focused canonical-search tests and GKB PR Regression run `46175794795` passed 42 package test scripts on commit `59a8e0e072bc86a39ea5023e5c9c33eed513fb8d`. PR #7 remains open; no canonical claim records were changed.
+**Status:** COMPLETE — implemented on PR #7 branch `gkb/evidence-link-checker`. The exact `--game-version` filter matches only `applicableGameVersion`; claims with unknown or different game versions are excluded when the filter is supplied. Source and SDK version provenance remain separate. Focused canonical-search tests and GKB PR Regression run `46175794795` passed 42 package test scripts on commit `59a8e0e072bc86a39ea5023e5c9c33eed513fb8d`. PR #7 remains open for integration; no canonical claim records were changed.
 
 ## Immediate next action
 
-Complete Stage 7 by integrating PRs #8 and #9, and finish Stage 8 by integrating the version-aware retrieval change in PR #7. A separate claim-comparison view should be omitted if the existing conflict-group search already meets the need. Do not merge or publish source claims merely to increase coverage. After these capabilities, continue with a small, source-backed domain expansion only when its source evidence and scope are ready; do not bulk-import. Preserve fan-made disagreements side by side.
+Complete Stage 7 by integrating PRs #8 and #9. Stage 8 implementation is complete on PR #7; retain the exact-version behavior. A separate claim-comparison view should be omitted if the existing conflict-group search already meets the need. Do not merge or publish source claims merely to increase coverage. After these capabilities, continue with a small, source-backed domain expansion only when its source evidence and scope are ready; do not bulk-import. Preserve fan-made disagreements side by side.
 
 
 ---
