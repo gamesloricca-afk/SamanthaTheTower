@@ -90,7 +90,8 @@ jobs:
         run: node GKB/adapter/origin-mapping.mjs
 
       - name: Inspect SDK JSON Schema dialect
-        run: node GKB/adapter/inspect-sdk-schema-dialect.mjs
+        working-directory: GKB/runtime
+        run: node ../adapter/inspect-sdk-schema-dialect.mjs
 
       - name: Validate actual SDK knowledge graph
         working-directory: GKB/runtime
