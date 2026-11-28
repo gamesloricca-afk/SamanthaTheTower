@@ -267,3 +267,17 @@ Added on `gre-gkb-integration-design`:
 ### Verification status
 
 The new code and workflow changes are committed to the integration branch. **VERIFIED — CI PASSED** in GitHub Actions run `46038095385` on PR merge commit `72825b7b54ffea80b57b268b586b5d6d1a17df45`. The GRE staging test, synthetic approval-preview test, and new GRE review workflow test all passed. Staging generated 13 pending records from 12 claims, 7 sources, and 1 conflict; review packet generation succeeded; all 4 expected artifact files uploaded. The test fixture confirmed a valid synthetic APPROVE passes canonical-preview validation before append, invalid conflict approval is rejected, two subsequent decisions remain append-only with latest-decision projection, source-separated conflicts are rendered, and canonical writes remain zero. This verifies the implemented fixture and workflow, not human review or real approvals.
+
+
+## 15. Implemented third increment — GRE controlled import preview
+
+- Added `GKB/adapter/gre-controlled-import-preview.mjs` as a GRE-specific bridge; the SDK assertion controlled importer remains unchanged.
+- The preview validates the append-only review decision history against the shared review-decision schema and projects the latest decision per staging record.
+- Only latest APPROVE decisions are normalized into canonical claim previews. A later REJECT or DEFER supersedes an earlier APPROVE for that staging record.
+- GRE conflict envelopes are blocked from the canonical claim preview path. Claims linked to an open conflict still require explicit reviewer-authored conflict metadata through the GRE normalizer.
+- The preview validates canonical claim schema/provenance, unique canonical claim IDs, staging references, calendar dates, and a maximum batch of 25.
+- Output is a separate `SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW`; it does not write `GKB/domains/`, auto-approve, or assign VERIFIED automatically.
+- Added `test:gre-controlled-import-preview` and `preview:gre-import` package scripts, synthetic tests, reviewer instructions, and a GRE workflow smoke step using an empty decision log.
+- No real reviewer decisions were added. The workflow's empty-log preview is a wiring test only.
+
+**Status:** IMPLEMENTED; CI validation pending for the latest GKB commit. Canonical ingestion remains a separate future operation requiring explicit authorization and its own tests.
