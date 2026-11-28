@@ -107,7 +107,7 @@ A VERIFIED status must describe what was verified and within which source/versio
 
 Start here: [Domain 04 — Combat Mechanics](domains/04-combat-mechanics/README.md).
 
-Latest reports: [D04-01 — Damage Reduction Pipeline](reports/D04-01_damage-reduction-pipeline.md) and [D04-02 — Land Mine Behavior](reports/D04-02_land-mine-behavior.md). Neither investigation has promoted a universal mechanic into GKB.
+Latest reports: [D04-01 — Damage Reduction Pipeline](reports/D04-01_damage-reduction-pipeline.md), [D04-02 — Land Mine Behavior](reports/D04-02_land-mine-behavior.md), and [D04-03 — GRE Rubric Review of the Twelve Existing Claims](reports/D04-03_gre_rubric_review_12_claims.md). None of these investigations has promoted a universal mechanic into GKB.
 
 Existing structural/content references:
 - [GRE Domain 04 JSON](../1/04_combat_mechanics.json)
@@ -137,12 +137,15 @@ A domain investigation is not complete merely because all declarations have been
 - Keep original GRE exports unchanged.
 - Make small, reversible changes and verify each committed file.
 
-## Current review checkpoint — 2026-11-27
+## Current review checkpoint — 2026-11-28
 
 - Registered claims: **12**.
 - Source-audit review: **12/12 complete** (D04-01: 8; D04-02: 4).
-- Runtime/gameplay verification: **incomplete** where stated in the individual claim records.
+- Updated GRE rubric review: **12/12 assessed** (D04-03).
+- GRE outcomes: **10 SOURCE-SUPPORTED source records; 2 claims in the open cross-source CONFLICTING group** (DR-003 and DR-004).
+- Live runtime testing: **0/12**; live behavior remains NOT TESTED where noted.
 - Open source conflict: **1** (CNF-D04-DR-001, Damage Reduction order).
 - GKB promotion: **none**.
+- Existing claim verification statuses changed: **none**.
 
-“Review complete” means the existing claim and its cited source/test/metadata were rechecked. It does not mean every gameplay proposition is verified. No new claims were added.
+“Review complete” means the source statement, SDK implementation, or metadata declaration was assessed within its stated scope. It does not mean the underlying gameplay proposition is verified in a live game. SOURCE-SUPPORTED is not a substitute for the GKB verification status.
