@@ -109,3 +109,23 @@ The existing `GRE/AUDIT/52_gkb_gre_sdk_integration_readiness.md` records an olde
 - main, GKB, and TestAccount refs are not moved by this reconciliation.
 
 **Verification still required:** CI on the integration branch, review of the resulting PR, and owner approval before any merge into GKB.
+
+## Post-merge verification — 2026-11-28
+
+**VERIFIED: PR #3 was merged into `GKB`.** The earlier section above records the state before merge; its “not merged” wording is historical and is superseded by this section.
+
+- PR: [#3 — Reconcile GRE evidence pipeline with GKB](https://github.com/gamesloricca-afk/SamanthaTheTower/pull/3).
+- Merge commit: `d5e70929d37d495ad1272bac49f0e98dd0b79899`.
+- PR head: `1188fc3a3fd843840e6c06b5c6247408d13c0d91`.
+- Post-merge GKB Origin and SDK Compatibility workflow: PASS ([run 46161148864](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46161148864)). Its steps included SDK exports/catalogs/mechanics, domain staging and comparisons, canonical claim schema, provenance/source comparison, SDK assertions/edges/contradictions, and origin compatibility checks.
+- Post-merge SDK Assertion Auto Triage workflow: PASS ([run 46161148910](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46161148910)). Staging, triage tests, and report generation completed.
+- The triage implementation explicitly reports zero canonical claims created, zero automatic approvals, and zero canonical writes. Imported assertions remain `EXTERNAL-UNVERIFIED`; triage is structural/provenance review, not gameplay-mechanics verification.
+- `main` and `TestAccount` were not changed by the merge. GKB moved from `70598235b4ac2fc8783d1a051736fdd17e3aaf53` to the merge commit above.
+
+### CI trigger maintenance
+
+- GKB PR regression workflow now also runs on pushes to `GKB`, covering every `test:*` script plus the origin and SDK knowledge-graph checks.
+- GRE staging adapter workflow now runs on relevant pushes to `GKB`, in addition to PR checks and manual dispatch.
+- GRE structural inventory workflow now runs on `GKB` pushes affecting GKB content, in addition to integration-branch pushes and PR checks.
+
+**NOT YET VERIFIED:** the newly added post-merge push-triggered workflows must complete successfully on the resulting GKB commit. PR-head tests passed before merge, but are not a substitute for observing these post-merge runs.
