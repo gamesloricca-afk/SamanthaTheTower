@@ -20,6 +20,21 @@ assert.match(packet,/PENDING HUMAN REVIEW/);
 assert.match(packet,/Classification: OBJECTIVE/);
 assert.match(packet,/does not mean the evidence semantically proves the full claim/i);
 assert.match(packet,/metadata v39/);
+const conflictEnvelope=structuredClone(envelope);
+const sourceA=conflictEnvelope.records[0],sourceB=conflictEnvelope.records[1];
+sourceA.resolvedSources[0].sourceName='Fan Wiki A';
+sourceB.resolvedSources[0].sourceName='Fan Wiki B';
+conflictEnvelope.records.push({
+  recordKind:'GRE_CONFLICT',sourceConflictId:'CNF-D02-TEST-001',stagingId:'GRE-D02-CONFLICT-TEST',
+  conflictState:'OPEN',relatedSourceClaimIds:[sourceA.sourceClaimId,sourceB.sourceClaimId],
+  sourceReferences:[],resolvedSources:[],evidence:[],limitations:[]
+});
+const conflictPacket=renderGreCandidateReviewPacket(conflictEnvelope);
+assert.match(conflictPacket,/Source conflict reports \(kept separately\)/);
+assert.match(conflictPacket,/Fan Wiki A/);
+assert.match(conflictPacket,/Fan Wiki B/);
+assert.match(conflictPacket,/No source is selected as correct/);
+assert.ok(conflictPacket.indexOf(sourceA.claimText)<conflictPacket.indexOf(sourceB.claimText));
 const deferred={stagingRecordId:envelope.records[0].stagingId,decision:'DEFER',reviewer:'packet-test-reviewer',reviewedAt:'2026-11-29',note:'Need a second source check.'};
 const decidedPacket=renderGreCandidateReviewPacket(envelope,[deferred]);
 assert.match(decidedPacket,/Latest review decision: \*\*DEFER\*\*/);
