@@ -296,8 +296,6 @@ When a stage is updated, record the date, commit or PR reference, files changed,
 Complete Stage 7 by finishing integration of PRs #8 and #9, then add a simple claim-comparison view if it provides value beyond the existing conflict-group search. Do not merge or publish source claims merely to increase coverage. After Stage 7, continue with a small, source-backed domain expansion only when its source evidence and scope are ready; do not bulk-import. Preserve fan-made disagreements side by side.
 
 
-Finish Stage 6 and verify the complete review pipeline on the final GKB branch head. Afterward, continue with a small, source-backed expansion of one domain through staging, review, preview, and explicit publishing. Do not bulk-import. Preserve each fan-made source claim separately and retain any disagreement.
-
 ---
 
 **Operating principle:** build a small, traceable knowledge library first. Keep source disagreements visible. Add only the next capability that Samantha and players can actually use.
