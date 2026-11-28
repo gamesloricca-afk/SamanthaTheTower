@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import {
   buildEvidenceIndex, searchEvidence, compareEvidenceConflict,
   formatEvidenceSearch, formatEvidenceConflict
@@ -113,6 +114,36 @@ assert.throws(() => buildEvidenceIndex({
   sdkAssertions: sdk,
   sdkTriage: { ...sdkTriage, report: { ...sdkTriage.report, inputAssertionCount: 2 } }
 }), /report count does not match/);
+// Integration check against the committed Domain 02 GRE staging export.
+// This validates navigator ingestion and provenance lookup, not game behavior.
+const realGrePath = new URL('../staging/gre-domain-02-enemies/TestAccount-8991fb9b/candidate-claims/gre-staging.json', import.meta.url);
+const realGre = JSON.parse(readFileSync(realGrePath, 'utf8'));
+const realIndex = buildEvidenceIndex({ greStaging: realGre });
+const expectedRealClaims = realGre.records.filter(record => record.recordKind === 'GRE_CLAIM').length;
+assert.equal(realIndex.counts.GRE_CLAIM, expectedRealClaims);
+assert.equal(realIndex.counts.GRE_CONFLICT ?? 0, 0, 'this staging envelope contains claims only');
+assert.equal(realIndex.totalEvidenceRecords, expectedRealClaims);
+const realSourceSearch = searchEvidence(realIndex, { query: '8991fb9bcfbe309b4d41ec17b021886cec825e58' });
+assert.equal(realSourceSearch.resultCount, expectedRealClaims, 'search finds all claims by inspected source commit');
+assert.equal(realSourceSearch.results[0].verificationStatus, 'EXTERNAL-UNVERIFIED');
+assert.equal(realSourceSearch.results[0].sources[0].sourceType, 'UNKNOWN');
+assert.equal(realSourceSearch.results[0].sources[0].gameVersion, null, 'unknown game version remains unknown');
+assert.equal(realSourceSearch.results[0].sources[0].metadataFormatVersion, 'v39');
+assert.equal(realSourceSearch.results[0].sources[0].branchRef, 'TestAccount');
+const realText = formatEvidenceSearch(realSourceSearch);
+assert.match(realText, /Metadata format: v39/);
+assert.match(realText, /Inspected commit: 8991fb9bcfbe309b4d41ec17b021886cec825e58/);
+const firstPage = searchEvidence(realIndex, { query: 'v39', limit: 2, offset: 0 });
+const secondPage = searchEvidence(realIndex, { query: 'v39', limit: 2, offset: 2 });
+assert.equal(firstPage.totalMatches, expectedRealClaims);
+assert.equal(firstPage.resultCount, 2);
+assert.equal(firstPage.hasMore, true);
+assert.equal(firstPage.nextOffset, 2);
+assert.equal(secondPage.resultCount, 2);
+assert.equal(secondPage.hasMore, false);
+assert.equal(secondPage.nextOffset, null);
+assert.equal(new Set([...firstPage.results, ...secondPage.results].map(record => record.evidenceId)).size, expectedRealClaims);
+
 console.log(JSON.stringify({
   test: 'GRE cross-source evidence navigator',
   status: 'PASSED',
