@@ -95,7 +95,10 @@ console.log(JSON.stringify({
   sourceFilter:true,
   statusFilter:true,
   noResult:true,
-  conflictAndProvenanceReturned:true,\n  groupedConflictPresentation:true,\n  filteredConflictContextPreserved:true,\n  noSourceRanking:true,
+  conflictAndProvenanceReturned:true,
+  groupedConflictPresentation:true,
+  filteredConflictContextPreserved:true,
+  noSourceRanking:true,
   deterministicOrder:true,
   limitHandling:true
 },null,2));
