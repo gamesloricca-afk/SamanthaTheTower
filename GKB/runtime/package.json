@@ -62,7 +62,9 @@
     "test:canonical-search": "node ../tests/canonical-search.test.mjs",
     "search:canonical": "node ../adapter/canonical-search.mjs",
     "test:gkb-validation-runner": "node ../tests/gkb-validation-runner.test.mjs",
-    "validate:gkb": "node ../adapter/gkb-validation.mjs"
+    "validate:gkb": "node ../adapter/gkb-validation.mjs",
+    "test:gre-candidate-review": "node ../tests/gre-candidate-review.test.mjs",
+    "review:gre-candidates": "node ../adapter/gre-candidate-review.mjs"
   },
   "dependencies": {
     "ajv": "8.17.1",
