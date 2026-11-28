@@ -72,6 +72,8 @@
     "test:gre-candidate-review-packet": "node ../tests/gre-candidate-review-packet.test.mjs",
     "test:gre-domain-02-review-flow": "node ../tests/gre-domain-02-review-flow.test.mjs",
     "test:gre-candidate-review-integration": "node ../tests/gre-candidate-review-integration.test.mjs",
+    "test:gre-candidate-review-queue": "node ../tests/gre-candidate-review-queue.test.mjs",
+    "review:gre-candidate-queues": "node ../adapter/gre-candidate-review-queue.mjs ../staging",
     "test:canonical-relationships": "node ../tests/canonical-relationships.test.mjs",
     "inspect:canonical-relationships": "node ../adapter/canonical-relationships.mjs"
   },

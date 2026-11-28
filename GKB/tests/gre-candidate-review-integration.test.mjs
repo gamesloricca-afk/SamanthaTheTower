@@ -5,14 +5,18 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {appendGreReviewDecision} from '../adapter/gre-review.mjs';
 import {buildGreControlledImportPreview,parseGreDecisionLog} from '../adapter/gre-controlled-import-preview.mjs';
+import {publishCanonicalPreview} from '../adapter/canonical-publisher.mjs';
 
 const here=path.dirname(fileURLToPath(import.meta.url));
 const candidatePath=path.resolve(here,'../staging/gre-domain-02-enemies/TestAccount-8991fb9b/candidate-claims/gre-staging.json');
 const staging=JSON.parse(fs.readFileSync(candidatePath,'utf8'));
 const temporary=fs.mkdtempSync(path.join(os.tmpdir(),'samantha-gre-candidate-integration-'));
 const logPath=path.join(temporary,'decisions.jsonl');
+const domainsRoot=path.join(temporary,'canonical-domains');
 const record=staging.records.find(item=>item.sourceClaimId==='GRE-D02-ENEMYTYPE-DECLARATION-01');
-assert.ok(record);
+const deferredRecord=staging.records.find(item=>item.sourceClaimId==='GRE-D02-FLEETTYPE-DECLARATION-01');
+assert.ok(record&&deferredRecord);
+
 const canonical={claimId:'TEST-GRE-D02-ENEMYTYPE-INTEGRATION-001',domain:'enemies',subject:record.subject,claim:record.claimText,classification:'OBJECTIVE',verificationStatus:'EXTERNAL-UNVERIFIED',applicableGameVersion:null};
 const approve={stagingRecordId:record.stagingId,decision:'APPROVE',reviewer:'synthetic-integration-test',reviewedAt:'2026-11-29',note:'Synthetic test only; not a real review decision.',canonical};
 appendGreReviewDecision({staging,decision:approve,logPath});
@@ -20,7 +24,7 @@ const decisions=parseGreDecisionLog(fs.readFileSync(logPath,'utf8'));
 assert.equal(decisions.length,1);
 const preview=buildGreControlledImportPreview({staging,decisions});
 assert.equal(preview.approvedCount,1);
-assert.equal(preview.canonicalWrites,0);
+assert.equal(preview.canonicalWrites,0,'preview itself never writes canonical files');
 assert.equal(preview.automaticApprovals,0);
 assert.equal(preview.claims.length,1);
 const claim=preview.claims[0];
@@ -33,16 +37,35 @@ assert.ok(claim.provenance.some(source=>source.sourceVersion==='Assembly-CSharp.
 assert.ok(claim.provenance.some(source=>source.sourceVersion==='Audit of Assembly-CSharp.dll metadata v39'));
 assert.equal(claim.provenance.every(source=>source.sdkVersion===null),true);
 assert.equal(claim.sourceRecord.greStagingEnvelope.sourceSnapshot.commit,'8991fb9bcfbe309b4d41ec17b021886cec825e58');
-const defer={stagingRecordId:record.stagingId,decision:'DEFER',reviewer:'synthetic-integration-test',reviewedAt:'2026-11-29',note:'Synthetic defer supersedes synthetic approval.'};
+
+const published=publishCanonicalPreview({preview,domainsRoot});
+assert.deepEqual(published.summary,{created:1,skipped:0,rejected:0});
+const canonicalPath=path.join(domainsRoot,'enemies','claims',canonical.claimId+'.json');
+assert.ok(fs.existsSync(canonicalPath));
+const saved=JSON.parse(fs.readFileSync(canonicalPath,'utf8'));
+assert.equal(saved.verificationStatus,'EXTERNAL-UNVERIFIED');
+assert.equal(saved.provenance.length,2);
+assert.ok(saved.provenance.every(source=>source.sourceType==='UNKNOWN'));
+const repeated=publishCanonicalPreview({preview,domainsRoot});
+assert.deepEqual(repeated.summary,{created:0,skipped:1,rejected:0});
+assert.equal(fs.readFileSync(canonicalPath,'utf8'),JSON.stringify(saved,null,2)+'\n','existing canonical record is not overwritten');
+
+const deferredCanonical={...canonical,claimId:'TEST-GRE-D02-FLEETTYPE-DEFER-INTEGRATION-001',subject:deferredRecord.subject,claim:deferredRecord.claimText};
+const deferredApprove={stagingRecordId:deferredRecord.stagingId,decision:'APPROVE',reviewer:'synthetic-integration-test',reviewedAt:'2026-11-29',note:'Synthetic approval for supersession test.',canonical:deferredCanonical};
+const defer={stagingRecordId:deferredRecord.stagingId,decision:'DEFER',reviewer:'synthetic-integration-test',reviewedAt:'2026-11-29',note:'Synthetic defer supersedes synthetic approval.'};
+appendGreReviewDecision({staging,decision:deferredApprove,logPath});
 appendGreReviewDecision({staging,decision:defer,logPath});
 const latestDecisions=parseGreDecisionLog(fs.readFileSync(logPath,'utf8'));
-assert.equal(latestDecisions.length,2,'decision history remains append-only');
+assert.equal(latestDecisions.length,3,'decision history remains append-only');
 const deferredPreview=buildGreControlledImportPreview({staging,decisions:latestDecisions});
-assert.equal(deferredPreview.approvedCount,0,'latest DEFER supersedes earlier APPROVE');
-assert.equal(deferredPreview.deferredCount,1);
-assert.equal(deferredPreview.canonicalWrites,0);
+assert.equal(deferredPreview.approvedCount,1,'only the first claim remains approved');
+assert.equal(deferredPreview.deferredCount,1,'latest DEFER supersedes the second claim approval');
+assert.equal(deferredPreview.claims.length,1);
+assert.equal(deferredPreview.claims[0].claimId,canonical.claimId);
+
 const verifiedWithoutEvidence={...approve,canonical:{...canonical,claimId:'TEST-GRE-D02-INVALID-VERIFIED',verificationStatus:'VERIFIED',evidence:null}};
 assert.throws(()=>appendGreReviewDecision({staging,decision:verifiedWithoutEvidence,logPath}),/VERIFIED requires reviewer-supplied evidence/);
-assert.equal(fs.readFileSync(logPath,'utf8').trim().split('\n').length,2,'invalid decision is not appended');
+assert.equal(fs.readFileSync(logPath,'utf8').trim().split('\n').length,3,'invalid decision is not appended');
+
 fs.rmSync(temporary,{recursive:true,force:true});
-console.log(JSON.stringify({test:'GRE Domain 02 candidate review-to-preview integration',status:'PASSED',candidateClaims:staging.records.length,syntheticApprovalPreview:true,latestDeferSupersedesApproval:true,provenanceSources:2,metadataAndGameVersionsSeparated:true,unknownSourceTypesPreserved:true,verificationStatusNotAutoPromoted:true,invalidVerifiedDecisionRejected:true,canonicalWrites:0,automaticApprovals:0},null,2));
+console.log(JSON.stringify({test:'GRE Domain 02 candidate review-to-preview-publish integration',status:'PASSED',candidateClaims:staging.records.length,syntheticApprovalPreview:true,explicitPublisherWritesToTemporaryFixture:true,duplicatePublishDoesNotOverwrite:true,latestDeferSupersedesApproval:true,provenanceSources:2,metadataAndGameVersionsSeparated:true,unknownSourceTypesPreserved:true,verificationStatusNotAutoPromoted:true,invalidVerifiedDecisionRejected:true,automaticApprovals:0},null,2));

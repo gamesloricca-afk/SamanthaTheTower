@@ -216,7 +216,7 @@ npm run test:gre-evidence-link-check
 
 ### GRE candidate evidence review packet
 
-Generate human-readable packets for every JSON candidate envelope under `candidate-claims` in the staging tree, plus an aggregate `index.json` report. The packet includes each candidate statement, its source records and version context, the cited audit section, the preserved source section text, and the conservative evidence traceability result. It explicitly leaves semantic support and the review decision pending for a human reviewer. It does not approve/reject candidates, resolve source disagreements, change verification status, or write canonical claims.
+Generate human-readable packets for every JSON candidate envelope under `candidate-claims` in the staging tree, plus an aggregate `index.json` report. The packet includes each candidate statement, its source records and version context, the cited audit section, the preserved source section text, and the conservative evidence traceability result. If a sibling review-decisions.jsonl exists, the packet displays the latest recorded decision, reviewer, date, and note; it does not create or change decisions. Semantic support remains a human assessment. It does not approve/reject candidates, resolve source disagreements, change verification status, or write canonical claims.
 
 Run from `GKB/runtime`:
 
@@ -248,13 +248,20 @@ npm run test:gre-domain-02-review-flow
 
 ### GRE candidate review-to-preview integration
 
-The Domain 02 candidate envelope can use the existing append-only GRE review decision log and controlled-import preview. A recorded `APPROVE` is validated and projected into a non-writing preview; a later `DEFER` or `REJECT` supersedes the earlier decision for preview purposes while preserving the history. The integration test uses synthetic decisions only and verifies that unknown source types, metadata version, game-version uncertainty, provenance, and `EXTERNAL-UNVERIFIED` status remain intact. It does not publish canonical claims.
+The Domain 02 candidate envelope can use the existing append-only GRE review decision log and controlled-import preview. A recorded `APPROVE` is validated and projected into a non-writing preview; a later `DEFER` or `REJECT` supersedes the earlier decision for preview purposes while preserving the history. The integration test uses synthetic decisions and an isolated temporary canonical directory. It verifies the full decision-to-preview-to-explicit-publisher path, duplicate/no-overwrite behavior, unknown source types, metadata version, game-version uncertainty, provenance, and preservation of `EXTERNAL-UNVERIFIED` status. It never writes to the repository's canonical domain files or publishes the real staged candidates.
 
 Run from `GKB/runtime`:
 
 ```sh
 npm run test:gre-candidate-review-integration
 ```
+
+
+### GRE candidate review queue overview
+
+Use `npm run review:gre-candidate-queues` from `GKB/runtime` to see pending, approved, rejected, and deferred candidate counts across all staged GRE candidate envelopes. The command reads an optional sibling `review-decisions.jsonl` beside each `candidate-claims/*.json` file, validates the decision history through the existing preview builder, and reports the latest decision per staging record. Missing decision logs mean all records remain pending. Malformed logs or invalid references are reported as `NEEDS_ATTENTION`. This is read-only: it creates no decisions and writes no canonical claims.
+
+Focused test: `npm run test:gre-candidate-review-queue`.
 
 
 ### Canonical relationship traversal
