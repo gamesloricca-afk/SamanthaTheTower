@@ -81,6 +81,8 @@ The repository currently has a domain registry and selected catalog/documentatio
 
 The controlled import adapters currently generate previews. They do not write approved claims into canonical domain files. The presence of staged records or a passing structural triage report does not mean those records have entered canonical GKB.
 
+The explicit publisher is `adapter/canonical-publisher.mjs`. It accepts the SDK and GRE controlled-preview formats, rebuilds each claim from its embedded source staging record and `APPROVE` decision, validates the canonical schema/domain, and writes one file per claim without overwriting existing claim IDs. Preview generation remains non-writing. Publishing is invoked only with the explicit `--publish` flag; the publisher is limited to 25 claims per batch and emits created/skipped/rejected results.
+
 ## 4. Simple operating workflow
 
 1. **Collect:** obtain information from a registered source or supported adapter.
@@ -92,6 +94,16 @@ The controlled import adapters currently generate previews. They do not write ap
 7. **Retrieve:** make canonical claims searchable and return their source, version, status, and known disagreements.
 
 Do not skip review gates, automatically promote verification statuses, or perform bulk imports.
+
+### Explicit canonical publishing
+
+Run from `GKB/runtime` after reviewing the preview:
+
+```sh
+npm run publish:canonical -- --publish ../staging/controlled-import-preview.json --report ../reports/canonical-publish-report.json
+```
+
+For a GRE preview, pass its `gre-controlled-import-preview.json` path instead. The report path must not already exist. The publisher accepts only the two generated preview formats, requires an embedded `APPROVE` decision, rebuilds the claim from its preserved staging record and review decision, validates the canonical schema, and never overwrites an existing claim ID. A label supplied for a registered domain is normalized to that domain's canonical ID while the submitted label is retained in `sourceRecord.publisherDomainMapping`. A successful structural publish does not promote `EXTERNAL-UNVERIFIED` to `VERIFIED`.
 
 ## 5. Runtime and tests
 
