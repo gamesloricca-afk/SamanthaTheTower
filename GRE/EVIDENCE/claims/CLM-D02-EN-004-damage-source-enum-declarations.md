@@ -1,4 +1,4 @@
-# Claim — MiniBossController configuration and method declarations
+# Claim — DamageSource enum member declarations
 
 - Claim ID: CLM-D02-EN-004
 - Domain: 02 — Enemies
@@ -13,7 +13,7 @@
 
 ## Claim content
 
-The GRE Domain 02 metadata export declares MiniBossController (type index 634) with fields ignoreRemoteConfig, miniBossSetups, tournamentMiniBossSetups, maxWave, miniBossDrops, and miniBossSpawns. It also declares methods InitializeMiniBossSpawns(int seed, bool forTournament), TryAddMiniBoss(int chance, int doubleChance, int wave), GetMiniBossChance(int tier, int wave) -> System.Single, GetRandomMiniBoss() -> MiniBossType, TryParseConfigArray(string key) -> Newtonsoft.Json.Linq.JArray, UpdateChancesFromRemoteConfig(), and UpdateDropsFromRemoteConfig().
+The GRE Domain 02 metadata export declares the DamageSource record (type index 315) with the member names Projectile, Cannon, Orb, DeathRay, BlackHole, FlameBot, Swamp, LandMine, InnerLandMine, SmartMissile, ChainLightning, ChainLightningPlus, DeathWave, Thorn, SecondWindBlast, Nuke, EnergyNet, GuardianAttack, Impact, Ally, and Electron.
 
 ## Evidence
 
