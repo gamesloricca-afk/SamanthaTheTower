@@ -126,6 +126,37 @@ assert.equal(text.sourceComparisons[0].reports[0].sourceReference,'https://examp
 assert.equal(text.sourceComparisons[0].reports[0].sourceRecord.rawSourceOnlyMarker,'rawSourceOnlyMarker');
 assert.equal(bySource.sourceComparisons[0].reports.length,2,'filtered searches still retain every source report');
 assert.equal(bySource.sourceComparisons[0].reports.find(item=>item.claimId==='SEARCH-001').matched,false);
+const multipleSources=structuredClone(base);
+multipleSources.provenance.push({
+  sourceType:'OTHER',sourceName:'Independent source record',sourceReference:'https://example.invalid/second',
+  sourceVersion:'snapshot-2',publicationDate:'2026-11-20',retrievedAt:'2026-11-28',
+  evidence:'Second preserved source record.',limitations:['Second-source limitation.']
+});
+const multiSourceDomains=path.join(temporary,'multi-source-domains');
+const multiSourceDir=path.join(multiSourceDomains,'enemies','claims');
+fs.mkdirSync(multiSourceDir,{recursive:true});
+fs.writeFileSync(path.join(multiSourceDir,'MULTI-001.json'),JSON.stringify({
+  ...multipleSources,claimId:'MULTI-001',subject:'Example conflict',claim:'First source report.',
+  verificationStatus:'CONFLICTING',
+  conflict:{conflictId:'MULTI-SOURCE-CONFLICT',status:'OPEN',relatedClaimIds:['MULTI-002']}
+}));
+fs.writeFileSync(path.join(multiSourceDir,'MULTI-002.json'),JSON.stringify({
+  ...base,claimId:'MULTI-002',subject:'Example conflict',claim:'Second source report.',
+  verificationStatus:'CONFLICTING',
+  conflict:{conflictId:'MULTI-SOURCE-CONFLICT',status:'OPEN',relatedClaimIds:['MULTI-001']}
+}));
+const multiSourceSearch=searchCanonicalClaims({domainsRoot:multiSourceDomains});
+assert.equal(multiSourceSearch.sourceComparisons[0].reports.length,3,
+  'each provenance entry is a separate comparison row');
+assert.deepEqual(multiSourceSearch.sourceComparisons[0].reports.map(item=>item.sourceName),[
+  'Tower Hub — Enemies','Independent source record','Tower Hub — Enemies'
+]);
+assert.equal(multiSourceSearch.sourceComparisons[0].reports[1].sourceReference,'https://example.invalid/second');
+assert.equal(multiSourceSearch.sourceComparisons[0].reports[1].sourceVersion,'snapshot-2');
+assert.equal(multiSourceSearch.sourceComparisons[0].reports[1].publicationDate,'2026-11-20');
+assert.equal(multiSourceSearch.sourceComparisons[0].reports[1].evidence,'Second preserved source record.');
+assert.deepEqual(multiSourceSearch.sourceComparisons[0].reports[1].sourceLimitations,['Second-source limitation.']);
+
 
 assert.equal(bySource.conflictGroups[0].claims.length,2,'source filter still displays the other source report as conflict context');
 assert.deepEqual(bySource.conflictGroups[0].matchedClaimIds,['SEARCH-002']);
