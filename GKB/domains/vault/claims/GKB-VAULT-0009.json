@@ -40,6 +40,36 @@
     "sourceVerification": "verified_here",
     "decision": "PENDING",
     "canonical": null,
-    "sourceMetadataTreatment": "RAW_SOURCE_STATUS_PRESERVED_NOT_MAPPED_TO_SAMANTHA_VERIFICATION"
+    "sourceMetadataTreatment": "RAW_SOURCE_STATUS_PRESERVED_NOT_MAPPED_TO_SAMANTHA_VERIFICATION",
+    "sourceNodeId": "sdk-graph-node-000232",
+    "sourceNodeSubject": "vault.harmonyTree",
+    "sourceNodeClaim": "Non-tower vault nodes: automations (Demon Mode, Nuke, Missile Barrage), workshop and bot presets, ad-gem stacking, auto-restart, auto-shatter, and the card-slot upgrades beyond 22.",
+    "sourceNodeSources": [
+      {
+        "origin": "wiki",
+        "ref": "The Vault",
+        "verifiedAt": "2026-08-16",
+        "section": "Harmony Tree",
+        "readAgainstVersion": "v28.3.0"
+      },
+      {
+        "origin": "code",
+        "ref": "thetowersdk/data vault-tree",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      }
+    ],
+    "sourceAssertion": {
+      "subject": "vault.harmonyTree",
+      "predicate": "singleLevelNodeCount",
+      "value": 5,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data vault-tree",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "verified_here"
+    }
   }
 }

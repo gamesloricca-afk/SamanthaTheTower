@@ -40,6 +40,34 @@
     "sourceVerification": null,
     "decision": "PENDING",
     "canonical": null,
-    "sourceMetadataTreatment": "RAW_SOURCE_STATUS_PRESERVED_NOT_MAPPED_TO_SAMANTHA_VERIFICATION"
+    "sourceMetadataTreatment": "RAW_SOURCE_STATUS_PRESERVED_NOT_MAPPED_TO_SAMANTHA_VERIFICATION",
+    "sourceNodeId": "sdk-graph-node-000233",
+    "sourceNodeSubject": "vault.treeEncoding",
+    "sourceNodeClaim": "The two trees encode the same idea in opposite ways. A Power node holds all its tiers in a `cost` ARRAY — 33 of 46 nodes do, every one exactly 1x / 2x / 4x over three entries. A Harmony node always has a scalar `cost`, and repeated levels are repeated NODES sharing a name: 48 nodes carry only 24 distinct names.",
+    "sourceNodeSources": [
+      {
+        "origin": "code",
+        "ref": "thetowersdk/data vault-tree",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      },
+      {
+        "origin": "game",
+        "ref": "POWER_TREE_NODE_COUNT, HARMONY_TREE_NODE_COUNT",
+        "sourceVersion": "v28.3.0",
+        "verifiedAt": "2026-08-20"
+      }
+    ],
+    "sourceAssertion": {
+      "subject": "vault.powerTree",
+      "predicate": "tierGateNodeCount",
+      "value": 2,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data vault-tree",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      }
+    }
   }
 }
