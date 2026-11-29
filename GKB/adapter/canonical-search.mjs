@@ -53,7 +53,7 @@ function matches(record,filters){
     if(!related.some(id=>normalize(id)===normalize(filters.relatedClaimId)))return false;
   }
   if(filters.query){
-    const searchable=JSON.stringify({claimId:record.claimId,domain:record.domain,subject:record.subject,claim:record.claim,classification:record.classification,verificationStatus:record.verificationStatus,applicableGameVersion:record.applicableGameVersion,provenance:record.provenance??[],limitations:record.limitations??[],conflict:record.conflict??null,relatedClaims:record.relatedClaims??[],relationships:record.relationships??[]});
+    const searchable=JSON.stringify(record);
     const haystack=normalize(searchable);
     if(!queryTerms(filters.query).every(term=>haystack.includes(term)))return false;
   }
@@ -61,14 +61,8 @@ function matches(record,filters){
 }
 function projectResult(record,relativeFile){
   return {
-    claimId:record.claimId,
-    domain:record.domain,
-    subject:record.subject,
-    claim:record.claim,
-    classification:record.classification,
-    verificationStatus:record.verificationStatus,
+    ...record,
     applicableGameVersion:record.applicableGameVersion??null,
-    provenance:record.provenance,
     conflict:record.conflict??null,
     relatedClaims:record.relatedClaims??[],
     relationships:record.relationships??[],
