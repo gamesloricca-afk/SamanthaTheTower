@@ -76,7 +76,9 @@
     "review:gre-candidate-queues": "node ../adapter/gre-candidate-review-queue.mjs ../staging",
     "test:canonical-integrity-audit": "node ../tests/canonical-integrity-audit.test.mjs",
     "audit:canonical-integrity": "node ../adapter/canonical-integrity-audit.mjs",
-    "test:gre-evidence-navigator": "node ../tests/gre-evidence-navigator.test.mjs"
+    "test:gre-evidence-navigator": "node ../tests/gre-evidence-navigator.test.mjs",
+    "test:source-provenance-audit": "node ../tests/source-provenance-audit.test.mjs",
+    "audit:source-provenance": "node ../adapter/source-provenance-audit.mjs"
   },
   "dependencies": {
     "ajv": "8.17.1",
