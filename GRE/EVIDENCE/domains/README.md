@@ -5,7 +5,7 @@ This directory contains one investigation workspace per GRE knowledge domain.
 ## Current order
 
 1. [Domain 04 — Combat Mechanics](04-combat-mechanics/README.md) — first investigation.
-2. Domain 02 — Enemies — next, with cross-references back to Combat Mechanics.
+2. [Domain 02 — Enemies](02-enemies/README.md) — initial declaration claims recorded; expand with SDK/community evidence.
 3. Remaining domains follow the staged order in [Evidence Expansion README](../README.md).
 
 ## Domain workspace expectations
