@@ -1,0 +1,46 @@
+{
+  "claimId": "GKB-RESEARCH-0013",
+  "domain": "research",
+  "subject": "lab.research — oneShotLabCount",
+  "claim": "TheTowerSDK Knowledge Graph contains a source assertion reporting lab.research.oneShotLabCount = 22.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "UNKNOWN",
+      "sourceName": "TheTowerSDK Knowledge Graph",
+      "sourceReference": "thetowersdk/knowledge-graph.json — lab.research.oneShotLabCount; staging record sdk-graph-node-000168-assertion-016",
+      "sourceVersion": "SDK knowledge graph v3",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-27",
+      "evidence": "The staged SDK review queue records sourceSubject=lab.research, sourcePredicate=oneShotLabCount, sourceValue=22, sourceVerification=null, decision=PENDING.",
+      "limitations": [
+        "This records what the SDK graph asserts; it does not independently verify the in-game Research catalog or mechanics.",
+        "The SDK sourceVerification label is preserved as raw source metadata and is not promoted to Samantha verificationStatus.",
+        "The staging record does not establish applicable game-version compatibility."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This is a source-attributed catalog/count assertion, not an independently verified game mechanic.",
+    "The value describes the SDK graph's Research model; its counting method and exact inclusion rules are not independently established here.",
+    "No competing source claim is included in this staging record; that does not prove no conflicting community reports exist."
+  ],
+  "sourceRecord": {
+    "stagingRecordId": "sdk-graph-node-000168-assertion-016",
+    "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+    "sourceSubject": "lab.research",
+    "sourcePredicate": "oneShotLabCount",
+    "sourceValue": 22,
+    "sourceVerification": null,
+    "decision": "PENDING",
+    "canonical": null,
+    "sourceMetadataTreatment": "RAW_SOURCE_STATUS_PRESERVED_NOT_MAPPED_TO_SAMANTHA_VERIFICATION"
+  }
+}
