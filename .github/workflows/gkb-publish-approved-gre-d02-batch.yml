@@ -1,0 +1,158 @@
+name: Samantha - Explicit GKB GRE Domain 02 Canonical Publish
+
+on:
+  push:
+    branches:
+      - GKB
+    paths:
+      - 'GKB/staging/gre-domain-02-enemies/TestAccount-8991fb9b/decisions.jsonl'
+      - 'GKB/staging/gre-domain-02-enemies/TestAccount-8991fb9b/publish-authorization.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: samantha-gkb-domain02-canonical-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: "${{ github.event_name == 'push' && github.event.head_commit.message == 'authorize(GKB): publish approved GRE Domain 02 batch' }}"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout GKB branch
+        uses: actions/checkout@v5
+        with:
+          ref: GKB
+
+      - name: Verify one-time authorization and pinned GRE candidate envelope
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const root='../staging/gre-domain-02-enemies/TestAccount-8991fb9b/';
+          const auth=JSON.parse(fs.readFileSync(root+'publish-authorization.json','utf8'));
+          const staging=JSON.parse(fs.readFileSync(root+'candidate-claims/gre-staging.json','utf8'));
+          const manifest=JSON.parse(fs.readFileSync(root+'staging-manifest.json','utf8'));
+          assert.equal(auth.format,'SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION');
+          assert.equal(auth.formatVersion,1);
+          assert.equal(auth.repository,'gamesloricca-afk/SamanthaTheTower');
+          assert.equal(auth.branch,'GKB');
+          assert.equal(auth.sourceSnapshotCommit,'8991fb9bcfbe309b4d41ec17b021886cec825e58');
+          assert.deepEqual([...auth.claimIds].sort(),['CLM-D02-EN-001','CLM-D02-EN-002','CLM-D02-EN-003'].sort());
+          assert.equal(staging.sourceSnapshot.commit,auth.sourceSnapshotCommit);
+          assert.equal(manifest.source.commit,auth.sourceSnapshotCommit);
+          assert.equal(staging.records.length,4);
+          assert.equal(staging.report.counts.automaticApprovals,0);
+          assert.equal(staging.report.counts.canonicalWrites,0);
+          assert.equal(staging.records.some(x=>x.sourceClaimId==='GRE-D02-DAMAGE-REDUCTION-RESULT-FIELDS-01'),true);
+          assert.equal(staging.records.every(x=>x.reviewStatus==='PENDING_REVIEW'),true);
+          console.log('Pinned Domain 02 staging and explicit publish authorization verified.');
+          NODE
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: GKB/runtime/package-lock.json
+
+      - name: Install pinned GKB runtime dependencies
+        working-directory: GKB/runtime
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Run GRE review, normalizer, preview, and publisher safeguards
+        working-directory: GKB/runtime
+        run: |
+          npm run test:gre-staging
+          npm run test:gre-reviewed-claim
+          npm run test:gre-review
+          npm run test:gre-controlled-import-preview
+          npm run test:gre-domain-02-review-flow
+          npm run test:canonical-publisher
+
+      - name: Generate controlled Domain 02 preview from append-only decisions
+        working-directory: GKB/runtime
+        run: |
+          npm run preview:gre-import -- ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/candidate-claims/gre-staging.json ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/decisions.jsonl ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/gre-controlled-import-preview.json
+
+      - name: Verify exact approved claims and source-scoped metadata
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const p=JSON.parse(fs.readFileSync('../staging/gre-domain-02-enemies/TestAccount-8991fb9b/gre-controlled-import-preview.json','utf8'));
+          const expected=['CLM-D02-EN-001','CLM-D02-EN-002','CLM-D02-EN-003'].sort();
+          assert.equal(p.format,'SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW');
+          assert.equal(p.approvedCount,3);
+          assert.equal(p.canonicalWrites,0);
+          assert.equal(p.automaticApprovals,0);
+          assert.deepEqual(p.claims.map(x=>x.claimId).sort(),expected);
+          for(const claim of p.claims){
+            assert.equal(claim.domain,'enemies');
+            assert.equal(claim.classification,'OBJECTIVE');
+            assert.equal(claim.verificationStatus,'VERIFIED');
+            assert.equal(claim.applicableGameVersion,null);
+            assert.equal(claim.provenance.length,2);
+            assert.ok(claim.provenance.every(x=>x.sourceType==='OTHER'));
+            assert.ok(claim.provenance.every(x=>x.sourceId==='gre-metadata-v39'));
+            assert.ok(claim.provenance.every(x=>x.sdkPackage===null&&x.sdkVersion===null));
+            assert.ok(claim.limitations.some(x=>x.includes('not proof')||x.includes('not establish')||x.includes('not established')));
+          }
+          const deferred=JSON.parse(fs.readFileSync('../staging/gre-domain-02-enemies/TestAccount-8991fb9b/decisions.jsonl','utf8').trim().split(/\\r?\\n/)[2]);
+          assert.equal(deferred.decision,'DEFER');
+          assert.ok(deferred.note.includes('CLM-D04-DR-006'));
+          console.log(JSON.stringify({status:'BATCH_VERIFIED',approved:p.approvedCount,claimIds:expected,deferredDuplicate:'GRE-D02-DAMAGE-REDUCTION-RESULT-FIELDS-01'},null,2));
+          NODE
+
+      - name: Publish through the canonical publisher
+        working-directory: GKB/runtime
+        run: npm run publish:canonical -- --publish ../staging/gre-domain-02-enemies/TestAccount-8991fb9b/gre-controlled-import-preview.json --report ../reports/gre-domain-02-publish-report.json
+
+      - name: Verify publisher report
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const report=JSON.parse(fs.readFileSync('../reports/gre-domain-02-publish-report.json','utf8'));
+          assert.deepEqual(report.summary,{created:3,skipped:0,rejected:0});
+          assert.equal(report.records.length,3);
+          assert.ok(report.records.every(x=>x.status==='CREATED'));
+          console.log(JSON.stringify({status:'PUBLISHER_VERIFIED',summary:report.summary},null,2));
+          NODE
+
+      - name: Validate canonical records, search, and integrity
+        working-directory: GKB/runtime
+        run: |
+          npm run test:canonical-records
+          npm run test:canonical-search
+          npm run test:canonical-integrity-audit
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
+          import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
+          const audit=auditCanonicalIntegrity();
+          fs.writeFileSync('../reports/gre-domain-02-integrity-audit.json',JSON.stringify(audit,null,2)+'\\n',{flag:'wx'});
+          assert.equal(audit.summary.errors,0,JSON.stringify(audit.findings.filter(x=>x.severity==='ERROR'),null,2));
+          const result=searchCanonicalClaims({domain:'enemies',limit:100});
+          assert.equal(result.totalMatches,8);
+          for(const id of ['CLM-D02-EN-001','CLM-D02-EN-002','CLM-D02-EN-003'])assert.ok(result.results.some(x=>x.claimId===id));
+          for(const id of ['GKB-ENEMIES-0001','GKB-ENEMIES-0002','GKB-ENEMIES-0003','GKB-ENEMIES-0004','GKB-ENEMIES-0005'])assert.ok(result.results.some(x=>x.claimId===id));
+          const newClaims=result.results.filter(x=>x.claimId.startsWith('CLM-D02-'));
+          assert.ok(newClaims.every(x=>x.verificationStatus==='VERIFIED'&&x.provenance.every(p=>p.sourceType==='OTHER')));
+          console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,enemiesClaims:result.totalMatches,newClaims:newClaims.length,retrieval:'PASSED'},null,2));
+          NODE
+
+      - name: Commit canonical claims and audit reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GKB/domains/enemies/claims GKB/reports/gre-domain-02-publish-report.json GKB/reports/gre-domain-02-integrity-audit.json
+          git rm GKB/staging/gre-domain-02-enemies/TestAccount-8991fb9b/publish-authorization.json
+          git commit -m "data(GKB): publish GRE Domain 02 reviewed claims"
+          git push origin HEAD:GKB
