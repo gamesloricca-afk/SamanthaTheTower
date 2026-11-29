@@ -1,0 +1,45 @@
+{
+  "claimId": "GKB-ENEMIES-0316",
+  "domain": "enemies",
+  "subject": "Assist slot efficiency clamp",
+  "claim": "TheTowerSDK 0.14.1 implementation: TheTowerSDK assist-module-efficiency.ts clamps configured Assist Module slot efficiency to an integer percentage from 0 through 100.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — coin module, Intro Sprint, Wave Skip and Fetch models",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/modules/assist-module-efficiency.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "Direct review of src/mechanics/modules/assist-module-efficiency.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA e5edc1312448d866d42bd27a9381b80429a4a975.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
+        "This claim describes pinned SDK 0.14.1 source behavior; it has not been independently reproduced in the live game.",
+        "Applicable game release version is UNKNOWN; SDK version 0.14.1 is recorded separately."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
+    "This claim describes pinned SDK 0.14.1 source behavior; it has not been independently reproduced in the live game.",
+    "Applicable game release version is UNKNOWN; SDK version 0.14.1 is recorded separately."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sourceBlobSha": "e5edc1312448d866d42bd27a9381b80429a4a975",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "note": "Added from direct review of pinned SDK source; not promoted to VERIFIED."
+  }
+}
