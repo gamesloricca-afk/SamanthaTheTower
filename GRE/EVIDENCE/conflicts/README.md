@@ -23,3 +23,8 @@ Record disagreements between sources here. Conflicts are not defects to erase; t
 4. If versions differ, retain both version-scoped claims.
 5. If scope cannot be aligned, mark the conflict as context-unresolved rather than declaring a contradiction.
 6. Do not average or silently normalize values.
+
+
+## Current open conflicts
+
+- [CNF-D02-EN-001-THORNS-RESISTANCE](CNF-D02-EN-001-fleet-thorns-resistance.md) — Fleet Thorns resistance is stated as 90% by Fandom/Reddit and 85% by Tower Hub/TheTowerSDK. The V28.3 developer patch note is retained as separate version context; no winner selected.
