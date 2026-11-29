@@ -78,7 +78,7 @@ export function buildCanonicalClaimFromReviewedGreRecord(stagingRecord,review){
       sourceReference:source.sourceReference??null,
       sourceVersion:source.sourceVersion??null,
       sdkPackage:null,
-      sdkVersion:stagingRecord.sourceSdkVersion??null,
+      sdkVersion:source.sourceId==='SRC-SDK-THETOWERSDK-0141'?(stagingRecord.sourceSdkVersion??null):null,
       publicationDate:dateOnly(source.publicationDate)??dateOnly(stagingRecord.sourcePublicationDate),
       retrievedAt:dateOnly(stagingRecord.sourceSnapshot?.retrievedAt),
       evidence:canonical.evidence??(Array.isArray(stagingRecord.evidence)?stagingRecord.evidence.join('\n'):null),

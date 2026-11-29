@@ -45,6 +45,8 @@ assert.equal(sdkClaim.sourceGameVersion,'UNKNOWN');
 assert.equal(sdkClaim.sourceSdkVersion,'thetowersdk@0.14.1');
 const sdkSource=a.sources.find(x=>x.sourceId==='SRC-SDK-THETOWERSDK-0141');
 assert.equal(sdkSource.sourceVersion,'thetowersdk@0.14.1');
+const spaceDisplacer=a.records.find(x=>x.sourceClaimId==='CLM-D04-LM-001');
+assert.deepEqual(spaceDisplacer.sourceReferences,['SRC-SDK-THETOWERSDK-0141','SRC-TOWERLOOP-SPACE-DISPLACER-V29-1-3']);
 assert.equal(sdkClaim.domainCandidate,'combat-mechanics');
 assert.equal(sdkClaim.sourceReferences[0],'SRC-SDK-THETOWERSDK-0141');
 const multiDomain=a.records.find(x=>x.sourceClaimId==='CLM-D04-DR-006');
