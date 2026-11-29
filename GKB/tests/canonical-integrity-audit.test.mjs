@@ -79,6 +79,8 @@ assert.ok(report.findings.some(item=>item.code==='DATE_AND_VERSION_CONTEXT'&&ite
 const after=new Map();
 for(const [file] of before)after.set(file,fs.readFileSync(file,'utf8'));
 assert.deepEqual([...after], [...before], 'audit must not modify canonical claim files or registry');
+const repositoryReport=auditCanonicalIntegrity();
+assert.equal(repositoryReport.summary.errors,0,'current canonical repository records must have no structural errors: '+JSON.stringify(repositoryReport.findings.filter(item=>item.severity==='ERROR')));
 fs.rmSync(temporary,{recursive:true,force:true});
 console.log(JSON.stringify({
   test:'Samantha GKB Canonical Integrity Audit',
@@ -89,5 +91,6 @@ console.log(JSON.stringify({
   domainAndStorageMapping:true,
   provenanceAndDateChecks:true,
   selfDuplicateAndMissingReferences:true,
-  conflictDifferencesReportedWithoutResolution:true
+  conflictDifferencesReportedWithoutResolution:true,
+  repositoryAudit: {sourceCount:repositoryReport.sourceCount,status:repositoryReport.status,summary:repositoryReport.summary}
 },null,2));
