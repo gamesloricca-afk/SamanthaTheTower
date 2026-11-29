@@ -1,0 +1,49 @@
+{
+  "claimId": "GKB-ENEMIES-0013",
+  "domain": "enemies",
+  "subject": "SDK expected elite count below 100 percent single chance",
+  "claim": "When chart Single% is below 100%, TheTowerSDK 0.14.1 `expectedEliteKillsPerWave` uses `pSingle × (1 + pEB)`.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — enemy mechanics source",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/elite-spawn-chance.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "The Batch 1 audit records the below-100% Single slot model. Audited source file: src/mechanics/enemies/elite-spawn-chance.ts; source blob SHA: 317a4ccca9c7c0badd3244e42f4b244e6a27cc62.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external source, not an official developer publication.",
+        "This claim describes implementation behavior in the pinned SDK source, not independently verified live-game behavior.",
+        "Applicable game release version is unknown unless the claim itself names a source-specific version annotation.",
+        "The source audit was a source review; tests mentioned in the audit were read but not executed by Samantha."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "TheTowerSDK is a community-maintained external source, not an official developer publication.",
+    "This claim describes implementation behavior in the pinned SDK source, not independently verified live-game behavior.",
+    "Applicable game release version is unknown unless the claim itself names a source-specific version annotation.",
+    "The source audit was a source review; tests mentioned in the audit were read but not executed by Samantha.",
+    "Do not generalize this helper/model to other SDK versions or live-game behavior without independent evidence."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "auditReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/GKB/GKB/validation/ENEMIES-SDK-AUDIT-BATCH-1.md",
+    "auditDate": "2026-11-27",
+    "sourceBlobSha": "317a4ccca9c7c0badd3244e42f4b244e6a27cc62",
+    "note": "Imported as a source-attributed description of TheTowerSDK 0.14.1 code behavior. No promotion to VERIFIED, source ranking, or assertion that SDK behavior equals live-game behavior."
+  }
+}

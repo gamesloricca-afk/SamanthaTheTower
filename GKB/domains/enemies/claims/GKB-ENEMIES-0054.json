@@ -1,0 +1,49 @@
+{
+  "claimId": "GKB-ENEMIES-0054",
+  "domain": "enemies",
+  "subject": "SDK Skip Reduction - Multiply factor",
+  "claim": "TheTowerSDK 0.14.1 models Skip Reduction - Multiply with factor `1 − (BC level × 0.01)`; levels below 1 produce factor 1, and chance is clamped to zero after multiplication.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — enemy mechanics source",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/level-skip.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "The Batch 2 audit records formula, neutral below-level-1 case, and clamp. Audited source file: src/mechanics/enemies/level-skip.ts; source blob SHA: 2702f1bc9d9f0a3dfc1c693848049a062e568d31.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external source, not an official developer publication.",
+        "This claim describes implementation behavior in the pinned SDK source, not independently verified live-game behavior.",
+        "Applicable game release version is unknown unless the claim itself names a source-specific version annotation.",
+        "The source audit was a source review; tests mentioned in the audit were read but not executed by Samantha."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "TheTowerSDK is a community-maintained external source, not an official developer publication.",
+    "This claim describes implementation behavior in the pinned SDK source, not independently verified live-game behavior.",
+    "Applicable game release version is unknown unless the claim itself names a source-specific version annotation.",
+    "The source audit was a source review; tests mentioned in the audit were read but not executed by Samantha.",
+    "Do not generalize this helper/model to other SDK versions or live-game behavior without independent evidence."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "auditReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/GKB/GKB/validation/ENEMIES-SDK-AUDIT-BATCH-2-LEVEL-SKIP.md",
+    "auditDate": "2026-11-27",
+    "sourceBlobSha": "2702f1bc9d9f0a3dfc1c693848049a062e568d31",
+    "note": "Imported as a source-attributed description of TheTowerSDK 0.14.1 code behavior. No promotion to VERIFIED, source ranking, or assertion that SDK behavior equals live-game behavior."
+  }
+}
