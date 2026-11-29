@@ -29,7 +29,8 @@
       "canonicalReference": "https://www.npmjs.com/package/thetowersdk",
       "aliases": [
         "TheTowerSDK mechanics and tests",
-        "TheTowerSDK Fetch coin simulation"
+        "TheTowerSDK Fetch coin simulation",
+        "SRC-SDK-THETOWERSDK-0141"
       ],
       "identityBasis": "Pinned package identity thetowersdk@0.14.1 in GKB runtime and source fixture.",
       "license": "MIT (SDK package metadata; applies to SDK code, not upstream game data)",
@@ -47,7 +48,8 @@
       "platform": "Wiki",
       "canonicalReference": "https://the-tower-idle-tower-defense.fandom.com/",
       "aliases": [
-        "The Tower Fandom Wiki — Coins Per Kill Bonus"
+        "The Tower Fandom Wiki — Coins Per Kill Bonus",
+        "SRC-FANDOM-DEFENSE-PERCENT"
       ],
       "identityBasis": "Explicit source name and domain in GKB source-comparison fixture.",
       "license": null,
@@ -85,7 +87,10 @@
       "platform": "Discussion forum",
       "canonicalReference": "https://www.reddit.com/",
       "aliases": [
-        "Reddit discussion"
+        "Reddit discussion",
+        "SRC-REDDIT-DAMAGE-ORDER-2025-11-06",
+        "SRC-REDDIT-SD-LMS-2024-03-21",
+        "SRC-REDDIT-SD-LMS-2026-11-13"
       ],
       "identityBasis": "Platform identity stated in the GKB source-comparison fixture; individual post URL remains claim-level provenance.",
       "license": null,
@@ -93,6 +98,42 @@
       "notes": [
         "Community discussion; preserve individual post references and dates.",
         "License and attribution terms have not been assessed."
+      ]
+    },
+    {
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package",
+      "sourceType": "OTHER",
+      "publisher": "Samantha GRE evidence extraction",
+      "platform": "Extracted metadata",
+      "canonicalReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+      "aliases": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "identityBasis": "GRE source record identifies the extracted metadata package and format v39; this identity does not imply native method-body evidence.",
+      "license": null,
+      "attribution": "Preserve repository and GRE extraction provenance.",
+      "notes": [
+        "Metadata declarations only; not proof of live-game behavior.",
+        "GRE metadata format version is not a game version."
+      ]
+    },
+    {
+      "sourceId": "towerloop",
+      "sourceName": "TowerLoop",
+      "sourceType": "COMMUNITY",
+      "publisher": "TowerLoop",
+      "platform": "Community guide",
+      "canonicalReference": "https://tower-loop.com/the-tower/modules/space-displacer/",
+      "aliases": [
+        "SRC-TOWERLOOP-SPACE-DISPLACER-V29-1-3"
+      ],
+      "identityBasis": "Explicit publisher and URL in the GRE source record for the Space Displacer v29.1.3 guide.",
+      "license": null,
+      "attribution": "Attribute TowerLoop as the community-guide publisher.",
+      "notes": [
+        "Community-maintained guide, not developer-official.",
+        "Version scope is v29.1.3; do not infer values for other game versions."
       ]
     }
   ],

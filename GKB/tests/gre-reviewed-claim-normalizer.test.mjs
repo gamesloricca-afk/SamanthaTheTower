@@ -24,7 +24,8 @@ const preview=buildCanonicalClaimFromReviewedGreRecord(record,{
 assert.equal(preview.claimId,'TEST-GRE-APPROVAL-PREVIEW-001');
 assert.equal(preview.verificationStatus,'EXTERNAL-UNVERIFIED');
 assert.equal(preview.provenance[0].sourceType,'UNKNOWN');
-assert.equal(preview.provenance[0].sourceId,'SRC-SDK-THETOWERSDK-0141');
+assert.equal(preview.provenance[0].sourceId,'thetowersdk');
+assert.equal(preview.sourceRecord.greStagingEnvelope.resolvedSources[0].sourceId,'SRC-SDK-THETOWERSDK-0141');
 assert.equal(preview.provenance[0].sourceVersion,'thetowersdk@0.14.1');
 assert.equal(preview.provenance[0].sdkVersion,'thetowersdk@0.14.1');
 assert.equal(preview.sourceRecord.greStagingEnvelope.sourceClaimId,'CLM-D04-DR-002');

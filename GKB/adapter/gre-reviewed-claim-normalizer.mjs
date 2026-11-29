@@ -15,6 +15,12 @@ const claimSchema=JSON.parse(fs.readFileSync(path.join(ROOT,'schema/claim.schema
 const validateClaim=new Ajv2020({allErrors:true,strict:true,validateFormats:false}).compile(claimSchema);
 const domainRegistry=JSON.parse(fs.readFileSync(path.join(ROOT,'domains/canonical-domain-registry.json'),'utf8'));
 const validDomains=new Set(domainRegistry.domains.flatMap(item=>[item.domainId,item.label]));
+const sourceRegistry=JSON.parse(fs.readFileSync(path.join(ROOT,'sources/source-registry.json'),'utf8'));
+const sourceIdByAlias=new Map();
+for(const source of sourceRegistry.sources){
+  sourceIdByAlias.set(source.sourceId,source.sourceId);
+  for(const alias of source.aliases??[])sourceIdByAlias.set(alias,source.sourceId);
+}
 const statuses=['VERIFIED','USER-PROVIDED','EXTERNAL-UNVERIFIED','HYPOTHESIS','CONFLICTING','SUPERSEDED'];
 const sourceTypes=['OFFICIAL','COMMUNITY','PLAYER_TESTING','OTHER','UNKNOWN'];
 
@@ -67,7 +73,7 @@ export function buildCanonicalClaimFromReviewedGreRecord(stagingRecord,review){
     if(!sourceTypes.includes(sourceType))throw new TypeError('Invalid source type override for '+source.sourceId);
     return {
       sourceType,
-      sourceId:source.sourceId,
+      ...(sourceIdByAlias.has(source.sourceId)?{sourceId:sourceIdByAlias.get(source.sourceId)}:{}),
       sourceName:source.sourceName??source.sourceId,
       sourceReference:source.sourceReference??null,
       sourceVersion:source.sourceVersion??null,
