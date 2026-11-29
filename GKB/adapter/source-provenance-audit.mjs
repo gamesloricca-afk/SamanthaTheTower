@@ -141,7 +141,7 @@ export async function auditSourceProvenance({ root = ROOT } = {}) {
       if (names.has(file.name)) snapshotErrors.push({ code: 'DUPLICATE_SNAPSHOT_FILE', runId, name: file.name });
       names.add(file.name);
       if (!/^[a-f0-9]{64}$/.test(file.contentSha256 ?? '')) snapshotErrors.push({ code: 'INVALID_CONTENT_HASH', runId, name: file.name });
-      if (file.objectPath !== \`objects/\${file.contentSha256}.json\`) {
+      if (file.objectPath !== `objects/${file.contentSha256}.json`) {
         snapshotErrors.push({ code: 'OBJECT_PATH_HASH_MISMATCH', runId, name: file.name, objectPath: file.objectPath });
       }
     }
@@ -189,7 +189,7 @@ async function main() {
   const report = await auditSourceProvenance();
   const output = path.join(ROOT, 'reports/source-provenance-audit.json');
   await mkdir(path.dirname(output), { recursive: true });
-  await writeFile(output, JSON.stringify(report, null, 2) + '\\n', 'utf8');
+  await writeFile(output, JSON.stringify(report, null, 2) + '\n', 'utf8');
   console.log(JSON.stringify(report, null, 2));
   if (report.status !== 'PASSED') process.exitCode = 1;
 }
