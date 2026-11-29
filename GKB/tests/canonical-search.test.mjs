@@ -110,6 +110,23 @@ assert.equal(text.conflictGroups[0].missingRelatedClaimIds.length,0);
 assert.equal(text.conflictGroups[0].claims[0].claim,'Source A reports Fleet does not count toward Normal cap.');
 assert.equal(text.conflictGroups[0].claims[0].sourceRecord.rawSourceOnlyMarker,'rawSourceOnlyMarker','conflict context preserves raw source fields');
 assert.equal(text.conflictGroups[0].claims[1].claim,'Source B reports Fleet counts toward Normal cap.');
+assert.equal(text.sourceComparisons.length,1);
+assert.equal(text.sourceComparisons[0].conflictId,'CONFLICT-FLEET-CAP');
+assert.equal(text.sourceComparisons[0].winnerSelected,false);
+assert.equal(text.sourceComparisons[0].reports.length,2,'comparison view includes every source claim');
+assert.deepEqual(text.sourceComparisons[0].reports.map(item=>item.claimId),['SEARCH-001','SEARCH-002']);
+assert.deepEqual(text.sourceComparisons[0].reports.map(item=>item.sourceName),['Tower Hub — Enemies','Towerstats']);
+assert.deepEqual(text.sourceComparisons[0].reports.map(item=>item.claim),[
+  'Source A reports Fleet does not count toward Normal cap.',
+  'Source B reports Fleet counts toward Normal cap.'
+]);
+assert.ok(text.sourceComparisons[0].reports.every(item=>item.verificationStatus==='CONFLICTING'));
+assert.ok(text.sourceComparisons[0].reports.every(item=>item.applicableGameVersion===null));
+assert.equal(text.sourceComparisons[0].reports[0].sourceReference,'https://example.invalid/enemies');
+assert.equal(text.sourceComparisons[0].reports[0].sourceRecord.rawSourceOnlyMarker,'rawSourceOnlyMarker');
+assert.equal(bySource.sourceComparisons[0].reports.length,2,'filtered searches still retain every source report');
+assert.equal(bySource.sourceComparisons[0].reports.find(item=>item.claimId==='SEARCH-001').matched,false);
+
 assert.equal(bySource.conflictGroups[0].claims.length,2,'source filter still displays the other source report as conflict context');
 assert.deepEqual(bySource.conflictGroups[0].matchedClaimIds,['SEARCH-002']);
 assert.equal(bySource.conflictGroups[0].claims.find(item=>item.claimId==='SEARCH-001').matched,false);
