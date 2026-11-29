@@ -34,7 +34,10 @@ function walkClaims(domainsRoot){
   const files=[];
   if(!fs.existsSync(domainsRoot))return files;
   for(const domainEntry of fs.readdirSync(domainsRoot,{withFileTypes:true}).sort((a,b)=>a.name.localeCompare(b.name))){
-    if(domainEntry.isSymbolicLink())continue;
+    if(domainEntry.isSymbolicLink()){
+      files.push({domainDirectory:domainEntry.name,file:path.join(domainsRoot,domainEntry.name),layoutError:'domain directory is a symbolic link'});
+      continue;
+    }
     if(!domainEntry.isDirectory())continue;
     const claimsDir=path.join(domainsRoot,domainEntry.name,'claims');
     if(!fs.existsSync(claimsDir))continue;
@@ -159,7 +162,7 @@ export function auditCanonicalIntegrity({
         add('DATE_AND_VERSION_CONTEXT','WARNING','SDK version is present without an SDK package identifier.',{file:relativeFile,claimId:record?.claimId??null,sourceIndex:index});
       }
     }
-    if(record?.applicableGameVersion===undefined){
+    if(record?.applicableGameVersion===undefined||record?.applicableGameVersion===null||record?.applicableGameVersion===''){
       add('DATE_AND_VERSION_CONTEXT','INFO','Applicable game version is not recorded; unknown version is preserved as a knowledge gap.',{file:relativeFile,claimId:record?.claimId??null});
     }
     const recordReferences=references(record);
