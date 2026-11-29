@@ -186,7 +186,7 @@ export function searchCanonicalClaims({
   const sameSubjectClaimIds=new Set(sameSubjectGroups.flatMap(group=>group.claims.map(record=>record.claimId)));
   const unpairedClaims=results.filter(record=>
     !record.conflict?.conflictId&&!sameSubjectClaimIds.has(record.claimId)&&
-    (subjectBuckets.get(record.domain+'::'+normalize(record.subject).trim().replace(/\\s+/g,' '))??[]).length===1
+    (subjectBuckets.get(record.domain+'::'+normalize(record.subject).trim().replace(/\s+/g,' '))??[]).length===1
   ).map(record=>({...record,comparisonStatus:'NO_SAME_SUBJECT_MATCH'}));
 
   return {
