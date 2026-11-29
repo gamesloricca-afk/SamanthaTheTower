@@ -1,0 +1,77 @@
+# REL — Relationship & Retrieval Recommendation Register
+
+**Repository:** `gamesloricca-afk/SamanthaTheTower`  
+**Branch:** `TestAccount`  
+**Status:** Recorded design recommendations; implementation is not implied.  
+**Register policy:** Append new recommendations here. Do not silently rewrite or remove earlier decisions; supersede them with a dated note if a later decision changes direction.
+
+REL is the lightweight design register for relationship retrieval, request routing, and retrieval integration. It is intended to keep Samantha's retrieval behavior simple, predictable, and traceable.
+
+## Operating rules
+
+1. Keep recommendations small and understandable for Samantha and players.
+2. Preserve source attribution and applicable game-version information.
+3. Fan-made sources may disagree. Display their claims and sources side by side; do not rank sources or select a winner.
+4. A recorded recommendation is not proof that the feature exists or has been implemented.
+5. Keep universal GKB knowledge separate from account-specific SJI/PAI information and player experiments.
+
+## Recommendation register
+
+### Relationship retrieval
+
+| ID | Recommendation | State |
+|---|---|---|
+| REL-01 | Use bounded breadth-first search (BFS) to retrieve claims connected to seed claims. | RECORDED |
+| REL-02 | Use relationship depth 1 by default; allow a configurable maximum depth of 3. | RECORDED |
+| REL-03 | Limit one retrieval result to 50 claims total, including seed claims. | RECORDED |
+| REL-04 | Limit one request to 10 seed claims. | RECORDED |
+| REL-05 | Support outgoing and incoming relationship lookup. | RECORDED |
+| REL-06 | Never infer a reverse relationship unless that reverse edge is explicitly stored. | RECORDED |
+| REL-07 | Deduplicate results by `claimId`. | RECORDED |
+| REL-08 | Detect cycles and avoid revisiting claims. | RECORDED |
+| REL-09 | Present claims in the same conflict group together when they are relevant to the retrieval. | RECORDED |
+| REL-10 | Report relationship targets that cannot be found; do not silently discard missing references. | RECORDED |
+| REL-11 | Preserve the complete canonical claim record, including all provenance, limitations, conflict data, relationships, source payloads, and unknown fields. | RECORDED |
+| REL-12 | Retain `SUPERSEDED` claims in retrieval results when relevant; do not erase historical context. | RECORDED |
+| REL-13 | Never select a source or claim as the winner merely because of source popularity, ranking, or retrieval order. | RECORDED |
+| REL-14 | Read canonical GKB claims only. Do not treat staging, review queues, previews, or reports as canonical claims. | RECORDED |
+
+### Hybrid routing and context reuse
+
+| ID | Recommendation | State |
+|---|---|---|
+| REL-15 | Use a small router with four routes: `ALWAYS_GKB`, `CONDITIONAL_GKB`, `ACCOUNT_ONLY`, and `NO_GKB`. | RECORDED |
+| REL-16 | Route mechanics, formulas, game systems, and game-version questions to GKB. | RECORDED |
+| REL-17 | Route account inspection to SJI/PAI; consult GKB only when universal game mechanics are needed to interpret account data. | RECORDED |
+| REL-18 | For mixed questions, retrieve from each relevant system independently and keep the source lanes distinguishable. | RECORDED |
+| REL-19 | Reuse conversation context only when it contains the complete claim, claim ID, provenance, verification status, applicable game version, and relevant limitations/relationships. | RECORDED |
+| REL-20 | Re-run canonical retrieval when context contains only a summary, partial quote, conclusion, or lacks traceable provenance. | RECORDED |
+| REL-21 | Keep game version, SDK version, source version, and publication/retrieval dates as separate fields. | RECORDED |
+| REL-22 | When fan-made sources conflict, show each source's claim and context side by side; do not rank or choose a winner. | RECORDED |
+| REL-23 | Do not assume an unversioned claim is the latest claim. Preserve historical and superseded information. | RECORDED |
+| REL-24 | Mark information obtained through external research as `EXTERNAL-UNVERIFIED` until it is reviewed through the GKB process. | RECORDED |
+| REL-25 | When knowledge is missing, state the gap explicitly; do not fill it with an unsupported mechanic or formula. | RECORDED |
+
+### Retrieval integration
+
+| ID | Recommendation | State |
+|---|---|---|
+| REL-26 | Use one retrieval-context envelope that reports the selected route, retrieval action, returned claims, source provenance, conflicts, missing references, and applied limits. | RECORDED |
+| REL-27 | Retrieval must be read-only: it must not edit canonical claims, promote staging data, or change verification statuses. | RECORDED |
+| REL-28 | Make retrieval bounded and explain truncation or partial results with explicit limit/error metadata. | RECORDED |
+
+## Status definitions
+
+- **RECORDED** — captured in this register as a design recommendation.
+- **SPECIFIED** — described in a technical specification.
+- **IMPLEMENTED** — code exists and has been inspected.
+- **TESTED** — relevant automated tests were executed and passed.
+- **SUPERSEDED** — replaced by a later recorded decision; the historical entry remains visible.
+
+A recommendation may move through these states only when the corresponding work is actually completed and verified.
+
+## Change log
+
+| Date | Change |
+|---|---|
+| 2026-11-29 | Created the REL register and recorded REL-01 through REL-28 from the relationship retrieval, hybrid routing, and retrieval integration design work. |
