@@ -8,6 +8,7 @@
 - Game version/build: UNKNOWN in inspected SDK source
 - SDK version: `thetowersdk@0.14.1`
 - Source ID: `SRC-SDK-THETOWERSDK-0141`
+- Additional source ID: `SRC-TOWERLOOP-SPACE-DISPLACER-V29-1-3` (community guide; separately scoped to v29.1.3)
 - Source ref: commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`
 - Source date: 2026-11-06
 - Access date: 2026-11-27
