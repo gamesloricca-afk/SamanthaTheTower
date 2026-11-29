@@ -141,3 +141,35 @@ No canonical claim is approved or published by this recommendation document.
 - BLOCKED: the 12 source records still carry GKB: HOLD; explicit claim-level review decisions are required before preview and publication.
 
 The next action is to complete the human review of the 12 claims and resolve the explicit source-link/domain mapping gaps, then run the existing GKB pipeline. Do not bypass the HOLD state merely to increase the canonical claim count.
+## 9. Execution checkpoint — 2026-11-29 (supersedes the earlier HOLD checkpoint)
+
+### GRE source and snapshot
+
+- VERIFIED: CLM-D04-LM-001 now explicitly identifies both SRC-SDK-THETOWERSDK-0141 and SRC-TOWERLOOP-SPACE-DISPLACER-V29-1-3 in the TestAccount claim record.
+- VERIFIED: the refreshed GKB snapshot is pinned to TestAccount commit b338cc2b529be355c34bca3c4c516d6f4b14a312; all 20 payload files are preserved and the snapshot manifest validates.
+- VERIFIED: the refreshed staging envelope contains 12 claims, 7 source records, 1 conflict record, and 13 staged records.
+- VERIFIED: staging report has 0 invalid records, 0 duplicate IDs, 0 unmapped domains, 0 missing sources, 0 unresolved conflict references, and 0 unknown metadata fields.
+- VERIFIED: canonical source IDs are mapped to the Samantha source registry: TheTowerSDK thetowersdk, Fandom tower-fandom-wiki, Reddit reddit, GRE metadata gre-metadata-v39, and TowerLoop towerloop.
+- VERIFIED: SDK version fields are attached only to TheTowerSDK provenance; TowerLoop remains a separate COMMUNITY source with its own v29.1.3 limitation.
+
+### Review decisions and preview
+
+- APPROVED FOR PREVIEW: all 12 claim records, with original source-scoped verification statuses retained.
+- OPEN: CNF-D04-DR-001 remains source-separated and unresolved. No source was ranked or selected.
+- The four competing order statements remain DR-001, DR-003, DR-004, and DR-005. DR-006 through DR-008 remain metadata/declaration context, not additional competing order statements.
+- VERIFIED: controlled preview reports 12 approved claims, 0 rejected, 0 deferred, 1 pending conflict envelope, 0 automatic approvals, and 0 canonical writes.
+- Source-type decisions: TheTowerSDK and GRE metadata are OTHER; Fandom, Reddit, and TowerLoop are COMMUNITY. None is marked OFFICIAL.
+- Primary canonical domain mapping: combat-mechanics. Original multi-domain labels for DR-006 through DR-008 remain preserved in their source records and limitations.
+
+### Automated validation
+
+- PASSED: GRE staging adapter workflow — run https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46224677429.
+- PASSED: GRE structural metadata inventory — run https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46224794094.
+- PASSED: GKB origin and SDK compatibility — run https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46224794086.
+- PASSED: consolidated GKB regression — run https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46224794107.
+
+### Remaining publication and usability gates
+
+- NOT PUBLISHED: canonical GKB still contains no Domain 04 claims from this batch. The controlled preview is non-writing by design.
+- NOT TESTED: post-publication canonical integrity audit and retrieval of these 12 records through canonical search.
+- NEXT: obtain explicit authorization to invoke the canonical publisher on the inspected preview; then run the integrity audit and canonical search checks. Only after those pass should Domain 04 be described as available to Samantha.
