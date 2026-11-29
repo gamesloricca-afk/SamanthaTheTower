@@ -75,6 +75,18 @@ for(const record of perksConflict){
   assert.ok(perksConflictIds.filter(id=>id!==record.claimId).every(id=>record.relatedClaims.includes(id)),'Perks report must reference its counterpart, not itself');
   assert.ok(record.sourceRecord?.sourceRecord?.graphRecord?.crossSource===true,'raw SDK graph source record must be retained');
 }
+const research=byId.get('GKB-RESEARCH-0001');
+assert.ok(research,'first source-attributed Research claim must exist');
+assert.equal(research.domain,'research');
+assert.equal(research.verificationStatus,'EXTERNAL-UNVERIFIED','SDK source assertion must not be promoted to verified');
+assert.equal(research.applicableGameVersion,null,'unknown game-version applicability must remain unknown');
+assert.equal(research.sourceRecord?.sourceSubject,'lab.research');
+assert.equal(research.sourceRecord?.sourcePredicate,'slotCount');
+assert.equal(research.sourceRecord?.sourceValue,250);
+assert.equal(research.sourceRecord?.sourceVerification,'verified_here','raw SDK verification label must be preserved');
+assert.equal(research.provenance[0]?.sourceType,'UNKNOWN','SDK source authority must not be inferred');
+assert.ok(research.provenance[0]?.sdkVersion==='0.14.1','pinned SDK version must be preserved');
+
 console.log(JSON.stringify({
   test:'Canonical Domain Claim Records',
   status:'PASSED',
