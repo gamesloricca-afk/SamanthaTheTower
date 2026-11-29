@@ -49,6 +49,7 @@ write('unregistered','AUDIT-E.json',{...base,domain:'unregistered',claimId:'AUDI
 const invalidDir=path.join(domainsRoot,'enemies','claims');
 fs.writeFileSync(path.join(invalidDir,'BROKEN.json'),'{not valid json');
 fs.writeFileSync(path.join(invalidDir,'unexpected.txt'),'not a canonical claim file');
+fs.symlinkSync(path.join(domainsRoot,'enemies'),path.join(domainsRoot,'linked-enemies'),'dir');
 
 const before=new Map();
 function snapshot(directory){
@@ -76,6 +77,8 @@ assert.ok(report.findings.some(item=>item.code==='REFERENCE_RESOLUTION'&&item.ta
 assert.ok(report.findings.some(item=>item.code==='CONFLICT_GROUP_CONSISTENCY'&&item.severity==='WARNING'));
 assert.ok(report.findings.some(item=>item.code==='PROVENANCE_COMPLETENESS'&&item.severity==='WARNING'));
 assert.ok(report.findings.some(item=>item.code==='DATE_AND_VERSION_CONTEXT'&&item.message.includes('publication date')));
+assert.ok(report.findings.some(item=>item.code==='DATE_AND_VERSION_CONTEXT'&&item.severity==='INFO'&&item.message.includes('Applicable game version')),'null game version must be surfaced as an explicit knowledge gap');
+assert.ok(report.findings.some(item=>item.code==='CANONICAL_STORAGE_LAYOUT'&&item.message.includes('symbolic link')),'symlinked domain directories must not be silently skipped');
 const after=new Map();
 for(const [file] of before)after.set(file,fs.readFileSync(file,'utf8'));
 assert.deepEqual([...after], [...before], 'audit must not modify canonical claim files or registry');
