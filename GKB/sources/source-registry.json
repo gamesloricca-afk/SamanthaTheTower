@@ -1,0 +1,104 @@
+{
+  "registryVersion": "1.0.0",
+  "recordedAt": "2026-11-29",
+  "sources": [
+    {
+      "sourceId": "game-vault-wiki",
+      "sourceName": "Game Vault Wiki",
+      "sourceType": "COMMUNITY",
+      "publisher": null,
+      "platform": "Wiki",
+      "canonicalReference": "https://the-tower-idle-tower-defense.game-vault.net/",
+      "aliases": [
+        "Game Vault Wiki — Coins"
+      ],
+      "identityBasis": "Explicit source name and site URL in GKB source-comparison fixture.",
+      "license": null,
+      "attribution": null,
+      "notes": [
+        "Fan-made source.",
+        "License and attribution terms have not been assessed."
+      ]
+    },
+    {
+      "sourceId": "thetowersdk",
+      "sourceName": "TheTowerSDK",
+      "sourceType": "OTHER",
+      "publisher": null,
+      "platform": "npm package",
+      "canonicalReference": "https://www.npmjs.com/package/thetowersdk",
+      "aliases": [
+        "TheTowerSDK mechanics and tests",
+        "TheTowerSDK Fetch coin simulation"
+      ],
+      "identityBasis": "Pinned package identity thetowersdk@0.14.1 in GKB runtime and source fixture.",
+      "license": "MIT (SDK package metadata; applies to SDK code, not upstream game data)",
+      "attribution": "Preserve package and upstream-source attribution where present.",
+      "notes": [
+        "SDK implementation is not proof of live-game behavior.",
+        "SDK version is distinct from game version."
+      ]
+    },
+    {
+      "sourceId": "tower-fandom-wiki",
+      "sourceName": "The Tower Fandom Wiki",
+      "sourceType": "COMMUNITY",
+      "publisher": null,
+      "platform": "Wiki",
+      "canonicalReference": "https://the-tower-idle-tower-defense.fandom.com/",
+      "aliases": [
+        "The Tower Fandom Wiki — Coins Per Kill Bonus"
+      ],
+      "identityBasis": "Explicit source name and domain in GKB source-comparison fixture.",
+      "license": null,
+      "attribution": null,
+      "notes": [
+        "Fan-made source.",
+        "License and attribution terms have not been assessed."
+      ]
+    },
+    {
+      "sourceId": "tower-hub",
+      "sourceName": "Tower Hub",
+      "sourceType": "COMMUNITY",
+      "publisher": null,
+      "platform": "Website / Wiki",
+      "canonicalReference": "https://www.tower-hub.com/",
+      "aliases": [
+        "Tower Hub — Coins Per Kill Bonus",
+        "Tower Hub — Currency / Utility Enhancement"
+      ],
+      "identityBasis": "Same site domain in two separately cited source records; page identities remain in each claim reference.",
+      "license": null,
+      "attribution": null,
+      "notes": [
+        "Fan-made source.",
+        "Different pages may report different values; preserve page-level references.",
+        "License and attribution terms have not been assessed."
+      ]
+    },
+    {
+      "sourceId": "reddit",
+      "sourceName": "Reddit",
+      "sourceType": "COMMUNITY",
+      "publisher": null,
+      "platform": "Discussion forum",
+      "canonicalReference": "https://www.reddit.com/",
+      "aliases": [
+        "Reddit discussion"
+      ],
+      "identityBasis": "Platform identity stated in the GKB source-comparison fixture; individual post URL remains claim-level provenance.",
+      "license": null,
+      "attribution": null,
+      "notes": [
+        "Community discussion; preserve individual post references and dates.",
+        "License and attribution terms have not been assessed."
+      ]
+    }
+  ],
+  "comparisonPolicy": {
+    "rankSources": false,
+    "selectWinner": false,
+    "conflictHandling": "PRESERVE_AND_DISPLAY_SIDE_BY_SIDE"
+  }
+}
