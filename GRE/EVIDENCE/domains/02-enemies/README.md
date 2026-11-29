@@ -46,7 +46,8 @@ The pinned SDK repository was inspected at commit 9a95672578fa064d71ddd54fad2ce5
 
 SDK source claims recorded separately:
 - CLM-D02-SDK-001: enemy categories, simultaneous spawn caps, and shared mechanics as stated by the SDK.
-- CLM-D02-SDK-002: Fleet enemy spawn/resistance/targeting statements as stated by the SDK.
+- CLM-D02-SDK-002: Fleet enemy spawn, immunity, and targetability statements as stated by the SDK.
+- CLM-D02-SDK-006: 85% Fleet Thorns resistance statement as stated by the SDK.
 - CLM-D02-SDK-003: Saboteur, Commander, and Overcharge statements as stated by the SDK.
 - CLM-D02-SDK-004: exact Fleet spawn schedule table published by the SDK.
 - CLM-D02-SDK-005: SDK enemy type summary catalog.
@@ -71,7 +72,7 @@ GRE EnemyType declares ScatterMain and ScatterChild as separate member names. Th
 - Numeric enum assignments: DECODED_CANDIDATE; not verified.
 - Enemy size, attack interval, decay, and other decoded constants: DECODED_CANDIDATE; not promoted.
 - Stun behavior, eligibility, duration units, decay, immunity, and application order: NOT ESTABLISHED.
-- DamageSource enum member declaration and Enemy.ApplyStun signature: not yet registered as separate atomic GRE claims.
+- DamageSource enum member declaration (CLM-D02-EN-004) and Enemy.ApplyStun signature (CLM-D02-EN-005) are recorded as GRE evidence candidates; neither is approved for canonical GKB.
 - Enemy type spawn rules and relationship between EnemyType and FleetType: NOT ESTABLISHED.
 - Mini-boss chance curves, wave/tier scaling, spawn distributions, drops, tournament behavior, and remote-config values: NOT ESTABLISHED.
 - Vampire attack timing/debuff values: DECODED_CANDIDATE; not promoted.
@@ -80,7 +81,7 @@ GRE EnemyType declares ScatterMain and ScatterChild as separate member names. Th
 ## 5. Evidence expansion priorities
 
 1. Inspect TheTowerSDK 0.14.1 public exports and source for enemy catalogs/types, preserving SDK provenance separately from GRE metadata.
-2. Search for dated fanmade/wiki/community sources for enemy types, fleet classification, mini-boss rules, and stun behavior. Keep each source statement separate.
+2. Initial dated fanmade-source comparison for Fleet Thorns resistance is recorded in CNF-D02-EN-001-THORNS-RESISTANCE. Continue searching for enemy types, mini-boss rules, and stun behavior; keep each source statement separate.
 3. Locate implementation-capable evidence (method bodies/IL, config data, or reproducible tests) for any behavior claim.
 4. Record conflicts side by side; do not rank fanmade sources or select a winner.
 5. Keep decoded values and units unknown unless independently supported.
@@ -96,18 +97,18 @@ These are investigation leads only. No typed relationship edge is asserted.
 
 ## 7. Current decision
 
-- GRE declaration candidates reviewed: 4.
-- Approved and published: 3 (EnemyType, FleetType, MiniBossController).
-- Deferred: 1 (DamageReductionResult duplicate of CLM-D04-DR-006).
-- Source registry: existing GRE metadata source reused; no duplicate source record created.
-- New community claims: 0.
-- Runtime mechanic claims: 0.
-- Conflicts created: 0; existing Fleet enemy-cap source disagreement remains untouched.
-- Canonical GKB publication: 3 claims created; 0 skipped; 0 rejected.
-- Canonical retrieval: all three new claim IDs returned by the Enemies domain search.
-- Integrity audit: 0 errors; warnings remain documented.
-- Workflow: https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46227256291
-
+- Canonical GRE declaration claims published: 3 (CLM-D02-EN-001 EnemyType, CLM-D02-EN-002 FleetType, CLM-D02-EN-003 MiniBossController).
+- Canonical publisher report: 3 created, 0 skipped, 0 rejected.
+- Canonical integrity audit: PASSED_WITH_WARNINGS; 0 errors, 42 warnings, 20 informational findings (62 total).
+- Canonical search: all three new claim IDs were returned by the Enemies domain search in the successful workflow run.
+- GRE declaration candidates not published: CLM-D02-EN-004 DamageSource and CLM-D02-EN-005 Enemy.ApplyStun.
+- SDK source claims: CLM-D02-SDK-001 through CLM-D02-SDK-006; all source-scoped and not independently live-game verified.
+- Community source claims: Fandom 90%, Reddit 90%, Tower Hub 85% for Fleet Thorns resistance.
+- Developer context claim: official V28.3 patch note states Thorns effectiveness against Fleets changed from 10% to 15%; it does not explicitly label this as a resistance percentage.
+- Open conflict: CNF-D02-EN-001-THORNS-RESISTANCE. No winner selected.
+- Canonical publication of SDK/community/Thorns-conflict claims: NONE; GKB staging remains HOLD.
+- Workflow: https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46227256291 (completed successfully).
+- No new canonical writes were made during the later SDK/community source expansion.
 ## 8. Next action
 
-Continue the established domain order with Domain 03 — Battle Conditions. Keep Domain 02 open for later expansion with TheTowerSDK 0.14.1 and separately registered community sources. Do not infer runtime behavior from the declaration claims already published.
+Proceed to Domain 03 — Battle Conditions using the same GRE → source review → controlled preview → explicit approval process. Keep Domain 02 open for additional enemy evidence and for later review of the Fleet Thorns conflict. Do not infer runtime behavior from the declaration claims already published.
