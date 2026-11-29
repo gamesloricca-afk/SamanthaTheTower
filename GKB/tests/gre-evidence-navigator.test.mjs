@@ -45,6 +45,13 @@ const sdkTriage = {
     issues: ['SOURCE_ORIGIN_UNRESOLVED'], informational: []
   }]
 };
+// Explicit regression for empty resolvedSources fallback to sourceReferences.
+const fallbackGre = structuredClone(gre);
+fallbackGre.sources.push({ sourceId: 'SRC-A', sourceName: 'Fallback source from source map', sourceType: 'WIKI', sourceReference: 'https://example.invalid/fallback' });
+fallbackGre.records[0].resolvedSources = [];
+const fallbackIndex = buildEvidenceIndex({ greStaging: fallbackGre });
+assert.equal(fallbackIndex.entries.find(entry => entry.evidenceId === 'GRE:CLM-A').sources[0].sourceName, 'Fallback source from source map');
+
 const index = buildEvidenceIndex({ greStaging: gre, sdkAssertions: sdk, sdkTriage });
 assert.equal(index.totalEvidenceRecords, 4);
 assert.equal(index.counts.GRE_CLAIM, 2);
@@ -87,6 +94,10 @@ assert.ok(comparison.statements.some(statement => statement.sources.some(source 
 assert.match(comparison.comparisonPolicy, /No source is ranked/);
 const limited = searchEvidence(index, { query: 'land mine stun', limit: 1 });
 assert.equal(limited.resultCount, 1);
+const capped = searchEvidence(index, { query: 'land mine stun', limit: 999 });
+assert.equal(capped.limit, 500, 'per-page result cap remains 500');
+const negativeOffset = searchEvidence(index, { query: 'land mine stun', offset: -10 });
+assert.equal(negativeOffset.offset, 0, 'negative offsets are normalized to zero');
 const textSearch = formatEvidenceSearch(sdkResult);
 assert.match(textSearch, /Manual review: required/);
 assert.match(textSearch, /SOURCE_ORIGIN_UNRESOLVED/);
