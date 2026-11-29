@@ -2,7 +2,7 @@
 
 - Claim ID: CLM-D02-EN-004
 - Domain: 02 — Enemies
-- Subject: Mini-boss controller metadata
+- Subject: Enemy damage source identifiers
 - Claim type: OBJECTIVE
 - Verification status: VERIFIED (GRE metadata declaration only)
 - Game version/build: UNKNOWN
@@ -17,12 +17,12 @@ The GRE Domain 02 metadata export declares MiniBossController (type index 634) w
 
 ## Evidence
 
-- Exact location: GRE/1/02_enemies.json; type MiniBossController, index 634, token 0x0200027b, offset 8865604; fields indices 6632–6637, tokens 0x040019e9–0x040019ee; methods indices 5507–5513, tokens 0x06001584–0x0600158a, offsets 3247294–3247474.
+- Exact location: GRE/1/02_enemies.json; type DamageSource, index 315, token 0x0200013c, offset 8841360; member field indices 2851–2871, tokens 0x04000b24–0x04000b38, offsets 7407338–7407538.
 - Evidence form: extracted type/field/method declarations.
 
 ## Limitations
 
-These are field and method declarations, not method bodies. They do not establish chance curves, spawn probabilities, wave/tier scaling, remote configuration contents, tournament differences in actual behavior, drop values, or whether remote configuration is available or used in a particular build. No relationship edge is asserted.
+The declaration establishes names only. It does not establish exact kill attribution, damage processing, interactions, or whether each label is active in the live game. Numeric values remain DECODED_CANDIDATE and are not promoted.
 
 ## Samantha interpretation
 
@@ -33,7 +33,7 @@ This is a source-scoped structural claim. It can be used as a navigation/indexin
 - Related claim IDs: NONE
 - Conflict ID(s): NONE
 - Relationship(s): NONE
-- GKB staging decision: hold
+- GKB staging decision: hold — not yet approved for canonical GKB
 
 ---
 Review checkpoint: 2026-11-29. Source declaration checked against the current TestAccount Domain 02 JSON export. Runtime behavior: NOT ESTABLISHED. GKB promotion: NOT APPROVED.
