@@ -274,3 +274,21 @@ npm run test:gre-candidate-review-integration
 Use `npm run review:gre-candidate-queues` from `GKB/runtime` to see pending, approved, rejected, and deferred candidate counts across all staged GRE candidate envelopes. The command reads an optional sibling `review-decisions.jsonl` beside each `candidate-claims/*.json` file, validates the decision history through the existing preview builder, and reports the latest decision per staging record. Missing decision logs mean all records remain pending. Malformed logs or invalid references are reported as `NEEDS_ATTENTION`. This is read-only: it creates no decisions and writes no canonical claims.
 
 Focused test: `npm run test:gre-candidate-review-queue`.
+
+
+### Canonical source registry and provenance audit
+
+`sources/source-registry.json` assigns stable source IDs to known sources while preserving each claim's own source name and page/post reference. The registry is incremental; an unregistered source remains visible and is not automatically assigned an ID. License, publisher, and attribution metadata may remain unknown until checked.
+
+The optional `provenance[].sourceId` field links a canonical source record without replacing `sourceName`, `sourceReference`, source version, publication date, retrieval date, evidence, or limitations. Existing claims do not need to be rewritten in bulk. Exact name/alias matches are reported as suggestions only.
+
+Run from `GKB/runtime`:
+
+```sh
+npm run test:source-provenance-audit
+npm run audit:source-provenance
+```
+
+The read-only audit checks source-registry schema and ID/alias uniqueness, provenance source-ID links and coverage, metadata gaps, snapshot manifest identity and content-hash references, snapshot history/predecessor links, and the latest-snapshot pointer. It summarizes recorded snapshot changes without selecting a source or changing a baseline. It does not recalculate normalized object hashes.
+
+Source records are identifiers and attribution aids, not a quality ranking. Fan-made and community reports remain side by side; no winner is selected and no disagreement is automatically resolved.
