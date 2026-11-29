@@ -64,6 +64,7 @@ export function renderGreReviewPacket(staging,decisions=[]){
     lines.push('- Staging ID: `'+record.stagingId+'`');
     lines.push('- Domain candidate(s): '+((record.domainCandidates??[]).join(', ')||'UNMAPPED'));
     lines.push('- Review decision: **'+(decision?.decision??'PENDING')+'**'+(decision?' by '+decision.reviewer+' on '+decision.reviewedAt:''));
+    if(record.provisionalVerificationStatus)lines.push('- Samantha provisional verification status: **'+record.provisionalVerificationStatus+'**');
     if(record.subject)lines.push('- Subject: '+record.subject);
     if(record.claimText){lines.push('','**Claim statement**','',record.claimText);}
     if(record.recordKind==='GRE_CONFLICT'){
