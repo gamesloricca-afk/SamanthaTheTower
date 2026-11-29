@@ -69,6 +69,13 @@ REL is the lightweight design register for relationship retrieval, request routi
 | REL-31 | Maintain the GKB Architecture Map as the development reference: document storage classes, data lifecycle gates, component responsibilities, canonical write boundary, retrieval contract/limitations, integration contract requirements, and phased exit criteria. Clearly separate inspected implementation from planned design and record new recommendations here. | RECORDED |
 | REL-32 | Complete the GKB Architecture Map through v1.5.0 with a verified repository inventory, operational lifecycle, retrieval limitations, external system ownership/contracts, SDK attribution, branch isolation, and a human-readable reference. Treat this as documentation completion only; connector implementation and canonical knowledge expansion remain separate roadmap work. | RECORDED |
 
+### GKB population and readiness
+
+See [REL-33 — GKB Population and Usability Priority](REL-33-GKB-POPULATION-AND-USABILITY.md).
+
+
+| REL-33 | Prioritize filling canonical GKB from GRE-reviewed, source-backed claims, beginning with the Domain 04 pilot. Follow Map v1.5.0 lifecycle through staging, human review, preview, explicit publication, integrity audit, and retrieval. Treat GRE HOLD as a real gate; preserve source-scoped verification and all source conflicts. | RECORDED |
+
 ## Status definitions
 
 - **RECORDED** — captured in this register as a design recommendation.
@@ -87,3 +94,4 @@ A recommendation may move through these states only when the corresponding work 
 | 2026-11-29 | Added REL-30: establish GKB as the central integration hub while preserving ownership boundaries and controlled ingestion. |
 | 2026-11-29 | Added REL-31: use the Architecture Map as the operational development reference and keep implementation evidence distinct from planned design. |
 | 2026-11-29 | Added REL-32: complete the Architecture Map through v1.5.0 while keeping connector implementation and knowledge expansion as separate roadmap work. |
+| 2026-11-29 | Added REL-33: prioritize canonical GKB population from GRE-reviewed claims and define usability exit criteria using Map v1.5.0. |
