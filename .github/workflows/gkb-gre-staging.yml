@@ -77,12 +77,12 @@ jobs:
       - name: Generate GRE controlled import preview from append-only decisions
         working-directory: GKB/runtime
         run: |
-          DECISIONS=../staging/gre-import/decisions.jsonl
+          DECISIONS=../staging/gre-import/decisions-d04-b338cc2b.jsonl
           if [ ! -f "$DECISIONS" ]; then : > "$DECISIONS"; fi
           npm run preview:gre-import -- ../staging/gre-import/gre-staging.json "$DECISIONS" ../staging/gre-import/gre-controlled-import-preview.json
       - name: Generate GRE review packet
         working-directory: GKB/runtime
-        run: npm run review:gre -- packet ../staging/gre-import/gre-staging.json ../staging/gre-import/gre-review-packet.md ../staging/gre-import/decisions.jsonl
+        run: npm run review:gre -- packet ../staging/gre-import/gre-staging.json ../staging/gre-import/gre-review-packet.md ../staging/gre-import/decisions-d04-b338cc2b.jsonl
       - name: Upload GRE staging outputs
         uses: actions/upload-artifact@v4
         with:
