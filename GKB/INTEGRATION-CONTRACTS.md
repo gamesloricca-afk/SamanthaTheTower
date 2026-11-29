@@ -1,50 +1,213 @@
 # GKB Integration Contracts — v1.5.0
 
-## Status matrix
-| System | Direction | GKB status | Boundary and evidence |
-|---|---|---|---|
-| TheTowerSDK 0.14.1 | Inbound | IMPLEMENTED | Pinned package; export/schema/data/mechanics inspection and staging adapters. Imports remain unverified claims. |
-| GRE | Inbound | PARTIAL | Pinned source snapshot, structural inventory, evidence navigator, review and preview. No live sync. |
-| SJI / PAI | Candidate inbound + contextual retrieval | PLANNED | UAP validator/manifest exist on TestAccount; no GKB connector in GKB branch. Account data must not be promoted automatically. |
-| PPI | Contextual retrieval | PLANNED / NOT VERIFIED | Player presets remain player-owned; no GKB connector verified. |
-| PER | Candidate inbound + contextual retrieval | PLANNED / NOT VERIFIED | Experiments remain player-owned; no GKB connector verified. |
-| SCII | Inbound | PLANNED | No connector/schema/test verified; extracted conversation statements are candidates. |
-| XLSX Reader | Inbound | PLANNED | Temporary reader area exists on TestAccount; no GKB adapter/schema/test verified. |
-| Samantha | Outbound | PARTIAL | Read-only canonical CLI/module search exists; no end-to-end application router verified. |
-| ESER responsibility | Source governance | PARTIAL / REGISTRY-BASED | Source registries and provenance audit exist; no separate ESER service/API verified. |
+**Status:** Contract baseline. Connector status is reported separately; documentation does not imply implementation.
 
-## Common inbound envelope
-Preserve where available: `sourceSystem`, `sourceRecordId`, `sourceReference`, `sourceVersion`, `publicationDate`, `retrievedAt`, `applicableGameVersion`, original payload, unknown fields, mapping notes, evidence, limitations, and source-reported disagreements. Game, source, and SDK versions remain separate.
+## 1. Common rules
 
-Inbound adapters produce staging envelopes, not canonical claims. Human review precedes controlled preview and explicit publication.
+GKB is the central hub and system of record for universal game knowledge. Every connected system retains ownership of its native data.
 
-## Common outbound envelope
-Return claim ID/domain/subject/text, classification/status, applicable game version, provenance, limitations, relationships, conflict metadata, retrieval filters, pagination/truncation, and missing-reference warnings. Conflicting fan-made claims are displayed side by side without ranking or winner selection.
+Every connector must document:
+1. Owner and purpose.
+2. Direction: inbound candidate, outbound read, or both.
+3. Input/output formats and schema versions.
+4. Source identity, references, and provenance mapping.
+5. Game version, source version, SDK version, publication date, and retrieval date as separate values.
+6. Unknown-field preservation and unsupported-field reporting.
+7. Validation, review, and publication gates.
+8. Duplicate/idempotency, failure, and retry behavior.
+9. Permission to write canonical data (default: none).
+10. Tests and verified implementation status.
 
-Current canonical search is a defined projection, not a lossless copy of every top-level claim field, and does not recursively traverse relationships.
+### Canonical write boundary
 
-## Canonical write boundary
-No connected system writes canonical domain files directly. Only the explicit GKB publisher writes:
-`source -> staging -> inspection -> human review -> controlled preview -> explicit publisher`.
-Publisher requires APPROVE and preserved source record, validates schema/domain, checks duplicate IDs, refuses overwrite, and caps a batch at 25. Approval is not automatic VERIFIED status.
+No external system writes directly to `GKB/domains/**/claims/`.
 
-## Acceptance checks before an integration is IMPLEMENTED
-1. Input/output schema and explicit version.
-2. Game/source/SDK version separation.
-3. Unknown-field preservation test.
-4. Provenance completeness and evidence traceability.
-5. Duplicate/idempotency behavior.
-6. Failure/retry behavior without partial canonical writes.
-7. Human-review and explicit-publish boundary.
-8. Ownership-boundary test (especially account data).
-9. Conflict-preservation test; no ranking, winner selection, or silent reconciliation.
-10. End-to-end tests with branch/commit evidence.
+Inbound flow:
 
-## Priority
-1. Stabilize canonical retrieval projection and relationship traversal.
-2. Plan safe GKB/TestAccount reconciliation.
-3. Implement Samantha outbound retrieval.
-4. Add SJI/PAI read-only account context.
-5. Add SCII and XLSX Reader candidate staging.
-6. Define PPI/PER contracts when those systems are ready.
-7. Expand canonical domains only after foundation is stable.
+```text
+External system -> source-specific staging -> structure/provenance checks
+ -> human review -> controlled non-writing preview
+ -> explicit GKB publisher -> canonical claim
+```
+
+Outbound flow:
+
+```text
+Caller -> read-only canonical retrieval
+ -> claims + provenance + status + version + limitations + conflict context
+```
+
+A successful parse, schema validation, triage result, or APPROVE decision is not automatically GKB `VERIFIED`.
+
+## 2. System status matrix
+
+| System | Owner | Direction | Status in inspected branches | Boundary |
+|---|---|---|---|---|
+| GKB | Samantha | Hub/system of record | IMPLEMENTED | Owns universal claims, taxonomy, provenance, conflicts, review/publish and retrieval |
+| TheTowerSDK 0.14.1 | Upstream SDK | Inbound | IMPLEMENTED adapter set | External dependency, not a fork; staged and reviewed before canonical publication |
+| GRE | GRE evidence workspace | Inbound | IMPLEMENTED GKB staging/review path; source workspace is on TestAccount | Source snapshots and candidate claims; static metadata is not proof of live behavior |
+| Samantha runtime | Samantha | Outbound read | PARTIAL | Canonical CLI/module exists; full application-level caller contract is not established |
+| SJI | Samantha | Outbound GKB context; account data stays local | PARTIAL artifacts; no GKB connector | SJI owns JSON parsing and Unified Account Profile |
+| PAI | Samantha | Outbound GKB context | PLANNED / no separate implementation verified | Owns player account profile and account-specific facts |
+| XLSX Reader | Samantha | Inbound candidate | PARTIAL TestAccount prototype; no GKB adapter | Workbook/sheet/cell/formula provenance required |
+| SCII | Samantha | Inbound candidate | PLANNED / no implementation artifact found | Conversation/message provenance and privacy controls required |
+| ESER responsibility | Samantha | Shared source governance | PARTIAL / registry-based | Current source registry and provenance tools; no separate service required by default |
+| SSD | Samantha | Outbound GKB consumption | PLANNED | Owns higher-level synergy records; GKB remains mechanics source |
+| PPI | Samantha | Outbound GKB consumption | PLANNED | Owns player presets/configurations |
+| PER | Samantha | Inbound candidate only after review | PLANNED | Owns player-specific experiments; no automatic promotion |
+| SDE | Samantha | Outbound knowledge consumption | DESIGN_ONLY | Framework document exists on SDE branch; no runtime implementation verified |
+| SBD | Samantha | Outbound knowledge consumption | PLANNED | Owns strategy/build records; link to claim IDs instead of duplicating mechanics |
+| SOP | Samantha | Governance | DESIGN_ONLY | Draft SOP exists on SOP branch; not a mechanics source |
+
+## 3. TheTowerSDK contract
+
+**Pinned package:** `thetowersdk@0.14.1`  
+**Node requirement:** `>=20`; GKB CI configures Node 20.  
+**Direct GKB runtime dependencies:** `thetowersdk@0.14.1`, `ajv@8.17.1`.
+
+The pinned SDK package manifest exposes:
+`.`, `./data`, `./save`, `./node`, `./save-decoder`, `./formatting`, `./builders`, `./calculators`, `./mechanics`, `./wiki`, `./charts`, `./contributions`, `./knowledge`, `./knowledge-graph.json`, `./knowledge.schema.json`, `./package.json`, `./sheets`, `./bot`, and `./assets`.
+
+The GKB inspection order is:
+1. knowledge
+2. data
+3. mechanics
+4. wiki
+5. contributions
+6. save
+7. node
+8. charts
+
+### Inbound mapping and safeguards
+
+- Preserve SDK package/version separately from applicable game version.
+- Preserve knowledge-graph schema/version/generated-for metadata separately.
+- Stage nodes, assertions, edges, contradictions, and selected catalogs with source-specific envelopes.
+- Keep SDK origin labels as source metadata; do not promote them into Samantha verification statuses automatically.
+- Preserve source payloads and unknown fields wherever practical.
+- Imported SDK claims remain `EXTERNAL-UNVERIFIED` until assessed through GKB review.
+
+### Save and licensing limits
+
+The pinned SDK README documents reading official JSON exports and explicitly excludes private, encrypted, and legacy binary save files. GKB must not claim private-save decryption.
+
+The checked-in SDK snapshot includes a `NOTICE` file. The package manifest declares MIT; the NOTICE records additional attributions including tower-idle-toolkit-derived code (ISC), The Tower Effective Paths community spreadsheet data, and Orphis extraction work (permission noted, licensing formalization noted as pending). Preserve the notice and relevant attribution. The direct tower-idle-toolkit repository was not independently accessible during this inspection; that attribution is based on the SDK NOTICE.
+
+## 4. GRE contract
+
+**GKB boundary:** GRE staging schema and adapter, candidate review, reviewed-claim normalizer, controlled preview, explicit canonical publisher.
+
+Required source context:
+- Repository and pinned commit SHA.
+- Relative file path and source claim/conflict ID.
+- Retrieval date and explicit publication date, if supplied.
+- Applicable game version/build, if supplied.
+- SDK and metadata versions in separate fields.
+- Exact source references, evidence locators, limitations, and original source payload.
+- Related source claim IDs and conflict IDs.
+
+Rules:
+- Keep competing source statements separate.
+- Preserve source conflicts and unresolved references.
+- Do not infer live-game behavior from type names, method names, signatures, or static structure alone.
+- Keep GRE source-verification labels separate from GKB verification status.
+- Keep reviewer decision separate from claim verification status.
+- Only the explicit GKB publisher writes canonical claims.
+
+## 5. SJI / PAI contract
+
+SJI owns account JSON processing, extraction, validation, and Unified Account Profile shaping. Its protocol describes JSON, manual, and hybrid input; missing/unknown fields remain explicit; material conflicts are identified; player accounts remain isolated.
+
+A validator and manifest exist on TestAccount, and a protocol draft exists on SJI branch. The inspected GKB branch has no SJI/PAI connector.
+
+### Outbound GKB query
+
+- Request only the universal mechanics needed to interpret an account value or strategic question.
+- Pass query intent and optional requested game version.
+- Do not send the full raw account JSON to GKB.
+- Receive claim IDs, statements, provenance, verification status, applicable game version, limitations, relationships, and conflict context.
+- Account-specific values remain in SJI/PAI; they do not become universal claims merely because they appeared in a save export.
+
+Before implementation, define a stable UAP schema version and a minimal read-only GKB retrieval envelope.
+
+## 6. XLSX Reader contract
+
+A temporary TestAccount prototype uses SheetJS CE 0.20.3. The inspected reader extracts workbook name, reader/library version, sheet names, used ranges, row values, cell formulas/results/types, and basic worksheet statistics. It writes its own JSON output and does not currently emit a GKB staging envelope.
+
+Required GKB adapter additions:
+- Stable workbook identity or file hash.
+- Workbook and sheet names.
+- Exact cell address/range for each candidate fact.
+- Formula text and cached/result value kept distinct.
+- Workbook publication/version context when available.
+- Reader/library version.
+- Original row/cell payload and unknown-field preservation.
+- Explicit canonical domain mapping; do not infer a domain solely from a worksheet name.
+
+Spreadsheet content remains a source report until reviewed. Formula presence does not prove the assumptions or calculation are correct.
+
+## 7. SCII contract
+
+No SCII implementation artifact was found in the inspected GKB, TestAccount, SJI, SDE, or SOP snapshots.
+
+Before building the connector, define:
+- Conversation/session reference and message locator.
+- Capture date and applicable game version only when explicitly known.
+- Whether the content is user-provided, assistant-generated, or externally quoted.
+- Exact extracted statement and surrounding context.
+- Observation/opinion/hypothesis/calculation/quotation classification.
+- Privacy, consent, and redaction controls.
+- Duplicate detection and source-dependency tracking.
+
+SCII output is a candidate staging envelope, never an automatic canonical claim. Account-specific information remains in its account system.
+
+## 8. Samantha retrieval contract
+
+Current GKB capability is a read-only Node.js CLI/module. It supports query, domain, subject, source, status, classification, game-version, conflict ID, relationship type, related claim ID, limit, and offset filters. Search returns full provenance objects and grouped conflict context.
+
+Current gaps:
+- Search omits some top-level canonical fields, including `sourceRecord`, `legacyEvidenceStatus`, `supersedesClaimIds`, and arbitrary unknown top-level fields.
+- Relationship traversal exists only on a separate feature branch, not the inspected GKB branch.
+- The relationship prototype is outgoing-only and does not yet meet all REL limits or incoming/outgoing requirements.
+- A complete application-level Samantha caller contract is not established.
+
+Required caller envelope:
+- Request ID and selected route.
+- Applied filters and limits.
+- Complete claim records, or a clearly versioned lossless projection.
+- Provenance, applicable game version, and limitations.
+- Conflict groups and missing references.
+- Truncation/partial-result metadata.
+- Clear distinction between missing knowledge and no matching records.
+
+Retrieval is read-only and cannot modify canonical data or promote statuses.
+
+## 9. Shared conflict presentation
+
+When two or three fan-made sources disagree:
+- Show each source's statement separately.
+- Keep source name/reference, game version, source version/date, evidence, and limitations beside it.
+- Keep the conflict unresolved unless the source records themselves state otherwise.
+- Do not rank, score, or choose a winner.
+- Do not average or merge conflicting values.
+- If there are more than three reports, group them for readability without discarding individual provenance.
+
+The objective is clarity for Samantha and players, not artificial consensus.
+
+## 10. Connector acceptance checklist
+
+A connector is IMPLEMENTED only when all applicable items are complete:
+
+- [ ] Ownership boundary documented.
+- [ ] Input/output schema and format version defined.
+- [ ] Game/source/SDK/publication/retrieval version fields remain separate.
+- [ ] Raw payload and unknown fields preserved or explicitly reported.
+- [ ] Duplicate/idempotency behavior defined.
+- [ ] Failure/retry and partial-input behavior defined.
+- [ ] Staging, review, preview, and publication permissions enforced.
+- [ ] Conflicts remain source-separated.
+- [ ] Tests cover valid, invalid, partial, unknown, duplicate, and conflicting inputs.
+- [ ] CI executes the tests on the intended branch.
+- [ ] Architecture Map and REL register reflect verified status.
+
+Until then, keep the connector marked PARTIAL, DESIGN_ONLY, PLANNED, or NOT_VERIFIED.
