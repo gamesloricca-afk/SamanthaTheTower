@@ -56,3 +56,27 @@ GKB: HOLD. No canonical claim has been published. No relationships or formulas h
 ## Next priority
 
 Inspect TheTowerSDK 0.14.1 public exports/source for enemy catalogs and mechanics, then register versioned fanmade sources and compare claims side by side. Keep all unsupported details unknown.
+
+## SDK comparison addendum — 2026-11-29
+
+The pinned TheTowerSDK 0.14.1 repository was inspected at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Package metadata confirms version 0.14.1, MIT license, Node.js >=20, and public subpaths for data, mechanics, and knowledge. The package README install snippet still shows 0.13.0; this documentation mismatch is preserved.
+
+Five source-scoped SDK claims were added:
+1. CLM-D02-SDK-001 — enemy categories, spawn caps, and shared mechanics as published by the SDK.
+2. CLM-D02-SDK-002 — Fleet enemy behavior statements as published by the SDK.
+3. CLM-D02-SDK-003 — Saboteur, Commander, and Overcharge statements as published by the SDK.
+4. CLM-D02-SDK-004 — Fleet spawn schedule table as published by the SDK.
+5. CLM-D02-SDK-005 — enemy type summary catalog as published by the SDK.
+
+All five are VERIFIED only as SDK source contents; live-game parity was not independently tested. SDK claims are not official developer statements.
+
+GRE-versus-SDK naming note: GRE EnemyType lists ScatterMain and ScatterChild separately, while the SDK summary catalog has a single Scatter entry. This is preserved as a source-level naming/granularity difference, not classified as a contradiction without evidence that both refer to the same abstraction.
+
+## Updated disposition
+
+- Domain 02 claims: 10 total (5 GRE declaration-scoped; 5 SDK source-scoped).
+- Community-source claims: 0.
+- Runtime-tested claims: 0.
+- Canonical GKB publication: NONE.
+- GKB staging decision: HOLD for all 10 claims pending independent source expansion and human review.
+- SDK tests were not run; this inspection verifies source text and package metadata only.
