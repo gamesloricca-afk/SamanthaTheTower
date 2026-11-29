@@ -48,6 +48,7 @@ write('enemies','DUPLICATE.json',{...base,claimId:'AUDIT-A',conflict:undefined})
 write('unregistered','AUDIT-E.json',{...base,domain:'unregistered',claimId:'AUDIT-E',conflict:undefined});
 const invalidDir=path.join(domainsRoot,'enemies','claims');
 fs.writeFileSync(path.join(invalidDir,'BROKEN.json'),'{not valid json');
+fs.writeFileSync(path.join(invalidDir,'unexpected.txt'),'not a canonical claim file');
 
 const before=new Map();
 function snapshot(directory){
@@ -68,7 +69,7 @@ for(const code of [
   'JSON_READABILITY','CLAIM_SCHEMA','CLAIM_ID_UNIQUENESS',
   'DOMAIN_AND_STORAGE_MAPPING','PROVENANCE_COMPLETENESS',
   'DATE_AND_VERSION_CONTEXT','REFERENCE_SELF_AND_DUPLICATE',
-  'REFERENCE_RESOLUTION','CONFLICT_GROUP_CONSISTENCY'
+  'REFERENCE_RESOLUTION','CONFLICT_GROUP_CONSISTENCY','CANONICAL_STORAGE_LAYOUT'
 ])assert.ok(codes.has(code),'expected audit finding category '+code);
 assert.ok(report.findings.some(item=>item.code==='REFERENCE_SELF_AND_DUPLICATE'&&item.severity==='ERROR'));
 assert.ok(report.findings.some(item=>item.code==='REFERENCE_RESOLUTION'&&item.targetClaimId==='MISSING-RELATED'));
