@@ -39,8 +39,9 @@ write('enemies','SEARCH-002',{
   relatedClaims:['SEARCH-001']
 });
 write('workshop','SEARCH-003',{
-  ...base,domain:'workshop',claimId:'SEARCH-003',subject:'Attack speed',
+  ...base,domain:'workshop',claimId:'SEARCH-003',subject:'Attack speed',classification:'SENTIMENT',
   claim:'Attack speed research increases attack speed.',verificationStatus:'EXTERNAL-UNVERIFIED',
+  relationships:[{type:'SCALES',targetClaimId:'SEARCH-001',verificationStatus:'HYPOTHESIS'}],
   provenance:[{...base.provenance[0],sourceName:'SDK catalog',sdkPackage:'thetowersdk',sdkVersion:'0.14.1'}]
 });
 fs.mkdirSync(stagingRoot,{recursive:true});
@@ -53,6 +54,13 @@ assert.ok(all.results.every(item=>!item.claimId.startsWith('STAGED')));
 assert.equal(all.results[0].claimId,'SEARCH-001','results are deterministically sorted');
 const text=searchCanonicalClaims({domainsRoot,query:'fleet'});
 assert.equal(text.totalMatches,2);
+assert.equal(searchCanonicalClaims({domainsRoot,query:'population Fleet'}).totalMatches,2,'multi-term search is independent of word order');
+assert.equal(searchCanonicalClaims({domainsRoot,query:'Fleet 2026-11-28'}).totalMatches,2,'search includes source publication/retrieval metadata');
+assert.equal(searchCanonicalClaims({domainsRoot,classification:'SENTIMENT'}).results[0].claimId,'SEARCH-003');
+assert.equal(searchCanonicalClaims({domainsRoot,classification:'OBJECTIVE'}).totalMatches,2);
+assert.equal(searchCanonicalClaims({domainsRoot,conflictId:'CONFLICT-FLEET-CAP'}).totalMatches,2);
+assert.equal(searchCanonicalClaims({domainsRoot,relationshipType:'SCALES'}).results[0].claimId,'SEARCH-003');
+assert.equal(searchCanonicalClaims({domainsRoot,relatedClaimId:'SEARCH-001'}).totalMatches,2,'related-claim filter includes explicit related and relationship targets');
 const byDomain=searchCanonicalClaims({domainsRoot,domain:'ENEMIES'});
 assert.equal(byDomain.totalMatches,2);
 const bySubject=searchCanonicalClaims({domainsRoot,subject:'population CAP'});
@@ -72,6 +80,20 @@ const limited=searchCanonicalClaims({domainsRoot,limit:1});
 assert.equal(limited.totalMatches,3);
 assert.equal(limited.returnedCount,1);
 assert.equal(limited.truncated,true);
+assert.equal(limited.hasMore,true);
+assert.equal(limited.nextOffset,1);
+const secondPage=searchCanonicalClaims({domainsRoot,limit:1,offset:1});
+assert.equal(secondPage.results[0].claimId,'SEARCH-002');
+assert.equal(secondPage.offset,1);
+assert.equal(secondPage.hasMore,true);
+assert.equal(secondPage.conflictGroups.length,1);
+assert.equal(secondPage.conflictGroups[0].claims.length,2,'all source conflict context remains visible across pages');
+assert.equal(secondPage.conflictGroups[0].claims.find(item=>item.claimId==='SEARCH-001').matched,false);
+const finalPage=searchCanonicalClaims({domainsRoot,limit:1,offset:2});
+assert.equal(finalPage.results[0].claimId,'SEARCH-003');
+assert.equal(finalPage.hasMore,false);
+assert.equal(finalPage.nextOffset,null);
+assert.throws(()=>searchCanonicalClaims({domainsRoot,offset:-1}),/offset/);
 assert.equal(text.results[0].conflict.conflictId,'CONFLICT-FLEET-CAP');
 assert.equal(text.results[0].provenance[0].sourceName,'Tower Hub — Enemies');
 assert.equal(text.conflictGroups.length,1);
@@ -94,6 +116,14 @@ console.log(JSON.stringify({
   status:'PASSED',
   canonicalOnly:true,
   querySearch:true,
+  multiTermOrderIndependent:true,
+  fullSourceMetadataSearch:true,
+  classificationFilter:true,
+  conflictIdFilter:true,
+  relationshipTypeFilter:true,
+  relatedClaimFilter:true,
+  offsetPagination:true,
+  conflictContextAcrossPages:true,
   domainFilter:true,
   subjectFilter:true,
   sourceFilter:true,
