@@ -1,0 +1,148 @@
+{
+  "domain": "perks",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "CONFLICTING",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "conflict": {
+    "conflictId": "GKB-CONFLICT-PERKS-WAVE-REQUIREMENT-001",
+    "relatedClaimIds": [
+      "GKB-PERKS-0001",
+      "GKB-PERKS-0002"
+    ],
+    "status": "OPEN",
+    "note": "The SDK graph preserves two source-specific reports with different values for the same subject and predicate. Both are retained; no source is selected as correct."
+  },
+  "relatedClaims": [
+    "GKB-PERKS-0001",
+    "GKB-PERKS-0002"
+  ],
+  "relationships": [],
+  "limitations": [
+    "This claim transcribes one source-specific assertion from the pinned SDK knowledge graph; it does not independently verify the game mechanic.",
+    "The SDK graph also contains a competing source report; the conflict remains open.",
+    "The SDK analysis field likelyValue is preserved in sourceRecord only and is not treated as a factual winner.",
+    "The source origin label is preserved verbatim and is not mapped to a source authority class.",
+    "Applicable game version is not established by this staging record."
+  ],
+  "sourceRecord": {
+    "stagingId": "sdk-graph-contradiction-000002",
+    "recordKind": "SDK_CONTRADICTION_ENVELOPE",
+    "sourceSubject": "perk.perkWaveRequirement",
+    "sourcePredicate": "appliedAs",
+    "sourceClaims": [
+      {
+        "value": "multiply",
+        "origin": "code",
+        "ref": "SDK reference model; independent validation not recorded",
+        "verifiedAt": "2026-10-15",
+        "authorityRank": 2
+      },
+      {
+        "value": "add",
+        "origin": "wiki",
+        "ref": "Perks",
+        "verifiedAt": "2026-08-16",
+        "authorityRank": 5
+      }
+    ],
+    "sourceCrossSource": true,
+    "likelyValueTreatment": "SDK_HINT_ONLY_NOT_FACTUAL_WINNER",
+    "conflictStatus": "UNRESOLVED",
+    "provenance": {
+      "sourceId": "sdk-knowledge-graph",
+      "sourceName": "TheTowerSDK Knowledge Graph",
+      "sourceReference": "thetowersdk/knowledge-graph.json",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "registryVersion": "1.0.0",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "rawOrigins": [
+        {
+          "path": "$[0].origin",
+          "value": "code"
+        },
+        {
+          "path": "$[1].origin",
+          "value": "wiki"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    },
+    "sourceRecord": {
+      "graphRecord": {
+        "subject": "perk.perkWaveRequirement",
+        "predicate": "appliedAs",
+        "claims": [
+          {
+            "value": "multiply",
+            "origin": "code",
+            "ref": "SDK reference model; independent validation not recorded",
+            "verifiedAt": "2026-10-15",
+            "authorityRank": 2
+          },
+          {
+            "value": "add",
+            "origin": "wiki",
+            "ref": "Perks",
+            "verifiedAt": "2026-08-16",
+            "authorityRank": 5
+          }
+        ],
+        "likelyValue": "multiply",
+        "crossSource": true
+      },
+      "sdkAnalysis": {
+        "subject": "perk.perkWaveRequirement",
+        "predicate": "appliedAs",
+        "claims": [
+          {
+            "value": "multiply",
+            "origin": "code",
+            "ref": "SDK reference model; independent validation not recorded",
+            "verifiedAt": "2026-10-15",
+            "authorityRank": 2
+          },
+          {
+            "value": "add",
+            "origin": "wiki",
+            "ref": "Perks",
+            "verifiedAt": "2026-08-16",
+            "authorityRank": 5
+          }
+        ],
+        "likelyValue": "multiply",
+        "crossSource": true
+      }
+    }
+  },
+  "claimId": "GKB-PERKS-0001",
+  "subject": "perk.perkWaveRequirement — appliedAs (code-origin source)",
+  "claim": "The code-origin source claim in TheTowerSDK Knowledge Graph reports that perkWaveRequirement is applied as multiply.",
+  "provenance": [
+    {
+      "sourceType": "UNKNOWN",
+      "sourceName": "SDK reference model (origin: code)",
+      "sourceReference": "thetowersdk/knowledge-graph.json — perk.perkWaveRequirement.appliedAs; source ref: SDK reference model; independent validation not recorded",
+      "sourceVersion": "SDK knowledge graph v3",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-27",
+      "evidence": "SDK contradiction staging record sdk-graph-contradiction-000002, sourceClaims entry with origin=code, value=multiply, verifiedAt=2026-10-15.",
+      "limitations": [
+        "The source record explicitly says independent validation is not recorded.",
+        "The raw origin label code is retained; source authority is unknown."
+      ]
+    }
+  ],
+  "sourceClaim": {
+    "value": "multiply",
+    "origin": "code",
+    "ref": "SDK reference model; independent validation not recorded",
+    "verifiedAt": "2026-10-15",
+    "authorityRank": 2
+  }
+}
