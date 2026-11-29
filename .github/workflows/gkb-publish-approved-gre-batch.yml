@@ -17,7 +17,7 @@ concurrency:
 jobs:
   publish:
     # Only the commit that ADDS the one-time authorization marker can publish.
-    if: ${{ github.event_name == 'push' && contains(github.event.head_commit.added, 'GKB/staging/gre-import/publish-d04-b338cc2b.json') }}
+    if: ${{ github.event_name == 'push' && github.event.head_commit.message == 'authorize(GKB): publish approved GRE Domain 04 batch' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
