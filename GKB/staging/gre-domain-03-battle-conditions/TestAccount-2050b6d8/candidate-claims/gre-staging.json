@@ -1048,8 +1048,8 @@
         "SRC-GRE-AUDIT-D03-TESTACCOUNT-2050B6D8"
       ],
       "evidence": [
-        "GRE/1/03_battle_conditions.json: type indices 230 (`HeatDefinition`), 231 (`Entry`), and 232 (`BattleConditionsSnapshot`); the selected field names are preserved in sourceRecord.selectedTypeEvidence.",
-        "GRE Audit 04, section 2, lists the same field declarations and explicitly states that condition catalog, effects, stacking, activation rules, and wave timing are not established."
+        "GRE Audit 04, section 2, type #230: HeatDefinition fields include IsOverheat, ConditionIndex, ActivationWave, and Levels; the related Entry and BattleConditionsSnapshot declarations are also listed in this section.",
+        "GRE Audit 04, section 2, type #232: BattleConditionsSnapshot declares HeatEntries and OverheatEntries; the section explicitly limits the interpretation to declarations, not condition behavior."
       ],
       "relatedSourceClaimIds": [],
       "sourceConflictIds": [],
@@ -2170,8 +2170,8 @@
         "SRC-GRE-AUDIT-D03-TESTACCOUNT-2050B6D8"
       ],
       "evidence": [
-        "GRE/1/03_battle_conditions.json: type indices 284 and 286–289; exact field and method names are retained in sourceRecord.selectedTypeEvidence.",
-        "GRE Audit 04, section 3, documents the Dissonance type, remote-data, boost, and manager declarations."
+        "GRE Audit 04, section 3, type #286: DissonanceType declares the category labels; the section also lists DissonantBoostDisplay and DissonanceRemoteData fields.",
+        "GRE Audit 04, section 3, type #289: DissonanceManager declares boost and selected-run state; DissonanceBoost methods and fields are listed in the same section."
       ],
       "relatedSourceClaimIds": [],
       "sourceConflictIds": [],
@@ -3380,8 +3380,8 @@
         "SRC-GRE-AUDIT-D03-TESTACCOUNT-2050B6D8"
       ],
       "evidence": [
-        "GRE/1/03_battle_conditions.json: type index 515 (`TournamentLeagueID`) and type index 1002 (`TournamentManager`); member names are preserved in sourceRecord.selectedTypeEvidence.",
-        "GRE Audit 04, section 5, lists the enum labels and selected manager method signatures, while marking promotion/demotion thresholds, prize formulas, reward values, and current remote configuration as not established."
+        "GRE Audit 04, section 5, type #515: TournamentLeagueID declares Copper, Silver, Gold, Platinum, Champion, Legend, and Mythic.",
+        "GRE Audit 04, section 5, type #1002: TournamentManager declares league, attempt, leaderboard, prize, and ticket interfaces, including the listed promotion and prize methods."
       ],
       "relatedSourceClaimIds": [],
       "sourceConflictIds": [],
@@ -4788,8 +4788,8 @@
         "SRC-GRE-AUDIT-D03-TESTACCOUNT-2050B6D8"
       ],
       "evidence": [
-        "GRE/1/03_battle_conditions.json: type index 619 (`BattleHistoryEntry`); counts are taken from its fields, methods, and properties arrays.",
-        "GRE Audit 04, section 4, independently records the same field, method, and property counts and describes the field groups."
+        "GRE Audit 04, section 4, type #619: BattleHistoryEntry is recorded with 148 fields, 297 methods, and 148 properties.",
+        "GRE Audit 04, section 4, type #619: the audit groups the declared fields into run context, economy, survivability, offense, enemy statistics, hit/kill attribution, and bot/Guardian outcomes."
       ],
       "relatedSourceClaimIds": [],
       "sourceConflictIds": [],
