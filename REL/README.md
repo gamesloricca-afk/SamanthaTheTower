@@ -66,6 +66,7 @@ REL is the lightweight design register for relationship retrieval, request routi
 | ID | Recommendation | State |
 |---|---|---|
 | REL-30 | Make GKB the central integration hub for universal game knowledge. External systems use explicit GKB contracts/adapters; each system retains ownership of its own data, and inbound material passes through staging, provenance checks, review, and controlled publication before becoming canonical. Distinguish implemented integrations from planned ones in the Architecture Map. | RECORDED |
+| REL-31 | Maintain the GKB Architecture Map as the development reference: document storage classes, data lifecycle gates, component responsibilities, canonical write boundary, retrieval contract/limitations, integration contract requirements, and phased exit criteria. Clearly separate inspected implementation from planned design and record new recommendations here. | RECORDED |
 
 ## Status definitions
 
@@ -83,3 +84,4 @@ A recommendation may move through these states only when the corresponding work 
 |---|---|
 | 2026-11-29 | Created the REL register and recorded REL-01 through REL-28 from the relationship retrieval, hybrid routing, and retrieval integration design work. |\n| 2026-11-29 | Marked REL-01 through REL-28 as SPECIFIED after publishing Technical Specification 04. Implementation and tests remain pending. |\n| 2026-11-29 | Added REL-29: prioritize GKB Architecture Map maturation as the primary system reference. |
 | 2026-11-29 | Added REL-30: establish GKB as the central integration hub while preserving ownership boundaries and controlled ingestion. |
+| 2026-11-29 | Added REL-31: use the Architecture Map as the operational development reference and keep implementation evidence distinct from planned design. |
