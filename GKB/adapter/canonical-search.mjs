@@ -163,7 +163,7 @@ export function searchCanonicalClaims({
   }));
   const subjectBuckets=new Map();
   for(const record of allRecords){
-    const subjectKey=normalize(record.subject).trim().replace(/\\s+/g,' ');
+    const subjectKey=normalize(record.subject).trim().replace(/\s+/g,' ');
     if(!subjectKey)continue;
     const key=record.domain+'::'+subjectKey;
     if(!subjectBuckets.has(key))subjectBuckets.set(key,[]);
