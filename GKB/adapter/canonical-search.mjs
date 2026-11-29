@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {renderSourceComparisons} from './source-comparison-view.mjs';
+import {renderSourceComparisons,renderSameSubjectCandidates} from './source-comparison-view.mjs';
 
 const HERE=path.dirname(fileURLToPath(import.meta.url));
 const ROOT=path.resolve(HERE,'..');
@@ -161,6 +161,28 @@ export function searchCanonicalClaims({
       }));
     })
   }));
+  const subjectBuckets=new Map();
+  for(const record of allRecords){
+    const subjectKey=normalize(record.subject).trim().replace(/\\s+/g,' ');
+    if(!subjectKey)continue;
+    const key=record.domain+'::'+subjectKey;
+    if(!subjectBuckets.has(key))subjectBuckets.set(key,[]);
+    subjectBuckets.get(key).push(record);
+  }
+  const sameSubjectGroups=[...subjectBuckets.entries()]
+    .filter(([,claims])=>claims.length>1&&claims.some(record=>matchedIds.has(record.claimId)))
+    .map(([key,claims])=>{
+      const declaredConflictIds=[...new Set(claims.map(record=>record.conflict?.conflictId).filter(Boolean))].sort();
+      const allShareOneDeclaredConflict=declaredConflictIds.length===1&&
+        claims.every(record=>record.conflict?.conflictId===declaredConflictIds[0]);
+      return {key,domain:claims[0].domain,subject:claims[0].subject,
+        candidateType:'SAME_SUBJECT_UNLINKED',
+        declaredConflictIds,
+        claims:claims.map(record=>({...record,matched:matchedIds.has(record.claimId)}))};
+    })
+    .filter(group=>group.claims.length>1&&
+      !(group.declaredConflictIds.length===1&&group.claims.every(record=>record.conflict?.conflictId===group.declaredConflictIds[0])))
+    .sort((a,b)=>a.domain.localeCompare(b.domain)||a.subject.localeCompare(b.subject));
   return {
     format:'SAMANTHA_GKB_CANONICAL_SEARCH_RESULTS',
     formatVersion:1,
@@ -174,7 +196,8 @@ export function searchCanonicalClaims({
     truncated:offset+results.length<matchesFound.length,
     results,
     conflictGroups,
-    sourceComparisons
+    sourceComparisons,
+    sameSubjectGroups
   };
 }
 function parseArgs(args){
@@ -247,6 +270,8 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
       }
       const comparisonText=renderSourceComparisons(result.sourceComparisons);
       if(comparisonText)console.log(comparisonText);
+      const subjectCandidateText=renderSameSubjectCandidates(result.sameSubjectGroups);
+      if(subjectCandidateText)console.log(subjectCandidateText);
       for(const group of result.conflictGroups){
         if(group.missingRelatedClaimIds.length)
           console.log('Referenced claims not found in canonical storage: '+group.missingRelatedClaimIds.join(', '));
