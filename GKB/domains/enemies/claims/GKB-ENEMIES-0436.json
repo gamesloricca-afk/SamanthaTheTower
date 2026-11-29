@@ -1,0 +1,45 @@
+{
+  "claimId": "GKB-ENEMIES-0436",
+  "domain": "enemies",
+  "subject": "Coin mix Protector exclusion",
+  "claim": "TheTowerSDK 0.14.1 source behavior: The ordinary coin-mix helper always sets Protector share to zero because Protector is modeled as spawn-gated, outside the random-basic draw pool.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — enemy spawn, wave coin and resource-drop models",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/waves/spawn-type-chances-coin-mix.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "Direct review of src/mechanics/waves/spawn-type-chances-coin-mix.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA 57e1c6b538ced0fe714b57052e5b6118a0304c8f.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external dependency and is not an official developer publication.",
+        "This claim records the pinned SDK source implementation; independent reproduction in the live game has not been established.",
+        "The applicable game release version is UNKNOWN; SDK package version is recorded separately."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "TheTowerSDK is a community-maintained external dependency and is not an official developer publication.",
+    "This claim records the pinned SDK source implementation; independent reproduction in the live game has not been established.",
+    "The applicable game release version is UNKNOWN; SDK package version is recorded separately."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sourceBlobSha": "57e1c6b538ced0fe714b57052e5b6118a0304c8f",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "note": "Atomic source-derived statement; not promoted to VERIFIED."
+  }
+}
