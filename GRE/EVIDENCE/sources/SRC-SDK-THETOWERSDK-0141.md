@@ -56,7 +56,7 @@
 
 ## Related records
 
-- Claims: `CLM-D04-DR-001`, `CLM-D04-DR-002`, `CLM-D04-DR-005`, `CLM-D04-LM-001`, `CLM-D04-LM-003`, `CLM-D04-LM-004`; `CLM-D02-SDK-001` through `CLM-D02-SDK-005`
+- Claims: `CLM-D04-DR-001`, `CLM-D04-DR-002`, `CLM-D04-DR-005`, `CLM-D04-LM-001`, `CLM-D04-LM-003`, `CLM-D04-LM-004`; `CLM-D02-SDK-001` through `CLM-D02-SDK-006`
 - Conflict: `CNF-D04-DR-001`
 
 
