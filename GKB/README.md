@@ -10,7 +10,13 @@ The repository-level [README](../README.md) is the project charter. This file de
 
 ## Architecture map
 
-The machine-readable repository map is maintained in [`GKB-ARCHITECTURE-MAP.json`](GKB-ARCHITECTURE-MAP.json). It records the current directory structure, schema and registry locations, adapter responsibilities, SDK/GRE data flows, validation entry points, and governance boundaries. Update it when those structures or responsibilities materially change.
+The architecture documentation is maintained in three complementary files:
+
+- [Machine-readable Architecture Map v1.5.0](GKB-ARCHITECTURE-MAP.json) — repository inventory, ownership, storage, lifecycle, adapters, schemas, validation, branch status, and roadmap.
+- [Human-readable Architecture Reference](ARCHITECTURE-REFERENCE.md) — how the system is organized and how GKB operates.
+- [Integration Contracts](INTEGRATION-CONTRACTS.md) — ownership boundaries, inbound/outbound data contracts, implementation status, and connector acceptance criteria.
+
+The map is complete for the inspected repository snapshot. This does not mean all connectors or all canonical knowledge domains are implemented. Update the map when repository structure, interfaces, or integration status materially changes.
 
 ## 1. Scope
 
