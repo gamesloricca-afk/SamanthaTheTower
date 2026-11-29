@@ -1,0 +1,47 @@
+{
+  "domain": "enemies",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "UNKNOWN",
+      "sourceName": "GRE Domain 02 Enemies metadata export (Assembly-CSharp.dll metadata v39)",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/8991fb9bcfbe309b4d41ec17b021886cec825e58/GRE/1/02_enemies.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "Direct declaration in GRE JSON blob 4e2419bbb156bac83e343ffdc9a5a7dcff3ae4b0; source binary identity SHA-256 8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c; type indices 635 and 636. Companion audit GRE-AUDIT-D02 section 5 independently lists the same field/member names.",
+      "limitations": [
+        "Verified only as declarations in the inspected metadata artifact; no runtime invocation or live-game behavior is established.",
+        "Metadata format v39 is not a verified game release version.",
+        "Field type references in the export are not fully resolved; no field types are inferred."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D02-EN-003"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Verified only as declarations in the inspected metadata artifact; no runtime invocation or live-game behavior is established.",
+    "Metadata format v39 is not a verified game release version.",
+    "Field type references in the export are not fully resolved; no field types are inferred."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sourceBranch": "TestAccount",
+    "sourceCommit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+    "sourceJsonBlobSha": "4e2419bbb156bac83e343ffdc9a5a7dcff3ae4b0",
+    "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+    "metadataFormatVersion": "v39",
+    "note": "Declaration-only extraction; no spawn chance, scaling formula, or live-game behavior inferred."
+  },
+  "claimId": "GKB-ENEMIES-0691",
+  "subject": "MiniBossSpawnEntry declared type slots",
+  "claim": "The inspected GRE metadata export declares MiniBossSpawnEntry with the fields miniBossType and secondMiniBossType, and a constructor accepting two parameters of type MiniBossType. This records two declared type slots; it does not establish when a second mini-boss is spawned or whether both slots are always populated."
+}
