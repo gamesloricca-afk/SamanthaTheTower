@@ -1,0 +1,51 @@
+{
+  "claimId": "GKB-ENEMIES-0070",
+  "domain": "enemies",
+  "subject": "Wave Info Boss enemy lab slug mapping",
+  "claim": "TheTowerSDK 0.14.1 maps the Boss Wave Info row to HP lab slug `boss_health` and Attack lab slug `boss_attack`.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Wave Info enemy stat pipeline",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/wave-info-labs.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "The `WAVE_INFO_ENEMY_LAB_SLUG_BY_TYPE` mapping defines Boss: health=boss_health, attack=boss_attack. Audited source file: src/mechanics/enemies/wave-info-labs.ts; source blob SHA: 2e237dfafaa3ed368bf9b93c740c78429f93f4a8.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external source and is not an official developer publication.",
+        "This claim describes SDK 0.14.1 source behavior, not independently verified live-game behavior.",
+        "Applicable game release version is UNKNOWN; SDK version and game version are separate provenance fields.",
+        "The Wave Info calculations are display/calculator paths and must not be generalized to all live combat behavior without tracing the relevant combat path.",
+        "The source audit reviewed SDK tests but did not execute them."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "TheTowerSDK is a community-maintained external source and is not an official developer publication.",
+    "This claim describes SDK 0.14.1 source behavior, not independently verified live-game behavior.",
+    "Applicable game release version is UNKNOWN; SDK version and game version are separate provenance fields.",
+    "The Wave Info calculations are display/calculator paths and must not be generalized to all live combat behavior without tracing the relevant combat path.",
+    "The source audit reviewed SDK tests but did not execute them."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "auditReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/GKB/GKB/validation/ENEMIES-SDK-AUDIT-BATCH-3-WAVE-INFO-PIPELINE.md",
+    "auditDate": "2026-11-27",
+    "sourceBlobSha": "2e237dfafaa3ed368bf9b93c740c78429f93f4a8",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "note": "Imported as source-attributed SDK Wave Info implementation behavior. No promotion to VERIFIED and no assertion that this calculator path equals live-game combat."
+  }
+}
