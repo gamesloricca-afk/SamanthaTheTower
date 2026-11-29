@@ -45,7 +45,7 @@ Keep source statements separate. Community/fanmade sources are not official deve
 - Link every claim to one or more source records and exact evidence locations.
 - Preserve quotes/observations and limitations without silently rewriting the source.
 
-**Status: 22 source-linked claims registered (12 D04; 10 D02, split between 5 GRE declarations and 5 SDK source statements); no bulk extraction.**
+**Status: 27 source-linked claims registered (12 D04; 15 D02). Three D02 GRE declaration claims are canonical; remaining D02 SDK/community/context claims are source-scoped and held from GKB publication.**
 
 ### Phase E4 — Values, formulas, and relationships
 - Validate numeric values, units, ranges, caps, conditions, and formula inputs.
