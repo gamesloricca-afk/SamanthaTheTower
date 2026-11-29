@@ -45,7 +45,7 @@ Keep source statements separate. Community/fanmade sources are not official deve
 - Link every claim to one or more source records and exact evidence locations.
 - Preserve quotes/observations and limitations without silently rewriting the source.
 
-**Status: D04-01 and D04-02 have twelve source-linked claims; no bulk extraction.**
+**Status: 17 source-linked claims registered (12 D04; 5 D02 declaration-only); no bulk extraction.**
 
 ### Phase E4 — Values, formulas, and relationships
 - Validate numeric values, units, ranges, caps, conditions, and formula inputs.
