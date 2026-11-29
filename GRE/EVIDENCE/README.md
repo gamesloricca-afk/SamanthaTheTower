@@ -5,7 +5,7 @@
 - Parent source: `GRE/`
 - Purpose: expand the completed GRE structural audit into source-traceable, version-aware mechanism evidence.
 - Current phase: **Evidence Expansion**
-- GKB import: **DISABLED until a separate review and approval**
+- GKB import: **CONTROLLED — explicit claim-level review and approval required**
 
 ## Mission
 
@@ -70,7 +70,7 @@ Keep source statements separate. Community/fanmade sources are not official deve
 - Keep unreviewed information in GRE Evidence staging.
 - Promote nothing to GKB automatically; promotion requires a separate review/approval.
 
-**Status: Compatibility review completed for the twelve D04 claims (GKB-COMPAT-01). Implementation remains blocked pending branch-strategy review and a small GRE-to-review transform.**
+**Status: 12 D04 claims and 3 D02 declaration claims have been published to canonical GKB through the controlled GRE review/publisher path. No branch merge was used. New claims still require explicit review and approval.**
 
 ## Workspace layout
 
@@ -107,7 +107,7 @@ A VERIFIED status must describe what was verified and within which source/versio
 
 Start here: [Domain 04 — Combat Mechanics](domains/04-combat-mechanics/README.md).
 
-Latest reports: [D02-01 — Enemies: Initial GRE Declaration Claims and SDK Comparison](reports/D02-01_gre-enemy-declaration-claims.md), [D04-01 — Damage Reduction Pipeline](reports/D04-01_damage-reduction-pipeline.md), [D04-02 — Land Mine Behavior](reports/D04-02_land-mine-behavior.md), [D04-03 — GRE Rubric Review of the Twelve Existing Claims](reports/D04-03_gre_rubric_review_12_claims.md), and [GKB-COMPAT-01 — GKB Compatibility Review of the Twelve Claims](reports/GKB-COMPAT-01_gre-d04-12-claim-compatibility.md). None of these investigations has promoted a universal mechanic into GKB.
+Latest reports: [D02-01 — Enemies: Initial GRE Declaration Claims and SDK Comparison](reports/D02-01_gre-enemy-declaration-claims.md), [D04-01 — Damage Reduction Pipeline](reports/D04-01_damage-reduction-pipeline.md), [D04-02 — Land Mine Behavior](reports/D04-02_land-mine-behavior.md), [D04-03 — GRE Rubric Review of the Twelve Existing Claims](reports/D04-03_gre_rubric_review_12_claims.md), and [GKB-COMPAT-01 — GKB Compatibility Review of the Twelve Claims](reports/GKB-COMPAT-01_gre-d04-12-claim-compatibility.md). The D02 declarations and D04 source-scoped claims have been published to GKB; none of these records establishes untested live-game behavior.
 
 Existing structural/content references:
 - [GRE Domain 04 JSON](../1/04_combat_mechanics.json)
@@ -159,3 +159,13 @@ A domain investigation is not complete merely because all declarations have been
 - Branches `GKB` and `TestAccount` are diverged (260 commits ahead / 350 behind); no merge or cross-branch copy was performed.
 - No canonical records generated, no claims imported, no verification statuses changed, and no conflict resolved.
 - Full field mapping and per-claim assessment: [GKB-COMPAT-01](reports/GKB-COMPAT-01_gre-d04-12-claim-compatibility.md).
+
+
+## Canonical publication checkpoint — 2026-11-29
+
+- Domain 04: 12 GRE-reviewed claims published to canonical GKB.
+- Domain 02: 3 declaration-only claims published to canonical GKB; one duplicate DamageReductionResult candidate deferred.
+- Canonical GRE publication uses explicit append-only review decisions, controlled preview, and the canonical publisher.
+- Domain 02 live-game behavior remains NOT TESTED. Fleet-cap community reports remain source-separated.
+- Next investigation: Domain 03 — Battle Conditions.
+- Publication workflow: https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46227256291
