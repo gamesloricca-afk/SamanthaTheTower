@@ -61,6 +61,12 @@ REL is the lightweight design register for relationship retrieval, request routi
 | REL-28 | Make retrieval bounded and explain truncation or partial results with explicit limit/error metadata. | SPECIFIED |
 | REL-29 | Prioritize maturation of the GKB Architecture Map as the primary system reference, documenting ownership, components, data lifecycle, storage, schemas, adapters, validation, retrieval, and boundaries with SJI/PAI, GRE, and other systems. | RECORDED |
 
+### Central integration architecture
+
+| ID | Recommendation | State |
+|---|---|---|
+| REL-30 | Make GKB the central integration hub for universal game knowledge. External systems use explicit GKB contracts/adapters; each system retains ownership of its own data, and inbound material passes through staging, provenance checks, review, and controlled publication before becoming canonical. Distinguish implemented integrations from planned ones in the Architecture Map. | RECORDED |
+
 ## Status definitions
 
 - **RECORDED** — captured in this register as a design recommendation.
