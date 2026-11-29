@@ -352,7 +352,8 @@ for(const expected of cardMasteryExpected){
  assert.equal(record.provenance[0]?.sourceType,'UNKNOWN');
  assert.equal(record.provenance[0]?.sdkVersion,'0.14.1');
  const sourceAssertion=record.sourceRecord?.sourceAssertion;
- assert.equal(record.sourceRecord?.sourceNodeId,expected.staging.split('-assertion-')[0]);
+ assert.equal(record.sourceRecord?.sourceNodeId,'cardMastery','original SDK graph node ID must be preserved');
+ assert.equal(record.sourceRecord?.sourceNodeStagingId,expected.staging.split('-assertion-')[0],'Samantha staging node ID must remain distinct from the SDK node ID');
  assert.equal(sourceAssertion?.subject,expected.subject);
  assert.equal(sourceAssertion?.predicate,expected.predicate);
  assert.deepEqual(sourceAssertion?.value,expected.value);
