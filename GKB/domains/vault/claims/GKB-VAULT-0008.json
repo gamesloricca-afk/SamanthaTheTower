@@ -1,0 +1,45 @@
+{
+  "claimId": "GKB-VAULT-0008",
+  "domain": "vault",
+  "subject": "vault.harmonyTree — upgradesBranchUpward",
+  "claim": "TheTowerSDK Knowledge Graph contains a source assertion reporting vault.harmonyTree.upgradesBranchUpward = true.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "UNKNOWN",
+      "sourceName": "TheTowerSDK Knowledge Graph",
+      "sourceReference": "thetowersdk/knowledge-graph.json — vault.harmonyTree.upgradesBranchUpward; staging record sdk-graph-node-000232-assertion-001",
+      "sourceVersion": "SDK knowledge graph v3",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-27",
+      "evidence": "The staged SDK review queue records sourceSubject=vault.harmonyTree, sourcePredicate=upgradesBranchUpward, sourceValue=true, sourceVerification=null, decision=PENDING.",
+      "limitations": [
+        "This is a transcription of an SDK graph assertion, not independent verification of Vault behavior or game data.",
+        "The raw SDK sourceVerification label is preserved as provenance and is not promoted to Samantha verificationStatus.",
+        "The staging record does not establish applicable game-version compatibility."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "The claim records what this SDK graph source reports; it is not a developer-official statement.",
+    "No competing source claim is included in this staging record; this does not prove that no conflicting fanmade report exists."
+  ],
+  "sourceRecord": {
+    "stagingRecordId": "sdk-graph-node-000232-assertion-001",
+    "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+    "sourceSubject": "vault.harmonyTree",
+    "sourcePredicate": "upgradesBranchUpward",
+    "sourceValue": true,
+    "sourceVerification": null,
+    "decision": "PENDING",
+    "canonical": null,
+    "sourceMetadataTreatment": "RAW_SOURCE_STATUS_PRESERVED_NOT_MAPPED_TO_SAMANTHA_VERIFICATION"
+  }
+}
