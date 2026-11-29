@@ -29,4 +29,4 @@ Use [CLAIM_TEMPLATE.md](../templates/CLAIM_TEMPLATE.md).
 
 ## Current review checkpoint
 
-As of 2026-11-29, 22 claims are registered: 12 in Domain 04 and 10 in Domain 02 (5 GRE declaration-scoped and 5 SDK source-scoped). All ten Domain 02 claims remain GKB HOLD. SDK claims are VERIFIED only as pinned SDK source contents, not as live-game mechanics. This does not automatically change their verification statuses: SDK claims remain SDK-scoped, GRE claims remain declaration-scoped, and community claims remain external-unverified. See the two investigation reports for review closure and remaining runtime gaps.
+As of 2026-11-29, 27 claims are registered: 12 in Domain 04 and 15 in Domain 02. Domain 02 includes 3 published GRE declaration claims, 2 unpublished GRE candidates, 6 SDK source-scoped claims, 3 community claims, and 1 developer patch-note context claim. The SDK/community claims remain GKB HOLD; community claims remain EXTERNAL-UNVERIFIED. See D02-01 for source-specific findings and the open Fleet Thorns conflict.
