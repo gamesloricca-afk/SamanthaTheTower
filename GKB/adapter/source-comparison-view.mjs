@@ -83,5 +83,5 @@ export function renderSameSubjectCandidates(groups) {
       }
     }
   }
-  return lines.join('\\n');
+  return lines.join('\n');
 }
