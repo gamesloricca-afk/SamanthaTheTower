@@ -98,7 +98,7 @@ export function buildCanonicalClaimFromReviewedGreRecord(stagingRecord,review){
     relatedClaims:Array.isArray(canonical.relatedClaims)?clone(canonical.relatedClaims):[],
     relationships:Array.isArray(canonical.relationships)?clone(canonical.relationships):[],
     limitations:[
-      'Created only for preview after explicit human APPROVE; no canonical file was written.',
+      'Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.',
       'GRE source verification labels are retained as source context and are not automatically mapped.',
       ...(Array.isArray(canonical.limitations)?clone(canonical.limitations):[])
     ],
