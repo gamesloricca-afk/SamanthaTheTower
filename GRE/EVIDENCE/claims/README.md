@@ -29,4 +29,4 @@ Use [CLAIM_TEMPLATE.md](../templates/CLAIM_TEMPLATE.md).
 
 ## Current review checkpoint
 
-As of 2026-11-29, 17 claims are registered: 12 in Domain 04 and 5 initial declaration-only claims in Domain 02. The five Domain 02 claims are verified only as GRE metadata declarations and remain GKB HOLD. The twelve D04 claims have completed a source-audit pass. This does not automatically change their verification statuses: SDK claims remain SDK-scoped, GRE claims remain declaration-scoped, and community claims remain external-unverified. See the two investigation reports for review closure and remaining runtime gaps.
+As of 2026-11-29, 22 claims are registered: 12 in Domain 04 and 10 in Domain 02 (5 GRE declaration-scoped and 5 SDK source-scoped). All ten Domain 02 claims remain GKB HOLD. SDK claims are VERIFIED only as pinned SDK source contents, not as live-game mechanics. This does not automatically change their verification statuses: SDK claims remain SDK-scoped, GRE claims remain declaration-scoped, and community claims remain external-unverified. See the two investigation reports for review closure and remaining runtime gaps.
