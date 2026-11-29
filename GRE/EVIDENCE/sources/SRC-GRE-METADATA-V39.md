@@ -41,5 +41,5 @@
 
 ## Related records
 
-- Claims: `CLM-D04-DR-006`, `CLM-D04-DR-007`, `CLM-D04-DR-008`
+- Claims: `CLM-D04-DR-006`, `CLM-D04-DR-007`, `CLM-D04-DR-008`; `CLM-D02-EN-001` through `CLM-D02-EN-005`
 - Report: `GRE/EVIDENCE/reports/D04-01_damage-reduction-pipeline.md`
