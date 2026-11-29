@@ -56,5 +56,15 @@
 
 ## Related records
 
-- Claims: `CLM-D04-DR-001`, `CLM-D04-DR-002`, `CLM-D04-DR-005`, `CLM-D04-LM-001`, `CLM-D04-LM-003`, `CLM-D04-LM-004`
+- Claims: `CLM-D04-DR-001`, `CLM-D04-DR-002`, `CLM-D04-DR-005`, `CLM-D04-LM-001`, `CLM-D04-LM-003`, `CLM-D04-LM-004`; `CLM-D02-SDK-001` through `CLM-D02-SDK-005`
 - Conflict: `CNF-D04-DR-001`
+
+
+## Domain 02 source inspection — 2026-11-29
+
+- Pinned package manifest confirms `thetowersdk` version `0.14.1`, MIT license, Node.js `>=20`, and public package subpaths including `./data`, `./mechanics`, and `./knowledge`.
+- `src/data/index.ts` re-exports `./enemies`; `src/mechanics/index.ts` re-exports `./enemies`; `src/knowledge/index.ts` re-exports enemy knowledge constants and graph APIs.
+- Domain 02 relevant data statements are in `src/data/enemies/data.ts`; enemy knowledge prose is in `src/knowledge/compartments/enemies.ts`.
+- The README install snippet at this commit still shows `thetowersdk@0.13.0`, while `package.json` declares `0.14.1`. The package manifest is the package-version evidence; retain the documentation mismatch as a source limitation rather than changing the pinned version.
+- Enemy knowledge file labels its wiki reading date as 2026-08-16 and separately attributes the enemy catalog to SDK code verified 2026-08-17. Elite spawn chance chart provenance is separately attributed to a sheet dated 2026-08-18.
+- SDK source claims remain source-scoped and are not developer-official or live-game verified by this inspection.
