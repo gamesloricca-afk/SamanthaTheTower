@@ -353,6 +353,203 @@ for(const expected of cardMasteryExpected){
  assert.equal(record.provenance[0]?.sdkVersion,'0.14.1');
 }
 
+const vaultExpected=[
+  {
+    "id": "GKB-VAULT-0001",
+    "subject": "vault",
+    "predicate": "powerTierCount",
+    "value": 3,
+    "verification": "verified_here",
+    "staging": "sdk-graph-node-000230-assertion-001"
+  },
+  {
+    "id": "GKB-VAULT-0002",
+    "subject": "vault",
+    "predicate": "keysForEveryPowerTier",
+    "value": 4560,
+    "verification": null,
+    "staging": "sdk-graph-node-000230-assertion-002"
+  },
+  {
+    "id": "GKB-VAULT-0003",
+    "subject": "vault.power.tier1",
+    "predicate": "keyCostMultiple",
+    "value": 1,
+    "verification": "verified_here",
+    "staging": "sdk-graph-node-000230-assertion-003"
+  },
+  {
+    "id": "GKB-VAULT-0004",
+    "subject": "vault.power.tier2",
+    "predicate": "keyCostMultiple",
+    "value": 2,
+    "verification": "verified_here",
+    "staging": "sdk-graph-node-000230-assertion-004"
+  },
+  {
+    "id": "GKB-VAULT-0005",
+    "subject": "vault.power.tier3",
+    "predicate": "keyCostMultiple",
+    "value": 4,
+    "verification": "verified_here",
+    "staging": "sdk-graph-node-000230-assertion-005"
+  },
+  {
+    "id": "GKB-VAULT-0006",
+    "subject": "vault.powerTree",
+    "predicate": "singleLevelUpgradeCount",
+    "value": 5,
+    "verification": null,
+    "staging": "sdk-graph-node-000231-assertion-001"
+  },
+  {
+    "id": "GKB-VAULT-0007",
+    "subject": "vault.powerTree",
+    "predicate": "tierKeyMultiples",
+    "value": "1/2/4",
+    "verification": null,
+    "staging": "sdk-graph-node-000231-assertion-002"
+  },
+  {
+    "id": "GKB-VAULT-0008",
+    "subject": "vault.harmonyTree",
+    "predicate": "upgradesBranchUpward",
+    "value": true,
+    "verification": null,
+    "staging": "sdk-graph-node-000232-assertion-001"
+  },
+  {
+    "id": "GKB-VAULT-0009",
+    "subject": "vault.harmonyTree",
+    "predicate": "singleLevelNodeCount",
+    "value": 5,
+    "verification": "verified_here",
+    "staging": "sdk-graph-node-000232-assertion-002"
+  },
+  {
+    "id": "GKB-VAULT-0010",
+    "subject": "vault.powerTree",
+    "predicate": "nodeCount",
+    "value": 46,
+    "verification": null,
+    "staging": "sdk-graph-node-000233-assertion-001"
+  },
+  {
+    "id": "GKB-VAULT-0011",
+    "subject": "vault.powerTree",
+    "predicate": "nodeCountMatchesGameConstant",
+    "value": true,
+    "verification": "verified_here",
+    "staging": "sdk-graph-node-000233-assertion-002"
+  },
+  {
+    "id": "GKB-VAULT-0012",
+    "subject": "vault.powerTree",
+    "predicate": "tieredNodeCount",
+    "value": 33,
+    "verification": null,
+    "staging": "sdk-graph-node-000233-assertion-003"
+  },
+  {
+    "id": "GKB-VAULT-0013",
+    "subject": "vault.powerTree",
+    "predicate": "singleLevelNodeCount",
+    "value": 11,
+    "verification": null,
+    "staging": "sdk-graph-node-000233-assertion-004"
+  },
+  {
+    "id": "GKB-VAULT-0014",
+    "subject": "vault.powerTree",
+    "predicate": "tierGateNodeCount",
+    "value": 2,
+    "verification": null,
+    "staging": "sdk-graph-node-000233-assertion-005"
+  },
+  {
+    "id": "GKB-VAULT-0015",
+    "subject": "vault.powerTree",
+    "predicate": "allTiersKeyCost",
+    "value": 4560,
+    "verification": null,
+    "staging": "sdk-graph-node-000233-assertion-006"
+  },
+  {
+    "id": "GKB-VAULT-0016",
+    "subject": "vault.powerTree",
+    "predicate": "tier1OnlyKeyCost",
+    "value": 960,
+    "verification": null,
+    "staging": "sdk-graph-node-000233-assertion-007"
+  },
+  {
+    "id": "GKB-VAULT-0017",
+    "subject": "vault.harmonyTree",
+    "predicate": "nodeCount",
+    "value": 48,
+    "verification": null,
+    "staging": "sdk-graph-node-000233-assertion-008"
+  },
+  {
+    "id": "GKB-VAULT-0018",
+    "subject": "vault.harmonyTree",
+    "predicate": "nodeCountMatchesGameConstant",
+    "value": true,
+    "verification": "verified_here",
+    "staging": "sdk-graph-node-000233-assertion-009"
+  },
+  {
+    "id": "GKB-VAULT-0019",
+    "subject": "vault.harmonyTree",
+    "predicate": "distinctUpgradeCount",
+    "value": 24,
+    "verification": null,
+    "staging": "sdk-graph-node-000233-assertion-010"
+  },
+  {
+    "id": "GKB-VAULT-0020",
+    "subject": "vault.harmonyTree",
+    "predicate": "tieredNodeCount",
+    "value": 0,
+    "verification": null,
+    "staging": "sdk-graph-node-000233-assertion-011"
+  },
+  {
+    "id": "GKB-VAULT-0021",
+    "subject": "vault.harmonyTree",
+    "predicate": "totalKeyCost",
+    "value": 745,
+    "verification": null,
+    "staging": "sdk-graph-node-000233-assertion-012"
+  },
+  {
+    "id": "GKB-VAULT-0022",
+    "subject": "vault.powerTree",
+    "predicate": "allTiersKeyCostMatchesTree",
+    "value": true,
+    "verification": null,
+    "staging": "sdk-graph-node-000233-assertion-013"
+  }
+];
+for(const expected of vaultExpected){
+ const record=byId.get(expected.id);
+ assert.ok(record,'Vault source claim must exist: '+expected.id);
+ assert.equal(record.domain,'vault');
+ assert.equal(record.classification,'OBJECTIVE');
+ assert.equal(record.verificationStatus,'EXTERNAL-UNVERIFIED');
+ assert.equal(record.applicableGameVersion,null);
+ assert.equal(record.sourceRecord?.sourceSubject,expected.subject);
+ assert.equal(record.sourceRecord?.sourcePredicate,expected.predicate);
+ assert.deepEqual(record.sourceRecord?.sourceValue,expected.value);
+ assert.equal(record.sourceRecord?.sourceVerification,expected.verification);
+ assert.equal(record.sourceRecord?.stagingRecordId,expected.staging);
+ assert.equal(record.sourceRecord?.decision,'PENDING');
+ assert.equal(record.sourceRecord?.canonical,null);
+ assert.equal(record.provenance[0]?.sourceType,'UNKNOWN');
+ assert.equal(record.provenance[0]?.sdkVersion,'0.14.1');
+}
+assert.equal(records.filter(record=>record.domain==='vault').length,22,'all 22 staged Vault assertions must have canonical source records');
+
 console.log(JSON.stringify({
   test:'Canonical Domain Claim Records',
   status:'PASSED',
