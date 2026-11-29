@@ -1,0 +1,265 @@
+{
+  "format": "SAMANTHA_GKB_GRE_STAGING",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "74e7fd6b24fdc4e140328f9d3d08c3eb05d2b94f",
+    "retrievedAt": "2026-11-29",
+    "scope": "Selected cross-domain audit candidates only; no complete GRE snapshot or bulk import"
+  },
+  "sources": [
+    {
+      "sourceId": "SRC-GRE-METADATA-V39",
+      "sourceName": "Samantha GRE extracted metadata package",
+      "sourceType": "UNKNOWN",
+      "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+      "sourceVersion": "GRE metadata format v39",
+      "metadataFormatVersion": "v39",
+      "gameVersion": "UNKNOWN",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "limitations": [
+        "Native method-body logic or exact call graph.",
+        "Runtime execution order, reduction stacking, numeric formulas, caps, or conditions from names alone.",
+        "A verified game release/build number.",
+        "Treating duplicate declarations in overlapping domain exports as independent corroboration.",
+        "Treating decoded candidate defaults as verified gameplay values."
+      ],
+      "sourceRecord": {
+        "relativePath": "GRE/EVIDENCE/sources/SRC-GRE-METADATA-V39.md",
+        "rawMarkdown": "# Source — Samantha GRE metadata export (format v39)\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established in this record\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Source files:\n  - `GRE/3/manifest.json`\n  - `GRE/3/MECHANISMS.md`\n  - `GRE/3/mechanism_evidence.json`\n  - `GRE/1/01_game_fundamentals.json`\n  - `GRE/1/02_enemies.json`\n  - `GRE/1/03_battle_conditions.json`\n  - `GRE/1/04_combat_mechanics.json`\n- Source binary name in manifest: `DOC-20261127-WA0002.bin`\n- Original binary availability: NOT PRESENT in checked-in tree during this inspection\n- SHA-256 recorded in manifest: `8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c` (recorded value; not independently recomputed in this task)\n- Binary size recorded: 11,069,036 bytes\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-27\n- License/attribution: UNKNOWN for original binary; preserve project attribution and do not redistribute source binary without confirming rights.\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: Repository branch inspected 2026-11-27; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Presence of extracted type, field, method, property, parameter, token, and offset records.\n- Cross-domain declaration references and the structural relationships explicitly encoded in the export.\n- The exact names and metadata indices/tokens/offsets recorded in the listed JSON exports.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime execution order, reduction stacking, numeric formulas, caps, or conditions from names alone.\n- A verified game release/build number.\n- Treating duplicate declarations in overlapping domain exports as independent corroboration.\n- Treating decoded candidate defaults as verified gameplay values.\n\n## Related records\n\n- Claims: `CLM-D04-DR-006`, `CLM-D04-DR-007`, `CLM-D04-DR-008`; `CLM-D02-EN-001` through `CLM-D02-EN-005`\n- Report: `GRE/EVIDENCE/reports/D04-01_damage-reduction-pipeline.md`\n"
+      }
+    }
+  ],
+  "records": [
+    {
+      "recordKind": "GRE_CLAIM",
+      "stagingId": "GRE-XD-001-74e7fd6b",
+      "sourceClaimId": "GKB-CANDIDATE-XD-001",
+      "domainSourceLabel": "01 — Game Fundamentals",
+      "domainCandidate": "game-fundamentals",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "domainLabel": "01 — Game Fundamentals",
+      "subject": "Main subsystem reference declarations",
+      "claimText": "The GRE metadata export declares the shared `Main` type (type index 618) with references named `lab`, `perks`, `bots`, `modules`, `relics`, `milestoneManager`, `techTreeManager`, and `dissonanceManager`.",
+      "classificationCandidate": "`OBJECTIVE`",
+      "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "stagingStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "`TestAccount` commit `2050b6d806ae281990d0b06bab1204f63d7e9322`; GRE metadata format v39",
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "2026-11-29",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "Exact location: `GRE/1/01_game_fundamentals.json` and overlapping domain exports; shared type index 618.",
+        "Cross-domain review: `GRE/AUDIT/48_cross_domain_relationship_declaration_map.md`, section “Cross-domain relationship map”.",
+        "Consistency review: `GRE/AUDIT/47_cross_domain_declaration_consistency_audit.md`; type index 618 occurs in 15 domain exports and its repeated full records are identical.",
+        "Evidence form: extracted type and field declarations."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This establishes only that the extracted metadata declares these references. It does not prove that every subsystem is active, that Main owns its behavior, or that any reference creates a gameplay prerequisite, scaling rule, cap, or execution order. Repeated domain appearances are not independent corroboration. GRE metadata v39 is not a game release version."
+      ],
+      "unknownMetadataFields": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package",
+          "sourceType": "UNKNOWN",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+          "sourceVersion": "GRE metadata format v39",
+          "metadataFormatVersion": "v39",
+          "gameVersion": "UNKNOWN",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-29",
+          "limitations": [
+            "Native method-body logic or exact call graph.",
+            "Runtime execution order, reduction stacking, numeric formulas, caps, or conditions from names alone.",
+            "A verified game release/build number.",
+            "Treating duplicate declarations in overlapping domain exports as independent corroboration.",
+            "Treating decoded candidate defaults as verified gameplay values."
+          ],
+          "sourceRecord": {
+            "relativePath": "GRE/EVIDENCE/sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE metadata export (format v39)\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established in this record\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Source files:\n  - `GRE/3/manifest.json`\n  - `GRE/3/MECHANISMS.md`\n  - `GRE/3/mechanism_evidence.json`\n  - `GRE/1/01_game_fundamentals.json`\n  - `GRE/1/02_enemies.json`\n  - `GRE/1/03_battle_conditions.json`\n  - `GRE/1/04_combat_mechanics.json`\n- Source binary name in manifest: `DOC-20261127-WA0002.bin`\n- Original binary availability: NOT PRESENT in checked-in tree during this inspection\n- SHA-256 recorded in manifest: `8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c` (recorded value; not independently recomputed in this task)\n- Binary size recorded: 11,069,036 bytes\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-27\n- License/attribution: UNKNOWN for original binary; preserve project attribution and do not redistribute source binary without confirming rights.\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: Repository branch inspected 2026-11-27; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Presence of extracted type, field, method, property, parameter, token, and offset records.\n- Cross-domain declaration references and the structural relationships explicitly encoded in the export.\n- The exact names and metadata indices/tokens/offsets recorded in the listed JSON exports.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime execution order, reduction stacking, numeric formulas, caps, or conditions from names alone.\n- A verified game release/build number.\n- Treating duplicate declarations in overlapping domain exports as independent corroboration.\n- Treating decoded candidate defaults as verified gameplay values.\n\n## Related records\n\n- Claims: `CLM-D04-DR-006`, `CLM-D04-DR-007`, `CLM-D04-DR-008`; `CLM-D02-EN-001` through `CLM-D02-EN-005`\n- Report: `GRE/EVIDENCE/reports/D04-01_damage-reduction-pipeline.md`\n"
+          }
+        }
+      ],
+      "resolvedConflicts": [],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "74e7fd6b24fdc4e140328f9d3d08c3eb05d2b94f",
+        "relativePath": "GRE/EVIDENCE/claims/GKB-CANDIDATE-XD-001-main-subsystem-references.md",
+        "retrievedAt": "2026-11-29"
+      },
+      "sourceRecord": {
+        "relativePath": "GRE/EVIDENCE/claims/GKB-CANDIDATE-XD-001-main-subsystem-references.md",
+        "rawMarkdown": "# GKB Candidate — Main subsystem reference declarations\n\n- Claim ID: `GKB-CANDIDATE-XD-001`\n- Domain: 01 — Game Fundamentals\n- Subject: Main subsystem reference declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declaration only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount` commit `2050b6d806ae281990d0b06bab1204f63d7e9322`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-29\n\n## Claim content\n\nThe GRE metadata export declares the shared `Main` type (type index 618) with references named `lab`, `perks`, `bots`, `modules`, `relics`, `milestoneManager`, `techTreeManager`, and `dissonanceManager`.\n\n## Evidence\n\n- Exact location: `GRE/1/01_game_fundamentals.json` and overlapping domain exports; shared type index 618.\n- Cross-domain review: `GRE/AUDIT/48_cross_domain_relationship_declaration_map.md`, section “Cross-domain relationship map”.\n- Consistency review: `GRE/AUDIT/47_cross_domain_declaration_consistency_audit.md`; type index 618 occurs in 15 domain exports and its repeated full records are identical.\n- Evidence form: extracted type and field declarations.\n\n## Limitations\n\nThis establishes only that the extracted metadata declares these references. It does not prove that every subsystem is active, that Main owns its behavior, or that any reference creates a gameplay prerequisite, scaling rule, cap, or execution order. Repeated domain appearances are not independent corroboration. GRE metadata v39 is not a game release version.\n\n## Samantha interpretation\n\nTreat the fields as direct subsystem references. Do not create `GATES`, `SCALES`, or other mechanical relationships from co-location alone.\n\n## Related records\n\n- Related claim IDs: UNKNOWN\n- Conflict ID(s): NONE IDENTIFIED IN THIS SOURCE REVIEW\n- Relationship(s): NONE ASSERTED\n- GKB staging decision: hold — candidate requires canonical schema mapping and reviewer approval\n"
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "stagingId": "GRE-XD-002-74e7fd6b",
+      "sourceClaimId": "GKB-CANDIDATE-XD-002",
+      "domainSourceLabel": "18 — Strategies and Build Interactions",
+      "domainCandidate": "strategies-and-build-interactions",
+      "domainCandidates": [
+        "strategies-and-build-interactions"
+      ],
+      "domainLabel": "18 — Strategies and Build Interactions",
+      "subject": "Global Preset application interfaces",
+      "claimText": "The GRE metadata declares `GlobalPresetManager` (type index 392) with context state for Tier, Tournament, and Dissonant contexts, and application methods named `ApplyWorkshop`, `ApplyCards`, `ApplyBots`, `ApplyModules`, and `ApplyGuardians`.",
+      "classificationCandidate": "`OBJECTIVE`",
+      "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "stagingStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "`TestAccount` commit `2050b6d806ae281990d0b06bab1204f63d7e9322`; GRE metadata format v39",
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "2026-11-29",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "Exact location: GRE Domain 18 structural inventory and the corresponding domain JSON type record for `GlobalPresetManager` (type index 392).",
+        "Cross-domain review: `GRE/AUDIT/48_cross_domain_relationship_declaration_map.md`, row “Global Presets ↔ Workshop/Cards/Bots/Modules/Guardians”.",
+        "Evidence form: extracted type, field, and method declarations."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The declarations do not establish the method bodies, application order, whether all presets are applied atomically, compatibility rules, system availability, lock conditions, or runtime success. The names do not establish a `GATES` or `APPLIED_BEFORE` relationship. GRE metadata v39 is not a game release version."
+      ],
+      "unknownMetadataFields": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package",
+          "sourceType": "UNKNOWN",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+          "sourceVersion": "GRE metadata format v39",
+          "metadataFormatVersion": "v39",
+          "gameVersion": "UNKNOWN",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-29",
+          "limitations": [
+            "Native method-body logic or exact call graph.",
+            "Runtime execution order, reduction stacking, numeric formulas, caps, or conditions from names alone.",
+            "A verified game release/build number.",
+            "Treating duplicate declarations in overlapping domain exports as independent corroboration.",
+            "Treating decoded candidate defaults as verified gameplay values."
+          ],
+          "sourceRecord": {
+            "relativePath": "GRE/EVIDENCE/sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE metadata export (format v39)\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established in this record\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Source files:\n  - `GRE/3/manifest.json`\n  - `GRE/3/MECHANISMS.md`\n  - `GRE/3/mechanism_evidence.json`\n  - `GRE/1/01_game_fundamentals.json`\n  - `GRE/1/02_enemies.json`\n  - `GRE/1/03_battle_conditions.json`\n  - `GRE/1/04_combat_mechanics.json`\n- Source binary name in manifest: `DOC-20261127-WA0002.bin`\n- Original binary availability: NOT PRESENT in checked-in tree during this inspection\n- SHA-256 recorded in manifest: `8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c` (recorded value; not independently recomputed in this task)\n- Binary size recorded: 11,069,036 bytes\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-27\n- License/attribution: UNKNOWN for original binary; preserve project attribution and do not redistribute source binary without confirming rights.\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: Repository branch inspected 2026-11-27; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Presence of extracted type, field, method, property, parameter, token, and offset records.\n- Cross-domain declaration references and the structural relationships explicitly encoded in the export.\n- The exact names and metadata indices/tokens/offsets recorded in the listed JSON exports.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime execution order, reduction stacking, numeric formulas, caps, or conditions from names alone.\n- A verified game release/build number.\n- Treating duplicate declarations in overlapping domain exports as independent corroboration.\n- Treating decoded candidate defaults as verified gameplay values.\n\n## Related records\n\n- Claims: `CLM-D04-DR-006`, `CLM-D04-DR-007`, `CLM-D04-DR-008`; `CLM-D02-EN-001` through `CLM-D02-EN-005`\n- Report: `GRE/EVIDENCE/reports/D04-01_damage-reduction-pipeline.md`\n"
+          }
+        }
+      ],
+      "resolvedConflicts": [],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "74e7fd6b24fdc4e140328f9d3d08c3eb05d2b94f",
+        "relativePath": "GRE/EVIDENCE/claims/GKB-CANDIDATE-XD-002-global-preset-application-interfaces.md",
+        "retrievedAt": "2026-11-29"
+      },
+      "sourceRecord": {
+        "relativePath": "GRE/EVIDENCE/claims/GKB-CANDIDATE-XD-002-global-preset-application-interfaces.md",
+        "rawMarkdown": "# GKB Candidate — Global Preset application interfaces\n\n- Claim ID: `GKB-CANDIDATE-XD-002`\n- Domain: 18 — Strategies and Build Interactions\n- Subject: Global Preset application interfaces\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declaration only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount` commit `2050b6d806ae281990d0b06bab1204f63d7e9322`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-29\n\n## Claim content\n\nThe GRE metadata declares `GlobalPresetManager` (type index 392) with context state for Tier, Tournament, and Dissonant contexts, and application methods named `ApplyWorkshop`, `ApplyCards`, `ApplyBots`, `ApplyModules`, and `ApplyGuardians`.\n\n## Evidence\n\n- Exact location: GRE Domain 18 structural inventory and the corresponding domain JSON type record for `GlobalPresetManager` (type index 392).\n- Cross-domain review: `GRE/AUDIT/48_cross_domain_relationship_declaration_map.md`, row “Global Presets ↔ Workshop/Cards/Bots/Modules/Guardians”.\n- Evidence form: extracted type, field, and method declarations.\n\n## Limitations\n\nThe declarations do not establish the method bodies, application order, whether all presets are applied atomically, compatibility rules, system availability, lock conditions, or runtime success. The names do not establish a `GATES` or `APPLIED_BEFORE` relationship. GRE metadata v39 is not a game release version.\n\n## Samantha interpretation\n\nThis is a source-supported statement about the declared preset interfaces, not a claim that a particular preset combination is valid or optimal.\n\n## Related records\n\n- Related claim IDs: UNKNOWN\n- Conflict ID(s): NONE IDENTIFIED IN THIS SOURCE REVIEW\n- Relationship(s): NONE ASSERTED\n- GKB staging decision: hold — candidate requires canonical schema mapping and reviewer approval\n"
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "stagingId": "GRE-XD-003-74e7fd6b",
+      "sourceClaimId": "GKB-CANDIDATE-XD-003",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 — Modules",
+      "subject": "Module benefit category interfaces",
+      "claimText": "The GRE metadata declares `ModuleManager` (type index 703) with benefit-accessor interfaces covering Attack, Defense, Utility, and Ultimate Weapon stat categories.",
+      "classificationCandidate": "`OBJECTIVE`",
+      "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "stagingStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "`TestAccount` commit `2050b6d806ae281990d0b06bab1204f63d7e9322`; GRE metadata format v39",
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "2026-11-29",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "Exact location: GRE Domain 09 Modules structural inventory and overlapping Domain 16–19 exports for shared type index 703.",
+        "Cross-domain review: `GRE/AUDIT/48_cross_domain_relationship_declaration_map.md`, row “Modules ↔ combat/stat domains”.",
+        "Consistency review: `GRE/AUDIT/47_cross_domain_declaration_consistency_audit.md`; `ModuleManager` occurs in five domain exports as the same type record.",
+        "Evidence form: extracted type, field, and method declarations."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This does not establish the numerical effect of any module, which stat is changed in a particular runtime condition, stacking order, units, caps, or formula. Repeated appearances of type index 703 are overlapping views of one metadata record, not independent corroboration. The declaration alone does not justify a `SCALES` edge. GRE metadata v39 is not a game release version."
+      ],
+      "unknownMetadataFields": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package",
+          "sourceType": "UNKNOWN",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+          "sourceVersion": "GRE metadata format v39",
+          "metadataFormatVersion": "v39",
+          "gameVersion": "UNKNOWN",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-29",
+          "limitations": [
+            "Native method-body logic or exact call graph.",
+            "Runtime execution order, reduction stacking, numeric formulas, caps, or conditions from names alone.",
+            "A verified game release/build number.",
+            "Treating duplicate declarations in overlapping domain exports as independent corroboration.",
+            "Treating decoded candidate defaults as verified gameplay values."
+          ],
+          "sourceRecord": {
+            "relativePath": "GRE/EVIDENCE/sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE metadata export (format v39)\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established in this record\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Source files:\n  - `GRE/3/manifest.json`\n  - `GRE/3/MECHANISMS.md`\n  - `GRE/3/mechanism_evidence.json`\n  - `GRE/1/01_game_fundamentals.json`\n  - `GRE/1/02_enemies.json`\n  - `GRE/1/03_battle_conditions.json`\n  - `GRE/1/04_combat_mechanics.json`\n- Source binary name in manifest: `DOC-20261127-WA0002.bin`\n- Original binary availability: NOT PRESENT in checked-in tree during this inspection\n- SHA-256 recorded in manifest: `8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c` (recorded value; not independently recomputed in this task)\n- Binary size recorded: 11,069,036 bytes\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-27\n- License/attribution: UNKNOWN for original binary; preserve project attribution and do not redistribute source binary without confirming rights.\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: Repository branch inspected 2026-11-27; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Presence of extracted type, field, method, property, parameter, token, and offset records.\n- Cross-domain declaration references and the structural relationships explicitly encoded in the export.\n- The exact names and metadata indices/tokens/offsets recorded in the listed JSON exports.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime execution order, reduction stacking, numeric formulas, caps, or conditions from names alone.\n- A verified game release/build number.\n- Treating duplicate declarations in overlapping domain exports as independent corroboration.\n- Treating decoded candidate defaults as verified gameplay values.\n\n## Related records\n\n- Claims: `CLM-D04-DR-006`, `CLM-D04-DR-007`, `CLM-D04-DR-008`; `CLM-D02-EN-001` through `CLM-D02-EN-005`\n- Report: `GRE/EVIDENCE/reports/D04-01_damage-reduction-pipeline.md`\n"
+          }
+        }
+      ],
+      "resolvedConflicts": [],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "74e7fd6b24fdc4e140328f9d3d08c3eb05d2b94f",
+        "relativePath": "GRE/EVIDENCE/claims/GKB-CANDIDATE-XD-003-module-benefit-category-interfaces.md",
+        "retrievedAt": "2026-11-29"
+      },
+      "sourceRecord": {
+        "relativePath": "GRE/EVIDENCE/claims/GKB-CANDIDATE-XD-003-module-benefit-category-interfaces.md",
+        "rawMarkdown": "# GKB Candidate — Module benefit category interfaces\n\n- Claim ID: `GKB-CANDIDATE-XD-003`\n- Domain: 09 — Modules\n- Subject: Module benefit category interfaces\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declaration only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount` commit `2050b6d806ae281990d0b06bab1204f63d7e9322`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-29\n\n## Claim content\n\nThe GRE metadata declares `ModuleManager` (type index 703) with benefit-accessor interfaces covering Attack, Defense, Utility, and Ultimate Weapon stat categories.\n\n## Evidence\n\n- Exact location: GRE Domain 09 Modules structural inventory and overlapping Domain 16–19 exports for shared type index 703.\n- Cross-domain review: `GRE/AUDIT/48_cross_domain_relationship_declaration_map.md`, row “Modules ↔ combat/stat domains”.\n- Consistency review: `GRE/AUDIT/47_cross_domain_declaration_consistency_audit.md`; `ModuleManager` occurs in five domain exports as the same type record.\n- Evidence form: extracted type, field, and method declarations.\n\n## Limitations\n\nThis does not establish the numerical effect of any module, which stat is changed in a particular runtime condition, stacking order, units, caps, or formula. Repeated appearances of type index 703 are overlapping views of one metadata record, not independent corroboration. The declaration alone does not justify a `SCALES` edge. GRE metadata v39 is not a game release version.\n\n## Samantha interpretation\n\nKeep the four named stat categories as declared interface groupings. Do not infer a specific module bonus or its magnitude from these declarations.\n\n## Related records\n\n- Related claim IDs: UNKNOWN\n- Conflict ID(s): NONE IDENTIFIED IN THIS SOURCE REVIEW\n- Relationship(s): NONE ASSERTED\n- GKB staging decision: hold — candidate requires canonical schema mapping and reviewer approval\n"
+      }
+    }
+  ]
+}
