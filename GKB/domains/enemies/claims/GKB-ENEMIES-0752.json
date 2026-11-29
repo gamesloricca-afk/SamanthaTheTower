@@ -1,0 +1,44 @@
+{
+  "claimId": "GKB-ENEMIES-0752",
+  "domain": "enemies",
+  "subject": "Fetch direct module shards",
+  "claim": "Direct Fetch module shards sum the four module-type shard outcome expectations.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — enemy drops, spawn, elite, and wave reward mechanics",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/drops-simulation.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "Direct inspection of src/mechanics/enemies/drops-simulation.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA 84f8548da5dc8d73a6f7432006620b137edfcaa7.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
+        "This claim records pinned SDK implementation and is not independently verified against live-game behavior.",
+        "Applicable game release version is UNKNOWN; SDK version is recorded separately."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "External SDK implementation only; do not treat as official game behavior without independent corroboration.",
+    "Applicable game release version is UNKNOWN."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "sourceBlobSha": "84f8548da5dc8d73a6f7432006620b137edfcaa7",
+    "note": "Granular extraction from pinned source; no status promotion or game-version inference."
+  }
+}

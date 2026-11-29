@@ -1,0 +1,44 @@
+{
+  "claimId": "GKB-ENEMIES-0790",
+  "domain": "enemies",
+  "subject": "Elite two-plus below cap",
+  "claim": "Below 100% single-spawn chance, two-or-more elite chance is singleSpawnChance × enemyBalanceDoubleChance.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — enemy drops, spawn, elite, and wave reward mechanics",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/elite-spawn-chance.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "Direct inspection of src/mechanics/enemies/elite-spawn-chance.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA 317a4ccca9c7c0badd3244e42f4b244e6a27cc62.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
+        "This claim records pinned SDK implementation and is not independently verified against live-game behavior.",
+        "Applicable game release version is UNKNOWN; SDK version is recorded separately."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "External SDK implementation only; do not treat as official game behavior without independent corroboration.",
+    "Applicable game release version is UNKNOWN."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "sourceBlobSha": "317a4ccca9c7c0badd3244e42f4b244e6a27cc62",
+    "note": "Granular extraction from pinned source; no status promotion or game-version inference."
+  }
+}
