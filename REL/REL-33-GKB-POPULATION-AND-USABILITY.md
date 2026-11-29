@@ -108,3 +108,36 @@ The map's documented retrieval limitations (selected-field projection and no rec
 7. Run canonical retrieval tests and report exactly what Samantha can and cannot retrieve.
 
 No canonical claim is approved or published by this recommendation document.
+
+## 8. Inspection checkpoint — 2026-11-29
+
+### Verified repository facts
+
+- GKB is five commits ahead of the Map v1.5.0 recorded branch head; the compared commits are documentation/reference changes. The map's recorded branchHead is therefore stale, but the inspected change set does not show canonical domain-file changes.
+- The GRE adapter is pinned to source commit 62ae508f3473231b81d27903bdf63e899bb739be and validates the snapshot manifest and file hashes.
+- TestAccount is 13 commits ahead of that pinned GRE snapshot. The inspected compare lists changes to GRE Evidence README/reports, root README, and REL files; no claim/source/conflict payload file appears in that compare result.
+- The GRE staging test asserts 12 claims, 7 sources, 1 conflict, 13 staged records, no unresolved source/conflict references, and zero automatic approvals/canonical writes. This is a test definition inspected from the repository; it was not executed in this checkpoint.
+- The GRE staging workflow supports workflow_dispatch, runs the staging/normalizer/review/preview tests, and uploads the generated staging/review packet. No workflow run was triggered in this checkpoint.
+- All 12 pinned GRE claim records explicitly state GKB: HOLD. Their source-level review is complete, but this is not a per-claim canonical approval.
+- Nine claims carry source-scoped VERIFIED labels; three claims remain EXTERNAL-UNVERIFIED. None of the source-scoped labels establishes live-game behavior.
+
+### Mapping items requiring explicit review
+
+- Preserve the original GRE claim IDs as proposed canonical IDs, subject to a duplicate-ID scan against existing canonical claims.
+- Proposed primary domain for the eight Damage Reduction claims is combat-mechanics. For DR-006, DR-007, and DR-008, retain their original multi-domain labels in the preserved source record; the canonical schema has one primary domain.
+- Proposed primary domain for the four Land Mine claims is combat-mechanics.
+- Source-type mapping should be explicit: TheTowerSDK and GRE metadata as OTHER; Fandom, Reddit, and TowerLoop as COMMUNITY. Do not mark any of these sources OFFICIAL.
+- Preserve source-level verification scope in canonical claim wording and limitations. Keep the three external-unverified claims at EXTERNAL-UNVERIFIED.
+- Keep CNF-D04-DR-001 OPEN and attach its exact four member claim IDs to the four relevant canonical records. DR-002 remains outside that conflict group.
+- Source-link gap: CLM-D04-LM-001 mentions the TowerLoop v29.1.3 guide in its review-completion text, but its header's explicit Source ID only identifies the SDK. The GRE claim should explicitly link SRC-TOWERLOOP-SPACE-DISPLACER-V29-1-3 before that guide can be represented as a separate provenance entry. Do not infer the link in the adapter.
+- Multi-domain mapping, source-type overrides, and conflict metadata must be represented in the explicit review decisions; the normalizer must not guess them.
+
+### Current execution status
+
+- VERIFIED: pinned source files and current claim wording were inspected.
+- VERIFIED: staging, review, preview, and publisher interfaces were inspected.
+- NOT TESTED: no Node.js test, workflow, controlled preview, integrity audit, or canonical search was executed in this checkpoint.
+- NOT PUBLISHED: no canonical GKB file was created or modified.
+- BLOCKED: the 12 source records still carry GKB: HOLD; explicit claim-level review decisions are required before preview and publication.
+
+The next action is to complete the human review of the 12 claims and resolve the explicit source-link/domain mapping gaps, then run the existing GKB pipeline. Do not bypass the HOLD state merely to increase the canonical claim count.
