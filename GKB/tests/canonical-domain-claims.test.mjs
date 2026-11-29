@@ -76,37 +76,221 @@ for(const record of perksConflict){
   assert.ok(record.sourceRecord?.sourceRecord?.graphRecord?.crossSource===true,'raw SDK graph source record must be retained');
 }
 const researchExpected=[
-  ['GKB-RESEARCH-0001','slotCount',250,'verified_here',1],
-  ['GKB-RESEARCH-0002','namedLabCount',227,'verified_here',2],
-  ['GKB-RESEARCH-0003','unnamedSlotCount',23,null,3],
-  ['GKB-RESEARCH-0004','unnamedSlotRunCount',6,null,4],
-  ['GKB-RESEARCH-0005','interiorUnnamedSlotCount',19,null,5],
-  ['GKB-RESEARCH-0006','trailingPaddingSlotCount',4,null,6],
-  ['GKB-RESEARCH-0007','fleetLabCount',4,null,7],
-  ['GKB-RESEARCH-0008','categoryCount',11,null,8],
-  ['GKB-RESEARCH-0009','tierGatedCount',170,null,12],
-  ['GKB-RESEARCH-0010','milestoneGatedCount',162,null,13],
-  ['GKB-RESEARCH-0011','ungatedCount',57,null,14],
-  ['GKB-RESEARCH-0012','maxTierGate',22,null,15],
-  ['GKB-RESEARCH-0013','oneShotLabCount',22,null,16],
-  ['GKB-RESEARCH-0014','labCatalogEntryCount',225,null,17],
-  ['GKB-RESEARCH-0015','labUnlocksEntryCount',204,null,18]
+  {
+    id: "GKB-RESEARCH-0001",
+    subject: "lab.research",
+    predicate: "slotCount",
+    value: 250,
+    verification: "verified_here",
+    staging: "sdk-graph-node-000168-assertion-001"
+  },
+  {
+    id: "GKB-RESEARCH-0002",
+    subject: "lab.research",
+    predicate: "namedLabCount",
+    value: 227,
+    verification: "verified_here",
+    staging: "sdk-graph-node-000168-assertion-002"
+  },
+  {
+    id: "GKB-RESEARCH-0003",
+    subject: "lab.research",
+    predicate: "unnamedSlotCount",
+    value: 23,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-003"
+  },
+  {
+    id: "GKB-RESEARCH-0004",
+    subject: "lab.research",
+    predicate: "unnamedSlotRunCount",
+    value: 6,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-004"
+  },
+  {
+    id: "GKB-RESEARCH-0005",
+    subject: "lab.research",
+    predicate: "interiorUnnamedSlotCount",
+    value: 19,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-005"
+  },
+  {
+    id: "GKB-RESEARCH-0006",
+    subject: "lab.research",
+    predicate: "trailingPaddingSlotCount",
+    value: 4,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-006"
+  },
+  {
+    id: "GKB-RESEARCH-0007",
+    subject: "lab.research",
+    predicate: "fleetLabCount",
+    value: 4,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-007"
+  },
+  {
+    id: "GKB-RESEARCH-0008",
+    subject: "lab.research",
+    predicate: "categoryCount",
+    value: 11,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-008"
+  },
+  {
+    id: "GKB-RESEARCH-0009",
+    subject: "lab.research",
+    predicate: "tierGatedCount",
+    value: 170,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-012"
+  },
+  {
+    id: "GKB-RESEARCH-0010",
+    subject: "lab.research",
+    predicate: "milestoneGatedCount",
+    value: 162,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-013"
+  },
+  {
+    id: "GKB-RESEARCH-0011",
+    subject: "lab.research",
+    predicate: "ungatedCount",
+    value: 57,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-014"
+  },
+  {
+    id: "GKB-RESEARCH-0012",
+    subject: "lab.research",
+    predicate: "maxTierGate",
+    value: 22,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-015"
+  },
+  {
+    id: "GKB-RESEARCH-0013",
+    subject: "lab.research",
+    predicate: "oneShotLabCount",
+    value: 22,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-016"
+  },
+  {
+    id: "GKB-RESEARCH-0014",
+    subject: "lab.research",
+    predicate: "labCatalogEntryCount",
+    value: 225,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-017"
+  },
+  {
+    id: "GKB-RESEARCH-0015",
+    subject: "lab.research",
+    predicate: "labUnlocksEntryCount",
+    value: 204,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-018"
+  },
+  {
+    id: "GKB-RESEARCH-0016",
+    subject: "lab.research",
+    predicate: "slugMapKeyCount",
+    value: 243,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-019"
+  },
+  {
+    id: "GKB-RESEARCH-0017",
+    subject: "lab.research",
+    predicate: "slugAliasCount",
+    value: 16,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-020"
+  },
+  {
+    id: "GKB-RESEARCH-0018",
+    subject: "lab.research",
+    predicate: "cheapAndSlowLabCount",
+    value: 3,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-021"
+  },
+  {
+    id: "GKB-RESEARCH-0019",
+    subject: "lab.research",
+    predicate: "expensiveAndFastLabCount",
+    value: 0,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-022"
+  },
+  {
+    id: "GKB-RESEARCH-0020",
+    subject: "lab.research",
+    predicate: "stopRefundIsFull",
+    value: true,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-023"
+  },
+  {
+    id: "GKB-RESEARCH-0021",
+    subject: "lab.research",
+    predicate: "stopPreservesProgress",
+    value: true,
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-024"
+  },
+  {
+    id: "GKB-RESEARCH-0022",
+    subject: "lab.research",
+    predicate: "realCostOfSwitching",
+    value: "slot time, not coins",
+    verification: null,
+    staging: "sdk-graph-node-000168-assertion-025"
+  },
+  {
+    id: "GKB-RESEARCH-0023",
+    subject: "lab.speed",
+    predicate: "reducesResearchTime",
+    value: true,
+    verification: null,
+    staging: "sdk-graph-node-000171-assertion-001"
+  },
+  {
+    id: "GKB-RESEARCH-0024",
+    subject: "lab.speed",
+    predicate: "occupiesALabSlotWhileResearching",
+    value: true,
+    verification: null,
+    staging: "sdk-graph-node-000171-assertion-002"
+  },
+  {
+    id: "GKB-RESEARCH-0025",
+    subject: "lab.indexLayout",
+    predicate: "reservedRunCount",
+    value: 6,
+    verification: null,
+    staging: "sdk-graph-node-000169-assertion-002"
+  }
 ];
-const researchClaims=researchExpected.map(([id])=>byId.get(id));
-assert.ok(researchClaims.every(Boolean),'all fifteen source-attributed Research catalog assertions must exist');
+const researchClaims=researchExpected.map(({id})=>byId.get(id));
+assert.ok(researchClaims.every(Boolean),'all twenty-five source-attributed Research claims must exist');
 for(let index=0;index<researchClaims.length;index++){
   const record=researchClaims[index];
-  const [claimId,predicate,value,sourceVerification,assertionNumber]=researchExpected[index];
-  const assertion=String(assertionNumber).padStart(3,'0');
-  assert.equal(record.claimId,claimId);
+  const expected=researchExpected[index];
+  assert.equal(record.claimId,expected.id);
   assert.equal(record.domain,'research');
   assert.equal(record.verificationStatus,'EXTERNAL-UNVERIFIED','SDK source assertions must not be promoted to verified');
   assert.equal(record.applicableGameVersion,null,'unknown game-version applicability must remain unknown');
-  assert.equal(record.sourceRecord?.sourceSubject,'lab.research');
-  assert.equal(record.sourceRecord?.sourcePredicate,predicate);
-  assert.equal(record.sourceRecord?.sourceValue,value);
-  assert.equal(record.sourceRecord?.sourceVerification,sourceVerification,'raw SDK verification label must be preserved');
-  assert.equal(record.sourceRecord?.stagingRecordId,'sdk-graph-node-000168-assertion-'+assertion,'staging assertion reference must match the source queue');
+  assert.equal(record.sourceRecord?.sourceSubject,expected.subject);
+  assert.equal(record.sourceRecord?.sourcePredicate,expected.predicate);
+  assert.deepEqual(record.sourceRecord?.sourceValue,expected.value);
+  assert.equal(record.sourceRecord?.sourceVerification,expected.verification,'raw SDK verification label must be preserved');
+  assert.equal(record.sourceRecord?.stagingRecordId,expected.staging,'staging assertion reference must match the source queue');
   assert.equal(record.provenance[0]?.sourceType,'UNKNOWN','SDK source authority must not be inferred');
   assert.equal(record.provenance[0]?.sdkVersion,'0.14.1','pinned SDK version must be preserved');
 }
