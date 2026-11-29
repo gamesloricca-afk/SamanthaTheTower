@@ -27,6 +27,7 @@ assert.equal(preview.provenance[0].sourceType,'UNKNOWN');
 assert.equal(preview.provenance[0].sourceId,'thetowersdk');
 assert.equal(preview.sourceRecord.greStagingEnvelope.resolvedSources[0].sourceId,'SRC-SDK-THETOWERSDK-0141');
 assert.equal(preview.provenance[0].sourceVersion,'thetowersdk@0.14.1');
+assert.equal(preview.provenance[0].sdkPackage,'thetowersdk');
 assert.equal(preview.provenance[0].sdkVersion,'thetowersdk@0.14.1');
 assert.equal(preview.sourceRecord.greStagingEnvelope.sourceClaimId,'CLM-D04-DR-002');
 const spaceDisplacerRecord=staging.records.find(x=>x.sourceClaimId==='CLM-D04-LM-001');
@@ -35,6 +36,7 @@ const spaceDisplacerPreview=buildCanonicalClaimFromReviewedGreRecord(spaceDispla
   canonical:{claimId:'TEST-GRE-SPACE-DISPLACER-001',domain:'combat-mechanics',subject:'Synthetic Space Displacer provenance fixture',claim:'Synthetic fixture for independent SDK and TowerLoop provenance.',classification:'OBJECTIVE',verificationStatus:'VERIFIED',evidence:'Synthetic test evidence for separate SDK and community provenance.',sourceTypeOverrides:{'SRC-SDK-THETOWERSDK-0141':'OTHER','SRC-TOWERLOOP-SPACE-DISPLACER-V29-1-3':'COMMUNITY'}}
 });
 assert.equal(spaceDisplacerPreview.provenance.length,2);
+assert.equal(spaceDisplacerPreview.provenance.find(x=>x.sourceId==='thetowersdk').sdkPackage,'thetowersdk');
 assert.equal(spaceDisplacerPreview.provenance.find(x=>x.sourceId==='thetowersdk').sdkVersion,'thetowersdk@0.14.1');
 assert.equal(spaceDisplacerPreview.provenance.find(x=>x.sourceId==='towerloop').sdkVersion,null);
 assert.throws(()=>buildCanonicalClaimFromReviewedGreRecord(record,{decision:'APPROVE',reviewer:'test',reviewedAt:'2026-11-27',canonical:{claimId:'X',domain:'combat-mechanics',subject:'X',claim:'X',classification:'OBJECTIVE',verificationStatus:'VERIFIED'}}),/requires reviewer-supplied evidence/);
