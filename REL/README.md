@@ -73,6 +73,8 @@ REL is the lightweight design register for relationship retrieval, request routi
 
 See [REL-33 — GKB Population and Usability Priority](REL-33-GKB-POPULATION-AND-USABILITY.md).
 
+See [REL-34 — SDK Package Provenance and Controlled Metadata Correction](REL-34-GKB-SDK-PROVENANCE-METADATA.md).
+
 
 | REL-33 | Prioritize filling canonical GKB from GRE-reviewed, source-backed claims, beginning with the Domain 04 pilot. Follow Map v1.5.0 lifecycle through staging, human review, preview, explicit publication, integrity audit, and retrieval. Treat GRE HOLD as a real gate; preserve source-scoped verification and all source conflicts. | RECORDED |
 
@@ -95,3 +97,4 @@ A recommendation may move through these states only when the corresponding work 
 | 2026-11-29 | Added REL-31: use the Architecture Map as the operational development reference and keep implementation evidence distinct from planned design. |
 | 2026-11-29 | Added REL-32: complete the Architecture Map through v1.5.0 while keeping connector implementation and knowledge expansion as separate roadmap work. |
 | 2026-11-29 | Added REL-33: prioritize canonical GKB population from GRE-reviewed claims and define usability exit criteria using Map v1.5.0. |
+| 2026-11-29 | Added REL-34: correct future SDK package provenance mapping and require a reviewed, auditable path for any existing canonical metadata correction. |
