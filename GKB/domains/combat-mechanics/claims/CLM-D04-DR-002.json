@@ -1,0 +1,162 @@
+{
+  "claimId": "CLM-D04-DR-002",
+  "domain": "combat-mechanics",
+  "subject": "SDK `computeDamageReductionResult` helper sequence",
+  "claim": "The separate SDK `computeDamageReductionResult` helper applies Defense %, Chrono Field, Flame Bot, optional module defense, optional Rend Armor, then Defense Absolute; its input omits Chain Thunder, NMP, and Primordial Collapse.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "thetowersdk",
+      "sourceName": "TheTowerSDK",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK",
+      "sourceVersion": "thetowersdk@0.14.1",
+      "sdkPackage": null,
+      "sdkVersion": "thetowersdk@0.14.1",
+      "publicationDate": "2026-11-06",
+      "retrievedAt": "2026-11-29",
+      "evidence": "The pinned SDK source `src/mechanics/combat/damage-reduction.ts` defines `computeDamageReductionResult`; `DamageReductionInput` is in `src/mechanics/combat/types.ts`. The inspected test covers a numerical case involving Defense %, Chrono Field multiplier, and Defense Absolute.",
+      "limitations": [
+        "No native game method body was inspected here.",
+        "The SDK's retained native-source hash is an attribution/assertion inside the SDK source; the original native binary and hash were not independently checked in this investigation.",
+        "No game release/build is established for these routines.",
+        "The knowledge compartment and mechanics helpers have different provenance and should not be collapsed into one claim.",
+        "This helper is not identical to `applyDamageReduxLayerStack`. The two helpers have different input coverage and their code comments describe different model scopes. Do not combine their inputs or infer that they describe one single canonical pipeline."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D04-DR-001"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created only for preview after explicit human APPROVE; no canonical file was written.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "This is a separate SDK helper scope, not one unified pipeline with `applyDamageReduxLayerStack`. Live-game parity is not established."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D04-DR-002",
+      "domainSourceLabel": "04 — Combat Mechanics",
+      "domainCandidate": "combat-mechanics",
+      "domainCandidates": [
+        "combat-mechanics"
+      ],
+      "domainLabel": "04 Combat Mechanics",
+      "subject": "SDK `computeDamageReductionResult` helper sequence",
+      "claimText": "A separate SDK helper, `computeDamageReductionResult`, applies Defense %, Chrono Field multiplier, Flame Bot multiplier, optional module defense multiplier, optional Rend Armor multiplier, then Defense Absolute.\n\nIts input type does not include Chain Thunder, NMP, or Primordial Collapse.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-code statement only; not verified as live-game behavior)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": "thetowersdk@0.14.1",
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": null,
+      "sourcePublicationDate": "2026-11-06",
+      "sourceAccessDate": "2026-11-27",
+      "sourceReferences": [
+        "SRC-SDK-THETOWERSDK-0141"
+      ],
+      "evidence": [
+        "File: `src/mechanics/combat/damage-reduction.ts`",
+        "Function: `computeDamageReductionResult`",
+        "Input type: `DamageReductionInput` in `src/mechanics/combat/types.ts`"
+      ],
+      "relatedSourceClaimIds": [
+        "CLM-D04-DR-001"
+      ],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This helper is not identical to `applyDamageReduxLayerStack`. The two helpers have different input coverage and their code comments describe different model scopes. Do not combine their inputs or infer that they describe one single canonical pipeline."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D04-DR-002-sdk-damage-helper.md",
+        "rawMarkdown": "# Claim — SDK computeDamageReductionResult helper\n\n- Claim ID: `CLM-D04-DR-002`\n- Domain: 04 — Combat Mechanics\n- Subject: SDK `computeDamageReductionResult` helper sequence\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-code statement only; not verified as live-game behavior)\n- Game version/build: UNKNOWN\n- SDK version: `thetowersdk@0.14.1`\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Source ref: commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Source date: 2026-11-06\n- Access date: 2026-11-27\n\n## Claim content\n\nA separate SDK helper, `computeDamageReductionResult`, applies Defense %, Chrono Field multiplier, Flame Bot multiplier, optional module defense multiplier, optional Rend Armor multiplier, then Defense Absolute.\n\nIts input type does not include Chain Thunder, NMP, or Primordial Collapse.\n\n## Evidence\n\n- File: `src/mechanics/combat/damage-reduction.ts`\n- Function: `computeDamageReductionResult`\n- Input type: `DamageReductionInput` in `src/mechanics/combat/types.ts`\n\n## Limitations\n\nThis helper is not identical to `applyDamageReduxLayerStack`. The two helpers have different input coverage and their code comments describe different model scopes. Do not combine their inputs or infer that they describe one single canonical pipeline.\n\n## Samantha interpretation\n\nThis is an internal SDK model-scope difference that requires source-owner clarification or independent evidence before any game-mechanics conclusion.\n\n## Related records\n\n- Claim: `CLM-D04-DR-001`\n- GKB staging decision: hold\n\n\n## Review completion — 2026-11-27\n\n- **SDK helper verified; live-game parity not verified.** Rechecked computeDamageReductionResult and DamageReductionInput in the pinned SDK commit.\n- tests/mechanics/damage-redux-calculator.test.ts checks a numerical case involving Defense %, Chrono Field multiplier, and Defense Absolute. The helper also supports Flame Bot, optional module defense, and Rend Armor.\n- Its inputs omit Chain Thunder, NMP, and Primordial Collapse; it is a different model scope from applyDamageReduxLayerStack. Status remains VERIFIED (SDK implementation/test only). GKB: HOLD.",
+        "parsedFields": {
+          "claimId": "CLM-D04-DR-002",
+          "sourceDomain": "04 — Combat Mechanics",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-code statement only; not verified as live-game behavior)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": "thetowersdk@0.14.1",
+          "sourceVersionRef": null,
+          "metadataVersion": null,
+          "publicationDate": "2026-11-06",
+          "accessDate": "2026-11-27"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-SDK-THETOWERSDK-0141",
+          "sourceName": "TheTowerSDK",
+          "sourceTypeLabel": "Third-party fanmade SDK / TypeScript reference model",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "TmRxJD",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK",
+          "sourceVersion": "thetowersdk@0.14.1",
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+          "publicationDate": "2026-11-06",
+          "retrievedAt": "2026-11-27",
+          "gameVersion": "UNKNOWN",
+          "license": "MIT (per package.json)",
+          "limitations": [
+            "No native game method body was inspected here.",
+            "The SDK's retained native-source hash is an attribution/assertion inside the SDK source; the original native binary and hash were not independently checked in this investigation.",
+            "No game release/build is established for these routines.",
+            "The knowledge compartment and mechanics helpers have different provenance and should not be collapsed into one claim."
+          ],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+            "rawMarkdown": "# Source — TheTowerSDK 0.14.1\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK\n- Author/maintainer: TmRxJD\n- Source type: Third-party fanmade SDK / TypeScript reference model\n- Repository: https://github.com/TmRxJD/TheTowerSDK\n- Version: `thetowersdk@0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Commit date: 2026-11-06\n- Package license: MIT (per package.json)\n- Node requirement: >=20 (per package.json)\n- Game version/build represented by the inspected damage-reduction routines: UNKNOWN\n- Access date: 2026-11-27\n- Authority assessment: Third-party SDK; useful implementation/model evidence, not developer-official.\n- Recency assessment: Commit published 2026-11-06; separate from source authority.\n\n## Relevant locations\n\n1. `src/mechanics/combat/damage-redux-layers.ts`\n   - Describes a sequential mitigation model.\n   - Its comment states multiplicative reductions (Chain Thunder, Chrono Field, Flame Bot, NMP, Primordial Collapse, and Defense %) apply before flat Defense Absolute.\n   - `applyDamageReduxLayerStack` orders the modeled steps as Chain Thunder, Chrono Field, Flame Bot, NMP, Primordial Collapse, Defense %, then Defense Absolute.\n   - NMP is capped at 50% in this helper.\n\n2. `src/mechanics/combat/damage-redux-calculator.ts`\n   - Implements `applyDamageReduxLayerStack`.\n   - Its test file asserts the helper's sequence and checks a numeric vector.\n   - It explicitly says its sequential display is not a reconstruction of native blocked-damage counters.\n\n3. `src/mechanics/combat/damage-reduction.ts`\n   - Implements a different helper, `computeDamageReductionResult`.\n   - That helper applies Defense %, Chrono Field multiplier, Flame Bot multiplier, optional module defense multiplier, optional Rend Armor multiplier, then flat Defense Absolute.\n   - This helper's input shape does not include Chain Thunder, NMP, or Primordial Collapse.\n\n4. `src/knowledge/compartments/combat.ts`\n   - Contains knowledge prose asserting that Chrono Field, Primordial Collapse, and Flame Bot bypass the 98% Defense % cap and apply after Defense Absolute.\n   - Provenance in that file is mixed: wiki and SDK reference model. This is not treated as an official game statement.\n\n5. `src/mechanics/bots/effective-range.ts`\n   - Describes Flame Bot reduction as 20% + 3% × level and says it is stored on the enemy during overlap and feeds `CalculateDamageReductionResult`.\n\n## What this source supports\n\n- The SDK contains multiple separately implemented damage-reduction helpers.\n- The helpers do not have identical input coverage or identical documented layer semantics.\n- The SDK's layer-stack helper has a test asserting its own configured sequence.\n- The SDK is a fanmade model. A passing unit test proves the SDK helper matches its test expectation, not that the live game uses that exact order.\n\n## Limitations\n\n- No native game method body was inspected here.\n- The SDK's retained native-source hash is an attribution/assertion inside the SDK source; the original native binary and hash were not independently checked in this investigation.\n- No game release/build is established for these routines.\n- The knowledge compartment and mechanics helpers have different provenance and should not be collapsed into one claim.\n\n## Related records\n\n- Claims: `CLM-D04-DR-001`, `CLM-D04-DR-002`, `CLM-D04-DR-005`, `CLM-D04-LM-001`, `CLM-D04-LM-003`, `CLM-D04-LM-004`\n- Conflict: `CNF-D04-DR-001`\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "b338cc2b529be355c34bca3c4c516d6f4b14a312",
+        "relativePath": "claims/CLM-D04-DR-002-sdk-damage-helper.md",
+        "retrievedAt": "2026-11-29"
+      },
+      "stagingId": "GRE-3a642fd052f36e226653a8b0",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": []
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-3a642fd052f36e226653a8b0",
+      "decision": "APPROVE",
+      "reviewer": "gamesloricca-afk",
+      "reviewedAt": "2026-11-29",
+      "note": "APPROVE berdasarkan otorisasi pengguna pada percakapan 2026-11-29. Snapshot sumber diperbarui; persetujuan tetap terbatas pada klaim source-scoped dan tidak menyatakan live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D04-DR-002",
+        "domain": "combat-mechanics",
+        "subject": "SDK `computeDamageReductionResult` helper sequence",
+        "claim": "The separate SDK `computeDamageReductionResult` helper applies Defense %, Chrono Field, Flame Bot, optional module defense, optional Rend Armor, then Defense Absolute; its input omits Chain Thunder, NMP, and Primordial Collapse.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK source `src/mechanics/combat/damage-reduction.ts` defines `computeDamageReductionResult`; `DamageReductionInput` is in `src/mechanics/combat/types.ts`. The inspected test covers a numerical case involving Defense %, Chrono Field multiplier, and Defense Absolute.",
+        "sourceTypeOverrides": {
+          "SRC-SDK-THETOWERSDK-0141": "OTHER"
+        },
+        "relatedClaims": [
+          "CLM-D04-DR-001"
+        ],
+        "limitations": [
+          "This is a separate SDK helper scope, not one unified pipeline with `applyDamageReduxLayerStack`. Live-game parity is not established."
+        ]
+      }
+    }
+  }
+}

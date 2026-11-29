@@ -1,0 +1,494 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_INTEGRITY_AUDIT",
+  "formatVersion": 1,
+  "readOnly": true,
+  "sourceCount": 23,
+  "checks": [
+    {
+      "code": "JSON_READABILITY",
+      "issues": 0,
+      "errors": 0,
+      "warnings": 0,
+      "info": 0
+    },
+    {
+      "code": "CLAIM_SCHEMA",
+      "issues": 0,
+      "errors": 0,
+      "warnings": 0,
+      "info": 0
+    },
+    {
+      "code": "CLAIM_ID_UNIQUENESS",
+      "issues": 0,
+      "errors": 0,
+      "warnings": 0,
+      "info": 0
+    },
+    {
+      "code": "DOMAIN_AND_STORAGE_MAPPING",
+      "issues": 0,
+      "errors": 0,
+      "warnings": 0,
+      "info": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "issues": 30,
+      "errors": 0,
+      "warnings": 30,
+      "info": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "issues": 23,
+      "errors": 0,
+      "warnings": 6,
+      "info": 17
+    },
+    {
+      "code": "REFERENCE_SELF_AND_DUPLICATE",
+      "issues": 0,
+      "errors": 0,
+      "warnings": 0,
+      "info": 0
+    },
+    {
+      "code": "REFERENCE_RESOLUTION",
+      "issues": 0,
+      "errors": 0,
+      "warnings": 0,
+      "info": 0
+    },
+    {
+      "code": "CONFLICT_GROUP_CONSISTENCY",
+      "issues": 0,
+      "errors": 0,
+      "warnings": 0,
+      "info": 0
+    },
+    {
+      "code": "CANONICAL_STORAGE_LAYOUT",
+      "issues": 0,
+      "errors": 0,
+      "warnings": 0,
+      "info": 0
+    }
+  ],
+  "summary": {
+    "totalFindings": 53,
+    "errors": 0,
+    "warnings": 36,
+    "info": 17
+  },
+  "status": "PASSED_WITH_WARNINGS",
+  "findings": [
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "WARNING",
+      "message": "SDK version is present without an SDK package identifier.",
+      "file": "combat-mechanics/claims/CLM-D04-DR-001.json",
+      "claimId": "CLM-D04-DR-001",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "combat-mechanics/claims/CLM-D04-DR-001.json",
+      "claimId": "CLM-D04-DR-001"
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "WARNING",
+      "message": "SDK version is present without an SDK package identifier.",
+      "file": "combat-mechanics/claims/CLM-D04-DR-002.json",
+      "claimId": "CLM-D04-DR-002",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "combat-mechanics/claims/CLM-D04-DR-002.json",
+      "claimId": "CLM-D04-DR-002"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "combat-mechanics/claims/CLM-D04-DR-003.json",
+      "claimId": "CLM-D04-DR-003",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "combat-mechanics/claims/CLM-D04-DR-003.json",
+      "claimId": "CLM-D04-DR-003",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "combat-mechanics/claims/CLM-D04-DR-003.json",
+      "claimId": "CLM-D04-DR-003"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "combat-mechanics/claims/CLM-D04-DR-004.json",
+      "claimId": "CLM-D04-DR-004",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "WARNING",
+      "message": "SDK version is present without an SDK package identifier.",
+      "file": "combat-mechanics/claims/CLM-D04-DR-005.json",
+      "claimId": "CLM-D04-DR-005",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "combat-mechanics/claims/CLM-D04-DR-005.json",
+      "claimId": "CLM-D04-DR-005"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "combat-mechanics/claims/CLM-D04-DR-006.json",
+      "claimId": "CLM-D04-DR-006",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "combat-mechanics/claims/CLM-D04-DR-006.json",
+      "claimId": "CLM-D04-DR-006",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "combat-mechanics/claims/CLM-D04-DR-006.json",
+      "claimId": "CLM-D04-DR-006"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "combat-mechanics/claims/CLM-D04-DR-007.json",
+      "claimId": "CLM-D04-DR-007",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "combat-mechanics/claims/CLM-D04-DR-007.json",
+      "claimId": "CLM-D04-DR-007",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "combat-mechanics/claims/CLM-D04-DR-007.json",
+      "claimId": "CLM-D04-DR-007"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "combat-mechanics/claims/CLM-D04-DR-008.json",
+      "claimId": "CLM-D04-DR-008",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "combat-mechanics/claims/CLM-D04-DR-008.json",
+      "claimId": "CLM-D04-DR-008",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "combat-mechanics/claims/CLM-D04-DR-008.json",
+      "claimId": "CLM-D04-DR-008"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "combat-mechanics/claims/CLM-D04-LM-001.json",
+      "claimId": "CLM-D04-LM-001",
+      "sourceIndex": 1
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "WARNING",
+      "message": "SDK version is present without an SDK package identifier.",
+      "file": "combat-mechanics/claims/CLM-D04-LM-001.json",
+      "claimId": "CLM-D04-LM-001",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "combat-mechanics/claims/CLM-D04-LM-002.json",
+      "claimId": "CLM-D04-LM-002",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "combat-mechanics/claims/CLM-D04-LM-002.json",
+      "claimId": "CLM-D04-LM-002",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "combat-mechanics/claims/CLM-D04-LM-002.json",
+      "claimId": "CLM-D04-LM-002",
+      "sourceIndex": 1
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "WARNING",
+      "message": "SDK version is present without an SDK package identifier.",
+      "file": "combat-mechanics/claims/CLM-D04-LM-003.json",
+      "claimId": "CLM-D04-LM-003",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "WARNING",
+      "message": "SDK version is present without an SDK package identifier.",
+      "file": "combat-mechanics/claims/CLM-D04-LM-004.json",
+      "claimId": "CLM-D04-LM-004",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "economy-and-progression/claims/GKB-ECONOMY-PROGRESSION-0001.json",
+      "claimId": "GKB-ECONOMY-PROGRESSION-0001",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "economy-and-progression/claims/GKB-ECONOMY-PROGRESSION-0001.json",
+      "claimId": "GKB-ECONOMY-PROGRESSION-0001",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "economy-and-progression/claims/GKB-ECONOMY-PROGRESSION-0001.json",
+      "claimId": "GKB-ECONOMY-PROGRESSION-0001"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "economy-and-progression/claims/GKB-ECONOMY-PROGRESSION-0002.json",
+      "claimId": "GKB-ECONOMY-PROGRESSION-0002",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "economy-and-progression/claims/GKB-ECONOMY-PROGRESSION-0002.json",
+      "claimId": "GKB-ECONOMY-PROGRESSION-0002",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "economy-and-progression/claims/GKB-ECONOMY-PROGRESSION-0002.json",
+      "claimId": "GKB-ECONOMY-PROGRESSION-0002"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "economy-and-progression/claims/GKB-ECONOMY-PROGRESSION-0003.json",
+      "claimId": "GKB-ECONOMY-PROGRESSION-0003",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "economy-and-progression/claims/GKB-ECONOMY-PROGRESSION-0003.json",
+      "claimId": "GKB-ECONOMY-PROGRESSION-0003",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "economy-and-progression/claims/GKB-ECONOMY-PROGRESSION-0003.json",
+      "claimId": "GKB-ECONOMY-PROGRESSION-0003"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "economy-and-progression/claims/GKB-ECONOMY-PROGRESSION-0004.json",
+      "claimId": "GKB-ECONOMY-PROGRESSION-0004",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "economy-and-progression/claims/GKB-ECONOMY-PROGRESSION-0004.json",
+      "claimId": "GKB-ECONOMY-PROGRESSION-0004",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "economy-and-progression/claims/GKB-ECONOMY-PROGRESSION-0004.json",
+      "claimId": "GKB-ECONOMY-PROGRESSION-0004"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "enemies/claims/GKB-ENEMIES-0001.json",
+      "claimId": "GKB-ENEMIES-0001",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "enemies/claims/GKB-ENEMIES-0002.json",
+      "claimId": "GKB-ENEMIES-0002",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "enemies/claims/GKB-ENEMIES-0002.json",
+      "claimId": "GKB-ENEMIES-0002"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "enemies/claims/GKB-ENEMIES-0003.json",
+      "claimId": "GKB-ENEMIES-0003",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "enemies/claims/GKB-ENEMIES-0003.json",
+      "claimId": "GKB-ENEMIES-0003"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "enemies/claims/GKB-ENEMIES-0004.json",
+      "claimId": "GKB-ENEMIES-0004",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "enemies/claims/GKB-ENEMIES-0004.json",
+      "claimId": "GKB-ENEMIES-0004"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "enemies/claims/GKB-ENEMIES-0005.json",
+      "claimId": "GKB-ENEMIES-0005",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "enemies/claims/GKB-ENEMIES-0005.json",
+      "claimId": "GKB-ENEMIES-0005"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "game-fundamentals/claims/GKB-GAME-FUNDAMENTALS-0001.json",
+      "claimId": "GKB-GAME-FUNDAMENTALS-0001",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "game-fundamentals/claims/GKB-GAME-FUNDAMENTALS-0001.json",
+      "claimId": "GKB-GAME-FUNDAMENTALS-0001",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "game-fundamentals/claims/GKB-GAME-FUNDAMENTALS-0001.json",
+      "claimId": "GKB-GAME-FUNDAMENTALS-0001"
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: sourceVersion",
+      "file": "game-fundamentals/claims/GKB-GAME-FUNDAMENTALS-0002.json",
+      "claimId": "GKB-GAME-FUNDAMENTALS-0002",
+      "sourceIndex": 0
+    },
+    {
+      "code": "PROVENANCE_COMPLETENESS",
+      "severity": "WARNING",
+      "message": "Optional provenance detail is not supplied: publicationDate",
+      "file": "game-fundamentals/claims/GKB-GAME-FUNDAMENTALS-0002.json",
+      "claimId": "GKB-GAME-FUNDAMENTALS-0002",
+      "sourceIndex": 0
+    },
+    {
+      "code": "DATE_AND_VERSION_CONTEXT",
+      "severity": "INFO",
+      "message": "Applicable game version is not recorded; unknown version is preserved as a knowledge gap.",
+      "file": "game-fundamentals/claims/GKB-GAME-FUNDAMENTALS-0002.json",
+      "claimId": "GKB-GAME-FUNDAMENTALS-0002"
+    }
+  ]
+}

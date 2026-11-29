@@ -1,0 +1,167 @@
+{
+  "claimId": "CLM-D04-LM-003",
+  "domain": "combat-mechanics",
+  "subject": "SDK Inner Land Mine charge and Chrono Jump helper",
+  "claim": "The SDK models ILM charge as `1 + chargedRatePerSecond × mineAgeSeconds + chronoJumpBenefit × chargedRatePerSecond × timesHitByIlm`, with Chrono Jump gated by ILM+/Charged Mines, a positive lab level, at least one own-ILM hit, and a positive charge rate; the model defines 25-second lifetime and 37-second cooldown floor.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": "UNKNOWN in inspected helper source",
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "thetowersdk",
+      "sourceName": "TheTowerSDK",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK",
+      "sourceVersion": "thetowersdk@0.14.1",
+      "sdkPackage": null,
+      "sdkVersion": "thetowersdk@0.14.1",
+      "publicationDate": "2026-11-06",
+      "retrievedAt": "2026-11-29",
+      "evidence": "The pinned SDK helper `src/mechanics/modules/ilm-charge.ts` defines the formula, gates, `ILM_MINE_LIFETIME_SEC = 25`, and `ILM_COOLDOWN_FLOOR_SEC = 37`; the builder test checks hit gating and lifetime cap.",
+      "limitations": [
+        "No native game method body was inspected here.",
+        "The SDK's retained native-source hash is an attribution/assertion inside the SDK source; the original native binary and hash were not independently checked in this investigation.",
+        "No game release/build is established for these routines.",
+        "The knowledge compartment and mechanics helpers have different provenance and should not be collapsed into one claim.",
+        "This is the SDK's calculator model, not an inspected native runtime method.",
+        "The formula's game-version parity is not established in this investigation.",
+        "The 25-second lifetime and 37-second floor should remain SDK-scoped until independently confirmed for a matching game build."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D04-LM-001"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created only for preview after explicit human APPROVE; no canonical file was written.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "SDK helper/builder/test only. The constants and formula are not independently confirmed for a matching live game build."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D04-LM-003",
+      "domainSourceLabel": "04 — Combat Mechanics",
+      "domainCandidate": "combat-mechanics",
+      "domainCandidates": [
+        "combat-mechanics"
+      ],
+      "domainLabel": "04 Combat Mechanics",
+      "subject": "Inner Land Mine charge growth and Chrono Jump inputs",
+      "claimText": "The SDK helper models ILM charge as:\n\n`charge = 1 + chargedRatePerSecond × mineAgeSeconds + chronoJumpBenefit × chargedRatePerSecond × timesHitByIlm`\n\nThe Chrono Jump contribution is gated by:\n- Charged Mines / ILM+ active;\n- Chrono Jump lab level above zero;\n- at least one hit by the player's own ILM;\n- a positive Charged Mines rate.\n\nThe SDK helper defines a 25-second ILM mine lifetime and a 37-second cooldown floor. The builder clamps entered mine age to the lifetime.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (SDK helper and test only; not native runtime verification)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN in inspected helper source",
+      "sourceSdkVersion": "thetowersdk@0.14.1",
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": null,
+      "sourcePublicationDate": "2026-11-06",
+      "sourceAccessDate": "2026-11-27",
+      "sourceReferences": [
+        "SRC-SDK-THETOWERSDK-0141"
+      ],
+      "evidence": [
+        "File: `src/mechanics/modules/ilm-charge.ts`",
+        "Functions: `computeIlmChargeMultiplier`, `computeChronoJumpLabBenefit`, `computeInnerLandMinesCooldownSeconds`.",
+        "Constants: `ILM_MINE_LIFETIME_SEC = 25`, `ILM_COOLDOWN_FLOOR_SEC = 37`.",
+        "Test: `tests/builders/builders-drops.test.ts`, case “Chrono Jump needs hits, and reports when it got none”."
+      ],
+      "relatedSourceClaimIds": [
+        "CLM-D04-LM-001"
+      ],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This is the SDK's calculator model, not an inspected native runtime method.",
+        "The formula's game-version parity is not established in this investigation.",
+        "The 25-second lifetime and 37-second floor should remain SDK-scoped until independently confirmed for a matching game build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D04-LM-003-sdk-ilm-charge-chrono-jump.md",
+        "rawMarkdown": "# Claim — SDK Inner Land Mine charge and Chrono Jump helper\n\n- Claim ID: `CLM-D04-LM-003`\n- Domain: 04 — Combat Mechanics\n- Subject: Inner Land Mine charge growth and Chrono Jump inputs\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (SDK helper and test only; not native runtime verification)\n- Game version/build: UNKNOWN in inspected helper source\n- SDK version: `thetowersdk@0.14.1`\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Source ref: commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Source date: 2026-11-06\n- Access date: 2026-11-27\n\n## Claim content\n\nThe SDK helper models ILM charge as:\n\n`charge = 1 + chargedRatePerSecond × mineAgeSeconds + chronoJumpBenefit × chargedRatePerSecond × timesHitByIlm`\n\nThe Chrono Jump contribution is gated by:\n- Charged Mines / ILM+ active;\n- Chrono Jump lab level above zero;\n- at least one hit by the player's own ILM;\n- a positive Charged Mines rate.\n\nThe SDK helper defines a 25-second ILM mine lifetime and a 37-second cooldown floor. The builder clamps entered mine age to the lifetime.\n\n## Evidence\n\n- File: `src/mechanics/modules/ilm-charge.ts`\n- Functions: `computeIlmChargeMultiplier`, `computeChronoJumpLabBenefit`, `computeInnerLandMinesCooldownSeconds`.\n- Constants: `ILM_MINE_LIFETIME_SEC = 25`, `ILM_COOLDOWN_FLOOR_SEC = 37`.\n- Test: `tests/builders/builders-drops.test.ts`, case “Chrono Jump needs hits, and reports when it got none”.\n\n## Limitations\n\n- This is the SDK's calculator model, not an inspected native runtime method.\n- The formula's game-version parity is not established in this investigation.\n- The 25-second lifetime and 37-second floor should remain SDK-scoped until independently confirmed for a matching game build.\n\n## Related claims\n\n- `CLM-D04-LM-001`\n\n\n## Review completion — 2026-11-27\n\n- **SDK helper, builder, and test expectation verified; native runtime not verified.** Rechecked the formula and gates in src/mechanics/modules/ilm-charge.ts: ILM+ active, positive Chrono Jump lab level, at least one ILM hit, and positive Charged Mines rate.\n- tests/builders/builders-drops.test.ts tests that Chrono Jump needs hits, ILM+ off contributes nothing, and mine age is capped at the model lifetime. The SDK defines a 25-second mine lifetime and 37-second cooldown floor. These remain SDK model constants without version-matched native confirmation. GKB: HOLD.",
+        "parsedFields": {
+          "claimId": "CLM-D04-LM-003",
+          "sourceDomain": "04 — Combat Mechanics",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (SDK helper and test only; not native runtime verification)",
+          "gameVersion": "UNKNOWN in inspected helper source",
+          "sdkVersion": "thetowersdk@0.14.1",
+          "sourceVersionRef": null,
+          "metadataVersion": null,
+          "publicationDate": "2026-11-06",
+          "accessDate": "2026-11-27"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-SDK-THETOWERSDK-0141",
+          "sourceName": "TheTowerSDK",
+          "sourceTypeLabel": "Third-party fanmade SDK / TypeScript reference model",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "TmRxJD",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK",
+          "sourceVersion": "thetowersdk@0.14.1",
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+          "publicationDate": "2026-11-06",
+          "retrievedAt": "2026-11-27",
+          "gameVersion": "UNKNOWN",
+          "license": "MIT (per package.json)",
+          "limitations": [
+            "No native game method body was inspected here.",
+            "The SDK's retained native-source hash is an attribution/assertion inside the SDK source; the original native binary and hash were not independently checked in this investigation.",
+            "No game release/build is established for these routines.",
+            "The knowledge compartment and mechanics helpers have different provenance and should not be collapsed into one claim."
+          ],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+            "rawMarkdown": "# Source — TheTowerSDK 0.14.1\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK\n- Author/maintainer: TmRxJD\n- Source type: Third-party fanmade SDK / TypeScript reference model\n- Repository: https://github.com/TmRxJD/TheTowerSDK\n- Version: `thetowersdk@0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Commit date: 2026-11-06\n- Package license: MIT (per package.json)\n- Node requirement: >=20 (per package.json)\n- Game version/build represented by the inspected damage-reduction routines: UNKNOWN\n- Access date: 2026-11-27\n- Authority assessment: Third-party SDK; useful implementation/model evidence, not developer-official.\n- Recency assessment: Commit published 2026-11-06; separate from source authority.\n\n## Relevant locations\n\n1. `src/mechanics/combat/damage-redux-layers.ts`\n   - Describes a sequential mitigation model.\n   - Its comment states multiplicative reductions (Chain Thunder, Chrono Field, Flame Bot, NMP, Primordial Collapse, and Defense %) apply before flat Defense Absolute.\n   - `applyDamageReduxLayerStack` orders the modeled steps as Chain Thunder, Chrono Field, Flame Bot, NMP, Primordial Collapse, Defense %, then Defense Absolute.\n   - NMP is capped at 50% in this helper.\n\n2. `src/mechanics/combat/damage-redux-calculator.ts`\n   - Implements `applyDamageReduxLayerStack`.\n   - Its test file asserts the helper's sequence and checks a numeric vector.\n   - It explicitly says its sequential display is not a reconstruction of native blocked-damage counters.\n\n3. `src/mechanics/combat/damage-reduction.ts`\n   - Implements a different helper, `computeDamageReductionResult`.\n   - That helper applies Defense %, Chrono Field multiplier, Flame Bot multiplier, optional module defense multiplier, optional Rend Armor multiplier, then flat Defense Absolute.\n   - This helper's input shape does not include Chain Thunder, NMP, or Primordial Collapse.\n\n4. `src/knowledge/compartments/combat.ts`\n   - Contains knowledge prose asserting that Chrono Field, Primordial Collapse, and Flame Bot bypass the 98% Defense % cap and apply after Defense Absolute.\n   - Provenance in that file is mixed: wiki and SDK reference model. This is not treated as an official game statement.\n\n5. `src/mechanics/bots/effective-range.ts`\n   - Describes Flame Bot reduction as 20% + 3% × level and says it is stored on the enemy during overlap and feeds `CalculateDamageReductionResult`.\n\n## What this source supports\n\n- The SDK contains multiple separately implemented damage-reduction helpers.\n- The helpers do not have identical input coverage or identical documented layer semantics.\n- The SDK's layer-stack helper has a test asserting its own configured sequence.\n- The SDK is a fanmade model. A passing unit test proves the SDK helper matches its test expectation, not that the live game uses that exact order.\n\n## Limitations\n\n- No native game method body was inspected here.\n- The SDK's retained native-source hash is an attribution/assertion inside the SDK source; the original native binary and hash were not independently checked in this investigation.\n- No game release/build is established for these routines.\n- The knowledge compartment and mechanics helpers have different provenance and should not be collapsed into one claim.\n\n## Related records\n\n- Claims: `CLM-D04-DR-001`, `CLM-D04-DR-002`, `CLM-D04-DR-005`, `CLM-D04-LM-001`, `CLM-D04-LM-003`, `CLM-D04-LM-004`\n- Conflict: `CNF-D04-DR-001`\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "b338cc2b529be355c34bca3c4c516d6f4b14a312",
+        "relativePath": "claims/CLM-D04-LM-003-sdk-ilm-charge-chrono-jump.md",
+        "retrievedAt": "2026-11-29"
+      },
+      "stagingId": "GRE-e49b1b81cf92cf4a91a53fba",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": []
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-e49b1b81cf92cf4a91a53fba",
+      "decision": "APPROVE",
+      "reviewer": "gamesloricca-afk",
+      "reviewedAt": "2026-11-29",
+      "note": "APPROVE berdasarkan otorisasi pengguna pada percakapan 2026-11-29. Snapshot sumber diperbarui; persetujuan tetap terbatas pada klaim source-scoped dan tidak menyatakan live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D04-LM-003",
+        "domain": "combat-mechanics",
+        "subject": "SDK Inner Land Mine charge and Chrono Jump helper",
+        "claim": "The SDK models ILM charge as `1 + chargedRatePerSecond × mineAgeSeconds + chronoJumpBenefit × chargedRatePerSecond × timesHitByIlm`, with Chrono Jump gated by ILM+/Charged Mines, a positive lab level, at least one own-ILM hit, and a positive charge rate; the model defines 25-second lifetime and 37-second cooldown floor.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK helper `src/mechanics/modules/ilm-charge.ts` defines the formula, gates, `ILM_MINE_LIFETIME_SEC = 25`, and `ILM_COOLDOWN_FLOOR_SEC = 37`; the builder test checks hit gating and lifetime cap.",
+        "sourceTypeOverrides": {
+          "SRC-SDK-THETOWERSDK-0141": "OTHER"
+        },
+        "relatedClaims": [
+          "CLM-D04-LM-001"
+        ],
+        "limitations": [
+          "SDK helper/builder/test only. The constants and formula are not independently confirmed for a matching live game build."
+        ]
+      }
+    }
+  }
+}

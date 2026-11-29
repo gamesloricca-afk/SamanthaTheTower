@@ -1,0 +1,199 @@
+{
+  "claimId": "CLM-D04-DR-003",
+  "domain": "combat-mechanics",
+  "subject": "Fandom Defense Percent ordering statement",
+  "claim": "The Fandom Defense Percent page states Defense % is applied before Defense Absolute, while Chrono Field Damage Reduction, Primordial Collapse, and Flame Bot are separate reductions applied after Defense Absolute.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceId": "tower-fandom-wiki",
+      "sourceName": "Defense Percent",
+      "sourceReference": "https://the-tower-idle-tower-defense.fandom.com/wiki/Defense_Percent",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "The captured Fandom Defense Percent page extract states the described placement in its Description/explanatory note.",
+      "limitations": [
+        "No game version is identified in the inspected extract.",
+        "The page is community-maintained and does not establish developer authority.",
+        "This source statement conflicts with a Reddit community post that places the other enemy damage-reduction effects before Defense Absolute.",
+        "Preserve this as a source-specific claim; do not resolve it automatically.",
+        "No game version is established by the inspected page extract.",
+        "This is community-maintained fanmade documentation.",
+        "It conflicts with the Reddit post recorded as `CLM-D04-DR-004`."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only for preview after explicit human APPROVE; no canonical file was written.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "This is a community-maintained page statement. The extract does not establish game version or a reliable page-update date; retain it as the page's statement, not verified runtime behavior."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D04-DR-003",
+      "domainSourceLabel": "04 — Combat Mechanics",
+      "domainCandidate": "combat-mechanics",
+      "domainCandidates": [
+        "combat-mechanics"
+      ],
+      "domainLabel": "04 Combat Mechanics",
+      "subject": "Position of CF / Primordial Collapse / Flame Bot relative to Defense Absolute",
+      "claimText": "The Fandom Defense Percent page states that Defense % is applied before Defense Absolute, while Chrono Field Damage Reduction, Primordial Collapse, and Flame Bot are separate reductions applied after Defense Absolute.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED`",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "page URL recorded in source registry",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-27",
+      "sourceReferences": [
+        "SRC-FANDOM-DEFENSE-PERCENT"
+      ],
+      "evidence": [
+        "Source page: Defense Percent",
+        "Section: Description / explanatory note after the source table.",
+        "URL: https://the-tower-idle-tower-defense.fandom.com/wiki/Defense_Percent"
+      ],
+      "relatedSourceClaimIds": [
+        "CLM-D04-DR-004"
+      ],
+      "sourceConflictIds": [
+        "CNF-D04-DR-001"
+      ],
+      "limitations": [
+        "No game version is established by the inspected page extract.",
+        "This is community-maintained fanmade documentation.",
+        "It conflicts with the Reddit post recorded as `CLM-D04-DR-004`."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D04-DR-003-fandom-order.md",
+        "rawMarkdown": "# Claim — Fandom Defense Percent ordering statement\n\n- Claim ID: `CLM-D04-DR-003`\n- Domain: 04 — Combat Mechanics\n- Subject: Position of CF / Primordial Collapse / Flame Bot relative to Defense Absolute\n- Claim type: `OBJECTIVE` (a statement made by the source)\n- Verification status: `EXTERNAL-UNVERIFIED`\n- Game version/build: UNKNOWN\n- Source ID: `SRC-FANDOM-DEFENSE-PERCENT`\n- Source version/ref: page URL recorded in source registry\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-27\n\n## Claim content\n\nThe Fandom Defense Percent page states that Defense % is applied before Defense Absolute, while Chrono Field Damage Reduction, Primordial Collapse, and Flame Bot are separate reductions applied after Defense Absolute.\n\n## Evidence\n\n- Source page: Defense Percent\n- Section: Description / explanatory note after the source table.\n- URL: https://the-tower-idle-tower-defense.fandom.com/wiki/Defense_Percent\n\n## Limitations\n\n- No game version is established by the inspected page extract.\n- This is community-maintained fanmade documentation.\n- It conflicts with the Reddit post recorded as `CLM-D04-DR-004`.\n\n## Samantha interpretation\n\nRetain this as the Fandom page's claim. Do not silently treat it as the final mechanic.\n\n## Related records\n\n- Conflict: `CNF-D04-DR-001`\n- GKB staging decision: hold\n\n\n## Review completion — 2026-11-27\n\n- **Fandom source statement confirmed; gameplay claim remains EXTERNAL-UNVERIFIED.** The page says Defense % applies before Defense Absolute, while Chrono Field Damage Reduction, Primordial Collapse, and Flame Bot apply after Defense Absolute. It also states a 98% Defense % cap.\n- The captured page does not establish a game version or reliable page-update date. This records the page's statement, not a verified runtime mechanic. Conflict CNF-D04-DR-001 remains OPEN. GKB: HOLD.",
+        "parsedFields": {
+          "claimId": "CLM-D04-DR-003",
+          "sourceDomain": "04 — Combat Mechanics",
+          "claimType": "`OBJECTIVE` (a statement made by the source)",
+          "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED`",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "page URL recorded in source registry",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-27"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-FANDOM-DEFENSE-PERCENT",
+          "sourceName": "Defense Percent",
+          "sourceTypeLabel": "Community/fanmade wiki",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": null,
+          "sourceReference": "https://the-tower-idle-tower-defense.fandom.com/wiki/Defense_Percent",
+          "sourceVersion": null,
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": null,
+          "publicationDate": "NOT ESTABLISHED in inspected page extract",
+          "retrievedAt": "2026-11-27",
+          "gameVersion": "NOT ESTABLISHED in inspected page extract",
+          "license": null,
+          "limitations": [
+            "No game version is identified in the inspected extract.",
+            "The page is community-maintained and does not establish developer authority.",
+            "This source statement conflicts with a Reddit community post that places the other enemy damage-reduction effects before Defense Absolute.",
+            "Preserve this as a source-specific claim; do not resolve it automatically."
+          ],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-FANDOM-DEFENSE-PERCENT.md",
+            "rawMarkdown": "# Source — The Tower Wiki: Defense Percent\n\n- Source ID: `SRC-FANDOM-DEFENSE-PERCENT`\n- Title: Defense Percent\n- Publisher/platform: The Tower - Idle Tower Defense Wiki (Fandom)\n- Source type: Community/fanmade wiki\n- URL: https://the-tower-idle-tower-defense.fandom.com/wiki/Defense_Percent\n- Page publication/update date: NOT ESTABLISHED in inspected page extract\n- Access date: 2026-11-27\n- Game version/build scope: NOT ESTABLISHED in inspected page extract\n- License/attribution: Fandom community content; page indicates CC-BY-SA unless otherwise noted\n- Authority assessment: Community-maintained; not developer-official.\n- Recency assessment: Search extract indicated it was crawled approximately five months before access; crawl date is not a page update date.\n\n## What the page states\n\n- Defense Percent is applied before Defense Absolute.\n- Other damage-reduction sources, naming Chrono Field Damage Reduction, Primordial Collapse, and Flame Bot, are separate from Defense % and apply after Defense Absolute.\n- Defense % is described as capped at 98%.\n\n## Evidence location\n\n- Page section: Description / explanatory note following the source table.\n- Exact URL above.\n\n## Limitations\n\n- No game version is identified in the inspected extract.\n- The page is community-maintained and does not establish developer authority.\n- This source statement conflicts with a Reddit community post that places the other enemy damage-reduction effects before Defense Absolute.\n- Preserve this as a source-specific claim; do not resolve it automatically.\n\n## Related records\n\n- Claim: `CLM-D04-DR-003`\n- Conflict: `CNF-D04-DR-001`\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "b338cc2b529be355c34bca3c4c516d6f4b14a312",
+        "relativePath": "claims/CLM-D04-DR-003-fandom-order.md",
+        "retrievedAt": "2026-11-29"
+      },
+      "stagingId": "GRE-d7d6f36ac779c081067e1deb",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [
+        {
+          "sourceConflictId": "CNF-D04-DR-001",
+          "relatedSourceClaimIds": [
+            "CLM-D04-DR-001",
+            "CLM-D04-DR-005",
+            "CLM-D04-DR-003",
+            "CLM-D04-DR-004"
+          ],
+          "conflictState": "OPEN — source disagreement preserved",
+          "sourceRecord": {
+            "relativePath": "conflicts/CNF-D04-DR-001-defense-absolute-order.md",
+            "rawMarkdown": "# Conflict — Damage reduction order relative to Defense Absolute\n\n- Conflict ID: `CNF-D04-DR-001`\n- Domain: 04 — Combat Mechanics\n- Subject: Whether Chrono Field, Primordial Collapse, and Flame Bot apply before or after Defense Absolute\n- State: OPEN — source disagreement preserved\n- Game version alignment: NOT ESTABLISHED across all sources\n\n## Claims involved\n\n| Claim | Source | Source statement |\n|---|---|---|\n| `CLM-D04-DR-001` | TheTowerSDK 0.14.1 layer-stack helper | Chain Thunder, Chrono Field, Flame Bot, NMP, Primordial Collapse, and Defense % are modeled before Defense Absolute |\n| `CLM-D04-DR-005` | TheTowerSDK 0.14.1 combat knowledge prose | Chrono Field, Primordial Collapse, and Flame Bot are described as applying after Defense Absolute |\n| `CLM-D04-DR-003` | Fandom Defense Percent | Defense % is before Defense Absolute; Chrono Field, Primordial Collapse, and Flame Bot are after Defense Absolute |\n| `CLM-D04-DR-004` | Reddit Damage Order of Interaction | Defense % and Chrono Field, Primordial Collapse, Flame Bot, and Chain Thunder are before Defense Absolute |\n\n## Additional SDK scope note\n\nThe same SDK package also contains `computeDamageReductionResult` (`CLM-D04-DR-002`), which applies Defense %, Chrono Field, Flame Bot, optional module defense, and Rend Armor before Defense Absolute. Its input does not include Chain Thunder, NMP, or Primordial Collapse.\n\nThis is a distinct helper/model scope, not proof that every listed effect exists in one live-game pipeline.\n\n## Difference classification\n\n- Order: mitigation layer placement relative to flat Defense Absolute.\n- Version/context: Reddit post explicitly says updated with v28.3; Fandom extract does not identify a game version; SDK package is v0.14.1 and commit dated 2026-11-06 but its represented game build is unknown.\n- Evidence form: SDK source and test; fanmade wiki statement; player-authored Reddit explanation.\n\n## Current assessment\n\n- The SDK itself contains conflicting statements: its layer-stack helper places CF / Primordial Collapse / Flame Bot before Defense Absolute, while its combat knowledge prose says they apply after Defense Absolute.\n- The Fandom and Reddit statements directly disagree about CF / Primordial Collapse / Flame Bot relative to Defense Absolute.\n- The SDK layer-stack model agrees with the Reddit ordering for those layers, while the SDK knowledge prose agrees with the Fandom ordering. Both are third-party SDK materials, not native developer code.\n- The SDK's different helper has a narrower input surface and should not be conflated with the layer-stack helper.\n- No winner selected. Authority and recency are recorded separately.\n\n## What would help resolve context (without forcing a winner)\n\n- A dated, reproducible in-game test with controlled incoming damage and known layer toggles.\n- A version-matched native implementation or traceable method body.\n- A source revision/history showing when each community statement was updated.\n\n## GKB decision\n\nDo not promote a single universal order. If later approved for GKB, preserve the source-specific claims and conflict as linked records.\n\n\n## GRE cross-domain re-inspection (2026-11-27)\n\nThe follow-up GRE review added direct metadata evidence for the `DamageReductionResult` fields, Enemy calculation/application method signatures, Main defense state, and BattleHistory blocked counters (claims `CLM-D04-DR-006` through `CLM-D04-DR-008`). These declarations do not encode execution order or prove that each counter is mutually exclusive. The order conflict remains OPEN; GRE metadata does not resolve it.\n\n## Final review status — 2026-11-27\n\nAll four source positions represented by DR-001, DR-003, DR-004, and DR-005 were rechecked. The conflict remains OPEN:\n- SDK layer-stack helper and the v28.3 Reddit post place CF / Primordial Collapse / Flame Bot before Defense Absolute.\n- SDK knowledge prose and Fandom place those effects after Defense Absolute.\n- SDK's separate computeDamageReductionResult is a narrower helper and does not contain all the same reduction inputs.\n- The SDK helper's sequential display order is not a reconstruction of native blocked counters.\n\nNo source is selected as correct. Resolution requires version-matched implementation evidence or a reproducible test. GKB promotion remains HOLD.\n"
+          }
+        }
+      ]
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-d7d6f36ac779c081067e1deb",
+      "decision": "APPROVE",
+      "reviewer": "gamesloricca-afk",
+      "reviewedAt": "2026-11-29",
+      "note": "Reapproved after canonical integrity correction on 2026-11-29. Conflict remains OPEN; relatedClaimIds lists the other source claims only and excludes this claim's own ID.",
+      "canonical": {
+        "claimId": "CLM-D04-DR-003",
+        "domain": "combat-mechanics",
+        "subject": "Fandom Defense Percent ordering statement",
+        "claim": "The Fandom Defense Percent page states Defense % is applied before Defense Absolute, while Chrono Field Damage Reduction, Primordial Collapse, and Flame Bot are separate reductions applied after Defense Absolute.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The captured Fandom Defense Percent page extract states the described placement in its Description/explanatory note.",
+        "sourceTypeOverrides": {
+          "SRC-FANDOM-DEFENSE-PERCENT": "COMMUNITY"
+        },
+        "relatedClaims": [],
+        "limitations": [
+          "This is a community-maintained page statement. The extract does not establish game version or a reliable page-update date; retain it as the page's statement, not verified runtime behavior."
+        ],
+        "conflict": {
+          "conflictId": "CNF-D04-DR-001",
+          "relatedClaimIds": [
+            "CLM-D04-DR-001",
+            "CLM-D04-DR-004",
+            "CLM-D04-DR-005"
+          ],
+          "status": "OPEN",
+          "note": "OPEN. Four source positions remain separate: SDK layer-stack helper and Reddit v28.3-context report place CF/PC/Flame Bot before Defense Absolute; SDK knowledge prose and Fandom place them after. DR-006 through DR-008 are declaration/context anchors only, not competing order statements. No source is selected as correct."
+        }
+      }
+    }
+  },
+  "conflict": {
+    "conflictId": "CNF-D04-DR-001",
+    "relatedClaimIds": [
+      "CLM-D04-DR-001",
+      "CLM-D04-DR-004",
+      "CLM-D04-DR-005"
+    ],
+    "status": "OPEN",
+    "note": "OPEN. Four source positions remain separate: SDK layer-stack helper and Reddit v28.3-context report place CF/PC/Flame Bot before Defense Absolute; SDK knowledge prose and Fandom place them after. DR-006 through DR-008 are declaration/context anchors only, not competing order statements. No source is selected as correct."
+  }
+}

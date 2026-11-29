@@ -1,0 +1,217 @@
+{
+  "claimId": "CLM-D04-LM-002",
+  "domain": "combat-mechanics",
+  "subject": "Community reports on Workshop Land Mine Stun versus ILM stun",
+  "claim": "Two Reddit discussions state that Space Displacer-generated ILMs are not stunned by the ordinary Workshop Land Mine Stun card and attribute ILM stun to the separate ILM stun lab.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": "NOT STATED by the 2024 and 2026 Reddit threads",
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceId": "reddit",
+      "sourceName": "Space Displacer question",
+      "sourceReference": "https://www.reddit.com/r/TheTowerGame/comments/1t1rmxm/space_displacer_question/",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "The 2024-03-21 and 2026-11-13 Reddit discussions contain the reported distinction; both source records are separately retained.",
+      "limitations": [
+        "No reproducible test setup or game version is provided.",
+        "Replies are community claims, not source-code or developer confirmation.",
+        "The thread concerns Space Displacer-generated ILMs and the distinction from workshop landmines.",
+        "Community replies, not official game documentation.",
+        "Neither thread supplies a reproducible test protocol or game version.",
+        "The inspected SDK code contains module and ILM calculator models, but no inspected native LandMine runtime method body or Land Mine Stun implementation that independently verifies this interaction.",
+        "A separate June 2025 Reddit post describes using both the regular Land Mine Stun card and ILM stun with Space Displacer; that wording is compatible with two separate mine types/effects and is not proof that the card stuns ILMs."
+      ]
+    },
+    {
+      "sourceType": "COMMUNITY",
+      "sourceId": "reddit",
+      "sourceName": "Landmines",
+      "sourceReference": "https://www.reddit.com/r/TheTowerGame/comments/1bk73p3/",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": "2024-03-21",
+      "retrievedAt": "2026-11-29",
+      "evidence": "The 2024-03-21 and 2026-11-13 Reddit discussions contain the reported distinction; both source records are separately retained.",
+      "limitations": [
+        "No reproducible test setup or game version is stated.",
+        "Short community reply; no implementation evidence.",
+        "Retain as an independent dated community statement, not as official confirmation.",
+        "Community replies, not official game documentation.",
+        "Neither thread supplies a reproducible test protocol or game version.",
+        "The inspected SDK code contains module and ILM calculator models, but no inspected native LandMine runtime method body or Land Mine Stun implementation that independently verifies this interaction.",
+        "A separate June 2025 Reddit post describes using both the regular Land Mine Stun card and ILM stun with Space Displacer; that wording is compatible with two separate mine types/effects and is not proof that the card stuns ILMs."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D04-LM-001",
+    "CLM-D04-LM-003"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created only for preview after explicit human APPROVE; no canonical file was written.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "Community reports only; neither supplies a reproducible test protocol or game build. No native stun-eligibility implementation was found."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D04-LM-002",
+      "domainSourceLabel": "04 — Combat Mechanics",
+      "domainCandidate": "combat-mechanics",
+      "domainCandidates": [
+        "combat-mechanics"
+      ],
+      "domainLabel": "04 Combat Mechanics",
+      "subject": "Land Mine Stun card versus Inner Land Mine stun lab",
+      "claimText": "Both Reddit discussions state that Space Displacer-generated Inner Land Mines are not stunned by the ordinary Land Mine Stun card. The replies attribute ILM stun to the separate ILM stun lab. The 2024 thread also states that Space Displacer mines count as ILMs for an ILM mission.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED`",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "NOT STATED by the 2024 and 2026 Reddit threads",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": null,
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "2026-11-27",
+      "sourceReferences": [
+        "SRC-REDDIT-SD-LMS-2026-11-13",
+        "SRC-REDDIT-SD-LMS-2024-03-21"
+      ],
+      "evidence": [
+        "2026 thread: https://www.reddit.com/r/TheTowerGame/comments/1t1rmxm/space_displacer_question/",
+        "2024 thread: https://www.reddit.com/r/TheTowerGame/comments/1bk73p3/"
+      ],
+      "relatedSourceClaimIds": [
+        "CLM-D04-LM-001",
+        "CLM-D04-LM-003"
+      ],
+      "sourceConflictIds": [],
+      "limitations": [
+        "Community replies, not official game documentation.",
+        "Neither thread supplies a reproducible test protocol or game version.",
+        "The inspected SDK code contains module and ILM calculator models, but no inspected native LandMine runtime method body or Land Mine Stun implementation that independently verifies this interaction.",
+        "A separate June 2025 Reddit post describes using both the regular Land Mine Stun card and ILM stun with Space Displacer; that wording is compatible with two separate mine types/effects and is not proof that the card stuns ILMs."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D04-LM-002-workshop-lms-vs-ilm-stun.md",
+        "rawMarkdown": "# Claim — Workshop Land Mine Stun and ILM stun are separate\n\n- Claim ID: `CLM-D04-LM-002`\n- Domain: 04 — Combat Mechanics\n- Subject: Land Mine Stun card versus Inner Land Mine stun lab\n- Claim type: `OBJECTIVE` (source statements)\n- Verification status: `EXTERNAL-UNVERIFIED`\n- Game version/build: NOT STATED by the 2024 and 2026 Reddit threads\n- Source IDs:\n  - `SRC-REDDIT-SD-LMS-2026-11-13`\n  - `SRC-REDDIT-SD-LMS-2024-03-21`\n- Access date: 2026-11-27\n\n## Claim content\n\nBoth Reddit discussions state that Space Displacer-generated Inner Land Mines are not stunned by the ordinary Land Mine Stun card. The replies attribute ILM stun to the separate ILM stun lab. The 2024 thread also states that Space Displacer mines count as ILMs for an ILM mission.\n\n## Evidence\n\n- 2026 thread: https://www.reddit.com/r/TheTowerGame/comments/1t1rmxm/space_displacer_question/\n- 2024 thread: https://www.reddit.com/r/TheTowerGame/comments/1bk73p3/\n\n## Limitations\n\n- Community replies, not official game documentation.\n- Neither thread supplies a reproducible test protocol or game version.\n- The inspected SDK code contains module and ILM calculator models, but no inspected native LandMine runtime method body or Land Mine Stun implementation that independently verifies this interaction.\n- A separate June 2025 Reddit post describes using both the regular Land Mine Stun card and ILM stun with Space Displacer; that wording is compatible with two separate mine types/effects and is not proof that the card stuns ILMs.\n\n## Samantha interpretation\n\nKeep Workshop Land Mines and Inner Land Mines as separate subjects. Do not model Space Displacer as merely a visual change to an ordinary mine.\n\n## Related claims\n\n- `CLM-D04-LM-001`\n- `CLM-D04-LM-003`\n\n\n## Review completion — 2026-11-27\n\n- **Two community statements agree; gameplay claim remains EXTERNAL-UNVERIFIED.** Rechecked the 2024-03-21 and 2026-11-13 Reddit discussions. Both state Space Displacer-generated ILMs are not stunned by the ordinary Workshop Land Mine Stun card and that ILM stun comes from the separate ILM stun lab.\n- A June 2025 discussion mentions using both the ordinary card and ILM stun with Space Displacer; it does not clearly say the ordinary card stuns converted ILMs, so it is not treated as a contradiction. Neither supporting thread gives a reproducible test setup or game build. No native stun-eligibility implementation was found. GKB: HOLD.",
+        "parsedFields": {
+          "claimId": "CLM-D04-LM-002",
+          "sourceDomain": "04 — Combat Mechanics",
+          "claimType": "`OBJECTIVE` (source statements)",
+          "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED`",
+          "gameVersion": "NOT STATED by the 2024 and 2026 Reddit threads",
+          "sdkVersion": null,
+          "sourceVersionRef": null,
+          "metadataVersion": null,
+          "publicationDate": null,
+          "accessDate": "2026-11-27"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-REDDIT-SD-LMS-2026-11-13",
+          "sourceName": "Space Displacer question",
+          "sourceTypeLabel": "Community Q&A / player observations",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": null,
+          "sourceReference": "https://www.reddit.com/r/TheTowerGame/comments/1t1rmxm/space_displacer_question/",
+          "sourceVersion": null,
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": null,
+          "publicationDate": "2026-11-13 (page showed 14 days ago at access on 2026-11-27)",
+          "retrievedAt": "2026-11-27",
+          "gameVersion": "NOT STATED",
+          "license": null,
+          "limitations": [
+            "No reproducible test setup or game version is provided.",
+            "Replies are community claims, not source-code or developer confirmation.",
+            "The thread concerns Space Displacer-generated ILMs and the distinction from workshop landmines."
+          ],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-REDDIT-SD-LMS-2026-11-13.md",
+            "rawMarkdown": "# Source — Reddit: Space Displacer question\n\n- Source ID: `SRC-REDDIT-SD-LMS-2026-11-13`\n- Title: Space Displacer question\n- Author: stormsickle; replies by HiddiH, k4ton, Mini_Assassin\n- Platform: r/TheTowerGame\n- Source type: Community Q&A / player observations\n- URL: https://www.reddit.com/r/TheTowerGame/comments/1t1rmxm/space_displacer_question/\n- Publication date: 2026-11-13 (page showed 14 days ago at access on 2026-11-27)\n- Access date: 2026-11-27\n- Game version/build: NOT STATED\n- Authority assessment: Community discussion; not developer-official.\n- Recency assessment: Recent discussion; date does not establish tested build.\n\n## What the thread states\n\nThe question asks whether Inner Land Mines spawned by Space Displacer are affected by the Land Mine Stun card when the player does not own the Inner Land Mines UW and therefore lacks the ILM stun lab.\n\nReplies state:\n- the ILM lab is needed for stun to work on those mines;\n- workshop mines and ILM have nothing in common;\n- Land Mine Stun does not work on any ILMs.\n\n## Evidence location\n\n- Original question: lines 80–87.\n- Replies: lines 109–132 in the opened page extract.\n\n## Limitations\n\n- No reproducible test setup or game version is provided.\n- Replies are community claims, not source-code or developer confirmation.\n- The thread concerns Space Displacer-generated ILMs and the distinction from workshop landmines.\n\n## Related claims\n\n- `CLM-D04-LM-002`\n"
+          }
+        },
+        {
+          "sourceId": "SRC-REDDIT-SD-LMS-2024-03-21",
+          "sourceName": "Landmines",
+          "sourceTypeLabel": "Community Q&A",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": null,
+          "sourceReference": "https://www.reddit.com/r/TheTowerGame/comments/1bk73p3/",
+          "sourceVersion": null,
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": null,
+          "publicationDate": "2024-03-21",
+          "retrievedAt": "2026-11-27",
+          "gameVersion": "NOT STATED",
+          "license": null,
+          "limitations": [
+            "No reproducible test setup or game version is stated.",
+            "Short community reply; no implementation evidence.",
+            "Retain as an independent dated community statement, not as official confirmation."
+          ],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-REDDIT-SD-LMS-2024-03-21.md",
+            "rawMarkdown": "# Source — Reddit: Landmines\n\n- Source ID: `SRC-REDDIT-SD-LMS-2024-03-21`\n- Title: Landmines\n- Platform: r/TheTowerGame\n- Source type: Community Q&A\n- URL: https://www.reddit.com/r/TheTowerGame/comments/1bk73p3/\n- Publication date: 2024-03-21\n- Access date: 2026-11-27\n- Game version/build: NOT STATED\n- Authority assessment: Community discussion; not developer-official.\n- Recency assessment: Older corroborating discussion; not a current-version verification.\n\n## What the thread states\n\nThe question asks whether mines made by Space Displacer still stun when the Land Mine Stun card is active.\n\nThe reply says:\n- No; these are extra Inner Land Mines, not workshop landmines.\n- The stun comes from the ILM stun lab, not the workshop landmine stun card.\n- The reply separately says Space Displacer mines count as ILMs for an ILM mission even without the ILM UW unlocked.\n\n## Limitations\n\n- No reproducible test setup or game version is stated.\n- Short community reply; no implementation evidence.\n- Retain as an independent dated community statement, not as official confirmation.\n\n## Related claims\n\n- `CLM-D04-LM-002`\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "b338cc2b529be355c34bca3c4c516d6f4b14a312",
+        "relativePath": "claims/CLM-D04-LM-002-workshop-lms-vs-ilm-stun.md",
+        "retrievedAt": "2026-11-29"
+      },
+      "stagingId": "GRE-59c0eeb6b858b48e59e85089",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": []
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-59c0eeb6b858b48e59e85089",
+      "decision": "APPROVE",
+      "reviewer": "gamesloricca-afk",
+      "reviewedAt": "2026-11-29",
+      "note": "APPROVE berdasarkan otorisasi pengguna pada percakapan 2026-11-29. Snapshot sumber diperbarui; persetujuan tetap terbatas pada klaim source-scoped dan tidak menyatakan live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D04-LM-002",
+        "domain": "combat-mechanics",
+        "subject": "Community reports on Workshop Land Mine Stun versus ILM stun",
+        "claim": "Two Reddit discussions state that Space Displacer-generated ILMs are not stunned by the ordinary Workshop Land Mine Stun card and attribute ILM stun to the separate ILM stun lab.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The 2024-03-21 and 2026-11-13 Reddit discussions contain the reported distinction; both source records are separately retained.",
+        "sourceTypeOverrides": {
+          "SRC-REDDIT-SD-LMS-2026-11-13": "COMMUNITY",
+          "SRC-REDDIT-SD-LMS-2024-03-21": "COMMUNITY"
+        },
+        "relatedClaims": [
+          "CLM-D04-LM-001",
+          "CLM-D04-LM-003"
+        ],
+        "limitations": [
+          "Community reports only; neither supplies a reproducible test protocol or game build. No native stun-eligibility implementation was found."
+        ]
+      }
+    }
+  }
+}
