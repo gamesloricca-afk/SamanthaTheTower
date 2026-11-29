@@ -158,6 +158,7 @@ The next action is to complete the human review of the 12 claims and resolve the
 - OPEN: CNF-D04-DR-001 remains source-separated and unresolved. No source was ranked or selected.
 - The four competing order statements remain DR-001, DR-003, DR-004, and DR-005. DR-006 through DR-008 remain metadata/declaration context, not additional competing order statements.
 - VERIFIED: controlled preview reports 12 approved claims, 0 rejected, 0 deferred, 1 pending conflict envelope, 0 automatic approvals, and 0 canonical writes.
+- VERIFIED: duplicate-ID scan checked all 11 existing canonical claim files; none uses any of the 12 Domain 04 claim IDs.
 - Source-type decisions: TheTowerSDK and GRE metadata are OTHER; Fandom, Reddit, and TowerLoop are COMMUNITY. None is marked OFFICIAL.
 - Primary canonical domain mapping: combat-mechanics. Original multi-domain labels for DR-006 through DR-008 remain preserved in their source records and limitations.
 
