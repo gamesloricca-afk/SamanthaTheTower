@@ -18,7 +18,7 @@ on:
       - 'GKB/adapter/gre-controlled-import-preview.mjs'
       - 'GKB/tests/gre-controlled-import-preview.test.mjs'
       - 'GKB/staging/gre-source-snapshot/**'
-      - 'GKB/staging/gre-import/decisions.jsonl'
+      - 'GKB/staging/gre-import/decisions-d04-b338cc2b.jsonl'
       - 'GKB/runtime/package.json'
       - 'GKB/runtime/package-lock.json'
       - '.github/workflows/gkb-gre-staging.yml'
@@ -39,7 +39,7 @@ on:
       - 'GKB/adapter/gre-controlled-import-preview.mjs'
       - 'GKB/tests/gre-controlled-import-preview.test.mjs'
       - 'GKB/staging/gre-source-snapshot/**'
-      - 'GKB/staging/gre-import/decisions.jsonl'
+      - 'GKB/staging/gre-import/decisions-d04-b338cc2b.jsonl'
       - 'GKB/runtime/package.json'
       - 'GKB/runtime/package-lock.json'
       - '.github/workflows/gkb-gre-staging.yml'
@@ -73,7 +73,7 @@ jobs:
           npm run test:gre-controlled-import-preview
       - name: Generate GRE staging preview
         working-directory: GKB/runtime
-        run: npm run stage:gre-evidence -- ../staging/gre-source-snapshot/TestAccount-62ae508f ../staging/gre-import 2026-11-27
+        run: npm run stage:gre-evidence -- ../staging/gre-source-snapshot/TestAccount-b338cc2b ../staging/gre-import 2026-11-29
       - name: Generate GRE controlled import preview from append-only decisions
         working-directory: GKB/runtime
         run: |
@@ -93,6 +93,6 @@ jobs:
             GKB/staging/gre-import/gre-import-report.json
             GKB/staging/gre-import/gre-review-packet.md
             GKB/staging/gre-import/gre-controlled-import-preview.json
-            GKB/staging/gre-import/decisions.jsonl
+            GKB/staging/gre-import/decisions-d04-b338cc2b.jsonl
           if-no-files-found: error
           retention-days: 30

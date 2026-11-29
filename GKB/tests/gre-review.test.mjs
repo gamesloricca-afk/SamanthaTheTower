@@ -7,7 +7,7 @@ import {buildGreStaging} from '../adapter/gre-staging.mjs';
 import {appendGreReviewDecision,renderGreReviewPacket,summarizeGreReviewQueue} from '../adapter/gre-review.mjs';
 
 const here=path.dirname(fileURLToPath(import.meta.url));
-const snapshot=path.resolve(here,'../staging/gre-source-snapshot/TestAccount-62ae508f');
+const snapshot=path.resolve(here,'../staging/gre-source-snapshot/TestAccount-b338cc2b');
 const staging=buildGreStaging({snapshotDir:snapshot,retrievedAt:'2026-11-27'});
 const dir=fs.mkdtempSync(path.join(os.tmpdir(),'samantha-gre-review-'));
 const log=path.join(dir,'decisions.jsonl');

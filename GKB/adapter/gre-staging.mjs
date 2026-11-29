@@ -10,12 +10,12 @@ import { fileURLToPath } from 'node:url';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const GKB_ROOT = path.resolve(HERE, '..');
-const DEFAULT_SNAPSHOT = path.join(GKB_ROOT, 'staging/gre-source-snapshot/TestAccount-62ae508f');
+const DEFAULT_SNAPSHOT = path.join(GKB_ROOT, 'staging/gre-source-snapshot/TestAccount-b338cc2b');
 const DEFAULT_OUTPUT = path.join(GKB_ROOT, 'staging/gre-import');
 const SOURCE_REPOSITORY = 'gamesloricca-afk/SamanthaTheTower';
 const SOURCE_BRANCH = 'TestAccount';
-const SOURCE_COMMIT = '62ae508f3473231b81d27903bdf63e899bb739be';
-const SNAPSHOT_MANIFEST_BLOB_SHA = '58170c9a7f7674e6d6af4cc3da9c7f8ed44e557b';
+const SOURCE_COMMIT = 'b338cc2b529be355c34bca3c4c516d6f4b14a312';
+const SNAPSHOT_MANIFEST_BLOB_SHA = '9d9f2fb1ce6664dbe743bba9ac0af3081f19ec63';
 
 const DOMAIN_MAP = new Map([
   ['01 Game Fundamentals','game-fundamentals'],['02 Enemies','enemies'],
