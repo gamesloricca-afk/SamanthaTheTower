@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {renderSourceComparisons} from './source-comparison-view.mjs';
 
 const HERE=path.dirname(fileURLToPath(import.meta.url));
 const ROOT=path.resolve(HERE,'..');
@@ -242,13 +243,11 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
       };
       const groupedIds=new Set();
       for(const group of result.conflictGroups){
-        console.log('\n=== SOURCE CONFLICT: '+group.conflictId+' ['+group.status+'] ===');
-        if(group.note)console.log(group.note);
-        console.log('Each source report is shown separately; no source is selected as correct.');
-        for(const record of group.claims){
-          groupedIds.add(record.claimId);
-          printRecord(record,!record.matched);
-        }
+        for(const record of group.claims)groupedIds.add(record.claimId);
+      }
+      const comparisonText=renderSourceComparisons(result.sourceComparisons);
+      if(comparisonText)console.log(comparisonText);
+      for(const group of result.conflictGroups){
         if(group.missingRelatedClaimIds.length)
           console.log('Referenced claims not found in canonical storage: '+group.missingRelatedClaimIds.join(', '));
       }
