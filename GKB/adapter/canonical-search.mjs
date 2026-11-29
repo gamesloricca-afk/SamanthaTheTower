@@ -114,7 +114,7 @@ export function searchCanonicalClaims({
     ids.add(record.claimId);
     const projected=projectResult(record,item.relativeFile);
     allRecords.push(projected);
-    if(matches(record,{query,domain,subject,source,status,gameVersion}))matchesFound.push(projected);
+    if(matches(record,{query,domain,subject,source,status,classification,gameVersion,conflictId,relationshipType,relatedClaimId}))matchesFound.push(projected);
   }
   const sortClaims=(a,b)=>a.domain.localeCompare(b.domain)||a.claimId.localeCompare(b.claimId);
   matchesFound.sort(sortClaims);
