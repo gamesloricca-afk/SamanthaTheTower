@@ -4,7 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
-import {renderSourceComparisons,renderSameSubjectCandidates} from '../adapter/source-comparison-view.mjs';
+import {renderSourceComparisons,renderSameSubjectCandidates,renderUnpairedClaims} from '../adapter/source-comparison-view.mjs';
 
 const temporary=fs.mkdtempSync(path.join(os.tmpdir(),'samantha-canonical-search-'));
 const domainsRoot=path.join(temporary,'domains');
@@ -208,6 +208,16 @@ assert.equal(filteredSubjectSearch.sameSubjectGroups.length,1,'candidate context
 assert.equal(filteredSubjectSearch.sameSubjectGroups[0].claims.find(item=>item.claimId==='SUBJECT-001').matched,false);
 assert.ok(renderSameSubjectCandidates(filteredSubjectSearch.sameSubjectGroups).includes('[context; not matched by filter]'));
 assert.equal(renderSameSubjectCandidates([]),'');
+const unpairedSearch=searchCanonicalClaims({domainsRoot});
+assert.deepEqual(unpairedSearch.unpairedClaims.map(item=>item.claimId),['SEARCH-003'],
+  'a claim without a conflict ID or same-subject peer is reported as unpaired');
+assert.equal(unpairedSearch.unpairedClaims[0].comparisonStatus,'NO_SAME_SUBJECT_MATCH');
+const unpairedText=renderUnpairedClaims(unpairedSearch.unpairedClaims);
+assert.ok(unpairedText.includes('CLAIMS WITHOUT A SAME-SUBJECT MATCH'));
+assert.ok(unpairedText.includes('SEARCH-003'));
+assert.ok(unpairedText.includes('Attack speed research increases attack speed.'));
+assert.equal(renderUnpairedClaims([]),'');
+
 assert.equal(searchCanonicalClaims({domainsRoot,query:'Attack speed'}).conflictGroups.length,0);
 assert.throws(()=>searchCanonicalClaims({domainsRoot,limit:0}),/limit/);
 assert.throws(()=>searchCanonicalClaims({domainsRoot,query:null}),/must be a string/);
@@ -237,6 +247,7 @@ console.log(JSON.stringify({
   sameSubjectCandidateDiscovery:true,
   sameSubjectCandidateContextPreserved:true,
   noAutomaticConflictInference:true,
+  unpairedClaimReporting:true,
   filteredConflictContextPreserved:true,
   noSourceRanking:true,
   deterministicOrder:true,
