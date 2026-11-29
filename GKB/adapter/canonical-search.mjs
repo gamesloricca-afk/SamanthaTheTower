@@ -129,6 +129,37 @@ export function searchCanonicalClaims({
       missingRelatedClaimIds:[...referencedIds].filter(id=>!presentIds.has(id)).sort()
     };
   });
+  const sourceComparisons=conflictGroups.map(group=>({
+    conflictId:group.conflictId,
+    status:group.status,
+    note:group.note,
+    winnerSelected:false,
+    reports:group.claims.flatMap(record=>{
+      const sources=Array.isArray(record.provenance)&&record.provenance.length?record.provenance:[null];
+      return sources.map((source,sourceIndex)=>({
+        claimId:record.claimId,
+        subject:record.subject,
+        claim:record.claim,
+        classification:record.classification,
+        verificationStatus:record.verificationStatus,
+        applicableGameVersion:record.applicableGameVersion??null,
+        sourceIndex,
+        sourceType:source?.sourceType??'UNKNOWN',
+        sourceName:source?.sourceName??'Unknown source',
+        sourceReference:source?.sourceReference??null,
+        sourceVersion:source?.sourceVersion??null,
+        sdkPackage:source?.sdkPackage??null,
+        sdkVersion:source?.sdkVersion??null,
+        publicationDate:source?.publicationDate??null,
+        retrievedAt:source?.retrievedAt??null,
+        evidence:source?.evidence??null,
+        sourceLimitations:source?.limitations??[],
+        claimLimitations:record.limitations??[],
+        sourceRecord:record.sourceRecord??null,
+        matched:matchedIds.has(record.claimId)
+      }));
+    })
+  }));
   return {
     format:'SAMANTHA_GKB_CANONICAL_SEARCH_RESULTS',
     formatVersion:1,
@@ -141,7 +172,8 @@ export function searchCanonicalClaims({
     nextOffset:offset+results.length<matchesFound.length?offset+results.length:null,
     truncated:offset+results.length<matchesFound.length,
     results,
-    conflictGroups
+    conflictGroups,
+    sourceComparisons
   };
 }
 function parseArgs(args){
