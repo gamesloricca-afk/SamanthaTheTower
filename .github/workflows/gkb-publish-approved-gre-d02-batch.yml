@@ -102,7 +102,7 @@ jobs:
             assert.ok(claim.provenance.every(x=>x.sdkPackage===null&&x.sdkVersion===null));
             assert.ok(claim.limitations.some(x=>x.includes('not proof')||x.includes('not establish')||x.includes('not established')));
           }
-          const deferred=JSON.parse(fs.readFileSync('../staging/gre-domain-02-enemies/TestAccount-8991fb9b/decisions.jsonl','utf8').trim().split(/\\r?\\n/)[2]);
+          const deferred=JSON.parse(fs.readFileSync('../staging/gre-domain-02-enemies/TestAccount-8991fb9b/decisions.jsonl','utf8').trim().split(/\r?\n/)[2]);
           assert.equal(deferred.decision,'DEFER');
           assert.ok(deferred.note.includes('CLM-D04-DR-006'));
           console.log(JSON.stringify({status:'BATCH_VERIFIED',approved:p.approvedCount,claimIds:expected,deferredDuplicate:'GRE-D02-DAMAGE-REDUCTION-RESULT-FIELDS-01'},null,2));
@@ -137,7 +137,7 @@ jobs:
           import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
           import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
           const audit=auditCanonicalIntegrity();
-          fs.writeFileSync('../reports/gre-domain-02-integrity-audit.json',JSON.stringify(audit,null,2)+'\\n',{flag:'wx'});
+          fs.writeFileSync('../reports/gre-domain-02-integrity-audit.json',JSON.stringify(audit,null,2)+'\n',{flag:'wx'});
           assert.equal(audit.summary.errors,0,JSON.stringify(audit.findings.filter(x=>x.severity==='ERROR'),null,2));
           const result=searchCanonicalClaims({domain:'enemies',limit:100});
           assert.equal(result.totalMatches,8);
