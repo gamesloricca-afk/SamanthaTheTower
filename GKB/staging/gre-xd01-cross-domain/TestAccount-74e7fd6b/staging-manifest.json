@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "stagingId": "GRE-XD01-TESTACCOUNT-74E7FD6B",
+  "status": "STAGED_PENDING_HUMAN_REVIEW",
+  "purpose": "Source-linked, declaration-only candidates for controlled GKB review.",
+  "source": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "74e7fd6b24fdc4e140328f9d3d08c3eb05d2b94f",
+    "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+    "metadataFormat": "v39",
+    "gameReleaseVersion": "NOT_IDENTIFIED"
+  },
+  "target": {
+    "branch": "gkb/xd-01-cross-domain-candidates",
+    "baseBranch": "GKB",
+    "baseCommit": "578093e4cd801c134083b7c652311f7a92f56572",
+    "path": "GKB/staging/gre-xd01-cross-domain/TestAccount-74e7fd6b"
+  },
+  "handling": {
+    "copiedWithoutModification": false,
+    "sourceExcerptsPreserved": true,
+    "canonicalClaimsModified": false,
+    "reviewDecisionsCreated": false,
+    "publishExecuted": false,
+    "branchMergeExecuted": false,
+    "mainModified": false,
+    "testAccountModified": false
+  },
+  "limitations": [
+    "Candidate envelope is a curated review package, not a full binary/source snapshot.",
+    "Metadata format v39 is not a verified game release version.",
+    "The original binary was not available for independent SHA-256 recomputation.",
+    "No gameplay mechanic, formula, cap, execution order, or typed relationship is asserted."
+  ],
+  "nextStep": "Run the GKB PR regression workflow, inspect the generated human review packet, and record explicit human decisions only after source review."
+}
