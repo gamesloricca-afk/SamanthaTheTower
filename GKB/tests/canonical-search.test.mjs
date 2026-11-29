@@ -125,10 +125,6 @@ assert.ok(comparisonText.includes('Applicable game version: Not specified'),
   'unknown game version remains explicitly unknown for the second report');
 assert.ok(comparisonText.includes('Comparison policy: source reports are preserved separately; no winner is selected.'));
 assert.equal(renderSourceComparisons([]),'');
-const filteredComparisonText=renderSourceComparisons(bySource.sourceComparisons);
-assert.ok(filteredComparisonText.includes('[conflict context; not matched by filter]'));
-assert.ok(filteredComparisonText.includes('Source A reports Fleet does not count toward Normal cap.'));
-const multiSourceText=renderSourceComparisons(multiSourceSearch.sourceComparisons);
 assert.equal(text.sourceComparisons[0].reports.length,2,'comparison view includes every source claim');
 assert.deepEqual(text.sourceComparisons[0].reports.map(item=>item.claimId),['SEARCH-001','SEARCH-002']);
 assert.deepEqual(text.sourceComparisons[0].reports.map(item=>item.sourceName),['Tower Hub — Enemies','Towerstats']);
@@ -137,11 +133,15 @@ assert.deepEqual(text.sourceComparisons[0].reports.map(item=>item.claim),[
   'Source B reports Fleet counts toward Normal cap.'
 ]);
 assert.ok(text.sourceComparisons[0].reports.every(item=>item.verificationStatus==='CONFLICTING'));
-assert.ok(text.sourceComparisons[0].reports.every(item=>item.applicableGameVersion===null));
+assert.equal(text.sourceComparisons[0].reports[0].applicableGameVersion,'v28.3');
+assert.equal(text.sourceComparisons[0].reports[1].applicableGameVersion,null);
 assert.equal(text.sourceComparisons[0].reports[0].sourceReference,'https://example.invalid/enemies');
 assert.equal(text.sourceComparisons[0].reports[0].sourceRecord.rawSourceOnlyMarker,'rawSourceOnlyMarker');
 assert.equal(bySource.sourceComparisons[0].reports.length,2,'filtered searches still retain every source report');
 assert.equal(bySource.sourceComparisons[0].reports.find(item=>item.claimId==='SEARCH-001').matched,false);
+const filteredComparisonText=renderSourceComparisons(bySource.sourceComparisons);
+assert.ok(filteredComparisonText.includes('[conflict context; not matched by filter]'));
+assert.ok(filteredComparisonText.includes('Source A reports Fleet does not count toward Normal cap.'));
 const multipleSources=structuredClone(base);
 multipleSources.provenance.push({
   sourceType:'OTHER',sourceName:'Independent source record',sourceReference:'https://example.invalid/second',
