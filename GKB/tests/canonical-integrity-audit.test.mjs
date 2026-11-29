@@ -44,7 +44,7 @@ write('workshop','AUDIT-C.json',{
   ...base,domain:'workshop',claimId:'AUDIT-C',
   conflict:{conflictId:'AUDIT-CONFLICT',status:'UNDER_REVIEW',note:'Different source note',relatedClaimIds:['AUDIT-A']}
 });
-write('enemies','DUPLICATE.json',{...base,claimId:'AUDIT-A',conflict:undefined});
+write('enemies','DUPLICATE.json',{...base,claimId:'AUDIT-A',classification:'UNSUPPORTED',conflict:undefined});
 write('unregistered','AUDIT-E.json',{...base,domain:'unregistered',claimId:'AUDIT-E',conflict:undefined});
 const invalidDir=path.join(domainsRoot,'enemies','claims');
 fs.writeFileSync(path.join(invalidDir,'BROKEN.json'),'{not valid json');
