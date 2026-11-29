@@ -36,7 +36,7 @@ Keep source statements separate. Community/fanmade sources are not official deve
 - Continue domain by domain only after the evidence workflow is usable.
 - Investigate declarations individually; do not treat a class or method name as proof of behavior.
 
-**Status: D04-01 GRE cross-domain metadata review and source comparison completed; D04-02 initial evidence recorded; live-game details remain partially unresolved.**
+**Status: D04-01 / D04-02 evidence recorded; Domain 02 initial declaration claims recorded (D02-01); live-game details remain partially unresolved.**
 
 ### Phase E3 — Claim extraction and evidence linking
 - Create small, atomic claims.
