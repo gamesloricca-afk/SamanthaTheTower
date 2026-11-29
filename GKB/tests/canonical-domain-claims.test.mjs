@@ -61,13 +61,30 @@ for(const record of fleetConflict){
   assert.ok(record.relatedClaims?.length===2,'each Fleet report must link the other source claims');
   assert.ok(fleetConflictIds.filter(id=>id!==record.claimId).every(id=>record.relatedClaims.includes(id)),'Fleet report must link every competing claim');
 }
+const perksConflictIds=['GKB-PERKS-0001','GKB-PERKS-0002'];
+const perksConflict=perksConflictIds.map(id=>byId.get(id));
+assert.ok(perksConflict.every(Boolean),'both source-specific Perks wave-requirement claims must exist');
+assert.ok(perksConflict.every(record=>record.verificationStatus==='CONFLICTING'),'Perks source reports must remain conflicting');
+assert.ok(perksConflict.every(record=>record.conflict?.conflictId==='GKB-CONFLICT-PERKS-WAVE-REQUIREMENT-001'),'Perks reports must share one conflict group');
+assert.ok(perksConflict.every(record=>record.conflict?.status==='OPEN'),'Perks conflict must remain open');
+assert.deepEqual(perksConflict.map(record=>record.sourceClaim?.value).sort(),['add','multiply'],'both conflicting source values must be preserved');
+assert.ok(perksConflict.every(record=>record.provenance[0]?.sourceType==='UNKNOWN'),'SDK raw origins must not be auto-mapped to authority classes');
+assert.ok(perksConflict.every(record=>record.applicableGameVersion===null),'unknown game-version applicability must remain unknown');
+for(const record of perksConflict){
+  assert.equal(record.relatedClaims?.length,1,'each Perks report must link only its competing claim');
+  assert.ok(perksConflictIds.filter(id=>id!==record.claimId).every(id=>record.relatedClaims.includes(id)),'Perks report must reference its counterpart, not itself');
+  assert.ok(record.sourceRecord?.sourceRecord?.graphRecord?.crossSource===true,'raw SDK graph source record must be retained');
+}
 console.log(JSON.stringify({
   test:'Canonical Domain Claim Records',
   status:'PASSED',
   recordCount:files.length,
   enemiesRecordCount:enemies.length,
+  perksRecordCount:files.filter(file=>path.relative(domainsRoot,file).split(path.sep)[0]==='perks').length,
   fleetConflictSourceClaims:fleetConflict.length,
   fleetConflictPreserved:true,
+  perksConflictSourceClaims:perksConflict.length,
+  perksConflictPreserved:true,
   uniqueClaimIds:true,
   registeredDomainsOnly:true,
   schemaValidated:true
