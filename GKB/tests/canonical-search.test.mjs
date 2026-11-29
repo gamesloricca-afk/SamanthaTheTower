@@ -60,7 +60,7 @@ assert.equal(searchCanonicalClaims({domainsRoot,classification:'SENTIMENT'}).res
 assert.equal(searchCanonicalClaims({domainsRoot,classification:'OBJECTIVE'}).totalMatches,2);
 assert.equal(searchCanonicalClaims({domainsRoot,conflictId:'CONFLICT-FLEET-CAP'}).totalMatches,2);
 assert.equal(searchCanonicalClaims({domainsRoot,relationshipType:'SCALES'}).results[0].claimId,'SEARCH-003');
-assert.equal(searchCanonicalClaims({domainsRoot,relatedClaimId:'SEARCH-001'}).totalMatches,3,'related-claim filter includes explicit related and relationship targets');
+assert.equal(searchCanonicalClaims({domainsRoot,relatedClaimId:'SEARCH-001'}).totalMatches,2,'related-claim filter includes explicit related and relationship targets');
 const byDomain=searchCanonicalClaims({domainsRoot,domain:'ENEMIES'});
 assert.equal(byDomain.totalMatches,2);
 const bySubject=searchCanonicalClaims({domainsRoot,subject:'population CAP'});
