@@ -33,7 +33,7 @@ This is a source-scoped structural claim. It can be used as a navigation/indexin
 - Related claim IDs: NONE
 - Conflict ID(s): NONE
 - Relationship(s): NONE
-- GKB staging decision: hold
+- GKB staging decision: candidate only; no canonical approval or publication
 
 ---
 Review checkpoint: 2026-11-29. Source declaration checked against the current TestAccount Domain 02 JSON export. Runtime behavior: NOT ESTABLISHED. GKB promotion: NOT APPROVED.
