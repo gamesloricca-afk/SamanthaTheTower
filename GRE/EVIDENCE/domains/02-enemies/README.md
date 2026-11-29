@@ -1,0 +1,84 @@
+# Domain 02 — Enemies Evidence Investigation
+
+- Workspace: GRE/EVIDENCE/domains/02-enemies/
+- GRE source: GRE/1/02_enemies.json and GRE/1/02_enemies.md
+- Structural audit: GRE/AUDIT/41_domain_02_enemies_complete_structural_inventory.md
+- Content review: GRE/AUDIT/03_domain_02_enemies.md
+- Source record: GRE/EVIDENCE/sources/SRC-GRE-METADATA-V39.md
+- Source binary SHA-256 recorded in manifest: 8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c (recorded value; original binary absent and hash not independently recomputed here)
+- GRE metadata format: v39; game release/build: UNKNOWN
+- Repository ref inspected: TestAccount at 1a7ca6876e046e8549c10b79218509dda281f4bc
+- Current status: INITIAL SOURCE-DECLARATION CLAIMS RECORDED; RUNTIME EVIDENCE INCOMPLETE
+
+## 1. Scope
+
+Create small, atomic, source-linked claims from the Domain 02 metadata export. Preserve the distinction between declarations, decoded candidate values, SDK/community statements, and live-game behavior.
+
+## 2. What GRE currently supports
+
+The Domain 02 export contains 31 type records (21 named and 10 compiler-generated/helper records), with 387 fields, 244 methods, and 37 properties according to the complete structural inventory.
+
+The current evidence package supports the presence of these declarations:
+- EnemyType: 14 named members.
+- FleetType: 3 named members.
+- DamageSource: 21 named members.
+- Enemy: central type with declared state fields and methods, including ApplyStun(System.Single stunDuration).
+- MiniBossController: setup/configuration fields and methods for spawn initialization, chance retrieval, adding a mini-boss, and remote-config update calls.
+- MiniBossSetup, MiniBossSpawnEntry, and MiniBossType: separate mini-boss setup/spawn/type declarations.
+- DamageReductionResult: 11 named fields, already recorded under Domain 04 claim CLM-D04-DR-006.
+
+The full per-type inventory is in Audit 41. This workspace does not duplicate the complete JSON export.
+
+## 3. Initial atomic claims
+
+| Claim | Subject | Status | Scope |
+|---|---|---|---|
+| CLM-D02-EN-001 | EnemyType member names | VERIFIED | GRE declaration only |
+| CLM-D02-EN-002 | FleetType member names | VERIFIED | GRE declaration only |
+| CLM-D02-EN-003 | DamageSource member names | VERIFIED | GRE declaration only |
+| CLM-D02-EN-004 | MiniBossController fields/method signatures | VERIFIED | GRE declaration only |
+| CLM-D02-EN-005 | Enemy.ApplyStun signature | VERIFIED | GRE declaration only |
+
+All five claims retain GKB staging decision HOLD. They are not claims that the listed behavior occurs in the live game.
+
+## 4. Explicitly not promoted
+
+- Numeric enum assignments: DECODED_CANDIDATE; not verified.
+- Enemy size, attack interval, decay, and other decoded constants: DECODED_CANDIDATE; not promoted.
+- Stun behavior, eligibility, duration units, decay, immunity, and application order: NOT ESTABLISHED.
+- Enemy type spawn rules and relationship between EnemyType and FleetType: NOT ESTABLISHED.
+- Mini-boss chance curves, wave/tier scaling, spawn distributions, drops, tournament behavior, and remote-config values: NOT ESTABLISHED.
+- Vampire attack timing/debuff values: DECODED_CANDIDATE; not promoted.
+- Damage formulas and kill attribution: NOT ESTABLISHED.
+
+## 5. Evidence expansion priorities
+
+1. Inspect TheTowerSDK 0.14.1 public exports and source for enemy catalogs/types, preserving SDK provenance separately from GRE metadata.
+2. Search for dated fanmade/wiki/community sources for enemy types, fleet classification, mini-boss rules, and stun behavior. Keep each source statement separate.
+3. Locate implementation-capable evidence (method bodies/IL, config data, or reproducible tests) for any behavior claim.
+4. Record conflicts side by side; do not rank fanmade sources or select a winner.
+5. Keep decoded values and units unknown unless independently supported.
+
+## 6. Cross-domain navigation leads
+
+- Domain 03 — Battle Conditions: tournament-specific mini-boss configuration declarations.
+- Domain 04 — Combat Mechanics: damage-source declarations and damage-reduction result structure.
+- Domain 11 — Bots / Domain 12 — Guardians: named damage sources and enemy effect state.
+- Domain 16 — Economy and Progression: enemy kill coin/cash/cell declarations.
+
+These are investigation leads only. No typed relationship edge is asserted.
+
+## 7. Current decision
+
+- Source declaration claims created: 5.
+- Source registry: existing GRE metadata source reused; no duplicate source record created.
+- New community claims: 0.
+- Runtime mechanic claims: 0.
+- Conflicts created: 0.
+- Canonical GKB publication: NONE.
+- GKB status: HOLD pending further source expansion and claim review.
+- Tests/workflows: NOT RUN in this step.
+
+## 8. Next action
+
+Expand Domain 02 evidence with TheTowerSDK 0.14.1 and separately registered community sources. Only then prepare a review packet and controlled GKB preview. Do not publish the five declaration-only claims automatically.
