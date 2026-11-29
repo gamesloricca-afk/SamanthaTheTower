@@ -1,0 +1,42 @@
+{
+  "claimId": "GKB-ECONOMY-PROGRESSION-0003",
+  "domain": "economy-and-progression",
+  "subject": "events.cycle-and-mission-window",
+  "claim": "TheTowerSDK models an event cycle as 14 days, with new event missions during the first 8 days.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/main/src/knowledge/compartments/meta-game.ts",
+      "sourceVersion": null,
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "The SDK defines EVENT_CYCLE_DAYS as 14 and EVENT_MISSION_DAYS as 8, with a code comment describing the mission window.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained, fan-made source and is not an official developer publication.",
+        "This record preserves the SDK's report; it does not independently establish live-game behavior.",
+        "This preserves the SDK's reported schedule; no independent confirmation or applicable game version is recorded."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Applicable game version is not specified by the cited source.",
+    "Retain as an attributed source report until independently checked or compared with other fan-made sources."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "note": "Added as a source-attributed report. No verification-status promotion and no source ranking."
+  }
+}

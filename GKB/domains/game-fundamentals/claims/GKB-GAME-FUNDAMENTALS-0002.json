@@ -1,0 +1,42 @@
+{
+  "claimId": "GKB-GAME-FUNDAMENTALS-0002",
+  "domain": "game-fundamentals",
+  "subject": "external-tools-export",
+  "claim": "TheTowerSDK documents an in-game External Tools Export that produces a file named tool_export.json.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/main/README.md",
+      "sourceVersion": null,
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "The SDK README gives the in-game path Settings → Toggles → External Tools Export → Manual Export and identifies the exported file as tool_export.json.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained, fan-made source and is not an official developer publication.",
+        "This record preserves the SDK's report; it does not independently establish live-game behavior.",
+        "The cited path and export behavior may change with game updates; the source does not state an applicable game version."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Applicable game version is not specified by the cited source.",
+    "Retain as an attributed source report until independently checked or compared with other fan-made sources."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "note": "Added as a source-attributed report. No verification-status promotion and no source ranking."
+  }
+}
