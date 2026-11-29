@@ -558,6 +558,34 @@ for(const expected of vaultExpected){
  assert.equal(record.sourceRecord?.canonical,null);
  assert.equal(record.provenance[0]?.sourceType,'UNKNOWN');
  assert.equal(record.provenance[0]?.sdkVersion,'0.14.1');
+
+ // Preserve and validate the original SDK node and assertion provenance.
+ const sourceRecord=record.sourceRecord;
+ const sourceAssertion=sourceRecord?.sourceAssertion;
+ assert.equal(sourceRecord?.sourceNodeId,expected.staging.split('-assertion-')[0]);
+ assert.ok(sourceRecord?.sourceNodeSubject,'original SDK node subject must be preserved');
+ assert.ok(sourceRecord?.sourceNodeClaim,'original SDK node claim must be preserved');
+ assert.ok(Array.isArray(sourceRecord?.sourceNodeSources)&&sourceRecord.sourceNodeSources.length>0,
+   'original SDK node source list must be preserved');
+ assert.equal(sourceAssertion?.subject,expected.subject);
+ assert.equal(sourceAssertion?.predicate,expected.predicate);
+ assert.deepEqual(sourceAssertion?.value,expected.value);
+ assert.ok(['code','wiki','game'].includes(sourceAssertion?.provenance?.origin),
+   'raw SDK assertion origin must be preserved');
+ assert.ok(sourceAssertion?.provenance?.ref,'raw SDK assertion reference must be preserved');
+ assert.ok(sourceAssertion?.provenance?.verifiedAt,'raw SDK assertion verification date must be preserved');
+ assert.ok(sourceAssertion?.provenance?.readAgainstVersion||sourceAssertion?.provenance?.sourceVersion,
+   'raw SDK assertion game-version context must be preserved');
+ assert.equal(sourceAssertion?.verification??null,expected.verification,
+   'raw SDK assertion verification label must be preserved');
+
+ for(const source of sourceRecord.sourceNodeSources){
+   assert.ok(['code','wiki','game'].includes(source.origin),'raw SDK node source origin must be preserved');
+   assert.ok(source.ref,'raw SDK node source reference must be preserved');
+   assert.ok(source.verifiedAt,'raw SDK node source verification date must be preserved');
+   assert.ok(source.readAgainstVersion||source.sourceVersion,
+     'raw SDK node source game-version context must be preserved');
+ }
 }
 assert.equal(records.filter(record=>record.domain==='vault').length,22,'all 22 staged Vault assertions must have canonical source records');
 
