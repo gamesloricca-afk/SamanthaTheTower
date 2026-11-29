@@ -1,0 +1,46 @@
+{
+  "claimId": "GKB-RESEARCH-0031",
+  "domain": "research",
+  "subject": "lab.indexLayout — labCatalogEntryCount",
+  "claim": "TheTowerSDK Knowledge Graph contains a source assertion reporting lab.indexLayout.labCatalogEntryCount = 225.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "UNKNOWN",
+      "sourceName": "TheTowerSDK Knowledge Graph",
+      "sourceReference": "thetowersdk/knowledge-graph.json — lab.indexLayout.labCatalogEntryCount; staging record sdk-graph-node-000169-assertion-004",
+      "sourceVersion": "SDK knowledge graph v3",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-27",
+      "evidence": "The staged SDK review queue records sourceSubject=lab.indexLayout, sourcePredicate=labCatalogEntryCount, sourceValue=225, sourceVerification=null, decision=PENDING.",
+      "limitations": [
+        "SDK graph assertion; not independently verified in-game.",
+        "Raw SDK sourceVerification is preserved and not promoted to Samantha verificationStatus.",
+        "Staging record does not establish applicable game-version compatibility."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Transcription of one SDK graph assertion, not an independently verified mechanic.",
+    "Calculation, test method, and inclusion rules are not independently established.",
+    "No competing source claim is included here; that does not prove no conflicting community reports exist."
+  ],
+  "sourceRecord": {
+    "stagingRecordId": "sdk-graph-node-000169-assertion-004",
+    "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+    "sourceSubject": "lab.indexLayout",
+    "sourcePredicate": "labCatalogEntryCount",
+    "sourceValue": 225,
+    "sourceVerification": null,
+    "decision": "PENDING",
+    "canonical": null,
+    "sourceMetadataTreatment": "RAW_SOURCE_STATUS_PRESERVED_NOT_MAPPED_TO_SAMANTHA_VERIFICATION"
+  }
+}

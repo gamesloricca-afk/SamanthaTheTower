@@ -1,0 +1,46 @@
+{
+  "claimId": "GKB-RESEARCH-0042",
+  "domain": "research",
+  "subject": "lab.boost — costStepPerAlreadyBoostedLab",
+  "claim": "TheTowerSDK Knowledge Graph contains a source assertion reporting lab.boost.costStepPerAlreadyBoostedLab = 0.2.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "UNKNOWN",
+      "sourceName": "TheTowerSDK Knowledge Graph",
+      "sourceReference": "thetowersdk/knowledge-graph.json — lab.boost.costStepPerAlreadyBoostedLab; staging record sdk-graph-node-000173-assertion-003",
+      "sourceVersion": "SDK knowledge graph v3",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-27",
+      "evidence": "The staged SDK review queue records sourceSubject=lab.boost, sourcePredicate=costStepPerAlreadyBoostedLab, sourceValue=0.2, sourceVerification=\"verified_here\", decision=PENDING.",
+      "limitations": [
+        "SDK graph assertion; not independently verified in-game.",
+        "Raw SDK sourceVerification is preserved and not promoted to Samantha verificationStatus.",
+        "Staging record does not establish applicable game-version compatibility."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Transcription of one SDK graph assertion, not an independently verified mechanic.",
+    "Calculation, test method, and inclusion rules are not independently established.",
+    "No competing source claim is included here; that does not prove no conflicting community reports exist."
+  ],
+  "sourceRecord": {
+    "stagingRecordId": "sdk-graph-node-000173-assertion-003",
+    "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+    "sourceSubject": "lab.boost",
+    "sourcePredicate": "costStepPerAlreadyBoostedLab",
+    "sourceValue": 0.2,
+    "sourceVerification": "verified_here",
+    "decision": "PENDING",
+    "canonical": null,
+    "sourceMetadataTreatment": "RAW_SOURCE_STATUS_PRESERVED_NOT_MAPPED_TO_SAMANTHA_VERIFICATION"
+  }
+}

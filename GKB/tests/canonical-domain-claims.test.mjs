@@ -275,10 +275,34 @@ const researchExpected=[
     value: 6,
     verification: null,
     staging: "sdk-graph-node-000169-assertion-002"
-  }
+  },
+  {"id":"GKB-RESEARCH-0026","subject":"lab.slot","predicate":"maxConcurrent","value":5,"verification":null,"staging":"sdk-graph-node-000168-assertion-009"},
+  {"id":"GKB-RESEARCH-0027","subject":"lab.slot","predicate":"gemCostOfFifth","value":3000,"verification":null,"staging":"sdk-graph-node-000168-assertion-010"},
+  {"id":"GKB-RESEARCH-0028","subject":"lab.slot","predicate":"totalGemCostAllSlots","value":4900,"verification":null,"staging":"sdk-graph-node-000168-assertion-011"},
+  {"id":"GKB-RESEARCH-0029","subject":"lab.indexLayout","predicate":"namedLabCount","value":227,"verification":null,"staging":"sdk-graph-node-000169-assertion-001"},
+  {"id":"GKB-RESEARCH-0030","subject":"lab.indexLayout","predicate":"largestReservedRunLength","value":8,"verification":null,"staging":"sdk-graph-node-000169-assertion-003"},
+  {"id":"GKB-RESEARCH-0031","subject":"lab.indexLayout","predicate":"labCatalogEntryCount","value":225,"verification":null,"staging":"sdk-graph-node-000169-assertion-004"},
+  {"id":"GKB-RESEARCH-0032","subject":"lab.slot","predicate":"maxSlots","value":5,"verification":null,"staging":"sdk-graph-node-000170-assertion-001"},
+  {"id":"GKB-RESEARCH-0033","subject":"lab.slot","predicate":"gemsForEverySlot","value":4900,"verification":"verified_here","staging":"sdk-graph-node-000170-assertion-002"},
+  {"id":"GKB-RESEARCH-0034","subject":"lab.slot","predicate":"paidSlotCount","value":4,"verification":"verified_here","staging":"sdk-graph-node-000170-assertion-003"},
+  {"id":"GKB-RESEARCH-0035","subject":"lab.slot","predicate":"ladderLengthMatchesMaxSlots","value":true,"verification":"verified_here","staging":"sdk-graph-node-000170-assertion-004"},
+  {"id":"GKB-RESEARCH-0036","subject":"lab.slot","predicate":"gamevaultAgreesOnLadder","value":true,"verification":"verified_here","staging":"sdk-graph-node-000170-assertion-005"},
+  {"id":"GKB-RESEARCH-0037","subject":"lab.slot","predicate":"gamevaultAgreesOnTotal","value":4900,"verification":null,"staging":"sdk-graph-node-000170-assertion-006"},
+  {"id":"GKB-RESEARCH-0038","subject":"lab.rush","predicate":"goldBoxEfficiencyStep","value":0.015,"verification":"verified_here","staging":"sdk-graph-node-000172-assertion-001"},
+  {"id":"GKB-RESEARCH-0039","subject":"lab.rush","predicate":"costsGems","value":true,"verification":null,"staging":"sdk-graph-node-000172-assertion-002"},
+  {"id":"GKB-RESEARCH-0040","subject":"lab.boost","predicate":"boostTierCount","value":8,"verification":"verified_here","staging":"sdk-graph-node-000173-assertion-001"},
+  {"id":"GKB-RESEARCH-0041","subject":"lab.boost","predicate":"costsCells","value":true,"verification":null,"staging":"sdk-graph-node-000173-assertion-002"},
+  {"id":"GKB-RESEARCH-0042","subject":"lab.boost","predicate":"costStepPerAlreadyBoostedLab","value":0.2,"verification":"verified_here","staging":"sdk-graph-node-000173-assertion-003"},
+  {"id":"GKB-RESEARCH-0043","subject":"lab.boost","predicate":"allFiveLabsCostMultipleOfOne","value":7,"verification":"verified_here","staging":"sdk-graph-node-000173-assertion-004"},
+  {"id":"GKB-RESEARCH-0044","subject":"lab.boost","predicate":"gamevaultTopMultiplier","value":5,"verification":null,"staging":"sdk-graph-node-000173-assertion-005"},
+  {"id":"GKB-RESEARCH-0045","subject":"lab.boost","predicate":"ourTableDisagreesWithGamevault","value":true,"verification":"verified_here","staging":"sdk-graph-node-000173-assertion-006"},
+  {"id":"GKB-RESEARCH-0046","subject":"lab.boost","predicate":"pricesComeFromRemoteConfig","value":true,"verification":"verified_here","staging":"sdk-graph-node-000173-assertion-007"},
+  {"id":"GKB-RESEARCH-0047","subject":"lab","predicate":"unlockTier","value":1,"verification":null,"staging":"sdk-graph-node-000213-assertion-010"},
+  {"id":"GKB-RESEARCH-0048","subject":"lab","predicate":"unlockWave","value":30,"verification":null,"staging":"sdk-graph-node-000213-assertion-011"},
 ];
 const researchClaims=researchExpected.map(({id})=>byId.get(id));
-assert.ok(researchClaims.every(Boolean),'all twenty-five source-attributed Research claims must exist');
+assert.equal(researchClaims.length,48,'forty-eight source-attributed Research claims must be included');
+assert.ok(researchClaims.every(Boolean),'all forty-eight source-attributed Research claims must exist');
 for(let index=0;index<researchClaims.length;index++){
   const record=researchClaims[index];
   const expected=researchExpected[index];
@@ -293,6 +317,40 @@ for(let index=0;index<researchClaims.length;index++){
   assert.equal(record.sourceRecord?.stagingRecordId,expected.staging,'staging assertion reference must match the source queue');
   assert.equal(record.provenance[0]?.sourceType,'UNKNOWN','SDK source authority must not be inferred');
   assert.equal(record.provenance[0]?.sdkVersion,'0.14.1','pinned SDK version must be preserved');
+}
+
+const cardMasteryExpected=[
+  {
+    "id": "GKB-CARDS-AND-MASTERIES-0001",
+    "subject": "cardMastery.lab",
+    "predicate": "daysToMaxOneMastery",
+    "value": 562.5,
+    "verification": null,
+    "staging": "sdk-graph-node-000292-assertion-009"
+  },
+  {
+    "id": "GKB-CARDS-AND-MASTERIES-0002",
+    "subject": "cardMastery.lab",
+    "predicate": "daysAtLevel9",
+    "value": 104.17,
+    "verification": null,
+    "staging": "sdk-graph-node-000292-assertion-010"
+  }
+];
+for(const expected of cardMasteryExpected){
+ const record=byId.get(expected.id);
+ assert.ok(record,'Card Mastery lab source claim must exist: '+expected.id);
+ assert.equal(record.domain,'cards-and-masteries');
+ assert.equal(record.classification,'OBJECTIVE');
+ assert.equal(record.verificationStatus,'EXTERNAL-UNVERIFIED');
+ assert.equal(record.applicableGameVersion,null);
+ assert.equal(record.sourceRecord?.sourceSubject,expected.subject);
+ assert.equal(record.sourceRecord?.sourcePredicate,expected.predicate);
+ assert.deepEqual(record.sourceRecord?.sourceValue,expected.value);
+ assert.equal(record.sourceRecord?.sourceVerification,expected.verification);
+ assert.equal(record.sourceRecord?.stagingRecordId,expected.staging);
+ assert.equal(record.provenance[0]?.sourceType,'UNKNOWN');
+ assert.equal(record.provenance[0]?.sdkVersion,'0.14.1');
 }
 
 console.log(JSON.stringify({
