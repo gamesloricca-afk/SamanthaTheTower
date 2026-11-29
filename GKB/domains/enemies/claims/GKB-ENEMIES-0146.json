@@ -1,0 +1,61 @@
+{
+  "claimId": "GKB-ENEMIES-0146",
+  "domain": "enemies",
+  "subject": "Elite average cells higher tiers",
+  "claim": "In TheTowerSDK 0.14.1, above Tier 13, average elite cells use ELITE_CELL_TIER_ROWS; missing tiers fall back to the last row.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — enemy drops/resource economy",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/drops-wave-context.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "Audited source file src/mechanics/enemies/drops-wave-context.ts; blob SHA 4354600a1602a7d9215a6955b93df6778ecf16d6. Above Tier 13, average elite cells use ELITE_CELL_TIER_ROWS; missing tiers fall back to the last row.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external source, not an official developer publication.",
+        "This claim describes SDK 0.14.1 source behavior; live-game behavior has not been independently reproduced by Samantha.",
+        "Applicable game release version is UNKNOWN; SDK version 0.14.1 is recorded separately.",
+        "SDK tests were inspected but not executed for this import."
+      ]
+    },
+    {
+      "sourceType": "OTHER",
+      "sourceName": "Samantha GKB — Enemy Drops and Resource Economy SDK Source Audit, Batch 4",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/GKB/GKB/validation/ENEMY-DROPS-RESOURCE-ECONOMY-SDK-AUDIT-BATCH-4.md",
+      "sourceVersion": "Audit 2026-11-27",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "Batch 4 audit records: Above Tier 13, average elite cells use ELITE_CELL_TIER_ROWS; missing tiers fall back to the last row.",
+      "limitations": [
+        "Source review only; no live-game reproduction and SDK tests were not run."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "TheTowerSDK is a community-maintained external source, not an official developer publication.",
+    "This claim describes SDK 0.14.1 source behavior; live-game behavior has not been independently reproduced by Samantha.",
+    "Applicable game release version is UNKNOWN; SDK version 0.14.1 is recorded separately.",
+    "SDK tests were inspected but not executed for this import."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "auditReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/GKB/GKB/validation/ENEMY-DROPS-RESOURCE-ECONOMY-SDK-AUDIT-BATCH-4.md",
+    "auditDate": "2026-11-27",
+    "sourceBlobSha": "4354600a1602a7d9215a6955b93df6778ecf16d6",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "note": "Source-attributed SDK implementation claim; not promoted to VERIFIED and not generalized to all live-game behavior."
+  }
+}
