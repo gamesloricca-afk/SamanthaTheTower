@@ -1,0 +1,45 @@
+{
+  "claimId": "GKB-ENEMIES-1125",
+  "domain": "enemies",
+  "subject": "Fleet reward row Tier 22",
+  "claim": "The SDK data table assigns a Fleet reward of 2250 reroll shards and 13 module shards per module type at Tier 22.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — enemy resistance, enemy data, and input normalization",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "Direct inspection of src/data/enemies/data.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA 8a6d2934c0478d998d3fe5ddf24b00ad128832be.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
+        "This claim records the pinned SDK 0.14.1 source representation and is not independently verified against live-game behavior.",
+        "Applicable game release version is UNKNOWN; SDK version is recorded separately."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
+    "This claim records the pinned SDK 0.14.1 source representation and is not independently verified against live-game behavior.",
+    "Applicable game release version is UNKNOWN; SDK version is recorded separately."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-30",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "sourceBlobSha": "8a6d2934c0478d998d3fe5ddf24b00ad128832be",
+    "note": "Atomic extraction from pinned SDK source; no verification-status promotion or game-version inference."
+  }
+}

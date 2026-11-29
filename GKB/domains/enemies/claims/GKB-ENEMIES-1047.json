@@ -1,0 +1,45 @@
+{
+  "claimId": "GKB-ENEMIES-1047",
+  "domain": "enemies",
+  "subject": "Legacy HP milestone coefficient /107",
+  "claim": "The legacy HP milestone sum adds 0.1 × floor(wave / 107).",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — preserved legacy public enemy wave formulas",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/waves/reference/public-wave-formulas.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "Direct inspection of src/mechanics/waves/reference/public-wave-formulas.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA 94b07fa06a71cfc4ce335859d616d742948b28fb. The file identifies its upstream framework as tower-idle-toolkit/statFormula.ts.",
+      "limitations": [
+        "Historical community formula explicitly described by the SDK as pre-v22.6; it is not used for current live calculator output.",
+        "The SDK attributes this formula framework to tower-idle-toolkit/statFormula.ts by skye; independent live-game verification is not established.",
+        "Applicable game release version for the historical formula is not asserted."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Historical community formula explicitly described by the SDK as pre-v22.6; it is not used for current live calculator output.",
+    "The SDK attributes this formula framework to tower-idle-toolkit/statFormula.ts by skye; independent live-game verification is not established.",
+    "Applicable game release version for the historical formula is not asserted."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-30",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "sourceBlobSha": "94b07fa06a71cfc4ce335859d616d742948b28fb",
+    "note": "Historical formula evidence preserved separately from modern empirical scaling; no current-game applicability inferred."
+  }
+}

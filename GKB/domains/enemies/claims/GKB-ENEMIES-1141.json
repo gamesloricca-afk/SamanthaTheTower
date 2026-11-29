@@ -1,0 +1,45 @@
+{
+  "claimId": "GKB-ENEMIES-1141",
+  "domain": "enemies",
+  "subject": "Enemy drop tier selection parsing",
+  "claim": "computeTierNumber accepts a numeric tier or extracts digits from a string label, then clamps the result to the campaign tier range; an unparseable label defaults to Tier 1.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — enemy resistance, enemy data, and input normalization",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/drops-shared.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "Direct inspection of src/mechanics/enemies/drops-shared.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA bde76d5523c3a263fc936d33d6b2550264aa8c8c.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
+        "This claim records the pinned SDK 0.14.1 source representation and is not independently verified against live-game behavior.",
+        "Applicable game release version is UNKNOWN; SDK version is recorded separately."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
+    "This claim records the pinned SDK 0.14.1 source representation and is not independently verified against live-game behavior.",
+    "Applicable game release version is UNKNOWN; SDK version is recorded separately."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-30",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "sourceBlobSha": "bde76d5523c3a263fc936d33d6b2550264aa8c8c",
+    "note": "Atomic extraction from pinned SDK source; no verification-status promotion or game-version inference."
+  }
+}
