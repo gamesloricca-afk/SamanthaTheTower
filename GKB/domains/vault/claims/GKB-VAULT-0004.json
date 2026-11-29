@@ -40,6 +40,35 @@
     "sourceVerification": "verified_here",
     "decision": "PENDING",
     "canonical": null,
-    "sourceMetadataTreatment": "RAW_SOURCE_STATUS_PRESERVED_NOT_MAPPED_TO_SAMANTHA_VERIFICATION"
+    "sourceMetadataTreatment": "RAW_SOURCE_STATUS_PRESERVED_NOT_MAPPED_TO_SAMANTHA_VERIFICATION",
+    "sourceNodeId": "sdk-graph-node-000230",
+    "sourceNodeSubject": "vault",
+    "sourceNodeClaim": "Two key-purchased tech trees — Power for tower buffs, Harmony for non-tower and quality-of-life. Upgrades start at the bottom of each tree and branch upward.",
+    "sourceNodeSources": [
+      {
+        "origin": "wiki",
+        "ref": "The Vault",
+        "verifiedAt": "2026-08-16",
+        "readAgainstVersion": "v28.3.0"
+      },
+      {
+        "origin": "code",
+        "ref": "thetowersdk/data vault-tree",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      }
+    ],
+    "sourceAssertion": {
+      "subject": "vault.power.tier2",
+      "predicate": "keyCostMultiple",
+      "value": 2,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data vault-tree",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "verified_here"
+    }
   }
 }

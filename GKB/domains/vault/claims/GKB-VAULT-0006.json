@@ -40,6 +40,29 @@
     "sourceVerification": null,
     "decision": "PENDING",
     "canonical": null,
-    "sourceMetadataTreatment": "RAW_SOURCE_STATUS_PRESERVED_NOT_MAPPED_TO_SAMANTHA_VERIFICATION"
+    "sourceMetadataTreatment": "RAW_SOURCE_STATUS_PRESERVED_NOT_MAPPED_TO_SAMANTHA_VERIFICATION",
+    "sourceNodeId": "sdk-graph-node-000231",
+    "sourceNodeSubject": "vault.powerTree",
+    "sourceNodeClaim": "Tower-affecting vault nodes. Most have three tiers: tier 2 costs double the keys of tier 1 and tier 3 quadruple. Tier 2 unlocks at 15 tier-1 nodes; tier 3 at 30 tier-1 and 15 tier-2.",
+    "sourceNodeSources": [
+      {
+        "origin": "wiki",
+        "ref": "The Vault",
+        "verifiedAt": "2026-08-16",
+        "section": "The Vault",
+        "readAgainstVersion": "v28.3.0"
+      }
+    ],
+    "sourceAssertion": {
+      "subject": "vault.powerTree",
+      "predicate": "singleLevelUpgradeCount",
+      "value": 5,
+      "provenance": {
+        "origin": "wiki",
+        "ref": "The Vault",
+        "verifiedAt": "2026-08-16",
+        "readAgainstVersion": "v28.3.0"
+      }
+    }
   }
 }
