@@ -1,0 +1,47 @@
+{
+  "claimId": "GKB-ENEMIES-0684",
+  "domain": "enemies",
+  "subject": "DamageSource declared member catalog",
+  "claim": "The staged metadata record for type DamageSource declares the member names Projectile, Cannon, Orb, DeathRay, BlackHole, FlameBot, Swamp, LandMine, InnerLandMine, SmartMissile, ChainLightning, ChainLightningPlus, DeathWave, Thorn, SecondWindBlast, Nuke, EnergyNet, GuardianAttack, Impact, Ally, and Electron. Numeric assignments and kill-attribution behavior are not asserted.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "UNKNOWN",
+      "sourceName": "GRE Domain 02 Enemies metadata export (Assembly-CSharp.dll metadata v39)",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/8991fb9bcfbe309b4d41ec17b021886cec825e58/GRE/1/02_enemies.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "Directly recorded in GRE Domain 02 Enemies export at TestAccount commit 8991fb9bcfbe309b4d41ec17b021886cec825e58; source JSON blob SHA 4e2419bbb156bac83e343ffdc9a5a7dcff3ae4b0; binary identity SHA-256 8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c. Type/member declarations cross-referenced against the staged audit GRE-AUDIT-D02.",
+      "limitations": [
+        "Source origin and binary authenticity have not been independently established; sourceType remains UNKNOWN.",
+        "Metadata format v39 is not a verified game release version.",
+        "A metadata declaration establishes a recorded type/member name, not live runtime behavior or current-game usage.",
+        "Numeric enum assignments and decoded constants are intentionally excluded unless independently validated."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Source origin and binary authenticity have not been independently established; sourceType remains UNKNOWN.",
+    "Metadata format v39 is not a verified game release version.",
+    "A metadata declaration establishes a recorded type/member name, not live runtime behavior or current-game usage.",
+    "Numeric enum assignments and decoded constants are intentionally excluded unless independently validated."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sourceBranch": "TestAccount",
+    "sourceCommit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+    "sourceJsonBlobSha": "4e2419bbb156bac83e343ffdc9a5a7dcff3ae4b0",
+    "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+    "metadataFormatVersion": "v39",
+    "note": "Declaration-only extraction. No runtime mechanic, enum numeric value, or game release version inferred."
+  }
+}
