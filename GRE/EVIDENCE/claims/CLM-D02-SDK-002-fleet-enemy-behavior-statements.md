@@ -2,7 +2,7 @@
 
 - Claim ID: CLM-D02-SDK-002
 - Domain: 02 — Enemies
-- Subject: Fleet enemy resistances and targeting
+- Subject: Fleet enemy spawn, immunities, and targetability
 - Claim type: OBJECTIVE
 - Verification status: VERIFIED (SDK source contents only; gameplay proposition not independently verified)
 - Game version/build: UNKNOWN unless stated within the source text
