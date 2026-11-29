@@ -1,0 +1,45 @@
+{
+  "claimId": "GKB-ENEMIES-0655",
+  "domain": "enemies",
+  "subject": "HP tournament linear coefficients",
+  "claim": "TheTowerSDK 0.14.1 source behavior: Tournament HP linear slope is approximately 0.465 and intercept approximately 5.84.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — enemy level skip, enemy stats, fleet, and wave scaling",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/waves/scaling-regression-profile.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "Direct review of src/mechanics/waves/scaling-regression-profile.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA 131741c304644bc017c64216f87d25f65aa72717.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external dependency and is not an official developer publication.",
+        "This claim records pinned SDK 0.14.1 source behavior; independent reproduction in the live game has not been established.",
+        "Applicable game release version is UNKNOWN; SDK version is recorded separately."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "TheTowerSDK is a community-maintained external dependency and is not an official developer publication.",
+    "This claim records pinned SDK 0.14.1 source behavior; independent reproduction in the live game has not been established.",
+    "Applicable game release version is UNKNOWN; SDK version is recorded separately."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sourceBlobSha": "131741c304644bc017c64216f87d25f65aa72717",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "note": "Atomic source-derived statement; not promoted to VERIFIED."
+  }
+}

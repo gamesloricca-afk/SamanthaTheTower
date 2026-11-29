@@ -1,0 +1,45 @@
+{
+  "claimId": "GKB-ENEMIES-0516",
+  "domain": "enemies",
+  "subject": "ELS enhancement multiplier",
+  "claim": "TheTowerSDK 0.14.1 source behavior: ELS enhancement multiplier is 1 + nonnegative enhancement level × 0.01.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — enemy level skip, enemy stats, fleet, and wave scaling",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/level-skip.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "Direct review of src/mechanics/enemies/level-skip.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA 2702f1bc9d9f0a3dfc1c693848049a062e568d31.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external dependency and is not an official developer publication.",
+        "This claim records pinned SDK 0.14.1 source behavior; independent reproduction in the live game has not been established.",
+        "Applicable game release version is UNKNOWN; SDK version is recorded separately."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "TheTowerSDK is a community-maintained external dependency and is not an official developer publication.",
+    "This claim records pinned SDK 0.14.1 source behavior; independent reproduction in the live game has not been established.",
+    "Applicable game release version is UNKNOWN; SDK version is recorded separately."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sourceBlobSha": "2702f1bc9d9f0a3dfc1c693848049a062e568d31",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "note": "Atomic source-derived statement; not promoted to VERIFIED."
+  }
+}

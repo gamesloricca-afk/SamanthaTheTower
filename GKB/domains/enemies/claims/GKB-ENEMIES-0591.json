@@ -1,0 +1,45 @@
+{
+  "claimId": "GKB-ENEMIES-0591",
+  "domain": "enemies",
+  "subject": "Measured Basic kills",
+  "claim": "TheTowerSDK 0.14.1 source behavior: The SDK embedded save sample records 109691 Basic kills over waves 600–4875.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — enemy level skip, enemy stats, fleet, and wave scaling",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/type-mix.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "Direct review of src/mechanics/enemies/type-mix.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA 089b547b6c5e18f839ce0ef80b9bca7398dac66a.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external dependency and is not an official developer publication.",
+        "This claim records pinned SDK 0.14.1 source behavior; independent reproduction in the live game has not been established.",
+        "Applicable game release version is UNKNOWN; SDK version is recorded separately."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "TheTowerSDK is a community-maintained external dependency and is not an official developer publication.",
+    "This claim records pinned SDK 0.14.1 source behavior; independent reproduction in the live game has not been established.",
+    "Applicable game release version is UNKNOWN; SDK version is recorded separately."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sourceBlobSha": "089b547b6c5e18f839ce0ef80b9bca7398dac66a",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "note": "Atomic source-derived statement; not promoted to VERIFIED."
+  }
+}
