@@ -1,0 +1,47 @@
+{
+  "claimId": "GKB-ENEMIES-0212",
+  "domain": "enemies",
+  "subject": "Elite effective double probability",
+  "claim": "TheTowerSDK 0.14.1 implementation: The SDK combines EB mastery and chart double probability as EB + (1 − EB) × chartDouble.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — enemy spawn and coin economy implementation",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/elite-spawn-chance.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "Direct review of src/mechanics/enemies/elite-spawn-chance.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; blob SHA 317a4ccca9c7c0badd3244e42f4b244e6a27cc62. The SDK combines EB mastery and chart double probability as EB + (1 − EB) × chartDouble.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
+        "This claim describes pinned SDK 0.14.1 source behavior; Samantha has not independently reproduced it in the live game.",
+        "Applicable game release version is UNKNOWN; SDK version 0.14.1 is recorded separately. Claims explicitly marked v29 describe source annotations, not independent game-version verification.",
+        "Model calculations and source comments must not be treated as universal live-game facts without independent evidence."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
+    "This claim describes pinned SDK 0.14.1 source behavior; Samantha has not independently reproduced it in the live game.",
+    "Applicable game release version is UNKNOWN; SDK version 0.14.1 is recorded separately. Claims explicitly marked v29 describe source annotations, not independent game-version verification.",
+    "Model calculations and source comments must not be treated as universal live-game facts without independent evidence."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sourceBlobSha": "317a4ccca9c7c0badd3244e42f4b244e6a27cc62",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "note": "Imported as a source-attributed SDK implementation claim; no live-game verification or promotion to VERIFIED."
+  }
+}
