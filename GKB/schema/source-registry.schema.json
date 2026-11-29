@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://samantha.invalid/gkb/schema/source-registry.schema.json",
+  "title": "Samantha GKB Source Registry",
+  "description": "Stable identities and descriptive metadata for external sources. Registry membership does not rank sources or verify their game claims.",
+  "type": "object",
+  "required": [
+    "registryVersion",
+    "recordedAt",
+    "sources",
+    "comparisonPolicy"
+  ],
+  "properties": {
+    "registryVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recordedAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "sourceId",
+          "sourceName",
+          "sourceType",
+          "aliases",
+          "identityBasis",
+          "license",
+          "attribution"
+        ],
+        "properties": {
+          "sourceId": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "sourceName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceType": {
+            "enum": [
+              "OFFICIAL",
+              "COMMUNITY",
+              "PLAYER_TESTING",
+              "OTHER",
+              "UNKNOWN"
+            ]
+          },
+          "publisher": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "platform": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "canonicalReference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "identityBasis": {
+            "type": "string",
+            "minLength": 1
+          },
+          "license": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "attribution": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "comparisonPolicy": {
+      "type": "object",
+      "required": [
+        "rankSources",
+        "selectWinner",
+        "conflictHandling"
+      ],
+      "properties": {
+        "rankSources": {
+          "const": false
+        },
+        "selectWinner": {
+          "const": false
+        },
+        "conflictHandling": {
+          "const": "PRESERVE_AND_DISPLAY_SIDE_BY_SIDE"
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
