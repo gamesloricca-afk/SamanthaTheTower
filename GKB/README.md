@@ -119,6 +119,17 @@ npm run publish:canonical -- --publish ../staging/controlled-import-preview.json
 
 For a GRE preview, pass its `gre-controlled-import-preview.json` path instead. The report path must not already exist. The publisher accepts only the two generated preview formats, requires an embedded `APPROVE` decision, rebuilds the claim from its preserved staging record and review decision, validates the canonical schema, and never overwrites an existing claim ID. A label supplied for a registered domain is normalized to that domain's canonical ID while the submitted label is retained in `sourceRecord.publisherDomainMapping`. A successful structural publish does not promote `EXTERNAL-UNVERIFIED` to `VERIFIED`.
 
+### Canonical knowledge integrity audit
+
+Run a read-only structural audit of canonical claim files from `GKB/runtime`:
+
+```sh
+npm run audit:canonical-integrity
+npm run test:canonical-integrity-audit
+```
+
+The audit checks ten areas: JSON readability, canonical claim schema, unique claim IDs, domain/filename/storage mapping, provenance completeness, date and version context, self/duplicate references, unresolved references, conflict-group consistency, and canonical storage layout. Storage checks include symbolic-link domain/claims directories, nested claim folders, and non-JSON files in canonical claim folders. Findings are classified as `ERROR`, `WARNING`, or `INFO`. Missing optional source metadata is reported as a warning; an unknown game version (including an explicit `null`) is reported as an informational knowledge gap. Differing conflict statuses or notes are reported side by side as review findings, not automatically reconciled. The command is read-only and does not edit claims, select a fan-made source, resolve conflicts, or promote verification status. A non-zero exit code indicates structural errors; warnings remain visible in the JSON report.
+
 ### Consolidated validation
 
 Run every package `test:*` script in deterministic order with one command, from `GKB/runtime`:
