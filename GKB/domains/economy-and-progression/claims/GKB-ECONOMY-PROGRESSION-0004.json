@@ -1,0 +1,43 @@
+{
+  "claimId": "GKB-ECONOMY-PROGRESSION-0004",
+  "domain": "economy-and-progression",
+  "subject": "economy.currency-source-reports",
+  "claim": "TheTowerSDK describes stones as coming almost entirely from tournaments, medals as coming from events, and keys as coming from tournaments.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/main/src/knowledge/compartments/meta-game.ts",
+      "sourceVersion": null,
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "The SDK module introduction describes the currency routes as: stones almost entirely from tournaments, medals only from events, and keys only from tournaments.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained, fan-made source and is not an official developer publication.",
+        "This record preserves the SDK's report; it does not independently establish live-game behavior.",
+        "The statement is intentionally attributed to TheTowerSDK; the wording 'almost entirely' is retained and not converted into an exclusive-source rule.",
+        "Other fan-made sources may report additional or different acquisition routes; preserve those separately if found."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Applicable game version is not specified by the cited source.",
+    "Retain as an attributed source report until independently checked or compared with other fan-made sources."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-29",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "note": "Added as a source-attributed report. No verification-status promotion and no source ranking."
+  }
+}
