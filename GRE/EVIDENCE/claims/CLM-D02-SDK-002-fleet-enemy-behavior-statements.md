@@ -13,7 +13,7 @@
 
 ## Claim content
 
-TheTowerSDK 0.14.1 file src/data/enemies/data.ts publishes FLEET_ENEMY_FACTS stating that Fleet enemies appear naturally at Tier 14 and above and at very high waves on lower tiers; are immune to orbs, death ray, shockwave, knockback, Black Hole damage, and Black Hole pull; have 85% thorns resistance and 50% resistance to several stun and slow effects; and can be targeted by tower attacks (v28.3+).
+TheTowerSDK 0.14.1 file src/data/enemies/data.ts publishes FLEET_ENEMY_FACTS stating that Fleet enemies appear naturally at Tier 14 and above and at very high waves on lower tiers; are immune to orbs, death ray, shockwave, knockback, Black Hole damage, and Black Hole pull; and can be targeted by tower attacks (v28.3+).
 
 ## Evidence
 
@@ -22,7 +22,7 @@ TheTowerSDK 0.14.1 file src/data/enemies/data.ts publishes FLEET_ENEMY_FACTS sta
 
 ## Limitations
 
-This claim records the SDK's published text only. The phrase 'several stun and slow effects' does not identify each effect. The version qualifier v28.3+ is attached only to tower-targetability in the source text; do not extend it to all statements. No independent live-game validation was performed.
+This claim records the SDK's published text only. The version qualifier v28.3+ is attached only to tower-targetability in the source text; do not extend it to all statements. Resistance statements are separated into CLM-D02-SDK-006. No independent live-game validation was performed.
 
 ## Samantha interpretation
 
