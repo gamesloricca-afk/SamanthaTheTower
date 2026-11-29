@@ -1,12 +1,12 @@
 {
-  "mapVersion": "1.1.0",
+  "mapVersion": "1.2.0",
   "documentId": "Samantha-GKB-Architecture-Map",
   "purpose": "Machine-readable map of the current Samantha Game Knowledge Base repository: ownership, files, data flow, validation boundaries, and operating rules.",
   "snapshot": {
     "repository": "gamesloricca-afk/SamanthaTheTower",
     "branch": "GKB",
     "inspectedAt": "2026-11-29",
-    "scope": "Architecture map refreshed to define GKB as the central integration hub and distinguish existing repository flows from planned system integrations.",
+    "scope": "Operational architecture baseline: documents ownership, storage classes, lifecycle gates, adapter responsibilities, canonical write boundary, retrieval behavior, integration contracts, and staged development priorities. Implementation claims are limited to inspected repository artifacts.",
     "mainBranchModified": false
   },
   "principles": {
@@ -332,6 +332,257 @@
         }
       ],
       "canonicalWritePolicy": "Connected systems do not write directly to canonical domain files. Only GKB's explicit publisher may write approved, schema-valid canonical claims."
+    },
+    "storageModel": {
+      "principle": "File-backed, Git-versioned knowledge storage. The inspected implementation does not define a database service.",
+      "areas": [
+        {
+          "path": "GKB/domains/",
+          "class": "CANONICAL_KNOWLEDGE",
+          "writePolicy": "Only explicit canonical publisher writes approved claim files; one JSON file per claim under a registered domain.",
+          "readBy": "canonical-search and canonical-integrity-audit",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "path": "GKB/domains/canonical-domain-registry.json",
+          "class": "CANONICAL_TAXONOMY",
+          "writePolicy": "Maintained registry of Samantha-owned domain IDs and labels.",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "path": "GKB/sources/source-registry.json",
+          "class": "SOURCE_IDENTITY_REGISTRY",
+          "writePolicy": "Maintained source identity records; page/post references remain claim-level provenance.",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "path": "GKB/sources/origin-registry.json",
+          "class": "SOURCE_ORIGIN_COMPATIBILITY",
+          "writePolicy": "Records inspected upstream origin vocabularies and compatibility observations; does not auto-map semantics.",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "path": "GKB/sources/sdk-import-baseline.json",
+          "class": "SDK_TECHNICAL_BASELINE",
+          "writePolicy": "Records pinned SDK/graph baseline and technical fingerprints; not a claim that game mechanics are correct.",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "path": "GKB/staging/snapshots/",
+          "class": "IMMUTABLE_RUN_MANIFESTS",
+          "writePolicy": "Run-specific manifests; existing run IDs cannot be overwritten by persistent staging store.",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "path": "GKB/staging/objects/",
+          "class": "CONTENT_ADDRESSED_STAGING_OBJECTS",
+          "writePolicy": "Deduplicated JSON objects named by stable SHA-256 payload digest; raw hashes and byte counts remain in manifests.",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "path": "GKB/staging/gre-source-snapshot/ and GKB/staging/gre-domain-*/",
+          "class": "GRE_SOURCE_AND_CANDIDATE_STAGING",
+          "writePolicy": "Preserve source snapshots, source notes, candidate claims, audit records, and manifests; not canonical storage.",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "path": "GKB/staging/gre-review/",
+          "class": "REVIEW_WORKSPACE",
+          "writePolicy": "Append-only reviewer decision logs and review metadata; approval alone does not publish canonical claims.",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "path": "GKB/reports/",
+          "class": "GENERATED_REPORTS",
+          "writePolicy": "Validation and publishing reports; reports are not canonical claims.",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "path": "GKB/validation/",
+          "class": "DESIGN_AUDIT_AND_EVIDENCE_DOCUMENTS",
+          "writePolicy": "Human-readable phase reports, source audits, evidence reviews, and integration designs; not automatically canonical claims.",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "path": "GKB/tests/",
+          "class": "TEST_FIXTURES_AND_REGRESSION_TESTS",
+          "writePolicy": "Tests and fixtures; test fixtures are not canonical claims.",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "path": "GKB/runtime/",
+          "class": "EXECUTION_ENVIRONMENT",
+          "writePolicy": "Pinned package manifest and lockfile; no player knowledge database.",
+          "status": "IMPLEMENTED"
+        }
+      ],
+      "claimStorageConvention": {
+        "pattern": "GKB/domains/{domainId}/claims/{claimId}.json",
+        "identity": "claimId is globally unique across canonical files.",
+        "domain": "Claim domain must match both registered domain ID and containing domain directory.",
+        "status": "Implemented by publisher/search/integrity checks for their respective operations; repository-wide consistency depends on running validation."
+      },
+      "stagingSnapshotModel": {
+        "format": "SAMANTHA_GKB_STAGING_SNAPSHOT",
+        "objectAddressing": "SHA-256 of normalized JSON payload excluding generatedAt, retrievedAt, and importedAt fields.",
+        "integrity": "Manifest retains raw SHA-256 and raw byte count alongside stable content SHA-256 and object path.",
+        "immutability": "A run directory cannot be overwritten; latest-snapshot.json points to the latest run.",
+        "limitation": "This persistent snapshot adapter covers the listed SDK staging outputs; it is not a universal database abstraction for every GKB source."
+      },
+      "versionControl": "Git history tracks committed files and reviewer decisions. The map does not define an independent database transaction or automated backup service."
+    },
+    "operationalModel": {
+      "systemOfRecord": "Canonical claim JSON files under GKB/domains/{domainId}/claims/ are the system of record for approved universal knowledge claims.",
+      "lifecycle": [
+        {
+          "step": 1,
+          "name": "COLLECT",
+          "purpose": "Obtain source material through an inspected source or supported adapter.",
+          "output": "Source artifact or upstream record",
+          "gate": "Record source identity and retrieval context where available."
+        },
+        {
+          "step": 2,
+          "name": "STAGE",
+          "purpose": "Preserve upstream payloads, identifiers, source context, versions, and unknown fields in source-specific staging formats.",
+          "output": "Staging envelope, snapshot manifest, and/or content-addressed object",
+          "gate": "Staging records are not canonical claims."
+        },
+        {
+          "step": 3,
+          "name": "INSPECT_AND_TRIAGE",
+          "purpose": "Check structure, schema compatibility, source-origin labels, provenance completeness, references, and evidence traceability.",
+          "output": "Inspection/triage report and review packet",
+          "gate": "Automated checks establish only the properties they test; they do not establish mechanics truth."
+        },
+        {
+          "step": 4,
+          "name": "HUMAN_REVIEW",
+          "purpose": "Assess each candidate statement, its source context, limitations, version scope, and disagreements.",
+          "output": "Append-only APPROVE, REJECT, or DEFER decision where supported",
+          "gate": "Conflicting fan-made statements remain separately represented; no automatic winner."
+        },
+        {
+          "step": 5,
+          "name": "CONTROLLED_PREVIEW",
+          "purpose": "Normalize reviewed input into canonical claim shape and validate schema/domain mapping without writing canonical files.",
+          "output": "Non-writing controlled-import preview",
+          "gate": "Preview must preserve source staging record and explicit review decision."
+        },
+        {
+          "step": 6,
+          "name": "EXPLICIT_PUBLISH",
+          "purpose": "Rebuild approved claims from source staging data and reviewer decision, validate schema/domain, prevent duplicate IDs/overwrite, and write canonical claim files.",
+          "output": "Canonical claim files and publish report",
+          "gate": "Explicit publisher invocation required; max 25 claims per batch; publishing does not promote verification status."
+        },
+        {
+          "step": 7,
+          "name": "INTEGRITY_AUDIT",
+          "purpose": "Read canonical storage and report structural, provenance, version, reference, conflict-group, and layout findings.",
+          "output": "Read-only integrity report",
+          "gate": "Audit reports; it does not repair, resolve conflicts, or modify claims."
+        },
+        {
+          "step": 8,
+          "name": "RETRIEVE",
+          "purpose": "Search canonical claims and return relevant claim/provenance/conflict context to a caller.",
+          "output": "Read-only search result envelope",
+          "gate": "Staging, review queues, previews, and reports are excluded."
+        }
+      ],
+      "reviewDecisionSemantics": {
+        "values": [
+          "APPROVE",
+          "REJECT",
+          "DEFER"
+        ],
+        "history": "Append-only decision log; latest decision per staging record controls preview eligibility while earlier decisions remain historical.",
+        "approvalMeaning": "Permission to include a reviewed candidate in a controlled preview, not a declaration that the game mechanic is VERIFIED.",
+        "conflictHandling": "A conflict envelope is not itself publishable as one winning claim; individual source statements remain separately reviewable."
+      },
+      "verificationSeparation": "Structural validity, source-origin compatibility, evidence-link traceability, human approval, and game-mechanics verification are distinct concepts."
+    },
+    "processingResponsibilities": {
+      "sourceRegistry": "Identifies source families/platforms; claim provenance retains exact page/post/file references and versions.",
+      "originRegistry": "Records upstream origin vocabularies and observed compatibility; automatic semantic equivalence/mapping is not assumed.",
+      "stagingAdapters": "Translate external payloads into source-specific staging envelopes while retaining raw/source records and unknown information.",
+      "triageAndEvidenceTools": "Produce structural readiness, source-link traceability, and navigation aids; they do not make semantic truth decisions.",
+      "reviewTools": "Record reviewer-authored decisions and generate packets/queues; decision logs preserve history.",
+      "normalizers": "Build canonical claim candidates from reviewed staging envelopes and explicit decisions.",
+      "previewAdapters": "Create non-writing preview artifacts and validate the proposed canonical shape.",
+      "canonicalPublisher": "Only authorized canonical write boundary; validates, refuses duplicate IDs/overwrites, and emits a report.",
+      "integrityAudit": "Read-only canonical consistency report.",
+      "canonicalSearch": "Read-only search of canonical domain claim files only.",
+      "validationRunner": "Executes package test:* scripts in deterministic order; testing does not publish knowledge."
+    },
+    "retrievalContract": {
+      "currentInterface": "Read-only Node.js CLI/module over canonical JSON claim files.",
+      "filters": [
+        "query",
+        "domain",
+        "subject",
+        "source",
+        "status",
+        "classification",
+        "gameVersion",
+        "conflictId",
+        "relationshipType",
+        "relatedClaimId",
+        "limit",
+        "offset"
+      ],
+      "resultContext": [
+        "claimId",
+        "domain",
+        "subject",
+        "claim",
+        "classification",
+        "verificationStatus",
+        "applicableGameVersion",
+        "complete provenance array",
+        "conflict",
+        "relatedClaims",
+        "relationships",
+        "limitations",
+        "canonical file path"
+      ],
+      "conflictPresentation": "Search returns conflictGroups containing the canonical claims associated with each conflict ID, including context claims that did not match the search filters.",
+      "excludedStores": [
+        "staging",
+        "review queues",
+        "controlled previews",
+        "reports"
+      ],
+      "knownProjectionLimitations": [
+        "The search projection does not return top-level sourceRecord, legacyEvidenceStatus, supersedesClaimIds, or arbitrary unknown top-level claim fields, even though the canonical schema allows additional properties.",
+        "The complete provenance objects are returned, including unknown provenance fields; this does not imply preservation of every top-level claim field in search output.",
+        "Relationship traversal is not part of this canonical-search module; a separate branch has experimental traversal work and is not part of this GKB branch baseline.",
+        "No complete Samantha application/runtime retrieval contract is established by the inspected repository."
+      ],
+      "readOnly": true,
+      "winnerSelection": false
+    },
+    "integrationContractTemplate": {
+      "requiredDescription": [
+        "system owner",
+        "integration direction",
+        "purpose",
+        "input format and schema/version",
+        "output format and schema/version",
+        "source identity and provenance mapping",
+        "game/source/SDK version separation",
+        "unknown-field preservation behavior",
+        "validation and review gates",
+        "canonical write permission",
+        "failure and retry behavior",
+        "test coverage",
+        "implementation status"
+      ],
+      "defaultWritePermission": "No connected system writes canonical domain files directly.",
+      "defaultInboundRoute": "External system -> source-specific staging -> structural/provenance checks -> human review -> non-writing preview -> explicit GKB publisher.",
+      "defaultOutboundRoute": "Caller -> read-only canonical retrieval -> claim plus provenance/status/version/conflict context.",
+      "plannedConnectorsMustNotBePresentedAsImplemented": true
     }
   },
   "dataFlows": [
@@ -416,14 +667,104 @@
     "testMeaningfulChanges": true,
     "preserveExistingConventions": true,
     "mainBranchRequiresExplicitAuthorization": true,
-    "mapMaintenance": "Update this map when directories, schemas, adapter responsibilities, data flows, or validation entry points materially change."
+    "mapMaintenance": "Update this map when directories, schemas, adapter responsibilities, data flows, or validation entry points materially change.",
+    "mapVersioning": "Increment mapVersion when operational responsibilities, storage, lifecycle, interfaces, or integration status materially change. Keep repository inspection date separate from game version and SDK version.",
+    "evidenceLabels": [
+      "VERIFIED",
+      "INFERRED",
+      "HYPOTHESIS",
+      "NOT TESTED",
+      "BLOCKED"
+    ],
+    "integrationStatusLabels": [
+      "IMPLEMENTED",
+      "PARTIAL",
+      "PLANNED",
+      "NOT_VERIFIED"
+    ],
+    "documentationRule": "For each component, distinguish observed implementation, intended contract, and unresolved gap. Do not infer runtime behavior from filenames alone.",
+    "recommendationRegister": "Record new architectural recommendations in REL/README.md before treating them as accepted direction."
   },
   "knownGapsAtSnapshot": [
-    "The 20-domain registry is broader than the currently populated canonical claim directories.",
-    "Most registered domains do not yet have individual canonical claim records.",
-    "This map describes the observed repository structure; it does not assert that every adapter has been independently re-tested during this map change.",
-    "No new database service or player-facing UI is defined by this architecture map.",
-    "The GKB central integration-hub role is now an architectural decision, but SJI/PAI, SCII, and XLSX Reader connectors/contracts are planned and have not been verified as implemented.",
-    "Samantha has repository-level canonical search capability; a complete application-level integration contract is not established by this map."
+    "The 20-domain registry is broader than the currently populated canonical claim directories; only game-fundamentals, enemies, and economy-and-progression contain individual canonical claim files in this inspected tree.",
+    "The current canonical claim library is an initial sample, not comprehensive coverage of all game systems.",
+    "The persistent content-addressed snapshot adapter covers the listed SDK staging outputs; GRE staging uses separate source/candidate structures and review artifacts.",
+    "The canonical search projection omits some top-level canonical fields, including sourceRecord and arbitrary unknown top-level properties; complete provenance objects are returned.",
+    "The current canonical search module does not implement relationship graph traversal.",
+    "SJI/PAI, SCII, and XLSX Reader connectors/contracts are planned and are not verified as implemented in this branch.",
+    "Samantha has repository-level CLI/module search capability; a complete application-level integration contract is not established.",
+    "The inspected repository defines no dedicated database service or player-facing application UI.",
+    "This map update is a documentation change; the GKB test suite and current CI head have not been executed as part of this update."
+  ],
+  "developmentRoadmap": [
+    {
+      "phase": "A",
+      "name": "Architecture baseline",
+      "goal": "Keep ownership, storage, lifecycle, component responsibilities, retrieval behavior, and integration boundaries accurate.",
+      "status": "DOCUMENTED_IN_MAP",
+      "exitCriteria": [
+        "All documented paths verified against repository tree",
+        "Implemented and planned integrations clearly separated",
+        "Storage classes and canonical write boundary explained"
+      ]
+    },
+    {
+      "phase": "B",
+      "name": "Canonical data foundation",
+      "goal": "Populate canonical domains incrementally with reviewed, source-attributed claims.",
+      "status": "IN_PROGRESS",
+      "exitCriteria": [
+        "Claim IDs unique",
+        "Domain/file mapping valid",
+        "Provenance and applicable game version captured when available",
+        "Conflicts preserved side by side",
+        "No bulk import without review"
+      ]
+    },
+    {
+      "phase": "C",
+      "name": "Operational reliability",
+      "goal": "Keep staging, publishing, integrity audit, and validation reproducible.",
+      "status": "PARTIAL_IMPLEMENTATION",
+      "exitCriteria": [
+        "Current branch CI verified",
+        "Storage and projection gaps documented or fixed",
+        "Reports and snapshots traceable to source runs"
+      ]
+    },
+    {
+      "phase": "D",
+      "name": "Retrieval contract",
+      "goal": "Provide bounded read-only claim retrieval without losing material context.",
+      "status": "PARTIAL_IMPLEMENTATION",
+      "exitCriteria": [
+        "Preserve complete canonical claim fields in retrieval output or explicitly version/document a projection",
+        "Bounded relationship traversal contract reviewed",
+        "Missing references and truncation surfaced"
+      ]
+    },
+    {
+      "phase": "E",
+      "name": "External integrations",
+      "goal": "Connect SJI/PAI, SCII, XLSX Reader, and Samantha through explicit contracts.",
+      "status": "PLANNED",
+      "exitCriteria": [
+        "Each connector has input/output schemas",
+        "Ownership boundaries tested",
+        "No direct cross-system canonical writes",
+        "Integration tests and versioned contract documented"
+      ]
+    },
+    {
+      "phase": "F",
+      "name": "Player-facing knowledge experience",
+      "goal": "Expose simple source-aware answers without overwhelming players.",
+      "status": "NOT_STARTED",
+      "exitCriteria": [
+        "Simple conflict side-by-side presentation",
+        "Source and version context visible",
+        "Unknown and limitations stated clearly"
+      ]
+    }
   ]
 }
