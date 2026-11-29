@@ -64,7 +64,7 @@ const duplicateReport=publishCanonicalPreview({preview:duplicateBatch,domainsRoo
 assert.equal(duplicateReport.summary.rejected,2,'all duplicate IDs in one batch are rejected together');
 assert.equal(fs.readdirSync(path.join(domainsRoot,'enemies','claims')).length,1);
 
-const snapshot=path.resolve(here,'../staging/gre-source-snapshot/TestAccount-62ae508f');
+const snapshot=path.resolve(here,'../staging/gre-source-snapshot/TestAccount-b338cc2b');
 const greStaging=buildGreStaging({snapshotDir:snapshot,retrievedAt:'2026-11-27'});
 const greRecord=greStaging.records.find(item=>item.recordKind==='GRE_CLAIM'&&item.sourceClaimId==='CLM-D04-DR-002');
 const greDecision={
