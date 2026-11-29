@@ -1,12 +1,12 @@
 {
-  "mapVersion": "1.0.0",
+  "mapVersion": "1.1.0",
   "documentId": "Samantha-GKB-Architecture-Map",
   "purpose": "Machine-readable map of the current Samantha Game Knowledge Base repository: ownership, files, data flow, validation boundaries, and operating rules.",
   "snapshot": {
     "repository": "gamesloricca-afk/SamanthaTheTower",
     "branch": "GKB",
     "inspectedAt": "2026-11-29",
-    "scope": "Repository structure observed on GKB before this map was added.",
+    "scope": "Architecture map refreshed to define GKB as the central integration hub and distinguish existing repository flows from planned system integrations.",
     "mainBranchModified": false
   },
   "principles": {
@@ -26,7 +26,10 @@
       "SJI_PAI": "Player account JSON and account-specific information; do not promote into universal GKB without review.",
       "PPI": "Player configurations and presets.",
       "PER": "Player-specific experiments and their conditions.",
-      "GRE": "Inspection of available game-related source code and metadata; static inspection does not itself prove live-game behavior."
+      "GRE": "Inspection of available game-related source code and metadata; static inspection does not itself prove live-game behavior.",
+      "SCII": "Conversation indexing and knowledge extraction; extracted material is a candidate input to GKB, not canonical knowledge by default.",
+      "XLSX_Reader": "Spreadsheet ingestion and analysis; imported content retains workbook/sheet/cell provenance and enters GKB through a controlled adapter path.",
+      "Samantha": "Consumes GKB canonical knowledge and its provenance/conflict context; GKB remains the universal knowledge system of record."
     }
   },
   "architecture": {
@@ -269,6 +272,66 @@
         }
       ],
       "rule": "Check the latest relevant workflow run before reporting test status."
+    },
+    "integrationHub": {
+      "role": "Central integration hub for universal The Tower game knowledge, source evidence, provenance, validation, canonical storage, and read-only retrieval.",
+      "ownershipBoundary": "GKB owns universal game knowledge only. Connected systems retain ownership of their native/account/player-specific data.",
+      "integrationPrinciples": [
+        "Connect systems through explicit, documented adapters or contracts rather than direct cross-system writes.",
+        "Preserve original source identity, references, versions, dates, evidence, limitations, and unknown fields wherever practical.",
+        "Route inbound material to staging first; canonical publication remains an explicit reviewed operation.",
+        "Keep account-specific SJI/PAI data, player presets, and player experiments outside universal canonical claims unless independently reviewed and approved.",
+        "Return canonical claims with provenance, verification status, applicable game version, and relevant disagreements.",
+        "Display conflicting fan-made reports side by side; do not rank sources or select a winner.",
+        "Label each integration as implemented, partial, planned, or unverified; do not imply a planned connector exists."
+      ],
+      "integrations": [
+        {
+          "system": "TheTowerSDK@0.14.1",
+          "direction": "inbound",
+          "purpose": "External knowledge, catalogs, graph assertions, relationships, and supported mechanics surfaces.",
+          "status": "EXISTING_REPOSITORY_ADAPTERS",
+          "path": "SDK inspection -> SDK staging/mapping -> provenance and structural triage -> human review -> controlled preview -> explicit canonical publisher."
+        },
+        {
+          "system": "GRE",
+          "direction": "inbound",
+          "purpose": "Source-code and metadata inspection evidence and candidate claims.",
+          "status": "EXISTING_REPOSITORY_ADAPTERS",
+          "path": "GRE source snapshot -> GRE staging -> candidate triage/evidence packet -> human review -> controlled preview -> explicit canonical publisher.",
+          "limitation": "Static inspection and metadata do not by themselves prove live-game behavior."
+        },
+        {
+          "system": "SJI/PAI",
+          "direction": "bidirectional_contract_target",
+          "purpose": "SJI/PAI may query GKB for universal mechanics when interpreting account data; account JSON and account-derived facts remain owned by SJI/PAI.",
+          "status": "PLANNED_NOT_VERIFIED",
+          "path": "SJI/PAI request -> GKB read-only canonical retrieval -> claims with provenance/status/version/conflict context."
+        },
+        {
+          "system": "SCII",
+          "direction": "inbound_candidate",
+          "purpose": "Conversation-derived candidate knowledge with conversation/source traceability.",
+          "status": "PLANNED_NOT_VERIFIED",
+          "path": "SCII extraction -> GKB staging -> provenance and evidence review -> controlled preview -> explicit canonical publisher."
+        },
+        {
+          "system": "XLSX Reader",
+          "direction": "inbound_candidate",
+          "purpose": "Spreadsheet-derived candidate knowledge while retaining workbook, sheet, cell/range, and source-version context when available.",
+          "status": "PLANNED_NOT_VERIFIED",
+          "path": "XLSX Reader output -> GKB staging adapter -> structural/provenance checks -> human review -> controlled preview -> explicit canonical publisher."
+        },
+        {
+          "system": "Samantha",
+          "direction": "outbound_read",
+          "purpose": "Use canonical GKB knowledge in answers and expose provenance, uncertainty, and source disagreements.",
+          "status": "PARTIAL_REPOSITORY_CAPABILITY",
+          "path": "Samantha request -> canonical search/retrieval -> matching claims and provenance/conflict context.",
+          "limitation": "A complete application-level Samantha integration contract is not established by the inspected map."
+        }
+      ],
+      "canonicalWritePolicy": "Connected systems do not write directly to canonical domain files. Only GKB's explicit publisher may write approved, schema-valid canonical claims."
     }
   },
   "dataFlows": [
@@ -359,6 +422,8 @@
     "The 20-domain registry is broader than the currently populated canonical claim directories.",
     "Most registered domains do not yet have individual canonical claim records.",
     "This map describes the observed repository structure; it does not assert that every adapter has been independently re-tested during this map change.",
-    "No new database service or player-facing UI is defined by this architecture map."
+    "No new database service or player-facing UI is defined by this architecture map.",
+    "The GKB central integration-hub role is now an architectural decision, but SJI/PAI, SCII, and XLSX Reader connectors/contracts are planned and have not been verified as implemented.",
+    "Samantha has repository-level canonical search capability; a complete application-level integration contract is not established by this map."
   ]
 }
