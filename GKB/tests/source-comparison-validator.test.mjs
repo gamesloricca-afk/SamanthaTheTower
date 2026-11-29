@@ -17,6 +17,16 @@ assert.ok(report.provenanceWarningCount > 0);
 assert.ok(report.provenanceWarnings.some(item => item.field === 'provenance.publicationDate'));
 assert.ok(report.provenanceWarnings.some(item => item.field === 'applicableGameVersion'));
 
+const multiSource = structuredClone(fixture);
+multiSource.claims[0].provenance.push({ sourceType: 'COMMUNITY', sourceName: 'Second source', sourceReference: null, sourceVersion: null, publicationDate: null, retrievedAt: null });
+const multiSourceReport = await validateSourceComparison(multiSource);
+assert.ok(multiSourceReport.provenanceWarnings.some(item => item.sourceIndex === 1 && item.sourceName === 'Second source' && item.field === 'provenance.sourceReference'));
+
+const wrongConflictGroup = structuredClone(fixture);
+wrongConflictGroup.claims[0].conflict.relatedClaimIds.push('GKB-FETCH-CPM-REDDIT-001');
+const wrongConflictReport = await validateSourceComparison(wrongConflictGroup);
+assert.ok(wrongConflictReport.errors.some(error => error.includes('belongs to a different conflict')));
+
 const broken = structuredClone(fixture);
 broken.claims[0].provenance[0].sourceName = '';
 const brokenReport = await validateSourceComparison(broken);

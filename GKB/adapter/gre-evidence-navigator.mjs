@@ -49,7 +49,7 @@ function greClaimEntry(record, staging, sourceMap = new Map()) {
     sourceVerificationLabel: record.sourceVerificationLabel ?? null,
     verificationStatus: 'EXTERNAL-UNVERIFIED',
     sourceIds: record.sourceReferences ?? [],
-    sources: (record.resolvedSources ?? (record.sourceReferences ?? []).map(id => sourceMap.get(id)).filter(Boolean)).map(source => ({
+    sources: ((Array.isArray(record.resolvedSources) && record.resolvedSources.length > 0) ? record.resolvedSources : (record.sourceReferences ?? []).map(id => sourceMap.get(id)).filter(Boolean)).map(source => ({
       sourceId: source.sourceId ?? null,
       sourceName: source.sourceName ?? null,
       sourceType: source.sourceType ?? 'UNKNOWN',
@@ -265,41 +265,70 @@ export function buildEvidenceIndex({ greStaging = null, sdkAssertions = null, sd
   };
 }
 
-export function searchEvidence(index, { query = '', sourceFamily = '', domain = '', limit = 100 } = {}) {
+export function searchEvidence(index, { query = '', sourceFamily = '', domain = '', limit = 100, offset = 0 } = {}) {
   const q = norm(query), family = norm(sourceFamily), d = norm(domain);
-  if (!q) return { results: [], message: 'A non-empty query is required.' };
-  const results = index.entries.filter(entry => {
+  if (!q) return { results: [], totalMatches: 0, resultCount: 0, message: 'A non-empty query is required.' };
+  const terms = q.split(/\s+/).filter(Boolean);
+  const matches = index.entries.filter(entry => {
+    const sourceDetails = (entry.sources ?? []).map(source => [
+      source.sourceId, source.sourceName, source.sourceType, source.sourceTypeLabel,
+      source.authorOrMaintainer, source.sourceReference, source.sourceVersion,
+      source.metadataFormatVersion, source.gameVersion, source.publicationDate,
+      source.retrievedAt, source.branchRef, source.inspectedCommit, source.license,
+      textOf(source.limitations)
+    ].join(' ')).join(' ');
     const haystack = norm([
       entry.evidenceId, entry.sourceFamily, entry.sourceName, entry.sourceReference,
-      entry.sourceCommit, entry.subject, entry.statement, entry.sourceVerificationLabel,
-      entry.gameVersion, entry.sdkVersion, entry.methodToken,
+      entry.sourceRepository, entry.sourceBranch, entry.sourceCommit,
+      entry.sourceVerificationLabel, entry.verificationStatus, entry.classification,
+      entry.gameVersion, entry.sdkVersion, entry.registryVersion, entry.sdkGraphVersion,
+      entry.sdkSchemaVersion, entry.sdkGraphGeneratedFor, entry.sdkReadAgainstVersion,
+      entry.sdkVerifiedAt, entry.publicationDate, entry.retrievedAt, entry.methodToken,
+      entry.subject, entry.statement, sourceDetails,
       textOf(entry.domain), textOf(entry.sourceIds), textOf(entry.conflictIds),
       textOf(entry.relatedClaimIds), textOf(entry.triageDisposition), textOf(entry.triageIssues),
       textOf(entry.triageInformational), textOf(entry.manualReviewRequired), entry.triageLinkStatus
     ].join(' '));
     const familyMatch = !family || norm(entry.sourceFamily).includes(family);
     const domainMatch = !d || (Array.isArray(entry.domain) ? entry.domain : [entry.domain]).some(x => norm(x).includes(d));
-    return haystack.includes(q) && familyMatch && domainMatch;
-  }).slice(0, Math.max(1, Math.min(500, Number(limit) || 100)));
-  return { query, resultCount: results.length, results };
+    const haystackTerms = new Set(haystack.split(' '));
+    return terms.every(term => term.length === 1 ? haystackTerms.has(term) : haystack.includes(term)) && familyMatch && domainMatch;
+  });
+  const safeLimit = Math.max(1, Math.min(500, Number(limit) || 100));
+  const safeOffset = Math.max(0, Math.floor(Number(offset) || 0));
+  const results = matches.slice(safeOffset, safeOffset + safeLimit);
+  const nextOffset = safeOffset + results.length;
+  return {
+    query, totalMatches: matches.length, offset: safeOffset, limit: safeLimit,
+    resultCount: results.length, results,
+    hasMore: nextOffset < matches.length,
+    nextOffset: nextOffset < matches.length ? nextOffset : null
+  };
 }
 
 export function compareEvidenceConflict(index, conflictId) {
   const conflict = index.entries.find(entry => entry.sourceFamily === 'GRE_CONFLICT' &&
     (entry.evidenceId === conflictId || entry.conflictIds.includes(conflictId)));
   if (!conflict) return { found: false, conflictId };
-  const related = new Set(conflict.relatedClaimIds ?? []);
+  const relatedIds = conflict.relatedClaimIds ?? [];
+  const related = new Set(relatedIds);
   const claims = index.entries.filter(entry => entry.sourceFamily === 'GRE_CLAIM' &&
     (related.has(entry.rawRecord?.sourceClaimId) || entry.conflictIds.includes(conflictId)));
+  const foundIds = new Set(claims.map(entry => entry.rawRecord?.sourceClaimId).filter(Boolean));
+  const unresolvedClaimIds = relatedIds.filter(id => !foundIds.has(id));
   return {
     found: true, conflict: { ...conflict, rawRecord: undefined },
     statements: claims.map(entry => ({
       evidenceId: entry.evidenceId, subject: entry.subject, statement: entry.statement,
-      sourceIds: entry.sourceIds, sources: entry.sources ?? [], sourceVerificationLabel: entry.sourceVerificationLabel,
+      classification: entry.classification, sourceIds: entry.sourceIds, sources: entry.sources ?? [],
+      sourceVerificationLabel: entry.sourceVerificationLabel,
       verificationStatus: entry.verificationStatus, sourceReference: entry.sourceReference,
-      gameVersion: entry.gameVersion, publicationDate: entry.publicationDate,
-      retrievedAt: entry.retrievedAt, limitations: entry.limitations
+      gameVersion: entry.gameVersion, sdkVersion: entry.sdkVersion,
+      publicationDate: entry.publicationDate, retrievedAt: entry.retrievedAt,
+      sourceRepository: entry.sourceRepository, sourceBranch: entry.sourceBranch,
+      sourceCommit: entry.sourceCommit, limitations: entry.limitations
     })),
+    unresolvedClaimIds,
     comparisonPolicy: 'Statements and source references are displayed independently. No source is ranked and no winner is selected.'
   };
 }
@@ -313,6 +342,22 @@ function sourceSummary(entry) {
   ].filter(Boolean).join(' ')).join('; ');
   return [entry.sourceName, entry.sourceReference].filter(Boolean).join(' — ') || 'Source not recorded';
 }
+function sourceDetails(source) {
+  const fields = [
+    ['Type', source.sourceTypeLabel ?? source.sourceType],
+    ['Author/maintainer', source.authorOrMaintainer],
+    ['Source version', source.sourceVersion],
+    ['Game version', source.gameVersion],
+    ['Metadata format', source.metadataFormatVersion],
+    ['Publication date', source.publicationDate],
+    ['Retrieved at', source.retrievedAt],
+    ['Branch', source.branchRef],
+    ['Inspected commit', source.inspectedCommit],
+    ['License', source.license]
+  ];
+  return fields.filter(([, value]) => value !== null && value !== undefined && value !== '')
+    .map(([label, value]) => label + ': ' + value);
+}
 
 export function formatEvidenceSearch(result) {
   if (result.message) return result.message;
@@ -322,6 +367,9 @@ export function formatEvidenceSearch(result) {
     lines.push('', '[' + (index + 1) + '] ' + entry.sourceFamily + ' — ' + (entry.subject ?? entry.evidenceId));
     if (entry.statement) lines.push('Statement: ' + entry.statement);
     lines.push('Source: ' + sourceSummary(entry));
+    for (const source of entry.sources ?? []) {
+      for (const detail of sourceDetails(source)) lines.push('  ' + detail);
+    }
     if (entry.gameVersion) lines.push('Game version: ' + entry.gameVersion);
     if (entry.sdkVersion) lines.push('SDK version: ' + entry.sdkVersion);
     lines.push('Samantha status: ' + (entry.verificationStatus ?? 'NOT_RECORDED'));
@@ -348,11 +396,26 @@ export function formatEvidenceConflict(comparison, conflictId) {
   for (const [index, statement] of comparison.statements.entries()) {
     lines.push('', '[' + (index + 1) + '] ' + (statement.subject ?? statement.evidenceId));
     lines.push('Statement: ' + (statement.statement ?? 'No statement recorded'));
+    if (statement.classification) lines.push('Classification: ' + statement.classification);
     lines.push('Source: ' + sourceSummary(statement));
+    for (const source of statement.sources ?? []) {
+      for (const detail of sourceDetails(source)) lines.push('  ' + detail);
+    }
     lines.push('Samantha status: ' + (statement.verificationStatus ?? 'NOT_RECORDED'));
+    if (statement.sourceVerificationLabel) lines.push('Source label: ' + statement.sourceVerificationLabel);
     if (statement.gameVersion) lines.push('Game version: ' + statement.gameVersion);
+    if (statement.sdkVersion) lines.push('SDK version: ' + statement.sdkVersion);
+    if (statement.publicationDate) lines.push('Publication date: ' + statement.publicationDate);
+    if (statement.retrievedAt) lines.push('Retrieved at: ' + statement.retrievedAt);
+    if (statement.sourceRepository) lines.push('Snapshot repository: ' + statement.sourceRepository);
+    if (statement.sourceBranch) lines.push('Snapshot branch: ' + statement.sourceBranch);
+    if (statement.sourceCommit) lines.push('Snapshot commit: ' + statement.sourceCommit);
     if (statement.limitations?.length) lines.push('Limitations: ' + statement.limitations.join(' | '));
   }
+  if (comparison.unresolvedClaimIds?.length) {
+    lines.push('', 'Warning: linked claim IDs not found in this index: ' + comparison.unresolvedClaimIds.join(', '));
+  }
+  if (comparison.statements.length === 0) lines.push('', 'Warning: no linked claim statements were found for this conflict.');
   lines.push('', 'Comparison: statements are shown independently. No source is ranked and no winner is selected.');
   return lines.join('\n');
 }
@@ -384,7 +447,7 @@ function main() {
   } else if (command === 'search') {
     const result = searchEvidence(index, {
       query: options.query ?? '', sourceFamily: options.source ?? '', domain: options.domain ?? '',
-      limit: Number(options.limit) || 100
+      limit: Number(options.limit) || 100, offset: Number(options.offset) || 0
     });
     console.log(options.format === 'text' ? formatEvidenceSearch(result) : JSON.stringify(result, null, 2));
   } else if (command === 'compare') {
@@ -392,7 +455,7 @@ function main() {
     console.log(options.format === 'text'
       ? formatEvidenceConflict(result, options.conflict ?? '')
       : JSON.stringify(result, null, 2));
-  } else throw new Error('Commands: build --out index.json [--gre-staging file] [--sdk-assertions file] [--sdk-triage file] [--gre-dir artifact-dir] | search --query text [--source family] [--domain domain] [--limit N] [--format json|text] [input flags] | compare --conflict ID [--format json|text] [input flags]');
+  } else throw new Error('Commands: build --out index.json [--gre-staging file] [--sdk-assertions file] [--sdk-triage file] [--gre-dir artifact-dir] | search --query text [--source family] [--domain domain] [--limit N] [--offset N] [--format json|text] [input flags] | compare --conflict ID [--format json|text] [input flags]');
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   try { main(); } catch (error) { console.error(JSON.stringify({ status: 'FAILED', error: error.message }, null, 2)); process.exitCode = 1; }
