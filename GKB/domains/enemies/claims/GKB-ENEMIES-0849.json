@@ -1,0 +1,44 @@
+{
+  "claimId": "GKB-ENEMIES-0849",
+  "domain": "enemies",
+  "subject": "Panel speed cap",
+  "claim": "The Wave Info panel caps its enemy speed wave multiplier at 12.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — enemy panel, spawn and coin reward mechanics",
+      "sourceId": "thetowersdk",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/waves/info-panel-stats.ts",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "Direct inspection of src/mechanics/waves/info-panel-stats.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA 44d255bc82b51a3112b29e8003efd26696c6f5cb.",
+      "limitations": [
+        "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
+        "Wave Info panel/source model; not direct proof of live combat values.",
+        "Applicable game release version is UNKNOWN; SDK version is recorded separately."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "External SDK implementation only; do not treat as official game behavior without independent corroboration.",
+    "Applicable game release version is UNKNOWN."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-30",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "sourceBlobSha": "44d255bc82b51a3112b29e8003efd26696c6f5cb",
+    "note": "Granular claim extracted from pinned SDK source; no game-version inference or verification promotion."
+  }
+}
