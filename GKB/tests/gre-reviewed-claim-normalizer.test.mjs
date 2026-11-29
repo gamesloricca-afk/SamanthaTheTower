@@ -22,6 +22,8 @@ const preview=buildCanonicalClaimFromReviewedGreRecord(record,{
   }
 });
 assert.equal(preview.claimId,'TEST-GRE-APPROVAL-PREVIEW-001');
+assert.ok(preview.limitations.some(x=>x.includes('canonical publication is tracked separately')));
+assert.ok(!preview.limitations.some(x=>x.includes('no canonical file was written')));
 assert.equal(preview.verificationStatus,'EXTERNAL-UNVERIFIED');
 assert.equal(preview.provenance[0].sourceType,'UNKNOWN');
 assert.equal(preview.provenance[0].sourceId,'thetowersdk');
