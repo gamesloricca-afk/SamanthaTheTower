@@ -113,5 +113,5 @@ export function renderUnpairedClaims(claims) {
     }
     for (const limitation of claim.limitations ?? []) lines.push('Limitation: ' + limitation);
   }
-  return lines.join('\\n');
+  return lines.join('\n');
 }
