@@ -354,6 +354,9 @@ for(const expected of cardMasteryExpected){
  const sourceAssertion=record.sourceRecord?.sourceAssertion;
  assert.equal(record.sourceRecord?.sourceNodeId,'cardMastery','original SDK graph node ID must be preserved');
  assert.equal(record.sourceRecord?.sourceNodeStagingId,expected.staging.split('-assertion-')[0],'Samantha staging node ID must remain distinct from the SDK node ID');
+ assert.equal(record.sourceRecord?.sourceNodeClaimType,'objective');
+ assert.equal(record.sourceRecord?.sourceNodeVerification,'verified_here','parent-node verification must remain separate from assertion verification');
+ assert.deepEqual(record.sourceRecord?.sourceNodeSources,[{origin:'wiki',ref:'Card Masteries',verifiedAt:'2026-08-16',readAgainstVersion:'v28.3.0'}]);
  assert.equal(sourceAssertion?.subject,expected.subject);
  assert.equal(sourceAssertion?.predicate,expected.predicate);
  assert.deepEqual(sourceAssertion?.value,expected.value);
