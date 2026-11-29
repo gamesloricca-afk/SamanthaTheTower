@@ -75,23 +75,30 @@ for(const record of perksConflict){
   assert.ok(perksConflictIds.filter(id=>id!==record.claimId).every(id=>record.relatedClaims.includes(id)),'Perks report must reference its counterpart, not itself');
   assert.ok(record.sourceRecord?.sourceRecord?.graphRecord?.crossSource===true,'raw SDK graph source record must be retained');
 }
-const researchIds=Array.from({length:8},(_,index)=>'GKB-RESEARCH-'+String(index+1).padStart(4,'0'));
-const researchClaims=researchIds.map(id=>byId.get(id));
-assert.ok(researchClaims.every(Boolean),'all eight source-attributed Research catalog count claims must exist');
 const researchExpected=[
-  ['slotCount',250,'verified_here'],
-  ['namedLabCount',227,'verified_here'],
-  ['unnamedSlotCount',23,null],
-  ['unnamedSlotRunCount',6,null],
-  ['interiorUnnamedSlotCount',19,null],
-  ['trailingPaddingSlotCount',4,null],
-  ['fleetLabCount',4,null],
-  ['categoryCount',11,null]
+  ['GKB-RESEARCH-0001','slotCount',250,'verified_here',1],
+  ['GKB-RESEARCH-0002','namedLabCount',227,'verified_here',2],
+  ['GKB-RESEARCH-0003','unnamedSlotCount',23,null,3],
+  ['GKB-RESEARCH-0004','unnamedSlotRunCount',6,null,4],
+  ['GKB-RESEARCH-0005','interiorUnnamedSlotCount',19,null,5],
+  ['GKB-RESEARCH-0006','trailingPaddingSlotCount',4,null,6],
+  ['GKB-RESEARCH-0007','fleetLabCount',4,null,7],
+  ['GKB-RESEARCH-0008','categoryCount',11,null,8],
+  ['GKB-RESEARCH-0009','tierGatedCount',170,null,12],
+  ['GKB-RESEARCH-0010','milestoneGatedCount',162,null,13],
+  ['GKB-RESEARCH-0011','ungatedCount',57,null,14],
+  ['GKB-RESEARCH-0012','maxTierGate',22,null,15],
+  ['GKB-RESEARCH-0013','oneShotLabCount',22,null,16],
+  ['GKB-RESEARCH-0014','labCatalogEntryCount',225,null,17],
+  ['GKB-RESEARCH-0015','labUnlocksEntryCount',204,null,18]
 ];
+const researchClaims=researchExpected.map(([id])=>byId.get(id));
+assert.ok(researchClaims.every(Boolean),'all fifteen source-attributed Research catalog assertions must exist');
 for(let index=0;index<researchClaims.length;index++){
   const record=researchClaims[index];
-  const [predicate,value,sourceVerification]=researchExpected[index];
-  const assertion=String(index+1).padStart(3,'0');
+  const [claimId,predicate,value,sourceVerification,assertionNumber]=researchExpected[index];
+  const assertion=String(assertionNumber).padStart(3,'0');
+  assert.equal(record.claimId,claimId);
   assert.equal(record.domain,'research');
   assert.equal(record.verificationStatus,'EXTERNAL-UNVERIFIED','SDK source assertions must not be promoted to verified');
   assert.equal(record.applicableGameVersion,null,'unknown game-version applicability must remain unknown');
