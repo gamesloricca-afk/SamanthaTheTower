@@ -7,8 +7,9 @@
 - Source record: GRE/EVIDENCE/sources/SRC-GRE-METADATA-V39.md
 - Source binary SHA-256 recorded in manifest: 8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c (recorded value; original binary absent and hash not independently recomputed here)
 - GRE metadata format: v39; game release/build: UNKNOWN
-- Repository ref inspected: TestAccount at 1a7ca6876e046e8549c10b79218509dda281f4bc
-- Current status: INITIAL SOURCE-DECLARATION CLAIMS RECORDED; RUNTIME EVIDENCE INCOMPLETE
+- Pinned source snapshot: TestAccount commit 8991fb9bcfbe309b4d41ec17b021886cec825e58
+- Current review ref: TestAccount at the D02-01 evidence-review checkpoint
+- Current status: D02-01 DECLARATION-LEVEL REVIEW COMPLETE (3 CLAIMS PUBLISHED); RUNTIME EVIDENCE INCOMPLETE
 
 ## 1. Scope
 
@@ -35,11 +36,9 @@ The full per-type inventory is in Audit 41. This workspace does not duplicate th
 |---|---|---|---|
 | CLM-D02-EN-001 | EnemyType member names | VERIFIED | GRE declaration only |
 | CLM-D02-EN-002 | FleetType member names | VERIFIED | GRE declaration only |
-| CLM-D02-EN-003 | DamageSource member names | VERIFIED | GRE declaration only |
-| CLM-D02-EN-004 | MiniBossController fields/method signatures | VERIFIED | GRE declaration only |
-| CLM-D02-EN-005 | Enemy.ApplyStun signature | VERIFIED | GRE declaration only |
+| CLM-D02-EN-003 | MiniBossController fields/method signatures | VERIFIED | GRE declaration only |
 
-All five claims retain GKB staging decision HOLD. They are not claims that the listed behavior occurs in the live game.
+These three claims were explicitly reviewed and published to GKB. The earlier candidate for DamageReductionResult was DEFERRED because the same declaration is already represented by CLM-D04-DR-006. DamageSource member names and Enemy.ApplyStun signature remain investigation candidates; no canonical claim has been created for them yet.
 
 ## 4. TheTowerSDK 0.14.1 comparison
 
@@ -72,6 +71,7 @@ GRE EnemyType declares ScatterMain and ScatterChild as separate member names. Th
 - Numeric enum assignments: DECODED_CANDIDATE; not verified.
 - Enemy size, attack interval, decay, and other decoded constants: DECODED_CANDIDATE; not promoted.
 - Stun behavior, eligibility, duration units, decay, immunity, and application order: NOT ESTABLISHED.
+- DamageSource enum member declaration and Enemy.ApplyStun signature: not yet registered as separate atomic GRE claims.
 - Enemy type spawn rules and relationship between EnemyType and FleetType: NOT ESTABLISHED.
 - Mini-boss chance curves, wave/tier scaling, spawn distributions, drops, tournament behavior, and remote-config values: NOT ESTABLISHED.
 - Vampire attack timing/debuff values: DECODED_CANDIDATE; not promoted.
@@ -96,15 +96,18 @@ These are investigation leads only. No typed relationship edge is asserted.
 
 ## 7. Current decision
 
-- Source declaration claims created: 5.
+- GRE declaration candidates reviewed: 4.
+- Approved and published: 3 (EnemyType, FleetType, MiniBossController).
+- Deferred: 1 (DamageReductionResult duplicate of CLM-D04-DR-006).
 - Source registry: existing GRE metadata source reused; no duplicate source record created.
 - New community claims: 0.
 - Runtime mechanic claims: 0.
-- Conflicts created: 0.
-- Canonical GKB publication: NONE.
-- GKB status: HOLD pending further source expansion and claim review.
-- Tests/workflows: NOT RUN in this step.
+- Conflicts created: 0; existing Fleet enemy-cap source disagreement remains untouched.
+- Canonical GKB publication: 3 claims created; 0 skipped; 0 rejected.
+- Canonical retrieval: all three new claim IDs returned by the Enemies domain search.
+- Integrity audit: 0 errors; warnings remain documented.
+- Workflow: https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46227256291
 
 ## 8. Next action
 
-Expand Domain 02 evidence with TheTowerSDK 0.14.1 and separately registered community sources. Only then prepare a review packet and controlled GKB preview. Do not publish the five declaration-only claims automatically.
+Continue the established domain order with Domain 03 — Battle Conditions. Keep Domain 02 open for later expansion with TheTowerSDK 0.14.1 and separately registered community sources. Do not infer runtime behavior from the declaration claims already published.
