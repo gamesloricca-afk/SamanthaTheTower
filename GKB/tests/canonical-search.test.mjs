@@ -4,6 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
+import {renderSourceComparisons} from '../adapter/source-comparison-view.mjs';
 
 const temporary=fs.mkdtempSync(path.join(os.tmpdir(),'samantha-canonical-search-'));
 const domainsRoot=path.join(temporary,'domains');
@@ -113,6 +114,23 @@ assert.equal(text.conflictGroups[0].claims[1].claim,'Source B reports Fleet coun
 assert.equal(text.sourceComparisons.length,1);
 assert.equal(text.sourceComparisons[0].conflictId,'CONFLICT-FLEET-CAP');
 assert.equal(text.sourceComparisons[0].winnerSelected,false);
+const comparisonText=renderSourceComparisons(text.sourceComparisons);
+assert.ok(comparisonText.includes('=== SOURCE COMPARISON: CONFLICT-FLEET-CAP [OPEN] ==='));
+assert.ok(comparisonText.includes('Report 1: Tower Hub — Enemies (COMMUNITY)'));
+assert.ok(comparisonText.includes('Report 2: Towerstats (COMMUNITY)'));
+assert.ok(comparisonText.includes('Source A reports Fleet does not count toward Normal cap.'));
+assert.ok(comparisonText.includes('Source B reports Fleet counts toward Normal cap.'));
+assert.ok(comparisonText.includes('Applicable game version: Not specified')===false,
+  'the first report has an explicitly known version and should show it');
+assert.ok(comparisonText.includes('Comparison policy: source reports are preserved separately; no winner is selected.'));
+assert.equal(renderSourceComparisons([]),'');
+const filteredComparisonText=renderSourceComparisons(bySource.sourceComparisons);
+assert.ok(filteredComparisonText.includes('[conflict context; not matched by filter]'));
+assert.ok(filteredComparisonText.includes('Source A reports Fleet does not count toward Normal cap.'));
+const multiSourceText=renderSourceComparisons(multiSourceSearch.sourceComparisons);
+assert.ok(multiSourceText.includes('Report 2: Independent source record (OTHER)'));
+assert.ok(multiSourceText.includes('Source version: snapshot-2'));
+assert.ok(multiSourceText.includes('Source limitation: Second-source limitation.'));
 assert.equal(text.sourceComparisons[0].reports.length,2,'comparison view includes every source claim');
 assert.deepEqual(text.sourceComparisons[0].reports.map(item=>item.claimId),['SEARCH-001','SEARCH-002']);
 assert.deepEqual(text.sourceComparisons[0].reports.map(item=>item.sourceName),['Tower Hub — Enemies','Towerstats']);
