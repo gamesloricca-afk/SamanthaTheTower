@@ -134,6 +134,11 @@
             "items": {
               "type": "string"
             }
+          },
+          "sourceId": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "description": "Optional stable identifier from sources/source-registry.json. Existing sourceName/sourceReference remain preserved."
           }
         },
         "additionalProperties": true
