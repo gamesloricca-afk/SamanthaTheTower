@@ -1,8 +1,8 @@
 {
   "claimId": "GKB-ENEMIES-0826",
   "domain": "enemies",
-  "subject": "Protector tier restriction",
-  "claim": "The v29 protector chance function returns zero below Tier 2.",
+  "subject": "Coin row materialization",
+  "claim": "simulateWaveCoinRows materializes every emitted per-wave coin row in an array.",
   "classification": "OBJECTIVE",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "applicableGameVersion": null,
@@ -10,15 +10,15 @@
   "provenance": [
     {
       "sourceType": "OTHER",
-      "sourceName": "TheTowerSDK 0.14.1 — enemy drops, spawn, elite, and wave reward mechanics",
+      "sourceName": "TheTowerSDK 0.14.1 — per-wave coin and economy simulation",
       "sourceId": "thetowersdk",
-      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/waves/new-wave-spawn-type-chances.ts",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/resource-drops/simulate-wave-coins.ts",
       "sourceVersion": "0.14.1",
       "sdkPackage": "thetowersdk",
       "sdkVersion": "0.14.1",
       "publicationDate": null,
       "retrievedAt": "2026-11-29",
-      "evidence": "Direct inspection of src/mechanics/waves/new-wave-spawn-type-chances.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA 3e3c7a255cb435accd6f639ae63a2f1c718e342e.",
+      "evidence": "Direct inspection of src/mechanics/resource-drops/simulate-wave-coins.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA efd5df48c692954a9d13331280c638a9e43fdcb6.",
       "limitations": [
         "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
         "This claim records pinned SDK implementation and is not independently verified against live-game behavior.",
@@ -38,7 +38,7 @@
     "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
     "reviewer": "Samantha GKB",
     "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
-    "sourceBlobSha": "3e3c7a255cb435accd6f639ae63a2f1c718e342e",
-    "note": "Granular extraction from pinned source; no status promotion or game-version inference."
+    "sourceBlobSha": "efd5df48c692954a9d13331280c638a9e43fdcb6",
+    "note": "Replacement batch avoids duplication with previously populated elite, protector, and spawn-gate topics."
   }
 }

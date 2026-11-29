@@ -1,8 +1,8 @@
 {
   "claimId": "GKB-ENEMIES-0789",
   "domain": "enemies",
-  "subject": "Elite expected kills at cap",
-  "claim": "At 100% single-spawn chance, expected elite kills are (1 + enemyBalanceDoubleChance) × (1 + chartDoubleChance).",
+  "subject": "Perk timeline initial state",
+  "claim": "The wave coin simulator initializes both dynamic perk coin multipliers to 1 before processing timeline events.",
   "classification": "OBJECTIVE",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "applicableGameVersion": null,
@@ -10,15 +10,15 @@
   "provenance": [
     {
       "sourceType": "OTHER",
-      "sourceName": "TheTowerSDK 0.14.1 — enemy drops, spawn, elite, and wave reward mechanics",
+      "sourceName": "TheTowerSDK 0.14.1 — per-wave coin and economy simulation",
       "sourceId": "thetowersdk",
-      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/elite-spawn-chance.ts",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/resource-drops/simulate-wave-coins.ts",
       "sourceVersion": "0.14.1",
       "sdkPackage": "thetowersdk",
       "sdkVersion": "0.14.1",
       "publicationDate": null,
       "retrievedAt": "2026-11-29",
-      "evidence": "Direct inspection of src/mechanics/enemies/elite-spawn-chance.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA 317a4ccca9c7c0badd3244e42f4b244e6a27cc62.",
+      "evidence": "Direct inspection of src/mechanics/resource-drops/simulate-wave-coins.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA efd5df48c692954a9d13331280c638a9e43fdcb6.",
       "limitations": [
         "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
         "This claim records pinned SDK implementation and is not independently verified against live-game behavior.",
@@ -38,7 +38,7 @@
     "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
     "reviewer": "Samantha GKB",
     "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
-    "sourceBlobSha": "317a4ccca9c7c0badd3244e42f4b244e6a27cc62",
-    "note": "Granular extraction from pinned source; no status promotion or game-version inference."
+    "sourceBlobSha": "efd5df48c692954a9d13331280c638a9e43fdcb6",
+    "note": "Replacement batch avoids duplication with previously populated elite, protector, and spawn-gate topics."
   }
 }

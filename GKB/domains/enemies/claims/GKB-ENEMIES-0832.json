@@ -1,8 +1,8 @@
 {
   "claimId": "GKB-ENEMIES-0832",
   "domain": "enemies",
-  "subject": "Spawn gate 2 pass rate",
-  "claim": "The second basic-enemy spawn gate passes when an integer roll in [0, 100) is at most 79, giving a modeled pass rate of 0.8.",
+  "subject": "Wave economy spawn yield override",
+  "claim": "The economy simulator uses an explicitly supplied spawnYield option in preference to resolving a per-wave spawn yield.",
   "classification": "OBJECTIVE",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "applicableGameVersion": null,
@@ -10,15 +10,15 @@
   "provenance": [
     {
       "sourceType": "OTHER",
-      "sourceName": "TheTowerSDK 0.14.1 — enemy drops, spawn, elite, and wave reward mechanics",
+      "sourceName": "TheTowerSDK 0.14.1 — per-wave coin and economy simulation",
       "sourceId": "thetowersdk",
-      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/waves/update-spawn-gate-pass.ts",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/resource-drops/simulate-wave-econ.ts",
       "sourceVersion": "0.14.1",
       "sdkPackage": "thetowersdk",
       "sdkVersion": "0.14.1",
       "publicationDate": null,
       "retrievedAt": "2026-11-29",
-      "evidence": "Direct inspection of src/mechanics/waves/update-spawn-gate-pass.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA e843373e3d1c9ad44a0cebfb7bf3d92ad8151794.",
+      "evidence": "Direct inspection of src/mechanics/resource-drops/simulate-wave-econ.ts at SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source blob SHA 323ef52b8648110134863918fe60b43af07cc031.",
       "limitations": [
         "TheTowerSDK is a community-maintained external dependency, not an official developer publication.",
         "This claim records pinned SDK implementation and is not independently verified against live-game behavior.",
@@ -38,7 +38,7 @@
     "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
     "reviewer": "Samantha GKB",
     "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
-    "sourceBlobSha": "e843373e3d1c9ad44a0cebfb7bf3d92ad8151794",
-    "note": "Granular extraction from pinned source; no status promotion or game-version inference."
+    "sourceBlobSha": "323ef52b8648110134863918fe60b43af07cc031",
+    "note": "Replacement batch avoids duplication with previously populated elite, protector, and spawn-gate topics."
   }
 }
