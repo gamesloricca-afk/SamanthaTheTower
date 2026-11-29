@@ -59,6 +59,7 @@ REL is the lightweight design register for relationship retrieval, request routi
 | REL-26 | Use one retrieval-context envelope that reports the selected route, retrieval action, returned claims, source provenance, conflicts, missing references, and applied limits. | SPECIFIED |
 | REL-27 | Retrieval must be read-only: it must not edit canonical claims, promote staging data, or change verification statuses. | SPECIFIED |
 | REL-28 | Make retrieval bounded and explain truncation or partial results with explicit limit/error metadata. | SPECIFIED |
+| REL-29 | Prioritize maturation of the GKB Architecture Map as the primary system reference, documenting ownership, components, data lifecycle, storage, schemas, adapters, validation, retrieval, and boundaries with SJI/PAI, GRE, and other systems. | RECORDED |
 
 ## Status definitions
 
@@ -74,4 +75,4 @@ A recommendation may move through these states only when the corresponding work 
 
 | Date | Change |
 |---|---|
-| 2026-11-29 | Created the REL register and recorded REL-01 through REL-28 from the relationship retrieval, hybrid routing, and retrieval integration design work. |\n| 2026-11-29 | Marked REL-01 through REL-28 as SPECIFIED after publishing Technical Specification 04. Implementation and tests remain pending. |
+| 2026-11-29 | Created the REL register and recorded REL-01 through REL-28 from the relationship retrieval, hybrid routing, and retrieval integration design work. |\n| 2026-11-29 | Marked REL-01 through REL-28 as SPECIFIED after publishing Technical Specification 04. Implementation and tests remain pending. |\n| 2026-11-29 | Added REL-29: prioritize GKB Architecture Map maturation as the primary system reference. |
