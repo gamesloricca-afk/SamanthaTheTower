@@ -52,3 +52,36 @@ export function renderSourceComparisons(groups) {
   }
   return lines.join('\n');
 }
+
+/**
+ * Displays claims sharing a subject but lacking one common declared conflict ID.
+ * This is a discovery aid only; it does not assert that the claims disagree.
+ */
+export function renderSameSubjectCandidates(groups) {
+  if (!Array.isArray(groups) || groups.length === 0) return '';
+  const lines = ['', '=== SAME-SUBJECT CANDIDATES (NOT CONFIRMED CONFLICTS) ==='];
+  lines.push('These claims share a domain and normalized subject. Review their statements; no conflict is inferred.');
+  for (const group of groups) {
+    lines.push('', '--- ' + display(group.domain) + ' / ' + display(group.subject) + ' ---');
+    lines.push('Candidate type: ' + display(group.candidateType));
+    lines.push('Existing conflict IDs: ' + (group.declaredConflictIds?.length ? group.declaredConflictIds.join(', ') : 'None'));
+    for (const claim of group.claims ?? []) {
+      lines.push(
+        '',
+        'Claim ID: ' + display(claim.claimId) + (claim.matched === false ? ' [context; not matched by filter]' : ''),
+        'Claim: ' + display(claim.claim),
+        'Classification: ' + display(claim.classification),
+        'Verification status: ' + display(claim.verificationStatus),
+        'Applicable game version: ' + display(claim.applicableGameVersion)
+      );
+      for (const source of claim.provenance ?? []) {
+        lines.push('Source: ' + display(source.sourceName) + ' (' + display(source.sourceType) + ')');
+        lines.push('Reference: ' + display(source.sourceReference));
+        lines.push('Source version: ' + display(source.sourceVersion));
+        lines.push('SDK: ' + display(source.sdkPackage ? source.sdkPackage + ' ' + display(source.sdkVersion) : source.sdkVersion));
+        lines.push('Evidence: ' + display(source.evidence));
+      }
+    }
+  }
+  return lines.join('\\n');
+}
