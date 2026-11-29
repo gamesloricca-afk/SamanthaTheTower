@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {renderSourceComparisons,renderSameSubjectCandidates} from './source-comparison-view.mjs';
+import {renderSourceComparisons,renderSameSubjectCandidates,renderUnpairedClaims} from './source-comparison-view.mjs';
 
 const HERE=path.dirname(fileURLToPath(import.meta.url));
 const ROOT=path.resolve(HERE,'..');
@@ -183,6 +183,12 @@ export function searchCanonicalClaims({
     .filter(group=>group.claims.length>1&&
       !(group.declaredConflictIds.length===1&&group.claims.every(record=>record.conflict?.conflictId===group.declaredConflictIds[0])))
     .sort((a,b)=>a.domain.localeCompare(b.domain)||a.subject.localeCompare(b.subject));
+  const sameSubjectClaimIds=new Set(sameSubjectGroups.flatMap(group=>group.claims.map(record=>record.claimId)));
+  const unpairedClaims=results.filter(record=>
+    !record.conflict?.conflictId&&!sameSubjectClaimIds.has(record.claimId)&&
+    (subjectBuckets.get(record.domain+'::'+normalize(record.subject).trim().replace(/\\s+/g,' '))??[]).length===1
+  ).map(record=>({...record,comparisonStatus:'NO_SAME_SUBJECT_MATCH'}));
+
   return {
     format:'SAMANTHA_GKB_CANONICAL_SEARCH_RESULTS',
     formatVersion:1,
@@ -197,7 +203,8 @@ export function searchCanonicalClaims({
     results,
     conflictGroups,
     sourceComparisons,
-    sameSubjectGroups
+    sameSubjectGroups,
+    unpairedClaims
   };
 }
 function parseArgs(args){
@@ -272,6 +279,8 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
       if(comparisonText)console.log(comparisonText);
       const subjectCandidateText=renderSameSubjectCandidates(result.sameSubjectGroups);
       if(subjectCandidateText)console.log(subjectCandidateText);
+      const unpairedText=renderUnpairedClaims(result.unpairedClaims);
+      if(unpairedText)console.log(unpairedText);
       for(const group of result.conflictGroups){
         if(group.missingRelatedClaimIds.length)
           console.log('Referenced claims not found in canonical storage: '+group.missingRelatedClaimIds.join(', '));
