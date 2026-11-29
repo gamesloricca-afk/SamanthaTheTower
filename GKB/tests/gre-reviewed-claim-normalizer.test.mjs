@@ -43,9 +43,10 @@ const conflictId=conflictLinked.sourceConflictIds[0];
 const linkedConflict=conflictLinked.resolvedConflicts.find(x=>x.sourceConflictId===conflictId);
 const conflictPreview=buildCanonicalClaimFromReviewedGreRecord(conflictLinked,{
   decision:'APPROVE',reviewer:'synthetic-conflict-test',reviewedAt:'2026-11-27',
-  canonical:{claimId:'TEST-GRE-CONFLICT-PREVIEW-001',domain:'combat-mechanics',subject:'Synthetic conflict fixture',claim:'Synthetic claim retaining the linked source conflict.',classification:'OBJECTIVE',verificationStatus:'CONFLICTING',evidence:'Synthetic reviewer evidence',conflict:{conflictId,relatedClaimIds:linkedConflict.relatedSourceClaimIds,status:'OPEN'}}
+  canonical:{claimId:'TEST-GRE-CONFLICT-PREVIEW-001',domain:'combat-mechanics',subject:'Synthetic conflict fixture',claim:'Synthetic claim retaining the linked source conflict.',classification:'OBJECTIVE',verificationStatus:'CONFLICTING',evidence:'Synthetic reviewer evidence',conflict:{conflictId,relatedClaimIds:linkedConflict.relatedSourceClaimIds.filter(id=>id!==conflictLinked.sourceClaimId),status:'OPEN'}}
 });
 assert.equal(conflictPreview.conflict.conflictId,conflictId);
+assert.ok(!conflictPreview.conflict.relatedClaimIds.includes(conflictLinked.sourceClaimId),'a claim must not list itself as a competing claim');
 assert.throws(()=>buildCanonicalClaimFromReviewedGreRecord(conflictLinked,{
   decision:'APPROVE',reviewer:'synthetic-conflict-test',reviewedAt:'2026-11-27',
   canonical:{claimId:'TEST-GRE-CONFLICT-RELATED-BAD-001',domain:'combat-mechanics',subject:'Bad related claims fixture',claim:'Bad related claims fixture.',classification:'OBJECTIVE',verificationStatus:'CONFLICTING',evidence:'Synthetic evidence',conflict:{conflictId,relatedClaimIds:['CLM-D04-DR-001'],status:'OPEN'}}
