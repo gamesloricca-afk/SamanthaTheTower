@@ -4,7 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
-import {renderSourceComparisons} from '../adapter/source-comparison-view.mjs';
+import {renderSourceComparisons,renderSameSubjectCandidates} from '../adapter/source-comparison-view.mjs';
 
 const temporary=fs.mkdtempSync(path.join(os.tmpdir(),'samantha-canonical-search-'));
 const domainsRoot=path.join(temporary,'domains');
@@ -181,6 +181,33 @@ assert.ok(multiSourceText.includes('Source limitation: Second-source limitation.
 assert.equal(bySource.conflictGroups[0].claims.length,2,'source filter still displays the other source report as conflict context');
 assert.deepEqual(bySource.conflictGroups[0].matchedClaimIds,['SEARCH-002']);
 assert.equal(bySource.conflictGroups[0].claims.find(item=>item.claimId==='SEARCH-001').matched,false);
+
+const sameSubjectDomains=path.join(temporary,'same-subject-domains');
+const sameSubjectDir=path.join(sameSubjectDomains,'enemies','claims');
+fs.mkdirSync(sameSubjectDir,{recursive:true});
+fs.writeFileSync(path.join(sameSubjectDir,'SUBJECT-001.json'),JSON.stringify({
+  ...base,claimId:'SUBJECT-001',subject:'Fleet   spawn timing',claim:'Source A reports one spawn interval.',
+  verificationStatus:'EXTERNAL-UNVERIFIED'
+}));
+fs.writeFileSync(path.join(sameSubjectDir,'SUBJECT-002.json'),JSON.stringify({
+  ...base,claimId:'SUBJECT-002',subject:'fleet spawn timing',claim:'Source B reports a different spawn interval.',
+  verificationStatus:'USER-PROVIDED',provenance:[{...base.provenance[0],sourceName:'Player notes'}]
+}));
+const sameSubjectSearch=searchCanonicalClaims({domainsRoot:sameSubjectDomains});
+assert.equal(sameSubjectSearch.sameSubjectGroups.length,1,'same-subject claims without a shared conflict ID become candidates');
+assert.equal(sameSubjectSearch.sameSubjectGroups[0].candidateType,'SAME_SUBJECT_UNLINKED');
+assert.deepEqual(sameSubjectSearch.sameSubjectGroups[0].claims.map(item=>item.claimId),['SUBJECT-001','SUBJECT-002']);
+assert.deepEqual(sameSubjectSearch.sameSubjectGroups[0].declaredConflictIds,[]);
+const sameSubjectText=renderSameSubjectCandidates(sameSubjectSearch.sameSubjectGroups);
+assert.ok(sameSubjectText.includes('NOT CONFIRMED CONFLICTS'));
+assert.ok(sameSubjectText.includes('Source A reports one spawn interval.'));
+assert.ok(sameSubjectText.includes('Source B reports a different spawn interval.'));
+assert.ok(sameSubjectText.includes('Player notes'));
+const filteredSubjectSearch=searchCanonicalClaims({domainsRoot:sameSubjectDomains,source:'Player notes'});
+assert.equal(filteredSubjectSearch.sameSubjectGroups.length,1,'candidate context is preserved when only one claim matches the filter');
+assert.equal(filteredSubjectSearch.sameSubjectGroups[0].claims.find(item=>item.claimId==='SUBJECT-001').matched,false);
+assert.ok(renderSameSubjectCandidates(filteredSubjectSearch.sameSubjectGroups).includes('[context; not matched by filter]'));
+assert.equal(renderSameSubjectCandidates([]),'');
 assert.equal(searchCanonicalClaims({domainsRoot,query:'Attack speed'}).conflictGroups.length,0);
 assert.throws(()=>searchCanonicalClaims({domainsRoot,limit:0}),/limit/);
 assert.throws(()=>searchCanonicalClaims({domainsRoot,query:null}),/must be a string/);
@@ -207,6 +234,9 @@ console.log(JSON.stringify({
   noResult:true,
   conflictAndProvenanceReturned:true,
   groupedConflictPresentation:true,
+  sameSubjectCandidateDiscovery:true,
+  sameSubjectCandidateContextPreserved:true,
+  noAutomaticConflictInference:true,
   filteredConflictContextPreserved:true,
   noSourceRanking:true,
   deterministicOrder:true,
