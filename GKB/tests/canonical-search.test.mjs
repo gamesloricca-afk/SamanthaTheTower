@@ -28,7 +28,9 @@ write('enemies','SEARCH-001',{
   claim:'Source A reports Fleet does not count toward Normal cap.',
   verificationStatus:'CONFLICTING',
   conflict:{conflictId:'CONFLICT-FLEET-CAP',status:'OPEN',note:'Sources disagree.',relatedClaimIds:['SEARCH-002']},
-  relatedClaims:['SEARCH-002']
+  relatedClaims:['SEARCH-002'],
+  sourceRecord:{rawSourceOnlyMarker:'rawSourceOnlyMarker',nested:{sdkUnknownField:17}},
+  sdkCustomField:{preserveMe:true}
 });
 write('enemies','SEARCH-002',{
   ...base,claimId:'SEARCH-002',subject:'Fleet population cap',
@@ -95,6 +97,10 @@ assert.equal(finalPage.hasMore,false);
 assert.equal(finalPage.nextOffset,null);
 assert.throws(()=>searchCanonicalClaims({domainsRoot,offset:-1}),/offset/);
 assert.equal(text.results[0].conflict.conflictId,'CONFLICT-FLEET-CAP');
+assert.equal(text.results[0].sourceRecord.rawSourceOnlyMarker,'rawSourceOnlyMarker','raw source records survive retrieval');
+assert.equal(text.results[0].sourceRecord.nested.sdkUnknownField,17,'nested unknown source fields survive retrieval');
+assert.equal(text.results[0].sdkCustomField.preserveMe,true,'unknown top-level canonical fields survive retrieval');
+assert.equal(searchCanonicalClaims({domainsRoot,query:'rawSourceOnlyMarker'}).totalMatches,1,'query searches preserved sourceRecord fields');
 assert.equal(text.results[0].provenance[0].sourceName,'Tower Hub — Enemies');
 assert.equal(text.conflictGroups.length,1);
 assert.equal(text.conflictGroups[0].conflictId,'CONFLICT-FLEET-CAP');
@@ -102,6 +108,7 @@ assert.deepEqual(text.conflictGroups[0].claims.map(item=>item.claimId),['SEARCH-
 assert.deepEqual(text.conflictGroups[0].matchedClaimIds,['SEARCH-001','SEARCH-002']);
 assert.equal(text.conflictGroups[0].missingRelatedClaimIds.length,0);
 assert.equal(text.conflictGroups[0].claims[0].claim,'Source A reports Fleet does not count toward Normal cap.');
+assert.equal(text.conflictGroups[0].claims[0].sourceRecord.rawSourceOnlyMarker,'rawSourceOnlyMarker','conflict context preserves raw source fields');
 assert.equal(text.conflictGroups[0].claims[1].claim,'Source B reports Fleet counts toward Normal cap.');
 assert.equal(bySource.conflictGroups[0].claims.length,2,'source filter still displays the other source report as conflict context');
 assert.deepEqual(bySource.conflictGroups[0].matchedClaimIds,['SEARCH-002']);
