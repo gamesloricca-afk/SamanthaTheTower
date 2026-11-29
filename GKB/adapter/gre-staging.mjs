@@ -120,6 +120,7 @@ function cleanDomain(value) {
   for (const [label,id] of DOMAIN_MAP) if (label.replace(/^\d{2}\s*/,'') === normalized) return {label,id};
   return null;
 }
+function cleanInlineCode(value) { return typeof value==='string' ? value.replace(/^`([^`]*)`$/,'$1') : value; }
 function parseSource(file, root) {
   const raw = readText(file);
   const sourceField = field(raw,'Source ID');
@@ -132,7 +133,7 @@ function parseSource(file, root) {
     sourceType: 'UNKNOWN',
     authorOrMaintainer: field(raw,'Author/maintainer'),
     sourceReference: field(raw,'Repository') ?? field(raw,'URL') ?? field(raw,'Source URL'),
-    sourceVersion: field(raw,'Version'),
+    sourceVersion: cleanInlineCode(field(raw,'Version')),
     metadataFormatVersion: field(raw,'GRE metadata format')?.match(/v[0-9.]+/i)?.[0] ?? field(raw,'GRE metadata format'),
     branchRef: field(raw,'Branch/ref inspected'),
     inspectedCommit: field(raw,'Inspected commit'),
@@ -156,7 +157,7 @@ function parseClaim(file, root) {
   const sourceVerificationLabel = field(raw,'Verification status');
   const claimType = field(raw,'Claim type');
   const gameVersion = field(raw,'Game version/build');
-  const sdkVersion = field(raw,'SDK version');
+  const sdkVersion = cleanInlineCode(field(raw,'SDK version'));
   const sourceVersionRef = field(raw,'Source version/ref');
   const metadataVersion = sourceVersionRef?.match(/GRE metadata format\s+(v[0-9.]+)/i)?.[1] ?? null;
   const publicationDate = field(raw,'Publication/update date') ?? field(raw,'Publication date') ?? field(raw,'Source date');

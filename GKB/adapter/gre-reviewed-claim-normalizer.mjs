@@ -67,6 +67,7 @@ export function buildCanonicalClaimFromReviewedGreRecord(stagingRecord,review){
     if(!sourceTypes.includes(sourceType))throw new TypeError('Invalid source type override for '+source.sourceId);
     return {
       sourceType,
+      sourceId:source.sourceId,
       sourceName:source.sourceName??source.sourceId,
       sourceReference:source.sourceReference??null,
       sourceVersion:source.sourceVersion??null,

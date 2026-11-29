@@ -42,7 +42,9 @@ for(const record of a.records){
 const sdkClaim=a.records.find(x=>x.sourceClaimId==='CLM-D04-DR-001');
 assert.equal(sdkClaim.sourceVerificationLabel,'`VERIFIED` (source-code statement only; not verified as live-game behavior)');
 assert.equal(sdkClaim.sourceGameVersion,'UNKNOWN');
-assert.equal(sdkClaim.sourceSdkVersion,'`thetowersdk@0.14.1`');
+assert.equal(sdkClaim.sourceSdkVersion,'thetowersdk@0.14.1');
+const sdkSource=a.sources.find(x=>x.sourceId==='SRC-SDK-THETOWERSDK-0141');
+assert.equal(sdkSource.sourceVersion,'thetowersdk@0.14.1');
 assert.equal(sdkClaim.domainCandidate,'combat-mechanics');
 assert.equal(sdkClaim.sourceReferences[0],'SRC-SDK-THETOWERSDK-0141');
 const multiDomain=a.records.find(x=>x.sourceClaimId==='CLM-D04-DR-006');
