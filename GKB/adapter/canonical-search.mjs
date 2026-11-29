@@ -35,7 +35,7 @@ function walkCanonicalClaims(domainsRoot){
   return files;
 }
 function normalize(value){return String(value??'').toLocaleLowerCase();}
-function queryTerms(value){return normalize(value).split(/\\s+/).filter(Boolean);}
+function queryTerms(value){return normalize(value).split(/\s+/).filter(Boolean);}
 function matches(record,filters){
   if(filters.domain&&normalize(record.domain)!==normalize(filters.domain))return false;
   if(filters.subject&&!normalize(record.subject).includes(normalize(filters.subject)))return false;
