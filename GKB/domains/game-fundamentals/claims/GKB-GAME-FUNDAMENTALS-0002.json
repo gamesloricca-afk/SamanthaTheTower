@@ -2,7 +2,7 @@
   "claimId": "GKB-GAME-FUNDAMENTALS-0002",
   "domain": "game-fundamentals",
   "subject": "external-tools-export",
-  "claim": "TheTowerSDK documents an in-game External Tools Export that produces a file named tool_export.json.",
+  "claim": "TheTowerSDK documents that a player must tap Player ID five times to reveal the export controls, then use Settings → Toggles → External Tools Export → Manual Export to produce tool_export.json.",
   "classification": "OBJECTIVE",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "applicableGameVersion": null,
@@ -12,17 +12,19 @@
       "sourceType": "OTHER",
       "sourceName": "TheTowerSDK",
       "sourceId": "thetowersdk",
-      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/main/README.md",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/README.md",
       "sourceVersion": null,
       "sdkPackage": "thetowersdk",
       "sdkVersion": "0.14.1",
       "publicationDate": null,
       "retrievedAt": "2026-11-29",
-      "evidence": "The SDK README gives the in-game path Settings → Toggles → External Tools Export → Manual Export and identifies the exported file as tool_export.json.",
+      "evidence": "The README says to tap Player ID five times to create the first export and reveal the export controls, then open Settings → Toggles → External Tools Export → Manual Export. It identifies the exported file as tool_export.json.",
       "limitations": [
         "TheTowerSDK is a community-maintained, fan-made source and is not an official developer publication.",
         "This record preserves the SDK's report; it does not independently establish live-game behavior.",
-        "The cited path and export behavior may change with game updates; the source does not state an applicable game version."
+        "The cited path and export behavior may change with game updates; the source does not state an applicable game version.",
+        "The source reference is pinned to TheTowerSDK release commit 9a95672578fa064d71ddd54fad2ce5027a310b3a (SDK 0.14.1), not the moving main branch.",
+        "The five-tap step is a prerequisite to reveal the export controls; it is not itself the export action."
       ]
     }
   ],
@@ -30,13 +32,14 @@
   "relationships": [],
   "limitations": [
     "Applicable game version is not specified by the cited source.",
-    "Retain as an attributed source report until independently checked or compared with other fan-made sources."
+    "Retain as an attributed source report until independently checked or compared with other fan-made sources.",
+    "The five-tap step reveals the export controls; the player must still follow the documented Settings path and run Manual Export."
   ],
   "sourceRecord": {
     "intake": "MANUAL_SOURCE_REVIEW",
     "reviewedAt": "2026-11-29",
     "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
     "reviewer": "Samantha GKB",
-    "note": "Added as a source-attributed report. No verification-status promotion and no source ranking."
+    "note": "Added as a source-attributed report. Includes the documented Player ID five-tap prerequisite. SDK release source is pinned to commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. No verification-status promotion and no source ranking."
   }
 }
