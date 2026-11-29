@@ -351,6 +351,17 @@ for(const expected of cardMasteryExpected){
  assert.equal(record.sourceRecord?.stagingRecordId,expected.staging);
  assert.equal(record.provenance[0]?.sourceType,'UNKNOWN');
  assert.equal(record.provenance[0]?.sdkVersion,'0.14.1');
+ const sourceAssertion=record.sourceRecord?.sourceAssertion;
+ assert.equal(record.sourceRecord?.sourceNodeId,expected.staging.split('-assertion-')[0]);
+ assert.equal(sourceAssertion?.subject,expected.subject);
+ assert.equal(sourceAssertion?.predicate,expected.predicate);
+ assert.deepEqual(sourceAssertion?.value,expected.value);
+ assert.ok(['code','wiki','game'].includes(sourceAssertion?.provenance?.origin),'raw SDK source origin must be preserved');
+ assert.ok(sourceAssertion?.provenance?.ref,'raw assertion reference must be preserved');
+ assert.ok(sourceAssertion?.provenance?.verifiedAt,'raw assertion verification date must be preserved');
+ assert.ok(sourceAssertion?.provenance?.readAgainstVersion||sourceAssertion?.provenance?.sourceVersion,'raw source game-version context must be preserved');
+ assert.equal(sourceAssertion?.verification??null,expected.verification);
+ assert.ok(Array.isArray(record.sourceRecord?.sourceNodeSources)&&record.sourceRecord.sourceNodeSources.length>0,'source node source list must be preserved');
 }
 
 const vaultExpected=[
