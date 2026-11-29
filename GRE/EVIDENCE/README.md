@@ -107,7 +107,7 @@ A VERIFIED status must describe what was verified and within which source/versio
 
 Start here: [Domain 04 — Combat Mechanics](domains/04-combat-mechanics/README.md).
 
-Latest reports: [D04-01 — Damage Reduction Pipeline](reports/D04-01_damage-reduction-pipeline.md), [D04-02 — Land Mine Behavior](reports/D04-02_land-mine-behavior.md), [D04-03 — GRE Rubric Review of the Twelve Existing Claims](reports/D04-03_gre_rubric_review_12_claims.md), and [GKB-COMPAT-01 — GKB Compatibility Review of the Twelve Claims](reports/GKB-COMPAT-01_gre-d04-12-claim-compatibility.md). None of these investigations has promoted a universal mechanic into GKB.
+Latest reports: [D02-01 — Enemies: Initial GRE Declaration Claims](reports/D02-01_gre-enemy-declaration-claims.md), [D04-01 — Damage Reduction Pipeline](reports/D04-01_damage-reduction-pipeline.md), [D04-02 — Land Mine Behavior](reports/D04-02_land-mine-behavior.md), [D04-03 — GRE Rubric Review of the Twelve Existing Claims](reports/D04-03_gre_rubric_review_12_claims.md), and [GKB-COMPAT-01 — GKB Compatibility Review of the Twelve Claims](reports/GKB-COMPAT-01_gre-d04-12-claim-compatibility.md). None of these investigations has promoted a universal mechanic into GKB.
 
 Existing structural/content references:
 - [GRE Domain 04 JSON](../1/04_combat_mechanics.json)
