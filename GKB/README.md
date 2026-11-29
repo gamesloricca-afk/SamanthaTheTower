@@ -8,6 +8,10 @@ GKB provides reusable game knowledge for Samantha. It is separate from player-ac
 
 The repository-level [README](../README.md) is the project charter. This file describes the current GKB implementation and the work still needed to make it operational.
 
+## Architecture map
+
+The machine-readable repository map is maintained in [`GKB-ARCHITECTURE-MAP.json`](GKB-ARCHITECTURE-MAP.json). It records the current directory structure, schema and registry locations, adapter responsibilities, SDK/GRE data flows, validation entry points, and governance boundaries. Update it when those structures or responsibilities materially change.
+
 ## 1. Scope
 
 GKB stores universal information about:

@@ -1,0 +1,364 @@
+{
+  "mapVersion": "1.0.0",
+  "documentId": "Samantha-GKB-Architecture-Map",
+  "purpose": "Machine-readable map of the current Samantha Game Knowledge Base repository: ownership, files, data flow, validation boundaries, and operating rules.",
+  "snapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "GKB",
+    "inspectedAt": "2026-11-29",
+    "scope": "Repository structure observed on GKB before this map was added.",
+    "mainBranchModified": false
+  },
+  "principles": {
+    "optimizeFor": "Simple, traceable knowledge that helps Samantha and players.",
+    "sourcePolicy": "Preserve source attribution and competing fan-made reports side by side; do not rank sources or automatically select a winner.",
+    "unknownFields": "Preserve unknown upstream fields wherever practical.",
+    "verification": "Imported SDK, wiki, GRE, and community material is not automatically VERIFIED.",
+    "versionSeparation": [
+      "applicableGameVersion",
+      "sourceVersion",
+      "sdkVersion",
+      "publicationDate",
+      "retrievedAt"
+    ],
+    "systemBoundaries": {
+      "GKB": "Universal game knowledge and its evidence.",
+      "SJI_PAI": "Player account JSON and account-specific information; do not promote into universal GKB without review.",
+      "PPI": "Player configurations and presets.",
+      "PER": "Player-specific experiments and their conditions.",
+      "GRE": "Inspection of available game-related source code and metadata; static inspection does not itself prove live-game behavior."
+    }
+  },
+  "architecture": {
+    "canonicalKnowledge": {
+      "directory": "GKB/domains/",
+      "domainRegistry": "GKB/domains/canonical-domain-registry.json",
+      "claimSchema": "GKB/schema/claim.schema.json",
+      "claimFilePattern": "GKB/domains/{domainId}/claims/{claimId}.json",
+      "populatedClaimDomainsAtSnapshot": [
+        "game-fundamentals",
+        "enemies",
+        "economy-and-progression"
+      ],
+      "notes": [
+        "The registry defines 20 canonical domains.",
+        "Only the three listed domains currently have individual canonical claim files in the inspected tree.",
+        "GKB/domains/modules-unique.json is a separate catalog, not a canonical claim file."
+      ]
+    },
+    "sourceAndProvenance": {
+      "directory": "GKB/sources/",
+      "files": [
+        "GKB/sources/source-registry.json",
+        "GKB/sources/origin-registry.json",
+        "GKB/sources/sdk-import-baseline.json"
+      ],
+      "schemas": [
+        "GKB/schema/source-registry.schema.json",
+        "GKB/schema/source-origin.schema.json",
+        "GKB/schema/origin-registry.schema.json"
+      ],
+      "rule": "Source identity is registered centrally; individual claim provenance retains page-level references, versions, dates, evidence, and limitations."
+    },
+    "staging": {
+      "directory": "GKB/staging/",
+      "purpose": "Preserve imported snapshots, source material, candidate claims, review work, and immutable run objects before canonical publication.",
+      "areas": [
+        {
+          "path": "GKB/staging/snapshots/",
+          "purpose": "Persistent run snapshots and manifests."
+        },
+        {
+          "path": "GKB/staging/objects/",
+          "purpose": "Content-addressed staged objects."
+        },
+        {
+          "path": "GKB/staging/gre-source-snapshot/",
+          "purpose": "GRE source snapshots, candidate claims, source notes, and conflict notes."
+        },
+        {
+          "path": "GKB/staging/gre-domain-02-enemies/",
+          "purpose": "Domain-specific GRE staging and candidate-claim envelope."
+        },
+        {
+          "path": "GKB/staging/gre-review/",
+          "purpose": "GRE review workspace."
+        },
+        {
+          "path": "GKB/staging/latest-snapshot.json",
+          "purpose": "Pointer/manifest for the latest persisted staging snapshot."
+        }
+      ],
+      "schemas": [
+        "GKB/schema/gre-staging.schema.json",
+        "GKB/schema/sdk-claim-staging.schema.json",
+        "GKB/schema/sdk-assertion-staging.schema.json",
+        "GKB/schema/sdk-edge-staging.schema.json",
+        "GKB/schema/sdk-contradiction-staging.schema.json",
+        "GKB/schema/sdk-domain-catalog-staging.schema.json"
+      ],
+      "rule": "Staged records and previews are not canonical claims."
+    },
+    "adapters": {
+      "directory": "GKB/adapter/",
+      "groups": [
+        {
+          "name": "SDK inspection and compatibility",
+          "files": [
+            "sdk-public-exports-smoke.mjs",
+            "sdk-json-export-smoke.mjs",
+            "sdk-knowledge-shape-inspector.mjs",
+            "sdk-data-catalog-shape-inspector.mjs",
+            "sdk-mechanics-api-smoke.mjs",
+            "sdk-mechanics-function-inventory.mjs",
+            "inspect-sdk-schema-dialect.mjs",
+            "validate-sdk-knowledge-graph.mjs"
+          ],
+          "purpose": "Inspect documented/public SDK surfaces, exports, JSON data, catalogs, mechanics interfaces, and graph structure."
+        },
+        {
+          "name": "SDK staging and mapping",
+          "files": [
+            "sdk-claim-staging.mjs",
+            "sdk-assertion-staging.mjs",
+            "sdk-edge-staging.mjs",
+            "sdk-contradiction-staging.mjs",
+            "sdk-domain-catalog-staging.mjs",
+            "sdk-identifier-mapping.mjs",
+            "sdk-import-manifest.mjs",
+            "sdk-data-catalog-crosswalk.mjs"
+          ],
+          "purpose": "Stage source material and mapping reports while retaining source identity and unknown information."
+        },
+        {
+          "name": "GRE staging and review",
+          "files": [
+            "gre-staging.mjs",
+            "gre-reviewed-claim-normalizer.mjs",
+            "gre-review.mjs",
+            "gre-controlled-import-preview.mjs",
+            "gre-candidate-review.mjs",
+            "gre-candidate-review-batch.mjs",
+            "gre-candidate-review-queue.mjs",
+            "gre-candidate-review-packet.mjs"
+          ],
+          "purpose": "Stage GRE evidence, prepare review queues and packets, and create controlled non-writing previews."
+        },
+        {
+          "name": "Canonical publishing, search, and integrity",
+          "files": [
+            "canonical-publisher.mjs",
+            "canonical-search.mjs",
+            "canonical-integrity-audit.mjs",
+            "gkb-validation.mjs"
+          ],
+          "purpose": "Publish explicitly approved previews, search canonical claims only, and run read-only integrity and validation checks."
+        },
+        {
+          "name": "Source and origin governance",
+          "files": [
+            "source-comparison-validator.mjs",
+            "source-provenance-audit.mjs",
+            "origin-compatibility.mjs",
+            "origin-mapping.mjs",
+            "origin-registry-validator.mjs",
+            "origin-schema-validation.mjs",
+            "typescript-origin-parser.mjs"
+          ],
+          "purpose": "Check source provenance and source-origin compatibility/mapping."
+        }
+      ],
+      "notes": [
+        "Adapter file lists are an architectural index, not a promise that every adapter is part of every pipeline.",
+        "The canonical publisher is the explicit write boundary; preview generation is non-writing.",
+        "The canonical search reads GKB/domains/{domainId}/claims/*.json and excludes staging, queues, previews, and reports."
+      ]
+    },
+    "schemas": {
+      "directory": "GKB/schema/",
+      "canonical": [
+        "claim.schema.json",
+        "canonical-domain-registry.schema.json",
+        "source-registry.schema.json",
+        "review-decision.schema.json"
+      ],
+      "stagingAndCompatibility": [
+        "gre-staging.schema.json",
+        "sdk-claim-staging.schema.json",
+        "sdk-assertion-staging.schema.json",
+        "sdk-edge-staging.schema.json",
+        "sdk-contradiction-staging.schema.json",
+        "sdk-domain-catalog-staging.schema.json",
+        "origin-registry.schema.json",
+        "source-origin.schema.json"
+      ],
+      "rule": "Schemas define structural validity; schema success does not prove a game mechanic."
+    },
+    "validationAndEvidence": {
+      "validationDirectory": "GKB/validation/",
+      "reportsDirectory": "GKB/reports/",
+      "testsDirectory": "GKB/tests/",
+      "governanceDirectory": "GKB/GOVERNANCE/",
+      "governanceFiles": [
+        "GKB/GOVERNANCE/EVIDENCE_CONFLICT_POLICY.md",
+        "GKB/GOVERNANCE/SDK_ORIGIN_COMPATIBILITY.md"
+      ],
+      "generatedReport": "GKB/reports/sdk-knowledge-graph-validation-report.json",
+      "notes": [
+        "Validation documents preserve audit/review context; they are not themselves canonical claims.",
+        "Historical reports do not establish that the current branch head has passed CI.",
+        "Conflicts are presented as separate source reports; validation does not silently reconcile fan-made sources."
+      ]
+    },
+    "runtime": {
+      "directory": "GKB/runtime/",
+      "packageManifest": "GKB/runtime/package.json",
+      "lockfile": "GKB/runtime/package-lock.json",
+      "nodeMajor": 20,
+      "dependencies": {
+        "thetowersdk": "0.14.1",
+        "ajv": "8.17.1"
+      },
+      "commands": {
+        "consolidatedValidation": "npm run validate:gkb",
+        "canonicalSearch": "npm run search:canonical",
+        "canonicalIntegrityAudit": "npm run audit:canonical-integrity",
+        "explicitCanonicalPublish": "npm run publish:canonical -- --publish <preview-file> --report <new-report-file>"
+      },
+      "workingDirectory": "GKB/runtime/",
+      "notes": [
+        "TheTowerSDK is an external pinned dependency, not a fork.",
+        "The lockfile is authoritative for exact transitive dependency resolution.",
+        "Canonical publication requires an explicit --publish flag and an approved review decision."
+      ]
+    },
+    "documentation": {
+      "projectCharter": "README.md",
+      "implementationPlan": "GKB-IMPLEMENTATION-PLAN.md",
+      "gkbGuide": "GKB/README.md",
+      "mechanicsReferences": [
+        "GKB/ENEMY_MECHANICS.md",
+        "GKB/ULTIMATE_WEAPONS_MECHANICS.md"
+      ]
+    },
+    "automation": {
+      "workflows": [
+        {
+          "file": ".github/workflows/gkb-pr-regression.yml",
+          "purpose": "PR regression: Node 20, pinned runtime install, consolidated tests, GRE review packet generation, origin compatibility, SDK graph validation."
+        },
+        {
+          "file": ".github/workflows/gkb-gre-staging.yml",
+          "purpose": "GRE staging adapter tests and staging/review preview generation."
+        },
+        {
+          "file": ".github/workflows/gkb-phase3-pipeline.yml",
+          "purpose": "Legacy/branch-scoped Phase 3 SDK staging pipeline; configured to run on phase3-completion."
+        },
+        {
+          "file": ".github/workflows/gkb-origin-compatibility.yml",
+          "purpose": "Origin compatibility checks."
+        },
+        {
+          "file": ".github/workflows/gkb-sdk-assertion-triage.yml",
+          "purpose": "SDK assertion triage automation."
+        },
+        {
+          "file": ".github/workflows/gre-structural-inventory.yml",
+          "purpose": "GRE structural inventory automation."
+        }
+      ],
+      "rule": "Check the latest relevant workflow run before reporting test status."
+    }
+  },
+  "dataFlows": [
+    {
+      "id": "sdk-import",
+      "from": "TheTowerSDK@0.14.1",
+      "stages": [
+        "SDK public-export and data/mechanics inspection",
+        "SDK staging adapters",
+        "Persistent staging snapshots and source-preserving objects",
+        "Structural/provenance triage",
+        "Human review",
+        "Controlled import preview",
+        "Explicit canonical publisher",
+        "Canonical domain claim files"
+      ],
+      "writeBoundary": "Explicit canonical publisher only.",
+      "automaticVerificationPromotion": false
+    },
+    {
+      "id": "gre-import",
+      "from": "GRE source snapshots and metadata",
+      "stages": [
+        "GRE source snapshot",
+        "GRE staging adapter",
+        "Candidate claim envelope",
+        "Structural triage and evidence navigation",
+        "Human review decision",
+        "Controlled import preview",
+        "Explicit canonical publisher",
+        "Canonical domain claim files"
+      ],
+      "writeBoundary": "Explicit canonical publisher only.",
+      "liveGameBehaviorProvenByStaticInspection": false
+    },
+    {
+      "id": "canonical-retrieval",
+      "from": "Canonical domain claim files",
+      "stages": [
+        "Canonical search filters",
+        "Matching claim records",
+        "Source provenance and conflict context returned to Samantha"
+      ],
+      "readsStaging": false,
+      "selectsConflictWinner": false
+    }
+  ],
+  "governance": {
+    "claimClassification": [
+      "OBJECTIVE",
+      "SENTIMENT"
+    ],
+    "verificationStatuses": [
+      "VERIFIED",
+      "USER-PROVIDED",
+      "EXTERNAL-UNVERIFIED",
+      "HYPOTHESIS",
+      "CONFLICTING",
+      "SUPERSEDED"
+    ],
+    "relationshipTypes": [
+      "GATES",
+      "SCALES",
+      "CAPS",
+      "INDEPENDENT_OF",
+      "SEPARATE_PURCHASE_FROM",
+      "DERIVED_FROM",
+      "MEMBER_OF",
+      "APPLIED_BEFORE"
+    ],
+    "conflictHandling": "PRESERVE_AND_DISPLAY_SIDE_BY_SIDE",
+    "sourceRanking": false,
+    "automaticConflictResolution": false,
+    "automaticCanonicalPublication": false,
+    "automaticVerificationPromotion": false,
+    "preserveUnknownFields": true,
+    "gameVersionRequiredWhenKnown": true,
+    "keepSdkAndGameVersionsSeparate": true
+  },
+  "changeControl": {
+    "inspectBeforeModify": true,
+    "testMeaningfulChanges": true,
+    "preserveExistingConventions": true,
+    "mainBranchRequiresExplicitAuthorization": true,
+    "mapMaintenance": "Update this map when directories, schemas, adapter responsibilities, data flows, or validation entry points materially change."
+  },
+  "knownGapsAtSnapshot": [
+    "The 20-domain registry is broader than the currently populated canonical claim directories.",
+    "Most registered domains do not yet have individual canonical claim records.",
+    "This map describes the observed repository structure; it does not assert that every adapter has been independently re-tested during this map change.",
+    "No new database service or player-facing UI is defined by this architecture map."
+  ]
+}
