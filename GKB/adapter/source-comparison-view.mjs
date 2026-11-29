@@ -85,3 +85,33 @@ export function renderSameSubjectCandidates(groups) {
   }
   return lines.join('\n');
 }
+
+/**
+ * Lists canonical claims with no same-subject peer and no declared conflict.
+ * Absence of a match is scoped to the current canonical corpus and is not a
+ * statement that no external source or differently named claim exists.
+ */
+export function renderUnpairedClaims(claims) {
+  if (!Array.isArray(claims) || claims.length === 0) return '';
+  const lines = ['', '=== CLAIMS WITHOUT A SAME-SUBJECT MATCH ==='];
+  lines.push('No other canonical claim with the same normalized subject was found in this domain.');
+  for (const claim of claims) {
+    lines.push(
+      '',
+      '[' + display(claim.claimId) + '] ' + display(claim.domain),
+      'Subject: ' + display(claim.subject),
+      'Claim: ' + display(claim.claim),
+      'Classification: ' + display(claim.classification),
+      'Verification status: ' + display(claim.verificationStatus),
+      'Applicable game version: ' + display(claim.applicableGameVersion)
+    );
+    for (const source of claim.provenance ?? []) {
+      lines.push('Source: ' + display(source.sourceName) + ' (' + display(source.sourceType) + ')');
+      lines.push('Reference: ' + display(source.sourceReference));
+      lines.push('Source version: ' + display(source.sourceVersion));
+      lines.push('SDK: ' + display(source.sdkPackage ? source.sdkPackage + ' ' + display(source.sdkVersion) : source.sdkVersion));
+    }
+    for (const limitation of claim.limitations ?? []) lines.push('Limitation: ' + limitation);
+  }
+  return lines.join('\\n');
+}
