@@ -21,44 +21,44 @@ REL is the lightweight design register for relationship retrieval, request routi
 
 | ID | Recommendation | State |
 |---|---|---|
-| REL-01 | Use bounded breadth-first search (BFS) to retrieve claims connected to seed claims. | RECORDED |
-| REL-02 | Use relationship depth 1 by default; allow a configurable maximum depth of 3. | RECORDED |
-| REL-03 | Limit one retrieval result to 50 claims total, including seed claims. | RECORDED |
-| REL-04 | Limit one request to 10 seed claims. | RECORDED |
-| REL-05 | Support outgoing and incoming relationship lookup. | RECORDED |
-| REL-06 | Never infer a reverse relationship unless that reverse edge is explicitly stored. | RECORDED |
-| REL-07 | Deduplicate results by `claimId`. | RECORDED |
-| REL-08 | Detect cycles and avoid revisiting claims. | RECORDED |
-| REL-09 | Present claims in the same conflict group together when they are relevant to the retrieval. | RECORDED |
-| REL-10 | Report relationship targets that cannot be found; do not silently discard missing references. | RECORDED |
-| REL-11 | Preserve the complete canonical claim record, including all provenance, limitations, conflict data, relationships, source payloads, and unknown fields. | RECORDED |
-| REL-12 | Retain `SUPERSEDED` claims in retrieval results when relevant; do not erase historical context. | RECORDED |
-| REL-13 | Never select a source or claim as the winner merely because of source popularity, ranking, or retrieval order. | RECORDED |
-| REL-14 | Read canonical GKB claims only. Do not treat staging, review queues, previews, or reports as canonical claims. | RECORDED |
+| REL-01 | Use bounded breadth-first search (BFS) to retrieve claims connected to seed claims. | SPECIFIED |
+| REL-02 | Use relationship depth 1 by default; allow a configurable maximum depth of 3. | SPECIFIED |
+| REL-03 | Limit one retrieval result to 50 claims total, including seed claims. | SPECIFIED |
+| REL-04 | Limit one request to 10 seed claims. | SPECIFIED |
+| REL-05 | Support outgoing and incoming relationship lookup. | SPECIFIED |
+| REL-06 | Never infer a reverse relationship unless that reverse edge is explicitly stored. | SPECIFIED |
+| REL-07 | Deduplicate results by `claimId`. | SPECIFIED |
+| REL-08 | Detect cycles and avoid revisiting claims. | SPECIFIED |
+| REL-09 | Present claims in the same conflict group together when they are relevant to the retrieval. | SPECIFIED |
+| REL-10 | Report relationship targets that cannot be found; do not silently discard missing references. | SPECIFIED |
+| REL-11 | Preserve the complete canonical claim record, including all provenance, limitations, conflict data, relationships, source payloads, and unknown fields. | SPECIFIED |
+| REL-12 | Retain `SUPERSEDED` claims in retrieval results when relevant; do not erase historical context. | SPECIFIED |
+| REL-13 | Never select a source or claim as the winner merely because of source popularity, ranking, or retrieval order. | SPECIFIED |
+| REL-14 | Read canonical GKB claims only. Do not treat staging, review queues, previews, or reports as canonical claims. | SPECIFIED |
 
 ### Hybrid routing and context reuse
 
 | ID | Recommendation | State |
 |---|---|---|
-| REL-15 | Use a small router with four routes: `ALWAYS_GKB`, `CONDITIONAL_GKB`, `ACCOUNT_ONLY`, and `NO_GKB`. | RECORDED |
-| REL-16 | Route mechanics, formulas, game systems, and game-version questions to GKB. | RECORDED |
-| REL-17 | Route account inspection to SJI/PAI; consult GKB only when universal game mechanics are needed to interpret account data. | RECORDED |
-| REL-18 | For mixed questions, retrieve from each relevant system independently and keep the source lanes distinguishable. | RECORDED |
-| REL-19 | Reuse conversation context only when it contains the complete claim, claim ID, provenance, verification status, applicable game version, and relevant limitations/relationships. | RECORDED |
-| REL-20 | Re-run canonical retrieval when context contains only a summary, partial quote, conclusion, or lacks traceable provenance. | RECORDED |
-| REL-21 | Keep game version, SDK version, source version, and publication/retrieval dates as separate fields. | RECORDED |
-| REL-22 | When fan-made sources conflict, show each source's claim and context side by side; do not rank or choose a winner. | RECORDED |
-| REL-23 | Do not assume an unversioned claim is the latest claim. Preserve historical and superseded information. | RECORDED |
-| REL-24 | Mark information obtained through external research as `EXTERNAL-UNVERIFIED` until it is reviewed through the GKB process. | RECORDED |
-| REL-25 | When knowledge is missing, state the gap explicitly; do not fill it with an unsupported mechanic or formula. | RECORDED |
+| REL-15 | Use a small router with four routes: `ALWAYS_GKB`, `CONDITIONAL_GKB`, `ACCOUNT_ONLY`, and `NO_GKB`. | SPECIFIED |
+| REL-16 | Route mechanics, formulas, game systems, and game-version questions to GKB. | SPECIFIED |
+| REL-17 | Route account inspection to SJI/PAI; consult GKB only when universal game mechanics are needed to interpret account data. | SPECIFIED |
+| REL-18 | For mixed questions, retrieve from each relevant system independently and keep the source lanes distinguishable. | SPECIFIED |
+| REL-19 | Reuse conversation context only when it contains the complete claim, claim ID, provenance, verification status, applicable game version, and relevant limitations/relationships. | SPECIFIED |
+| REL-20 | Re-run canonical retrieval when context contains only a summary, partial quote, conclusion, or lacks traceable provenance. | SPECIFIED |
+| REL-21 | Keep game version, SDK version, source version, and publication/retrieval dates as separate fields. | SPECIFIED |
+| REL-22 | When fan-made sources conflict, show each source's claim and context side by side; do not rank or choose a winner. | SPECIFIED |
+| REL-23 | Do not assume an unversioned claim is the latest claim. Preserve historical and superseded information. | SPECIFIED |
+| REL-24 | Mark information obtained through external research as `EXTERNAL-UNVERIFIED` until it is reviewed through the GKB process. | SPECIFIED |
+| REL-25 | When knowledge is missing, state the gap explicitly; do not fill it with an unsupported mechanic or formula. | SPECIFIED |
 
 ### Retrieval integration
 
 | ID | Recommendation | State |
 |---|---|---|
-| REL-26 | Use one retrieval-context envelope that reports the selected route, retrieval action, returned claims, source provenance, conflicts, missing references, and applied limits. | RECORDED |
-| REL-27 | Retrieval must be read-only: it must not edit canonical claims, promote staging data, or change verification statuses. | RECORDED |
-| REL-28 | Make retrieval bounded and explain truncation or partial results with explicit limit/error metadata. | RECORDED |
+| REL-26 | Use one retrieval-context envelope that reports the selected route, retrieval action, returned claims, source provenance, conflicts, missing references, and applied limits. | SPECIFIED |
+| REL-27 | Retrieval must be read-only: it must not edit canonical claims, promote staging data, or change verification statuses. | SPECIFIED |
+| REL-28 | Make retrieval bounded and explain truncation or partial results with explicit limit/error metadata. | SPECIFIED |
 
 ## Status definitions
 
@@ -74,4 +74,4 @@ A recommendation may move through these states only when the corresponding work 
 
 | Date | Change |
 |---|---|
-| 2026-11-29 | Created the REL register and recorded REL-01 through REL-28 from the relationship retrieval, hybrid routing, and retrieval integration design work. |
+| 2026-11-29 | Created the REL register and recorded REL-01 through REL-28 from the relationship retrieval, hybrid routing, and retrieval integration design work. |\n| 2026-11-29 | Marked REL-01 through REL-28 as SPECIFIED after publishing Technical Specification 04. Implementation and tests remain pending. |
