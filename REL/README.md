@@ -76,3 +76,4 @@ A recommendation may move through these states only when the corresponding work 
 | Date | Change |
 |---|---|
 | 2026-11-29 | Created the REL register and recorded REL-01 through REL-28 from the relationship retrieval, hybrid routing, and retrieval integration design work. |\n| 2026-11-29 | Marked REL-01 through REL-28 as SPECIFIED after publishing Technical Specification 04. Implementation and tests remain pending. |\n| 2026-11-29 | Added REL-29: prioritize GKB Architecture Map maturation as the primary system reference. |
+| 2026-11-29 | Added REL-30: establish GKB as the central integration hub while preserving ownership boundaries and controlled ingestion. |
