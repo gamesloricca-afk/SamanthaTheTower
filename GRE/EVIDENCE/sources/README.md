@@ -30,3 +30,11 @@ Use [SOURCE_TEMPLATE.md](../templates/SOURCE_TEMPLATE.md) for new records.
 - Do not replace a source record when a newer version appears; add a versioned record and mark the old one superseded only when justified.
 
 - [SRC-GRE-METADATA-V39](SRC-GRE-METADATA-V39.md) — GRE metadata export v39 and its extraction limitations.
+
+
+## Domain 02 sources added — 2026-11-29
+
+- [SRC-FANDOM-ENEMIES](SRC-FANDOM-ENEMIES.md) — Fandom Enemies page; indexed content only due direct-access HTTP 402.
+- [SRC-TOWERHUB-FLEET-ENEMIES](SRC-TOWERHUB-FLEET-ENEMIES.md) — Tower Hub Fleet Enemies page; last verified 2026-07-29.
+- [SRC-REDDIT-FLEET-THORNS-2025](SRC-REDDIT-FLEET-THORNS-2025.md) — Reddit community statement from September 2025.
+- [SRC-TTG-V28-3-PATCH-NOTES](SRC-TTG-V28-3-PATCH-NOTES.md) — developer V28.3 patch notes, June 29 2026.
