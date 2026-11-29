@@ -2,7 +2,7 @@
   "claimId": "GKB-ECONOMY-PROGRESSION-0004",
   "domain": "economy-and-progression",
   "subject": "economy.currency-source-reports",
-  "claim": "TheTowerSDK describes stones as coming almost entirely from tournaments, medals as coming from events, and keys as coming from tournaments.",
+  "claim": "TheTowerSDK describes stones as coming almost entirely from tournaments, medals as coming only from events, and keys as coming only from tournaments; its league notes specify that only Legend awards keys.",
   "classification": "OBJECTIVE",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "applicableGameVersion": null,
@@ -12,18 +12,20 @@
       "sourceType": "OTHER",
       "sourceName": "TheTowerSDK",
       "sourceId": "thetowersdk",
-      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/main/src/knowledge/compartments/meta-game.ts",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/meta-game.ts",
       "sourceVersion": null,
       "sdkPackage": "thetowersdk",
       "sdkVersion": "0.14.1",
       "publicationDate": null,
       "retrievedAt": "2026-11-29",
-      "evidence": "The SDK module introduction describes the currency routes as: stones almost entirely from tournaments, medals only from events, and keys only from tournaments.",
+      "evidence": "The SDK meta-game file describes stones as coming almost entirely from tournaments and medals only from events. Its tournament knowledge node calls tournaments the only source of keys, and its tournament.league notes state: only Legend awards keys.",
       "limitations": [
         "TheTowerSDK is a community-maintained, fan-made source and is not an official developer publication.",
         "This record preserves the SDK's report; it does not independently establish live-game behavior.",
         "The statement is intentionally attributed to TheTowerSDK; the wording 'almost entirely' is retained and not converted into an exclusive-source rule.",
-        "Other fan-made sources may report additional or different acquisition routes; preserve those separately if found."
+        "Other fan-made sources may report additional or different acquisition routes; preserve those separately if found.",
+        "The source reference is pinned to TheTowerSDK release commit 9a95672578fa064d71ddd54fad2ce5027a310b3a (SDK 0.14.1), not the moving main branch.",
+        "The SDK file dates its underlying wiki reading to 2026-08-16. Its tournament and event knowledge nodes cite wiki page references internally; this is one SDK-to-wiki provenance chain, not independent confirmation."
       ]
     }
   ],
@@ -31,13 +33,14 @@
   "relationships": [],
   "limitations": [
     "Applicable game version is not specified by the cited source.",
-    "Retain as an attributed source report until independently checked or compared with other fan-made sources."
+    "Retain as an attributed source report until independently checked or compared with other fan-made sources.",
+    "Keys are not awarded by every tournament league according to this SDK source; its league note specifies Legend only."
   ],
   "sourceRecord": {
     "intake": "MANUAL_SOURCE_REVIEW",
     "reviewedAt": "2026-11-29",
     "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
     "reviewer": "Samantha GKB",
-    "note": "Added as a source-attributed report. No verification-status promotion and no source ranking."
+    "note": "Added as a source-attributed report. Retains 'almost entirely' for stones, 'only' for medals, and the Legend-only qualification for keys. Underlying wiki reading is dated 2026-08-16. SDK release source is pinned to commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. No verification-status promotion and no source ranking."
   }
 }
