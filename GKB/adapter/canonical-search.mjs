@@ -35,28 +35,27 @@ function walkCanonicalClaims(domainsRoot){
   return files;
 }
 function normalize(value){return String(value??'').toLocaleLowerCase();}
+function queryTerms(value){return normalize(value).split(/\\s+/).filter(Boolean);}
 function matches(record,filters){
   if(filters.domain&&normalize(record.domain)!==normalize(filters.domain))return false;
   if(filters.subject&&!normalize(record.subject).includes(normalize(filters.subject)))return false;
   if(filters.source){
-    const sourceText=(record.provenance??[]).map(source=>[
-      source.sourceName,source.sourceReference,source.sourceVersion,source.sdkPackage,source.sdkVersion
-    ].join(' ')).join(' ');
+    const sourceText=JSON.stringify(record.provenance??[]);
     if(!normalize(sourceText).includes(normalize(filters.source)))return false;
   }
   if(filters.status&&normalize(record.verificationStatus)!==normalize(filters.status))return false;
+  if(filters.classification&&normalize(record.classification)!==normalize(filters.classification))return false;
   if(filters.gameVersion&&normalize(record.applicableGameVersion)!==normalize(filters.gameVersion))return false;
+  if(filters.conflictId&&normalize(record.conflict?.conflictId)!==normalize(filters.conflictId))return false;
+  if(filters.relationshipType&&!((record.relationships??[]).some(item=>normalize(item.type)===normalize(filters.relationshipType))))return false;
+  if(filters.relatedClaimId){
+    const related=[...(record.relatedClaims??[]),...(record.conflict?.relatedClaimIds??[]),...(record.relationships??[]).map(item=>item.targetClaimId)];
+    if(!related.some(id=>normalize(id)===normalize(filters.relatedClaimId)))return false;
+  }
   if(filters.query){
-    const provenance=(record.provenance??[]).map(source=>[
-      source.sourceName,source.sourceReference,source.sourceVersion,source.sdkPackage,
-      source.sdkVersion,source.evidence,(source.limitations??[]).join(' ')
-    ].join(' ')).join(' ');
-    const searchable=[
-      record.claimId,record.domain,record.subject,record.claim,record.classification,
-      record.verificationStatus,record.applicableGameVersion,provenance,
-      (record.limitations??[]).join(' '),record.conflict?.conflictId,record.conflict?.note
-    ].join(' ');
-    if(!normalize(searchable).includes(normalize(filters.query)))return false;
+    const searchable=JSON.stringify({claimId:record.claimId,domain:record.domain,subject:record.subject,claim:record.claim,classification:record.classification,verificationStatus:record.verificationStatus,applicableGameVersion:record.applicableGameVersion,provenance:record.provenance??[],limitations:record.limitations??[],conflict:record.conflict??null,relatedClaims:record.relatedClaims??[],relationships:record.relationships??[]});
+    const haystack=normalize(searchable);
+    if(!queryTerms(filters.query).every(term=>haystack.includes(term)))return false;
   }
   return true;
 }
@@ -84,13 +83,19 @@ export function searchCanonicalClaims({
   subject='',
   source='',
   status='',
+  classification='',
   gameVersion='',
-  limit=100
+  conflictId='',
+  relationshipType='',
+  relatedClaimId='',
+  limit=100,
+  offset=0
 }={}){
-  for(const [name,value] of Object.entries({query,domain,subject,source,status,gameVersion})){
+  for(const [name,value] of Object.entries({query,domain,subject,source,status,classification,gameVersion,conflictId,relationshipType,relatedClaimId})){
     if(typeof value!=='string')throw new TypeError(name+' filter must be a string');
   }
   if(!Number.isInteger(limit)||limit<1||limit>1000)throw new RangeError('limit must be an integer from 1 to 1000');
+  if(!Number.isInteger(offset)||offset<0)throw new RangeError('offset must be a non-negative integer');
   const matchesFound=[];
   const allRecords=[];
   const ids=new Set();
@@ -114,7 +119,7 @@ export function searchCanonicalClaims({
   const sortClaims=(a,b)=>a.domain.localeCompare(b.domain)||a.claimId.localeCompare(b.claimId);
   matchesFound.sort(sortClaims);
   allRecords.sort(sortClaims);
-  const results=matchesFound.slice(0,limit);
+  const results=matchesFound.slice(offset,offset+limit);
   const matchedIds=new Set(results.map(record=>record.claimId));
   const conflictIds=new Set(results.map(record=>record.conflict?.conflictId).filter(Boolean));
   const conflictGroups=[...conflictIds].sort().map(conflictId=>{
@@ -133,10 +138,14 @@ export function searchCanonicalClaims({
   return {
     format:'SAMANTHA_GKB_CANONICAL_SEARCH_RESULTS',
     formatVersion:1,
-    filters:{query,domain,subject,source,status,gameVersion},
+    filters:{query,domain,subject,source,status,classification,gameVersion,conflictId,relationshipType,relatedClaimId},
     totalMatches:matchesFound.length,
     returnedCount:results.length,
-    truncated:matchesFound.length>limit,
+    offset,
+    limit,
+    hasMore:offset+results.length<matchesFound.length,
+    nextOffset:offset+results.length<matchesFound.length?offset+results.length:null,
+    truncated:offset+results.length<matchesFound.length,
     results,
     conflictGroups
   };
@@ -147,12 +156,12 @@ function parseArgs(args){
   for(let index=0;index<args.length;index++){
     const arg=args[index];
     if(arg==='--json'){json=true;continue;}
-    const map={'--query':'query','--domain':'domain','--subject':'subject','--source':'source','--status':'status','--game-version':'gameVersion','--limit':'limit'};
+    const map={'--query':'query','--domain':'domain','--subject':'subject','--source':'source','--status':'status','--classification':'classification','--game-version':'gameVersion','--conflict':'conflictId','--relationship':'relationshipType','--related-claim':'relatedClaimId','--limit':'limit','--offset':'offset'};
     const key=map[arg];
     if(!key)throw new Error('Unknown argument: '+arg);
     const value=args[++index];
     if(value===undefined||value.startsWith('--'))throw new Error('Missing value for '+arg);
-    filters[key]=key==='limit'?Number(value):value;
+    filters[key]=(key==='limit'||key==='offset')?Number(value):value;
   }
   return {filters,json};
 }
@@ -165,8 +174,13 @@ function usage(){
     '  --subject <text>  Subject contains text',
     '  --source <text>   Source name/reference/version contains text',
     '  --status <status> Exact verification status',
+    '  --classification <type> Exact OBJECTIVE or SENTIMENT',
     '  --game-version <version> Exact applicable game version',
-    '  --limit <number>  Maximum results (1-1000; default 100)',
+    '  --conflict <id>   Exact conflict ID',
+    '  --relationship <type> Exact relationship type',
+    '  --related-claim <id> Exact related/target claim ID',
+    '  --limit <number>  Page size (1-1000; default 100)',
+    '  --offset <number> Zero-based result offset (default 0)',
     '  --json            Emit the complete result object as JSON'
   ].join('\n'));
 }
@@ -177,7 +191,7 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
     if(json)console.log(JSON.stringify(result,null,2));
     else if(result.results.length===0)console.log('No canonical claims matched the supplied filters.');
     else{
-      console.log('Canonical claims: '+result.returnedCount+'/'+result.totalMatches+(result.truncated?' (limited)':''));
+      console.log('Canonical claims: '+result.returnedCount+'/'+result.totalMatches+' (offset '+result.offset+', limit '+result.limit+')'+(result.hasMore?' — more results available':''));
       const printRecord=(record,contextOnly=false)=>{
         console.log('\n['+record.claimId+'] '+record.domain+' — '+record.verificationStatus+(contextOnly?' (conflict context)':''));
         console.log('Subject: '+record.subject);
@@ -188,6 +202,8 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
           console.log('Source: '+source.sourceName+' ('+source.sourceType+')');
           if(source.sourceReference)console.log('Reference: '+source.sourceReference);
           if(source.sourceVersion)console.log('Source version: '+source.sourceVersion);
+          if(source.sdkPackage)console.log('SDK package: '+source.sdkPackage);
+          if(source.sdkVersion)console.log('SDK version: '+source.sdkVersion);
           if(source.publicationDate)console.log('Published: '+source.publicationDate);
           if(source.retrievedAt)console.log('Retrieved: '+source.retrievedAt);
           if(source.evidence)console.log('Evidence: '+source.evidence);
@@ -211,7 +227,7 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
           console.log('Referenced claims not found in canonical storage: '+group.missingRelatedClaimIds.join(', '));
       }
       for(const record of result.results)if(!groupedIds.has(record.claimId))printRecord(record);
-      if(result.truncated)console.log('\nUse --limit to display more results.');
+      if(result.hasMore)console.log('\nNext page: repeat the search with --offset '+result.nextOffset+'.');
     }
   }catch(error){
     console.error(error.message);
