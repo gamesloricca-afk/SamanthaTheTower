@@ -41,7 +41,33 @@ The full per-type inventory is in Audit 41. This workspace does not duplicate th
 
 All five claims retain GKB staging decision HOLD. They are not claims that the listed behavior occurs in the live game.
 
-## 4. Explicitly not promoted
+## 4. TheTowerSDK 0.14.1 comparison
+
+The pinned SDK repository was inspected at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Its package manifest confirms version 0.14.1, MIT license, Node.js >=20, and public package exports for data, mechanics, and knowledge. The SDK README install example still says 0.13.0; this is recorded as a documentation mismatch, not used to change the package pin.
+
+SDK source claims recorded separately:
+- CLM-D02-SDK-001: enemy categories, simultaneous spawn caps, and shared mechanics as stated by the SDK.
+- CLM-D02-SDK-002: Fleet enemy spawn/resistance/targeting statements as stated by the SDK.
+- CLM-D02-SDK-003: Saboteur, Commander, and Overcharge statements as stated by the SDK.
+- CLM-D02-SDK-004: exact Fleet spawn schedule table published by the SDK.
+- CLM-D02-SDK-005: SDK enemy type summary catalog.
+
+These claims are VERIFIED only as contents of the pinned SDK source. They are not independently verified live-game mechanics.
+
+### GRE versus SDK catalog naming
+
+GRE EnemyType declares ScatterMain and ScatterChild as separate member names. The SDK ENEMY_TYPE_SUMMARIES catalog contains Scatter as one summary entry. This is a source-level naming/granularity difference. It is not automatically treated as a contradiction because the two records may describe different abstraction layers. Preserve both source statements and leave the mapping unresolved.
+
+### SDK provenance dimensions
+
+- Package: thetowersdk
+- Package version: 0.14.1
+- SDK commit: 9a95672578fa064d71ddd54fad2ce5027a310b3a
+- SDK commit date: 2026-11-06
+- Game version/build: UNKNOWN for the overall dataset; individual comments carry limited version references (for example v28.3+ and v29.0.0).
+- Source notes inside the SDK separately cite wiki reading on 2026-08-16, catalog verification on 2026-08-17, and chart data on 2026-08-18.
+
+## 5. Explicitly not promoted
 
 - Numeric enum assignments: DECODED_CANDIDATE; not verified.
 - Enemy size, attack interval, decay, and other decoded constants: DECODED_CANDIDATE; not promoted.
