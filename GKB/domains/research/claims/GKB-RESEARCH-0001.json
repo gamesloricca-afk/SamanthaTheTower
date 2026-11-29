@@ -1,0 +1,45 @@
+{
+  "claimId": "GKB-RESEARCH-0001",
+  "domain": "research",
+  "subject": "lab.research — slotCount",
+  "claim": "TheTowerSDK Knowledge Graph contains a source assertion reporting lab.research.slotCount = 250.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-29",
+  "provenance": [
+    {
+      "sourceType": "UNKNOWN",
+      "sourceName": "TheTowerSDK Knowledge Graph",
+      "sourceReference": "thetowersdk/knowledge-graph.json — lab.research.slotCount; staging record sdk-graph-node-000168-assertion-001",
+      "sourceVersion": "SDK knowledge graph v3",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-27",
+      "evidence": "The staged SDK review queue records sourceSubject=lab.research, sourcePredicate=slotCount, sourceValue=250, sourceVerification=verified_here, decision=PENDING.",
+      "limitations": [
+        "This records what the SDK graph asserts; it does not independently verify the in-game research slot count.",
+        "The SDK sourceVerification label verified_here is preserved as source metadata and is not promoted to Samantha verificationStatus.",
+        "The staging record does not establish applicable game-version compatibility."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "The claim is a transcription of one SDK graph assertion, not an independently verified game mechanic.",
+    "No competing source claim was included in this staging record; absence of a competing claim here does not prove there are no conflicting community reports."
+  ],
+  "sourceRecord": {
+    "stagingRecordId": "sdk-graph-node-000168-assertion-001",
+    "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+    "sourceSubject": "lab.research",
+    "sourcePredicate": "slotCount",
+    "sourceValue": 250,
+    "sourceVerification": "verified_here",
+    "decision": "PENDING",
+    "canonical": null,
+    "sourceMetadataTreatment": "RAW_SOURCE_STATUS_PRESERVED_NOT_MAPPED_TO_SAMANTHA_VERIFICATION"
+  }
+}
