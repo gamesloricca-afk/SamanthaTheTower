@@ -1,0 +1,192 @@
+{
+  "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+  "formatVersion": 1,
+  "readOnly": true,
+  "automaticMerges": 0,
+  "automaticApprovals": 0,
+  "canonicalWrites": 0,
+  "summary": {
+    "incomingCount": 10,
+    "comparableCount": 10,
+    "invalidOrUnsupportedCount": 0,
+    "existingCount": 3724,
+    "batchIndexing": true,
+    "candidateComparisons": 1279,
+    "naiveComparisonCount": 37285,
+    "indexBucketCounts": {
+      "exact": 3733,
+      "subject": 3704,
+      "tokens": 3862
+    },
+    "counts": {
+      "NEW_CANDIDATE": 10,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    }
+  },
+  "results": [
+    {
+      "incomingId": "sdk-graph-node-000095",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "tower.hardCap",
+      "claim": "Ceilings the stat cannot pass no matter how many sources feed it: Defense % at 98%, a 150s wall rebuild floor, a 7s shockwave frequency floor, and Thorns at 99% (49.5% against bosses). The commonly-listed 14 orbs and 90.75% free upgrade chance are NOT in this category — see the trap below. Game speed reaches 6.25x.",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "aa93d39333a53ee7a818717e882005d655a965072966e7da3b4a9729ccaaad5a"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 9
+    },
+    {
+      "incomingId": "sdk-graph-node-000096",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "effectiveHp",
+      "claim": "eHP = (Health + Defense Absolute) / (1 - Defense %). With Chrono Field damage reduction it becomes (Health / (1 - Chrono Field Reduction %) + Defense Absolute) / (1 - Defense %). It is the damage needed to reach zero health in a single hit.",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "b34cf6fba09773350fb4e205ec3f10700697e1c357fb871a7748120acbc0eba5"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 84
+    },
+    {
+      "incomingId": "sdk-graph-node-000097",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "orb",
+      "claim": "Rotating projectiles that instantly kill most enemies on contact. Up to 11 clockwise and 3 counter-clockwise (Extra Orbs) — 14 in total across workshop, perk, sub-module, assist and vault sources.",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "bdc10677ecd9573647ee9615d50cce146171493ab5df3172c09de60dee921c40"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 16
+    },
+    {
+      "incomingId": "sdk-graph-node-000098",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "thorns",
+      "claim": "Deals a percentage of an enemy's max health back when it hits the tower. 99 workshop levels to 99%, halved against bosses at 49.5%.",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "c265ad01bd146f64b2bb06c0d221db0bd7ec9141b63872a27194f95459143b3b"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 75
+    },
+    {
+      "incomingId": "sdk-graph-node-000099",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "freeUpgrades",
+      "claim": "A per-wave chance for an Attack, Defense or Utility upgrade to level for free. Three separate chances of up to 49.5% each from the workshop, capped at 90.75% with card and perk.",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "be46e47a5b4e7d9ecdf9055333ae78fe06b3d23a3966a597bc13fc7adb3bc0bc"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 75
+    },
+    {
+      "incomingId": "sdk-graph-node-000100",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "health",
+      "claim": "Maximum tower health, from 6000 workshop levels plus labs and the Health card, which multiplies with other multipliers. The basis of effective HP.",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "a4cf246a8c7748e5b40d27aaed4764769da11d2036a84380b9e7a4b647183584"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 66
+    },
+    {
+      "incomingId": "sdk-graph-node-000101",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "attackSpeed",
+      "claim": "Projectiles fired per unit time. (Workshop × Lab × Card + Module Sub Effect) × Enhancement. 99 workshop levels from a base of 1.00, +0.05 each, to 5.95.",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "5a19de3d6bd2aa85ef2c684f7d1be6b48394d766139b9caec9d06cde104b765d"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 77
+    },
+    {
+      "incomingId": "sdk-graph-node-000102",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "rule.gameSpeed",
+      "claim": "Accelerates everything timer-driven. Reaches ×6.25 with the Game Speed perk and a maxed Standard Perk Bonus lab, displayed as 6.3.",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "0244caa436d57b3ceddd5aa281016defe0cf2f9c4a7f23cdd47714089d1aae72"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 63
+    },
+    {
+      "incomingId": "sdk-graph-node-000103",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "wall",
+      "claim": "A destructible barrier whose health is a percentage of tower health — 20% at unlock rising to 200% across 1800 upgrades. Rebuilds over time; the hard cap on rebuild is 150s.",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "538fce6143bb1cab50938dbbe0db61a6f3033dab9a448cef45a72793feee5472"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 44
+    },
+    {
+      "incomingId": "sdk-graph-node-000104",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "shockwave",
+      "claim": "A periodic wave pushing enemies away from the tower. Workshop reduces frequency from 20s to 14s across 40 levels; the hard cap is 7s.",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "f7a60b727e4a622bac1e05af7676691a6ebb387815d8e921ac3381dd855b39d9"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 770
+    }
+  ],
+  "generatedAt": "2026-11-30T08:44:54.561Z"
+}
