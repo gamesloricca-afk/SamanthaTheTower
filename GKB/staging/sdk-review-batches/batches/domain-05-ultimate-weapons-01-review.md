@@ -22,7 +22,7 @@ The pinned SDK source includes:
 - `tests/data/ultimate-weapon-reference.test.ts`
 - `tests/mechanics/effective-paths-ultimate-weapons.test.ts`
 
-The reference-data test compares 1,428 catalog values/costs against the Effective Paths reference data. This supports the pinned SDK catalog's internal consistency, not independent live-game parity.
+The reference-data test compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference data (the test asserts at least 1,400 comparisons). This supports the pinned SDK catalog's internal consistency, not independent live-game parity.
 
 ## Reconciliation
 
