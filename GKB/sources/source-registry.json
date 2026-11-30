@@ -37,8 +37,14 @@
       "attribution": "Preserve package and upstream-source attribution where present.",
       "notes": [
         "SDK implementation is not proof of live-game behavior.",
-        "SDK version is distinct from game version."
-      ]
+        "SDK version is distinct from game version.",
+        "Exact source commit for package 0.14.1 is pinned at 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+        "The upstream README install example states 0.13.0 while package.json at the pinned commit declares 0.14.1; use the package manifest and pinned commit as identity evidence.",
+        "SDK NOTICE at the pinned commit must be preserved; package MIT license does not replace derived-source attribution."
+      ],
+      "repositoryReference": "https://github.com/TmRxJD/TheTowerSDK",
+      "pinnedSourceCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "packageVersion": "0.14.1"
     },
     {
       "sourceId": "tower-fandom-wiki",
