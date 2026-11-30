@@ -30,7 +30,7 @@ export function buildSdkSourceIndex({sdkRoot,commit,ref, retrievedAt}){
   if(pkg.name!=='thetowersdk'||pkg.version!==EXPECTED_VERSION)throw new Error('SDK source package identity/version mismatch');
   const readme=fs.readFileSync(path.join(sdkRoot,'README.md'),'utf8');
   const installVersion=readme.match(/npm install thetowersdk@([^\\s]+)/)?.[1]??null;
-  const roots=['src/data','src/mechanics','src/builders','src/knowledge','src/calculators','facts','tests'];
+  const roots=['src/data','src/mechanics','src/builders','src/knowledge','src/calculators','src/wiki','src/contributions','src/charts','facts','tests'];
   const files=roots.flatMap(relative=>walk(path.join(sdkRoot,relative))).filter((file,index,all)=>all.indexOf(file)===index).sort();
   const indexedFiles=files.map(file=>{
     const bytes=fs.readFileSync(file);
@@ -38,7 +38,7 @@ export function buildSdkSourceIndex({sdkRoot,commit,ref, retrievedAt}){
       path:path.relative(sdkRoot,file).split(path.sep).join('/'),
       sizeBytes:bytes.length,
       sha256:sha256(bytes),
-      sourceLayer:file.includes(path.sep+'tests'+path.sep)?'TEST':file.includes(path.sep+'facts'+path.sep)?'FACTS':file.includes(path.sep+'mechanics'+path.sep)?'MECHANICS':file.includes(path.sep+'builders'+path.sep)?'BUILDER':file.includes(path.sep+'knowledge'+path.sep)?'KNOWLEDGE':'DATA'
+      sourceLayer:file.includes(path.sep+'tests'+path.sep)?'TEST':file.includes(path.sep+'facts'+path.sep)?'FACTS':file.includes(path.sep+'mechanics'+path.sep)?'MECHANICS':file.includes(path.sep+'builders'+path.sep)?'BUILDER':file.includes(path.sep+'knowledge'+path.sep)?'KNOWLEDGE':file.includes(path.sep+'wiki'+path.sep)?'WIKI':file.includes(path.sep+'contributions'+path.sep)?'CONTRIBUTIONS':file.includes(path.sep+'charts'+path.sep)?'CHARTS':'DATA'
     };
   });
   const report={
@@ -63,6 +63,9 @@ export function buildSdkSourceIndex({sdkRoot,commit,ref, retrievedAt}){
       dataFileCount:indexedFiles.filter(x=>x.sourceLayer==='DATA').length,
       builderFileCount:indexedFiles.filter(x=>x.sourceLayer==='BUILDER').length,
       knowledgeFileCount:indexedFiles.filter(x=>x.sourceLayer==='KNOWLEDGE').length,
+      wikiFileCount:indexedFiles.filter(x=>x.sourceLayer==='WIKI').length,
+      contributionFileCount:indexedFiles.filter(x=>x.sourceLayer==='CONTRIBUTIONS').length,
+      chartFileCount:indexedFiles.filter(x=>x.sourceLayer==='CHARTS').length,
       factFileCount:indexedFiles.filter(x=>x.sourceLayer==='FACTS').length,
       testFileCount:indexedFiles.filter(x=>x.sourceLayer==='TEST').length
     },
