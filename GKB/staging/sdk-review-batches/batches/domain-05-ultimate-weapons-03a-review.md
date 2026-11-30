@@ -12,3 +12,7 @@
 - Canonical publisher summary: **18 created, 0 skipped, 0 rejected**.
 - All claims `CLM-D05-UW-043..060` are persisted under `GKB/domains/ultimate-weapons/claims/`.
 - Full canonical validation completed successfully before the publisher commit.
+
+
+## Terminology clarification
+The `levelCount` assertions count rows in the SDK `levels` arrays, including level 0 (the `Unlock` row). Claim wording in the execution batch has been clarified to say “catalog level rows” rather than “upgrade levels”; no paid-upgrade count is inferred.
