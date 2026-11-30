@@ -45,7 +45,7 @@ function validatePreviewEnvelope(preview){
   if(!Array.isArray(preview.claims))throw new TypeError('Preview claims must be an array');
   const declared=preview.format==='SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW'?preview.importedCount:preview.approvedCount;
   if(declared!==preview.claims.length)throw new Error('Preview claim count does not match its declared count');
-  if(preview.claims.length>25)throw new RangeError('Canonical publishing is limited to 25 claims per batch');
+  if(preview.claims.length>100)throw new RangeError('Canonical publishing is limited to 100 claims per batch');
 }
 function rebuildApprovedClaim(claim,previewFormat){
   const sourceRecord=claim?.sourceRecord;
