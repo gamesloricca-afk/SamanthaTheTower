@@ -10,6 +10,7 @@ import {randomUUID} from 'node:crypto';
 import {isDeepStrictEqual} from 'node:util';
 import {buildCanonicalClaimFromReviewedAssertion} from './reviewed-assertion-normalizer.mjs';
 import {buildCanonicalClaimFromReviewedGreRecord} from './gre-reviewed-claim-normalizer.mjs';
+import {matchIncomingKnowledge} from './pre-ingestion-duplicate-guard.mjs';
 
 const HERE=path.dirname(fileURLToPath(import.meta.url));
 const ROOT=path.resolve(HERE,'..');
@@ -153,6 +154,17 @@ export function publishCanonicalPreview({preview,domainsRoot=path.join(ROOT,'dom
     }
   }
 
+  const existingRecords=[...existing.values()].map(file=>JSON.parse(fs.readFileSync(file,'utf8')));
+  const comparablePrepared=prepared.filter(item=>!item.error);
+  const preIngestionReport=matchIncomingKnowledge({
+    incomingRecords:comparablePrepared.map(item=>item.item.claim),
+    canonicalRecords:existingRecords
+  });
+  const preIngestionByIndex=new Map();
+  let preIngestionResultIndex=0;
+  for(const item of prepared){
+    if(!item.error)preIngestionByIndex.set(item.index,preIngestionReport.results[preIngestionResultIndex++]);
+  }
   const duplicateBatchIds=new Set([...batchIds.entries()].filter(([,indices])=>indices.length>1).map(([id])=>id));
   const records=[];
   for(const item of prepared){
@@ -166,8 +178,13 @@ export function publishCanonicalPreview({preview,domainsRoot=path.join(ROOT,'dom
       records.push({index:item.index,status:'REJECTED',claimId,domain:domainId,reason:'Duplicate claimId within this preview batch; none of its copies were written'});
       continue;
     }
+    const preIngestionMatch=preIngestionByIndex.get(item.index)??null;
     if(existing.has(claimId)){
       records.push({index:item.index,status:'SKIPPED_DUPLICATE',claimId,domain:domainId,file:existing.get(claimId),reason:'A canonical record with this claimId already exists; existing file was not overwritten'});
+      continue;
+    }
+    if(preIngestionMatch?.classification==='EXACT_DUPLICATE'){
+      records.push({index:item.index,status:'REJECTED',claimId,domain:domainId,reason:'Exact semantic duplicate of an existing or earlier batch claim; review and attach the new provenance to the existing claim instead of publishing a second claim.',preIngestionMatch});
       continue;
     }
     const target=path.join(domainsRoot,domainId,'claims',claimId+'.json');
@@ -179,7 +196,7 @@ export function publishCanonicalPreview({preview,domainsRoot=path.join(ROOT,'dom
       continue;
     }
     existing.set(claimId,target);
-    records.push({index:item.index,status:'CREATED',claimId,domain:domainId,file:target});
+    records.push({index:item.index,status:'CREATED',claimId,domain:domainId,file:target,preIngestionMatch});
   }
 
   const summary={
@@ -192,7 +209,7 @@ export function publishCanonicalPreview({preview,domainsRoot=path.join(ROOT,'dom
     formatVersion:1,
     publishedAt:new Date().toISOString(),
     previewFormat:preview.format,
-    summary,
+    summary:{...summary,exactSemanticDuplicatesRejected:records.filter(item=>item.status==='REJECTED'&&item.preIngestionMatch?.classification==='EXACT_DUPLICATE').length},
     records
   };
 }
