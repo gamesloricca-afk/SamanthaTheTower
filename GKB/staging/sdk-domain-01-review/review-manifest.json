@@ -1,0 +1,132 @@
+{
+  "format": "SAMANTHA_GKB_D01_SDK_CANDIDATE_REVIEW_MANIFEST",
+  "formatVersion": 1,
+  "reviewDate": "2026-11-30",
+  "domain": "game-fundamentals",
+  "source": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "graphGeneratedFor": "2026-10-15"
+  },
+  "status": "PENDING_REVIEW",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "duplicateReview": {
+    "atomicReport": "GKB/reports/sdk-domain-01-duplicate-review.json",
+    "nodeReport": "GKB/reports/sdk-domain-01-node-duplicate-review.json",
+    "canonicalClaimsCompared": 3724,
+    "atomicCandidateCount": 42,
+    "atomicResults": {
+      "NEW_CANDIDATE": 12,
+      "SAME_SUBJECT_REVIEW": 30,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "nodeSummaryCount": 10,
+    "nodeSummaryResults": {
+      "NEW_CANDIDATE": 10,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "limitation": "The duplicate guard is a lexical/subject matcher, not a semantic completeness proof. NEW_CANDIDATE means no match under its implemented rules; manual scope review remains required."
+  },
+  "candidates": [
+    {
+      "stagingId": "sdk-graph-node-000095",
+      "subject": "tower.hardCap",
+      "claim": "Ceilings the stat cannot pass no matter how many sources feed it: Defense % at 98%, a 150s wall rebuild floor, a 7s shockwave frequency floor, and Thorns at 99% (49.5% against bosses). The commonly-listed 14 orbs and 90.75% free upgrade chance are NOT in this category — see the trap below. Game speed reaches 6.25x.",
+      "assertionCount": 10,
+      "reviewStatus": "PENDING_REVIEW",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "manualDisposition": "Retain as a grouped candidate; split the numeric assertions into atomic claims during manual review. Do not infer a single shared cap mechanic from the summary."
+    },
+    {
+      "stagingId": "sdk-graph-node-000096",
+      "subject": "effectiveHp",
+      "claim": "eHP = (Health + Defense Absolute) / (1 - Defense %). With Chrono Field damage reduction it becomes (Health / (1 - Chrono Field Reduction %) + Defense Absolute) / (1 - Defense %). It is the damage needed to reach zero health in a single hit.",
+      "assertionCount": 2,
+      "reviewStatus": "PENDING_REVIEW",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "manualDisposition": "Retain formula summary and defense-percent assertion separately; formula requires a clear source-specific evidence review."
+    },
+    {
+      "stagingId": "sdk-graph-node-000097",
+      "subject": "orb",
+      "claim": "Rotating projectiles that instantly kill most enemies on contact. Up to 11 clockwise and 3 counter-clockwise (Extra Orbs) — 14 in total across workshop, perk, sub-module, assist and vault sources.",
+      "assertionCount": 4,
+      "reviewStatus": "PENDING_REVIEW",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "manualDisposition": "Retain one grouped candidate. maxTotal=14 is repeated in the hard-cap node and orb node; clockwise 11 and counter-clockwise 3 are corroborating source assertions, not three independent canonical claims."
+    },
+    {
+      "stagingId": "sdk-graph-node-000098",
+      "subject": "thorns",
+      "claim": "Deals a percentage of an enemy's max health back when it hits the tower. 99 workshop levels to 99%, halved against bosses at 49.5%.",
+      "assertionCount": 9,
+      "reviewStatus": "PENDING_REVIEW",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "manualDisposition": "Retain all assertions and preserve protectorPenaltyPercent 30 (code/reference-model origin) versus 60 (wiki origin) as CONFLICTING. Do not resolve automatically."
+    },
+    {
+      "stagingId": "sdk-graph-node-000099",
+      "subject": "freeUpgrades",
+      "claim": "A per-wave chance for an Attack, Defense or Utility upgrade to level for free. Three separate chances of up to 49.5% each from the workshop, capped at 90.75% with card and perk.",
+      "assertionCount": 2,
+      "reviewStatus": "PENDING_REVIEW",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "manualDisposition": "Retain chance cap 0.9075 and separate workshop chances assertion. The 0.9075 value is duplicated in hard-cap node as freeUpgradeChance.hardCap."
+    },
+    {
+      "stagingId": "sdk-graph-node-000100",
+      "subject": "health",
+      "claim": "Maximum tower health, from 6000 workshop levels plus labs and the Health card, which multiplies with other multipliers. The basis of effective HP.",
+      "assertionCount": 3,
+      "reviewStatus": "PENDING_REVIEW",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "manualDisposition": "Retain the workshop data assertions (max level 6000, row count 6001, level-zero value 5) as source table evidence; confirm exact table mapping before canonicalization."
+    },
+    {
+      "stagingId": "sdk-graph-node-000101",
+      "subject": "attackSpeed",
+      "claim": "Projectiles fired per unit time. (Workshop × Lab × Card + Module Sub Effect) × Enhancement. 99 workshop levels from a base of 1.00, +0.05 each, to 5.95.",
+      "assertionCount": 4,
+      "reviewStatus": "PENDING_REVIEW",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "manualDisposition": "Retain base 1, step 0.05, maximum 5.95, and 99 levels as one table-derived candidate. Raw origin 'game' is unresolved under current origin compatibility review; do not normalize."
+    },
+    {
+      "stagingId": "sdk-graph-node-000102",
+      "subject": "rule.gameSpeed",
+      "claim": "Accelerates everything timer-driven. Reaches ×6.25 with the Game Speed perk and a maxed Standard Perk Bonus lab, displayed as 6.3.",
+      "assertionCount": 4,
+      "reviewStatus": "PENDING_REVIEW",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "manualDisposition": "Retain maximum multiplier 6.25, displayed rounding, base ladder top 5, and modifier lookup assertions; distinguish displayed value from actual multiplier."
+    },
+    {
+      "stagingId": "sdk-graph-node-000103",
+      "subject": "wall",
+      "claim": "A destructible barrier whose health is a percentage of tower health — 20% at unlock rising to 200% across 1800 upgrades. Rebuilds over time; the hard cap on rebuild is 150s.",
+      "assertionCount": 2,
+      "reviewStatus": "PENDING_REVIEW",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "manualDisposition": "Retain 150-second rebuild boundary and downward-improvement assertion; source uses both floor/cap wording, so preserve exact source terminology."
+    },
+    {
+      "stagingId": "sdk-graph-node-000104",
+      "subject": "shockwave",
+      "claim": "A periodic wave pushing enemies away from the tower. Workshop reduces frequency from 20s to 14s across 40 levels; the hard cap is 7s.",
+      "assertionCount": 2,
+      "reviewStatus": "PENDING_REVIEW",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "manualDisposition": "Retain 7-second frequency boundary and downward-improvement assertion; preserve source terminology and do not infer timing behavior beyond the source."
+    }
+  ],
+  "canonicalPublication": {
+    "performed": false,
+    "reason": "No explicit approval to publish these newly identified SDK candidates; duplicate matching is not semantic proof."
+  }
+}
