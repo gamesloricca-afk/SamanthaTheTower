@@ -55,6 +55,6 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
  const d=JSON.parse(fs.readFileSync(process.argv[3]??path.join(ROOT,'staging/review-decisions.json'),'utf8'));
  const output=process.argv[4]??path.join(ROOT,'staging/controlled-import-preview.json');
  const result=importReviewedBatch({stagingRecords:s.records??s,decisions:d.records??d,maxBatchSize:25});
- fs.writeFileSync(output,JSON.stringify(result,null,2)+'\\n');
+ fs.writeFileSync(output,JSON.stringify(result,null,2)+'\n');
  console.log(JSON.stringify({status:'PASSED',importedCount:result.importedCount,canonicalWrite:false,output:path.relative(ROOT,output)},null,2));
 }
