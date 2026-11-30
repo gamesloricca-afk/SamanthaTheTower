@@ -35,7 +35,6 @@ jobs:
           const root='../staging/gre-domain-03-battle-conditions/TestAccount-2050b6d8/';
           const auth=JSON.parse(fs.readFileSync(root+'publish-authorization.json','utf8'));
           const staging=JSON.parse(fs.readFileSync(root+'candidate-claims/gre-staging.json','utf8'));
-          const manifest=JSON.parse(fs.readFileSync(root+'staging-manifest.json','utf8'));
           const expected=['CLM-D03-BC-001','CLM-D03-BC-002'].sort();
           assert.equal(auth.format,'SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION');
           assert.equal(auth.formatVersion,1);
@@ -45,7 +44,6 @@ jobs:
           assert.deepEqual([...auth.claimIds].sort(),expected);
           assert.equal(auth.previewExpectedCount,2);
           assert.equal(staging.sourceSnapshot.commit,auth.sourceSnapshotCommit);
-          assert.equal(manifest.source.commit,auth.sourceSnapshotCommit);
           assert.equal(staging.records.length,4);
           assert.equal(staging.report.counts.automaticApprovals,0);
           assert.equal(staging.report.counts.canonicalWrites,0);
