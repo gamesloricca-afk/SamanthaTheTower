@@ -1,0 +1,396 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-11-30T14:53:18.100Z",
+  "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 9,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-088",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-088.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-088",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chainLightning",
+        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog contains 4 stat entries, including its separate UW+ stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "34debdff389e30f786d68c3218e1f136d5d339da4f50f76be38b6483c11ca95e"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8235,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-016",
+            "subject": "ultimateWeapon.spotlight",
+            "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 81
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-089",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-089.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-089",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chainLightning",
+        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog contains 3 base upgradeable stat ladders.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "f5ba96b0f5622d99d106b431de42835ef98dc0ff968b92afb22f4078e99d8402"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-088",
+            "subject": "ultimateWeapon.chainLightning",
+            "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 80
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-090",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-090.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-090",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chainLightning",
+        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog does not include a base Cooldown upgrade stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "06f54c8044a5f434ca470e71adee214a3ef8255396d9d5065a601cc91e16080f"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-088",
+            "subject": "ultimateWeapon.chainLightning",
+            "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-089",
+            "subject": "ultimateWeapon.chainLightning",
+            "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8235,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-018",
+            "subject": "ultimateWeapon.spotlight",
+            "claim": "TheTowerSDK@0.14.1's Spotlight catalog does not include a base Cooldown upgrade stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 82
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-091",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-091.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-091",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chainLightning",
+        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 31,025 Stones to max all cataloged stat ladders.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "ca0cb68a74686fe63ec1cc0a75ea930585d1d47bc393c134483fb73fcb62d033"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-088",
+            "subject": "ultimateWeapon.chainLightning",
+            "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-089",
+            "subject": "ultimateWeapon.chainLightning",
+            "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-090",
+            "subject": "ultimateWeapon.chainLightning",
+            "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog does not include a base Cooldown upgrade stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 62
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-092",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-092.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-092",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chainLightning",
+        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Smite\" as Chain Lightning's UW+ stat label.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "934bc831d1b90494417fb601cc944cda4adad296727108e45ac28142b1a40703"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-088",
+            "subject": "ultimateWeapon.chainLightning",
+            "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-089",
+            "subject": "ultimateWeapon.chainLightning",
+            "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-090",
+            "subject": "ultimateWeapon.chainLightning",
+            "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog does not include a base Cooldown upgrade stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-091",
+            "subject": "ultimateWeapon.chainLightning",
+            "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 31,025 Stones to max all cataloged stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 91
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-093",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-093.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-093",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chainLightning.Damage",
+        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 32 catalog level rows (including level 0, the “Unlock” row) for its Damage stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "f0eb1f9fb55cb15c193c39bb073c87c5d3bea44180299fc148c16c662c568754"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 31
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-094",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-094.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-094",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chainLightning.Quantity",
+        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 5 catalog level rows (including level 0, the “Unlock” row) for its Quantity stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "da9aaa7f5c9e980dd42fe1eb02be9d4a696110f04eb311fb3784ec4550dbac6d"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8261,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-076",
+            "subject": "ultimateWeapon.deathWave.Quantity",
+            "claim": "TheTowerSDK@0.14.1's Death Wave catalog records 5 catalog level rows (including level 0, the “Unlock” row) for its Quantity stat ladder.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 27
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-095",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-095.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-095",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chainLightning.Chance",
+        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 16 catalog level rows (including level 0, the “Unlock” row) for its Chance stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "cf31dd443f481bbd9c8b48b5c53c105cce79a09609d930512d88f605bca2e491"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 50
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-096",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-096.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-096",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chainLightning.Smite",
+        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 12 catalog level rows (including level 0, the “Unlock” row) for its Smite stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "8e2866f696409d5c96724074a9dba34230335bd7dc88beab4cd522a162e30490"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 27
+      }
+    }
+  ]
+}
