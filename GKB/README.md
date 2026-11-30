@@ -324,3 +324,8 @@ npm run audit:source-provenance
 The read-only audit checks source-registry schema and ID/alias uniqueness, provenance source-ID links and coverage, metadata gaps, snapshot manifest identity and content-hash references, snapshot history/predecessor links, and the latest-snapshot pointer. It summarizes recorded snapshot changes without selecting a source or changing a baseline. It does not recalculate normalized object hashes.
 
 Source records are identifiers and attribution aids, not a quality ranking. Fan-made and community reports remain side by side; no winner is selected and no disagreement is automatically resolved.
+
+
+## GRE + TheTowerSDK ingestion pipeline
+
+The dual-source staging workflow and its source/version/evidence contracts are documented in [GKB/integration/README.md](integration/README.md). It captures GRE from `TestAccount` and the pinned TheTowerSDK 0.14.1 release source, stages both independently, and produces a reviewable domain crosswalk and ingestion report. The workflow is read-only: it does not write canonical claims or promote verification statuses. Canonical publication remains a separate explicit publisher operation after human review.
