@@ -29,7 +29,7 @@ export function buildSdkSourceIndex({sdkRoot,commit,ref, retrievedAt}){
   const pkg=JSON.parse(fs.readFileSync(path.join(sdkRoot,'package.json'),'utf8'));
   if(pkg.name!=='thetowersdk'||pkg.version!==EXPECTED_VERSION)throw new Error('SDK source package identity/version mismatch');
   const readme=fs.readFileSync(path.join(sdkRoot,'README.md'),'utf8');
-  const installVersion=readme.match(/npm install thetowersdk@([^\\s]+)/)?.[1]??null;
+  const installVersion=readme.match(/npm install thetowersdk@([^\s]+)/)?.[1]??null;
   const roots=['src/data','src/mechanics','src/builders','src/knowledge','src/calculators','src/wiki','src/contributions','src/charts','facts','tests'];
   const files=roots.flatMap(relative=>walk(path.join(sdkRoot,relative))).filter((file,index,all)=>all.indexOf(file)===index).sort();
   const indexedFiles=files.map(file=>{
@@ -99,7 +99,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     if(!sdkRoot||!commit||!ref||!retrievedAt)throw new Error('Usage: node ../adapter/sdk-source-index.mjs <sdk-root> <commit> <ref> <retrieved-at>');
     const report=buildSdkSourceIndex({sdkRoot,commit,ref,retrievedAt});
     fs.mkdirSync(path.dirname(OUTPUT),{recursive:true});
-    fs.writeFileSync(OUTPUT,JSON.stringify(report,null,2)+'\\n');
+    fs.writeFileSync(OUTPUT,JSON.stringify(report,null,2)+'\n');
     console.log(JSON.stringify({status:'INDEXED',source:report.source,counts:report.counts,output:'GKB/staging/sdk-source-index.json'},null,2));
   }catch(error){console.error(JSON.stringify({status:'FAILED',error:error.message},null,2));process.exitCode=1;}
 }
