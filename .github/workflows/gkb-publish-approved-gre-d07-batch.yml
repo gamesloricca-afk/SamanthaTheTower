@@ -165,7 +165,9 @@ jobs:
           const expected = ['CLM-D07-GRE-001','CLM-D07-GRE-002','CLM-D07-GRE-003','CLM-D07-GRE-004'];
           for (const id of expected) assert.ok(domain.results.some(x => x.claimId === id), 'Missing retrieval result: '+id);
           const claims = expected.map(id => domain.results.find(x => x.claimId === id));
-          assert.equal(claims.filter(x => x.verificationStatus === 'VERIFIED').length, 3);\n          assert.equal(claims.find(x => x.claimId === 'CLM-D07-GRE-004').verificationStatus, 'HYPOTHESIS');\n          assert.ok(claims.every(x => x.applicableGameVersion === null));
+          assert.equal(claims.filter(x => x.verificationStatus === 'VERIFIED').length, 3);
+          assert.equal(claims.find(x => x.claimId === 'CLM-D07-GRE-004').verificationStatus, 'HYPOTHESIS');
+          assert.ok(claims.every(x => x.applicableGameVersion === null));
           console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,domainClaims:domain.totalMatches,newGreClaims:expected.length,retrieval:'PASSED'},null,2));
           NODE
 
