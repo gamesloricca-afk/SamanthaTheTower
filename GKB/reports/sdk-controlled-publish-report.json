@@ -1,158 +1,724 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T14:51:42.360Z",
+  "publishedAt": "2026-11-30T14:52:25.236Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 0,
-    "skipped": 18,
+    "created": 18,
+    "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
   },
   "records": [
     {
       "index": 0,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-043",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-070",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-043.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-070.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-070",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.deathWave",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog contains 4 stat entries, including its separate UW+ stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "23e9436eca5d024357296ddbc39ae433026a18db6b7720260695a7fa866bd3a7"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8235,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-016",
+            "subject": "ultimateWeapon.spotlight",
+            "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 63
+      }
     },
     {
       "index": 1,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-044",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-071",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-044.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-071.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-071",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.deathWave",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog contains 3 base upgradeable stat ladders.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "ec5298a56e41bb208e1ad72f9fa42eea5d8dda17de5be96bbe2d3e58f7e69bf8"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-070",
+            "subject": "ultimateWeapon.deathWave",
+            "claim": "TheTowerSDK@0.14.1's Death Wave catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 62
+      }
     },
     {
       "index": 2,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-045",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-072",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-045.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-072.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-072",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.deathWave",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog includes a base Cooldown upgrade stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "1695b0d74f903a54c4a6e027986c439aff3fdb48195f0617ac33905c3dfed001"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-070",
+            "subject": "ultimateWeapon.deathWave",
+            "claim": "TheTowerSDK@0.14.1's Death Wave catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-071",
+            "subject": "ultimateWeapon.deathWave",
+            "claim": "TheTowerSDK@0.14.1's Death Wave catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 65
+      }
     },
     {
       "index": 3,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-046",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-073",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-046.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-073.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-073",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.deathWave",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog records 48,441 Stones to max all cataloged stat ladders.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "01d37a08e9e656e0001cb48f7a97fb570dfca75ab273f6d9654f28125d1f883c"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-070",
+            "subject": "ultimateWeapon.deathWave",
+            "claim": "TheTowerSDK@0.14.1's Death Wave catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-071",
+            "subject": "ultimateWeapon.deathWave",
+            "claim": "TheTowerSDK@0.14.1's Death Wave catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-072",
+            "subject": "ultimateWeapon.deathWave",
+            "claim": "TheTowerSDK@0.14.1's Death Wave catalog includes a base Cooldown upgrade stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 51
+      }
     },
     {
       "index": 4,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-047",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-074",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-047.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-074.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-074",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.deathWave",
+        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Kill Wall\" as Death Wave's UW+ stat label.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "cded2e06ca9850bd0d33b2a322a5b20f1f2d6c8c901a8e576fad3ccb3a72f368"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-070",
+            "subject": "ultimateWeapon.deathWave",
+            "claim": "TheTowerSDK@0.14.1's Death Wave catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-071",
+            "subject": "ultimateWeapon.deathWave",
+            "claim": "TheTowerSDK@0.14.1's Death Wave catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-072",
+            "subject": "ultimateWeapon.deathWave",
+            "claim": "TheTowerSDK@0.14.1's Death Wave catalog includes a base Cooldown upgrade stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-073",
+            "subject": "ultimateWeapon.deathWave",
+            "claim": "TheTowerSDK@0.14.1's Death Wave catalog records 48,441 Stones to max all cataloged stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 73
+      }
     },
     {
       "index": 5,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-048",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-075",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-048.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-075.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-075",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.deathWave.Damage",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog records 31 catalog level rows (including level 0, the “Unlock” row) for its Damage stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "6a4db662fbcd7348ef83e257cf24b0b9a89d9e5d2bd5883136290c5cd6a5fd25"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 55
+      }
     },
     {
       "index": 6,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-049",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-076",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-049.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-076.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-076",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.deathWave.Quantity",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog records 5 catalog level rows (including level 0, the “Unlock” row) for its Quantity stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "1b2c4f5d7c10630ce2158fe4360a298f1be2d4b1063caf23f5b9f094b58314c7"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 18
+      }
     },
     {
       "index": 7,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-050",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-077",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-050.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-077.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-077",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.deathWave.Cooldown",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog records 26 catalog level rows (including level 0, the “Unlock” row) for its Cooldown stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "206112e26de6ddcf42d4ab174fde3f016d7980542b7073586b73d8a56cc1941f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 30
+      }
     },
     {
       "index": 8,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-051",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-078",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-051.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-078.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-078",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.deathWave.Kill Wall",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog records 15 catalog level rows (including level 0, the “Unlock” row) for its Kill Wall stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "0b54de700ad6573aae47467b4efed8e3b197af77c06a6c7ad4e77160bde4606e"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 12
+      }
     },
     {
       "index": 9,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-052",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-079",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-052.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-079.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-079",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.smartMissiles",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog contains 4 stat entries, including its separate UW+ stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "7eed1af63adbc0e56851c15bdbea450f473c8c52bfed72b941e36b94c343ed62"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8235,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-016",
+            "subject": "ultimateWeapon.spotlight",
+            "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 78
+      }
     },
     {
       "index": 10,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-053",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-080",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-053.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-080.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-080",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.smartMissiles",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog contains 3 base upgradeable stat ladders.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "c3eb286cac96ed22a49ed53890e513fcd305bbcc681bd38e30b5960397f8dd89"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-079",
+            "subject": "ultimateWeapon.smartMissiles",
+            "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 71
+      }
     },
     {
       "index": 11,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-054",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-081",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-054.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-081.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-081",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.smartMissiles",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog includes a base Cooldown upgrade stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "410fa691a1f352b6547d98490c542784f0376b1fc09614de60afb65409b1941c"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-079",
+            "subject": "ultimateWeapon.smartMissiles",
+            "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-080",
+            "subject": "ultimateWeapon.smartMissiles",
+            "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 74
+      }
     },
     {
       "index": 12,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-055",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-082",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-055.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-082.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-082",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.smartMissiles",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog records 51,827 Stones to max all cataloged stat ladders.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "0fded96e3363e139ad8af1ebab98754cbef575bf9c9290cf50f4e2490bafd48b"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-079",
+            "subject": "ultimateWeapon.smartMissiles",
+            "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-080",
+            "subject": "ultimateWeapon.smartMissiles",
+            "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-081",
+            "subject": "ultimateWeapon.smartMissiles",
+            "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog includes a base Cooldown upgrade stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 56
+      }
     },
     {
       "index": 13,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-056",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-083",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-056.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-083.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-083",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.smartMissiles",
+        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Cover Fire\" as Smart Missiles's UW+ stat label.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "6cb56ef37830dc3f97182e642523bf66332e82464f23d33217b55cfa472498e8"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-079",
+            "subject": "ultimateWeapon.smartMissiles",
+            "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-080",
+            "subject": "ultimateWeapon.smartMissiles",
+            "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-081",
+            "subject": "ultimateWeapon.smartMissiles",
+            "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog includes a base Cooldown upgrade stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-082",
+            "subject": "ultimateWeapon.smartMissiles",
+            "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog records 51,827 Stones to max all cataloged stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 82
+      }
     },
     {
       "index": 14,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-057",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-084",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-057.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-084.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-084",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.smartMissiles.Damage",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog records 36 catalog level rows (including level 0, the “Unlock” row) for its Damage stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "ee8a117a1d72e3ed9a0092c5c32d91f438848cc6ccc881d3ed597e496703b3ec"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 25
+      }
     },
     {
       "index": 15,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-058",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-085",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-058.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-085.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-085",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.smartMissiles.Quantity",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog records 16 catalog level rows (including level 0, the “Unlock” row) for its Quantity stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "8e2e9c1c012876537267c89b7c87b477c208e3f7a07318ef146e4a42d476ccde"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 21
+      }
     },
     {
       "index": 16,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-059",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-086",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-059.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-086.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-086",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.smartMissiles.Cooldown",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog records 17 catalog level rows (including level 0, the “Unlock” row) for its Cooldown stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "92febfb509dd0596232a2f4519315422f00036f7fa36b35b64ade963649dbc0c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 34
+      }
     },
     {
       "index": 17,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D05-UW-060",
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-087",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-060.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-087.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-087",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.smartMissiles.Cover Fire",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog records 12 catalog level rows (including level 0, the “Unlock” row) for its Cover Fire stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "d99771642fa7531e2942d6f1290cc4948cf6e8b5d8333fbb534bb10653215726"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 14
+      }
     }
   ]
 }
