@@ -1,11 +1,11 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T09:54:33.843Z",
+  "publishedAt": "2026-11-30T10:01:44.811Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 1,
-    "skipped": 15,
+    "created": 0,
+    "skipped": 16,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
   },
@@ -132,26 +132,11 @@
     },
     {
       "index": 15,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D01-SDK-GF-016",
       "domain": "game-fundamentals",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-016.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D01-SDK-GF-016",
-        "domainCandidates": [
-          "game-fundamentals"
-        ],
-        "subject": "Thorns damage basis",
-        "claim": "TheTowerSDK@0.14.1 records that Thorns damage scales from an enemy's maximum health rather than its current health.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "game-fundamentals": "33efe7115b58925dbb39879c16aadc61bc68c613b2825f53de70c467fdf06432"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 68
-      }
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     }
   ]
 }
