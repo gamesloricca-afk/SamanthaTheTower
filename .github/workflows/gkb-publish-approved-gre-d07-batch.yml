@@ -38,7 +38,7 @@ jobs:
           assert.equal(marker.branch, 'GKB');
           assert.equal(marker.sourceSnapshotCommit, 'd1918c66c4a2d88656800515ef648124816680ec');
           assert.equal(marker.snapshotManifestBlobSha, 'b5cd6bbfdf9bcb64f7d6ef4dbed0784ff6f36f44');
-          assert.equal(marker.decisionsBlobSha, '6c1cf092384e83a6c7dc377b75de55f27ce765a1');
+          assert.equal(marker.decisionsBlobSha, '06e734a0046e7961e0c0648bc0aec407127ffbcf');
           assert.equal(marker.previewExpectedCount, 3);
           assert.deepEqual([...marker.claimIds].sort(), [
             'CLM-D07-GRE-001','CLM-D07-GRE-002','CLM-D07-GRE-003'
@@ -101,7 +101,7 @@ jobs:
       - name: Rebuild controlled preview from append-only Domain 07 decisions
         working-directory: GKB/runtime
         run: |
-          npm run preview:gre-import -- ../staging/gre-domain-07-workshop-enhancements/gre-staging.json ../staging/gre-import/decisions-d07-d1918c66.jsonl ../staging/gre-domain-07-workshop-enhancements/gre-controlled-import-preview.json
+          npm run preview:gre-import -- ../staging/gre-domain-07-workshop-enhancements/gre-staging.json ../staging/gre-import/decisions-d07-d1918c66-v2.jsonl ../staging/gre-domain-07-workshop-enhancements/gre-controlled-import-preview.json
 
       - name: Verify exact approved Domain 07 batch and declaration-only statuses
         working-directory: GKB/runtime
