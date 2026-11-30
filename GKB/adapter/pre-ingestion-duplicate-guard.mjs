@@ -172,7 +172,7 @@ function classifyOne(incoming,index,{similarityThreshold=0.82}={}){
     const sameVersion=incoming.gameVersion===candidate.gameVersion;
     const versionKnown=incoming.gameVersion!==null&&candidate.gameVersion!==null;
     let matchType=null,score=1;
-    if(sameSubject&&sameClaim&&sameVersion)matchType='EXACT_DUPLICATE';
+    if(sameSubject&&sameClaim&&sameVersion&&versionKnown)matchType='EXACT_DUPLICATE';
     else if(sameSubject&&sameClaim&&versionKnown)matchType='VERSION_VARIANT';
     else if(sameSubject)matchType='SAME_SUBJECT_REVIEW';
     else {
