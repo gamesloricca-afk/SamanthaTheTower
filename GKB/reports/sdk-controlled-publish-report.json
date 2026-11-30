@@ -1,243 +1,263 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T11:06:22.657Z",
+  "publishedAt": "2026-11-30T11:09:04.862Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 3,
-    "skipped": 20,
+    "created": 5,
+    "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
   },
   "records": [
     {
       "index": 0,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-001",
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-024",
       "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-001.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-024.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-024",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "SDK tournament heat — Copper guaranteed ELS Reduction cap",
+        "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Copper league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "9c1b65205a8008eee10009bad9992b0ace6f6c4bcb54a39340a662193c486130"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
     },
     {
       "index": 1,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-002",
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-025",
       "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-002.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-025.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-025",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "SDK tournament heat — Silver guaranteed ELS Reduction cap",
+        "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Silver league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "573a712a0c7e78f4de27419bc8a972a01fcdea026ec1bb5f225e2694385b7a9d"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9583,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-024",
+            "subject": "SDK tournament heat — Copper guaranteed ELS Reduction cap",
+            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Copper league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 3
+      }
     },
     {
       "index": 2,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-017",
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-026",
       "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-017.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-026.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-026",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "SDK tournament heat — Gold guaranteed ELS Reduction cap",
+        "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Gold league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "60e26bac52a157bc8a24709f79105739148eb4e06af1f82e2523326e7b68432b"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9583,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-024",
+            "subject": "SDK tournament heat — Copper guaranteed ELS Reduction cap",
+            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Copper league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9583,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-025",
+            "subject": "SDK tournament heat — Silver guaranteed ELS Reduction cap",
+            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Silver league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 4
+      }
     },
     {
       "index": 3,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-018",
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-027",
       "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-018.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-027.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-027",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "SDK tournament heat — Platinum guaranteed ELS Reduction cap",
+        "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Platinum league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "286a6683dfba97b70165ca7088c626491e8b101b18bab0becbf09b8f895e1825"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9583,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-024",
+            "subject": "SDK tournament heat — Copper guaranteed ELS Reduction cap",
+            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Copper league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9583,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-025",
+            "subject": "SDK tournament heat — Silver guaranteed ELS Reduction cap",
+            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Silver league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9583,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-026",
+            "subject": "SDK tournament heat — Gold guaranteed ELS Reduction cap",
+            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Gold league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 5
+      }
     },
     {
       "index": 4,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-019",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-019.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 5,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-020",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-020.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 6,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-003",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-003.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 7,
       "status": "CREATED",
-      "claimId": "CLM-D03-SDK-BC-021",
+      "claimId": "CLM-D03-SDK-BC-028",
       "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-021.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-028.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D03-SDK-BC-021",
+        "incomingId": "CLM-D03-SDK-BC-028",
         "domainCandidates": [
           "battle-conditions"
         ],
-        "subject": "Dissonance unlock milestone — Tier 4 Wave 90",
-        "claim": "Tech Tree Games' official v28.0.0 patch notes state that Dissonance unlocks at Tier 4 Wave 90. This is a version-scoped historical unlock requirement, not a claim that the requirement has remained unchanged in every later version.",
-        "applicableGameVersion": "v28.0.0",
-        "fingerprintByDomain": {
-          "battle-conditions": "3a122a266fca4c2c5ad80b6c7d69c0541c0d3aeddf0122f4bd75a8bc6535f3f4"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 27
-      }
-    },
-    {
-      "index": 8,
-      "status": "CREATED",
-      "claimId": "CLM-D03-SDK-BC-022",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-022.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D03-SDK-BC-022",
-        "domainCandidates": [
-          "battle-conditions"
-        ],
-        "subject": "Dissonant Echo lab unlock milestone — Tier 17 Wave 60",
-        "claim": "Tech Tree Games' official v28.0.0 patch notes state that four Dissonant Echo labs unlock at Tier 17 Wave 60, one for each workshop type: Attack, Defense, Utility, and Ultimate Weapon. This is a version-scoped historical unlock requirement.",
-        "applicableGameVersion": "v28.0.0",
-        "fingerprintByDomain": {
-          "battle-conditions": "5c68a6f4f8d1d4d46b1e747d9150c197b765dd117e067a39af762b3f48b60de4"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 1
-      }
-    },
-    {
-      "index": 9,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-004",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-004.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 10,
-      "status": "CREATED",
-      "claimId": "CLM-D03-SDK-BC-023",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-023.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D03-SDK-BC-023",
-        "domainCandidates": [
-          "battle-conditions"
-        ],
-        "subject": "Dissonance boost cap wave — community-reported 5,000-wave ceiling",
-        "claim": "Tower Hub's Dissonance reference states that reaching Wave 5,000 caps the Dissonance boost at 5x for Attack, Defense, and Ultimate Weapons, and 3x for Utility. Tower Hub identifies itself as an unofficial fan project and says its figures were cross-checked against decoded save data and the community Fandom wiki; this remains EXTERNAL-UNVERIFIED.",
+        "subject": "SDK tournament heat — Champion guaranteed ELS Reduction cap",
+        "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Champion league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "battle-conditions": "db3399ba3566621f7fd6656ee7ec78e5f9079ae8f354823288e741393c654486"
+          "battle-conditions": "b96e2ba8f39d87230fc1d653a6bad76b46637bc57888df263e24dee04b92562d"
         },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 19
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9583,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-024",
+            "subject": "SDK tournament heat — Copper guaranteed ELS Reduction cap",
+            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Copper league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9583,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-025",
+            "subject": "SDK tournament heat — Silver guaranteed ELS Reduction cap",
+            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Silver league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9583,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-026",
+            "subject": "SDK tournament heat — Gold guaranteed ELS Reduction cap",
+            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Gold league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9583,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-027",
+            "subject": "SDK tournament heat — Platinum guaranteed ELS Reduction cap",
+            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Platinum league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 6
       }
-    },
-    {
-      "index": 11,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-005",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-005.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 12,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-006",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-006.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 13,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-007",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-007.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 14,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-008",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-008.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 15,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-009",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-009.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 16,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-010",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-010.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 17,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-011",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-011.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 18,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-012",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-012.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 19,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-013",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-013.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 20,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-014",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-014.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 21,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-015",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-015.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
-    },
-    {
-      "index": 22,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-016",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-016.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     }
   ]
 }
