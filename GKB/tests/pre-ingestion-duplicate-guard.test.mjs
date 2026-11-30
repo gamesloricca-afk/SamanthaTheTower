@@ -43,6 +43,13 @@ const missingVersion=matchIncomingKnowledge({
 assert.equal(missingVersion.results[0].classification,'SAME_SUBJECT_REVIEW',
   'unknown version must not silently become an exact match');
 
+const unknownLabel=matchIncomingKnowledge({
+  incomingRecords:[{domain:'enemies',subject:'Boss spawn interval',claim:'Bosses spawn every 10 waves.',sourceGameVersion:'UNKNOWN'}],
+  canonicalRecords:[existing[1]]
+});
+assert.equal(unknownLabel.results[0].classification,'SAME_SUBJECT_REVIEW',
+  'literal UNKNOWN must not be interpreted as a real game version');
+
 const intraBatch=matchIncomingKnowledge({
   incomingRecords:[
     {claimId:'BATCH-A',domain:'workshop',subject:'Workshop discount',claim:'Workshop discount reduces upgrade costs by 10 percent.',applicableGameVersion:'v25'},
