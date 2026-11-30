@@ -22,7 +22,9 @@ function normalizeText(value){
 }
 function normalizeVersion(value){
   if(value===undefined||value===null||String(value).trim()==='')return null;
-  return String(value).normalize('NFKC').trim().toLocaleLowerCase('en-US');
+  const normalized=String(value).normalize('NFKC').trim().toLocaleLowerCase('en-US');
+  if(['unknown','not stated','not established','n/a'].includes(normalized))return null;
+  return normalized;
 }
 function sha256(value){return createHash('sha256').update(value).digest('hex');}
 function tokens(value){return new Set(normalizeText(value).split(' ').filter(Boolean));}
