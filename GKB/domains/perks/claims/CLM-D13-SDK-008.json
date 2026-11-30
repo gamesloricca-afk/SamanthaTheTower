@@ -1,0 +1,162 @@
+{
+  "claimId": "CLM-D13-SDK-008",
+  "domain": "perks",
+  "subject": "perk.poolsCoverTheCatalog",
+  "claim": "The pinned SDK's Standard, Ultimate Weapon, and Trade-off perk pools together cover the catalog entries modeled by those three index lists.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/perks/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "SDK assertion sdk-graph-node-000158-assertion-004 records poolsCoverTheCatalog=true; the three index arrays in `src/save/catalogs/perks.ts` define 15, 9, and 10 entries respectively.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
+        "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+        "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data perks",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-17",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This records the SDK's three-pool catalog coverage check; it does not imply every catalog index is active or that there are no unused gaps."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "perk",
+      "predicate": "poolsCoverTheCatalog",
+      "value": true,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data perks",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "verified_here"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000158-assertion-004",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000158",
+      "sourceNodeId": "perk",
+      "sourceAssertionIndex": 3,
+      "subject": "perk",
+      "predicate": "poolsCoverTheCatalog",
+      "value": true,
+      "claimPreview": "poolsCoverTheCatalog = true",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "verified_here",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "thetowersdk/data perks",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-17",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "perk",
+        "predicate": "poolsCoverTheCatalog",
+        "value": true,
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data perks",
+          "verifiedAt": "2026-08-17",
+          "readAgainstVersion": "v28.3.0"
+        },
+        "verification": "verified_here"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
+      "claimId": "CLM-D13-SDK-008",
+      "domain": "perks",
+      "subject": "perk.poolsCoverTheCatalog",
+      "claim": "The pinned SDK's Standard, Ultimate Weapon, and Trade-off perk pools together cover the catalog entries modeled by those three index lists.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "SDK assertion sdk-graph-node-000158-assertion-004 records poolsCoverTheCatalog=true; the three index arrays in `src/save/catalogs/perks.ts` define 15, 9, and 10 entries respectively.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/perks/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
+        "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+        "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
+      ],
+      "limitations": [
+        "This records the SDK's three-pool catalog coverage check; it does not imply every catalog index is active or that there are no unused gaps."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
