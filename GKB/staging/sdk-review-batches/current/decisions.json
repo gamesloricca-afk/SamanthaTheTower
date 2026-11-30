@@ -16,23 +16,23 @@
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000078-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000079-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
       "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D05-UW-061",
+        "claimId": "CLM-D05-UW-070",
         "domain": "ultimate-weapons",
-        "subject": "ultimateWeapon.innerLandMines",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog contains 4 stat entries, including its separate UW+ stat.",
+        "subject": "ultimateWeapon.deathWave",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog contains 4 stat entries, including its separate UW+ stat.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph assertion sdk-graph-node-000078-assertion-001 records ultimateWeapon.innerLandMines.statCount = 4 from uwStoneChartData. The Inner Land Mines catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 601–692. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000079-assertion-001 records ultimateWeapon.deathWave.statCount = 4 from uwStoneChartData. The Death Wave catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 693–793. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
         "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L601-L692",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L693-L793",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
         "provenanceLimitations": [
           "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
@@ -47,23 +47,23 @@
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000078-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000079-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
       "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D05-UW-062",
+        "claimId": "CLM-D05-UW-071",
         "domain": "ultimate-weapons",
-        "subject": "ultimateWeapon.innerLandMines",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog contains 3 base upgradeable stat ladders.",
+        "subject": "ultimateWeapon.deathWave",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog contains 3 base upgradeable stat ladders.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph assertion sdk-graph-node-000078-assertion-002 records ultimateWeapon.innerLandMines.baseStatCount = 3 from uwStoneChartData. The Inner Land Mines catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 601–692. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000079-assertion-002 records ultimateWeapon.deathWave.baseStatCount = 3 from uwStoneChartData. The Death Wave catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 693–793. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
         "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L601-L692",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L693-L793",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
         "provenanceLimitations": [
           "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
@@ -78,23 +78,23 @@
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000078-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000079-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
       "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D05-UW-063",
+        "claimId": "CLM-D05-UW-072",
         "domain": "ultimate-weapons",
-        "subject": "ultimateWeapon.innerLandMines",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog includes a base Cooldown upgrade stat.",
+        "subject": "ultimateWeapon.deathWave",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog includes a base Cooldown upgrade stat.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph assertion sdk-graph-node-000078-assertion-003 records ultimateWeapon.innerLandMines.hasCooldownStat = true from uwStoneChartData. The Inner Land Mines catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 601–692. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000079-assertion-003 records ultimateWeapon.deathWave.hasCooldownStat = true from uwStoneChartData. The Death Wave catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 693–793. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
         "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L601-L692",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L693-L793",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
         "provenanceLimitations": [
           "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
@@ -109,23 +109,23 @@
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000078-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000079-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
       "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D05-UW-064",
+        "claimId": "CLM-D05-UW-073",
         "domain": "ultimate-weapons",
-        "subject": "ultimateWeapon.innerLandMines",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog records 41,612 Stones to max all cataloged stat ladders.",
+        "subject": "ultimateWeapon.deathWave",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog records 48,441 Stones to max all cataloged stat ladders.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph assertion sdk-graph-node-000078-assertion-004 records ultimateWeapon.innerLandMines.stonesToMaxAllStats = 41612 from uwStoneChartData. The Inner Land Mines catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 601–692. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000079-assertion-004 records ultimateWeapon.deathWave.stonesToMaxAllStats = 48441 from uwStoneChartData. The Death Wave catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 693–793. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
         "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L601-L692",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L693-L793",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
         "provenanceLimitations": [
           "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
@@ -140,23 +140,23 @@
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000078-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000079-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
       "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D05-UW-065",
+        "claimId": "CLM-D05-UW-074",
         "domain": "ultimate-weapons",
-        "subject": "ultimateWeapon.innerLandMines",
-        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Charged Mines\" as Inner Land Mines's UW+ stat label.",
+        "subject": "ultimateWeapon.deathWave",
+        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Kill Wall\" as Death Wave's UW+ stat label.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph assertion sdk-graph-node-000078-assertion-005 records ultimateWeapon.innerLandMines.plusStat = \"Charged Mines\" from uwStoneChartData. The Inner Land Mines catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 601–692. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000079-assertion-005 records ultimateWeapon.deathWave.plusStat = \"Kill Wall\" from uwStoneChartData. The Death Wave catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 693–793. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
         "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L601-L692",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L693-L793",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
         "provenanceLimitations": [
           "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
@@ -171,23 +171,23 @@
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000078-assertion-006",
+      "stagingRecordId": "sdk-graph-node-000079-assertion-006",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
       "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D05-UW-066",
+        "claimId": "CLM-D05-UW-075",
         "domain": "ultimate-weapons",
-        "subject": "ultimateWeapon.innerLandMines.Damage",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog records 36 upgrade levels for its Damage stat ladder.",
+        "subject": "ultimateWeapon.deathWave.Damage",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog records 31 upgrade levels for its Damage stat ladder.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph assertion sdk-graph-node-000078-assertion-006 records ultimateWeapon.innerLandMines.Damage.levelCount = 36 from uwStoneChartData. The Inner Land Mines catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 601–692. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000079-assertion-006 records ultimateWeapon.deathWave.Damage.levelCount = 31 from uwStoneChartData. The Death Wave catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 693–793. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
         "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L601-L692",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L693-L793",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
         "provenanceLimitations": [
           "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
@@ -202,23 +202,23 @@
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000078-assertion-007",
+      "stagingRecordId": "sdk-graph-node-000079-assertion-007",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
       "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D05-UW-067",
+        "claimId": "CLM-D05-UW-076",
         "domain": "ultimate-weapons",
-        "subject": "ultimateWeapon.innerLandMines.Quantity",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog records 4 upgrade levels for its Quantity stat ladder.",
+        "subject": "ultimateWeapon.deathWave.Quantity",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog records 5 upgrade levels for its Quantity stat ladder.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph assertion sdk-graph-node-000078-assertion-007 records ultimateWeapon.innerLandMines.Quantity.levelCount = 4 from uwStoneChartData. The Inner Land Mines catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 601–692. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000079-assertion-007 records ultimateWeapon.deathWave.Quantity.levelCount = 5 from uwStoneChartData. The Death Wave catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 693–793. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
         "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L601-L692",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L693-L793",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
         "provenanceLimitations": [
           "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
@@ -233,23 +233,23 @@
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000078-assertion-008",
+      "stagingRecordId": "sdk-graph-node-000079-assertion-008",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
       "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D05-UW-068",
+        "claimId": "CLM-D05-UW-077",
         "domain": "ultimate-weapons",
-        "subject": "ultimateWeapon.innerLandMines.Cooldown",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog records 16 upgrade levels for its Cooldown stat ladder.",
+        "subject": "ultimateWeapon.deathWave.Cooldown",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog records 26 upgrade levels for its Cooldown stat ladder.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph assertion sdk-graph-node-000078-assertion-008 records ultimateWeapon.innerLandMines.Cooldown.levelCount = 16 from uwStoneChartData. The Inner Land Mines catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 601–692. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000079-assertion-008 records ultimateWeapon.deathWave.Cooldown.levelCount = 26 from uwStoneChartData. The Death Wave catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 693–793. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
         "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L601-L692",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L693-L793",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
         "provenanceLimitations": [
           "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
@@ -264,23 +264,302 @@
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000078-assertion-009",
+      "stagingRecordId": "sdk-graph-node-000079-assertion-009",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
       "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D05-UW-069",
+        "claimId": "CLM-D05-UW-078",
         "domain": "ultimate-weapons",
-        "subject": "ultimateWeapon.innerLandMines.Charged Mines",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog records 15 upgrade levels for its Charged Mines stat ladder.",
+        "subject": "ultimateWeapon.deathWave.Kill Wall",
+        "claim": "TheTowerSDK@0.14.1's Death Wave catalog records 15 upgrade levels for its Kill Wall stat ladder.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph assertion sdk-graph-node-000078-assertion-009 records ultimateWeapon.innerLandMines.Charged Mines.levelCount = 15 from uwStoneChartData. The Inner Land Mines catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 601–692. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000079-assertion-009 records ultimateWeapon.deathWave.Kill Wall.levelCount = 15 from uwStoneChartData. The Death Wave catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 693–793. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
         "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L601-L692",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L693-L793",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000080-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-079",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.smartMissiles",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog contains 4 stat entries, including its separate UW+ stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000080-assertion-001 records ultimateWeapon.smartMissiles.statCount = 4 from uwStoneChartData. The Smart Missiles catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 794–895. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L794-L895",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000080-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-080",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.smartMissiles",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog contains 3 base upgradeable stat ladders.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000080-assertion-002 records ultimateWeapon.smartMissiles.baseStatCount = 3 from uwStoneChartData. The Smart Missiles catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 794–895. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L794-L895",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000080-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-081",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.smartMissiles",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog includes a base Cooldown upgrade stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000080-assertion-003 records ultimateWeapon.smartMissiles.hasCooldownStat = true from uwStoneChartData. The Smart Missiles catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 794–895. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L794-L895",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000080-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-082",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.smartMissiles",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog records 51,827 Stones to max all cataloged stat ladders.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000080-assertion-004 records ultimateWeapon.smartMissiles.stonesToMaxAllStats = 51827 from uwStoneChartData. The Smart Missiles catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 794–895. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L794-L895",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000080-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-083",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.smartMissiles",
+        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Cover Fire\" as Smart Missiles's UW+ stat label.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000080-assertion-005 records ultimateWeapon.smartMissiles.plusStat = \"Cover Fire\" from uwStoneChartData. The Smart Missiles catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 794–895. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L794-L895",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000080-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-084",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.smartMissiles.Damage",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog records 36 upgrade levels for its Damage stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000080-assertion-006 records ultimateWeapon.smartMissiles.Damage.levelCount = 36 from uwStoneChartData. The Smart Missiles catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 794–895. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L794-L895",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000080-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-085",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.smartMissiles.Quantity",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog records 16 upgrade levels for its Quantity stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000080-assertion-007 records ultimateWeapon.smartMissiles.Quantity.levelCount = 16 from uwStoneChartData. The Smart Missiles catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 794–895. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L794-L895",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000080-assertion-008",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-086",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.smartMissiles.Cooldown",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog records 17 upgrade levels for its Cooldown stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000080-assertion-008 records ultimateWeapon.smartMissiles.Cooldown.levelCount = 17 from uwStoneChartData. The Smart Missiles catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 794–895. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L794-L895",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000080-assertion-009",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-087",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.smartMissiles.Cover Fire",
+        "claim": "TheTowerSDK@0.14.1's Smart Missiles catalog records 12 upgrade levels for its Cover Fire stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000080-assertion-009 records ultimateWeapon.smartMissiles.Cover Fire.levelCount = 12 from uwStoneChartData. The Smart Missiles catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 794–895. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L794-L895",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
         "provenanceLimitations": [
           "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
