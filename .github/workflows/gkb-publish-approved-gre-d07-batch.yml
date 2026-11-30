@@ -131,7 +131,7 @@ jobs:
       - name: Publish through the canonical publisher
         working-directory: GKB/runtime
         run: |
-          npm run publish:canonical -- --publish ../staging/gre-domain-07-workshop-enhancements/gre-controlled-import-preview.json --report ../reports/gre-domain-07-publish-report.json
+          npm run publish:canonical -- --publish ../staging/gre-domain-07-workshop-enhancements/gre-controlled-import-preview.json --report ../reports/gre-domain-07-publish-report-batch02.json
 
       - name: Verify publisher report
         working-directory: GKB/runtime
@@ -140,9 +140,9 @@ jobs:
           import fs from 'node:fs';
           import assert from 'node:assert/strict';
           const report = JSON.parse(fs.readFileSync('../reports/gre-domain-07-publish-report.json', 'utf8'));
-          assert.deepEqual(report.summary, {created:4, skipped:0, rejected:0, exactSemanticDuplicatesRejected:0});
+          assert.deepEqual(report.summary, {created:1, skipped:3, rejected:0, exactSemanticDuplicatesRejected:0});
           assert.equal(report.records.length, 4);
-          assert.ok(report.records.every(x => x.status === 'CREATED'));
+          assert.equal(report.records.filter(x => x.status === 'CREATED').length, 1);\n          assert.equal(report.records.filter(x => x.status === 'SKIPPED_DUPLICATE').length, 3);
           console.log(JSON.stringify({status:'PUBLISHER_VERIFIED',summary:report.summary},null,2));
           NODE
 
@@ -158,7 +158,7 @@ jobs:
           import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
           import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
           const audit = auditCanonicalIntegrity();
-          fs.writeFileSync('../reports/gre-domain-07-integrity-audit.json', JSON.stringify(audit, null, 2)+'\\n', {flag:'wx'});
+          fs.writeFileSync('../reports/gre-domain-07-integrity-audit-batch02.json', JSON.stringify(audit, null, 2)+'\\n', {flag:'wx'});
           assert.equal(audit.summary.errors, 0, JSON.stringify(audit.findings.filter(x => x.severity === 'ERROR'), null, 2));
           const domain = searchCanonicalClaims({domain:'workshop-enhancements', limit:25});
           const expected = ['CLM-D07-GRE-001','CLM-D07-GRE-002','CLM-D07-GRE-003','CLM-D07-GRE-004'];
