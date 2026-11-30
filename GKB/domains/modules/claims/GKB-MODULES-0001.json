@@ -1,0 +1,32 @@
+{
+  "claimId": "GKB-MODULES-0001",
+  "domain": "modules",
+  "subject": "AssistModuleSlot data model",
+  "claim": "The extracted module metadata declares an AssistModuleSlot type with separate fields for unlocked state, slot type, equipped ModuleItem, unique-effect efficiency level, main-effect efficiency level, substat efficiency level, overall level, coins spent, and shards spent.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "Samantha extracted The Tower module metadata (GRE/1/09_modules.json)",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/TestAccount/GRE/1/09_modules.json",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "The source artifact contains the type record AssistModuleSlot (type index 97). Its field records list: unlocked, type, equippedModule, uniqueEffectEfficiencyLevel, mainEffectEfficiencyLevel, substatEfficiencyLevel, level, coinsSpent, and shardsSpent. The source blob SHA recorded in the audit is 016cc346998a2c3fafcc945ca0d01308a74e66d5.",
+      "limitations": [
+        "This claim records declarations in an extracted metadata artifact, not confirmed live-game behavior.",
+        "The field type references in this source record are unresolved; no field type is inferred here.",
+        "The artifact does not establish the applicable game release version.",
+        "No executable method bodies or runtime tests were available."
+      ]
+    }
+  ],
+  "limitations": [
+    "Do not infer upgrade costs, efficiency formulas, unlock requirements, resource deduction behavior, or slot progression rules from these field declarations alone."
+  ]
+}
