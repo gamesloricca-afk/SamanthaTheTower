@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T23:57:16.336Z",
+  "publishedAt": "2026-11-30T23:58:05.662Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
     "created": 3,
@@ -13,70 +13,70 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D13-SDK-033",
+      "claimId": "CLM-D13-SDK-036",
       "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-033.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-036.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-033",
+        "incomingId": "CLM-D13-SDK-036",
         "domainCandidates": [
           "perks"
         ],
-        "subject": "perk.pool.standardShareIsResidual",
-        "claim": "The pinned SDK derives the Standard perk-pool share as the residual after the explicit Ultimate Weapon and Trade-off pool rates.",
+        "subject": "perk.benefitFormula.perkWithHalfLab",
+        "claim": "The pinned SDK applies only half of the Improve Trade-off Perks lab effect to trade-off perk index 48.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "perks": "9b5e389a90fe10b78ffdf76ee0a6530cee12183a5cef1d7d16e4cd01e76b0a70"
+          "perks": "1daef234a2a50a414e330a09368612b337227fe3ccc3424a7bda0244a227bfba"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 10
+        "candidateComparisons": 35
       }
     },
     {
       "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D13-SDK-034",
+      "claimId": "CLM-D13-SDK-037",
       "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-034.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-037.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-034",
+        "incomingId": "CLM-D13-SDK-037",
         "domainCandidates": [
           "perks"
         ],
-        "subject": "perk.benefitFormula.perksIgnoringBothLabs",
-        "claim": "The pinned SDK benefit model exempts 11 perk indices from both perk-lab scaling paths: indices 4 and 7, plus Ultimate Weapon indices 20–28.",
+        "subject": "perk.index.namesCorrectedFromGame",
+        "claim": "The pinned SDK records 13 perk indices in its list of names corrected against game-derived mappings.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "perks": "0751e1a0ae7dddf368a3361dbae4539aba146774d7c1e7e2310ebef980b69155"
+          "perks": "9dbe0c253506979ad84cfb0b8a2cb0cfddf6eacbcc086122eee9553890833bfe"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 26
+        "candidateComparisons": 36
       }
     },
     {
       "index": 2,
       "status": "CREATED",
-      "claimId": "CLM-D13-SDK-035",
+      "claimId": "CLM-D13-SDK-038",
       "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-035.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-038.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-035",
+        "incomingId": "CLM-D13-SDK-038",
         "domainCandidates": [
           "perks"
         ],
-        "subject": "perk.benefitFormula.perksReturningComplement",
-        "claim": "The pinned SDK models four trade-off perk indices (42, 43, 45, and 48) as returning a complement value rather than the raw benefit.",
+        "subject": "perk.index.flagOnlyPerk",
+        "claim": "The pinned SDK identifies perk index 44 as a flag-only perk rather than a scalar benefit.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "perks": "e696df6864fb8616afa711346b420f5b68af1613d1c8b3291985fefa7d8534e3"
+          "perks": "1b641f55d7ddcf560db482030eae51922040048168c3aa80e8c0a97aeae14932"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 14
+        "candidateComparisons": 37
       }
     }
   ]
