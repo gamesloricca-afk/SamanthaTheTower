@@ -15,7 +15,7 @@ const DEFAULT_SNAPSHOT = path.join(GKB_ROOT, 'staging/gre-source-snapshot/TestAc
 const DEFAULT_OUTPUT = path.join(GKB_ROOT, 'staging/gre-import');
 const SOURCE_REPOSITORY = 'gamesloricca-afk/SamanthaTheTower';
 const SOURCE_BRANCH = 'TestAccount';
-const SOURCE_COMMIT = 'b338cc2b529be355c34bca3c4c516d6f4b14a312';
+const PINNED_SOURCE_COMMIT = 'b338cc2b529be355c34bca3c4c516d6f4b14a312';
 const SNAPSHOT_MANIFEST_BLOB_SHA = '9d9f2fb1ce6664dbe743bba9ac0af3081f19ec63';
 
 const DOMAIN_MAP = new Map([
@@ -42,17 +42,21 @@ function gitBlobSha(file) {
   const raw=fs.readFileSync(file,'utf8');
   return createHash('sha1').update('blob '+Buffer.byteLength(raw)+'\0').update(raw).digest('hex');
 }
-function validatePinnedSnapshot(snapshotDir,claimFiles,sourceFiles,conflictFiles) {
+function validatePinnedSnapshot(snapshotDir,claimFiles,sourceFiles,conflictFiles,{allowDynamicSnapshot=false}={}) {
   const manifestPath=path.join(snapshotDir,'snapshot-manifest.json');
   if(!fs.existsSync(manifestPath)) throw new Error('Pinned GRE snapshot manifest is missing');
   const manifestRaw=fs.readFileSync(manifestPath,'utf8');
   const manifestSha=createHash('sha1').update('blob '+Buffer.byteLength(manifestRaw)+'\0').update(manifestRaw).digest('hex');
-  if(manifestSha!==SNAPSHOT_MANIFEST_BLOB_SHA) throw new Error('Pinned GRE snapshot manifest identity mismatch');
+  if(!allowDynamicSnapshot && manifestSha!==SNAPSHOT_MANIFEST_BLOB_SHA) throw new Error('Pinned GRE snapshot manifest identity mismatch');
   let manifest;
   try { manifest=JSON.parse(manifestRaw); } catch(error) { throw new Error('Pinned GRE snapshot manifest is invalid JSON: '+error.message); }
   if(manifest.format!=='SAMANTHA_GKB_GRE_SOURCE_SNAPSHOT'||manifest.formatVersion!==1||
-     manifest.repository!==SOURCE_REPOSITORY||manifest.branch!==SOURCE_BRANCH||manifest.commit!==SOURCE_COMMIT) {
-    throw new Error('Pinned GRE snapshot identity does not match the configured source commit');
+     manifest.repository!==SOURCE_REPOSITORY||manifest.branch!==SOURCE_BRANCH||
+     !/^[a-f0-9]{40}$/.test(manifest.commit??'')) {
+    throw new Error('GRE snapshot identity is invalid or does not match the configured repository/branch');
+  }
+  if(!allowDynamicSnapshot && manifest.commit!==PINNED_SOURCE_COMMIT) {
+    throw new Error('Pinned GRE snapshot commit mismatch');
   }
   if(!Array.isArray(manifest.files)) throw new Error('Pinned GRE snapshot manifest files must be an array');
   const actual=[...claimFiles,...sourceFiles,...conflictFiles]
@@ -215,15 +219,18 @@ function parseConflict(file, root) {
     sourceRecord:{relativePath:path.relative(root,file).split(path.sep).join('/'),rawMarkdown:raw}
   };
 }
-function deterministicId(kind, sourceId, relativePath) {
-  return 'GRE-'+sha([SOURCE_COMMIT,kind,sourceId,relativePath].join('|')).slice(0,24);
+function deterministicId(kind, sourceId, relativePath, sourceCommit) {
+  return 'GRE-'+sha([sourceCommit,kind,sourceId,relativePath].join('|')).slice(0,24);
 }
 
-export function buildGreStaging({snapshotDir=DEFAULT_SNAPSHOT,retrievedAt=new Date().toISOString().slice(0,10)}={}) {
+export function buildGreStaging({snapshotDir=DEFAULT_SNAPSHOT,retrievedAt=new Date().toISOString().slice(0,10),allowDynamicSnapshot=false}={}) {
   if (typeof retrievedAt!=='string'||! /^\d{4}-\d{2}-\d{2}$/.test(retrievedAt)||Number.isNaN(Date.parse(retrievedAt+'T00:00:00.000Z'))||new Date(retrievedAt+'T00:00:00.000Z').toISOString().slice(0,10)!==retrievedAt) throw new TypeError('retrievedAt must be a real YYYY-MM-DD date');
   const claimsDir=path.join(snapshotDir,'claims'), sourcesDir=path.join(snapshotDir,'sources'), conflictsDir=path.join(snapshotDir,'conflicts');
   const claimFiles=listMarkdown(claimsDir), sourceFiles=listMarkdown(sourcesDir), conflictFiles=listMarkdown(conflictsDir);
-  const snapshotManifest=validatePinnedSnapshot(snapshotDir,claimFiles,sourceFiles,conflictFiles);
+  const snapshotManifest=validatePinnedSnapshot(snapshotDir,claimFiles,sourceFiles,conflictFiles,{allowDynamicSnapshot});
+  const sourceRepository=snapshotManifest.repository;
+  const sourceBranch=snapshotManifest.branch;
+  const sourceCommit=snapshotManifest.commit;
   const sources=sourceFiles.map(file=>parseSource(file,snapshotDir));
   const sourceById=new Map();
   const duplicateSourceIds=[];
@@ -239,8 +246,8 @@ export function buildGreStaging({snapshotDir=DEFAULT_SNAPSHOT,retrievedAt=new Da
     claim.unresolvedSourceReferences=claim.sourceReferences.filter(id=>!sourceById.has(id));
     for(const id of claim.unresolvedSourceReferences) unresolvedSourceReferences.push({claimId:claim.sourceClaimId,sourceId:id});
     claim.resolvedSources=claim.sourceReferences.filter(id=>sourceById.has(id)).map(id=>sourceById.get(id));
-    claim.sourceSnapshot={repository:SOURCE_REPOSITORY,branch:SOURCE_BRANCH,commit:SOURCE_COMMIT,relativePath:claim.sourceRecord.relativePath,retrievedAt};
-    claim.stagingId=deterministicId('CLAIM',claim.sourceClaimId,claim.sourceRecord.relativePath);
+    claim.sourceSnapshot={repository:sourceRepository,branch:sourceBranch,commit:sourceCommit,relativePath:claim.sourceRecord.relativePath,retrievedAt};
+    claim.stagingId=deterministicId('CLAIM',claim.sourceClaimId,claim.sourceRecord.relativePath,sourceCommit);
     claim.stagingStatus='PENDING_REVIEW';
     claim.sourceSnapshot.retrievedAt=retrievedAt;
     if(claim.unknownMetadataFields.length) unknownFieldRecords.push({recordId:claim.sourceClaimId,fields:claim.unknownMetadataFields,rawPreserved:true});
@@ -264,8 +271,8 @@ export function buildGreStaging({snapshotDir=DEFAULT_SNAPSHOT,retrievedAt=new Da
   for(const conflict of conflictRecords){
     conflict.unresolvedClaimReferences=conflict.relatedSourceClaimIds.filter(id=>!claimIds.has(id));
     for(const id of conflict.unresolvedClaimReferences) unresolvedConflictReferences.push({conflictId:conflict.sourceConflictId,claimId:id});
-    conflict.stagingId=deterministicId('CONFLICT',conflict.sourceConflictId,conflict.sourceRecord.relativePath);
-    conflict.sourceSnapshot={repository:SOURCE_REPOSITORY,branch:SOURCE_BRANCH,commit:SOURCE_COMMIT,relativePath:conflict.sourceRecord.relativePath,retrievedAt};
+    conflict.stagingId=deterministicId('CONFLICT',conflict.sourceConflictId,conflict.sourceRecord.relativePath,sourceCommit);
+    conflict.sourceSnapshot={repository:sourceRepository,branch:sourceBranch,commit:sourceCommit,relativePath:conflict.sourceRecord.relativePath,retrievedAt};
     conflict.stagingStatus='PENDING_REVIEW';
     if(conflict.unknownMetadataFields.length) unknownFieldRecords.push({recordId:conflict.sourceConflictId,fields:conflict.unknownMetadataFields,rawPreserved:true});
   }
@@ -297,7 +304,7 @@ export function buildGreStaging({snapshotDir=DEFAULT_SNAPSHOT,retrievedAt=new Da
   };
   const report={
     format:'SAMANTHA_GKB_GRE_IMPORT_REPORT',formatVersion:1,
-    sourceSnapshot:{repository:SOURCE_REPOSITORY,branch:SOURCE_BRANCH,commit:SOURCE_COMMIT,retrievedAt},
+    sourceSnapshot:{repository:sourceRepository,branch:sourceBranch,commit:sourceCommit,retrievedAt},
     counts:{
       claimsParsed:claimRecords.length,sourcesParsed:sources.length,conflictsParsed:conflictRecords.length,
       recordsStaged:records.length,invalid:duplicateIds.length+unmappedDomainRecords.length+unresolvedSourceReferences.length+unresolvedConflictReferences.length+unresolvedClaimConflictReferences.length,
@@ -330,8 +337,8 @@ export function buildGreStaging({snapshotDir=DEFAULT_SNAPSHOT,retrievedAt=new Da
   };
 }
 
-export function writeGreStaging({snapshotDir=DEFAULT_SNAPSHOT,outputDir=DEFAULT_OUTPUT,retrievedAt=new Date().toISOString().slice(0,10)}={}) {
-  const result=buildGreStaging({snapshotDir,retrievedAt});
+export function writeGreStaging({snapshotDir=DEFAULT_SNAPSHOT,outputDir=DEFAULT_OUTPUT,retrievedAt=new Date().toISOString().slice(0,10),allowDynamicSnapshot=false}={}) {
+  const result=buildGreStaging({snapshotDir,retrievedAt,allowDynamicSnapshot});
   fs.mkdirSync(outputDir,{recursive:true});
   fs.writeFileSync(path.join(outputDir,'gre-staging.json'),JSON.stringify({format:result.format,formatVersion:result.formatVersion,sourceSnapshot:result.sourceSnapshot,sources:result.sources,records:result.records,preIngestionMatchReport:result.preIngestionMatchReport},null,2)+'\n');
   fs.writeFileSync(path.join(outputDir,'gre-review-queue.json'),JSON.stringify(result.reviewQueue,null,2)+'\n');
@@ -340,8 +347,9 @@ export function writeGreStaging({snapshotDir=DEFAULT_SNAPSHOT,outputDir=DEFAULT_
 }
 
 if(process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
-  const [snapshotDir,outputDir,retrievedAt]=process.argv.slice(2);
-  const report=writeGreStaging({snapshotDir:snapshotDir??DEFAULT_SNAPSHOT,outputDir:outputDir??DEFAULT_OUTPUT,retrievedAt:retrievedAt??new Date().toISOString().slice(0,10)});
+  const [snapshotDir,outputDir,retrievedAt,mode]=process.argv.slice(2);
+  const allowDynamicSnapshot=mode==='--allow-dynamic-snapshot';
+  const report=writeGreStaging({snapshotDir:snapshotDir??DEFAULT_SNAPSHOT,outputDir:outputDir??DEFAULT_OUTPUT,retrievedAt:retrievedAt??new Date().toISOString().slice(0,10),allowDynamicSnapshot});
   console.log(JSON.stringify(report,null,2));
   if(report.status!=='STAGED') process.exitCode=1;
 }
