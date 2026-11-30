@@ -110,7 +110,7 @@ jobs:
           import fs from 'node:fs';
           import assert from 'node:assert/strict';
           const preview = JSON.parse(fs.readFileSync('../staging/gre-domain-07-workshop-enhancements/gre-controlled-import-preview.json', 'utf8'));
-          const expected = ['CLM-D07-GRE-001','CLM-D07-GRE-002','CLM-D07-GRE-003'].sort();
+          const expected = ['CLM-D07-GRE-001','CLM-D07-GRE-002','CLM-D07-GRE-003','CLM-D07-GRE-004'].sort();
           assert.equal(preview.format, 'SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW');
           assert.equal(preview.approvedCount, 4);
           assert.equal(preview.canonicalWrites, 0);
