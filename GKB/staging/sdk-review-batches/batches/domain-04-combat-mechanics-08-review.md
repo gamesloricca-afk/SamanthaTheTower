@@ -18,7 +18,7 @@ Re-reviewed the Thorns assertions previously deferred in node 000095 and the ded
 |---|---:|---|
 | EXACT_DUPLICATE | 2 | Node 000098 repeats the 30% SDK and 60% wiki Protector penalty assertions already captured from node 000095 |
 | VERSION_VARIANT | 0 | No version-specific alternative established |
-| SAME_SUBJECT_REVIEW | 0 | No additional same-subject ambiguity beyond the explicit conflict |
+| SAME_SUBJECT_REVIEW | 1 | Node 000095 assertion 007 (Free Upgrade chance 0.9075) is held with node 000099's same value pending Workshop/Progression review |
 | POTENTIAL_TEXT_MATCH | 0 | No text-only match promoted |
 | CONFLICT | 2 | Protector Thorns penalty: SDK implementation/test model 30% versus wiki-cited statement 60%; both preserved |
 | NEW_CANDIDATE | 7 | Seven non-conflicting claims approved |
@@ -48,7 +48,8 @@ The SDK source comment argues that 60% refers to general Protector damage reduct
 ## Deferred assertions
 
 - Node 000098 `resistanceConditionIndex = 2` and `protectorLabResearchIndex = 123` are internal SDK indices, not player-facing game claims.
-- Repeated node 000098 protector-penalty assertions are retained as duplicate source locations and do not create additional claims.
+- Node 000095 assertion 006 is the Orb total 14 assertion and is retained as an exact duplicate of the Orbs claim; node 000095 assertion 007 is the Free Upgrade chance 0.9075 assertion and remains in same-subject review with node 000099.
+- The Protector penalty conflict assertions are node 000098 assertions 006 and 007, not node 000095.
 
 ## Evidence reviewed
 
@@ -85,3 +86,7 @@ Final result:
 - Persisted files verified: 9.
 - Canonical commit: `92726a5c46b06cf26ac909b94818b364b79dce4f`.
 - Protector conflict group: `CNF-D04-TH-001` remains OPEN, with both claim references verified and no self-reference.
+
+## Provenance correction
+
+A post-publication source-record audit caught a node-index mismatch in the original review mapping. The two Protector penalty claims are correctly sourced from `sdk-graph-node-000098-assertion-006` (30%, SDK model) and `sdk-graph-node-000098-assertion-007` (60%, wiki-cited), not node 000095. Node 000095 assertion 006 is `orb.maxTotal = 14`; node 000095 assertion 007 is `freeUpgradeChance.hardCap = 0.9075`. The archive decisions and canonical `sourceRecord` envelopes have been corrected to preserve the actual assertions. The conflict values and OPEN status are unchanged.
