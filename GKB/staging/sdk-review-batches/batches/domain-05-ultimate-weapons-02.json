@@ -1,0 +1,856 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "ultimate-weapons",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000073-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-016",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.spotlight",
+        "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 4 stat entries, including its separate UW+ stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000073-assertion-001 records ultimateWeapon.spotlight.statCount = 4 from uwStoneChartData. The corresponding Spotlight catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 50–187. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L50-L187",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000073-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-017",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.spotlight",
+        "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 3 base upgradeable stat ladders.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000073-assertion-002 records ultimateWeapon.spotlight.baseStatCount = 3 from uwStoneChartData. The corresponding Spotlight catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 50–187. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L50-L187",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000073-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-018",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.spotlight",
+        "claim": "TheTowerSDK@0.14.1's Spotlight catalog does not include a base Cooldown upgrade stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000073-assertion-003 records ultimateWeapon.spotlight.hasCooldownStat = false from uwStoneChartData. The corresponding Spotlight catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 50–187. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L50-L187",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000073-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-019",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.spotlight",
+        "claim": "TheTowerSDK@0.14.1's Spotlight catalog records 90,536 Stones to max all cataloged stat ladders.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000073-assertion-004 records ultimateWeapon.spotlight.stonesToMaxAllStats = 90536 from uwStoneChartData. The corresponding Spotlight catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 50–187. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L50-L187",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000073-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-020",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.spotlight",
+        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Light Range\" as Spotlight's UW+ stat label.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000073-assertion-005 records ultimateWeapon.spotlight.plusStat = \"Light Range\" from uwStoneChartData. The corresponding Spotlight catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 50–187. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L50-L187",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000073-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-021",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.spotlight.Multiplier",
+        "claim": "TheTowerSDK@0.14.1's Spotlight catalog records 31 upgrade levels for its Multiplier stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000073-assertion-006 records ultimateWeapon.spotlight.Multiplier.levelCount = 31 from uwStoneChartData. The corresponding Spotlight catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 50–187. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L50-L187",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000073-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-022",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.spotlight.Angle",
+        "claim": "TheTowerSDK@0.14.1's Spotlight catalog records 61 upgrade levels for its Angle stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000073-assertion-007 records ultimateWeapon.spotlight.Angle.levelCount = 61 from uwStoneChartData. The corresponding Spotlight catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 50–187. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L50-L187",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000073-assertion-008",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-023",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.spotlight.Quantity",
+        "claim": "TheTowerSDK@0.14.1's Spotlight catalog records 4 upgrade levels for its Quantity stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000073-assertion-008 records ultimateWeapon.spotlight.Quantity.levelCount = 4 from uwStoneChartData. The corresponding Spotlight catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 50–187. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L50-L187",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000073-assertion-009",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-024",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.spotlight.Light Range",
+        "claim": "TheTowerSDK@0.14.1's Spotlight catalog records 20 upgrade levels for its Light Range stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000073-assertion-009 records ultimateWeapon.spotlight.Light Range.levelCount = 20 from uwStoneChartData. The corresponding Spotlight catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 50–187. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L50-L187",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000074-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-025",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.blackHole",
+        "claim": "TheTowerSDK@0.14.1's Black Hole catalog contains 4 stat entries, including its separate UW+ stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000074-assertion-001 records ultimateWeapon.blackHole.statCount = 4 from uwStoneChartData. The corresponding Black Hole catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 188–284. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L188-L284",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000074-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-026",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.blackHole",
+        "claim": "TheTowerSDK@0.14.1's Black Hole catalog contains 3 base upgradeable stat ladders.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000074-assertion-002 records ultimateWeapon.blackHole.baseStatCount = 3 from uwStoneChartData. The corresponding Black Hole catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 188–284. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L188-L284",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000074-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-027",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.blackHole",
+        "claim": "TheTowerSDK@0.14.1's Black Hole catalog includes a base Cooldown upgrade stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000074-assertion-003 records ultimateWeapon.blackHole.hasCooldownStat = true from uwStoneChartData. The corresponding Black Hole catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 188–284. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L188-L284",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000074-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-028",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.blackHole",
+        "claim": "TheTowerSDK@0.14.1's Black Hole catalog records 28,773 Stones to max all cataloged stat ladders.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000074-assertion-004 records ultimateWeapon.blackHole.stonesToMaxAllStats = 28773 from uwStoneChartData. The corresponding Black Hole catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 188–284. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L188-L284",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000074-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-029",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.blackHole",
+        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Consume\" as Black Hole's UW+ stat label.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000074-assertion-005 records ultimateWeapon.blackHole.plusStat = \"Consume\" from uwStoneChartData. The corresponding Black Hole catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 188–284. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L188-L284",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000074-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-030",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.blackHole.Size",
+        "claim": "TheTowerSDK@0.14.1's Black Hole catalog records 21 upgrade levels for its Size stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000074-assertion-006 records ultimateWeapon.blackHole.Size.levelCount = 21 from uwStoneChartData. The corresponding Black Hole catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 188–284. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L188-L284",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000074-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-031",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.blackHole.Duration",
+        "claim": "TheTowerSDK@0.14.1's Black Hole catalog records 24 upgrade levels for its Duration stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000074-assertion-007 records ultimateWeapon.blackHole.Duration.levelCount = 24 from uwStoneChartData. The corresponding Black Hole catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 188–284. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L188-L284",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000074-assertion-008",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-032",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.blackHole.Cooldown",
+        "claim": "TheTowerSDK@0.14.1's Black Hole catalog records 16 upgrade levels for its Cooldown stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000074-assertion-008 records ultimateWeapon.blackHole.Cooldown.levelCount = 16 from uwStoneChartData. The corresponding Black Hole catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 188–284. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L188-L284",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000074-assertion-009",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-033",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.blackHole.Consume",
+        "claim": "TheTowerSDK@0.14.1's Black Hole catalog records 15 upgrade levels for its Consume stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000074-assertion-009 records ultimateWeapon.blackHole.Consume.levelCount = 15 from uwStoneChartData. The corresponding Black Hole catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 188–284. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L188-L284",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000075-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-034",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.poisonSwamp",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog contains 4 stat entries, including its separate UW+ stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000075-assertion-001 records ultimateWeapon.poisonSwamp.statCount = 4 from uwStoneChartData. The corresponding Poison Swamp catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 285–387. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L285-L387",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000075-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-035",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.poisonSwamp",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog contains 3 base upgradeable stat ladders.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000075-assertion-002 records ultimateWeapon.poisonSwamp.baseStatCount = 3 from uwStoneChartData. The corresponding Poison Swamp catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 285–387. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L285-L387",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000075-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-036",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.poisonSwamp",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog includes a base Cooldown upgrade stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000075-assertion-003 records ultimateWeapon.poisonSwamp.hasCooldownStat = true from uwStoneChartData. The corresponding Poison Swamp catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 285–387. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L285-L387",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000075-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-037",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.poisonSwamp",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog records 58,026 Stones to max all cataloged stat ladders.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000075-assertion-004 records ultimateWeapon.poisonSwamp.stonesToMaxAllStats = 58026 from uwStoneChartData. The corresponding Poison Swamp catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 285–387. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L285-L387",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000075-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-038",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.poisonSwamp",
+        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Death Creep\" as Poison Swamp's UW+ stat label.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000075-assertion-005 records ultimateWeapon.poisonSwamp.plusStat = \"Death Creep\" from uwStoneChartData. The corresponding Poison Swamp catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 285–387. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L285-L387",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000075-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-039",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.poisonSwamp.Damage",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog records 36 upgrade levels for its Damage stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000075-assertion-006 records ultimateWeapon.poisonSwamp.Damage.levelCount = 36 from uwStoneChartData. The corresponding Poison Swamp catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 285–387. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L285-L387",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000075-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-040",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.poisonSwamp.Duration",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog records 15 upgrade levels for its Duration stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000075-assertion-007 records ultimateWeapon.poisonSwamp.Duration.levelCount = 15 from uwStoneChartData. The corresponding Poison Swamp catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 285–387. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L285-L387",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000075-assertion-008",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-041",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.poisonSwamp.Cooldown",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog records 16 upgrade levels for its Cooldown stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000075-assertion-008 records ultimateWeapon.poisonSwamp.Cooldown.levelCount = 16 from uwStoneChartData. The corresponding Poison Swamp catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 285–387. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L285-L387",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000075-assertion-009",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-042",
+        "domain": "ultimate-weapons",
+        "subject": "ultimateWeapon.poisonSwamp.Death Creep",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog records 15 upgrade levels for its Death Creep stat ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000075-assertion-009 records ultimateWeapon.poisonSwamp.Death Creep.levelCount = 15 from uwStoneChartData. The corresponding Poison Swamp catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 285–387. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 catalog upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. These tests validate the pinned SDK catalog/reference consistency, not live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L285-L387",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+          "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+        ],
+        "limitations": [
+          "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+          "Level counts and stone totals may change in later game/SDK versions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
