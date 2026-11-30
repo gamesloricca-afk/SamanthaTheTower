@@ -1,0 +1,64 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "ultimate-weapons",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000259-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — canonical conflict summary linking the already-persisted Golden Combo table and helper source claims; no source is selected as correct.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-121",
+        "domain": "ultimate-weapons",
+        "subject": "Golden Combo SDK table-versus-helper formula conflict",
+        "claim": "The pinned TheTowerSDK@0.14.1 contains two incompatible Golden Combo source descriptions: the UW_PLUS_ABILITIES['Golden Tower'].effect string describes the reward as “X% PER COMBO”, while the separate goldenComboMultiplier helper computes benefitBase^combo - 1. The SDK source comments say the earlier linear interpretation was corrected to exponential, but the table string remains. This records the unresolved SDK-source disagreement; it does not establish which formula the live game uses.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "CONFLICTING",
+        "applicableGameVersion": null,
+        "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-006 records the helper's exponential formula. The pinned src/knowledge/compartments/uw-plus.ts retains the UW_PLUS_ABILITIES['Golden Tower'].effect wording “X% PER COMBO” and comments acknowledging the prior linear reading; src/mechanics/combat/golden-combo.ts implements benefitBase^combo - 1. The SDK labels the helper a reference model with independent validation not recorded. GRE Domain 05 metadata declares HandleGoldenTowerPlusReward but does not include its method body.",
+        "sourceName": "TheTowerSDK 0.14.1 — Golden Combo table and reference helper",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2c...; UW+ table sourceVersion v28.3; helper readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This claim compares two components of the pinned SDK and is not independent proof of live-game behavior.",
+          "The UW+ table context is v28.3; the helper graph context is readAgainstVersion v28.3.0. These are retained separately and not assigned to applicableGameVersion.",
+          "GRE metadata supplies only the Golden Tower reward method declaration; method body and runtime call flow are unavailable.",
+          "The helper is labeled a reference model with independent validation not recorded."
+        ],
+        "limitations": [
+          "OPEN source conflict CNF-D05-UW-GC-001; preserve both source statements and do not choose a winner.",
+          "No version-matched native method body or reproducible live-game test establishes the current formula."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-113",
+          "CLM-D05-UW-118"
+        ],
+        "relationships": [],
+        "conflict": {
+          "conflictId": "CNF-D05-UW-GC-001",
+          "relatedClaimIds": [
+            "CLM-D05-UW-113",
+            "CLM-D05-UW-118"
+          ],
+          "status": "OPEN",
+          "note": "OPEN. The UW_PLUS_ABILITIES['Golden Tower'].effect field describes the reward as “X% PER COMBO”, wording that can be read as linear. The separate SDK goldenComboMultiplier helper computes benefitBase^combo - 1, and the SDK source comments say the earlier linear interpretation was corrected to exponential. The table string remains unchanged. The helper is labeled a reference model with independent validation not recorded; GRE metadata exposes the HandleGoldenTowerPlusReward declaration but not its method body. Preserve both source positions; no live-game winner is selected."
+        }
+      }
+    }
+  ]
+}
