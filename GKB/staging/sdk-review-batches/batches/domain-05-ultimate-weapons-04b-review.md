@@ -10,3 +10,10 @@
 
 ## Terminology clarification
 The `levelCount` assertions count rows in the SDK `levels` arrays, including level 0 (the `Unlock` row). The execution-batch claim wording has been clarified to say “catalog level rows” rather than “upgrade levels”; no paid-upgrade count is inferred.
+
+
+## Publication and validation
+- Publisher workflow: `46443919269` — **SUCCESS**.
+- Publisher summary: **9 created, 0 skipped, 0 rejected**.
+- All claims `CLM-D05-UW-088..096` are persisted in `GKB/domains/ultimate-weapons/claims/`.
+- Complete canonical validation step passed; repository audit reported 0 errors and warning/info findings only.
