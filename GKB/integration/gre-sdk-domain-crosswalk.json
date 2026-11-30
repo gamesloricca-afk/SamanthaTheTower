@@ -10,16 +10,18 @@
     "automaticClaimMerge": false,
     "automaticConflictResolution": false,
     "automaticVerificationPromotion": false,
-    "note": "A shared domain label or nearby SDK path does not prove that a particular GRE declaration is implemented by the SDK."
+    "note": "Candidate paths were checked against the pinned SDK source tree. Directory-level entries intentionally indicate a review scope; no semantic equivalence or complete coverage is asserted.",
+    "sourceCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
   },
   "domains": [
     {
       "domainId": "game-fundamentals",
       "greSource": "GRE/1/01_game_fundamentals.md",
       "sdkCandidates": [
-        "thetowersdk/data",
-        "thetowersdk/knowledge",
-        "thetowersdk/data/glossary"
+        "src/knowledge/compartments/tower.ts",
+        "src/knowledge/compartments/economy.ts",
+        "src/knowledge/compartments/progression.ts",
+        "src/knowledge/compartments/jargon.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -27,10 +29,14 @@
       "domainId": "enemies",
       "greSource": "GRE/1/02_enemies.md",
       "sdkCandidates": [
-        "thetowersdk/data/enemies",
-        "thetowersdk/mechanics (enemy and wave functions)",
-        "thetowersdk/builders/enemy-wave",
-        "thetowersdk/builders/enemy-drops"
+        "src/data/enemies/data.ts",
+        "src/mechanics/enemies/wave-stats.ts",
+        "src/mechanics/waves/base-empirical-scaling.ts",
+        "src/mechanics/waves/base-scaling.ts",
+        "src/mechanics/waves/new-wave-spawn-type-chances.ts",
+        "src/builders/enemy-wave.ts",
+        "src/builders/enemy-drops.ts",
+        "src/knowledge/compartments/enemies.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -38,8 +44,10 @@
       "domainId": "battle-conditions",
       "greSource": "GRE/1/03_battle_conditions.md",
       "sdkCandidates": [
-        "thetowersdk/data/battle-conditions",
-        "thetowersdk/mechanics/battle-conditions"
+        "src/data/battle-conditions/index.ts",
+        "src/data/battle-conditions/names.ts",
+        "src/mechanics/battle-conditions/conditions.ts",
+        "src/mechanics/battle-conditions/tournament-heat-bc.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -47,10 +55,13 @@
       "domainId": "combat-mechanics",
       "greSource": "GRE/1/04_combat_mechanics.md",
       "sdkCandidates": [
-        "thetowersdk/mechanics/combat",
-        "thetowersdk/builders/damage-reduction",
-        "thetowersdk/builders/thorns",
-        "thetowersdk/builders/inner-land-mines"
+        "src/mechanics/combat/damage.ts",
+        "src/mechanics/combat/damage-reduction.ts",
+        "src/mechanics/combat/damage-redux-layers.ts",
+        "src/mechanics/combat/crowd-control.ts",
+        "src/mechanics/combat/land-mines.ts",
+        "src/mechanics/combat/thorns.ts",
+        "src/builders/damage-reduction.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -58,9 +69,13 @@
       "domainId": "ultimate-weapons",
       "greSource": "GRE/1/05_ultimate_weapons.md",
       "sdkCandidates": [
-        "thetowersdk/data/ultimate-weapons",
-        "thetowersdk/mechanics/combat/ultimates",
-        "thetowersdk/builders/ultimate-weapon"
+        "src/data/ultimate-weapons/stats.ts",
+        "src/data/ultimate-weapons/stones.data.ts",
+        "src/mechanics/combat/ultimates.ts",
+        "src/mechanics/combat/uw-stat-values.ts",
+        "src/builders/ultimate-weapon.ts",
+        "src/knowledge/compartments/ultimate-weapons.ts",
+        "src/knowledge/compartments/uw-plus.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -68,9 +83,13 @@
       "domainId": "workshop",
       "greSource": "GRE/1/06_workshop.md",
       "sdkCandidates": [
-        "thetowersdk/data/workshop",
-        "thetowersdk/builders/workshop-upgrade",
-        "thetowersdk/mechanics/effective-paths"
+        "src/data/workshop/costs.ts",
+        "src/data/workshop/table.ts",
+        "src/mechanics/workshop/stats.ts",
+        "src/mechanics/workshop/lab-workshop-calculations.ts",
+        "src/mechanics/effective-paths/workshop-values.ts",
+        "src/builders/workshop-upgrade.ts",
+        "src/knowledge/compartments/workshop.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -78,9 +97,10 @@
       "domainId": "workshop-enhancements",
       "greSource": "GRE/1/07_workshop_enhancements.md",
       "sdkCandidates": [
-        "thetowersdk/data/workshop/enhancement-costs.json",
-        "thetowersdk/data/workshop",
-        "thetowersdk/builders/workshop-upgrade"
+        "src/data/workshop/enhancement-costs.json",
+        "src/data/workshop/enhancement-progress-definitions.ts",
+        "src/mechanics/workshop/lab-workshop-calculations.ts",
+        "src/builders/workshop-upgrade.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -88,8 +108,13 @@
       "domainId": "research",
       "greSource": "GRE/1/08_research.md",
       "sdkCandidates": [
-        "thetowersdk/data/labs",
-        "thetowersdk/builders/lab-research"
+        "src/data/labs/catalog.data.ts",
+        "src/data/labs/research.ts",
+        "src/mechanics/labs/compute.ts",
+        "src/mechanics/labs/research.ts",
+        "src/mechanics/effective-paths/lab-costs.ts",
+        "src/builders/lab-research.ts",
+        "src/knowledge/compartments/labs.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -97,8 +122,14 @@
       "domainId": "modules",
       "greSource": "GRE/1/09_modules.md",
       "sdkCandidates": [
-        "thetowersdk/data/modules",
-        "thetowersdk/builders/module-cost"
+        "src/data/modules/info.data.ts",
+        "src/data/modules/costs.ts",
+        "src/data/modules/merge.ts",
+        "src/data/modules/substats.ts",
+        "src/mechanics/modules/assist-module-efficiency.ts",
+        "src/mechanics/modules/banner-pulls.ts",
+        "src/builders/module-cost.ts",
+        "src/knowledge/compartments/modules.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -106,8 +137,11 @@
       "domainId": "cards-and-masteries",
       "greSource": "GRE/1/10_cards_masteries.md",
       "sdkCandidates": [
-        "thetowersdk/data/cards",
-        "thetowersdk/mechanics/cards"
+        "src/data/cards/data.ts",
+        "src/mechanics/cards/costs.ts",
+        "src/mechanics/cards/effect-lookup.ts",
+        "src/knowledge/compartments/cards.ts",
+        "src/knowledge/compartments/masteries.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -115,9 +149,11 @@
       "domainId": "bots",
       "greSource": "GRE/2/11_bots.md",
       "sdkCandidates": [
-        "thetowersdk/data/bots",
-        "thetowersdk/mechanics/bots",
-        "thetowersdk/builders/bot-upgrade"
+        "src/data/bots/data.ts",
+        "src/mechanics/bots/coin-bonus.ts",
+        "src/mechanics/bots/effective-range.ts",
+        "src/builders/bot-upgrade.ts",
+        "src/knowledge/compartments/bots.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -125,8 +161,11 @@
       "domainId": "guardians",
       "greSource": "GRE/2/12_guardians.md",
       "sdkCandidates": [
-        "thetowersdk/data/guardians",
-        "thetowersdk/builders/guardian"
+        "src/data/guardians/definitions.ts",
+        "src/data/guardians/upgrades.data.ts",
+        "src/mechanics/guardians/compute.ts",
+        "src/builders/guardian.ts",
+        "src/knowledge/compartments/guardian.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -134,8 +173,9 @@
       "domainId": "perks",
       "greSource": "GRE/2/13_perks.md",
       "sdkCandidates": [
-        "thetowersdk/data/perks",
-        "thetowersdk/knowledge/compartments/perks"
+        "src/data/perks/data.ts",
+        "src/mechanics/perks/benefit.ts",
+        "src/knowledge/compartments/perks.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -143,8 +183,9 @@
       "domainId": "relics",
       "greSource": "GRE/2/14_relics.md",
       "sdkCandidates": [
-        "thetowersdk/data/relics",
-        "thetowersdk/knowledge/compartments"
+        "src/data/relics/data.ts",
+        "src/data/generated/relic-slice.generated.ts",
+        "src/knowledge/compartments/progression.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -152,8 +193,10 @@
       "domainId": "vault",
       "greSource": "GRE/2/15_vault.md",
       "sdkCandidates": [
-        "thetowersdk/data/vault",
-        "thetowersdk/knowledge/compartments/vault"
+        "src/data/generated/vault-v29.generated.ts",
+        "src/data/vault/tree.ts",
+        "src/mechanics/vault/compute.ts",
+        "src/knowledge/compartments/vault.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -161,11 +204,15 @@
       "domainId": "economy-and-progression",
       "greSource": "GRE/2/16_economy_progression.md",
       "sdkCandidates": [
-        "thetowersdk/data/currency",
-        "thetowersdk/data/daily-missions",
-        "thetowersdk/mechanics/bots",
-        "thetowersdk/builders/coins-per-kill",
-        "thetowersdk/builders/enemy-drops"
+        "src/data/currency/data.ts",
+        "src/data/daily-missions/data.ts",
+        "src/data/milestones/tracks.ts",
+        "src/mechanics/resource-drops/coin-simulation.ts",
+        "src/mechanics/resource-drops/enemy-drop-roi.ts",
+        "src/builders/coins-per-kill.ts",
+        "src/builders/enemy-drops.ts",
+        "src/knowledge/compartments/economy.ts",
+        "src/knowledge/compartments/daily-missions.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -173,9 +220,13 @@
       "domainId": "formulas-and-calculations",
       "greSource": "GRE/2/17_formulas_calculations.md",
       "sdkCandidates": [
-        "thetowersdk/mechanics",
-        "thetowersdk/builders",
-        "thetowersdk/calculators"
+        "src/mechanics/waves/base-empirical-scaling.ts",
+        "src/mechanics/combat/damage.ts",
+        "src/mechanics/combat/damage-reduction.ts",
+        "src/mechanics/workshop/stats.ts",
+        "src/mechanics/labs/compute.ts",
+        "src/mechanics/effective-paths/formula.ts",
+        "src/builders/"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -183,9 +234,11 @@
       "domainId": "strategies-and-build-interactions",
       "greSource": "GRE/3/18_strategy_interactions.md",
       "sdkCandidates": [
-        "thetowersdk/knowledge",
-        "thetowersdk/knowledge-graph.json",
-        "thetowersdk/knowledge/substrate/graph"
+        "src/knowledge/index.ts",
+        "src/knowledge/compartments/",
+        "src/knowledge/substrate/graph.ts",
+        "src/knowledge/substrate/contradictions.ts",
+        "src/knowledge/substrate/types.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -193,9 +246,10 @@
       "domainId": "game-version-history",
       "greSource": "GRE/3/19_version_history.md",
       "sdkCandidates": [
-        "thetowersdk/knowledge/history",
-        "thetowersdk/knowledge/substrate/game-version-timeline",
-        "thetowersdk/knowledge/generated/patch-notes.generated.ts"
+        "src/knowledge/history/index.ts",
+        "src/knowledge/history/patch-notes.ts",
+        "src/knowledge/generated/patch-notes.generated.ts",
+        "src/knowledge/substrate/game-version-timeline.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     },
@@ -203,10 +257,12 @@
       "domainId": "experimental-and-community-knowledge",
       "greSource": "GRE/3/20_experimental_community.md",
       "sdkCandidates": [
-        "thetowersdk/wiki",
-        "thetowersdk/contributions",
-        "thetowersdk/data/reference",
-        "thetowersdk/data/charts"
+        "src/wiki/",
+        "src/contributions/",
+        "src/charts/",
+        "src/knowledge/known-contradictions.json",
+        "src/knowledge/compartments/footguns.ts",
+        "src/knowledge/compartments/dissonance.ts"
       ],
       "mappingStatus": "CANDIDATE_SCOPE_ONLY"
     }
