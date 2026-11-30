@@ -1,0 +1,160 @@
+{
+  "claimId": "CLM-D05-UW-049",
+  "domain": "ultimate-weapons",
+  "subject": "ultimateWeapon.goldenTower.Duration",
+  "claim": "TheTowerSDK@0.14.1's Golden Tower catalog records 39 upgrade levels for its Duration stat ladder.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L388-L504",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "Pinned SDK graph assertion sdk-graph-node-000076-assertion-007 records ultimateWeapon.goldenTower.Duration.levelCount = 39 from uwStoneChartData. The Golden Tower catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 388–504. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+      "limitations": [
+        "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+        "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data uwStoneChartData",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-17",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+    "Level counts and stone totals may change in later game/SDK versions."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "ultimateWeapon.goldenTower.Duration",
+      "predicate": "levelCount",
+      "value": 39,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data uwStoneChartData",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      }
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000076-assertion-007",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000076",
+      "sourceNodeId": "ultimateWeapon.goldenTower",
+      "sourceAssertionIndex": 6,
+      "subject": "ultimateWeapon.goldenTower.Duration",
+      "predicate": "levelCount",
+      "value": 39,
+      "claimPreview": "levelCount = 39",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": null,
+      "sourceVerificationPresent": false,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "thetowersdk/data uwStoneChartData",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-17",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "ultimateWeapon.goldenTower.Duration",
+        "predicate": "levelCount",
+        "value": 39,
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data uwStoneChartData",
+          "verifiedAt": "2026-08-17",
+          "readAgainstVersion": "v28.3.0"
+        }
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "claimId": "CLM-D05-UW-049",
+      "domain": "ultimate-weapons",
+      "subject": "ultimateWeapon.goldenTower.Duration",
+      "claim": "TheTowerSDK@0.14.1's Golden Tower catalog records 39 upgrade levels for its Duration stat ladder.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-11-30",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned SDK graph assertion sdk-graph-node-000076-assertion-007 records ultimateWeapon.goldenTower.Duration.levelCount = 39 from uwStoneChartData. The Golden Tower catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 388–504. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+      "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L388-L504",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "The table is an SDK data catalog cross-checked against the Effective Paths reference data; it is not an independently inspected live-game save or native runtime method.",
+        "The graph readAgainstVersion v28.3.0 is source provenance only, not applicableGameVersion."
+      ],
+      "limitations": [
+        "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
+        "Level counts and stone totals may change in later game/SDK versions."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
