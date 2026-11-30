@@ -40,6 +40,17 @@ const missingVersion=matchIncomingKnowledge({
 assert.equal(missingVersion.results[0].classification,'SAME_SUBJECT_REVIEW',
   'unknown version must not silently become an exact match');
 
+const intraBatch=matchIncomingKnowledge({
+  incomingRecords:[
+    {claimId:'BATCH-A',domain:'workshop',subject:'Workshop discount',claim:'Workshop discount reduces upgrade costs by 10 percent.',applicableGameVersion:'v25'},
+    {claimId:'BATCH-B',domain:'workshop',subject:'Workshop discount',claim:'Workshop discount reduces upgrade costs by 10 percent.',applicableGameVersion:'v25'}
+  ]
+});
+assert.equal(intraBatch.results[0].classification,'NEW_CANDIDATE');
+assert.equal(intraBatch.results[1].classification,'EXACT_DUPLICATE');
+assert.equal(intraBatch.results[1].matches[0].origin,'INCOMING_BATCH');
+assert.equal(intraBatch.summary.batchIndexing,true);
+
 assert.throws(()=>matchIncomingKnowledge({incomingRecords:{}}),/incomingRecords must be an array/);
 assert.throws(()=>matchIncomingKnowledge({incomingRecords:[],similarityThreshold:0.2}),/between 0.5 and 1/);
 
