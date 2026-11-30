@@ -78,7 +78,7 @@ export function buildGreBranchSnapshot({greRoot,snapshotDir,outputDir,commit,bra
   const domainExports=domainFiles.map(file=>{
     const bytes=fs.readFileSync(file);
     return {
-      path:path.relative(greRoot,file).split(path.sep).join('/'),
+      path:path.relative(path.dirname(greRoot),file).split(path.sep).join('/'),
       sizeBytes:bytes.length,
       sha256:sha256(bytes),
       extension:path.extname(file).toLowerCase()
