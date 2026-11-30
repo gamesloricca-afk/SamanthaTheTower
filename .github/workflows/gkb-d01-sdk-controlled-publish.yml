@@ -1,4 +1,4 @@
-name: Samantha - GKB Domain 01 SDK Controlled Publish
+name: Samantha - GKB SDK Controlled Batch Publish
 
 on:
   workflow_dispatch:
@@ -6,17 +6,17 @@ on:
     branches:
       - GKB
     paths:
-      - 'GKB/staging/sdk-domain-01-review/decisions.json'
+      - 'GKB/staging/sdk-review-batches/current/decisions.json'
 
 permissions:
   contents: write
 
 concurrency:
-  group: gkb-d01-sdk-controlled-publish
+  group: gkb-sdk-controlled-batch-publish
   cancel-in-progress: false
 
 jobs:
-  publish-domain-01:
+  publish-reviewed-sdk-batch:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
@@ -56,16 +56,16 @@ jobs:
         run: |
           node ../adapter/controlled-import.mjs \
             ../staging/sdk-assertions.json \
-            ../staging/sdk-domain-01-review/decisions.json \
-            ../staging/sdk-domain-01-review/controlled-import-preview.json
+            ../staging/sdk-review-batches/current/decisions.json \
+            ../staging/sdk-review-batches/current/controlled-import-preview.json
 
       - name: Publish only schema-valid, explicitly approved claims
         working-directory: GKB/runtime
         run: |
-          rm -f ../reports/sdk-domain-01-publish-report.json
+          rm -f ../reports/sdk-controlled-publish-report.json
           node ../adapter/canonical-publisher.mjs \
-            --publish ../staging/sdk-domain-01-review/controlled-import-preview.json \
-            --report ../reports/sdk-domain-01-publish-report.json
+            --publish ../staging/sdk-review-batches/current/controlled-import-preview.json \
+            --report ../reports/sdk-controlled-publish-report.json
 
       - name: Run complete canonical GKB validation
         working-directory: GKB/runtime
@@ -75,11 +75,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add GKB/domains/game-fundamentals/claims GKB/reports/sdk-domain-01-publish-report.json
+          git add GKB/domains/*/claims GKB/reports/sdk-controlled-publish-report.json
           if git diff --cached --quiet; then
             echo "No canonical file changes to commit."
           else
-            git commit -m "Publish reviewed SDK Game Fundamentals claims"
+            git commit -m "Publish reviewed SDK canonical batch claims"
             git push origin HEAD:GKB
           fi
 
@@ -87,8 +87,8 @@ jobs:
         run: |
           node <<'NODE'
           const fs = require('node:fs');
-          const decisions = require('./GKB/staging/sdk-domain-01-review/decisions.json');
-          const report = require('./GKB/reports/sdk-domain-01-publish-report.json');
+          const decisions = require('./GKB/staging/sdk-review-batches/current/decisions.json');
+          const report = require('./GKB/reports/sdk-controlled-publish-report.json');
           const approved = decisions.decisions.filter(item => item.decision === 'APPROVE');
           if (report.summary.created + report.summary.skipped !== approved.length || report.summary.rejected !== 0) {
             throw new Error('Publish totals do not reconcile with approved decisions: ' + JSON.stringify({approved: approved.length, summary: report.summary}));
