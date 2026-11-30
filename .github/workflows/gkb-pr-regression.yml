@@ -54,6 +54,20 @@ jobs:
         working-directory: GKB/runtime
         run: npm run validate:gkb
 
+      - name: Run pre-ingestion Duplicate Guard on workshop extension batch
+        if: hashFiles('GKB/reports/pre-ingestion-workshop-extensions-2026-11-30.json') != ''
+        working-directory: GKB/runtime
+        run: npm run match:pre-ingestion -- --batch ../reports/pre-ingestion-workshop-extensions-2026-11-30.json --staging ../staging --output ../reports/pre-ingestion-workshop-extensions-duplicate-guard.json
+
+      - name: Upload pre-ingestion Duplicate Guard report
+        if: hashFiles('GKB/reports/pre-ingestion-workshop-extensions-duplicate-guard.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: workshop-extension-duplicate-guard-report
+          path: GKB/reports/pre-ingestion-workshop-extensions-duplicate-guard.json
+          if-no-files-found: error
+          retention-days: 14
+
       - name: Audit canonical GKB integrity and duplicate subjects
         working-directory: GKB/runtime
         run: npm run audit:canonical-integrity
