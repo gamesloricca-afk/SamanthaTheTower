@@ -8,7 +8,7 @@
     "inspectedAt": "2026-11-30",
     "scope": "Completed architecture inventory, operational lifecycle, retrieval behavior, integration ownership/contracts, SDK attribution, branch status, and implementation roadmap. Statuses are bounded to inspected artifacts and branch snapshots.",
     "mainBranchModified": false,
-    "branchHead": "f53d294331ddc78572ebb0e821b93cdd6ea7675a",
+    "branchHead": "c7a4d8659f8e27fd74c2a13661d858b5eefe97be",
     "inspectedGkbCommit": "aa05bcaaf4e4898e5c95d1c6615a3d533e28d0d3",
     "inspectedTestAccountCommit": "d1918c66c4a2d88656800515ef648124816680ec",
     "inspectedMainCommit": "92b822bc16bc290d4158ca420e228848f172e248",
@@ -16,9 +16,14 @@
       "status": "diverged",
       "gkbCommitsNotInTestAccount": 1412,
       "testAccountCommitsNotInGkb": 361,
-      "mergePerformed": false
+      "mergePerformed": false,
+      "featureBranchHead": "c7a4d8659f8e27fd74c2a13661d858b5eefe97be",
+      "prNumber": 25,
+      "prState": "OPEN_DRAFT",
+      "prBase": "GKB",
+      "merged": false
     },
-    "inspectedIntegrationBranchCommit": "f53d294331ddc78572ebb0e821b93cdd6ea7675a",
+    "inspectedIntegrationBranchCommit": "c7a4d8659f8e27fd74c2a13661d858b5eefe97be",
     "baseBranch": "GKB"
   },
   "principles": {
@@ -418,6 +423,22 @@
           "CONFLICT_GROUP_CONSISTENCY",
           "CANONICAL_STORAGE_LAYOUT"
         ]
+      },
+      "dualSourceRegression": {
+        "runId": 46378223236,
+        "status": "PASSED",
+        "consolidatedChecks": {
+          "total": 49,
+          "passed": 49,
+          "failed": 0
+        },
+        "additionalAdapterTests": [
+          "test:gre-dynamic-snapshot",
+          "test:sdk-public-data-staging",
+          "test:sdk-source-index"
+        ],
+        "endToEndWorkflowStatus": "NOT_RUN",
+        "canonicalWrites": 0
       }
     },
     "runtime": {
@@ -500,7 +521,16 @@
           "Pinned upstream release commit package.json declares 0.14.1.",
           "README install snippet states 0.13.0; preserve this documentation mismatch and use package manifest plus pinned commit as package identity.",
           "Preserve SDK NOTICE and derived-source attributions."
-        ]
+        ],
+        "originCompatibility": {
+          "graphSchemaMismatchOccurrences": 70,
+          "conflictingOrigin": "game",
+          "executionStatus": "PASSED_WITH_EXPECTED_ORIGIN_CONFLICTS",
+          "schemaValidationStatus": "FAILED_ORIGIN_ONLY",
+          "automaticNormalization": false,
+          "bulkImportAllowed": false,
+          "source": "GKB/reports/sdk-knowledge-graph-validation-report.json"
+        }
       }
     },
     "documentation": {
@@ -710,7 +740,7 @@
         {
           "system": "GRE + TheTowerSDK dual-source ingestion",
           "direction": "INBOUND_CANDIDATE",
-          "status": "BRANCH_ONLY_NOT_INTEGRATED",
+          "status": "BRANCH_ONLY_NOT_INTEGRATED; PR REGRESSION PASSED; END_TO_END NOT RUN",
           "scope": "Per-run GRE TestAccount source snapshot plus exact TheTowerSDK 0.14.1 source commit; GRE evidence claims/sources/conflicts, SDK graph/data/mechanics staging, 20-domain candidate crosswalk, combined report.",
           "writeBoundary": "Staging and artifact upload only; explicit canonical publisher remains the sole canonical write boundary.",
           "evidence": [
@@ -725,7 +755,9 @@
             "Feature branch only; not merged into GKB.",
             "Workflow not run; tests and artifacts are not yet execution-verified.",
             "Domain crosswalk is candidate navigation only.",
-            "No automatic approvals, conflict resolution, verification promotion, or canonical writes."
+            "No automatic approvals, conflict resolution, verification promotion, or canonical writes.",
+            "PR regression passed: 49/49 consolidated checks plus three dedicated ingestion adapter tests.",
+            "Pinned SDK knowledge graph contains 70 unresolved `game` origin values rejected by its schema; automatic origin mapping and bulk import remain disabled."
           ]
         }
       ],
@@ -1384,7 +1416,7 @@
   ],
   "repositoryInventory": {
     "branch": "integration/gre-sdk-gkb-pipeline",
-    "branchHead": "f53d294331ddc78572ebb0e821b93cdd6ea7675a",
+    "branchHead": "c7a4d8659f8e27fd74c2a13661d858b5eefe97be",
     "counts": {
       "repositoryFiles": 3977,
       "gkbFiles": 3965,
@@ -5317,7 +5349,7 @@
       ]
     }
   ],
-  "documentStatus": "COMPLETE_FOR_FEATURE_BRANCH_SNAPSHOT; DUAL_SOURCE_WORKFLOW_NOT_RUN",
+  "documentStatus": "FEATURE_BRANCH_IMPLEMENTED_AND_PR_REGRESSION_PASSED; END_TO_END_WORKFLOW_NOT_RUN; NOT_MERGED",
   "branchInventory": {
     "inspectedBranches": [
       {
