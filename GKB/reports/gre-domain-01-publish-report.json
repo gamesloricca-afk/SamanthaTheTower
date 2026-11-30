@@ -1,0 +1,60 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-11-30T08:32:38.148Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 2,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D01-GF-001",
+      "domain": "game-fundamentals",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-GF-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D01-GF-001",
+        "domainCandidates": [
+          "game-fundamentals"
+        ],
+        "subject": "StatType enum member declarations",
+        "claim": "The inspected GRE metadata export declares a StatType enum with the members Cash, Coins, Damage, and CoinsWithoutFetch.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-fundamentals": "e8a7985fde2f29a6dc17a521d93f1d7a50e81ffb8f0b21a0f9b8b027ad3a5904"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1080
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D01-GF-002",
+      "domain": "game-fundamentals",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-GF-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D01-GF-002",
+        "domainCandidates": [
+          "game-fundamentals"
+        ],
+        "subject": "UpgradeType enum member declarations",
+        "claim": "The inspected GRE metadata export declares an UpgradeType enum with the members Attack, Defense, Utility, WorkshopAttack, WorkshopDefense, WorkshopUtility, EnhancementAttack, EnhancementDefense, and EnhancementUtility.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-fundamentals": "552686a46375f17058c90d16292605d16043b61493eb6fd64e198cd9d4975572"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 63
+      }
+    }
+  ]
+}
