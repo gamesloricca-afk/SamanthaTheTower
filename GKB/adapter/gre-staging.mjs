@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import {matchIncomingKnowledge,readCanonicalKnowledge} from './pre-ingestion-duplicate-guard.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const GKB_ROOT = path.resolve(HERE, '..');
@@ -271,6 +272,14 @@ export function buildGreStaging({snapshotDir=DEFAULT_SNAPSHOT,retrievedAt=new Da
   const duplicateIds=[...duplicateClaimIds.map(id=>({kind:'CLAIM',id})),...duplicateSourceIds.map(id=>({kind:'SOURCE',id}))];
   const unmappedDomainRecords=[...claimRecords.filter(x=>!x.domainCandidates?.length).map(x=>x.sourceClaimId),...conflictRecords.filter(x=>!x.domainCandidates?.length).map(x=>x.sourceConflictId)];
   const records=[...claimRecords,...conflictRecords];
+  const preIngestionMatchReport=matchIncomingKnowledge({
+    incomingRecords:claimRecords,
+    canonicalRecords:readCanonicalKnowledge()
+  });
+  const matchByIncomingId=new Map(preIngestionMatchReport.results.map(item=>[item.incomingId,item]));
+  for(const claim of claimRecords){
+    claim.preIngestionMatch=matchByIncomingId.get(claim.sourceClaimId)??null;
+  }
   const reviewQueue={
     format:'SAMANTHA_GKB_REVIEW_QUEUE',formatVersion:1,
     records:records.map(record=>({
@@ -293,10 +302,14 @@ export function buildGreStaging({snapshotDir=DEFAULT_SNAPSHOT,retrievedAt=new Da
       recordsStaged:records.length,invalid:duplicateIds.length+unmappedDomainRecords.length+unresolvedSourceReferences.length+unresolvedConflictReferences.length+unresolvedClaimConflictReferences.length,
       unmappedDomain:unmappedDomainRecords.length,missingSource:unresolvedSourceReferences.length,
       unresolvedConflictReference:unresolvedConflictReferences.length,unresolvedClaimConflictReference:unresolvedClaimConflictReferences.length,unknownFields:unknownFieldRecords.reduce((sum,item)=>sum+item.fields.length,0),rawSourceRecordsPreserved:sources.length+records.length,
-      pending:records.length,automaticApprovals:0,canonicalWrites:0
+      pending:records.length,automaticApprovals:0,canonicalWrites:0,
+      preIngestionMatchCounts:preIngestionMatchReport.summary.counts,
+      preIngestionMatchComparisons:preIngestionMatchReport.summary.candidateComparisons
     },
     duplicateIds,unmappedDomainRecords,unresolvedSourceReferences,unresolvedConflictReferences,unresolvedClaimConflictReferences,
-    unknownFieldRecords,unknownFieldDetection:'TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records',limitations:[
+    unknownFieldRecords,unknownFieldDetection:'TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records',
+    preIngestionMatchReport,
+    limitations:[
       'GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.',
       'All source types remain UNKNOWN until attribution is explicitly reviewed.',
       'Game version, SDK version, metadata version, publication date, and retrieval date remain separate.',
@@ -311,6 +324,7 @@ export function buildGreStaging({snapshotDir=DEFAULT_SNAPSHOT,retrievedAt=new Da
     sources,
     records,
     reviewQueue,
+    preIngestionMatchReport,
     report
   };
 }
@@ -318,7 +332,7 @@ export function buildGreStaging({snapshotDir=DEFAULT_SNAPSHOT,retrievedAt=new Da
 export function writeGreStaging({snapshotDir=DEFAULT_SNAPSHOT,outputDir=DEFAULT_OUTPUT,retrievedAt=new Date().toISOString().slice(0,10)}={}) {
   const result=buildGreStaging({snapshotDir,retrievedAt});
   fs.mkdirSync(outputDir,{recursive:true});
-  fs.writeFileSync(path.join(outputDir,'gre-staging.json'),JSON.stringify({format:result.format,formatVersion:result.formatVersion,sourceSnapshot:result.sourceSnapshot,sources:result.sources,records:result.records},null,2)+'\n');
+  fs.writeFileSync(path.join(outputDir,'gre-staging.json'),JSON.stringify({format:result.format,formatVersion:result.formatVersion,sourceSnapshot:result.sourceSnapshot,sources:result.sources,records:result.records,preIngestionMatchReport:result.preIngestionMatchReport},null,2)+'\n');
   fs.writeFileSync(path.join(outputDir,'gre-review-queue.json'),JSON.stringify(result.reviewQueue,null,2)+'\n');
   fs.writeFileSync(path.join(outputDir,'gre-import-report.json'),JSON.stringify(result.report,null,2)+'\n');
   return result.report;
