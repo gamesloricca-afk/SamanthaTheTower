@@ -144,6 +144,109 @@
         "relatedClaims": [],
         "relationships": []
       }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Manually reviewed against the pinned TheTowerSDK@0.14.1 source and the current canonical Game Fundamentals domain. Published only as an externally sourced SDK statement; not promoted to VERIFIED or asserted as independently validated live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-005",
+        "domain": "game-fundamentals",
+        "subject": "Thorns general damage cap",
+        "claim": "TheTowerSDK@0.14.1 records a general Thorns damage cap of 99% of an enemy's maximum health per hit; the separate boss-specific value is not asserted by this claim.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes tower.hardCap assertion subject=thorns, predicate=hardCap, value=0.99, attributed to the Thorn Damage wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Thorn Damage."
+        ],
+        "limitations": [
+          "The 99% figure is kept separate from the boss-specific 49.5% assertion and from Protector-related modifiers/conflicts.",
+          "This claim describes the source's general Thorns cap only; it does not assert target-specific exceptions."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000097-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Manually reviewed against the pinned TheTowerSDK@0.14.1 source and the current canonical Game Fundamentals domain. Published only as an externally sourced SDK statement; not promoted to VERIFIED or asserted as independently validated live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-006",
+        "domain": "game-fundamentals",
+        "subject": "Orb total count ceiling",
+        "claim": "TheTowerSDK@0.14.1 records a maximum total of 14 orbs across the supported orb sources.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes the orb node assertion subject=orb, predicate=maxTotal, value=14. The same source file separately records directional maxima of 11 clockwise and 3 counter-clockwise from the Orbs wiki reference; those directional assertions are corroborating context, not additional claims in this record.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-10-15",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: code; source reference: SDK reference model; independent validation not recorded."
+        ],
+        "limitations": [
+          "The maxTotal=14 assertion is attributed to the SDK reference model and is not independently validated in the SDK source.",
+          "The directional values 11 and 3 are separate wiki-origin assertions and are not being treated as independent proof of the total by simple addition.",
+          "This claim does not define which specific unlock/source combination is required to reach the total."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000099-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Manually reviewed against the pinned TheTowerSDK@0.14.1 source and the current canonical Game Fundamentals domain. Published only as an externally sourced SDK statement; not promoted to VERIFIED or asserted as independently validated live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-007",
+        "domain": "game-fundamentals",
+        "subject": "Free upgrade aggregate chance ceiling",
+        "claim": "TheTowerSDK@0.14.1 records an aggregate free-upgrade chance ceiling of 90.75% (0.9075).",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes the freeUpgrades node assertion subject=freeUpgrades, predicate=chanceCap, value=0.9075, attributed to the SDK reference model; independent validation is not recorded.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-10-15",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: code; source reference: SDK reference model; independent validation not recorded."
+        ],
+        "limitations": [
+          "This is the aggregate chance ceiling recorded by the SDK, not a claim that each of the three workshop upgrade categories individually has a 90.75% chance.",
+          "The SDK separately records that workshop chances are separate; source semantics and exact stacking behavior remain externally unverified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     }
   ]
 }
