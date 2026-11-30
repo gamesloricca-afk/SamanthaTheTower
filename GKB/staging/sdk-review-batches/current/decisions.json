@@ -16,340 +16,393 @@
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000095-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000097-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a source-scoped claim only; preserve EXTERNAL-UNVERIFIED and do not promote SDK model/test evidence to live-game VERIFIED.",
+      "note": "APPROVE as a source-scoped SDK/wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D04-TH-001",
+        "claimId": "CLM-D04-OR-001",
         "domain": "combat-mechanics",
-        "subject": "Thorns hard cap",
-        "claim": "TheTowerSDK@0.14.1's tower hard-cap knowledge entry records thorns.hardCap = 0.99 (99%), citing the wiki page titled “Thorn Damage”. This is a source-attributed cap statement only.",
+        "subject": "Orb total maximum",
+        "claim": "TheTowerSDK@0.14.1's tower reference model records orb.maxTotal = 14. This is an SDK model statement only, not independent live-game verification.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Graph assertion sdk-graph-node-000095-assertion-004 records thorns.hardCap = 0.99 with wiki provenance ref \"Thorn Damage\". The pinned SDK tower hard-cap table also contains thornsPercent = 0.99 at lines 133–144.",
-        "sourceName": "TheTowerSDK 0.14.1 — tower hard-cap knowledge entry citing Thorn Damage",
+        "evidence": "Graph assertion sdk-graph-node-000097-assertion-001 records orb.maxTotal = 14 with SDK reference-model provenance. The pinned source's TOWER_HARD_CAPS table defines maxOrbsTotal = 14 at lines 133–144 and the Orbs node repeats the assertion at lines 265–268.",
+        "sourceName": "TheTowerSDK 0.14.1 — tower reference model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L133-L144",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK reference model; independent validation not recorded",
+        "provenanceLimitations": [
+          "The raw source is an SDK reference model; no independent validation of the model against live-game behavior is recorded.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not infer additional mechanics or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000097-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK/wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D04-OR-002",
+        "domain": "combat-mechanics",
+        "subject": "Orb clockwise maximum",
+        "claim": "TheTowerSDK@0.14.1's Orbs knowledge entry records a maximum of 11 clockwise orbs, citing a wiki page titled “Orbs”. This is a source-attributed statement only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000097-assertion-002 records orb.maxClockwise = 11 with wiki provenance ref \"Orbs\".",
+        "sourceName": "TheTowerSDK 0.14.1 — tower knowledge compartment citing the Orbs wiki page",
         "sourceType": "COMMUNITY",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L217-L225",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Thorn Damage\", source metadata verifiedAt 2026-08-16",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L265-L268",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Orbs\", source metadata verifiedAt 2026-08-16",
         "provenanceLimitations": [
-          "The graph preserves the wiki page title \"Thorn Damage\", not the original page URL; do not invent a URL.",
+          "The graph preserves the wiki page title \"Orbs\", not the original page URL; do not invent a URL.",
           "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
           "No live-game controlled test or version-matched native game method body was inspected."
         ],
         "limitations": [
           "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
-          "Do not generalize to all game versions or enemy categories without matching evidence."
+          "Do not infer additional mechanics or interactions beyond the exact assertion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000095-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000097-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a source-scoped claim only; preserve EXTERNAL-UNVERIFIED and do not promote SDK model/test evidence to live-game VERIFIED.",
+      "note": "APPROVE as a source-scoped SDK/wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D04-TH-002",
+        "claimId": "CLM-D04-OR-003",
         "domain": "combat-mechanics",
-        "subject": "Thorns boss hard cap",
-        "claim": "TheTowerSDK@0.14.1's tower hard-cap knowledge entry records thorns.hardCapVsBoss = 0.495 (49.5%), citing the wiki page titled “Thorn Damage”. This is a source-attributed cap statement only.",
+        "subject": "Orb counter-clockwise maximum",
+        "claim": "TheTowerSDK@0.14.1's Orbs knowledge entry records a maximum of 3 counter-clockwise orbs, citing a wiki page titled “Orbs”. This is a source-attributed statement only.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Graph assertion sdk-graph-node-000095-assertion-005 records thorns.hardCapVsBoss = 0.495 with wiki provenance ref \"Thorn Damage\". The pinned SDK tower hard-cap table also contains thornsPercentVsBoss = 0.495 at lines 133–144.",
-        "sourceName": "TheTowerSDK 0.14.1 — tower hard-cap knowledge entry citing Thorn Damage",
+        "evidence": "Graph assertion sdk-graph-node-000097-assertion-003 records orb.maxCounterClockwise = 3 with wiki provenance ref \"Orbs\".",
+        "sourceName": "TheTowerSDK 0.14.1 — tower knowledge compartment citing the Orbs wiki page",
         "sourceType": "COMMUNITY",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L217-L225",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Thorn Damage\", source metadata verifiedAt 2026-08-16",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L265-L268",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Orbs\", source metadata verifiedAt 2026-08-16",
         "provenanceLimitations": [
-          "The graph preserves the wiki page title \"Thorn Damage\", not the original page URL; do not invent a URL.",
+          "The graph preserves the wiki page title \"Orbs\", not the original page URL; do not invent a URL.",
           "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
           "No live-game controlled test or version-matched native game method body was inspected."
         ],
         "limitations": [
           "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
-          "Do not generalize to all game versions or enemy categories without matching evidence."
+          "Do not infer additional mechanics or interactions beyond the exact assertion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-001",
-      "decision": "APPROVE",
+      "stagingRecordId": "sdk-graph-node-000097-assertion-004",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a source-scoped claim only; preserve EXTERNAL-UNVERIFIED and do not promote SDK model/test evidence to live-game VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D04-TH-003",
-        "domain": "combat-mechanics",
-        "subject": "Thorns scales from enemy maximum health",
-        "claim": "TheTowerSDK@0.14.1's thorns knowledge model records that Thorns scales from enemy maximum health rather than current health. This is an SDK reference-model statement, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Graph assertion sdk-graph-node-000098-assertion-001 records thorns.scalesOffMaxHealth = true with SDK reference-model provenance. The pinned SDK source comment at lines 149–152 describes Thorns as a share of enemy MAX health, and tests/knowledge/tower-thorns.test.ts lines 16–45 check the breakpoint arithmetic built on that model.",
-        "sourceName": "TheTowerSDK 0.14.1 — tower thorns reference model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L146-L158",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK reference model; independent validation not recorded",
-        "provenanceLimitations": [
-          "The raw SDK origin is code/reference-model; this records the SDK's implementation or model, not live-game parity.",
-          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
-          "No live-game controlled test or version-matched native game method body was inspected."
-        ],
-        "limitations": [
-          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
-          "Do not generalize to all game versions or enemy categories without matching evidence."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
+      "note": "SAME_SUBJECT_REVIEW / DERIVED ASSERTION — directionsSumToTotal = true is arithmetically implied by the separate 11 clockwise, 3 counter-clockwise, and 14 total claims. Preserve it as a derived source assertion, not a fourth independent claim."
     },
     {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000099-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW / CROSS-DOMAIN — freeUpgrades.chanceCap = 0.9075 overlaps node 000095's freeUpgradeChance.hardCap = 0.9075. Preserve the different predicates and defer both to Workshop/Progression review."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000099-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Free Upgrades' separate Attack/Defense/Utility workshop chance assertion belongs to Workshop/Progression, not Combat Mechanics."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000100-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Tower Health workshop maximum level 6000 belongs to Workshop; preserve the catalog provenance for that domain."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000100-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Tower Health workshop row count 6001 belongs to Workshop; preserve the extracted table count without mapping upstream verified_here to Samantha VERIFIED."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000100-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Tower Health level-0 value 5 belongs to Workshop; preserve the extracted table provenance for that domain."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Attack Speed workshop base 1 belongs to Workshop stat-ladder review."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Attack Speed workshop step 0.05 belongs to Workshop stat-ladder review."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Attack Speed workshop maximum 5.95 belongs to Workshop stat-ladder review."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Attack Speed workshop level count 99 belongs to Workshop stat-ladder review; retain the derived relationship to base/step/max."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000102-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Game Speed maximum multiplier 6.25 belongs to Game Fundamentals; preserve the wiki-cited statement."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000102-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Game Speed display rounding belongs to Game Fundamentals/UI behavior, not Combat Mechanics."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000102-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Game Speed base ladder top multiplier 5 belongs to Game Fundamentals; preserve SDK ladder provenance."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000102-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Game Speed modifier lookup behavior belongs to Game Fundamentals/Calculations; defer without promoting the SDK model to game behavior."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — wall.rebuildFloorSeconds = 150 and node 000103's rebuildSecondsCap = 150 use different floor/cap terminology for the same value. Preserve both source predicates and defer until their semantics are reconciled."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000103-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a source-scoped claim only; preserve EXTERNAL-UNVERIFIED and do not promote SDK model/test evidence to live-game VERIFIED.",
+      "note": "APPROVE as a source-scoped SDK/wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D04-TH-004",
+        "claimId": "CLM-D04-WL-001",
         "domain": "combat-mechanics",
-        "subject": "Thorns boss damage multiplier",
-        "claim": "TheTowerSDK@0.14.1's thorns knowledge entry records a boss multiplier of 0.5, citing the wiki page titled “Thorn Damage”. The SDK source also defines THORNS_BOSS_MULTIPLIER = 0.5; neither source independently verifies current live-game behavior.",
+        "subject": "Wall rebuild time improves downward",
+        "claim": "TheTowerSDK@0.14.1's Wall knowledge entry records rebuildImprovesDownward = true, citing a wiki page titled “Wall”. This is a source-attributed optimization-direction statement only.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Graph assertion sdk-graph-node-000098-assertion-002 records thorns.bossMultiplier = 0.5 with wiki provenance. The pinned SDK source defines THORNS_BOSS_MULTIPLIER = 0.5 at lines 180–187, and tests/knowledge/tower-thorns.test.ts lines 80–92 exercise the boss multiplier in the SDK model.",
-        "sourceName": "TheTowerSDK 0.14.1 — thorns knowledge entry and boss multiplier constant",
+        "evidence": "Graph assertion sdk-graph-node-000103-assertion-002 records wall.rebuildImprovesDownward = true with wiki provenance ref \"Wall\".",
+        "sourceName": "TheTowerSDK 0.14.1 — tower knowledge compartment citing the Wall wiki page",
         "sourceType": "COMMUNITY",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L180-L187",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Thorn Damage\", source metadata verifiedAt 2026-08-16",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L434-L451",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Wall\", source metadata verifiedAt 2026-08-16",
         "provenanceLimitations": [
-          "The graph preserves the wiki page title \"Thorn Damage\", not the original page URL; do not invent a URL.",
+          "The graph preserves the wiki page title \"Wall\", not the original page URL; do not invent a URL.",
           "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
           "No live-game controlled test or version-matched native game method body was inspected."
         ],
         "limitations": [
           "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
-          "Do not generalize to all game versions or enemy categories without matching evidence."
+          "Do not infer additional mechanics or interactions beyond the exact assertion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000103-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — wall.rebuildSecondsCap = 150 uses cap terminology, while node 000095 records rebuildFloorSeconds = 150 and the SDK source comments call it a floor. Preserve both terms; do not silently merge them."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — shockwave.frequencyFloorSeconds = 7 and node 000104's frequencySecondsCap = 7 use floor/cap terminology for the same value. Preserve both source predicates and defer until their semantics are reconciled."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000104-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a source-scoped claim only; preserve EXTERNAL-UNVERIFIED and do not promote SDK model/test evidence to live-game VERIFIED.",
+      "note": "APPROVE as a source-scoped SDK/wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D04-TH-005",
+        "claimId": "CLM-D04-SW-001",
         "domain": "combat-mechanics",
-        "subject": "Thorns model breakpoint count",
-        "claim": "TheTowerSDK@0.14.1's thorns reference model contains nine normal-enemy kill breakpoints. This records the SDK's breakpoint list and tests, not independently verified live-game outcomes.",
+        "subject": "Shockwave frequency improves downward",
+        "claim": "TheTowerSDK@0.14.1's Shockwave knowledge entry records frequencyImprovesDownward = true, citing a wiki page titled “Shockwave”. This is a source-attributed optimization-direction statement only.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Graph assertion sdk-graph-node-000098-assertion-003 records thorns.breakpointCount = 9. The pinned source lists nine values in THORNS_KILL_BREAKPOINTS at lines 146–158; tests/knowledge/tower-thorns.test.ts lines 16–45 check the listed breakpoints as arithmetic.",
-        "sourceName": "TheTowerSDK 0.14.1 — thorns breakpoint reference model and tests",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L146-L158",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK reference model; independent validation not recorded",
+        "evidence": "Graph assertion sdk-graph-node-000104-assertion-002 records shockwave.frequencyImprovesDownward = true with wiki provenance ref \"Shockwave\".",
+        "sourceName": "TheTowerSDK 0.14.1 — tower knowledge compartment citing the Shockwave wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L456-L470",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Shockwave\", source metadata verifiedAt 2026-08-16",
         "provenanceLimitations": [
-          "The raw SDK origin is code/reference-model; this records the SDK's implementation or model, not live-game parity.",
+          "The graph preserves the wiki page title \"Shockwave\", not the original page URL; do not invent a URL.",
           "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
           "No live-game controlled test or version-matched native game method body was inspected."
         ],
         "limitations": [
           "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
-          "Do not generalize to all game versions or enemy categories without matching evidence."
+          "Do not infer additional mechanics or interactions beyond the exact assertion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000104-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — shockwave.frequencySecondsCap = 7 uses cap terminology, while node 000095 records frequencyFloorSeconds = 7 and the SDK source comments call it a floor. Preserve both terms; do not silently merge them."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000105-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a source-scoped claim only; preserve EXTERNAL-UNVERIFIED and do not promote SDK model/test evidence to live-game VERIFIED.",
+      "note": "APPROVE as a source-scoped SDK/wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D04-TH-006",
+        "claimId": "CLM-D04-TF-001",
         "domain": "combat-mechanics",
-        "subject": "Thorns kill condition exceeds maximum health",
-        "claim": "TheTowerSDK@0.14.1's thorns reference model records that cumulative Thorns damage must exceed enemy maximum health to kill; reaching exactly 100% is not sufficient in the model. This is not independent live-game verification.",
+        "subject": "SDK tower firing-loop burst shot cap",
+        "claim": "TheTowerSDK@0.14.1's tower firing-loop reference model records a per-update burstShotCap of 1000 shots. This is a model assertion only; no live-game implementation or dedicated test was found in the inspected SDK source.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Graph assertion sdk-graph-node-000098-assertion-004 records thorns.killRequiresExceedingMaxHealth = true. The pinned helper returns Math.floor(100 / effective) + 1 at lines 184–187, and tests/knowledge/tower-thorns.test.ts lines 31–45 exercise the strict-exceed boundary in the SDK model.",
-        "sourceName": "TheTowerSDK 0.14.1 — thorns calculator and knowledge model",
+        "evidence": "Graph assertion sdk-graph-node-000105-assertion-001 records tower.firingLoop.burstShotCap = 1000. The pinned SDK source defines FIRE_BURST_SHOT_CAP = 1000 and documents it as a maximum shots per accumulator drain; the graph explicitly marks the broader firing-loop reference model as independently unvalidated.",
+        "sourceName": "TheTowerSDK 0.14.1 — tower firing-loop reference model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L180-L187",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L190-L197",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK reference model; independent validation not recorded",
         "provenanceLimitations": [
-          "The raw SDK origin is code/reference-model; this records the SDK's implementation or model, not live-game parity.",
+          "The raw source is an SDK reference model; no independent validation of the model against live-game behavior is recorded.",
           "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
           "No live-game controlled test or version-matched native game method body was inspected."
         ],
         "limitations": [
           "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
-          "Do not generalize to all game versions or enemy categories without matching evidence."
+          "Do not infer additional mechanics or interactions beyond the exact assertion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000095-assertion-006",
+      "stagingRecordId": "sdk-graph-node-000105-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a conflicting source statement only. Preserve the competing value and keep the conflict OPEN; do not select a winner.",
+      "note": "APPROVE as a source-scoped SDK/wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
       "canonical": {
-        "claimId": "CLM-D04-TH-007",
+        "claimId": "CLM-D04-TF-002",
         "domain": "combat-mechanics",
-        "subject": "TheTowerSDK Protector Thorns penalty model",
-        "claim": "TheTowerSDK@0.14.1's thorns implementation defines the base Protector Thorns penalty as 30%; its thornsProtectorMultiplier(0) returns 0.70, and the pinned SDK test asserts that model behavior. This conflicts with a separate wiki-cited 60% statement; no live-game winner is selected.",
+        "subject": "SDK tower firing interval is reciprocal to attack speed",
+        "claim": "TheTowerSDK@0.14.1's tower firing-loop reference model records intervalIsReciprocalOfAttackSpeed = true. This is an SDK model assertion only, not independently verified live-game behavior.",
         "classification": "OBJECTIVE",
-        "verificationStatus": "CONFLICTING",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Graph assertion sdk-graph-node-000095-assertion-006 records thorns.protectorPenaltyPercent = 30 with SDK reference-model provenance. The pinned source defines THORNS_PROTECTOR_BASE_PENALTY_PERCENT = 30 and thornsProtectorMultiplier at lines 167–178; tests/knowledge/tower-thorns.test.ts lines 131–156 assert a 0.70 base multiplier and the lab's effect. The same 30 value repeats in graph node 000098 assertion 006.",
-        "sourceName": "TheTowerSDK 0.14.1 — thorns implementation and tests",
+        "evidence": "Graph assertion sdk-graph-node-000105-assertion-002 records tower.firingLoop.intervalIsReciprocalOfAttackSpeed = true. The parent node's source metadata explicitly says SDK reference model; independent validation not recorded.",
+        "sourceName": "TheTowerSDK 0.14.1 — tower firing-loop reference model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L167-L178",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L475-L476",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK reference model; independent validation not recorded",
         "provenanceLimitations": [
-          "The raw SDK origin is code/reference-model; this records the SDK's implementation or model, not live-game parity.",
+          "The raw source is an SDK reference model; no independent validation of the model against live-game behavior is recorded.",
           "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
           "No live-game controlled test or version-matched native game method body was inspected."
         ],
         "limitations": [
           "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
-          "Do not generalize to all game versions or enemy categories without matching evidence."
+          "Do not infer additional mechanics or interactions beyond the exact assertion."
         ],
-        "relatedClaims": [
-          "CLM-D04-TH-008"
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000105-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK/wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D04-TF-003",
+        "domain": "combat-mechanics",
+        "subject": "SDK tower firing accumulator remainder carries between updates",
+        "claim": "TheTowerSDK@0.14.1's tower firing-loop reference model records accumulatorRemainderCarries = true. This is an SDK model assertion only, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000105-assertion-003 records tower.firingLoop.accumulatorRemainderCarries = true. The parent node's source metadata explicitly says SDK reference model; independent validation not recorded.",
+        "sourceName": "TheTowerSDK 0.14.1 — tower firing-loop reference model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L475-L476",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK reference model; independent validation not recorded",
+        "provenanceLimitations": [
+          "The raw source is an SDK reference model; no independent validation of the model against live-game behavior is recorded.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
         ],
-        "relationships": [],
-        "conflict": {
-          "conflictId": "CNF-D04-TH-001",
-          "relatedClaimIds": [
-            "CLM-D04-TH-008"
-          ],
-          "status": "OPEN",
-          "note": "OPEN. The pinned SDK thorns implementation defines a 30% base Protector penalty and its test expects a 0.70 multiplier at zero lab benefit; a separate wiki-cited Thorn Damage assertion in the same SDK knowledge graph records 60%. The SDK source comment argues that 60% refers to general Protector damage reduction rather than Thorns, but that explanation is not independent live-game evidence. Preserve both source statements; do not select a winner."
-        }
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not infer additional mechanics or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
       }
     },
     {
       "stagingRecordId": "sdk-graph-node-000095-assertion-007",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a conflicting source statement only. Preserve the competing value and keep the conflict OPEN; do not select a winner.",
-      "canonical": {
-        "claimId": "CLM-D04-TH-008",
-        "domain": "combat-mechanics",
-        "subject": "Wiki-cited Protector Thorns penalty statement",
-        "claim": "TheTowerSDK@0.14.1's tower knowledge graph records a wiki-cited Thorn Damage assertion that the Protector Thorns penalty is 60%. This is the cited wiki statement only and conflicts with the SDK implementation/test model's 30% value; no live-game winner is selected.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "CONFLICTING",
-        "applicableGameVersion": null,
-        "evidence": "Graph assertion sdk-graph-node-000095-assertion-007 records thorns.protectorPenaltyPercent = 60 with wiki provenance ref \"Thorn Damage\". The same 60 value repeats in graph node 000098 assertion 007. The pinned SDK tower compartment's comment distinguishes the 60% general Protector damage reduction from its own 30% thorns model, but this is the SDK author's source interpretation, not independent live-game evidence.",
-        "sourceName": "TheTowerSDK 0.14.1 — tower thorns knowledge entry citing Thorn Damage",
-        "sourceType": "COMMUNITY",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L310-L318",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Thorn Damage\", source metadata verifiedAt 2026-08-16",
-        "provenanceLimitations": [
-          "The graph preserves the wiki page title \"Thorn Damage\", not the original page URL; do not invent a URL.",
-          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
-          "No live-game controlled test or version-matched native game method body was inspected."
-        ],
-        "limitations": [
-          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
-          "Do not generalize to all game versions or enemy categories without matching evidence."
-        ],
-        "relatedClaims": [
-          "CLM-D04-TH-007"
-        ],
-        "relationships": [],
-        "conflict": {
-          "conflictId": "CNF-D04-TH-001",
-          "relatedClaimIds": [
-            "CLM-D04-TH-007"
-          ],
-          "status": "OPEN",
-          "note": "OPEN. The pinned SDK thorns implementation defines a 30% base Protector penalty and its test expects a 0.70 multiplier at zero lab benefit; a separate wiki-cited Thorn Damage assertion in the same SDK knowledge graph records 60%. The SDK source comment argues that 60% refers to general Protector damage reduction rather than Thorns, but that explanation is not independent live-game evidence. Preserve both source statements; do not select a winner."
-        }
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-009",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a source-scoped claim only; preserve EXTERNAL-UNVERIFIED and do not promote SDK model/test evidence to live-game VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D04-TH-009",
-        "domain": "combat-mechanics",
-        "subject": "Thorns boss three-hit breakpoint",
-        "claim": "TheTowerSDK@0.14.1's thorns reference model records a boss breakpoint of 67% for its three-hit threshold. This is a model-derived SDK value, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Graph assertion sdk-graph-node-000098-assertion-009 records thorns.bossBreakpointPercent = 67. The pinned source defines THORNS_BOSS_BREAKPOINT = 67 at lines 160–161; tests/knowledge/tower-thorns.test.ts lines 80–92 assert that 67 is the minimum breakpoint for three hits in the SDK model.",
-        "sourceName": "TheTowerSDK 0.14.1 — thorns boss breakpoint model and tests",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L160-L161",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK reference model; independent validation not recorded",
-        "provenanceLimitations": [
-          "The raw SDK origin is code/reference-model; this records the SDK's implementation or model, not live-game parity.",
-          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
-          "No live-game controlled test or version-matched native game method body was inspected."
-        ],
-        "limitations": [
-          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
-          "Do not generalize to all game versions or enemy categories without matching evidence."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-005",
       "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE / INTERNAL METADATA — resistanceConditionIndex = 2 is an internal SDK condition index, not a player-facing mechanic value. Preserve it in source evidence, not canonical gameplay knowledge."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-006",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "EXACT_DUPLICATE — Repeats the 30% SDK model Protector Thorns penalty already recorded by node 000095 assertion 006. Preserve this occurrence as corroborating source location."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-007",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "EXACT_DUPLICATE — Repeats the 60% wiki-cited Protector Thorns penalty already recorded by node 000095 assertion 007. Preserve this occurrence as corroborating source location."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-008",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE / INTERNAL METADATA — protectorLabResearchIndex = 123 is an internal SDK lab research index, not a player-facing mechanic value. Defer to source/adapter documentation."
+      "note": "SAME_SUBJECT_REVIEW / CROSS-DOMAIN — freeUpgradeChance.hardCap = 0.9075 overlaps node 000099's freeUpgrades.chanceCap = 0.9075; retain the different subjects/predicates and defer both to Workshop/Progression review."
     }
   ]
 }
