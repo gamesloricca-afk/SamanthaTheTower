@@ -1,0 +1,124 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "battle-conditions",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "batchId": "domain-03-battle-conditions-03",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "crossReferences": [
+    {
+      "name": "Tech Tree Games official v28.0.0 patch notes",
+      "url": "https://techtreegames.zendesk.com/hc/en-us/articles/50090926690715-v28-0-0-Patch-Notes-2026-04-07",
+      "scope": "Dissonance unlock and Echo lab unlock requirements"
+    },
+    {
+      "name": "Tower Hub Dissonance reference",
+      "url": "https://www.tower-hub.com/wiki/system/dissonance",
+      "scope": "Community corroboration for 5,000-wave boost cap; unofficial"
+    }
+  ],
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000234-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE: independent corroboration found in Tech Tree Games' official v28.0.0 patch notes. Publish only as a historical v28.0.0 fact; preserve the original SDK graph community-origin assertion as source context.",
+      "canonical": {
+        "claimId": "CLM-D03-SDK-BC-021",
+        "domain": "battle-conditions",
+        "subject": "Dissonance unlock milestone — Tier 4 Wave 90",
+        "claim": "Tech Tree Games' official v28.0.0 patch notes state that Dissonance unlocks at Tier 4 Wave 90. This is a version-scoped historical unlock requirement, not a claim that the requirement has remained unchanged in every later version.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": "v28.0.0",
+        "evidence": "Official Tech Tree Games v28.0.0 patch notes, section 'Dissonant Runs', state: 'Dissonance is unlocked at Tier 4 Wave 90.' The same statement appears in the update's Dissonant Runs description. This direct developer release note corroborates the SDK graph's community-origin unlockTier=4 and unlockWave=90 assertions.",
+        "sourceName": "Tech Tree Games — official v28.0.0 patch notes",
+        "sourceType": "OTHER",
+        "sourceReference": "https://techtreegames.zendesk.com/hc/en-us/articles/50090926690715-v28-0-0-Patch-Notes-2026-04-07",
+        "sourceVersion": "The Tower v28.0.0; official patch notes dated 2026-04-07 (updated 2026-05-08)",
+        "provenanceLimitations": [
+          "The original SDK graph assertion is preserved in sourceRecord, including its original community/code origin and readAgainstVersion context.",
+          "The verification scope is the official v28.0.0 patch-note statement; this does not establish that later game versions retain the same requirement."
+        ],
+        "limitations": [
+          "This verifies the requirement announced for v28.0.0 only; do not infer that later versions could not change the milestone."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000234-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE: independent corroboration found in Tech Tree Games' official v28.0.0 patch notes. Publish only as a historical v28.0.0 fact; preserve the original SDK graph community-origin assertion as source context.",
+      "canonical": {
+        "claimId": "CLM-D03-SDK-BC-022",
+        "domain": "battle-conditions",
+        "subject": "Dissonant Echo lab unlock milestone — Tier 17 Wave 60",
+        "claim": "Tech Tree Games' official v28.0.0 patch notes state that four Dissonant Echo labs unlock at Tier 17 Wave 60, one for each workshop type: Attack, Defense, Utility, and Ultimate Weapon. This is a version-scoped historical unlock requirement.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": "v28.0.0",
+        "evidence": "Official Tech Tree Games v28.0.0 patch notes, section 'Dissonant Runs', state that at Tier 17, Wave 60 players unlock four Dissonant Echo labs for each workshop type (Attack, Defense, Utility, Ultimate Weapon).",
+        "sourceName": "Tech Tree Games — official v28.0.0 patch notes",
+        "sourceType": "OTHER",
+        "sourceReference": "https://techtreegames.zendesk.com/hc/en-us/articles/50090926690715-v28-0-0-Patch-Notes-2026-04-07",
+        "sourceVersion": "The Tower v28.0.0; official patch notes dated 2026-04-07 (updated 2026-05-08)",
+        "provenanceLimitations": [
+          "The original SDK graph assertion is preserved in sourceRecord, including its original community/code origin and readAgainstVersion context.",
+          "The verification scope is the official v28.0.0 patch-note statement; this does not establish that later game versions retain the same requirement."
+        ],
+        "limitations": [
+          "This verifies the requirement announced for v28.0.0 only; do not infer that later versions could not change the milestone."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000235-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as EXTERNAL-UNVERIFIED: an independent community reference cross-checks the SDK graph's 5,000-wave cap. Preserve the community provenance and version limitations; do not claim official verification.",
+      "canonical": {
+        "claimId": "CLM-D03-SDK-BC-023",
+        "domain": "battle-conditions",
+        "subject": "Dissonance boost cap wave — community-reported 5,000-wave ceiling",
+        "claim": "Tower Hub's Dissonance reference states that reaching Wave 5,000 caps the Dissonance boost at 5x for Attack, Defense, and Ultimate Weapons, and 3x for Utility. Tower Hub identifies itself as an unofficial fan project and says its figures were cross-checked against decoded save data and the community Fandom wiki; this remains EXTERNAL-UNVERIFIED.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Tower Hub Dissonance page (last verified 2026-07-29), section 'Dissonant Boost', states Wave 5,000 caps boosts at 5x for Attack, Defense and Ultimate Weapons and 3x for Utility. Its source note says numbers and mechanics were cross-checked against decoded save data and the community Fandom wiki. This independently corroborates the SDK graph's community-origin capWave=5000 assertion, but is not an official developer source.",
+        "sourceName": "Tower Hub — Dissonance community reference",
+        "sourceType": "OTHER",
+        "sourceReference": "https://www.tower-hub.com/wiki/system/dissonance",
+        "sourceVersion": "Community reference last verified 2026-07-29; SDK graph assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The original SDK graph assertion is preserved in sourceRecord, including its original community/code origin and readAgainstVersion context.",
+          "This is independent community corroboration, not official developer verification."
+        ],
+        "limitations": [
+          "Unofficial community reference, not an official developer source. The SDK graph's underlying community guide is dated 2026-08 and tagged readAgainstVersion v28.3.0; Tower Hub's last-verified date is 2026-07-29. Preserve these source/version contexts and do not promote to VERIFIED without an authoritative game source."
+        ],
+        "relatedClaims": [
+          "CLM-D03-SDK-BC-004"
+        ],
+        "relationships": []
+      }
+    }
+  ]
+}
