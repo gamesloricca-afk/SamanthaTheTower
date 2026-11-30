@@ -1,0 +1,346 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "workshop",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000192-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — this describes the base Workshop's three broad categories and its purchase contexts. It is distinct from GRE's nine UpgradeType labels and four WorkshopPanelTabs labels; preserve as a different abstraction, not a conflict.",
+      "canonical": {
+        "claimId": "CLM-D06-SDK-001",
+        "domain": "workshop",
+        "subject": "Base Workshop categories and purchase contexts in SDK knowledge graph",
+        "claim": "The pinned TheTowerSDK knowledge graph describes the base Workshop as three categories—Attack, Defense, and Utility. Its Wiki-derived Workshop Upgrades entry says coin purchases between rounds persist until a respec, while cash purchases made during a battle reset each battle.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK graph node workshop (sdk-graph-node-000192), assertion 001 (categoryCount = 3; raw origin wiki; ref Workshop Upgrades; verifiedAt 2026-08-16; readAgainstVersion v28.3.0). The node's source summary records the between-round coin purchase/persistence and in-battle cash purchase/reset descriptions. GRE cross-reference: CLM-D06-GRE-001 (UpgradeType declarations) and CLM-D06-GRE-002 (WorkshopPanelTabs labels); these represent different declaration layers and do not establish a conflict.",
+        "sourceName": "TheTowerSDK 0.14.1 — Workshop knowledge graph and Workshop Upgrades reference",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/workshop.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; Wiki source ref Workshop Upgrades; verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+          "The SDK's readAgainstVersion v28.3.0 is retained as source context and is not assigned to applicableGameVersion; the game version represented by the current source remains unknown.",
+          "The SDK's source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+          "No live-game test or version-matched native implementation was independently validated in this review.",
+          "The category count and purchase-context description are Wiki-derived SDK knowledge, not a direct GRE runtime declaration.",
+          "The claim is limited to the SDK's base Workshop description; it does not include Workshop Enhancements or Ultimate Weapon purchases.",
+          "The three broad Workshop categories are not asserted to be a one-to-one mapping to UpgradeType or WorkshopPanelTabs."
+        ],
+        "limitations": [
+          "Do not promote the purchase persistence/reset behavior to VERIFIED without independent game evidence.",
+          "No claim is made about respec refund amounts, purchase ordering, tier gates, or the exact set of upgrades available to every player."
+        ],
+        "relatedClaims": [
+          "CLM-D06-GRE-001",
+          "CLM-D06-GRE-002"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000192-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE / provenance review — same 48-upgrade count is represented by node workshop.upgradeTable with the correct WORKSHOP_DATA source; this assertion cites WORKSHOP_ENHANCEMENT_IMPORT_CATALOG, so preserve but do not import."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000192-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE / provenance review — same decreasingUpgradeCount = 2 is represented by node workshop.upgradeTable with WORKSHOP_DATA provenance; this assertion's catalog reference is not the base Workshop catalog."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000192-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE / provenance review — same nonMonotonicUpgradeCount = 1 is represented by node workshop.upgradeTable with WORKSHOP_DATA provenance; preserve the mismatched source reference without creating a second claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000192-assertion-005",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DOMAIN_BOUNDARY — enhancementCount = 18 belongs to Domain 07 Workshop Enhancements, not Domain 06."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000194-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — aggregate the Interest / Wave level-count assertion with the matching per-level and maximum values from the same SDK node and verify the table rows at the pinned SDK commit. Keep EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D06-SDK-002",
+        "domain": "workshop",
+        "subject": "Interest / Wave Workshop stat curve in SDK 0.14.1",
+        "claim": "In the pinned SDK's WORKSHOP_DATA table, Interest / Wave has levels 0 through 99: the level-0 row is 0%, the level-99 row is approximately 5.94%, and the curve increases by approximately 0.06 percentage points per purchased level (99 levels above the starting row).",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK graph node interest (sdk-graph-node-000194), assertions 001–003: workshopLevels = 99, percentPerLevel = 0.06, maxPercent = 5.94 (code origin; ref thetowersdk/data WORKSHOP_DATA; verifiedAt 2026-08-17; readAgainstVersion v28.3.0). Independently cross-checked in the pinned src/data/workshop/table.json: key Interest / Wave has 100 rows (levels 0–99), level 0 value 0, level 1 approximately 0.06, and level 99 approximately 5.94. The decimal values in the table are floating-point approximations.",
+        "sourceName": "TheTowerSDK 0.14.1 — WORKSHOP_DATA Interest / Wave table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/workshop/table.json",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source ref WORKSHOP_DATA; verifiedAt 2026-08-17",
+        "provenanceLimitations": [
+          "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+          "The SDK's readAgainstVersion v28.3.0 is retained as source context and is not assigned to applicableGameVersion; the game version represented by the current source remains unknown.",
+          "The SDK's source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+          "No live-game test or version-matched native implementation was independently validated in this review.",
+          "The numeric curve is an SDK table value; it is not independently validated against a current live-game client.",
+          "The 100 table rows include the starting level 0; the graph's 99 workshopLevels count refers to levels above that starting row.",
+          "Approximate 0.06 and 5.94 values reflect the SDK's floating-point table representation."
+        ],
+        "limitations": [
+          "Use this as an EXTERNAL-UNVERIFIED SDK reference curve only; do not use it as a VERIFIED current-game value.",
+          "This claim covers the Interest / Wave stat curve, not the full cash-at-wave-end formula or modifier order."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000194-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "AGGREGATED_EVIDENCE — percentPerLevel = 0.06 is included in CLM-D06-SDK-002; no separate canonical row is needed."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000194-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "AGGREGATED_EVIDENCE — maxPercent = 5.94 is included in CLM-D06-SDK-002; no separate canonical row is needed."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000194-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE / corroboration — maxPercentDerived = 5.94 is the Wiki-derived duplicate of the code table maximum retained in CLM-D06-SDK-002; source context remains in staging."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000194-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — Wiki-derived Interest formula/timing description. Keep separate from the code-derived numeric curve and preserve EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D06-SDK-003",
+        "domain": "workshop",
+        "subject": "Interest / Wave formula and application description in SDK knowledge graph",
+        "claim": "The SDK's Wiki-derived Interest entry describes Interest as a percentage of cash held at the end of a wave and gives the expression (Current Cash + Cash/Wave × Cash Bonus) × Interest/Wave %. The same entry states that Interest applies after Cash/Wave and that Cash Bonus does not increase the Interest rate.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK graph node interest (sdk-graph-node-000194), assertion 005 (appliesAfterCashPerWave = true; raw origin wiki; ref Interest; verifiedAt 2026-08-16; readAgainstVersion v28.3.0), assertion 006 (cashBonusRaisesTheRate = false; same Wiki source), and the node summary containing the stated expression.",
+        "sourceName": "TheTowerSDK 0.14.1 — Interest Wiki-derived knowledge graph entry",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/workshop.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; Wiki source ref Interest; verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+          "The SDK's readAgainstVersion v28.3.0 is retained as source context and is not assigned to applicableGameVersion; the game version represented by the current source remains unknown.",
+          "The SDK's source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+          "No live-game test or version-matched native implementation was independently validated in this review.",
+          "The formula and application-order description are Wiki-derived SDK knowledge; no matching native method body or independent runtime trace was inspected.",
+          "This claim does not assert whether any other modifier, cap, or rounding rule changes the final cash amount."
+        ],
+        "limitations": [
+          "Do not treat the formula or modifier order as VERIFIED game behavior.",
+          "The formula is recorded as written in the SDK knowledge source; no alternative algebraic interpretation is selected."
+        ],
+        "relatedClaims": [
+          "CLM-D06-SDK-002"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000194-assertion-006",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "AGGREGATED_EVIDENCE — cashBonusRaisesTheRate = false is included in CLM-D06-SDK-003 alongside the Wiki timing assertion."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000195-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — the 48-table count and curve-shape counts were cross-checked against the pinned WORKSHOP_DATA and WORKSHOP_IMPORT_CATALOG source files. Related duplicate counts from node workshop are deferred because that node cites the wrong catalog symbol.",
+      "canonical": {
+        "claimId": "CLM-D06-SDK-004",
+        "domain": "workshop",
+        "subject": "Base Workshop SDK stat-table inventory and curve shapes",
+        "claim": "The pinned TheTowerSDK 0.14.1 base Workshop data contains 48 stat tables and a corresponding 48-entry WORKSHOP_IMPORT_CATALOG across Attack, Defense, and Utility. A scan of the 48 value curves identifies two decreasing curves (Shockwave Frequency and Wall Rebuild) and one non-monotonic curve (Knockback Force).",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK graph node workshop.upgradeTable (sdk-graph-node-000195), assertions 001–003: upgradeCount = 48, decreasingUpgradeCount = 2, nonMonotonicUpgradeCount = 1 (code origin; ref thetowersdk/data WORKSHOP_DATA; verifiedAt 2026-08-17; readAgainstVersion v28.3.0). Cross-checked against src/data/workshop/table.json (48 top-level stat tables) and src/save/catalogs/indexes.data.ts (48 WORKSHOP_IMPORT_CATALOG entries, all unique indices 0–47, categories Attack/Defense/Utility). Curve scan of the pinned table identifies Shockwave Frequency and Wall Rebuild as decreasing, and Knockback Force as non-monotonic.",
+        "sourceName": "TheTowerSDK 0.14.1 — WORKSHOP_DATA and WORKSHOP_IMPORT_CATALOG",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/workshop/table.json",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; companion catalog src/save/catalogs/indexes.data.ts; source ref WORKSHOP_DATA; verifiedAt 2026-08-17",
+        "provenanceLimitations": [
+          "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+          "The SDK's readAgainstVersion v28.3.0 is retained as source context and is not assigned to applicableGameVersion; the game version represented by the current source remains unknown.",
+          "The SDK's source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+          "No live-game test or version-matched native implementation was independently validated in this review.",
+          "Counts and curve shapes describe the pinned SDK data package; they are not independently validated against the current live-game client.",
+          "The separate Workshop Enhancement catalog is excluded from this base Workshop inventory."
+        ],
+        "limitations": [
+          "The 48-table inventory is an SDK catalog fact, not a claim that every upgrade is currently visible or purchasable for every player.",
+          "The decreasing/non-monotonic labels describe the value curves in the pinned SDK table, not the coin/cash cost curves."
+        ],
+        "relatedClaims": [
+          "CLM-D06-GRE-001",
+          "CLM-D06-GRE-002"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000195-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "AGGREGATED_EVIDENCE — decreasingUpgradeCount = 2 is included in CLM-D06-SDK-004 with the exact decreasing stat names."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000195-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "AGGREGATED_EVIDENCE — nonMonotonicUpgradeCount = 1 is included in CLM-D06-SDK-004 with the exact non-monotonic stat name."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000195-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — aggregate table-row boundary assertions and direct table inspection. Do not infer purchase transaction semantics beyond the stored row fields.",
+      "canonical": {
+        "claimId": "CLM-D06-SDK-005",
+        "domain": "workshop",
+        "subject": "Base Workshop SDK table row fields and terminal cost values",
+        "claim": "The pinned SDK represents each base Workshop stat as a level-indexed table whose rows contain value, cash, and coins fields. Level 0 is a real starting-value row. In the pinned table, the final row has a coin cost of 0 for all 48 stat tables, and 17 tables also have a final-row cash cost of 0.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK graph node workshop.upgradeTable (sdk-graph-node-000195), assertions 004–006: finalRowCoinsAlwaysZero = true, finalRowCashZeroCount = 17, lowestLevel = 0 (code origin; ref thetowersdk/data WORKSHOP_DATA; verifiedAt 2026-08-17; readAgainstVersion v28.3.0). Cross-checked against src/data/workshop/table.json: all 48 stat tables contain level-indexed rows with value/cash/coins; each has a level-0 row; every final row has coins = 0 and 17 final rows have cash = 0.",
+        "sourceName": "TheTowerSDK 0.14.1 — WORKSHOP_DATA level rows",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/workshop/table.json",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source ref WORKSHOP_DATA; verifiedAt 2026-08-17",
+        "provenanceLimitations": [
+          "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+          "The SDK's readAgainstVersion v28.3.0 is retained as source context and is not assigned to applicableGameVersion; the game version represented by the current source remains unknown.",
+          "The SDK's source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+          "No live-game test or version-matched native implementation was independently validated in this review.",
+          "This describes the stored SDK table representation; it does not by itself prove the live game's purchase transaction order or exactly how a client consumes each row.",
+          "No claim is made here that a row's cost is charged at a particular point in the purchase transaction."
+        ],
+        "limitations": [
+          "Use as an EXTERNAL-UNVERIFIED SDK data-layout description only.",
+          "Do not infer that a zero terminal cost means the final upgrade is free; the row is the terminal boundary of the stored curve."
+        ],
+        "relatedClaims": [
+          "CLM-D06-SDK-004"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000195-assertion-005",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "AGGREGATED_EVIDENCE — finalRowCashZeroCount = 17 is included in CLM-D06-SDK-005."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000195-assertion-006",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "AGGREGATED_EVIDENCE — lowestLevel = 0 is included in CLM-D06-SDK-005."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000196-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — aggregate the four workshop-only values from the same SDK node after direct table inspection. Keep them distinct from global hard caps.",
+      "canonical": {
+        "claimId": "CLM-D06-SDK-006",
+        "domain": "workshop",
+        "subject": "Selected base Workshop stat ceilings in SDK 0.14.1",
+        "claim": "The pinned SDK's base WORKSHOP_DATA table records these Workshop-only terminal values: Defense Percent 49.5, Thorns 99, Orbs 4, and Shockwave Frequency 14.0 seconds. These are terminal values in the SDK's Workshop tables, not asserted global stat caps.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK graph node workshop.upgradeCeiling (sdk-graph-node-000196), assertions 001–004: defensePercentWorkshopMax = 49.5, thornsWorkshopMax = 99, orbsWorkshopMax = 4, shockwaveFrequencyWorkshopFloorSeconds = 14 (code origin; ref thetowersdk/data WORKSHOP_DATA; verifiedAt 2026-08-17; readAgainstVersion v28.3.0). Cross-checked against src/data/workshop/table.json: Defense Percent level 99 = 49.5; Thorns level 99 = 99; Orbs level 4 = 4; Shockwave Frequency level 40 = 14.0.",
+        "sourceName": "TheTowerSDK 0.14.1 — WORKSHOP_DATA selected terminal values",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/workshop/table.json",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source ref WORKSHOP_DATA; verifiedAt 2026-08-17",
+        "provenanceLimitations": [
+          "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+          "The SDK's readAgainstVersion v28.3.0 is retained as source context and is not assigned to applicableGameVersion; the game version represented by the current source remains unknown.",
+          "The SDK's source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+          "No live-game test or version-matched native implementation was independently validated in this review.",
+          "These are terminal values in the SDK Workshop data table, not independent verification of live-game values or global stat caps.",
+          "The source graph's 98% Defense Percent hard-cap comparison and 14-Orb possible total are omitted because they are not needed to establish these Workshop table terminal values."
+        ],
+        "limitations": [
+          "Do not substitute these Workshop-only terminal values for total stat caps that may include other systems.",
+          "No global hard-cap or cross-system maximum is asserted."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000196-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "AGGREGATED_EVIDENCE — thornsWorkshopMax = 99 is included in CLM-D06-SDK-006."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000196-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "AGGREGATED_EVIDENCE — orbsWorkshopMax = 4 is included in CLM-D06-SDK-006."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000196-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "AGGREGATED_EVIDENCE — shockwaveFrequencyWorkshopFloorSeconds = 14 is included in CLM-D06-SDK-006."
+    }
+  ]
+}
