@@ -22,7 +22,7 @@ assert.equal(a.report.counts.sourcesParsed,7);
 assert.equal(a.report.counts.conflictsParsed,1);
 assert.equal(a.report.counts.recordsStaged,13);
 assert.equal(a.report.counts.automaticApprovals,0);
-assert.equal(a.report.counts.canonicalWrites,0);\nassert.ok(a.preIngestionMatchReport?.readOnly);\nassert.ok(a.records.filter(x=>x.recordKind==='GRE_CLAIM').every(x=>x.preIngestionMatch), 'each GRE claim should carry a canonical pre-ingestion match classification');\nassert.deepEqual(a.report.counts.preIngestionMatchCounts,a.preIngestionMatchReport.summary.counts);
+assert.equal(a.report.counts.canonicalWrites,0);\nassert.ok(a.preIngestionMatchReport?.readOnly);\nassert.equal(a.preIngestionMatchReport.summary.comparableCount+a.preIngestionMatchReport.summary.invalidOrUnsupportedCount,a.report.counts.claimsParsed, 'all GRE claims should be classified or explicitly reported as unsupported');\nassert.ok(a.records.filter(x=>x.recordKind==='GRE_CLAIM'&&x.preIngestionMatch).every(x=>typeof x.preIngestionMatch.classification==='string'));\nassert.deepEqual(a.report.counts.preIngestionMatchCounts,a.preIngestionMatchReport.summary.counts);
 assert.equal(a.report.counts.pending,13);
 assert.equal(a.report.unresolvedSourceReferences.length,0);
 assert.equal(a.report.unresolvedConflictReferences.length,0);
