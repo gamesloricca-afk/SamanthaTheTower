@@ -16,30 +16,29 @@
     "sourceFiles": [
       "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts",
       "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts",
       "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts",
       "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json"
     ]
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000197-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000203-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-001",
+        "claimId": "CLM-D11-SDK-018",
         "domain": "bots",
-        "subject": "bot.catalog.botCount",
-        "claim": "The pinned TheTowerSDK `BOT_UPGRADES_DATA` catalog contains five bot records: Flame Bot, Thunder Bot, Golden Bot, Amplify Bot, and Bot Bot.",
+        "subject": "bot.FlameBot.statOrder",
+        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Flame Bot's four base stats in this display order: Damage Reduction, Cooldown, Damage, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.botCount = 5` from `BOT_UPGRADES_DATA`. The data file enumerates the five named bot records, and `tests/data/bots-reference-values.test.ts` checks that the versioned v29.0.0 fixture and SDK bot names match.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000203-assertion-001 records Flame Bot statOrder. `src/data/bots/data.ts` supplies the ordered list; `facts/v29.0.0/bots.json` records the game's stat slot indices separately, and `tests/data/bots-reference-values.test.ts` compares stat-name sets.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -48,30 +47,32 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "This is a count in the SDK catalog; it is not an independent assertion that the live game currently exposes the same five bots."
+          "Do not interpret this display order as the numeric save-slot order; the v29.0.0 fixture stores slot indices separately."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000197-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000204-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-002",
+        "claimId": "CLM-D11-SDK-019",
         "domain": "bots",
-        "subject": "bot.catalog.statsPerBot",
-        "claim": "Each of the five bot records in the pinned SDK catalog contains four upgrade-stat entries; the stat names are not identical across bots.",
+        "subject": "bot.ThunderBot.statOrder",
+        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Thunder Bot's four base stats in this display order: Duration, Cooldown, Linger, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.statsPerBot = 4`. `src/data/bots/data.ts` lists four stat names for each bot, and `tests/data/bots.test.ts` checks each bot's documented stat families.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000204-assertion-001 records Thunder Bot statOrder. `src/data/bots/data.ts` supplies the ordered list; `facts/v29.0.0/bots.json` records the game's stat slot indices separately, and `tests/data/bots-reference-values.test.ts` compares stat-name sets.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -80,30 +81,32 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "Four stats per bot does not mean the same four stats for every bot."
+          "Do not interpret this display order as the numeric save-slot order; the v29.0.0 fixture stores slot indices separately."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000197-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000205-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-003",
+        "claimId": "CLM-D11-SDK-020",
         "domain": "bots",
-        "subject": "bot.catalog.distinctStatOrderCount",
-        "claim": "The pinned SDK catalog contains three distinct four-stat ordering patterns across its five bot records.",
+        "subject": "bot.GoldenBot.statOrder",
+        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Golden Bot's four base stats in this display order: Duration, Cooldown, Bonus, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.distinctStatOrderCount = 3`; the five `statOrder` arrays in `BOT_UPGRADES_DATA` reduce to three distinct patterns.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000205-assertion-001 records Golden Bot statOrder. `src/data/bots/data.ts` supplies the ordered list; `facts/v29.0.0/bots.json` records the game's stat slot indices separately, and `tests/data/bots-reference-values.test.ts` compares stat-name sets.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -112,30 +115,32 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "This is an SDK catalog pattern count, not a separate in-game mechanic."
+          "Do not interpret this display order as the numeric save-slot order; the v29.0.0 fixture stores slot indices separately."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000197-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000206-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-004",
+        "claimId": "CLM-D11-SDK-021",
         "domain": "bots",
-        "subject": "bot.catalog.universalStats",
-        "claim": "The SDK model identifies exactly two upgrade stats shared by all five bots: Cooldown and Range.",
+        "subject": "bot.AmplifyBot.statOrder",
+        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Amplify Bot's four base stats in this display order: Duration, Cooldown, Bonus, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.universalStatCount = 2`. `src/knowledge/compartments/bots.ts` defines `BOT_UNIVERSAL_UPGRADE_STATS = ['Cooldown', 'Range']`.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000206-assertion-001 records Amplify Bot statOrder. `src/data/bots/data.ts` supplies the ordered list; `facts/v29.0.0/bots.json` records the game's stat slot indices separately, and `tests/data/bots-reference-values.test.ts` compares stat-name sets.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -144,30 +149,32 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "The remaining stat positions vary by bot; do not apply a shared four-stat list."
+          "Do not interpret this display order as the numeric save-slot order; the v29.0.0 fixture stores slot indices separately."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000197-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000207-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-005",
+        "claimId": "CLM-D11-SDK-022",
         "domain": "bots",
-        "subject": "bot.catalog.statUnionCount",
-        "claim": "The union of all upgrade-stat names across the five SDK bot records contains seven distinct names.",
+        "subject": "bot.BotBot.statOrder",
+        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Bot Bot's four base stats in this display order: Duration, Cooldown, Bonus, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.statUnionCount = 7`; the source computes the union from every bot's `statOrder` array.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000207-assertion-001 records Bot Bot statOrder. `src/data/bots/data.ts` supplies the ordered list; `facts/v29.0.0/bots.json` records the game's stat slot indices separately, and `tests/data/bots-reference-values.test.ts` compares stat-name sets.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -176,30 +183,32 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "This describes the SDK catalog's vocabulary, not a game-wide enum independently verified in-game."
+          "Do not interpret this display order as the numeric save-slot order; the v29.0.0 fixture stores slot indices separately."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000197-assertion-006",
+      "stagingRecordId": "sdk-graph-node-000203-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-006",
+        "claimId": "CLM-D11-SDK-023",
         "domain": "bots",
-        "subject": "bot.catalog.unlockCostEntryCount",
-        "claim": "The pinned SDK `BOT_BASE_UNLOCK_COSTS` array contains six entries for five bot records. The SDK test explicitly treats the extra entry as an unexplained spare, not evidence of a sixth bot.",
+        "subject": "bot.FlameBot.maximumStatLevel",
+        "claim": "Within the pinned SDK catalog, the highest maxLevel among Flame Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.unlockCostEntryCount = 6`. `src/data/bots/data.ts` defines five `BOT_UPGRADES_DATA` records and six `BOT_BASE_UNLOCK_COSTS` entries; `tests/knowledge/bot-upgrade-ladder.test.ts` asserts that the cost array remains one entry longer than the bot catalog.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000203-assertion-002 records Flame Bot maxUpgradeLevel 30. `src/data/bots/data.ts` shows Flame Bot stat ceilings of 25, 15, 30, and 15; `facts/v29.0.0/bots.json` records the same per-stat caps, and the reference-values test compares them.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -208,30 +217,32 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "The sixth cost entry is not evidence that a sixth bot exists; the SDK test describes it as an unexplained spare."
+          "The 30 value is the highest cap among Flame Bot's stats; its individual stats have different ceilings."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000198-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000205-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-007",
+        "claimId": "CLM-D11-SDK-024",
         "domain": "bots",
-        "subject": "bot.upgradeLadder.baseCostLadderEntries",
-        "claim": "The pinned SDK bot model uses a shared base medal-cost ladder containing 31 entries; the SDK test checks that all five bots carry the same ladder.",
+        "subject": "bot.GoldenBot.maximumStatLevel",
+        "claim": "Within the pinned SDK catalog, the highest maxLevel among Golden Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.baseCostLadderEntries = 31`. `BOT_BASE_COST_LADDER` is read from the bot tables, and `tests/knowledge/bot-upgrade-ladder.test.ts` verifies the same ladder is used by every bot and is longer than each stat's own level ceiling.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000205-assertion-002 records Golden Bot maxUpgradeLevel 30. `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` show Duration and Bonus at 30, Cooldown at 15, and Range at 20; the reference-values test compares the per-stat caps.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -240,30 +251,32 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "A 31-entry cost array is not a 31-level cap for every bot stat."
+          "The 30 value is the highest cap among Golden Bot's stats; its individual stats have different ceilings."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000198-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000206-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-008",
+        "claimId": "CLM-D11-SDK-025",
         "domain": "bots",
-        "subject": "bot.upgradeLadder.baseUpgradeFirstCost",
-        "claim": "The pinned SDK base bot-upgrade medal ladder starts with a first nonzero upgrade cost of 100 medals.",
+        "subject": "bot.AmplifyBot.maximumStatLevel",
+        "claim": "Within the pinned SDK catalog, the highest maxLevel among Amplify Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.baseUpgradeFirstCost = 100`; `BOT_UPGRADE_BASE_MEDAL_COST` is 100 and the ladder test checks the generated entries against this base.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000206-assertion-002 records Amplify Bot maxUpgradeLevel 30. `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` show Duration and Bonus at 30, Cooldown at 15, and Range at 18; the reference-values test compares the per-stat caps.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -272,30 +285,32 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "This is the SDK's cost model, not independently verified live-game pricing."
+          "The 30 value is the highest cap among Amplify Bot's stats; its individual stats have different ceilings."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000198-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000207-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-009",
+        "claimId": "CLM-D11-SDK-026",
         "domain": "bots",
-        "subject": "bot.upgradeLadder.baseUpgradeCostStep",
-        "claim": "The pinned SDK base bot-upgrade medal ladder increases by 40 medals per subsequent level.",
+        "subject": "bot.BotBot.maximumStatLevel",
+        "claim": "Within the pinned SDK catalog, the highest maxLevel among Bot Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.baseUpgradeCostStep = 40`; `BOT_UPGRADE_MEDAL_COST_STEP` is 40 and `tests/knowledge/bot-upgrade-ladder.test.ts` verifies every ladder entry against the base-plus-step formula.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000207-assertion-002 records Bot Bot maxUpgradeLevel 30. `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` show Duration at 30, Bonus at 19, Cooldown at 15, and Range at 20; the reference-values test compares the per-stat caps.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -304,30 +319,32 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "This is the SDK's cost model, not independently verified live-game pricing."
+          "The 30 value is the highest cap among Bot Bot's stats; its individual stats have different ceilings."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000198-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000203-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-010",
+        "claimId": "CLM-D11-SDK-027",
         "domain": "bots",
-        "subject": "bot.plus.irregularLadderCount",
-        "claim": "The pinned SDK model flags exactly one Bot+ upgrade ladder as irregular: Amplify Bot, whose cost step is 200 medals rather than the 50-medal step used by the other four.",
+        "subject": "bot.FlameBot.unlockIndex",
+        "claim": "The pinned SDK bot catalog assigns Flame Bot the zero-based unlockIndex 0.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.plus.irregularLadderCount = 1`. `BOT_PLUS_IRREGULAR` identifies Amplify Bot; `tests/knowledge/bot-upgrade-ladder.test.ts` checks that its ladder is shorter, steeper, and more expensive at the top than the other four.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000203-assertion-003 records Flame Bot unlockIndex 0; `src/data/bots/data.ts` and the v29.0.0 fixture carry the same catalog index.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -336,30 +353,32 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "The claim is scoped to the pinned SDK cost tables; do not infer live-game prices without independent validation."
+          "This is the SDK catalog's zero-based index; it does not independently establish live-game unlock ordering or medal price."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000198-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000204-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-011",
+        "claimId": "CLM-D11-SDK-028",
         "domain": "bots",
-        "subject": "bot.plus.Wildfire.maxLevel",
-        "claim": "The pinned SDK Bot+ catalog sets the Wildfire ability's maximum level to 20.",
+        "subject": "bot.ThunderBot.unlockIndex",
+        "claim": "The pinned SDK bot catalog assigns Thunder Bot the zero-based unlockIndex 1.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.plus.Wildfire.maxLevel = 20`; the Flame Bot entry in `BOT_UPGRADES_DATA` and the v29.0.0 reference fixture carry the same maximum, and the SDK tests compare the table to that fixture.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000204-assertion-003 records Thunder Bot unlockIndex 1; `src/data/bots/data.ts` and the v29.0.0 fixture carry the same catalog index.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -368,30 +387,32 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "SDK graph readAgainstVersion v28.3.0 and the v29.0.0 fixture are both recorded; no live-game version is assigned."
+          "This is the SDK catalog's zero-based index; it does not independently establish live-game unlock ordering or medal price."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000198-assertion-006",
+      "stagingRecordId": "sdk-graph-node-000205-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-012",
+        "claimId": "CLM-D11-SDK-029",
         "domain": "bots",
-        "subject": "bot.plus.TitanShock.maxLevel",
-        "claim": "The pinned SDK Bot+ catalog sets the Titan Shock ability's maximum level to 20.",
+        "subject": "bot.GoldenBot.unlockIndex",
+        "claim": "The pinned SDK bot catalog assigns Golden Bot the zero-based unlockIndex 2.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.plus.Titan Shock.maxLevel = 20`; the Thunder Bot entry in `BOT_UPGRADES_DATA` and the v29.0.0 reference fixture carry the same maximum.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000205-assertion-003 records Golden Bot unlockIndex 2; `src/data/bots/data.ts` and the v29.0.0 fixture carry the same catalog index.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -400,30 +421,32 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "SDK graph readAgainstVersion v28.3.0 and the v29.0.0 fixture are both recorded; no live-game version is assigned."
+          "This is the SDK catalog's zero-based index; it does not independently establish live-game unlock ordering or medal price."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000198-assertion-007",
+      "stagingRecordId": "sdk-graph-node-000206-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-013",
+        "claimId": "CLM-D11-SDK-030",
         "domain": "bots",
-        "subject": "bot.plus.BonusCell.maxLevel",
-        "claim": "The pinned SDK Bot+ catalog sets the Bonus Cell ability's maximum level to 25.",
+        "subject": "bot.AmplifyBot.unlockIndex",
+        "claim": "The pinned SDK bot catalog assigns Amplify Bot the zero-based unlockIndex 3.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.plus.Bonus Cell.maxLevel = 25`; the Golden Bot entry in `BOT_UPGRADES_DATA` and the v29.0.0 reference fixture carry the same maximum.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000206-assertion-003 records Amplify Bot unlockIndex 3; `src/data/bots/data.ts` and the v29.0.0 fixture carry the same catalog index.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -432,30 +455,32 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "SDK graph readAgainstVersion v28.3.0 and the v29.0.0 fixture are both recorded; no live-game version is assigned."
+          "This is the SDK catalog's zero-based index; it does not independently establish live-game unlock ordering or medal price."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000198-assertion-008",
+      "stagingRecordId": "sdk-graph-node-000207-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-014",
+        "claimId": "CLM-D11-SDK-031",
         "domain": "bots",
-        "subject": "bot.plus.EchoingShot.maxLevel",
-        "claim": "The pinned SDK Bot+ catalog sets the Echoing Shot ability's maximum level to 9.",
+        "subject": "bot.BotBot.unlockIndex",
+        "claim": "The pinned SDK bot catalog assigns Bot Bot the zero-based unlockIndex 4.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.plus.Echoing Shot.maxLevel = 9`; the Amplify Bot entry in `BOT_UPGRADES_DATA` and the v29.0.0 reference fixture carry the same maximum.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+        "evidence": "SDK assertion sdk-graph-node-000207-assertion-003 records Bot Bot unlockIndex 4; `src/data/bots/data.ts` and the v29.0.0 fixture carry the same catalog index.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
@@ -464,107 +489,20 @@
           "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
         ],
         "limitations": [
-          "SDK graph readAgainstVersion v28.3.0 and the v29.0.0 fixture are both recorded; no live-game version is assigned."
+          "This is the SDK catalog's zero-based index; it does not independently establish live-game unlock ordering or medal price."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-001"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000198-assertion-009",
-      "decision": "APPROVE",
+      "stagingRecordId": "sdk-graph-node-000204-assertion-002",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
-      "canonical": {
-        "claimId": "CLM-D11-SDK-015",
-        "domain": "bots",
-        "subject": "bot.plus.MaximumPower.maxLevel",
-        "claim": "The pinned SDK Bot+ catalog sets the Maximum Power ability's maximum level to 20.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `bot.plus.Maximum Power.maxLevel = 20`; the Bot Bot entry in `BOT_UPGRADES_DATA` and the v29.0.0 reference fixture carry the same maximum.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
-        ],
-        "limitations": [
-          "SDK graph readAgainstVersion v28.3.0 and the v29.0.0 fixture are both recorded; no live-game version is assigned."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000202-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
-      "canonical": {
-        "claimId": "CLM-D11-SDK-016",
-        "domain": "bots",
-        "subject": "botPlus.abilityCount",
-        "claim": "The pinned SDK model contains five Bot+ ability entries, one for each bot in its five-bot catalog.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `botPlus.abilityCount = 5`; `BOT_PLUS_ABILITIES` is derived from the five bot entries and `tests/knowledge/bot-upgrade-ladder.test.ts` checks its length against the bot catalog.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
-        ],
-        "limitations": [
-          "This describes the SDK's modeled Bot+ entries, not independent in-game verification."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000202-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
-      "canonical": {
-        "claimId": "CLM-D11-SDK-017",
-        "domain": "bots",
-        "subject": "botPlus.stoneCost",
-        "claim": "The pinned SDK data model sets the Bot+ ability unlock cost to 1,250 stones.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "The SDK graph assertion records `botPlus.stoneCost = 1250`; `src/data/bots/data.ts` defines `BOT_PLUS_UNLOCK_COST = 1250`, and the v29.0.0 reference fixture records the same cost.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
-        ],
-        "limitations": [
-          "This is an SDK reference value; no independent live-game purchase test was performed."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
+      "note": "VERSION_VARIANT / SOURCE-MODEL MISMATCH — the SDK graph assertion says Thunder Bot maxUpgradeLevel=30, but the pinned BOT_UPGRADES_DATA table and v29.0.0 fixture show per-stat ceilings 20, 20, 15, and 15. The graph's readAgainstVersion is v28.3.0 while the fixture is v29.0.0. Preserve the differing contexts; do not publish a single max-level value until version applicability is reconciled."
     }
   ]
 }
