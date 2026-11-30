@@ -43,3 +43,8 @@
 
 - Claims: `CLM-D04-DR-006`, `CLM-D04-DR-007`, `CLM-D04-DR-008`; `CLM-D02-EN-001` through `CLM-D02-EN-005`
 - Report: `GRE/EVIDENCE/reports/D04-01_damage-reduction-pipeline.md`
+
+
+## Revalidation event — 2026-11-30
+
+A user-uploaded file named `global-metadata.dat` was independently hashed during a follow-up review on 2026-11-30. Its size was 11,069,036 bytes and its SHA-256 was `8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c`, an exact match for the value recorded in the existing GRE manifest. This confirms the same binary identity as the previously extracted package. It does not establish the game release/build or runtime behavior. The uploaded binary was not committed to the repository; see [GMV39 recheck report](../reports/GMV39-RECHECK-2026-11-30/README.md).
