@@ -247,6 +247,272 @@
         "relatedClaims": [],
         "relationships": []
       }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-008",
+        "domain": "game-fundamentals",
+        "subject": "Thorns boss-target damage cap",
+        "claim": "TheTowerSDK@0.14.1 records a Thorns damage cap of 49.5% against bosses.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes tower.hardCap assertion subject=thorns, predicate=hardCapVsBoss, value=0.495, attributed to the Thorn Damage wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Thorn Damage."
+        ],
+        "limitations": [
+          "This is the boss-target value and is intentionally kept separate from the general 99% Thorns cap.",
+          "No inference is made here about Protector penalties or other enemy classes."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-008",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-009",
+        "domain": "game-fundamentals",
+        "subject": "Clockwise orb count ceiling",
+        "claim": "TheTowerSDK@0.14.1 records a maximum of 11 clockwise orbs.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes tower.hardCap assertion subject=orb, predicate=maxClockwise, value=11, attributed to the Orbs wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Orbs."
+        ],
+        "limitations": [
+          "This is a directional maximum and is not interchangeable with the total orb ceiling or the counter-clockwise maximum."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-009",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-010",
+        "domain": "game-fundamentals",
+        "subject": "Counter-clockwise orb count ceiling",
+        "claim": "TheTowerSDK@0.14.1 records a maximum of 3 counter-clockwise orbs.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes tower.hardCap assertion subject=orb, predicate=maxCounterClockwise, value=3, attributed to the Orbs wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Orbs."
+        ],
+        "limitations": [
+          "This is a directional maximum and is not interchangeable with the total orb ceiling or the clockwise maximum."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000099-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-011",
+        "domain": "game-fundamentals",
+        "subject": "Separate workshop free-upgrade chances",
+        "claim": "TheTowerSDK@0.14.1 records that Workshop free-upgrade chances are separate for the Attack, Defense, and Utility categories.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes freeUpgrades assertion subject=freeUpgrades, predicate=workshopChancesAreSeparate, value=true, attributed to the Free Upgrades wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Free Upgrades."
+        ],
+        "limitations": [
+          "This claim records separation of the three Workshop chances only; it does not specify their aggregation formula or final probability."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000102-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-012",
+        "domain": "game-fundamentals",
+        "subject": "Displayed game-speed rounding",
+        "claim": "TheTowerSDK@0.14.1 records that the displayed game-speed value is rounded.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes rule.gameSpeed assertion subject=rule.gameSpeed, predicate=displayedValueIsRounded, value=true, attributed to the Game Speed wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Game Speed."
+        ],
+        "limitations": [
+          "This claim states only that the displayed value is rounded; it does not define the rounding precision or imply that displayed and effective timer speeds are equal."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000102-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-013",
+        "domain": "game-fundamentals",
+        "subject": "Base game-speed ladder ceiling",
+        "claim": "TheTowerSDK@0.14.1 records a base game-speed ladder top multiplier of 5 before the additional speed modifier lookup.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes rule.gameSpeed assertion subject=rule.gameSpeed, predicate=baseLadderTopMultiplier, value=5, attributed to the SDK reference model; independent validation is not recorded.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-10-15",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: code; source reference: SDK reference model; independent validation not recorded."
+        ],
+        "limitations": [
+          "This is the base ladder top recorded by the SDK and is kept distinct from the 6.25 nominal maximum multiplier claim.",
+          "The SDK implementation detail is not independently verified against live gameplay."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000103-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-014",
+        "domain": "game-fundamentals",
+        "subject": "Wall rebuild time reduction direction",
+        "claim": "TheTowerSDK@0.14.1 records that Wall rebuild time improves downward as its value is reduced.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes wall assertion subject=wall, predicate=rebuildImprovesDownward, value=true, attributed to the Wall wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Wall."
+        ],
+        "limitations": [
+          "This describes the direction of improvement only; the 150-second floor is stored separately."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000104-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-015",
+        "domain": "game-fundamentals",
+        "subject": "Shockwave frequency reduction direction",
+        "claim": "TheTowerSDK@0.14.1 records that Shockwave frequency improves downward as its interval is reduced.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes shockwave assertion subject=shockwave, predicate=frequencyImprovesDownward, value=true, attributed to the Shockwave wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Shockwave."
+        ],
+        "limitations": [
+          "This describes the direction of improvement only; the 7-second frequency floor is stored separately."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     }
   ]
 }
