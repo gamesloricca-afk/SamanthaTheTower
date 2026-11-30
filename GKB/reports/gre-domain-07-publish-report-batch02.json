@@ -1,0 +1,61 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-11-30T16:03:16.086Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 1,
+    "skipped": 3,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D07-GRE-001",
+      "domain": "workshop-enhancements",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop-enhancements/claims/CLM-D07-GRE-001.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 1,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D07-GRE-002",
+      "domain": "workshop-enhancements",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop-enhancements/claims/CLM-D07-GRE-002.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 2,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D07-GRE-003",
+      "domain": "workshop-enhancements",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop-enhancements/claims/CLM-D07-GRE-003.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D07-GRE-004",
+      "domain": "workshop-enhancements",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop-enhancements/claims/CLM-D07-GRE-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D07-GRE-004",
+        "domainCandidates": [
+          "workshop-enhancements"
+        ],
+        "subject": "Enhancement count constants (decoded candidates)",
+        "claim": "The GRE Domain 07 audit records decoded candidate values of 6 for each of ATTACK_ENHANCEMENT_COUNT, DEFENSE_ENHANCEMENT_COUNT, and UTILITY_ENHANCEMENT_COUNT. These are candidate decoded constants only; they are not asserted as verified counts of currently available enhancement effects.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop-enhancements": "661649625780a7fbc975b626661242be42dc018bcb3757fb9b17dfd97c16f195"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 11
+      }
+    }
+  ]
+}

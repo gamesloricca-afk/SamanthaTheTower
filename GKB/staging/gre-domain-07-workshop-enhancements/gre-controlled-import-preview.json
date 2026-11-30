@@ -9,9 +9,9 @@
     "manifestFormat": "SAMANTHA_GKB_GRE_SOURCE_SNAPSHOT",
     "manifestVersion": 1
   },
-  "decisionHistoryCount": 3,
-  "latestDecisionCount": 3,
-  "approvedCount": 3,
+  "decisionHistoryCount": 4,
+  "latestDecisionCount": 4,
+  "approvedCount": 4,
   "rejectedCount": 0,
   "deferredCount": 0,
   "pendingCount": 0,
@@ -19,8 +19,8 @@
     {
       "claimId": "CLM-D07-GRE-001",
       "domain": "workshop-enhancements",
-      "subject": "Main enhancement stat and state field declarations",
-      "claim": "The Domain 07 GRE metadata declares enhancement-specific fields on the shared Main type, including damageEnhancement, attackSpeedEnhancement, criticalMultEnhancement, impetusEnhancement, superCritMultEnhancement, renderArmorMaxEnhancement, towerHealthEnhancement, towerHealthRegenEnhancement, defenseAbsEnhancement, landmineEnhancement, wallHealthEnhancement, orbSizeEnhancement, cashBonusEnhancement, coinsBonusEnhancement, cellsBonusEnhancement, allFreeUpgradesEnhancement, recoveryPackageEnhancement, and enemyLevelSkipEnhancement. The audit also records enhancement level/max-level, tier-unlock, cost, buy-multiplier, and preset-related fields.",
+      "subject": "Main enhancement stat and cost state field declarations",
+      "claim": "The Domain 07 GRE metadata declares Main fields for the named Attack, Defense, and Utility enhancement stat values, enhancement buy multiplier, category-specific base/current coin costs, enhancement levels and maximum levels, tier unlock thresholds/state, buy-multiple levels, and preset copies of enhancement levels, tiers, and spending totals.",
       "classification": "OBJECTIVE",
       "verificationStatus": "VERIFIED",
       "applicableGameVersion": null,
@@ -30,18 +30,21 @@
           "sourceType": "OTHER",
           "sourceName": "Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements",
           "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
-          "sourceVersion": null,
+          "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
           "sdkPackage": null,
           "sdkVersion": null,
           "publicationDate": null,
           "retrievedAt": "2026-11-30",
-          "evidence": "GRE/1/07_workshop_enhancements.json, type Main (type index 618); GRE/1/07_workshop_enhancements.md, Main section; GRE/AUDIT/08_domain_07_workshop_enhancements.md section 2; GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md.",
+          "evidence": "GRE/1/07_workshop_enhancements.json, type Main (type index 618), enhancement-related fields; GRE/1/07_workshop_enhancements.md, Main section; GRE/AUDIT/08_domain_07_workshop_enhancements.md sections 2–3; GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md.",
           "limitations": [
             "These are declarations in a shared `Main` type, not proof of actual enhancement effects or runtime use. Domain 07 reuses the same `Main` type index as Domain 06; do not create a duplicate Main entity. The decoded `ATTACK_ENHANCEMENT_COUNT`, `DEFENSE_ENHANCEMENT_COUNT`, and `UTILITY_ENHANCEMENT_COUNT` values are candidates and are not asserted here. GRE metadata format v39 is not a verified game release/build."
           ]
         }
       ],
-      "relatedClaims": [],
+      "relatedClaims": [
+        "CLM-D06-GRE-001",
+        "CLM-D06-GRE-003"
+      ],
       "relationships": [],
       "limitations": [
         "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
@@ -113,7 +116,7 @@
               "sourceType": "UNKNOWN",
               "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
               "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
-              "sourceVersion": null,
+              "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
               "metadataFormatVersion": "v39",
               "branchRef": "`TestAccount`",
               "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
@@ -124,7 +127,7 @@
               "limitations": [],
               "sourceRecord": {
                 "relativePath": "sources/SRC-GRE-METADATA-V39-D07.md",
-                "rawMarkdown": "# Source — Samantha GRE metadata export (format v39), Domain 07 Workshop Enhancements\n\n- Source ID: `SRC-GRE-METADATA-V39-D07`\n- Title/name: Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/07_workshop_enhancements.json`\n  - `GRE/1/07_workshop_enhancements.md`\n  - `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n  - `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 07 JSON export.\n- Structural inventory counts and the enhancement-specific declarations described in the Domain 07 audit.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime enhancement effects, unlock conditions, cost formulas, rounding, caps, stacking, or purchase order from names alone.\n- A verified game release/build number.\n- Treating decoded candidate constants as verified enhancement counts or current game values.\n- Treating PlayerData declarations as universal enhancement mechanics or actual player account values.\n- A separate runtime class boundary for Workshop Enhancements; the audited declarations reuse Main and PlayerData types.\n\n## Related records\n\n- Claims: `CLM-D07-GRE-001` through `CLM-D07-GRE-003`\n- Audit: `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n- Structural inventory: `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n"
+                "rawMarkdown": "# Source — Samantha GRE metadata export (format v39), Domain 07 Workshop Enhancements\n\n- Source ID: `SRC-GRE-METADATA-V39-D07`\n- Title/name: Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/07_workshop_enhancements.json`\n  - `GRE/1/07_workshop_enhancements.md`\n  - `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n  - `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n- Version: GRE metadata format v39 (metadata format, not a game release version)\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 07 JSON export.\n- Structural inventory counts and the enhancement-specific declarations described in the Domain 07 audit.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime enhancement effects, unlock conditions, cost formulas, rounding, caps, stacking, or purchase order from names alone.\n- A verified game release/build number.\n- Treating decoded candidate constants as verified enhancement counts or current game values.\n- Treating PlayerData declarations as universal enhancement mechanics or actual player account values.\n- A separate runtime class boundary for Workshop Enhancements; the audited declarations reuse Main and PlayerData types.\n\n## Related records\n\n- Claims: `CLM-D07-GRE-001` through `CLM-D07-GRE-003`\n- Audit: `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n- Structural inventory: `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n"
               }
             }
           ],
@@ -149,10 +152,37 @@
             "fingerprintByDomain": {
               "workshop-enhancements": "dec027c8bf8620f29a17794c53bb55e34ec5c98203a9027930ce926246a8d477"
             },
-            "classification": "NEW_CANDIDATE",
-            "action": "STAGE_AS_NEW",
-            "matches": [],
-            "candidateComparisons": 0
+            "classification": "SAME_SUBJECT_REVIEW",
+            "action": "REVIEW_SCOPE_OR_CONFLICT",
+            "matches": [
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "workshop-enhancements"
+                ],
+                "claimId": "CLM-D07-GRE-001",
+                "subject": "Main enhancement stat and state field declarations",
+                "claim": "The Domain 07 GRE metadata declares enhancement-specific fields on the shared Main type, including damageEnhancement, attackSpeedEnhancement, criticalMultEnhancement, impetusEnhancement, superCritMultEnhancement, renderArmorMaxEnhancement, towerHealthEnhancement, towerHealthRegenEnhancement, defenseAbsEnhancement, landmineEnhancement, wallHealthEnhancement, orbSizeEnhancement, cashBonusEnhancement, coinsBonusEnhancement, cellsBonusEnhancement, allFreeUpgradesEnhancement, recoveryPackageEnhancement, and enemyLevelSkipEnhancement. The audit also records enhancement level/max-level, tier-unlock, cost, buy-multiplier, and preset-related fields.",
+                "gameVersion": null,
+                "verificationStatus": "VERIFIED",
+                "origin": "CANONICAL"
+              },
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "workshop-enhancements"
+                ],
+                "claimId": "CLM-D07-GRE-001",
+                "subject": "Main enhancement stat and state field declarations",
+                "claim": "The Domain 07 GRE metadata declares enhancement-specific fields on the shared `Main` type, including `damageEnhancement`, `attackSpeedEnhancement`, `criticalMultEnhancement`, `impetusEnhancement`, `superCritMultEnhancement`, `renderArmorMaxEnhancement`, `towerHealthEnhancement`, `towerHealthRegenEnhancement`, `defenseAbsEnhancement`, `landmineEnhancement`, `wallHealthEnhancement`, `orbSizeEnhancement`, `cashBonusEnhancement`, `coinsBonusEnhancement`, `cellsBonusEnhancement`, `allFreeUpgradesEnhancement`, `recoveryPackageEnhancement`, and `enemyLevelSkipEnhancement`. The audit also records enhancement level/max-level, tier-unlock, cost, buy-multiplier, and preset-related fields.",
+                "gameVersion": null,
+                "verificationStatus": "EXTERNAL-UNVERIFIED",
+                "origin": "STAGING"
+              }
+            ],
+            "candidateComparisons": 2
           }
         },
         "reviewDecision": {
@@ -162,26 +192,29 @@
           "reviewedAt": "2026-11-30",
           "note": "SAME_SUBJECT_REVIEW — Domain 07 is a topical projection of the shared Main type also present in Domain 06. This adds enhancement-specific field names and is not a duplicate runtime class or proof of enhancement effects.",
           "canonical": {
-            "claimId": "CLM-D07-GRE-001",
-            "domain": "workshop-enhancements",
-            "subject": "Main enhancement stat and state field declarations",
-            "claim": "The Domain 07 GRE metadata declares enhancement-specific fields on the shared Main type, including damageEnhancement, attackSpeedEnhancement, criticalMultEnhancement, impetusEnhancement, superCritMultEnhancement, renderArmorMaxEnhancement, towerHealthEnhancement, towerHealthRegenEnhancement, defenseAbsEnhancement, landmineEnhancement, wallHealthEnhancement, orbSizeEnhancement, cashBonusEnhancement, coinsBonusEnhancement, cellsBonusEnhancement, allFreeUpgradesEnhancement, recoveryPackageEnhancement, and enemyLevelSkipEnhancement. The audit also records enhancement level/max-level, tier-unlock, cost, buy-multiplier, and preset-related fields.",
-            "classification": "OBJECTIVE",
-            "verificationStatus": "VERIFIED",
-            "applicableGameVersion": null,
-            "evidence": "GRE/1/07_workshop_enhancements.json, type Main (type index 618); GRE/1/07_workshop_enhancements.md, Main section; GRE/AUDIT/08_domain_07_workshop_enhancements.md section 2; GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md.",
             "sourceTypeOverrides": {
               "SRC-GRE-METADATA-V39-D07": "OTHER"
             },
-            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
             "sourceName": "Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements",
-            "sourceVersion": "TestAccount commit d1918c66c4a2d88656800515ef648124816680ec; GRE metadata format v39; game version unknown",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+            "sourceVersion": "GRE metadata format v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec; game version unknown",
+            "claimId": "CLM-D07-GRE-001",
+            "domain": "workshop-enhancements",
+            "subject": "Main enhancement stat and cost state field declarations",
+            "claim": "The Domain 07 GRE metadata declares Main fields for the named Attack, Defense, and Utility enhancement stat values, enhancement buy multiplier, category-specific base/current coin costs, enhancement levels and maximum levels, tier unlock thresholds/state, buy-multiple levels, and preset copies of enhancement levels, tiers, and spending totals.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "VERIFIED",
+            "applicableGameVersion": null,
+            "evidence": "GRE/1/07_workshop_enhancements.json, type Main (type index 618), enhancement-related fields; GRE/1/07_workshop_enhancements.md, Main section; GRE/AUDIT/08_domain_07_workshop_enhancements.md sections 2–3; GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md.",
+            "relatedClaims": [
+              "CLM-D06-GRE-001",
+              "CLM-D06-GRE-003"
+            ],
             "provenanceLimitations": [
-              "VERIFIED applies only to the presence of the extracted field declarations.",
-              "The declarations do not establish actual enhancement effects, current availability, level caps, unlock requirements, or runtime use.",
-              "The decoded ATTACK_ENHANCEMENT_COUNT, DEFENSE_ENHANCEMENT_COUNT, and UTILITY_ENHANCEMENT_COUNT values remain candidates and are not asserted.",
-              "Domain 07 reuses the same Main type index as Domain 06; do not create a duplicate Main entity.",
-              "GRE metadata format v39 is not a verified game release/build; applicableGameVersion remains null."
+              "VERIFIED applies only to extracted field declarations, not runtime values or current UI availability.",
+              "Field names do not establish effect formulas, unlock logic, purchase ordering, or serialization semantics.",
+              "The shared Main type is also represented in Domain 06; this is an enhancement-specific projection, not a separate runtime class.",
+              "GRE metadata format v39 is not a game release/build version; applicableGameVersion remains null."
             ],
             "limitations": [
               "Do not interpret the field names as formulas or confirmed gameplay effects.",
@@ -194,8 +227,8 @@
     {
       "claimId": "CLM-D07-GRE-002",
       "domain": "workshop-enhancements",
-      "subject": "Main enhancement purchase, unlock, and respec interface declarations",
-      "claim": "The Domain 07 GRE metadata declares enhancement-specific methods on the shared Main type, including UpgradeEnhancementCostCalc, UpgradeUltimateEnhancementCostCalc, EnhancementAttackButton, EnhancementDefenseButton, EnhancementUtilityButton, UnlockEnhancementButton, UnlockEnhancementDefenseButton, UnlockEnhancementUtilityButton, WorkshopEnhancementRespec, and FreeWorkshopEnhancementRespec.",
+      "subject": "Main enhancement cost, unlock, purchase, and respec method declarations",
+      "claim": "The Domain 07 GRE metadata declares enhancement-specific methods on the shared Main type, including CalculateEnhancementCosts, UpgradeEnhancementCostCalc, UpgradeUltimateEnhancementCostCalc, UnlockEnhancementButton, UnlockEnhancementDefenseButton, UnlockEnhancementUtilityButton, EnhancementAttackButton, EnhancementDefenseButton, EnhancementUtilityButton, WorkshopEnhancementRespec, and FreeWorkshopEnhancementRespec.",
       "classification": "OBJECTIVE",
       "verificationStatus": "VERIFIED",
       "applicableGameVersion": null,
@@ -205,12 +238,12 @@
           "sourceType": "OTHER",
           "sourceName": "Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements",
           "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
-          "sourceVersion": null,
+          "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
           "sdkPackage": null,
           "sdkVersion": null,
           "publicationDate": null,
           "retrievedAt": "2026-11-30",
-          "evidence": "GRE/1/07_workshop_enhancements.json, type Main (type index 618); GRE/1/07_workshop_enhancements.md, Main method index; GRE/AUDIT/08_domain_07_workshop_enhancements.md section 2; GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md.",
+          "evidence": "GRE/1/07_workshop_enhancements.json, type Main (type index 618), methods; CalculateEnhancementCosts declares parameters type: UpgradeType, index: Int32, exponentModifier: Single, exponent: Single, extraMultiplier: Single, isMax: Boolean. Companion Markdown, Domain 07 audit section 3, and structural inventory provide the reviewed method index.",
           "limitations": [
             "Method names and signatures do not establish unlock thresholds, purchase order, cost formulas, discount stacking, rounding, actual stat effects, or respec refund behavior. Native method bodies and a complete call graph are absent from the inspected GRE evidence. The shared `Main` type is also represented in Domain 06; this claim adds enhancement-specific method detail and does not create a separate runtime class. GRE metadata format v39 is not a verified game release/build."
           ]
@@ -293,7 +326,7 @@
               "sourceType": "UNKNOWN",
               "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
               "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
-              "sourceVersion": null,
+              "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
               "metadataFormatVersion": "v39",
               "branchRef": "`TestAccount`",
               "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
@@ -304,7 +337,7 @@
               "limitations": [],
               "sourceRecord": {
                 "relativePath": "sources/SRC-GRE-METADATA-V39-D07.md",
-                "rawMarkdown": "# Source — Samantha GRE metadata export (format v39), Domain 07 Workshop Enhancements\n\n- Source ID: `SRC-GRE-METADATA-V39-D07`\n- Title/name: Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/07_workshop_enhancements.json`\n  - `GRE/1/07_workshop_enhancements.md`\n  - `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n  - `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 07 JSON export.\n- Structural inventory counts and the enhancement-specific declarations described in the Domain 07 audit.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime enhancement effects, unlock conditions, cost formulas, rounding, caps, stacking, or purchase order from names alone.\n- A verified game release/build number.\n- Treating decoded candidate constants as verified enhancement counts or current game values.\n- Treating PlayerData declarations as universal enhancement mechanics or actual player account values.\n- A separate runtime class boundary for Workshop Enhancements; the audited declarations reuse Main and PlayerData types.\n\n## Related records\n\n- Claims: `CLM-D07-GRE-001` through `CLM-D07-GRE-003`\n- Audit: `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n- Structural inventory: `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n"
+                "rawMarkdown": "# Source — Samantha GRE metadata export (format v39), Domain 07 Workshop Enhancements\n\n- Source ID: `SRC-GRE-METADATA-V39-D07`\n- Title/name: Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/07_workshop_enhancements.json`\n  - `GRE/1/07_workshop_enhancements.md`\n  - `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n  - `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n- Version: GRE metadata format v39 (metadata format, not a game release version)\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 07 JSON export.\n- Structural inventory counts and the enhancement-specific declarations described in the Domain 07 audit.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime enhancement effects, unlock conditions, cost formulas, rounding, caps, stacking, or purchase order from names alone.\n- A verified game release/build number.\n- Treating decoded candidate constants as verified enhancement counts or current game values.\n- Treating PlayerData declarations as universal enhancement mechanics or actual player account values.\n- A separate runtime class boundary for Workshop Enhancements; the audited declarations reuse Main and PlayerData types.\n\n## Related records\n\n- Claims: `CLM-D07-GRE-001` through `CLM-D07-GRE-003`\n- Audit: `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n- Structural inventory: `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n"
               }
             }
           ],
@@ -329,10 +362,37 @@
             "fingerprintByDomain": {
               "workshop-enhancements": "d209ca71ffae678d83ce4e44271df873aa0e21de65b0218ff8f705b5f172d259"
             },
-            "classification": "NEW_CANDIDATE",
-            "action": "STAGE_AS_NEW",
-            "matches": [],
-            "candidateComparisons": 1
+            "classification": "SAME_SUBJECT_REVIEW",
+            "action": "REVIEW_SCOPE_OR_CONFLICT",
+            "matches": [
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "workshop-enhancements"
+                ],
+                "claimId": "CLM-D07-GRE-002",
+                "subject": "Main enhancement purchase, unlock, and respec interface declarations",
+                "claim": "The Domain 07 GRE metadata declares enhancement-specific methods on the shared Main type, including UpgradeEnhancementCostCalc, UpgradeUltimateEnhancementCostCalc, EnhancementAttackButton, EnhancementDefenseButton, EnhancementUtilityButton, UnlockEnhancementButton, UnlockEnhancementDefenseButton, UnlockEnhancementUtilityButton, WorkshopEnhancementRespec, and FreeWorkshopEnhancementRespec.",
+                "gameVersion": null,
+                "verificationStatus": "VERIFIED",
+                "origin": "CANONICAL"
+              },
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "workshop-enhancements"
+                ],
+                "claimId": "CLM-D07-GRE-002",
+                "subject": "Main enhancement purchase, unlock, and respec interface declarations",
+                "claim": "The Domain 07 GRE metadata declares enhancement-specific methods on the shared `Main` type, including `UpgradeEnhancementCostCalc`, `UpgradeUltimateEnhancementCostCalc`, `EnhancementAttackButton`, `EnhancementDefenseButton`, `EnhancementUtilityButton`, `UnlockEnhancementButton`, `UnlockEnhancementDefenseButton`, `UnlockEnhancementUtilityButton`, `WorkshopEnhancementRespec`, and `FreeWorkshopEnhancementRespec`.",
+                "gameVersion": null,
+                "verificationStatus": "EXTERNAL-UNVERIFIED",
+                "origin": "STAGING"
+              }
+            ],
+            "candidateComparisons": 2
           }
         },
         "reviewDecision": {
@@ -342,30 +402,29 @@
           "reviewedAt": "2026-11-30",
           "note": "SAME_SUBJECT_REVIEW — enhancement-specific purchase, unlock, and respec methods are additional member-level detail on the shared Main type. Preserve their distinction from Domain 06's generic Workshop cost and respec interfaces.",
           "canonical": {
-            "claimId": "CLM-D07-GRE-002",
-            "domain": "workshop-enhancements",
-            "subject": "Main enhancement purchase, unlock, and respec interface declarations",
-            "claim": "The Domain 07 GRE metadata declares enhancement-specific methods on the shared Main type, including UpgradeEnhancementCostCalc, UpgradeUltimateEnhancementCostCalc, EnhancementAttackButton, EnhancementDefenseButton, EnhancementUtilityButton, UnlockEnhancementButton, UnlockEnhancementDefenseButton, UnlockEnhancementUtilityButton, WorkshopEnhancementRespec, and FreeWorkshopEnhancementRespec.",
-            "classification": "OBJECTIVE",
-            "verificationStatus": "VERIFIED",
-            "applicableGameVersion": null,
-            "evidence": "GRE/1/07_workshop_enhancements.json, type Main (type index 618); GRE/1/07_workshop_enhancements.md, Main method index; GRE/AUDIT/08_domain_07_workshop_enhancements.md section 2; GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md.",
             "sourceTypeOverrides": {
               "SRC-GRE-METADATA-V39-D07": "OTHER"
             },
-            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
             "sourceName": "Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements",
-            "sourceVersion": "TestAccount commit d1918c66c4a2d88656800515ef648124816680ec; GRE metadata format v39; game version unknown",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+            "sourceVersion": "GRE metadata format v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec; game version unknown",
+            "claimId": "CLM-D07-GRE-002",
+            "domain": "workshop-enhancements",
+            "subject": "Main enhancement cost, unlock, purchase, and respec method declarations",
+            "claim": "The Domain 07 GRE metadata declares enhancement-specific methods on the shared Main type, including CalculateEnhancementCosts, UpgradeEnhancementCostCalc, UpgradeUltimateEnhancementCostCalc, UnlockEnhancementButton, UnlockEnhancementDefenseButton, UnlockEnhancementUtilityButton, EnhancementAttackButton, EnhancementDefenseButton, EnhancementUtilityButton, WorkshopEnhancementRespec, and FreeWorkshopEnhancementRespec.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "VERIFIED",
+            "applicableGameVersion": null,
+            "evidence": "GRE/1/07_workshop_enhancements.json, type Main (type index 618), methods; CalculateEnhancementCosts declares parameters type: UpgradeType, index: Int32, exponentModifier: Single, exponent: Single, extraMultiplier: Single, isMax: Boolean. Companion Markdown, Domain 07 audit section 3, and structural inventory provide the reviewed method index.",
             "relatedClaims": [
               "CLM-D06-GRE-003",
               "CLM-D06-GRE-004"
             ],
             "provenanceLimitations": [
-              "VERIFIED applies only to the presence of the extracted method declarations.",
-              "Method names and signatures do not establish unlock thresholds, purchase order, cost formulas, discount stacking, rounding, stat effects, or respec refund behavior.",
-              "Native method bodies and a complete call graph are absent from the inspected GRE evidence.",
+              "VERIFIED applies only to method declaration presence and the extracted signature; method bodies and call graph are not present.",
+              "No cost exponent, unlock rule, purchase transaction, respec refund, or preset behavior is inferred.",
               "The shared Main type is also represented in Domain 06; this claim adds enhancement-specific method detail, not a separate class.",
-              "GRE metadata format v39 is not a verified game release/build; applicableGameVersion remains null."
+              "GRE metadata format v39 is not a game release/build version; applicableGameVersion remains null."
             ],
             "limitations": [
               "Do not infer actual purchase or respec behavior from method names alone."
@@ -388,12 +447,12 @@
           "sourceType": "OTHER",
           "sourceName": "Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements",
           "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
-          "sourceVersion": null,
+          "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
           "sdkPackage": null,
           "sdkVersion": null,
           "publicationDate": null,
           "retrievedAt": "2026-11-30",
-          "evidence": "GRE/1/07_workshop_enhancements.json, type PlayerData (type index 873); GRE/1/07_workshop_enhancements.md, PlayerData section; GRE/AUDIT/08_domain_07_workshop_enhancements.md section 3; GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md.",
+          "evidence": "GRE/1/07_workshop_enhancements.json, type PlayerData (type index 873), enhancement-related fields; GRE/1/07_workshop_enhancements.md, PlayerData section; GRE/AUDIT/08_domain_07_workshop_enhancements.md section 3; GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md.",
           "limitations": [
             "This is player-state schema evidence, not universal enhancement mechanics or a player-specific account value. It does not establish exact serialization, save migration, field usage, or whether the preset values map one-to-one to currently visible rows. Domain 07 reuses the same `PlayerData` type index as Domain 06; do not create a duplicate PlayerData entity. GRE metadata format v39 is not a verified game release/build."
           ]
@@ -474,7 +533,7 @@
               "sourceType": "UNKNOWN",
               "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
               "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
-              "sourceVersion": null,
+              "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
               "metadataFormatVersion": "v39",
               "branchRef": "`TestAccount`",
               "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
@@ -485,7 +544,7 @@
               "limitations": [],
               "sourceRecord": {
                 "relativePath": "sources/SRC-GRE-METADATA-V39-D07.md",
-                "rawMarkdown": "# Source — Samantha GRE metadata export (format v39), Domain 07 Workshop Enhancements\n\n- Source ID: `SRC-GRE-METADATA-V39-D07`\n- Title/name: Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/07_workshop_enhancements.json`\n  - `GRE/1/07_workshop_enhancements.md`\n  - `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n  - `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 07 JSON export.\n- Structural inventory counts and the enhancement-specific declarations described in the Domain 07 audit.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime enhancement effects, unlock conditions, cost formulas, rounding, caps, stacking, or purchase order from names alone.\n- A verified game release/build number.\n- Treating decoded candidate constants as verified enhancement counts or current game values.\n- Treating PlayerData declarations as universal enhancement mechanics or actual player account values.\n- A separate runtime class boundary for Workshop Enhancements; the audited declarations reuse Main and PlayerData types.\n\n## Related records\n\n- Claims: `CLM-D07-GRE-001` through `CLM-D07-GRE-003`\n- Audit: `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n- Structural inventory: `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n"
+                "rawMarkdown": "# Source — Samantha GRE metadata export (format v39), Domain 07 Workshop Enhancements\n\n- Source ID: `SRC-GRE-METADATA-V39-D07`\n- Title/name: Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/07_workshop_enhancements.json`\n  - `GRE/1/07_workshop_enhancements.md`\n  - `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n  - `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n- Version: GRE metadata format v39 (metadata format, not a game release version)\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 07 JSON export.\n- Structural inventory counts and the enhancement-specific declarations described in the Domain 07 audit.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime enhancement effects, unlock conditions, cost formulas, rounding, caps, stacking, or purchase order from names alone.\n- A verified game release/build number.\n- Treating decoded candidate constants as verified enhancement counts or current game values.\n- Treating PlayerData declarations as universal enhancement mechanics or actual player account values.\n- A separate runtime class boundary for Workshop Enhancements; the audited declarations reuse Main and PlayerData types.\n\n## Related records\n\n- Claims: `CLM-D07-GRE-001` through `CLM-D07-GRE-003`\n- Audit: `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n- Structural inventory: `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n"
               }
             }
           ],
@@ -510,9 +569,36 @@
             "fingerprintByDomain": {
               "workshop-enhancements": "61d74cb3df93e4642956786baf5b568583e0c87f7ca183d0d6df032a4c43bcd7"
             },
-            "classification": "NEW_CANDIDATE",
-            "action": "STAGE_AS_NEW",
-            "matches": [],
+            "classification": "SAME_SUBJECT_REVIEW",
+            "action": "REVIEW_SCOPE_OR_CONFLICT",
+            "matches": [
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "workshop-enhancements"
+                ],
+                "claimId": "CLM-D07-GRE-003",
+                "subject": "PlayerData enhancement progression and spending field declarations",
+                "claim": "The Domain 07 GRE metadata declares PlayerData fields for Attack, Defense, and Utility enhancement levels (enhancementLevel, enhancementDefenseLevel, and enhancementUtilityLevel), corresponding tier-unlock state, preset-specific copies of enhancement levels and tier unlocks, total enhancement coins spent with category breakdowns, and the enhancement buy multiplier.",
+                "gameVersion": null,
+                "verificationStatus": "VERIFIED",
+                "origin": "CANONICAL"
+              },
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "workshop-enhancements"
+                ],
+                "claimId": "CLM-D07-GRE-003",
+                "subject": "PlayerData enhancement progression and spending field declarations",
+                "claim": "The Domain 07 GRE metadata declares `PlayerData` fields for Attack, Defense, and Utility enhancement levels (`enhancementLevel`, `enhancementDefenseLevel`, and `enhancementUtilityLevel`), corresponding tier-unlock state, preset-specific copies of enhancement levels and tier unlocks, total enhancement coins spent with category breakdowns, and the enhancement buy multiplier.",
+                "gameVersion": null,
+                "verificationStatus": "EXTERNAL-UNVERIFIED",
+                "origin": "STAGING"
+              }
+            ],
             "candidateComparisons": 2
           }
         },
@@ -523,6 +609,12 @@
           "reviewedAt": "2026-11-30",
           "note": "SAME_SUBJECT_REVIEW — Domain 07 adds enhancement-specific progression fields to the same PlayerData type already represented in Domain 06; preserve the shared type and keep enhancement progression separate from base Workshop levels.",
           "canonical": {
+            "sourceTypeOverrides": {
+              "SRC-GRE-METADATA-V39-D07": "OTHER"
+            },
+            "sourceName": "Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+            "sourceVersion": "GRE metadata format v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec; game version unknown",
             "claimId": "CLM-D07-GRE-003",
             "domain": "workshop-enhancements",
             "subject": "PlayerData enhancement progression and spending field declarations",
@@ -530,13 +622,7 @@
             "classification": "OBJECTIVE",
             "verificationStatus": "VERIFIED",
             "applicableGameVersion": null,
-            "evidence": "GRE/1/07_workshop_enhancements.json, type PlayerData (type index 873); GRE/1/07_workshop_enhancements.md, PlayerData section; GRE/AUDIT/08_domain_07_workshop_enhancements.md section 3; GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md.",
-            "sourceTypeOverrides": {
-              "SRC-GRE-METADATA-V39-D07": "OTHER"
-            },
-            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
-            "sourceName": "Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements",
-            "sourceVersion": "TestAccount commit d1918c66c4a2d88656800515ef648124816680ec; GRE metadata format v39; game version unknown",
+            "evidence": "GRE/1/07_workshop_enhancements.json, type PlayerData (type index 873), enhancement-related fields; GRE/1/07_workshop_enhancements.md, PlayerData section; GRE/AUDIT/08_domain_07_workshop_enhancements.md section 3; GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md.",
             "relatedClaims": [
               "CLM-D06-GRE-005"
             ],
@@ -545,10 +631,182 @@
               "This is player-state schema evidence, not universal enhancement mechanics or a player-specific account value.",
               "It does not establish exact serialization, save migration, field usage, or whether preset values map one-to-one to currently visible rows.",
               "Domain 07 reuses the same PlayerData type index as Domain 06; do not create a duplicate PlayerData entity.",
-              "GRE metadata format v39 is not a verified game release/build; applicableGameVersion remains null."
+              "GRE metadata format v39 is not a game release/build version; applicableGameVersion remains null."
             ],
             "limitations": [
               "Do not import player-specific values into universal GKB."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D07-GRE-004",
+      "domain": "workshop-enhancements",
+      "subject": "Enhancement count constants (decoded candidates)",
+      "claim": "The GRE Domain 07 audit records decoded candidate values of 6 for each of ATTACK_ENHANCEMENT_COUNT, DEFENSE_ENHANCEMENT_COUNT, and UTILITY_ENHANCEMENT_COUNT. These are candidate decoded constants only; they are not asserted as verified counts of currently available enhancement effects.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "HYPOTHESIS",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-11-30",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+          "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "evidence": "GRE/1/07_workshop_enhancements.json, Main type index 618, fields ATTACK_ENHANCEMENT_COUNT, DEFENSE_ENHANCEMENT_COUNT, UTILITY_ENHANCEMENT_COUNT; GRE/AUDIT/08_domain_07_workshop_enhancements.md section 4 explicitly labels the values DECODED_CANDIDATE; companion Markdown and structural inventory. The SDK 0.14.1 model has an 18-entry enhancement catalog, but that does not verify live semantics of the GRE constants.",
+          "limitations": [
+            "The metadata does not establish whether these values mean defined enhancement records, displayed rows, maximum unlocks, or another internal count. Do not infer a verified total of 18 current effects from these constants. The SDK catalog is supporting reference evidence only. GRE metadata format v39 is not a game release/build version."
+          ]
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+        "GRE source verification labels are retained as source context and are not automatically mapped.",
+        "Do not treat the candidate values as verified live enhancement counts."
+      ],
+      "sourceRecord": {
+        "greStagingEnvelope": {
+          "recordKind": "GRE_CLAIM",
+          "sourceClaimId": "CLM-D07-GRE-004",
+          "domainSourceLabel": "07 — Workshop Enhancements",
+          "domainCandidate": "workshop-enhancements",
+          "domainCandidates": [
+            "workshop-enhancements"
+          ],
+          "domainLabel": "07 Workshop Enhancements",
+          "subject": "Enhancement count constants (decoded candidates)",
+          "claimText": "The GRE Domain 07 audit records decoded candidate values of 6 for each of `ATTACK_ENHANCEMENT_COUNT`, `DEFENSE_ENHANCEMENT_COUNT`, and `UTILITY_ENHANCEMENT_COUNT`. These are candidate decoded constants only; they are not asserted as verified counts of currently available enhancement effects.",
+          "classificationCandidate": null,
+          "sourceVerificationLabel": "`HYPOTHESIS`",
+          "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "sourceGameVersion": "UNKNOWN",
+          "sourceSdkVersion": null,
+          "sourceMetadataVersion": "v39",
+          "sourceVersionRef": "GRE metadata format v39; branch `TestAccount`; commit `d1918c66c4a2d88656800515ef648124816680ec`",
+          "sourcePublicationDate": "UNKNOWN",
+          "sourceAccessDate": "2026-11-30",
+          "sourceReferences": [
+            "SRC-GRE-METADATA-V39-D07"
+          ],
+          "evidence": [
+            "Exact source: `GRE/1/07_workshop_enhancements.json`, type `Main` (type index 618), fields named `ATTACK_ENHANCEMENT_COUNT`, `DEFENSE_ENHANCEMENT_COUNT`, and `UTILITY_ENHANCEMENT_COUNT`.",
+            "Audit: `GRE/AUDIT/08_domain_07_workshop_enhancements.md`, section 4, which labels the values `DECODED_CANDIDATE`.",
+            "Companion export: `GRE/1/07_workshop_enhancements.md`, Main section.",
+            "Structural inventory: `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`.",
+            "SDK cross-reference: TheTowerSDK 0.14.1 has an 18-entry enhancement catalog, but that is an SDK model catalog and does not verify the live meaning of these GRE constants."
+          ],
+          "relatedSourceClaimIds": [],
+          "sourceConflictIds": [],
+          "limitations": [
+            "The metadata does not establish whether these values mean defined enhancement records, displayed rows, maximum unlocks, or another internal count. Do not infer a verified total of 18 current effects from these constants. The SDK catalog is supporting reference evidence only. GRE metadata format v39 is not a game release/build version."
+          ],
+          "unknownMetadataFields": [],
+          "sourceRecord": {
+            "relativePath": "claims/CLM-D07-GRE-004-enhancement-count-decoded-candidates.md",
+            "rawMarkdown": "# Claim — Enhancement count decoded candidates\n\n- Claim ID: `CLM-D07-GRE-004`\n- Domain: 07 — Workshop Enhancements\n- Subject: Enhancement count constants (decoded candidates)\n- Claim type: `OBJECTIVE`\n- Verification status: `HYPOTHESIS`\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39-D07`\n- Source version/ref: GRE metadata format v39; branch `TestAccount`; commit `d1918c66c4a2d88656800515ef648124816680ec`\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe GRE Domain 07 audit records decoded candidate values of 6 for each of `ATTACK_ENHANCEMENT_COUNT`, `DEFENSE_ENHANCEMENT_COUNT`, and `UTILITY_ENHANCEMENT_COUNT`. These are candidate decoded constants only; they are not asserted as verified counts of currently available enhancement effects.\n\n## Evidence\n\n- Exact source: `GRE/1/07_workshop_enhancements.json`, type `Main` (type index 618), fields named `ATTACK_ENHANCEMENT_COUNT`, `DEFENSE_ENHANCEMENT_COUNT`, and `UTILITY_ENHANCEMENT_COUNT`.\n- Audit: `GRE/AUDIT/08_domain_07_workshop_enhancements.md`, section 4, which labels the values `DECODED_CANDIDATE`.\n- Companion export: `GRE/1/07_workshop_enhancements.md`, Main section.\n- Structural inventory: `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`.\n- SDK cross-reference: TheTowerSDK 0.14.1 has an 18-entry enhancement catalog, but that is an SDK model catalog and does not verify the live meaning of these GRE constants.\n\n## Limitations\n\nThe metadata does not establish whether these values mean defined enhancement records, displayed rows, maximum unlocks, or another internal count. Do not infer a verified total of 18 current effects from these constants. The SDK catalog is supporting reference evidence only. GRE metadata format v39 is not a game release/build version.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none.\n- Relationship(s): none asserted.\n",
+            "parsedFields": {
+              "claimId": "CLM-D07-GRE-004",
+              "sourceDomain": "07 — Workshop Enhancements",
+              "claimType": "`OBJECTIVE`",
+              "sourceVerificationLabel": "`HYPOTHESIS`",
+              "gameVersion": "UNKNOWN",
+              "sdkVersion": null,
+              "sourceVersionRef": "GRE metadata format v39; branch `TestAccount`; commit `d1918c66c4a2d88656800515ef648124816680ec`",
+              "metadataVersion": "v39",
+              "publicationDate": "UNKNOWN",
+              "accessDate": "2026-11-30"
+            }
+          },
+          "unresolvedSourceReferences": [],
+          "resolvedSources": [
+            {
+              "sourceId": "SRC-GRE-METADATA-V39-D07",
+              "sourceName": "Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements",
+              "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+              "unknownMetadataFields": [],
+              "sourceType": "UNKNOWN",
+              "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+              "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+              "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+              "metadataFormatVersion": "v39",
+              "branchRef": "`TestAccount`",
+              "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+              "publicationDate": null,
+              "retrievedAt": "2026-11-30",
+              "gameVersion": "UNKNOWN",
+              "license": null,
+              "limitations": [],
+              "sourceRecord": {
+                "relativePath": "sources/SRC-GRE-METADATA-V39-D07.md",
+                "rawMarkdown": "# Source — Samantha GRE metadata export (format v39), Domain 07 Workshop Enhancements\n\n- Source ID: `SRC-GRE-METADATA-V39-D07`\n- Title/name: Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/07_workshop_enhancements.json`\n  - `GRE/1/07_workshop_enhancements.md`\n  - `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n  - `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n- Version: GRE metadata format v39 (metadata format, not a game release version)\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 07 JSON export.\n- Structural inventory counts and the enhancement-specific declarations described in the Domain 07 audit.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime enhancement effects, unlock conditions, cost formulas, rounding, caps, stacking, or purchase order from names alone.\n- A verified game release/build number.\n- Treating decoded candidate constants as verified enhancement counts or current game values.\n- Treating PlayerData declarations as universal enhancement mechanics or actual player account values.\n- A separate runtime class boundary for Workshop Enhancements; the audited declarations reuse Main and PlayerData types.\n\n## Related records\n\n- Claims: `CLM-D07-GRE-001` through `CLM-D07-GRE-003`\n- Audit: `GRE/AUDIT/08_domain_07_workshop_enhancements.md`\n- Structural inventory: `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`\n"
+              }
+            }
+          ],
+          "sourceSnapshot": {
+            "repository": "gamesloricca-afk/SamanthaTheTower",
+            "branch": "TestAccount",
+            "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+            "relativePath": "claims/CLM-D07-GRE-004-enhancement-count-decoded-candidates.md",
+            "retrievedAt": "2026-11-30"
+          },
+          "stagingId": "GRE-47cd506eeaaf32dd121ccadb",
+          "stagingStatus": "PENDING_REVIEW",
+          "resolvedConflicts": [],
+          "preIngestionMatch": {
+            "incomingId": "CLM-D07-GRE-004",
+            "domainCandidates": [
+              "workshop-enhancements"
+            ],
+            "subject": "Enhancement count constants (decoded candidates)",
+            "claim": "The GRE Domain 07 audit records decoded candidate values of 6 for each of `ATTACK_ENHANCEMENT_COUNT`, `DEFENSE_ENHANCEMENT_COUNT`, and `UTILITY_ENHANCEMENT_COUNT`. These are candidate decoded constants only; they are not asserted as verified counts of currently available enhancement effects.",
+            "applicableGameVersion": null,
+            "fingerprintByDomain": {
+              "workshop-enhancements": "661649625780a7fbc975b626661242be42dc018bcb3757fb9b17dfd97c16f195"
+            },
+            "classification": "NEW_CANDIDATE",
+            "action": "STAGE_AS_NEW",
+            "matches": [],
+            "candidateComparisons": 11
+          }
+        },
+        "reviewDecision": {
+          "stagingRecordId": "GRE-47cd506eeaaf32dd121ccadb",
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewedAt": "2026-11-30",
+          "note": "NEW_CANDIDATE — preserve the three count values as HYPOTHESIS only; GRE audit explicitly labels them DECODED_CANDIDATE and does not establish their semantics.",
+          "canonical": {
+            "sourceTypeOverrides": {
+              "SRC-GRE-METADATA-V39-D07": "OTHER"
+            },
+            "sourceName": "Samantha GRE extracted metadata package — Domain 07 Workshop Enhancements",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+            "sourceVersion": "GRE metadata format v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec; game version unknown",
+            "claimId": "CLM-D07-GRE-004",
+            "domain": "workshop-enhancements",
+            "subject": "Enhancement count constants (decoded candidates)",
+            "claim": "The GRE Domain 07 audit records decoded candidate values of 6 for each of ATTACK_ENHANCEMENT_COUNT, DEFENSE_ENHANCEMENT_COUNT, and UTILITY_ENHANCEMENT_COUNT. These are candidate decoded constants only; they are not asserted as verified counts of currently available enhancement effects.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "HYPOTHESIS",
+            "applicableGameVersion": null,
+            "evidence": "GRE/1/07_workshop_enhancements.json, Main type index 618, fields ATTACK_ENHANCEMENT_COUNT, DEFENSE_ENHANCEMENT_COUNT, UTILITY_ENHANCEMENT_COUNT; GRE/AUDIT/08_domain_07_workshop_enhancements.md section 4 explicitly labels the values DECODED_CANDIDATE; companion Markdown and structural inventory. The SDK 0.14.1 model has an 18-entry enhancement catalog, but that does not verify live semantics of the GRE constants.",
+            "relatedClaims": [],
+            "provenanceLimitations": [
+              "The metadata does not establish whether these values mean defined enhancement records, displayed rows, maximum unlocks, or another internal count.",
+              "Do not infer a verified total of 18 current effects from these constants.",
+              "The SDK catalog is supporting reference evidence only; GRE metadata format v39 is not a game release/build version."
+            ],
+            "limitations": [
+              "Do not treat the candidate values as verified live enhancement counts."
             ]
           }
         }
