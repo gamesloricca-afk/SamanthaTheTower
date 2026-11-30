@@ -37,11 +37,11 @@ jobs:
           assert.equal(marker.repository, 'gamesloricca-afk/SamanthaTheTower');
           assert.equal(marker.branch, 'GKB');
           assert.equal(marker.sourceSnapshotCommit, 'd1918c66c4a2d88656800515ef648124816680ec');
-          assert.equal(marker.snapshotManifestBlobSha, 'b5cd6bbfdf9bcb64f7d6ef4dbed0784ff6f36f44');
-          assert.equal(marker.decisionsBlobSha, '06e734a0046e7961e0c0648bc0aec407127ffbcf');
-          assert.equal(marker.previewExpectedCount, 3);
+          assert.equal(marker.snapshotManifestBlobSha, '22c520222e10e361af3c018350bee44e9f63124a');
+          assert.equal(marker.decisionsBlobSha, '7bf5fa68d43c8c4e4a71896312a3750d04fc06cb');
+          assert.equal(marker.previewExpectedCount, 4);
           assert.deepEqual([...marker.claimIds].sort(), [
-            'CLM-D07-GRE-001','CLM-D07-GRE-002','CLM-D07-GRE-003'
+            'CLM-D07-GRE-001','CLM-D07-GRE-002','CLM-D07-GRE-003','CLM-D07-GRE-004'
           ].sort());
           console.log('Explicit one-time Domain 07 publish authorization verified.');
           NODE
@@ -81,17 +81,17 @@ jobs:
           const staging = JSON.parse(fs.readFileSync('../staging/gre-domain-07-workshop-enhancements/gre-staging.json', 'utf8'));
           assert.equal(report.status, 'STAGED');
           assert.equal(report.sourceSnapshot.commit, 'd1918c66c4a2d88656800515ef648124816680ec');
-          assert.equal(report.counts.claimsParsed, 3);
+          assert.equal(report.counts.claimsParsed, 4);
           assert.equal(report.counts.sourcesParsed, 1);
           assert.equal(report.counts.conflictsParsed, 0);
-          assert.equal(report.counts.recordsStaged, 3);
+          assert.equal(report.counts.recordsStaged, 4);
           assert.equal(report.counts.invalid, 0);
           assert.equal(report.counts.unmappedDomain, 0);
           assert.equal(report.counts.missingSource, 0);
           assert.deepEqual(report.unresolvedSourceReferences, []);
           assert.equal(report.counts.automaticApprovals, 0);
           assert.equal(report.counts.canonicalWrites, 0);
-          assert.equal(staging.records.length, 3);
+          assert.equal(staging.records.length, 4);
           assert.ok(staging.records.every(x => x.domainCandidate === 'workshop-enhancements'));
           assert.ok(staging.records.every(x => x.provisionalVerificationStatus === 'EXTERNAL-UNVERIFIED'));
           assert.ok(staging.records.every(x => x.preIngestionMatch?.classification === 'NEW_CANDIDATE'));
@@ -101,7 +101,7 @@ jobs:
       - name: Rebuild controlled preview from append-only Domain 07 decisions
         working-directory: GKB/runtime
         run: |
-          npm run preview:gre-import -- ../staging/gre-domain-07-workshop-enhancements/gre-staging.json ../staging/gre-import/decisions-d07-d1918c66-v2.jsonl ../staging/gre-domain-07-workshop-enhancements/gre-controlled-import-preview.json
+          npm run preview:gre-import -- ../staging/gre-domain-07-workshop-enhancements/gre-staging.json ../staging/gre-import/decisions-d07-d1918c66.jsonl ../staging/gre-domain-07-workshop-enhancements/gre-controlled-import-preview.json
 
       - name: Verify exact approved Domain 07 batch and declaration-only statuses
         working-directory: GKB/runtime
@@ -112,7 +112,7 @@ jobs:
           const preview = JSON.parse(fs.readFileSync('../staging/gre-domain-07-workshop-enhancements/gre-controlled-import-preview.json', 'utf8'));
           const expected = ['CLM-D07-GRE-001','CLM-D07-GRE-002','CLM-D07-GRE-003'].sort();
           assert.equal(preview.format, 'SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW');
-          assert.equal(preview.approvedCount, 3);
+          assert.equal(preview.approvedCount, 4);
           assert.equal(preview.canonicalWrites, 0);
           assert.equal(preview.automaticApprovals, 0);
           assert.deepEqual(preview.claims.map(x => x.claimId).sort(), expected);
@@ -139,8 +139,8 @@ jobs:
           import fs from 'node:fs';
           import assert from 'node:assert/strict';
           const report = JSON.parse(fs.readFileSync('../reports/gre-domain-07-publish-report.json', 'utf8'));
-          assert.deepEqual(report.summary, {created:3, skipped:0, rejected:0, exactSemanticDuplicatesRejected:0});
-          assert.equal(report.records.length, 3);
+          assert.deepEqual(report.summary, {created:4, skipped:0, rejected:0, exactSemanticDuplicatesRejected:0});
+          assert.equal(report.records.length, 4);
           assert.ok(report.records.every(x => x.status === 'CREATED'));
           console.log(JSON.stringify({status:'PUBLISHER_VERIFIED',summary:report.summary},null,2));
           NODE
@@ -160,10 +160,10 @@ jobs:
           fs.writeFileSync('../reports/gre-domain-07-integrity-audit.json', JSON.stringify(audit, null, 2)+'\\n', {flag:'wx'});
           assert.equal(audit.summary.errors, 0, JSON.stringify(audit.findings.filter(x => x.severity === 'ERROR'), null, 2));
           const domain = searchCanonicalClaims({domain:'workshop-enhancements', limit:25});
-          const expected = ['CLM-D07-GRE-001','CLM-D07-GRE-002','CLM-D07-GRE-003'];
+          const expected = ['CLM-D07-GRE-001','CLM-D07-GRE-002','CLM-D07-GRE-003','CLM-D07-GRE-004'];
           for (const id of expected) assert.ok(domain.results.some(x => x.claimId === id), 'Missing retrieval result: '+id);
           const claims = expected.map(id => domain.results.find(x => x.claimId === id));
-          assert.ok(claims.every(x => x.verificationStatus === 'VERIFIED' && x.applicableGameVersion === null));
+          assert.equal(claims.filter(x => x.verificationStatus === 'VERIFIED').length, 3);\n          assert.equal(claims.find(x => x.claimId === 'CLM-D07-GRE-004').verificationStatus, 'HYPOTHESIS');\n          assert.ok(claims.every(x => x.applicableGameVersion === null));
           console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,domainClaims:domain.totalMatches,newGreClaims:expected.length,retrieval:'PASSED'},null,2));
           NODE
 
