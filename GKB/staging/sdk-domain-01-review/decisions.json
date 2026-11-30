@@ -547,6 +547,188 @@
         "relatedClaims": [],
         "relationships": []
       }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-006",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — EXACT_DUPLICATE / corroborating SDK occurrence. maxTotal=14 is already represented by CLM-D01-SDK-GF-006 from the orb node. Preserve this repeated assertion in staging; do not create a second canonical claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-007",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — EXACT_DUPLICATE / corroborating SDK occurrence. The 0.9075 free-upgrade cap is already represented by CLM-D01-SDK-GF-007."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000096-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SAME_SUBJECT_REVIEW / cross-domain. Defense-percent cap used by the eHP context belongs in Formulas and Calculations or Combat Mechanics review; do not duplicate the Game Fundamentals defense cap claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000096-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — NEW_CANDIDATE / cross-domain. The formula relationship belongs in Formulas and Calculations. Keep the formula source-scoped and review it with the complete eHP expression and Chrono Field variant."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000097-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — EXACT_DUPLICATE / corroborating source. Clockwise maximum 11 is already represented by CLM-D01-SDK-GF-009; retain the duplicate source occurrence without a second claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000097-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — EXACT_DUPLICATE / corroborating source. Counter-clockwise maximum 3 is already represented by CLM-D01-SDK-GF-010."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000097-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SAME_SUBJECT_REVIEW. The statement that directional orb counts sum to the total is arithmetic/context and is not promoted as an independent game mechanic."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SAME_SUBJECT_REVIEW / corroborating source. Boss multiplier 0.5 is numerically consistent with the already published 49.5% boss cap, but is not a separate independent cap claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SAME_SUBJECT_REVIEW / cross-domain. Breakpoint count 9 is a Thorns calculation/model detail; review with Combat Mechanics and its test evidence, not as a general fundamentals fact."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — NEW_CANDIDATE / cross-domain. Thorns kill threshold belongs in Combat Mechanics; retain as SDK model statement pending source-code/test comparison."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-005",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — INSUFFICIENT_EVIDENCE. A raw resistance condition index is an internal identifier, not a player-facing mechanic without the enum/catalog mapping."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-006",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — CONFLICT. Preserve the SDK code/reference-model value 30% for Protector Thorns penalty. Do not choose it over the separate wiki-origin 60% assertion; both require a dedicated Combat Mechanics conflict record."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-007",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — CONFLICT. Preserve the wiki-origin value 60% for Protector Thorns penalty. It conflicts with the SDK code/reference-model value 30%; no winner selected."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-008",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — INSUFFICIENT_EVIDENCE / cross-domain. Research index 123 is an internal index and does not establish a player-facing lab level or research identity by itself."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-009",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SAME_SUBJECT_REVIEW / cross-domain. Boss breakpoint 67 is a Thorns combat threshold; review in Combat Mechanics alongside boss-specific Thorns behavior."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000100-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — NEW_CANDIDATE / cross-domain. Health Workshop maximum level 6000 belongs in Workshop; verify against the SDK workshop table and retain table provenance."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000100-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SAME_SUBJECT_REVIEW / cross-domain. The 6001 row count is a table-structure observation derived from levels 0 through 6000, not a second Workshop level-cap mechanic."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000100-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — NEW_CANDIDATE / cross-domain. Health Workshop level-zero value 5 belongs in Workshop and must be checked against the exact table row."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SOURCE_ORIGIN_UNRESOLVED. Raw origin 'game' is part of the documented SDK graph/schema compatibility conflict. Do not normalize or promote."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SOURCE_ORIGIN_UNRESOLVED. Raw origin 'game' is part of the documented SDK graph/schema compatibility conflict. Do not normalize or promote."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SOURCE_ORIGIN_UNRESOLVED. Raw origin 'game' is part of the documented SDK graph/schema compatibility conflict. Do not normalize or promote."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SOURCE_ORIGIN_UNRESOLVED. Raw origin 'game' is part of the documented SDK graph/schema compatibility conflict. Do not normalize or promote."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000102-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — EXACT_DUPLICATE / corroborating source. Nominal 6.25 multiplier is already represented by CLM-D01-SDK-GF-004."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000102-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — NEW_CANDIDATE. SDK model records a per-speed modifier lookup, but this implementation detail needs direct source/test review before canonical publication."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000103-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — VERSION/TERMINOLOGY REVIEW. SDK uses 'rebuildSecondsCap=150' while another assertion says 'rebuildFloorSeconds=150'. Preserve both source terms; do not silently rewrite cap to floor or create a second claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000104-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — EXACT_DUPLICATE / terminology review. The 7-second Shockwave frequency boundary is already represented by CLM-D01-SDK-GF-003; preserve source wording 'cap' separately in staging."
     }
   ]
 }
