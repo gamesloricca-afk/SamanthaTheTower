@@ -1,0 +1,53 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "workshop",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000193-assertion-014",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / DOMAIN_ROUTING — this assertion's subject is workshop (not workshopEnhancement), so route it back to Domain 06. The SDK source explicitly distinguishes the base Workshop section discount (49.5% in 0.5-point steps) from Enhancement section discount (30%) and Enhancement Vault discount (25%). Do not merge these values.",
+      "canonical": {
+        "claimId": "CLM-D06-SDK-007",
+        "domain": "workshop",
+        "subject": "Base Workshop section discount ceiling in SDK 0.14.1",
+        "claim": "The pinned TheTowerSDK knowledge source describes the base Workshop section discount as reaching 49.5%, in 0.5 percentage-point steps. The same source explicitly distinguishes this from the separate Workshop Enhancement section discount (30%, in 0.3-point steps) and Enhancement Vault discount (25%, in 2.5-point steps).",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK graph node workshopEnhancement (sdk-graph-node-000193), assertion 014 has subject = workshop, predicate = sectionDiscountMaxPct, value = 49.5; raw origin code; ref thetowersdk/data WSP_WORKSHOP_COSTS, ENHANCEMENT_SECTION_DISCOUNT_MAX_PCT, ENHANCEMENT_VAULT_DISCOUNT_MAX_PCT; verifiedAt 2026-08-17; readAgainstVersion v28.3.0. Direct source cross-check: src/knowledge/compartments/workshop.ts, which distinguishes the Workshop section discount (49.5% in 0.5 steps), Enhancement section discount (30% in 0.3 steps), and Enhancement Vault discount (25% in 2.5 steps).",
+        "sourceName": "TheTowerSDK 0.14.1 — Workshop section discount source context",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/workshop.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source ref WSP_WORKSHOP_COSTS and enhancement discount constants; verifiedAt 2026-08-17",
+        "provenanceLimitations": [
+          "This is a statement represented in the pinned TheTowerSDK source/knowledge model, not independent proof of live-game behavior.",
+          "The SDK readAgainstVersion v28.3.0 is source context and is not assigned to applicableGameVersion.",
+          "The 49.5% figure is the base Workshop section discount ceiling, not a global discount cap and not the Enhancement section discount.",
+          "No live-game test or version-matched native implementation was independently validated in this review."
+        ],
+        "limitations": [
+          "Do not treat the 49.5% section discount ceiling as the total discount after every possible modifier.",
+          "Do not apply this value to Workshop Enhancements; the SDK records separate Enhancement section and Enhancement Vault discount ceilings.",
+          "Discount stacking and final purchase rounding require separate version-matched validation."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
