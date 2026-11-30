@@ -1,0 +1,893 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "enemies",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000149-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-001",
+        "domain": "enemies",
+        "subject": "enemy",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeCount` = 12. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Enemy; enemies). Assertion: enemy.typeCount = 12. Node context: One of four categories — Normal, Elite, Fleet and Boss. At most 150 are alive at once: 120 normal, 20 elite, 10 boss, with Fleet consuming the normal allowance. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=verified_here.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000149-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-002",
+        "domain": "enemies",
+        "subject": "enemy",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.spawnCapTotal` = 150. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Enemy; enemies). Assertion: enemy.spawnCapTotal = 150. Node context: One of four categories — Normal, Elite, Fleet and Boss. At most 150 are alive at once: 120 normal, 20 elite, 10 boss, with Fleet consuming the normal allowance. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000149-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-003",
+        "domain": "enemies",
+        "subject": "enemy",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.spawnCapNormal` = 120. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Enemy; enemies). Assertion: enemy.spawnCapNormal = 120. Node context: One of four categories — Normal, Elite, Fleet and Boss. At most 150 are alive at once: 120 normal, 20 elite, 10 boss, with Fleet consuming the normal allowance. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000149-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-004",
+        "domain": "enemies",
+        "subject": "enemy",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.spawnCapElite` = 20. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Enemy; enemies). Assertion: enemy.spawnCapElite = 20. Node context: One of four categories — Normal, Elite, Fleet and Boss. At most 150 are alive at once: 120 normal, 20 elite, 10 boss, with Fleet consuming the normal allowance. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000149-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-005",
+        "domain": "enemies",
+        "subject": "enemy",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.spawnCapBoss` = 10. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Enemy; enemies). Assertion: enemy.spawnCapBoss = 10. Node context: One of four categories — Normal, Elite, Fleet and Boss. At most 150 are alive at once: 120 normal, 20 elite, 10 boss, with Fleet consuming the normal allowance. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000149-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-006",
+        "domain": "enemies",
+        "subject": "enemy",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.subCapsSumToTotal` = true. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Enemy; enemies). Assertion: enemy.subCapsSumToTotal = true. Node context: One of four categories — Normal, Elite, Fleet and Boss. At most 150 are alive at once: 120 normal, 20 elite, 10 boss, with Fleet consuming the normal allowance. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=verified_here.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000148-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-007",
+        "domain": "enemies",
+        "subject": "enemy.eliteSpawnChance",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.eliteSpawnChance.tierRatio` = 0.9. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Elite Spawn Chance; enemies). Assertion: enemy.eliteSpawnChance.tierRatio = 0.9. Node context: The wave at which each elite spawn-chance band opens, per tier. Twenty bands of increasing chance; the higher your tier, the earlier each band opens. Source origin=sheet; source reference=ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts); source verification=verified_here.",
+        "sourceName": "TheTowerSDK Knowledge Graph — sheet source (ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts))",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/charts/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'sheet' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts).",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000148-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-008",
+        "domain": "enemies",
+        "subject": "enemy.eliteSpawnChance",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.eliteSpawnChance.tierBlockCount` = 2. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Elite Spawn Chance; enemies). Assertion: enemy.eliteSpawnChance.tierBlockCount = 2. Node context: The wave at which each elite spawn-chance band opens, per tier. Twenty bands of increasing chance; the higher your tier, the earlier each band opens. Source origin=sheet; source reference=ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts); source verification=verified_here.",
+        "sourceName": "TheTowerSDK Knowledge Graph — sheet source (ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts))",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/charts/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'sheet' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts).",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000148-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-009",
+        "domain": "enemies",
+        "subject": "enemy.eliteSpawnChance",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.eliteSpawnChance.ratioHoldsAcrossTierFifteenToSixteen` = false. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Elite Spawn Chance; enemies). Assertion: enemy.eliteSpawnChance.ratioHoldsAcrossTierFifteenToSixteen = false. Node context: The wave at which each elite spawn-chance band opens, per tier. Twenty bands of increasing chance; the higher your tier, the earlier each band opens. Source origin=sheet; source reference=ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts); source verification=verified_here.",
+        "sourceName": "TheTowerSDK Knowledge Graph — sheet source (ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts))",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/charts/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'sheet' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts).",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000148-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-010",
+        "domain": "enemies",
+        "subject": "enemy.eliteSpawnChance",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.eliteSpawnChance.missingCellCount` = 3. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Elite Spawn Chance; enemies). Assertion: enemy.eliteSpawnChance.missingCellCount = 3. Node context: The wave at which each elite spawn-chance band opens, per tier. Twenty bands of increasing chance; the higher your tier, the earlier each band opens. Source origin=sheet; source reference=ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts); source verification=verified_here.",
+        "sourceName": "TheTowerSDK Knowledge Graph — sheet source (ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts))",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/charts/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'sheet' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts).",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000148-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-011",
+        "domain": "enemies",
+        "subject": "enemy.eliteSpawnChance",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.eliteSpawnChance.maxSinglePercent` = 100. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Elite Spawn Chance; enemies). Assertion: enemy.eliteSpawnChance.maxSinglePercent = 100. Node context: The wave at which each elite spawn-chance band opens, per tier. Twenty bands of increasing chance; the higher your tier, the earlier each band opens. Source origin=sheet; source reference=ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts); source verification=verified_here.",
+        "sourceName": "TheTowerSDK Knowledge Graph — sheet source (ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts))",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/charts/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'sheet' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: ELITE_SPAWN_CHANCE_ROWS (chart-tables.ts).",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000150-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-012",
+        "domain": "enemies",
+        "subject": "enemy.coinDecay",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.coinDecay.shareLostAfterThreeWaves` = 0.5. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Coin decay; enemies). Assertion: enemy.coinDecay.shareLostAfterThreeWaves = 0.5. Node context: An enemy alive for more than three waves loses 50% of its coin value. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000150-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-013",
+        "domain": "enemies",
+        "subject": "enemy.coinDecay",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.coinDecay.appliesToLivingEnemiesOnly` = true. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Coin decay; enemies). Assertion: enemy.coinDecay.appliesToLivingEnemiesOnly = true. Node context: An enemy alive for more than three waves loses 50% of its coin value. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000151-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-014",
+        "domain": "enemies",
+        "subject": "enemy.mass",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.mass.percentPerWaveAlive` = 4. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Enemy mass; enemies). Assertion: enemy.mass.percentPerWaveAlive = 4. Node context: Rises 4% for each wave an enemy stays alive, making knockback progressively weaker. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000151-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-015",
+        "domain": "enemies",
+        "subject": "enemy.mass",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.mass.weakensKnockback` = true. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Enemy mass; enemies). Assertion: enemy.mass.weakensKnockback = true. Node context: Rises 4% for each wave an enemy stays alive, making knockback progressively weaker. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000146-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-016",
+        "domain": "enemies",
+        "subject": "enemy.fleet",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.fleet.rerollShardDropChance` = 0.8. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Fleet enemy; enemies). Assertion: enemy.fleet.rerollShardDropChance = 0.8. Node context: The 3 enemies that arrive as a fleet — Saboteur, Commander, Overcharge — all with 20x basic health, a shared immunity profile, and their own arrival schedule. They are also the richest source of reroll shards in the game, dropping them at 80% and module shards at the other 20%. Source origin=wiki; source reference=Enemies; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — wiki source (Enemies)",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'wiki' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: Enemies.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000146-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-017",
+        "domain": "enemies",
+        "subject": "enemy.fleet",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.fleet.moduleShardDropChance` = 0.2. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Fleet enemy; enemies). Assertion: enemy.fleet.moduleShardDropChance = 0.2. Node context: The 3 enemies that arrive as a fleet — Saboteur, Commander, Overcharge — all with 20x basic health, a shared immunity profile, and their own arrival schedule. They are also the richest source of reroll shards in the game, dropping them at 80% and module shards at the other 20%. Source origin=wiki; source reference=Enemies; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — wiki source (Enemies)",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'wiki' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: Enemies.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000153-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-018",
+        "domain": "enemies",
+        "subject": "enemy.vampire",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.vampire.baseCoinValue` = 4. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Vampire; enemies). Assertion: enemy.vampire.baseCoinValue = 4. Node context: ×2 health. Deals 2% of tower max health per second and disables tower regen while its ray is attacking. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000155-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-019",
+        "domain": "enemies",
+        "subject": "enemy.scatter",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.scatter.baseCoinValue` = 4. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Scatter; enemies). Assertion: enemy.scatter.baseCoinValue = 4. Node context: ×2 health, splits in half four times with health halving at each split. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000155-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-020",
+        "domain": "enemies",
+        "subject": "enemy.scatter",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.scatter.splitCount` = 4. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Scatter; enemies). Assertion: enemy.scatter.splitCount = 4. Node context: ×2 health, splits in half four times with health halving at each split. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000155-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-021",
+        "domain": "enemies",
+        "subject": "enemy.scatter",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.scatter.healthHalvesAtEachSplit` = true. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Scatter; enemies). Assertion: enemy.scatter.healthHalvesAtEachSplit = true. Node context: ×2 health, splits in half four times with health halving at each split. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000152-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-022",
+        "domain": "enemies",
+        "subject": "enemy.boss",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.boss.baseCoinValue` = 5. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Boss; enemies). Assertion: enemy.boss.baseCoinValue = 5. Node context: ×20 health, 30% speed, worth 5 coins. Spawns every 10 waves (fewer under some battle conditions) and drops module shards and reroll shards. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000154-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-023",
+        "domain": "enemies",
+        "subject": "enemy.saboteur",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.saboteur.healthMultipleOfBasic` = 20. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Saboteur; enemies). Assertion: enemy.saboteur.healthMultipleOfBasic = 20. Node context: ×20 health. Disables a random ultimate weapon on impact until it dies. Rests against the wall without damaging it. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000155-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-024",
+        "domain": "enemies",
+        "subject": "enemy.scatter",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.scatter.healthMultipleOfBasic` = 2. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Scatter; enemies). Assertion: enemy.scatter.healthMultipleOfBasic = 2. Node context: ×2 health, splits in half four times with health halving at each split. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+          "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000134-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-025",
+        "domain": "enemies",
+        "subject": "enemyLevelSkip",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.workshopMaxPercent` = 35. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node undefined (Enemy Level Skip (ELS); enemies). Assertion: enemyLevelSkip.workshopMaxPercent = 35. Node context: A chance to skip an enemy stat level-up after a wave. Separate stats for Attack and Health, each 699 workshop levels of +0.05% to a 35% maximum, plus 20 lab levels and some relics. Unlocked for 1 billion coins after Recovery Packages. Source origin=wiki; source reference=Enemy Level Skip; source verification=unverified.",
+        "sourceName": "TheTowerSDK Knowledge Graph — wiki source (Enemy Level Skip)",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+          "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+          "Raw SDK origin 'wiki' is preserved; no source-origin normalization is performed.",
+          "SDK source reference in the graph: Enemy Level Skip."
+        ],
+        "limitations": [
+          "Do not generalize this assertion beyond the exact source statement and its stated context.",
+          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ],
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  }
+}
