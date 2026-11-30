@@ -91,7 +91,7 @@ The repository has a domain registry and a small initial set of canonical claim 
 
 Controlled import adapters generate non-writing previews. The separate explicit publisher can write approved preview claims into canonical domain files. Staged records and previews are not canonical claims; passing structural checks does not establish that a game mechanic is true.
 
-The explicit publisher is `adapter/canonical-publisher.mjs`. It accepts the SDK and GRE controlled-preview formats, rebuilds each claim from its embedded source staging record and `APPROVE` decision, validates the canonical schema/domain, and writes one file per claim without overwriting existing claim IDs. Preview generation remains non-writing. Publishing is invoked only with the explicit `--publish` flag; the publisher is limited to 25 claims per batch and emits created/skipped/rejected results.
+The explicit publisher is `adapter/canonical-publisher.mjs`. It accepts the SDK and GRE controlled-preview formats, rebuilds each claim from its embedded source staging record and `APPROVE` decision, validates the canonical schema/domain, and writes one file per claim without overwriting existing claim IDs. Preview generation remains non-writing. Publishing is invoked only with the explicit `--publish` flag; the publisher is limited to 100 claims per batch and emits created/skipped/rejected results.
 
 ### Canonical search
 
