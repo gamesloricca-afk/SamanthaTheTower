@@ -1,0 +1,30 @@
+{
+  "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT_SUMMARY",
+  "formatVersion": 1,
+  "runId": 46369763520,
+  "guardVersion": "repository pre-ingestion-duplicate-guard.mjs",
+  "guardCommit": "1b53a17c0cf6831bde805d36db38111ff291a6cd",
+  "reviewedAt": "2026-11-30",
+  "readOnly": true,
+  "automaticMerges": 0,
+  "automaticApprovals": 0,
+  "canonicalWrites": 0,
+  "summary": {
+    "incomingCount": 540,
+    "comparableCount": 540,
+    "invalidOrUnsupportedCount": 0,
+    "existingCount": 3190,
+    "counts": {
+      "NEW_CANDIDATE": 540,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    }
+  },
+  "notes": [
+    "Guard ran against canonical GKB and GKB/staging before the 540 claim files were added.",
+    "The 250 multiplier candidates and 290 Coin Bonus cost candidates were all classified NEW_CANDIDATE.",
+    "Temporary incoming batch file removed after review; full run artifact retained in GitHub Actions."
+  ]
+}
