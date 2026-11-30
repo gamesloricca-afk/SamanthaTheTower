@@ -822,25 +822,34 @@
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/golden-combo.ts",
         "sourceVersion": "v28.3.0",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "verificationStatus": "CONFLICTING",
         "subject": "Golden Combo SDK multiplier formula",
         "claim": "TheTowerSDK@0.14.1 goldenComboMultiplier helper calculates the multiplier as benefitBase raised to combo, minus one (base^combo − 1).",
         "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-006; inspected src/mechanics/combat/golden-combo.ts and tests/mechanics/golden-combo.test.ts, which exercise the pinned helper behavior. The SDK source labels this a reference model with independent validation not recorded.",
         "provenanceLimitations": [
           "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
           "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
-          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game.",
+          "OPEN source conflict: the UW_PLUS_ABILITIES effect text says “X% PER COMBO”, while this separate helper implements an exponential power formula. Independent live-game validation is not recorded."
         ],
         "limitations": [
           "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
           "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
-          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game.",
+          "OPEN source conflict: the UW_PLUS_ABILITIES effect text says “X% PER COMBO”, while this separate helper implements an exponential power formula. Independent live-game validation is not recorded."
         ],
         "relatedClaims": [
-          "CLM-D05-UW-047",
-          "CLM-D05-UW-110"
+          "CLM-D05-UW-118"
         ],
-        "relationships": []
+        "relationships": [],
+        "conflict": {
+          "conflictId": "CNF-D05-UW-GC-001",
+          "relatedClaimIds": [
+            "CLM-D05-UW-118"
+          ],
+          "status": "OPEN",
+          "note": "OPEN. The UW_PLUS_ABILITIES['Golden Tower'].effect field describes the reward as “X% PER COMBO”, wording that can be read as linear. The separate SDK goldenComboMultiplier helper computes benefitBase^combo - 1, and the SDK source comments say the earlier linear interpretation was corrected to exponential. The table string remains unchanged. The helper is labeled a reference model with independent validation not recorded; GRE metadata confirms only the HandleGoldenTowerPlusReward declaration, not its method body. Preserve both source positions; no live-game winner is selected."
+        }
       }
     },
     {
@@ -1002,25 +1011,34 @@
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
         "sourceVersion": "v28.3",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "subject": "Golden Combo payout timing in SDK UW+ table",
-        "claim": "TheTowerSDK UW+ knowledge table describes Golden Combo's cash and coin payout as occurring when the Golden Tower activation window ends.",
-        "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-011; inspected Golden Combo entry in src/knowledge/compartments/uw-plus.ts. This is the table's description, not independent runtime testing.",
+        "verificationStatus": "CONFLICTING",
+        "subject": "Golden Combo UW+ table effect wording",
+        "claim": "TheTowerSDK@0.14.1 UW_PLUS_ABILITIES entry for Golden Tower describes Golden Combo as counting kills while Golden Tower is active and paying extra cash and coins when the window ends, with the reward worded as “X% PER COMBO”. This preserves the table's wording without deciding whether the percentage is linear or exponential.",
+        "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-011 records paysOnWindowEnd=true. The inspected UW_PLUS_ABILITIES['Golden Tower'].effect string in src/knowledge/compartments/uw-plus.ts says the reward is “X% PER COMBO”; the separate helper formula is preserved in CLM-D05-UW-113. SDK source comments explicitly note the linear reading and exponential helper disagree.",
         "provenanceLimitations": [
           "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
           "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
-          "This records the SDK UW+ table's source statement only; the trigger and payout timing have not been independently verified in a matching live-game build."
+          "This records the SDK UW+ table's source statement only; the trigger and payout timing have not been independently verified in a matching live-game build.",
+          "OPEN source conflict: the UW+ table's “X% PER COMBO” wording is not reconciled with the exponential helper. This is an SDK-internal discrepancy, not proof of live-game behavior."
         ],
         "limitations": [
           "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
           "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
-          "This records the SDK UW+ table's source statement only; the trigger and payout timing have not been independently verified in a matching live-game build."
+          "This records the SDK UW+ table's source statement only; the trigger and payout timing have not been independently verified in a matching live-game build.",
+          "OPEN source conflict: the UW+ table's “X% PER COMBO” wording is not reconciled with the exponential helper. This is an SDK-internal discrepancy, not proof of live-game behavior."
         ],
         "relatedClaims": [
-          "CLM-D05-UW-047",
-          "CLM-D05-UW-110"
+          "CLM-D05-UW-113"
         ],
-        "relationships": []
+        "relationships": [],
+        "conflict": {
+          "conflictId": "CNF-D05-UW-GC-001",
+          "relatedClaimIds": [
+            "CLM-D05-UW-113"
+          ],
+          "status": "OPEN",
+          "note": "OPEN. The UW_PLUS_ABILITIES['Golden Tower'].effect field describes the reward as “X% PER COMBO”, wording that can be read as linear. The separate SDK goldenComboMultiplier helper computes benefitBase^combo - 1, and the SDK source comments say the earlier linear interpretation was corrected to exponential. The table string remains unchanged. The helper is labeled a reference model with independent validation not recorded; GRE metadata confirms only the HandleGoldenTowerPlusReward declaration, not its method body. Preserve both source positions; no live-game winner is selected."
+        }
       }
     },
     {
