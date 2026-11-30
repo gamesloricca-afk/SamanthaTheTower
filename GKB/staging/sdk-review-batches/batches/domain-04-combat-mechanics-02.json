@@ -1,0 +1,211 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "combat-mechanics",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000082-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as an SDK model assertion; it does not establish the live game's exact counter writes.",
+      "canonical": {
+        "claimId": "CLM-D04-SDK-CM-006",
+        "domain": "combat-mechanics",
+        "subject": "combat.chainLightningAndSmite shared counter count",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge model records four counters shared by Chain Lightning and Smite.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts defines SHARED_LIGHTNING_COUNTERS with four entries; SDK graph assertion sdk-graph-node-000082-assertion-001 records sharedCounterCount = 4. This is an SDK reference-model statement and is marked unverified.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L211-L245",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge-compartment/reference-model assertions only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertions are marked unverified and cite the SDK reference model; no native runtime method body or controlled live-game test was inspected for these counter-writing statements.",
+          "SDK package version 0.14.1 and readAgainstVersion v28.3.0 are provenance context; applicableGameVersion remains null.",
+          "The Smite wave-HP calculation is supported by the SDK helper source but does not independently establish parity with a live game build."
+        ],
+        "limitations": [
+          "The four counters are the SDK model's declared shared counters, not a verified native-game counter inventory."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000082-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK assertion only; do not treat it as verified live-game counter behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-SDK-CM-007",
+        "domain": "combat-mechanics",
+        "subject": "combat.chainLightningAndSmite Smite damage counter attribution",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge model states that Smite writes to the Chain Lightning damage counter.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the combat knowledge node combat.chainLightningAndSmite and graph assertion sdk-graph-node-000082-assertion-002 state that Smite writes the Chain Lightning damage counter. The assertion provenance is the SDK reference model and is marked unverified.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L211-L245",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge-compartment/reference-model assertions only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertions are marked unverified and cite the SDK reference model; no native runtime method body or controlled live-game test was inspected for these counter-writing statements.",
+          "SDK package version 0.14.1 and readAgainstVersion v28.3.0 are provenance context; applicableGameVersion remains null.",
+          "The Smite wave-HP calculation is supported by the SDK helper source but does not independently establish parity with a live game build."
+        ],
+        "limitations": [
+          "No native method body or controlled save comparison was inspected to verify the counter writer."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000082-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as an SDK reference-model fact; the counter list is not independently validated against the live game.",
+      "canonical": {
+        "claimId": "CLM-D04-SDK-CM-008",
+        "domain": "combat-mechanics",
+        "subject": "combat.chainLightningAndSmite base Chain Lightning-only counter count",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge model records two counters written only by base Chain Lightning.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts defines CHAIN_LIGHTNING_ONLY_COUNTERS with two entries; SDK graph assertion sdk-graph-node-000082-assertion-003 records chainLightningOnlyCounterCount = 2.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L211-L245",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge-compartment/reference-model assertions only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertions are marked unverified and cite the SDK reference model; no native runtime method body or controlled live-game test was inspected for these counter-writing statements.",
+          "SDK package version 0.14.1 and readAgainstVersion v28.3.0 are provenance context; applicableGameVersion remains null.",
+          "The Smite wave-HP calculation is supported by the SDK helper source but does not independently establish parity with a live game build."
+        ],
+        "limitations": [
+          "The claim records the SDK's own counter list and does not prove native game save-field semantics."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000082-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as an SDK source assertion only; do not use it as a live-game verification.",
+      "canonical": {
+        "claimId": "CLM-D04-SDK-CM-009",
+        "domain": "combat-mechanics",
+        "subject": "combat.chainLightningAndSmite Smite hit counter attribution",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge model states that Smite does not write to the base Chain Lightning hit counter.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the combat knowledge node combat.chainLightningAndSmite and graph assertion sdk-graph-node-000082-assertion-004 state smiteWritesTheChainLightningHitCounter = false. The assertion is marked unverified.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L211-L245",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge-compartment/reference-model assertions only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertions are marked unverified and cite the SDK reference model; no native runtime method body or controlled live-game test was inspected for these counter-writing statements.",
+          "SDK package version 0.14.1 and readAgainstVersion v28.3.0 are provenance context; applicableGameVersion remains null.",
+          "The Smite wave-HP calculation is supported by the SDK helper source but does not independently establish parity with a live game build."
+        ],
+        "limitations": [
+          "No native method body or controlled save comparison was inspected to verify hit-counter writes."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000082-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as an SDK helper/model statement only; this does not independently verify current live-game Smite behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-SDK-CM-010",
+        "domain": "combat-mechanics",
+        "subject": "combat.chainLightningAndSmite Smite damage wave-HP scaling",
+        "claim": "TheTowerSDK@0.14.1 models Smite damage as scaling with basic wave HP.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the combat knowledge graph assertion sdk-graph-node-000082-assertion-005 records smiteDamageScalesWithWaveHealth = true. Supporting SDK helper code in src/mechanics/combat/damage-redux-layers.ts computes Chain Lightning Plus hit damage as Smite damage fraction × basicWaveHp × hits. The graph assertion remains marked unverified.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L211-L245",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge-compartment/reference-model assertions only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertions are marked unverified and cite the SDK reference model; no native runtime method body or controlled live-game test was inspected for these counter-writing statements.",
+          "SDK package version 0.14.1 and readAgainstVersion v28.3.0 are provenance context; applicableGameVersion remains null.",
+          "The Smite wave-HP calculation is supported by the SDK helper source but does not independently establish parity with a live game build."
+        ],
+        "limitations": [
+          "The helper's inputs and formula are SDK model semantics; no matching live-game build or controlled test was inspected."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000082-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a statement about the SDK's save/reference model; do not generalize to every native save format or game version.",
+      "canonical": {
+        "claimId": "CLM-D04-SDK-CM-011",
+        "domain": "combat-mechanics",
+        "subject": "combat.chainLightningAndSmite Smite and Chain Lightning save separation",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge model states that its save data cannot separate Smite damage from Chain Lightning damage.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the combat knowledge node combat.chainLightningAndSmite and graph assertion sdk-graph-node-000082-assertion-006 record saveCanSeparateTheTwo = false. The parent node explains that the Chain Lightning damage counter blends both mechanics while no separate Smite counter is modeled.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L211-L245",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge-compartment/reference-model assertions only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertions are marked unverified and cite the SDK reference model; no native runtime method body or controlled live-game test was inspected for these counter-writing statements.",
+          "SDK package version 0.14.1 and readAgainstVersion v28.3.0 are provenance context; applicableGameVersion remains null.",
+          "The Smite wave-HP calculation is supported by the SDK helper source but does not independently establish parity with a live game build."
+        ],
+        "limitations": [
+          "This is not an independent audit of the live save schema; it records the SDK knowledge model's limitation only."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
