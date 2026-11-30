@@ -64,3 +64,9 @@ All new claims are `EXTERNAL-UNVERIFIED`. No SDK graph verification label was ma
 ## Next priority
 
 Continue Domain 04 with the remaining relevant Combat and Survival nodes. Domain 04 remains active.
+
+## Post-publish duplicate-guard reconciliation
+
+The canonical publisher returned one `POTENTIAL_TEXT_MATCH` for `CLM-D04-AT-011` against `CLM-D04-AT-009` (score 0.931). Manual review confirms these are not semantic duplicates: one records `bounceShot.rangeMetres = 8`, while the other records `bounceShot.workshopMaxTargets = 8`. The numeric value is shared, but the predicates, units, and meanings differ. Both claims were retained. No exact semantic duplicate was rejected.
+
+Final classification counts therefore include **1 POTENTIAL_TEXT_MATCH** (manually retained as distinct), **18 NEW_CANDIDATE** (16 approved and 2 deferred), **7 EXACT_DUPLICATE**, and **1 SAME_SUBJECT_REVIEW**.
