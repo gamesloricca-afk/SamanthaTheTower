@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T14:17:19.394Z",
+  "publishedAt": "2026-11-30T14:19:39.167Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 16,
+    "created": 9,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,286 +13,180 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D04-AT-001",
+      "claimId": "CLM-D04-SV-001",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-001.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-001.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-001",
+        "incomingId": "CLM-D04-SV-001",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Rend Armor workshop max chance",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rendArmor.workshopMaxChance = 0.3, citing the wiki page titled “Rend Armor”. This preserves the SDK graph value without independently verifying live-game behavior.",
+        "subject": "Death prevention chain length without Vault",
+        "claim": "TheTowerSDK@0.14.1's deathPrevention knowledge entry records chainLengthWithoutVault = 3, citing a wiki page titled “Death Defy”. This is a source-attributed statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "7781b88d23b0a879f3b79088467a755025d3a47812d3f90ccf1c13c52f11fc59"
+          "combat-mechanics": "b5b4988e4999c0054fca53e4f4c41fbdc211eeafbebb454e34d6afd029a29ae0"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 7
+        "candidateComparisons": 25
       }
     },
     {
       "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D04-AT-002",
+      "claimId": "CLM-D04-SV-002",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-002.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-002.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-002",
+        "incomingId": "CLM-D04-SV-002",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Rend Armor multiplier per stack",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rendArmor.multiplierPerStack = 0.3, citing the wiki page titled “Rend Armor”. This is a source-attributed SDK graph value only.",
+        "subject": "Death Defy workshop maximum chance",
+        "claim": "TheTowerSDK@0.14.1's survival knowledge model records Death Defy's workshop maximum chance as 0.3 (30%), using its WORKSHOP_DATA-backed catalog value. This is an SDK source statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "7a66ccdc6249e405c8248383548420e075769e32472f68ced323c88fddd4e843"
+          "combat-mechanics": "e71ee462adf3eefb633caa3f5296b49f9e845491376b183e780c45167c45e4c3"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 6
+        "candidateComparisons": 25
       }
     },
     {
       "index": 2,
       "status": "CREATED",
-      "claimId": "CLM-D04-AT-003",
+      "claimId": "CLM-D04-SV-003",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-003.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-003.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-003",
+        "incomingId": "CLM-D04-SV-003",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Rend Armor maximum stack count",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rendArmor.maxStack = 8, citing the wiki page titled “Rend Armor”. This is a source-attributed SDK graph value only.",
+        "subject": "Death Defy position in modeled death-prevention order",
+        "claim": "TheTowerSDK@0.14.1's DEATH_PREVENTION_PRIORITY model places Death Defy at position 1. This records the SDK's modeled order, not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "7e31da8bff90fbda8dbde561b614cd2a98fb574c3efe61ae60d43ffcfb4c547a"
+          "combat-mechanics": "8db550e939df1a88593aa5914360de3c2bd9adba7942e9237b65c76f7f24ed86"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 7
+        "candidateComparisons": 23
       }
     },
     {
       "index": 3,
       "status": "CREATED",
-      "claimId": "CLM-D04-AT-004",
+      "claimId": "CLM-D04-SV-004",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-004.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-004.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-004",
+        "incomingId": "CLM-D04-SV-004",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Rend Armor stacks are multiplicative",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rendArmor.stacksAreMultiplicative = true, citing the wiki page titled “Rend Armor”. This is a source-attributed SDK statement only.",
+        "subject": "SDK modeled death-prevention priority step count",
+        "claim": "TheTowerSDK@0.14.1's DEATH_PREVENTION_PRIORITY array contains five entries. Demon Mode and Nuke entries are explicitly conditional on their Smart Automation Vault nodes.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "68d69cf22eb2c13bba6c95ac2c5a785d1e08b37aaf0a441427b73f8b5893ddd7"
+          "combat-mechanics": "ec0386766c0436c715070739bf319c7f2b2752cb1fa9fdcdb0ecb95cf8520bf4"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 9
+        "candidateComparisons": 34
       }
     },
     {
       "index": 4,
       "status": "CREATED",
-      "claimId": "CLM-D04-AT-005",
+      "claimId": "CLM-D04-SV-005",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-005.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-005.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-005",
+        "incomingId": "CLM-D04-SV-005",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Rapid Fire workshop maximum chance",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rapidFire.workshopMaxChance = 0.34, citing the wiki page titled “Rapid Fire”. This is an SDK graph value, not independently verified live-game behavior.",
+        "subject": "Energy Shield position in death-prevention order",
+        "claim": "TheTowerSDK@0.14.1's energyShield knowledge entry records Energy Shield at deathPreventionPosition = 2, citing the wiki page titled “Death Defy”. This is a source-attributed statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "9d8a7b62c17c5d9a5b71197e8495eee5545f808d856b3f70aafd439676302fcf"
+          "combat-mechanics": "654105410477c1e5ded28f002636ed1baaf36d4b1cda97e04cf3a7c515b39202"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 10
+        "candidateComparisons": 22
       }
     },
     {
       "index": 5,
       "status": "CREATED",
-      "claimId": "CLM-D04-AT-006",
+      "claimId": "CLM-D04-SV-006",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-006.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-006.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-006",
+        "incomingId": "CLM-D04-SV-006",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Rapid Fire workshop maximum duration",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rapidFire.workshopMaxDurationSeconds = 5.55, citing the wiki page titled “Rapid Fire”. This is an SDK graph value, not independently verified live-game behavior.",
+        "subject": "Recovery Package maximum health multiple",
+        "claim": "TheTowerSDK@0.14.1's survival knowledge model records Recovery Package Max Recovery as a maximum health multiple of 16.5, sourced from its WORKSHOP_DATA-backed catalog. This is an SDK model statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "2c267aee2cb493caec7537a1cf8415b37971ebc4d8576965f6922a2844897b36"
+          "combat-mechanics": "c6ae33afe8a0414bf71e6355706857a971aab95a561b3b53c94fbdd83b7fe5b8"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 9
+        "candidateComparisons": 12
       }
     },
     {
       "index": 6,
       "status": "CREATED",
-      "claimId": "CLM-D04-AT-007",
+      "claimId": "CLM-D04-SV-007",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-007.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-007.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-007",
+        "incomingId": "CLM-D04-SV-007",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Rapid Fire rate multiplier",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rapidFire.rateMultiplier = 4, citing the wiki page titled “Rapid Fire”. This is a source-attributed SDK statement only.",
+        "subject": "Recovery Packages can exceed maximum health",
+        "claim": "TheTowerSDK@0.14.1's recoveryPackage knowledge entry records canExceedMaxHealth = true, citing the wiki page titled “Recovery Packages”. This is a source-attributed statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "608f66b2d76a9e7867233b40187119d468bab5db1cb9f517ca1dd530eb845a15"
+          "combat-mechanics": "83db4b273e51059a171856988ba25e79b993e24712960b130f0a4631f193e90b"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 11
+        "candidateComparisons": 22
       }
     },
     {
       "index": 7,
       "status": "CREATED",
-      "claimId": "CLM-D04-AT-008",
+      "claimId": "CLM-D04-SV-008",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-008.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-008.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-008",
+        "incomingId": "CLM-D04-SV-008",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Bounce Shot workshop maximum chance",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records bounceShot.workshopMaxChance = 0.68, citing the wiki page titled “Bounce Shot”. This is an SDK graph value, not independently verified live-game behavior.",
+        "subject": "Knockback weakens as enemy mass rises",
+        "claim": "TheTowerSDK@0.14.1's knockback knowledge entry records that Knockback weakens as enemy mass rises, citing a wiki page titled “Knockback”. This is a source-attributed statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "9b16fb48d8c2cf182a69ebb8be1fa94bfb74cdfda20789924f0277588bf3face"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 12
-      }
-    },
-    {
-      "index": 8,
-      "status": "CREATED",
-      "claimId": "CLM-D04-AT-009",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-009.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-009",
-        "domainCandidates": [
-          "combat-mechanics"
-        ],
-        "subject": "Bounce Shot workshop maximum target count",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records bounceShot.workshopMaxTargets = 8, citing the wiki page titled “Bounce Shot”. This is a source-attributed SDK graph value only.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "054620545a62196d7c146d72f17194da3d93666a5d43ee25b28026d28ab0b572"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 11
-      }
-    },
-    {
-      "index": 9,
-      "status": "CREATED",
-      "claimId": "CLM-D04-AT-010",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-010.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-010",
-        "domainCandidates": [
-          "combat-mechanics"
-        ],
-        "subject": "Bounce Shot maximum targets with perk",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records bounceShot.maxTargetsWithPerk = 14, citing the wiki page titled “Bounce Shot”. This is a source-attributed SDK graph value only.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "1271019a922881678b28f7804bef78ebfc808a99bb2189279b449f0c4e2c5aaf"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 12
-      }
-    },
-    {
-      "index": 10,
-      "status": "CREATED",
-      "claimId": "CLM-D04-AT-011",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-011.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-011",
-        "domainCandidates": [
-          "combat-mechanics"
-        ],
-        "subject": "Bounce Shot range in metres",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records bounceShot.rangeMetres = 8, citing the wiki page titled “Bounce Shot”. This is a source-attributed SDK graph value only.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "aab9a7e635c135b70fe830c6758d40ba74f6d083bf826db8742a3d3b3651c0c2"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.931,
-            "sharedDomains": [
-              "combat-mechanics"
-            ],
-            "claimId": "CLM-D04-AT-009",
-            "subject": "Bounce Shot workshop maximum target count",
-            "claim": "TheTowerSDK@0.14.1's attack knowledge entry records bounceShot.workshopMaxTargets = 8, citing the wiki page titled “Bounce Shot”. This is a source-attributed SDK graph value only.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 13
-      }
-    },
-    {
-      "index": 11,
-      "status": "CREATED",
-      "claimId": "CLM-D04-AT-012",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-012.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-012",
-        "domainCandidates": [
-          "combat-mechanics"
-        ],
-        "subject": "Damage per Meter scales with distance",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge graph records damagePerMeter.scalesWithDistance = true under its SDK reference-model provenance. This records the SDK model statement only.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "62897b4408287bb890fbc82777a089c345f9415effce54e639a97e228814ef2d"
+          "combat-mechanics": "696f9008b8b161b2badf65778fffeb45eb212ade5bdbe8b96cfc746ac79712bf"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -301,95 +195,26 @@
       }
     },
     {
-      "index": 12,
+      "index": 8,
       "status": "CREATED",
-      "claimId": "CLM-D04-AT-013",
+      "claimId": "CLM-D04-SV-009",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-013.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-009.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-013",
+        "incomingId": "CLM-D04-SV-009",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Slow Aura reduces enemy attack speed",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records slowAura.reducesEnemyAttackSpeed = true, citing the wiki page titled “Slow Aura”. This is a source-attributed statement only.",
+        "subject": "Knockback is not damage",
+        "claim": "TheTowerSDK@0.14.1's knockback knowledge entry records knockback.isDamage = false, citing a wiki page titled “Knockback”. This is a source-attributed statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "9868b45c2da8d3671983dd9ea3ea45b8ad1dc4aeeb04e0a74848b14084e10e9e"
+          "combat-mechanics": "2a56326de6926917050e67ba7c19403cc1b7657f078324a9a1b1a676ee03dd61"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 17
-      }
-    },
-    {
-      "index": 13,
-      "status": "CREATED",
-      "claimId": "CLM-D04-AT-014",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-014.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-014",
-        "domainCandidates": [
-          "combat-mechanics"
-        ],
-        "subject": "Multishot workshop maximum chance",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records multishot.workshopMaxChance = 0.495 in its normalized SDK representation. The value is a source-scoped SDK data assertion, not independent proof of live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "3085c731525cd4d7c96c0d10c92932ee9e70648487b484706af62c0596d6728e"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 19
-      }
-    },
-    {
-      "index": 14,
-      "status": "CREATED",
-      "claimId": "CLM-D04-AT-015",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-015.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-015",
-        "domainCandidates": [
-          "combat-mechanics"
-        ],
-        "subject": "Multishot workshop maximum target count",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records multishot.workshopMaxTargets = 9 in its normalized SDK representation. This is an SDK data assertion only.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "670dc340d10c45849df20d35a8b7bdf3e6d06a4885c26956914051c94c82cc99"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 21
-      }
-    },
-    {
-      "index": 15,
-      "status": "CREATED",
-      "claimId": "CLM-D04-AT-016",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-AT-016.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-AT-016",
-        "domainCandidates": [
-          "combat-mechanics"
-        ],
-        "subject": "Multishot minimum target count",
-        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records multishot.minTargets = 2. This is an SDK data assertion only and does not independently verify live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "cfd24b0d991532ebe3aa2dec31e37f470736998a37dad33c4aa84943c5d700e3"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 12
+        "candidateComparisons": 27
       }
     }
   ]
