@@ -1,0 +1,37 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-11-30T15:45:50.942Z",
+  "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 1,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D06-SDK-007",
+      "domain": "workshop",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop/claims/CLM-D06-SDK-007.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D06-SDK-007",
+        "domainCandidates": [
+          "workshop"
+        ],
+        "subject": "Base Workshop section discount ceiling in SDK 0.14.1",
+        "claim": "The pinned TheTowerSDK knowledge source describes the base Workshop section discount as reaching 49.5%, in 0.5 percentage-point steps. The same source explicitly distinguishes this from the separate Workshop Enhancement section discount (30%, in 0.3-point steps) and Enhancement Vault discount (25%, in 2.5-point steps).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop": "33ffcbb6764f8273cae588435cac3b82a490a2815deb7665e8de639b9c4017d9"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    }
+  ]
+}
