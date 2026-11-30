@@ -39,7 +39,7 @@ assert.equal(claim.provenance.every(source=>source.sdkVersion===null),true);
 assert.equal(claim.sourceRecord.greStagingEnvelope.sourceSnapshot.commit,'8991fb9bcfbe309b4d41ec17b021886cec825e58');
 
 const published=publishCanonicalPreview({preview,domainsRoot});
-assert.deepEqual(published.summary,{created:1,skipped:0,rejected:0});
+assert.deepEqual(published.summary,{created:1,skipped:0,rejected:0,exactSemanticDuplicatesRejected:0});
 const canonicalPath=path.join(domainsRoot,'enemies','claims',canonical.claimId+'.json');
 assert.ok(fs.existsSync(canonicalPath));
 const saved=JSON.parse(fs.readFileSync(canonicalPath,'utf8'));
@@ -47,7 +47,7 @@ assert.equal(saved.verificationStatus,'EXTERNAL-UNVERIFIED');
 assert.equal(saved.provenance.length,2);
 assert.ok(saved.provenance.every(source=>source.sourceType==='UNKNOWN'));
 const repeated=publishCanonicalPreview({preview,domainsRoot});
-assert.deepEqual(repeated.summary,{created:0,skipped:1,rejected:0});
+assert.deepEqual(repeated.summary,{created:0,skipped:1,rejected:0,exactSemanticDuplicatesRejected:0});
 assert.equal(fs.readFileSync(canonicalPath,'utf8'),JSON.stringify(saved,null,2)+'\n','existing canonical record is not overwritten');
 
 const deferredCanonical={...canonical,claimId:'TEST-GRE-D02-FLEETTYPE-DEFER-INTEGRATION-001',subject:deferredRecord.subject,claim:deferredRecord.claimText};
