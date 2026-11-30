@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
   "formatVersion": 1,
-  "domain": "battle-conditions",
+  "domain": "combat-mechanics",
   "sdk": {
     "package": "thetowersdk",
     "version": "0.14.1",
@@ -16,62 +16,135 @@
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000221-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000083-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE only as a source-scoped SDK implementation constant/helper fact. This assertion concerns campaign ELS Reduction, not tournament heat. Preserve SDK graph readAgainstVersion v28.3.0 and the source file's v29 tournament-heat comment context; do not assign a game version. Keep EXTERNAL-UNVERIFIED.",
+      "note": "APPROVE only as a source-scoped SDK model assertion. Do not claim that this is independently verified current live-game counter coverage.",
       "canonical": {
-        "claimId": "CLM-D03-SDK-BC-031",
-        "domain": "battle-conditions",
-        "subject": "Campaign ELS Reduction wave step in TheTowerSDK 0.14.1",
-        "claim": "TheTowerSDK@0.14.1 defines CAMPAIGN_ELS_REDUCTION_HEAT_WAVES_PER_LEVEL as 366. Its campaign ELS Reduction helper calculates the level as the tier's ELS Reduction cap plus floor((wave - 1) / 366) for waves of at least 1, returning 0 when the tier cap is 0 or lower. This records the pinned SDK implementation only and does not independently verify live-game behavior.",
+        "claimId": "CLM-D04-SDK-CM-001",
+        "domain": "combat-mechanics",
+        "subject": "combat.damageAttribution source counter count",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge compartment defines 14 per-source round-damage counters in ROUND_DAMAGE_SOURCE_FIELDS. This records the SDK reference model only.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "At pinned TheTowerSDK source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/mechanics/battle-conditions/tournament-heat-bc.ts exports CAMPAIGN_ELS_REDUCTION_HEAT_WAVES_PER_LEVEL = 366. computeCampaignElsReductionHeatLevel obtains the tier ELS Reduction cap, returns 0 when the cap is non-positive, then adds Math.floor((wave - 1) / CAMPAIGN_ELS_REDUCTION_HEAT_WAVES_PER_LEVEL). The corresponding SDK graph assertion is sdk-graph-node-000221-assertion-004, predicate campaignWavesPerExtraLevel, value 366, with readAgainstVersion v28.3.0. The source file's surrounding tournament-heat implementation comments label tournament heat v29; that context is retained without assigning a game version.",
-        "sourceName": "TheTowerSDK 0.14.1 source implementation and knowledge graph",
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts defines ROUND_DAMAGE_SOURCE_FIELDS as a 14-entry list; the corresponding SDK graph assertion sdk-graph-node-000083-assertion-001 records combat.damageAttribution.sourceCount = 14. The graph assertion provenance identifies the SDK reference model and states that independent validation was not recorded.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/battle-conditions/tournament-heat-bc.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph assertion readAgainstVersion v28.3.0; source file tournament-heat context labeled v29",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L180-L205",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
         "provenanceLimitations": [
-          "This is a statement about the pinned SDK implementation, not independent proof of current live-game behavior.",
-          "The graph assertion records readAgainstVersion v28.3.0; preserve this as SDK provenance and do not map it to applicableGameVersion.",
-          "The source file's v29 comments describe its tournament-heat context; they do not establish a game version for this campaign helper.",
-          "SDK package version 0.14.1 and graph generatedFor date 2026-10-15 are not game versions."
+          "This records the pinned SDK knowledge-compartment/reference-model assertion only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertion's raw origin is code and its source reference says independent validation is not recorded; raw origin is preserved without automatic mapping.",
+          "SDK package version 0.14.1, graph generatedFor 2026-10-15, and readAgainstVersion v28.3.0 are provenance context and are not assigned to applicableGameVersion.",
+          "The parent node's source notes reference test/playerInfo.dat and v28.3 context; that context does not establish parity with a current live build."
         ],
         "limitations": [
-          "Do not treat the SDK constant or helper as independently verified in-game behavior.",
-          "The formula is scoped to the campaign ELS Reduction helper; do not apply it to tournament ELS Reduction heat.",
-          "No relationship to campaign ELS research or other wave-scaled mechanics is asserted beyond the explicit helper implementation."
+          "Do not treat the SDK reference-model list as proof that every counter is present or used identically in every live game build.",
+          "The source assertion is unverified; no current live-game save/runtime validation is established."
         ],
-        "relatedClaims": [
-          "CLM-D03-SDK-BC-001",
-          "CLM-D03-SDK-BC-002"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000221-assertion-001",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000083-assertion-002",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "DEFER — repeats the HeatDefinition-to-heat-index mapping already represented by the corresponding assertion from SDK graph node 000208. Preserve the duplicate source location as corroborating provenance; do not create a second canonical claim without distinct semantic content."
+      "note": "APPROVE as a statement about the SDK's documented model only. Preserve the source's v28.3 context without asserting current runtime parity.",
+      "canonical": {
+        "claimId": "CLM-D04-SDK-CM-002",
+        "domain": "combat-mechanics",
+        "subject": "combat.damageAttribution round counter partition",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge compartment states that its 14 per-source round-damage counters partition damageDealtThisRound. This is an SDK source assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts describes ROUND_DAMAGE_SOURCE_FIELDS as counters that sum to damageDealtThisRound and notes float64 accumulation noise; the corresponding SDK graph assertion sdk-graph-node-000083-assertion-002 records sourcesPartitionTheTotal = true. The graph assertion itself is marked unverified and cites the SDK reference model.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L180-L205",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge-compartment/reference-model assertion only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertion's raw origin is code and its source reference says independent validation is not recorded; raw origin is preserved without automatic mapping.",
+          "SDK package version 0.14.1, graph generatedFor 2026-10-15, and readAgainstVersion v28.3.0 are provenance context and are not assigned to applicableGameVersion.",
+          "The parent node's source notes reference test/playerInfo.dat and v28.3 context; that context does not establish parity with a current live build."
+        ],
+        "limitations": [
+          "The SDK compartment's note references test/playerInfo.dat and v28.3 context, but this review did not independently reproduce the measurement.",
+          "Do not infer that the partition holds for every game version, save, or runtime path."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000221-assertion-002",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000083-assertion-003",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "DEFER — reports a wave-specific Legend ELS Reduction zero value overlapping the already reviewed league-cap assertion. No distinct semantic claim is established; retain source and wave context for future reconciliation."
+      "note": "APPROVE only as an SDK model assertion; do not generalize it to every damage formula or live-game damage path.",
+      "canonical": {
+        "claimId": "CLM-D04-SDK-CM-003",
+        "domain": "combat-mechanics",
+        "subject": "combat.damageAttribution Rend Armor summand treatment",
+        "claim": "TheTowerSDK@0.14.1's combat damage-attribution model records Rend Armor as not being a separate summand in its per-source round-damage accounting. This is limited to the SDK model.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts includes the assertion combat.damageAttribution.rendArmorIsASummand = false under the SDK reference-model provenance; the SDK graph marks this assertion unverified.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L180-L205",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge-compartment/reference-model assertion only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertion's raw origin is code and its source reference says independent validation is not recorded; raw origin is preserved without automatic mapping.",
+          "SDK package version 0.14.1, graph generatedFor 2026-10-15, and readAgainstVersion v28.3.0 are provenance context and are not assigned to applicableGameVersion.",
+          "The parent node's source notes reference test/playerInfo.dat and v28.3 context; that context does not establish parity with a current live build."
+        ],
+        "limitations": [
+          "The assertion does not establish how Rend Armor affects enemy damage taken or how all damage counters are implemented in the live game.",
+          "No independent runtime or native game method validation was performed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000221-assertion-003",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000083-assertion-004",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "DEFER — reports a second wave-specific Legend ELS Reduction zero value overlapping the already reviewed league-cap assertion. No distinct semantic claim is established; retain source and wave context for future reconciliation."
+      "note": "APPROVE as a source-scoped field-name assertion. Preserve the exact field identifier and do not infer any other save-field semantics.",
+      "canonical": {
+        "claimId": "CLM-D04-SDK-CM-004",
+        "domain": "combat-mechanics",
+        "subject": "combat.damageAttribution field suffix exception",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge compartment records one round-damage source field without the ThisRound suffix: damageByElectrons. This is an SDK model statement only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the 14-entry ROUND_DAMAGE_SOURCE_FIELDS array in src/knowledge/compartments/combat.ts includes damageByElectrons without the ThisRound suffix; the corresponding SDK graph assertion sdk-graph-node-000083-assertion-004 records roundFieldsWithoutThisRoundSuffix = 1.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L180-L205",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge-compartment/reference-model assertion only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertion's raw origin is code and its source reference says independent validation is not recorded; raw origin is preserved without automatic mapping.",
+          "SDK package version 0.14.1, graph generatedFor 2026-10-15, and readAgainstVersion v28.3.0 are provenance context and are not assigned to applicableGameVersion.",
+          "The parent node's source notes reference test/playerInfo.dat and v28.3 context; that context does not establish parity with a current live build."
+        ],
+        "limitations": [
+          "This records the SDK's field-name list and not a separately verified native save schema or current runtime field inventory."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     }
   ]
 }
