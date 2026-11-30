@@ -121,7 +121,7 @@ jobs:
           assert.equal(preview.automaticApprovals, 0);
           assert.deepEqual(preview.claims.map(x => x.claimId).sort(), expected);
           for (const claim of preview.claims) {
-            assert.equal(claim.domain, 'modules');
+            assert.equal(claim.domain, 'cards-and-masteries');
             assert.equal(claim.classification, 'OBJECTIVE');
             assert.equal(claim.applicableGameVersion, null);
             assert.ok(claim.provenance?.length);
@@ -194,7 +194,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add GKB/domains/modules/claims/CLM-D10-GRE-00*.json GKB/staging/gre-domain-10-cards-masteries GKB/staging/gre-import/decisions-d10-d1918c66.jsonl GKB/reports/gre-domain-10-publish-report.json GKB/reports/gre-domain-10-integrity-audit.json
+          git add GKB/domains/cards-and-masteries/claims/CLM-D10-GRE-00*.json GKB/staging/gre-domain-10-cards-masteries GKB/staging/gre-import/decisions-d10-d1918c66.jsonl GKB/reports/gre-domain-10-publish-report.json GKB/reports/gre-domain-10-integrity-audit.json
           git rm GKB/staging/gre-import/publish-d10-d1918c66.json
           git commit -m "data(GKB): publish GRE Domain 10 reviewed claims"
           git push origin HEAD:GKB
