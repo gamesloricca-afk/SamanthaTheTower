@@ -1,0 +1,844 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "enemies",
+  "batch": 4,
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "graphSnapshotSha256": "5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "reviewedAt": "2026-11-30",
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000139-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-076",
+        "domain": "enemies",
+        "subject": "enemy.basic",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.basic.isFleetEnemy` = false. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Basic enemy; compartment=enemies). Exact assertion: enemy.basic.isFleetEnemy = false. Node context: Basic: baseline enemy with no special behavior. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000140-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-077",
+        "domain": "enemies",
+        "subject": "enemy.fast",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.fast.baseCoinValue` = 2. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Fast enemy; compartment=enemies). Exact assertion: enemy.fast.baseCoinValue = 2. Node context: Fast: 2x basic speed and worth 2 base coins. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000141-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-078",
+        "domain": "enemies",
+        "subject": "enemy.tank",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.tank.healthMultipleOfBasic` = 5. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Tank enemy; compartment=enemies). Exact assertion: enemy.tank.healthMultipleOfBasic = 5. Node context: Tank: 0.5x basic speed, 5x basic health, worth 4 base coins. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000141-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-079",
+        "domain": "enemies",
+        "subject": "enemy.tank",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.tank.baseCoinValue` = 4. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Tank enemy; compartment=enemies). Exact assertion: enemy.tank.baseCoinValue = 4. Node context: Tank: 0.5x basic speed, 5x basic health, worth 4 base coins. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000142-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-080",
+        "domain": "enemies",
+        "subject": "enemy.ranged",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.ranged.baseCoinValue` = 2. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Ranged enemy; compartment=enemies). Exact assertion: enemy.ranged.baseCoinValue = 2. Node context: Ranged: ranged attacker worth 2 base coins. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000143-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-081",
+        "domain": "enemies",
+        "subject": "enemy.ray",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.ray.healthMultipleOfBasic` = 1. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Ray enemy; compartment=enemies). Exact assertion: enemy.ray.healthMultipleOfBasic = 1. Node context: Ray: basic health, charges 30 seconds then fires for 2x basic enemy damage, immune to knockback. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000143-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-082",
+        "domain": "enemies",
+        "subject": "enemy.ray",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.ray.baseCoinValue` = 4. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Ray enemy; compartment=enemies). Exact assertion: enemy.ray.baseCoinValue = 4. Node context: Ray: basic health, charges 30 seconds then fires for 2x basic enemy damage, immune to knockback. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000144-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-083",
+        "domain": "enemies",
+        "subject": "enemy.commander",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.commander.healthMultipleOfBasic` = 20. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Commander enemy; compartment=enemies). Exact assertion: enemy.commander.healthMultipleOfBasic = 20. Node context: Commander: 20x basic health; pulses +15% enemy health, mass and speed, with eight boosts maximum for mass/speed. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000144-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-084",
+        "domain": "enemies",
+        "subject": "enemy.commander",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.commander.isFleetEnemy` = true. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Commander enemy; compartment=enemies). Exact assertion: enemy.commander.isFleetEnemy = true. Node context: Commander: 20x basic health; pulses +15% enemy health, mass and speed, with eight boosts maximum for mass/speed. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000145-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-085",
+        "domain": "enemies",
+        "subject": "enemy.overcharge",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.overcharge.healthMultipleOfBasic` = 20. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Overcharge enemy; compartment=enemies). Exact assertion: enemy.overcharge.healthMultipleOfBasic = 20. Node context: Overcharge: 20x basic health; starts with tier wave-one damage and gains 1.4x damage per successful hit, plus an in-range parting shot. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000145-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-086",
+        "domain": "enemies",
+        "subject": "enemy.overcharge",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.overcharge.isFleetEnemy` = true. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Overcharge enemy; compartment=enemies). Exact assertion: enemy.overcharge.isFleetEnemy = true. Node context: Overcharge: 20x basic health; starts with tier wave-one damage and gains 1.4x damage per successful hit, plus an in-range parting shot. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000146-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-087",
+        "domain": "enemies",
+        "subject": "enemy.fleet",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.fleet.typeCount` = 3. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Fleet enemy; compartment=enemies). Exact assertion: enemy.fleet.typeCount = 3. Node context: The 3 enemies that arrive as a fleet — Saboteur, Commander, Overcharge — all with 20x basic health, a shared immunity profile, and their own arrival schedule. They are also the richest source of reroll shards in the game, dropping them at 80% and module shards at the other 20%. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000146-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-088",
+        "domain": "enemies",
+        "subject": "enemy.fleet",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.fleet.healthMultipleOfBasic` = 20. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Fleet enemy; compartment=enemies). Exact assertion: enemy.fleet.healthMultipleOfBasic = 20. Node context: The 3 enemies that arrive as a fleet — Saboteur, Commander, Overcharge — all with 20x basic health, a shared immunity profile, and their own arrival schedule. They are also the richest source of reroll shards in the game, dropping them at 80% and module shards at the other 20%. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000146-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-089",
+        "domain": "enemies",
+        "subject": "enemy.fleet",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.fleet.naturalArrivalTier` = 14. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Fleet enemy; compartment=enemies). Exact assertion: enemy.fleet.naturalArrivalTier = 14. Node context: The 3 enemies that arrive as a fleet — Saboteur, Commander, Overcharge — all with 20x basic health, a shared immunity profile, and their own arrival schedule. They are also the richest source of reroll shards in the game, dropping them at 80% and module shards at the other 20%. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000146-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-090",
+        "domain": "enemies",
+        "subject": "enemy.fleet",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.fleet.thornsResistance` = 0.85. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Fleet enemy; compartment=enemies). Exact assertion: enemy.fleet.thornsResistance = 0.85. Node context: The 3 enemies that arrive as a fleet — Saboteur, Commander, Overcharge — all with 20x basic health, a shared immunity profile, and their own arrival schedule. They are also the richest source of reroll shards in the game, dropping them at 80% and module shards at the other 20%. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000147-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-091",
+        "domain": "enemies",
+        "subject": "enemy",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.typesWithCoinValue` = 8. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (The per-type enemy tables are partial, and differently partial; compartment=enemies). Exact assertion: enemy.typesWithCoinValue = 8. Node context: The game defines 12 enemy types. ENEMY_BASE_COIN_VALUE covers 8 of them and ENEMY_HEALTH_MULTIPLE covers 8, but not the same ones. Both are relative to Basic, which is 1 in each and absent from both by design. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000147-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-092",
+        "domain": "enemies",
+        "subject": "enemy",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.typesWithHealthMultiple` = 8. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (The per-type enemy tables are partial, and differently partial; compartment=enemies). Exact assertion: enemy.typesWithHealthMultiple = 8. Node context: The game defines 12 enemy types. ENEMY_BASE_COIN_VALUE covers 8 of them and ENEMY_HEALTH_MULTIPLE covers 8, but not the same ones. Both are relative to Basic, which is 1 in each and absent from both by design. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000147-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-093",
+        "domain": "enemies",
+        "subject": "enemy",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.typesMissingCoinValue` = 3. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (The per-type enemy tables are partial, and differently partial; compartment=enemies). Exact assertion: enemy.typesMissingCoinValue = 3. Node context: The game defines 12 enemy types. ENEMY_BASE_COIN_VALUE covers 8 of them and ENEMY_HEALTH_MULTIPLE covers 8, but not the same ones. Both are relative to Basic, which is 1 in each and absent from both by design. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000147-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-094",
+        "domain": "enemies",
+        "subject": "enemy",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.typesMissingHealthMultiple` = 3. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (The per-type enemy tables are partial, and differently partial; compartment=enemies). Exact assertion: enemy.typesMissingHealthMultiple = 3. Node context: The game defines 12 enemy types. ENEMY_BASE_COIN_VALUE covers 8 of them and ENEMY_HEALTH_MULTIPLE covers 8, but not the same ones. Both are relative to Basic, which is 1 in each and absent from both by design. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000147-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-095",
+        "domain": "enemies",
+        "subject": "enemy",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.baselineType` = \"Basic\". This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (The per-type enemy tables are partial, and differently partial; compartment=enemies). Exact assertion: enemy.baselineType = \"Basic\". Node context: The game defines 12 enemy types. ENEMY_BASE_COIN_VALUE covers 8 of them and ENEMY_HEALTH_MULTIPLE covers 8, but not the same ones. Both are relative to Basic, which is 1 in each and absent from both by design. Catalog source reference: Enemies.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'wiki' and source reference 'Enemies' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000151-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-096",
+        "domain": "enemies",
+        "subject": "enemy.mass",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.mass.constantAfterSpawn` = false. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy mass; compartment=enemies). Exact assertion: enemy.mass.constantAfterSpawn = false. Node context: Rises 4% for each wave an enemy stays alive, making knockback progressively weaker. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000152-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-097",
+        "domain": "enemies",
+        "subject": "enemy.boss",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.boss.healthMultipleOfBasic` = 20. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Boss; compartment=enemies). Exact assertion: enemy.boss.healthMultipleOfBasic = 20. Node context: ×20 health, 30% speed, worth 5 coins. Spawns every 10 waves (fewer under some battle conditions) and drops module shards and reroll shards. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000153-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-098",
+        "domain": "enemies",
+        "subject": "enemy.vampire",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.vampire.healthMultipleOfBasic` = 2. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Vampire; compartment=enemies). Exact assertion: enemy.vampire.healthMultipleOfBasic = 2. Node context: ×2 health. Deals 2% of tower max health per second and disables tower regen while its ray is attacking. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000154-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-099",
+        "domain": "enemies",
+        "subject": "enemy.saboteur",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.saboteur.healthMultipleOfBasic` = 20. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Saboteur; compartment=enemies). Exact assertion: enemy.saboteur.healthMultipleOfBasic = 20. Node context: ×20 health. Disables a random ultimate weapon on impact until it dies. Rests against the wall without damaging it. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000154-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the pinned SDK enemy catalog record and parent enemy-type summary. This preserves the SDK catalog's exact per-type value as a separate atomic assertion; it is not promoted to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-100",
+        "domain": "enemies",
+        "subject": "enemy.saboteur",
+        "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.saboteur.hasBaseCoinValue` = false. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Saboteur; compartment=enemies). Exact assertion: enemy.saboteur.hasBaseCoinValue = false. Node context: ×20 health. Disables a random ultimate weapon on impact until it dies. Rests against the wall without damaging it. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
+          "SDK source verification metadata is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
+          "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        ],
+        "limitations": [
+          "Per-type catalog values must not be generalized to other enemy types.",
+          "Current live-game parity has not been independently verified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
