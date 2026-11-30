@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T14:46:31.397Z",
+  "publishedAt": "2026-11-30T14:47:21.722Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 18,
+    "created": 9,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,360 +13,19 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D05-UW-016",
+      "claimId": "CLM-D05-UW-034",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-016.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-034.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-016",
+        "incomingId": "CLM-D05-UW-034",
         "domainCandidates": [
           "ultimate-weapons"
         ],
-        "subject": "ultimateWeapon.spotlight",
-        "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 4 stat entries, including its separate UW+ stat.",
+        "subject": "ultimateWeapon.poisonSwamp",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog contains 4 stat entries, including its separate UW+ stat.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "ultimate-weapons": "a20cfdf2841390e5fe2586c25b9ed9e720f4e0a4220fabd6b6521df3363c8d7f"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 15
-      }
-    },
-    {
-      "index": 1,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-017",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-017.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-017",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.spotlight",
-        "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 3 base upgradeable stat ladders.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "f198caf577c0fb789f004cf01872bf7a5d267f72688e4c375de7847ab7a2f065"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-016",
-            "subject": "ultimateWeapon.spotlight",
-            "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 4 stat entries, including its separate UW+ stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 16
-      }
-    },
-    {
-      "index": 2,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-018",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-018.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-018",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.spotlight",
-        "claim": "TheTowerSDK@0.14.1's Spotlight catalog does not include a base Cooldown upgrade stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "42e28f3a00274c5c2d3ec6880d7a6ed1d895e84840867166fb97ef839692441a"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-016",
-            "subject": "ultimateWeapon.spotlight",
-            "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 4 stat entries, including its separate UW+ stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-017",
-            "subject": "ultimateWeapon.spotlight",
-            "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 3 base upgradeable stat ladders.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 17
-      }
-    },
-    {
-      "index": 3,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-019",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-019.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-019",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.spotlight",
-        "claim": "TheTowerSDK@0.14.1's Spotlight catalog records 90,536 Stones to max all cataloged stat ladders.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "2005e2a186ba751d455af8dd3edf13d75cec95cff7cd2443d52edb88f80fe4ae"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-016",
-            "subject": "ultimateWeapon.spotlight",
-            "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 4 stat entries, including its separate UW+ stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-017",
-            "subject": "ultimateWeapon.spotlight",
-            "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 3 base upgradeable stat ladders.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-018",
-            "subject": "ultimateWeapon.spotlight",
-            "claim": "TheTowerSDK@0.14.1's Spotlight catalog does not include a base Cooldown upgrade stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 18
-      }
-    },
-    {
-      "index": 4,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-020",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-020.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-020",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.spotlight",
-        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Light Range\" as Spotlight's UW+ stat label.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "e2f9eba1f995e87dbe76c862909a220559fc02c4cc4d9d7f82390c55aee54bfc"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-016",
-            "subject": "ultimateWeapon.spotlight",
-            "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 4 stat entries, including its separate UW+ stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-017",
-            "subject": "ultimateWeapon.spotlight",
-            "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 3 base upgradeable stat ladders.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-018",
-            "subject": "ultimateWeapon.spotlight",
-            "claim": "TheTowerSDK@0.14.1's Spotlight catalog does not include a base Cooldown upgrade stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-019",
-            "subject": "ultimateWeapon.spotlight",
-            "claim": "TheTowerSDK@0.14.1's Spotlight catalog records 90,536 Stones to max all cataloged stat ladders.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 19
-      }
-    },
-    {
-      "index": 5,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-021",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-021.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-021",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.spotlight.Multiplier",
-        "claim": "TheTowerSDK@0.14.1's Spotlight catalog records 31 upgrade levels for its Multiplier stat ladder.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "e1b98de776d517df9008f5266b238cad8b3d11173821f1449a769162fb49ee83"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 19
-      }
-    },
-    {
-      "index": 6,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-022",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-022.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-022",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.spotlight.Angle",
-        "claim": "TheTowerSDK@0.14.1's Spotlight catalog records 61 upgrade levels for its Angle stat ladder.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "bcb4923285666caf04e33c67c4f36d381d456193a7e48099ef57dff7be074420"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 20
-      }
-    },
-    {
-      "index": 7,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-023",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-023.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-023",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.spotlight.Quantity",
-        "claim": "TheTowerSDK@0.14.1's Spotlight catalog records 4 upgrade levels for its Quantity stat ladder.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "b17d4ea0b5479228605bdcbe9e00db6a521a9948d2a7ce239a8cdf26c2299619"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 21
-      }
-    },
-    {
-      "index": 8,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-024",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-024.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-024",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.spotlight.Light Range",
-        "claim": "TheTowerSDK@0.14.1's Spotlight catalog records 20 upgrade levels for its Light Range stat ladder.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "fb649e4298212ce6e1982ef0148528700d69a8395625986b4be6d91361da724d"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 19
-      }
-    },
-    {
-      "index": 9,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-025",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-025.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-025",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.blackHole",
-        "claim": "TheTowerSDK@0.14.1's Black Hole catalog contains 4 stat entries, including its separate UW+ stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "a4d898839121106382e8654ab170b2bc879e96bbc70e2109299b68eccf636cc7"
+          "ultimate-weapons": "07c43710ccd3175b083d5d2993c1001c5400e39350e7e05eb594043a41dcaada"
         },
         "classification": "POTENTIAL_TEXT_MATCH",
         "action": "REVIEW_POSSIBLE_DUPLICATE",
@@ -382,28 +41,28 @@
             "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 4 stat entries, including its separate UW+ stat.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
+            "origin": "CANONICAL"
           }
         ],
-        "candidateComparisons": 24
+        "candidateComparisons": 33
       }
     },
     {
-      "index": 10,
+      "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D05-UW-026",
+      "claimId": "CLM-D05-UW-035",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-026.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-035.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-026",
+        "incomingId": "CLM-D05-UW-035",
         "domainCandidates": [
           "ultimate-weapons"
         ],
-        "subject": "ultimateWeapon.blackHole",
-        "claim": "TheTowerSDK@0.14.1's Black Hole catalog contains 3 base upgradeable stat ladders.",
+        "subject": "ultimateWeapon.poisonSwamp",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog contains 3 base upgradeable stat ladders.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "ultimate-weapons": "da9252b213b2f6d4020fa2809dbf89e480b7f53abca0fd2af58c0f735883d4ee"
+          "ultimate-weapons": "17629c2cab7e5ccad3a771f9bbc724ed5eec89e452e002024394bb4a1c89154a"
         },
         "classification": "SAME_SUBJECT_REVIEW",
         "action": "REVIEW_SCOPE_OR_CONFLICT",
@@ -414,296 +73,310 @@
             "sharedDomains": [
               "ultimate-weapons"
             ],
-            "claimId": "CLM-D05-UW-025",
-            "subject": "ultimateWeapon.blackHole",
-            "claim": "TheTowerSDK@0.14.1's Black Hole catalog contains 4 stat entries, including its separate UW+ stat.",
+            "claimId": "CLM-D05-UW-034",
+            "subject": "ultimateWeapon.poisonSwamp",
+            "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog contains 4 stat entries, including its separate UW+ stat.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 17
-      }
-    },
-    {
-      "index": 11,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-027",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-027.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-027",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.blackHole",
-        "claim": "TheTowerSDK@0.14.1's Black Hole catalog includes a base Cooldown upgrade stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "e59224ea6ed4fdc57171fad37030224fcbbef77f2f0d538dacf47a99df9df7d5"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-025",
-            "subject": "ultimateWeapon.blackHole",
-            "claim": "TheTowerSDK@0.14.1's Black Hole catalog contains 4 stat entries, including its separate UW+ stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-026",
-            "subject": "ultimateWeapon.blackHole",
-            "claim": "TheTowerSDK@0.14.1's Black Hole catalog contains 3 base upgradeable stat ladders.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 20
-      }
-    },
-    {
-      "index": 12,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-028",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-028.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-028",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.blackHole",
-        "claim": "TheTowerSDK@0.14.1's Black Hole catalog records 28,773 Stones to max all cataloged stat ladders.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "55ed5ee33e593f12773931408fc21c71a05027cade412b0d997caf44ded425be"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-025",
-            "subject": "ultimateWeapon.blackHole",
-            "claim": "TheTowerSDK@0.14.1's Black Hole catalog contains 4 stat entries, including its separate UW+ stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-026",
-            "subject": "ultimateWeapon.blackHole",
-            "claim": "TheTowerSDK@0.14.1's Black Hole catalog contains 3 base upgradeable stat ladders.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-027",
-            "subject": "ultimateWeapon.blackHole",
-            "claim": "TheTowerSDK@0.14.1's Black Hole catalog includes a base Cooldown upgrade stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 20
-      }
-    },
-    {
-      "index": 13,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-029",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-029.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-029",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.blackHole",
-        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Consume\" as Black Hole's UW+ stat label.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "97fec01598c21b315099251fcce668f3893baf09708465efebfd512b47c9d301"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-025",
-            "subject": "ultimateWeapon.blackHole",
-            "claim": "TheTowerSDK@0.14.1's Black Hole catalog contains 4 stat entries, including its separate UW+ stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-026",
-            "subject": "ultimateWeapon.blackHole",
-            "claim": "TheTowerSDK@0.14.1's Black Hole catalog contains 3 base upgradeable stat ladders.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-027",
-            "subject": "ultimateWeapon.blackHole",
-            "claim": "TheTowerSDK@0.14.1's Black Hole catalog includes a base Cooldown upgrade stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-028",
-            "subject": "ultimateWeapon.blackHole",
-            "claim": "TheTowerSDK@0.14.1's Black Hole catalog records 28,773 Stones to max all cataloged stat ladders.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 28
-      }
-    },
-    {
-      "index": 14,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-030",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-030.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-030",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.blackHole.Size",
-        "claim": "TheTowerSDK@0.14.1's Black Hole catalog records 21 upgrade levels for its Size stat ladder.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "014a7f5ca28378e9e2127f160cf0e5e7c11a6a962aac023db1a0bf357130faf3"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 27
-      }
-    },
-    {
-      "index": 15,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-031",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-031.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-031",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.blackHole.Duration",
-        "claim": "TheTowerSDK@0.14.1's Black Hole catalog records 24 upgrade levels for its Duration stat ladder.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "ff941d2699d432ef2bfbe231527c6af684b80dfaaee1ca867f83b82507c996a7"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 24
-      }
-    },
-    {
-      "index": 16,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-032",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-032.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-032",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.blackHole.Cooldown",
-        "claim": "TheTowerSDK@0.14.1's Black Hole catalog records 16 upgrade levels for its Cooldown stat ladder.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "551f1279889757aa99aa19009b8cf1add4c65621035efb8abfcd34bac3144102"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 25
-      }
-    },
-    {
-      "index": 17,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-033",
-      "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-033.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-033",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.blackHole.Consume",
-        "claim": "TheTowerSDK@0.14.1's Black Hole catalog records 15 upgrade levels for its Consume stat ladder.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "725cf97104545ccdef3c29bb9e52703580d74955150b5c4c5d1d716d937031a0"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
         "candidateComparisons": 26
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-036",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-036.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-036",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.poisonSwamp",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog includes a base Cooldown upgrade stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "d2a9576a921aaf25e8b59283226a91eb22ea484bfc3b6f1a6903ff504da56b74"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-034",
+            "subject": "ultimateWeapon.poisonSwamp",
+            "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-035",
+            "subject": "ultimateWeapon.poisonSwamp",
+            "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 29
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-037",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-037.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-037",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.poisonSwamp",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog records 58,026 Stones to max all cataloged stat ladders.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "a206bdca7e29ed3a2fb153df4b2efd4d4dffd54cad106eee61e5d8467747bd98"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-034",
+            "subject": "ultimateWeapon.poisonSwamp",
+            "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-035",
+            "subject": "ultimateWeapon.poisonSwamp",
+            "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-036",
+            "subject": "ultimateWeapon.poisonSwamp",
+            "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog includes a base Cooldown upgrade stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 26
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-038",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-038.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-038",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.poisonSwamp",
+        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Death Creep\" as Poison Swamp's UW+ stat label.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "85ef0a1ac06553549f3f191cdb2951d415960daa57021871834a31aa70b90280"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-034",
+            "subject": "ultimateWeapon.poisonSwamp",
+            "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-035",
+            "subject": "ultimateWeapon.poisonSwamp",
+            "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-036",
+            "subject": "ultimateWeapon.poisonSwamp",
+            "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog includes a base Cooldown upgrade stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-037",
+            "subject": "ultimateWeapon.poisonSwamp",
+            "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog records 58,026 Stones to max all cataloged stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 37
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-039",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-039.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-039",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.poisonSwamp.Damage",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog records 36 upgrade levels for its Damage stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "09c92825c4d6416ac430d68ff763d915b3fada9326a70f87e225c2440c78bfd1"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 31
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-040",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-040.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-040",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.poisonSwamp.Duration",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog records 15 upgrade levels for its Duration stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "630e723a991d70778c1b4ece296ad5ae4b3a753257857a06fc256a99eff4728c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 31
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-041",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-041.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-041",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.poisonSwamp.Cooldown",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog records 16 upgrade levels for its Cooldown stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "133f17107b85fd03f0877fd3071d7ba7b6d256bb7648e817d39de709444753cb"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 32
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-042",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-042.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-042",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.poisonSwamp.Death Creep",
+        "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog records 15 upgrade levels for its Death Creep stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "8c4fdbcc4f8a16e44fc4b54a3475add57d72f3585338e8c98fb4a4f1be2aba89"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8421,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-040",
+            "subject": "ultimateWeapon.poisonSwamp.Duration",
+            "claim": "TheTowerSDK@0.14.1's Poison Swamp catalog records 15 upgrade levels for its Duration stat ladder.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 25
       }
     }
   ]
