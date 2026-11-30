@@ -1,0 +1,180 @@
+{
+  "claimId": "CLM-D12-GRE-005",
+  "domain": "guardians",
+  "subject": "TowerBuddy component and TowerBuddyAbility declarations",
+  "claim": "The inspected GRE metadata declares TowerBuddy (type #1030), deriving from UnityEngine.MonoBehaviour, with 61 fields, 68 methods, and 6 properties. Its fields include references named for Rush, Scare, Steal, Catch, Attack, Ally, Fetch, Summon, Scout, and Repair abilities; movement/presentation state; fetch reward records; and daily-limit-named constants. Reviewed methods include StartLazyMovement, StopLazyMovement, UpdateAbilityTimers(deltaTime: System.Single), AbilityRoutine(), OnRoundStart, OnRoundEnd, TriggerSummon, TriggerSteal, TriggerAttack, TryCatch, TriggerRepair, TriggerFetch, the four GetTotal*InLast24Hours methods for gems/medals/rare modules/common modules, GiveFetchReward, GiveCommonModuleReward, GiveRareModuleReward, GuardianRespec, FreeGuardianRespec, and ClearActiveGuardianChipLoadout. The same metadata declares TowerBuddyAbility (type #1031) with seven fields, eight methods, and three properties. Its fields include count, countMax, duration, cooldown, durationRemaining, cooldownRemaining, and oneTimeAbilityReady; reviewed methods include UpdateAbility, ResetTimer, SetCooldownRemaining, and UpdateTimer(deltaTime: System.Single).",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 12 Guardians",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/12_guardians.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "GRE/2/12_guardians.json type records #1030 and #1031 contain the listed field, method, and property declarations. GRE/AUDIT/25_domain_12_guardians_initial_audit.md section 3 and GRE/AUDIT/26_domain_12_guardians_ui_and_generated_records.md section 2 document the TowerBuddy records and generated closures.",
+      "limitations": [
+        "No method bodies or complete call graph are present; movement, ability activation, effect, cooldown, targeting, and reward formulas are not established.",
+        "The daily-limit-named fields and reward aggregation methods do not verify actual caps or rewards.",
+        "The 20 generated records #1010–#1029 are compiler-generated closures/coroutines associated with TowerBuddy methods, not separate gameplay entities or independent mechanics.",
+        "Shared `Main` type #618 is not included as a Guardian-specific claim because it is cross-domain.",
+        "GRE metadata format v39 is not a game release/build version."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "No method bodies or complete call graph are present; movement, ability activation, effect, cooldown, targeting, and reward formulas are not established.",
+    "The daily-limit-named fields and reward aggregation methods do not verify actual caps or rewards.",
+    "The 20 generated records #1010–#1029 are compiler-generated closures/coroutines associated with TowerBuddy methods, not separate gameplay entities or independent mechanics.",
+    "Shared Main type #618 is not included as a Guardian-specific claim because it is cross-domain.",
+    "GRE metadata format v39 is not a game release/build version."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D12-GRE-005",
+      "domainSourceLabel": "Guardians",
+      "domainCandidate": "guardians",
+      "domainCandidates": [
+        "guardians"
+      ],
+      "domainLabel": "12 Guardians",
+      "subject": "TowerBuddy component and TowerBuddyAbility declarations",
+      "claimText": "The inspected GRE metadata declares `TowerBuddy` (type #1030), deriving from `UnityEngine.MonoBehaviour`, with 61 fields, 68 methods, and 6 properties. Its fields include references named for Rush, Scare, Steal, Catch, Attack, Ally, Fetch, Summon, Scout, and Repair abilities; movement/presentation state; fetch reward records; and daily-limit-named constants. Reviewed methods include `StartLazyMovement`, `StopLazyMovement`, `UpdateAbilityTimers(deltaTime: System.Single)`, `AbilityRoutine()`, `OnRoundStart`, `OnRoundEnd`, `TriggerSummon`, `TriggerSteal`, `TriggerAttack`, `TryCatch`, `TriggerRepair`, `TriggerFetch`, the four `GetTotal*InLast24Hours` methods for gems/medals/rare modules/common modules, `GiveFetchReward`, `GiveCommonModuleReward`, `GiveRareModuleReward`, `GuardianRespec`, `FreeGuardianRespec`, and `ClearActiveGuardianChipLoadout`.\n\nThe same metadata declares `TowerBuddyAbility` (type #1031) with seven fields, eight methods, and three properties. Its fields include `count`, `countMax`, `duration`, `cooldown`, `durationRemaining`, `cooldownRemaining`, and `oneTimeAbilityReady`; reviewed methods include `UpdateAbility`, `ResetTimer`, `SetCooldownRemaining`, and `UpdateTimer(deltaTime: System.Single)`.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED (source-scoped; declaration surface only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "`GRE/2/12_guardians.json`, type indices #1030 and #1031.",
+        "`GRE/AUDIT/25_domain_12_guardians_initial_audit.md`, section 3, TowerBuddy core records.",
+        "`GRE/AUDIT/26_domain_12_guardians_ui_and_generated_records.md`, section 2, generated records #1010–#1029."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "No method bodies or complete call graph are present; movement, ability activation, effect, cooldown, targeting, and reward formulas are not established.",
+        "The daily-limit-named fields and reward aggregation methods do not verify actual caps or rewards.",
+        "The 20 generated records #1010–#1029 are compiler-generated closures/coroutines associated with TowerBuddy methods, not separate gameplay entities or independent mechanics.",
+        "Shared `Main` type #618 is not included as a Guardian-specific claim because it is cross-domain.",
+        "GRE metadata format v39 is not a game release/build version."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D12-GRE-005-tower-buddy-ability-declarations.md",
+        "rawMarkdown": "# Claim — TowerBuddy and TowerBuddyAbility declarations\n\n- Claim ID: `CLM-D12-GRE-005`\n- Domain: Guardians\n- Subject: TowerBuddy component and TowerBuddyAbility declarations\n- Claim type: OBJECTIVE\n- Verification status: VERIFIED (source-scoped; declaration surface only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `TowerBuddy` (type #1030), deriving from `UnityEngine.MonoBehaviour`, with 61 fields, 68 methods, and 6 properties. Its fields include references named for Rush, Scare, Steal, Catch, Attack, Ally, Fetch, Summon, Scout, and Repair abilities; movement/presentation state; fetch reward records; and daily-limit-named constants. Reviewed methods include `StartLazyMovement`, `StopLazyMovement`, `UpdateAbilityTimers(deltaTime: System.Single)`, `AbilityRoutine()`, `OnRoundStart`, `OnRoundEnd`, `TriggerSummon`, `TriggerSteal`, `TriggerAttack`, `TryCatch`, `TriggerRepair`, `TriggerFetch`, the four `GetTotal*InLast24Hours` methods for gems/medals/rare modules/common modules, `GiveFetchReward`, `GiveCommonModuleReward`, `GiveRareModuleReward`, `GuardianRespec`, `FreeGuardianRespec`, and `ClearActiveGuardianChipLoadout`.\n\nThe same metadata declares `TowerBuddyAbility` (type #1031) with seven fields, eight methods, and three properties. Its fields include `count`, `countMax`, `duration`, `cooldown`, `durationRemaining`, `cooldownRemaining`, and `oneTimeAbilityReady`; reviewed methods include `UpdateAbility`, `ResetTimer`, `SetCooldownRemaining`, and `UpdateTimer(deltaTime: System.Single)`.\n\n## Evidence\n\n- `GRE/2/12_guardians.json`, type indices #1030 and #1031.\n- `GRE/AUDIT/25_domain_12_guardians_initial_audit.md`, section 3, TowerBuddy core records.\n- `GRE/AUDIT/26_domain_12_guardians_ui_and_generated_records.md`, section 2, generated records #1010–#1029.\n\n## Limitations\n\n- No method bodies or complete call graph are present; movement, ability activation, effect, cooldown, targeting, and reward formulas are not established.\n- The daily-limit-named fields and reward aggregation methods do not verify actual caps or rewards.\n- The 20 generated records #1010–#1029 are compiler-generated closures/coroutines associated with TowerBuddy methods, not separate gameplay entities or independent mechanics.\n- Shared `Main` type #618 is not included as a Guardian-specific claim because it is cross-domain.\n- GRE metadata format v39 is not a game release/build version.\n",
+        "parsedFields": {
+          "claimId": "CLM-D12-GRE-005",
+          "sourceDomain": "Guardians",
+          "claimType": "OBJECTIVE",
+          "sourceVerificationLabel": "VERIFIED (source-scoped; declaration surface only)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 12 Guardians",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/12_guardians.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 12 Guardians\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 12 Guardians\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/12_guardians.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/12_guardians.json`\n  - `GRE/2/12_guardians.md`\n  - `GRE/AUDIT/25_domain_12_guardians_initial_audit.md`\n  - `GRE/AUDIT/26_domain_12_guardians_ui_and_generated_records.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: The exact TestAccount source commit and JSON blob identity are pinned. The complete 65-record JSON was parsed; the audit files document the selected Guardian UI and TowerBuddy signature review.\n\n## What this source supports\n\n- The 65 type records and their field, method, property, token, and offset metadata.\n- Exact ChipType member labels.\n- Guardian preset, chip manager, UI, TowerBuddy, and TowerBuddyAbility declaration surfaces.\n- The selected resolved signatures and limitations recorded in GRE Audits 25 and 26.\n\n## What this source does not support\n\n- Native method-body logic, call order, or current live-game behavior.\n- Verified numeric enum assignments or decoded constant values.\n- Actual Guardian unlock prices, chip costs, benefit formulas, slot limits, respec rules, drop probabilities, reward caps, or ability effects.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D12-GRE-005-tower-buddy-ability-declarations.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-12814ced371208405d069127",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-GRE-005",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "TowerBuddy component and TowerBuddyAbility declarations",
+        "claim": "The inspected GRE metadata declares `TowerBuddy` (type #1030), deriving from `UnityEngine.MonoBehaviour`, with 61 fields, 68 methods, and 6 properties. Its fields include references named for Rush, Scare, Steal, Catch, Attack, Ally, Fetch, Summon, Scout, and Repair abilities; movement/presentation state; fetch reward records; and daily-limit-named constants. Reviewed methods include `StartLazyMovement`, `StopLazyMovement`, `UpdateAbilityTimers(deltaTime: System.Single)`, `AbilityRoutine()`, `OnRoundStart`, `OnRoundEnd`, `TriggerSummon`, `TriggerSteal`, `TriggerAttack`, `TryCatch`, `TriggerRepair`, `TriggerFetch`, the four `GetTotal*InLast24Hours` methods for gems/medals/rare modules/common modules, `GiveFetchReward`, `GiveCommonModuleReward`, `GiveRareModuleReward`, `GuardianRespec`, `FreeGuardianRespec`, and `ClearActiveGuardianChipLoadout`.\n\nThe same metadata declares `TowerBuddyAbility` (type #1031) with seven fields, eight methods, and three properties. Its fields include `count`, `countMax`, `duration`, `cooldown`, `durationRemaining`, `cooldownRemaining`, and `oneTimeAbilityReady`; reviewed methods include `UpdateAbility`, `ResetTimer`, `SetCooldownRemaining`, and `UpdateTimer(deltaTime: System.Single)`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "8b7be6a31498ac53a364c8bea6e899eb63eae6a3c212cbc5bec9875a156bf5a9"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 8
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-12814ced371208405d069127",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW with SDK Guardian chip/ability and reward models: the GRE candidate records class/interface declarations, not effects, reward caps, or mechanics. Generated closures are retained as scaffolding context, not separate claims.",
+      "canonical": {
+        "claimId": "CLM-D12-GRE-005",
+        "domain": "guardians",
+        "subject": "TowerBuddy component and TowerBuddyAbility declarations",
+        "claim": "The inspected GRE metadata declares TowerBuddy (type #1030), deriving from UnityEngine.MonoBehaviour, with 61 fields, 68 methods, and 6 properties. Its fields include references named for Rush, Scare, Steal, Catch, Attack, Ally, Fetch, Summon, Scout, and Repair abilities; movement/presentation state; fetch reward records; and daily-limit-named constants. Reviewed methods include StartLazyMovement, StopLazyMovement, UpdateAbilityTimers(deltaTime: System.Single), AbilityRoutine(), OnRoundStart, OnRoundEnd, TriggerSummon, TriggerSteal, TriggerAttack, TryCatch, TriggerRepair, TriggerFetch, the four GetTotal*InLast24Hours methods for gems/medals/rare modules/common modules, GiveFetchReward, GiveCommonModuleReward, GiveRareModuleReward, GuardianRespec, FreeGuardianRespec, and ClearActiveGuardianChipLoadout. The same metadata declares TowerBuddyAbility (type #1031) with seven fields, eight methods, and three properties. Its fields include count, countMax, duration, cooldown, durationRemaining, cooldownRemaining, and oneTimeAbilityReady; reviewed methods include UpdateAbility, ResetTimer, SetCooldownRemaining, and UpdateTimer(deltaTime: System.Single).",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "GRE/2/12_guardians.json type records #1030 and #1031 contain the listed field, method, and property declarations. GRE/AUDIT/25_domain_12_guardians_initial_audit.md section 3 and GRE/AUDIT/26_domain_12_guardians_ui_and_generated_records.md section 2 document the TowerBuddy records and generated closures.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "relatedClaims": [],
+        "relationships": [],
+        "limitations": [
+          "No method bodies or complete call graph are present; movement, ability activation, effect, cooldown, targeting, and reward formulas are not established.",
+          "The daily-limit-named fields and reward aggregation methods do not verify actual caps or rewards.",
+          "The 20 generated records #1010–#1029 are compiler-generated closures/coroutines associated with TowerBuddy methods, not separate gameplay entities or independent mechanics.",
+          "Shared Main type #618 is not included as a Guardian-specific claim because it is cross-domain.",
+          "GRE metadata format v39 is not a game release/build version."
+        ]
+      }
+    }
+  }
+}

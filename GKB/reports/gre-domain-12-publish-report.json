@@ -1,0 +1,129 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-11-30T17:31:13.060Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 5,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D12-GRE-001",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-GRE-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-GRE-001",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "GRE ChipType enum member declarations",
+        "claim": "The inspected GRE metadata declares ChipType (type #412), an enum-style record deriving from System.Int32, with member labels None, Steal, Catch, Attack, Scare, Rush, Ally, Fetch, Summon, Scout, and Repair. This claim asserts the presence of these member labels only. Numeric assignments remain decoded candidates and are not asserted.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "d7f7659c2fed61514038004cfbb3a33b3d84154e418be50025e8c22a58b2c9ae"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 15
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D12-GRE-002",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-GRE-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-GRE-002",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "GuardianPresetData and GuardianPresetsUI declarations",
+        "claim": "The inspected GRE metadata declares GuardianPresetData (type #400) with six fields and six properties: unlocked, chipSlot, presetName, chipLevel, slotsUnlocked, and skinIndex. Getter/setter declarations exist for all six properties. Resolved types include Boolean for Unlocked, String for PresetName, and Int32 for SlotsUnlocked and SkinIndex; the types for ChipSlot and ChipLevel remain unresolved. The type also declares CreateDefault(index: System.Int32): GuardianPresetData and Reset(). The same metadata declares GuardianPresetsUI (type #414) with five fields, five methods, and a GuildData property. Its reviewed methods include UpdateGuardianPresetsUI(), Button_SelectPreset(index: System.Int32), and Button_HoldPreset(index: System.Int32).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "091ab6d31455c8fa8c34f7216976116c48ac0f1911affc9394420004fb7e5d58"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D12-GRE-003",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-GRE-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-GRE-003",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "GuardianChips manager fields, properties, and method declarations",
+        "claim": "The inspected GRE metadata declares GuardianChips (type #413) with seven fields, 16 methods, and two properties: GuildData and GuardianSlotsAvailable. Reviewed method declarations include GetCostToUpgradeBenefit(benefitIndex: System.Int32, currentLevel: System.Int32): System.Int32, CalculateTotalCostSpentForBenefit(benefitIndex: System.Int32, currentLevel: System.Int32): System.Int32, ResetGuardianChip(chipIndex: System.Int32), CalculateTotalBitsSpentOnGuardianChipsAndSlots(): System.Int32, CalculateChipValues(), GetChipBenefitString(benefitIndex: System.Int32): System.String, GetNewSlotCost(): System.Int32, both GetBitsSpentOnSlotUnlocks overloads, and GetTotalBitsSpentOnGuardianPreset(preset: GuardianPresetData): System.Int32. The fields include modifier names/descriptions/icons, chip benefit data, benefit names/costs, and maximum chip levels.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "f9587433fdbab14ec9b11d439da8194ff5a10aa2fd38ff6906c17fecb219622a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D12-GRE-004",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-GRE-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-GRE-004",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "Guardian chip, slot, modifier, and respec UI declarations",
+        "claim": "The inspected GRE metadata declares several Guardian UI/controller types: BuddyModifierDetails (type #401) with 14 fields, 12 methods, and 3 properties; ChipTileUI (type #408) with 8 fields and 10 methods; GuildBuddySlotUI (type #420) with 9 fields and 8 methods; GuildBuddyUI (type #422) with 10 fields, 14 methods, and 4 properties; and RespecGuardianUI (type #853) with 7 fields, 3 methods, and one Main property. Reviewed signatures include BuddyModifierDetails.OnOpen(chipIndex: System.Int32), UpdateDropTable(), UpdateChipDetails(), Button_UpgradeChip(buttonIndex: System.Int32); ChipTileUI.SetUnlocked, SetTileInfo, SetName, SetIcon, ToggleCheckmark, ToggleNotification, AddButtonListener; GuildBuddySlotUI.SetEquippedName, SetEquippedIcon, SetEquipped, SetUnequipped, SetLocked, SetUnlockable(coinCost: System.String, isButtonInteractable: System.Boolean); GuildBuddyUI.Button_UnlockGuardian, Button_EquipChip, Button_UnequipSlot, Button_BuyChipSlot, Button_UpgradeChip, DoSlotUnlock; and RespecGuardianUI.RespecGuardianPanelOpen().",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "38466c7bce850d5f1f21ad99a007935392673fecdb9e4af0de611ca5cf69c8af"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D12-GRE-005",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-GRE-005.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-GRE-005",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "TowerBuddy component and TowerBuddyAbility declarations",
+        "claim": "The inspected GRE metadata declares TowerBuddy (type #1030), deriving from UnityEngine.MonoBehaviour, with 61 fields, 68 methods, and 6 properties. Its fields include references named for Rush, Scare, Steal, Catch, Attack, Ally, Fetch, Summon, Scout, and Repair abilities; movement/presentation state; fetch reward records; and daily-limit-named constants. Reviewed methods include StartLazyMovement, StopLazyMovement, UpdateAbilityTimers(deltaTime: System.Single), AbilityRoutine(), OnRoundStart, OnRoundEnd, TriggerSummon, TriggerSteal, TriggerAttack, TryCatch, TriggerRepair, TriggerFetch, the four GetTotal*InLast24Hours methods for gems/medals/rare modules/common modules, GiveFetchReward, GiveCommonModuleReward, GiveRareModuleReward, GuardianRespec, FreeGuardianRespec, and ClearActiveGuardianChipLoadout. The same metadata declares TowerBuddyAbility (type #1031) with seven fields, eight methods, and three properties. Its fields include count, countMax, duration, cooldown, durationRemaining, cooldownRemaining, and oneTimeAbilityReady; reviewed methods include UpdateAbility, ResetTimer, SetCooldownRemaining, and UpdateTimer(deltaTime: System.Single).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "8b7be6a31498ac53a364c8bea6e899eb63eae6a3c212cbc5bec9875a156bf5a9"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 8
+      }
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "claimId": "CLM-D12-GRE-003",
+  "domain": "guardians",
+  "subject": "GuardianChips manager fields, properties, and method declarations",
+  "claim": "The inspected GRE metadata declares GuardianChips (type #413) with seven fields, 16 methods, and two properties: GuildData and GuardianSlotsAvailable. Reviewed method declarations include GetCostToUpgradeBenefit(benefitIndex: System.Int32, currentLevel: System.Int32): System.Int32, CalculateTotalCostSpentForBenefit(benefitIndex: System.Int32, currentLevel: System.Int32): System.Int32, ResetGuardianChip(chipIndex: System.Int32), CalculateTotalBitsSpentOnGuardianChipsAndSlots(): System.Int32, CalculateChipValues(), GetChipBenefitString(benefitIndex: System.Int32): System.String, GetNewSlotCost(): System.Int32, both GetBitsSpentOnSlotUnlocks overloads, and GetTotalBitsSpentOnGuardianPreset(preset: GuardianPresetData): System.Int32. The fields include modifier names/descriptions/icons, chip benefit data, benefit names/costs, and maximum chip levels.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 12 Guardians",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/12_guardians.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "GRE/2/12_guardians.json type #413 contains seven fields, 16 methods, two properties, and the listed signatures. GRE/AUDIT/25_domain_12_guardians_initial_audit.md section 2 records the same interface surface.",
+      "limitations": [
+        "The declarations do not disclose formulas, resource units, exact costs, caps, reset effects, or method invocation order.",
+        "Method and field names do not establish live-game chip benefit values or slot unlock costs.",
+        "GRE metadata format v39 is not a game release/build version."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "The declarations do not disclose formulas, resource units, exact costs, caps, reset effects, or method invocation order.",
+    "Method and field names do not establish live-game chip benefit values or slot unlock costs.",
+    "GRE metadata format v39 is not a game release/build version."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D12-GRE-003",
+      "domainSourceLabel": "Guardians",
+      "domainCandidate": "guardians",
+      "domainCandidates": [
+        "guardians"
+      ],
+      "domainLabel": "12 Guardians",
+      "subject": "GuardianChips manager fields, properties, and method declarations",
+      "claimText": "The inspected GRE metadata declares `GuardianChips` (type #413) with seven fields, 16 methods, and two properties: `GuildData` and `GuardianSlotsAvailable`. Reviewed method declarations include `GetCostToUpgradeBenefit(benefitIndex: System.Int32, currentLevel: System.Int32): System.Int32`, `CalculateTotalCostSpentForBenefit(benefitIndex: System.Int32, currentLevel: System.Int32): System.Int32`, `ResetGuardianChip(chipIndex: System.Int32)`, `CalculateTotalBitsSpentOnGuardianChipsAndSlots(): System.Int32`, `CalculateChipValues()`, `GetChipBenefitString(benefitIndex: System.Int32): System.String`, `GetNewSlotCost(): System.Int32`, both `GetBitsSpentOnSlotUnlocks` overloads, and `GetTotalBitsSpentOnGuardianPreset(preset: GuardianPresetData): System.Int32`.\n\nThe fields include modifier names/descriptions/icons, chip benefit data, benefit names/costs, and maximum chip levels.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED (source-scoped; declaration surface only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "`GRE/2/12_guardians.json`, type #413, fields, methods, and properties.",
+        "`GRE/AUDIT/25_domain_12_guardians_initial_audit.md`, section 2, GuardianChips."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The declarations do not disclose formulas, resource units, exact costs, caps, reset effects, or method invocation order.",
+        "Method and field names do not establish live-game chip benefit values or slot unlock costs.",
+        "GRE metadata format v39 is not a game release/build version."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D12-GRE-003-guardian-chips-manager-declarations.md",
+        "rawMarkdown": "# Claim — GuardianChips manager interface declarations\n\n- Claim ID: `CLM-D12-GRE-003`\n- Domain: Guardians\n- Subject: GuardianChips manager fields, properties, and method declarations\n- Claim type: OBJECTIVE\n- Verification status: VERIFIED (source-scoped; declaration surface only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `GuardianChips` (type #413) with seven fields, 16 methods, and two properties: `GuildData` and `GuardianSlotsAvailable`. Reviewed method declarations include `GetCostToUpgradeBenefit(benefitIndex: System.Int32, currentLevel: System.Int32): System.Int32`, `CalculateTotalCostSpentForBenefit(benefitIndex: System.Int32, currentLevel: System.Int32): System.Int32`, `ResetGuardianChip(chipIndex: System.Int32)`, `CalculateTotalBitsSpentOnGuardianChipsAndSlots(): System.Int32`, `CalculateChipValues()`, `GetChipBenefitString(benefitIndex: System.Int32): System.String`, `GetNewSlotCost(): System.Int32`, both `GetBitsSpentOnSlotUnlocks` overloads, and `GetTotalBitsSpentOnGuardianPreset(preset: GuardianPresetData): System.Int32`.\n\nThe fields include modifier names/descriptions/icons, chip benefit data, benefit names/costs, and maximum chip levels.\n\n## Evidence\n\n- `GRE/2/12_guardians.json`, type #413, fields, methods, and properties.\n- `GRE/AUDIT/25_domain_12_guardians_initial_audit.md`, section 2, GuardianChips.\n\n## Limitations\n\n- The declarations do not disclose formulas, resource units, exact costs, caps, reset effects, or method invocation order.\n- Method and field names do not establish live-game chip benefit values or slot unlock costs.\n- GRE metadata format v39 is not a game release/build version.\n",
+        "parsedFields": {
+          "claimId": "CLM-D12-GRE-003",
+          "sourceDomain": "Guardians",
+          "claimType": "OBJECTIVE",
+          "sourceVerificationLabel": "VERIFIED (source-scoped; declaration surface only)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 12 Guardians",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/12_guardians.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 12 Guardians\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 12 Guardians\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/12_guardians.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/12_guardians.json`\n  - `GRE/2/12_guardians.md`\n  - `GRE/AUDIT/25_domain_12_guardians_initial_audit.md`\n  - `GRE/AUDIT/26_domain_12_guardians_ui_and_generated_records.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: The exact TestAccount source commit and JSON blob identity are pinned. The complete 65-record JSON was parsed; the audit files document the selected Guardian UI and TowerBuddy signature review.\n\n## What this source supports\n\n- The 65 type records and their field, method, property, token, and offset metadata.\n- Exact ChipType member labels.\n- Guardian preset, chip manager, UI, TowerBuddy, and TowerBuddyAbility declaration surfaces.\n- The selected resolved signatures and limitations recorded in GRE Audits 25 and 26.\n\n## What this source does not support\n\n- Native method-body logic, call order, or current live-game behavior.\n- Verified numeric enum assignments or decoded constant values.\n- Actual Guardian unlock prices, chip costs, benefit formulas, slot limits, respec rules, drop probabilities, reward caps, or ability effects.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D12-GRE-003-guardian-chips-manager-declarations.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-11c6933b5fb20ef767bbae70",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-GRE-003",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "GuardianChips manager fields, properties, and method declarations",
+        "claim": "The inspected GRE metadata declares `GuardianChips` (type #413) with seven fields, 16 methods, and two properties: `GuildData` and `GuardianSlotsAvailable`. Reviewed method declarations include `GetCostToUpgradeBenefit(benefitIndex: System.Int32, currentLevel: System.Int32): System.Int32`, `CalculateTotalCostSpentForBenefit(benefitIndex: System.Int32, currentLevel: System.Int32): System.Int32`, `ResetGuardianChip(chipIndex: System.Int32)`, `CalculateTotalBitsSpentOnGuardianChipsAndSlots(): System.Int32`, `CalculateChipValues()`, `GetChipBenefitString(benefitIndex: System.Int32): System.String`, `GetNewSlotCost(): System.Int32`, both `GetBitsSpentOnSlotUnlocks` overloads, and `GetTotalBitsSpentOnGuardianPreset(preset: GuardianPresetData): System.Int32`.\n\nThe fields include modifier names/descriptions/icons, chip benefit data, benefit names/costs, and maximum chip levels.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "f9587433fdbab14ec9b11d439da8194ff5a10aa2fd38ff6906c17fecb219622a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-11c6933b5fb20ef767bbae70",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW with SDK upgrade/slot-cost claims: approve the GRE manager interface declarations only; no formulas, resource units, costs, or caps are inferred.",
+      "canonical": {
+        "claimId": "CLM-D12-GRE-003",
+        "domain": "guardians",
+        "subject": "GuardianChips manager fields, properties, and method declarations",
+        "claim": "The inspected GRE metadata declares GuardianChips (type #413) with seven fields, 16 methods, and two properties: GuildData and GuardianSlotsAvailable. Reviewed method declarations include GetCostToUpgradeBenefit(benefitIndex: System.Int32, currentLevel: System.Int32): System.Int32, CalculateTotalCostSpentForBenefit(benefitIndex: System.Int32, currentLevel: System.Int32): System.Int32, ResetGuardianChip(chipIndex: System.Int32), CalculateTotalBitsSpentOnGuardianChipsAndSlots(): System.Int32, CalculateChipValues(), GetChipBenefitString(benefitIndex: System.Int32): System.String, GetNewSlotCost(): System.Int32, both GetBitsSpentOnSlotUnlocks overloads, and GetTotalBitsSpentOnGuardianPreset(preset: GuardianPresetData): System.Int32. The fields include modifier names/descriptions/icons, chip benefit data, benefit names/costs, and maximum chip levels.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "GRE/2/12_guardians.json type #413 contains seven fields, 16 methods, two properties, and the listed signatures. GRE/AUDIT/25_domain_12_guardians_initial_audit.md section 2 records the same interface surface.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "relatedClaims": [],
+        "relationships": [],
+        "limitations": [
+          "The declarations do not disclose formulas, resource units, exact costs, caps, reset effects, or method invocation order.",
+          "Method and field names do not establish live-game chip benefit values or slot unlock costs.",
+          "GRE metadata format v39 is not a game release/build version."
+        ]
+      }
+    }
+  }
+}
