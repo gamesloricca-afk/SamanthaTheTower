@@ -1,0 +1,188 @@
+{
+  "claimId": "CLM-D09-SDK-002",
+  "domain": "modules",
+  "subject": "Module sub-effect slot 8 opening level — community-guide position",
+  "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph preserves a community-guide assertion that `module.subEffect.slot8` opens at level 242. Its raw provenance is `origin: wiki`, ref `The Tower: Early Game Tower Guide (community, 2026-08)`, verifiedAt `2026-08-18`, readAgainstVersion `v28.3.0`. This is retained as the guide's reported value, not adopted as the live-game value.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "CONFLICTING",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "The Tower: Early Game Tower Guide (community, 2026-08), as cited by TheTowerSDK 0.14.1",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+      "sourceVersion": "Community guide dated 2026-08 as cited in thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3; raw origin wiki; verifiedAt 2026-08-18; readAgainstVersion v28.3.0; direct guide URL not recorded",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "SDK assertion `sdk-graph-node-000047-assertion-015` records subject `module.subEffect.slot8`, predicate `opensAtLevel`, value 242, raw origin `wiki`, ref `The Tower: Early Game Tower Guide (community, 2026-08)`, verifiedAt 2026-08-18, readAgainstVersion v28.3.0. The direct guide URL is not recorded in the SDK provenance; the citation is preserved in `src/knowledge/compartments/modules.ts` at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. The same graph separately records the SDK code/reference-model value 241 as assertion 014.",
+      "limitations": [
+        "These are source-specific statements in the pinned TheTowerSDK knowledge graph, not independently verified live-game mechanics.",
+        "The SDK source comment's repo-owner confirmation is retained as context; the underlying in-game test or native implementation was not independently inspected here.",
+        "SDK readAgainstVersion v28.3.0 is source context and is not assigned to applicableGameVersion.",
+        "The two source values remain separate and unresolved; no winner is selected."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "The Tower: Early Game Tower Guide (community, 2026-08)",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-18",
+      "rawOrigin": "wiki",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "wiki"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D09-SDK-001"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This records the community guide's cited value only; the guide's direct URL and original page snapshot are not present in the SDK provenance.",
+    "The value is not independently verified as live-game behavior.",
+    "The competing SDK code/reference-model value 241 is preserved in CLM-D09-SDK-001."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "module.subEffect.slot8",
+      "predicate": "opensAtLevel",
+      "value": 242,
+      "provenance": {
+        "origin": "wiki",
+        "ref": "The Tower: Early Game Tower Guide (community, 2026-08)",
+        "verifiedAt": "2026-08-18",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "contradicted"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000047-assertion-015",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000047",
+      "sourceNodeId": "module.subEffect",
+      "sourceAssertionIndex": 14,
+      "subject": "module.subEffect.slot8",
+      "predicate": "opensAtLevel",
+      "value": 242,
+      "claimPreview": "opensAtLevel = 242",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "contradicted",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "The Tower: Early Game Tower Guide (community, 2026-08)",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-18",
+        "rawOrigin": "wiki",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "wiki"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "module.subEffect.slot8",
+        "predicate": "opensAtLevel",
+        "value": 242,
+        "provenance": {
+          "origin": "wiki",
+          "ref": "The Tower: Early Game Tower Guide (community, 2026-08)",
+          "verifiedAt": "2026-08-18",
+          "readAgainstVersion": "v28.3.0"
+        },
+        "verification": "contradicted"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "CONFLICTING — preserve the cited community-guide value 242 as a separate source position against the SDK code/reference-model value 241; do not resolve.",
+      "claimId": "CLM-D09-SDK-002",
+      "domain": "modules",
+      "subject": "Module sub-effect slot 8 opening level — community-guide position",
+      "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph preserves a community-guide assertion that `module.subEffect.slot8` opens at level 242. Its raw provenance is `origin: wiki`, ref `The Tower: Early Game Tower Guide (community, 2026-08)`, verifiedAt `2026-08-18`, readAgainstVersion `v28.3.0`. This is retained as the guide's reported value, not adopted as the live-game value.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-11-30",
+      "verificationStatus": "CONFLICTING",
+      "applicableGameVersion": null,
+      "evidence": "SDK assertion `sdk-graph-node-000047-assertion-015` records subject `module.subEffect.slot8`, predicate `opensAtLevel`, value 242, raw origin `wiki`, ref `The Tower: Early Game Tower Guide (community, 2026-08)`, verifiedAt 2026-08-18, readAgainstVersion v28.3.0. The direct guide URL is not recorded in the SDK provenance; the citation is preserved in `src/knowledge/compartments/modules.ts` at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. The same graph separately records the SDK code/reference-model value 241 as assertion 014.",
+      "sourceName": "The Tower: Early Game Tower Guide (community, 2026-08), as cited by TheTowerSDK 0.14.1",
+      "sourceType": "COMMUNITY",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+      "sourceVersion": "Community guide dated 2026-08 as cited in thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3; raw origin wiki; verifiedAt 2026-08-18; readAgainstVersion v28.3.0; direct guide URL not recorded",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "These are source-specific statements in the pinned TheTowerSDK knowledge graph, not independently verified live-game mechanics.",
+        "The SDK source comment's repo-owner confirmation is retained as context; the underlying in-game test or native implementation was not independently inspected here.",
+        "SDK readAgainstVersion v28.3.0 is source context and is not assigned to applicableGameVersion.",
+        "The two source values remain separate and unresolved; no winner is selected."
+      ],
+      "limitations": [
+        "This records the community guide's cited value only; the guide's direct URL and original page snapshot are not present in the SDK provenance.",
+        "The value is not independently verified as live-game behavior.",
+        "The competing SDK code/reference-model value 241 is preserved in CLM-D09-SDK-001."
+      ],
+      "relatedClaims": [
+        "CLM-D09-SDK-001"
+      ],
+      "relationships": [],
+      "conflict": {
+        "conflictId": "CNF-D09-MODULE-SUBEFFECT-SLOT8-LEVEL",
+        "relatedClaimIds": [
+          "CLM-D09-SDK-001"
+        ],
+        "status": "OPEN",
+        "note": "The pinned SDK knowledge graph also records a code/reference-model value of 241 for the same subject and predicate. Keep both source positions; no winner selected."
+      }
+    }
+  },
+  "conflict": {
+    "conflictId": "CNF-D09-MODULE-SUBEFFECT-SLOT8-LEVEL",
+    "relatedClaimIds": [
+      "CLM-D09-SDK-001"
+    ],
+    "status": "OPEN",
+    "note": "The pinned SDK knowledge graph also records a code/reference-model value of 241 for the same subject and predicate. Keep both source positions; no winner selected."
+  }
+}
