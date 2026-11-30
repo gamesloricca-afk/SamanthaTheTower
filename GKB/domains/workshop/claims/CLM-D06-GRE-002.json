@@ -1,0 +1,171 @@
+{
+  "claimId": "CLM-D06-GRE-002",
+  "domain": "workshop",
+  "subject": "WorkshopPanelTabs named labels",
+  "claim": "The Domain 06 GRE metadata declares four WorkshopPanelTabs labels: Attack, Defense, Utility, and UltimateWeapon.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 06 Workshop",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "GRE/1/06_workshop.json, type WorkshopPanelTabs (type index 1047); GRE/1/06_workshop.md, WorkshopPanelTabs section; GRE/AUDIT/07_domain_06_workshop.md section 2; GRE/AUDIT/45_domain_06_workshop_complete_structural_inventory.md.",
+      "limitations": [
+        "The decoded numeric assignments 0–3 are candidates and are not asserted here. The panel labels are not interchangeable with the nine `UpgradeType` categories. Exact UI navigation, category-to-tab mapping, visibility, and player eligibility are not established. The metadata format v39 is not a verified game release/build."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "VERIFIED applies only to the four named panel-label declarations in this GRE metadata export.",
+    "Decoded numeric assignments 0–3 are candidates and are not asserted as verified values.",
+    "WorkshopPanelTabs labels are not interchangeable with the nine UpgradeType categories; exact UI navigation, category mapping, visibility, and player eligibility are not established.",
+    "GRE metadata format v39 is not a game release/build version; applicableGameVersion remains null."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D06-GRE-002",
+      "domainSourceLabel": "06 — Workshop",
+      "domainCandidate": "workshop",
+      "domainCandidates": [
+        "workshop"
+      ],
+      "domainLabel": "06 Workshop",
+      "subject": "WorkshopPanelTabs named labels",
+      "claimText": "The Domain 06 GRE metadata declares four `WorkshopPanelTabs` labels: `Attack`, `Defense`, `Utility`, and `UltimateWeapon`.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "Exact source: `GRE/1/06_workshop.json`, type `WorkshopPanelTabs` (type index 1047).",
+        "Companion export: `GRE/1/06_workshop.md`, section `WorkshopPanelTabs`.",
+        "Audit: `GRE/AUDIT/07_domain_06_workshop.md`, section 2.",
+        "Structural inventory: `GRE/AUDIT/45_domain_06_workshop_complete_structural_inventory.md`.",
+        "Evidence form: extracted type/enum member declarations."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The decoded numeric assignments 0–3 are candidates and are not asserted here. The panel labels are not interchangeable with the nine `UpgradeType` categories. Exact UI navigation, category-to-tab mapping, visibility, and player eligibility are not established. The metadata format v39 is not a verified game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D06-GRE-002-workshop-panel-tabs.md",
+        "rawMarkdown": "# Claim — WorkshopPanelTabs declarations\n\n- Claim ID: `CLM-D06-GRE-002`\n- Domain: 06 — Workshop\n- Subject: WorkshopPanelTabs named labels\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declaration only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe Domain 06 GRE metadata declares four `WorkshopPanelTabs` labels: `Attack`, `Defense`, `Utility`, and `UltimateWeapon`.\n\n## Evidence\n\n- Exact source: `GRE/1/06_workshop.json`, type `WorkshopPanelTabs` (type index 1047).\n- Companion export: `GRE/1/06_workshop.md`, section `WorkshopPanelTabs`.\n- Audit: `GRE/AUDIT/07_domain_06_workshop.md`, section 2.\n- Structural inventory: `GRE/AUDIT/45_domain_06_workshop_complete_structural_inventory.md`.\n- Evidence form: extracted type/enum member declarations.\n\n## Limitations\n\nThe decoded numeric assignments 0–3 are candidates and are not asserted here. The panel labels are not interchangeable with the nine `UpgradeType` categories. Exact UI navigation, category-to-tab mapping, visibility, and player eligibility are not established. The metadata format v39 is not a verified game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D06-GRE-002",
+          "sourceDomain": "06 — Workshop",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+          "metadataVersion": "v39",
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 06 Workshop",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+          "sourceVersion": null,
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE metadata export (format v39), Domain 06 Workshop\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 06 Workshop\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/06_workshop.json`\n  - `GRE/1/06_workshop.md`\n  - `GRE/AUDIT/07_domain_06_workshop.md`\n  - `GRE/AUDIT/45_domain_06_workshop_complete_structural_inventory.md`\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 06 JSON export.\n- Structural inventory counts and the exact named declarations described in the Domain 06 audit.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime execution order, cost formulas, rounding, caps, stacking, or purchase/respec conditions from names alone.\n- A verified game release/build number.\n- Treating decoded candidate defaults as verified gameplay values.\n- Treating player-state field declarations as universal upgrade mechanics or actual player account values.\n\n## Related records\n\n- Claims: `CLM-D06-GRE-001` through `CLM-D06-GRE-005`\n- Audit: `GRE/AUDIT/07_domain_06_workshop.md`\n- Structural inventory: `GRE/AUDIT/45_domain_06_workshop_complete_structural_inventory.md`\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D06-GRE-002-workshop-panel-tabs.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-57e90cf90d823d45ba90012a",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D06-GRE-002",
+        "domainCandidates": [
+          "workshop"
+        ],
+        "subject": "WorkshopPanelTabs named labels",
+        "claim": "The Domain 06 GRE metadata declares four `WorkshopPanelTabs` labels: `Attack`, `Defense`, `Utility`, and `UltimateWeapon`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop": "7fad8f17acac68835f1a1c40b5734e9f80b6c6572497110ed17ae3d8fc81d367"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-57e90cf90d823d45ba90012a",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — narrow, source-scoped GRE declaration fact. VERIFIED applies only to the extracted metadata declarations; no gameplay behavior or formula is inferred.",
+      "canonical": {
+        "claimId": "CLM-D06-GRE-002",
+        "domain": "workshop",
+        "subject": "WorkshopPanelTabs named labels",
+        "claim": "The Domain 06 GRE metadata declares four WorkshopPanelTabs labels: Attack, Defense, Utility, and UltimateWeapon.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "GRE/1/06_workshop.json, type WorkshopPanelTabs (type index 1047); GRE/1/06_workshop.md, WorkshopPanelTabs section; GRE/AUDIT/07_domain_06_workshop.md section 2; GRE/AUDIT/45_domain_06_workshop_complete_structural_inventory.md.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "relatedClaims": [],
+        "limitations": [
+          "VERIFIED applies only to the four named panel-label declarations in this GRE metadata export.",
+          "Decoded numeric assignments 0–3 are candidates and are not asserted as verified values.",
+          "WorkshopPanelTabs labels are not interchangeable with the nine UpgradeType categories; exact UI navigation, category mapping, visibility, and player eligibility are not established.",
+          "GRE metadata format v39 is not a game release/build version; applicableGameVersion remains null."
+        ]
+      }
+    }
+  }
+}

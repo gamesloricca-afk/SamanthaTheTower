@@ -1,0 +1,171 @@
+{
+  "claimId": "CLM-D06-GRE-003",
+  "domain": "workshop",
+  "subject": "Main workshop cost and multi-buy interfaces",
+  "claim": "The Domain 06 GRE metadata declares workshop-related cost and multi-buy interfaces on Main, including AddUpgradeCostMultiplier, GetUpgradeCostMultiplier, MultBuyCalc, MultBuySpecial, and separate cost-calculation methods for Attack, Defense, Utility, and Workshop upgrades.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 06 Workshop",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "GRE/1/06_workshop.json, type Main (type index 618); GRE/1/06_workshop.md, Main section; GRE/AUDIT/07_domain_06_workshop.md section 3; GRE/AUDIT/45_domain_06_workshop_complete_structural_inventory.md.",
+      "limitations": [
+        "Method names and signatures do not establish any cost formula, exponent behavior, rounding, max-buy calculation, transaction order, purchase eligibility, tier unlock rule, or free-upgrade interaction. Native method bodies and a complete call graph are not present in the inspected GRE evidence. The metadata format v39 is not a verified game release/build."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "VERIFIED applies only to the extracted method declarations and reviewed method names/signatures.",
+    "The declarations do not establish any cost formula, exponent behavior, rounding, max-buy calculation, transaction order, purchase eligibility, tier unlock rule, or free-upgrade interaction.",
+    "Native method bodies and a complete call graph are not present in the inspected GRE evidence.",
+    "GRE metadata format v39 is not a game release/build version; applicableGameVersion remains null."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D06-GRE-003",
+      "domainSourceLabel": "06 — Workshop",
+      "domainCandidate": "workshop",
+      "domainCandidates": [
+        "workshop"
+      ],
+      "domainLabel": "06 Workshop",
+      "subject": "Main workshop cost and multi-buy interfaces",
+      "claimText": "The Domain 06 GRE metadata declares workshop-related cost and multi-buy interfaces on `Main`, including `AddUpgradeCostMultiplier`, `GetUpgradeCostMultiplier`, `MultBuyCalc`, `MultBuySpecial`, and separate cost-calculation methods for Attack, Defense, Utility, and Workshop upgrades.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "Exact source: `GRE/1/06_workshop.json`, type `Main` (type index 618).",
+        "Companion export: `GRE/1/06_workshop.md`, section `Main`.",
+        "Audit: `GRE/AUDIT/07_domain_06_workshop.md`, section 3.",
+        "Structural inventory: `GRE/AUDIT/45_domain_06_workshop_complete_structural_inventory.md`; `Main` has 946 fields, 487 methods, and 62 properties.",
+        "Evidence form: extracted method declarations and the reviewed audit's method index."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "Method names and signatures do not establish any cost formula, exponent behavior, rounding, max-buy calculation, transaction order, purchase eligibility, tier unlock rule, or free-upgrade interaction. Native method bodies and a complete call graph are not present in the inspected GRE evidence. The metadata format v39 is not a verified game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D06-GRE-003-workshop-cost-and-multibuy-interfaces.md",
+        "rawMarkdown": "# Claim — Main workshop cost and multi-buy interface declarations\n\n- Claim ID: `CLM-D06-GRE-003`\n- Domain: 06 — Workshop\n- Subject: Main workshop cost and multi-buy interfaces\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declaration only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe Domain 06 GRE metadata declares workshop-related cost and multi-buy interfaces on `Main`, including `AddUpgradeCostMultiplier`, `GetUpgradeCostMultiplier`, `MultBuyCalc`, `MultBuySpecial`, and separate cost-calculation methods for Attack, Defense, Utility, and Workshop upgrades.\n\n## Evidence\n\n- Exact source: `GRE/1/06_workshop.json`, type `Main` (type index 618).\n- Companion export: `GRE/1/06_workshop.md`, section `Main`.\n- Audit: `GRE/AUDIT/07_domain_06_workshop.md`, section 3.\n- Structural inventory: `GRE/AUDIT/45_domain_06_workshop_complete_structural_inventory.md`; `Main` has 946 fields, 487 methods, and 62 properties.\n- Evidence form: extracted method declarations and the reviewed audit's method index.\n\n## Limitations\n\nMethod names and signatures do not establish any cost formula, exponent behavior, rounding, max-buy calculation, transaction order, purchase eligibility, tier unlock rule, or free-upgrade interaction. Native method bodies and a complete call graph are not present in the inspected GRE evidence. The metadata format v39 is not a verified game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D06-GRE-003",
+          "sourceDomain": "06 — Workshop",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+          "metadataVersion": "v39",
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 06 Workshop",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+          "sourceVersion": null,
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE metadata export (format v39), Domain 06 Workshop\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 06 Workshop\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/06_workshop.json`\n  - `GRE/1/06_workshop.md`\n  - `GRE/AUDIT/07_domain_06_workshop.md`\n  - `GRE/AUDIT/45_domain_06_workshop_complete_structural_inventory.md`\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 06 JSON export.\n- Structural inventory counts and the exact named declarations described in the Domain 06 audit.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime execution order, cost formulas, rounding, caps, stacking, or purchase/respec conditions from names alone.\n- A verified game release/build number.\n- Treating decoded candidate defaults as verified gameplay values.\n- Treating player-state field declarations as universal upgrade mechanics or actual player account values.\n\n## Related records\n\n- Claims: `CLM-D06-GRE-001` through `CLM-D06-GRE-005`\n- Audit: `GRE/AUDIT/07_domain_06_workshop.md`\n- Structural inventory: `GRE/AUDIT/45_domain_06_workshop_complete_structural_inventory.md`\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D06-GRE-003-workshop-cost-and-multibuy-interfaces.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-41bf300181f9229195a2e3e0",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D06-GRE-003",
+        "domainCandidates": [
+          "workshop"
+        ],
+        "subject": "Main workshop cost and multi-buy interfaces",
+        "claim": "The Domain 06 GRE metadata declares workshop-related cost and multi-buy interfaces on `Main`, including `AddUpgradeCostMultiplier`, `GetUpgradeCostMultiplier`, `MultBuyCalc`, `MultBuySpecial`, and separate cost-calculation methods for Attack, Defense, Utility, and Workshop upgrades.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop": "3cedbbad96b03ca08f7e02207e945b70094a2a9b00cc0760dedd8f8ff3a17cb3"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-41bf300181f9229195a2e3e0",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — narrow, source-scoped GRE declaration fact. VERIFIED applies only to the extracted metadata declarations; no gameplay behavior or formula is inferred.",
+      "canonical": {
+        "claimId": "CLM-D06-GRE-003",
+        "domain": "workshop",
+        "subject": "Main workshop cost and multi-buy interfaces",
+        "claim": "The Domain 06 GRE metadata declares workshop-related cost and multi-buy interfaces on Main, including AddUpgradeCostMultiplier, GetUpgradeCostMultiplier, MultBuyCalc, MultBuySpecial, and separate cost-calculation methods for Attack, Defense, Utility, and Workshop upgrades.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "GRE/1/06_workshop.json, type Main (type index 618); GRE/1/06_workshop.md, Main section; GRE/AUDIT/07_domain_06_workshop.md section 3; GRE/AUDIT/45_domain_06_workshop_complete_structural_inventory.md.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "relatedClaims": [],
+        "limitations": [
+          "VERIFIED applies only to the extracted method declarations and reviewed method names/signatures.",
+          "The declarations do not establish any cost formula, exponent behavior, rounding, max-buy calculation, transaction order, purchase eligibility, tier unlock rule, or free-upgrade interaction.",
+          "Native method bodies and a complete call graph are not present in the inspected GRE evidence.",
+          "GRE metadata format v39 is not a game release/build version; applicableGameVersion remains null."
+        ]
+      }
+    }
+  }
+}
