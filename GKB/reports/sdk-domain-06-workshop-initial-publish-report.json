@@ -1,0 +1,152 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-11-30T15:36:03.664Z",
+  "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 6,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D06-SDK-001",
+      "domain": "workshop",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop/claims/CLM-D06-SDK-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D06-SDK-001",
+        "domainCandidates": [
+          "workshop"
+        ],
+        "subject": "Base Workshop categories and purchase contexts in SDK knowledge graph",
+        "claim": "The pinned TheTowerSDK knowledge graph describes the base Workshop as three categories—Attack, Defense, and Utility. Its Wiki-derived Workshop Upgrades entry says coin purchases between rounds persist until a respec, while cash purchases made during a battle reset each battle.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop": "286051cdf466743680cd3eb57c62a3c20056747b18c22b3282648b0ef2fce44f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D06-SDK-002",
+      "domain": "workshop",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop/claims/CLM-D06-SDK-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D06-SDK-002",
+        "domainCandidates": [
+          "workshop"
+        ],
+        "subject": "Interest / Wave Workshop stat curve in SDK 0.14.1",
+        "claim": "In the pinned SDK's WORKSHOP_DATA table, Interest / Wave has levels 0 through 99: the level-0 row is 0%, the level-99 row is approximately 5.94%, and the curve increases by approximately 0.06 percentage points per purchased level (99 levels above the starting row).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop": "e4655027b823be630d93783e6b0b376f5f6a0de492cf936ff789c15e2757e09e"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D06-SDK-003",
+      "domain": "workshop",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop/claims/CLM-D06-SDK-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D06-SDK-003",
+        "domainCandidates": [
+          "workshop"
+        ],
+        "subject": "Interest / Wave formula and application description in SDK knowledge graph",
+        "claim": "The SDK's Wiki-derived Interest entry describes Interest as a percentage of cash held at the end of a wave and gives the expression (Current Cash + Cash/Wave × Cash Bonus) × Interest/Wave %. The same entry states that Interest applies after Cash/Wave and that Cash Bonus does not increase the Interest rate.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop": "bee8e4b7a14912c6d209fa53921235c480ac5c84873ef057da2f66af5a312668"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D06-SDK-004",
+      "domain": "workshop",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop/claims/CLM-D06-SDK-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D06-SDK-004",
+        "domainCandidates": [
+          "workshop"
+        ],
+        "subject": "Base Workshop SDK stat-table inventory and curve shapes",
+        "claim": "The pinned TheTowerSDK 0.14.1 base Workshop data contains 48 stat tables and a corresponding 48-entry WORKSHOP_IMPORT_CATALOG across Attack, Defense, and Utility. A scan of the 48 value curves identifies two decreasing curves (Shockwave Frequency and Wall Rebuild) and one non-monotonic curve (Knockback Force).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop": "ec4b04ea324cd541d41b76cafdd2d6463e6c9fc25dea50a1b047c4c6cbe2a380"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D06-SDK-005",
+      "domain": "workshop",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop/claims/CLM-D06-SDK-005.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D06-SDK-005",
+        "domainCandidates": [
+          "workshop"
+        ],
+        "subject": "Base Workshop SDK table row fields and terminal cost values",
+        "claim": "The pinned SDK represents each base Workshop stat as a level-indexed table whose rows contain value, cash, and coins fields. Level 0 is a real starting-value row. In the pinned table, the final row has a coin cost of 0 for all 48 stat tables, and 17 tables also have a final-row cash cost of 0.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop": "b17af79ad3e43526935ca0067f91d2e262c0789bbf6f34c0610784cf1f6e9c21"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D06-SDK-006",
+      "domain": "workshop",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop/claims/CLM-D06-SDK-006.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D06-SDK-006",
+        "domainCandidates": [
+          "workshop"
+        ],
+        "subject": "Selected base Workshop stat ceilings in SDK 0.14.1",
+        "claim": "The pinned SDK's base WORKSHOP_DATA table records these Workshop-only terminal values: Defense Percent 49.5, Thorns 99, Orbs 4, and Shockwave Frequency 14.0 seconds. These are terminal values in the SDK's Workshop tables, not asserted global stat caps.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop": "3d8676b8a489bf8a3574170bbb49cd7b281aa0fd3605697ef98bec1ebc205183"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    }
+  ]
+}
