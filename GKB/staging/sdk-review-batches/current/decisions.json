@@ -14,734 +14,111 @@
     "packageVersion": "0.14.1",
     "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9",
     "sourceFiles": [
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/perks/data.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts",
       "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit-vs-save.test.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-values-vs-game.test.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts"
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-consumers.test.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-trade-off-indices.test.ts"
     ]
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000158-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000156-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
+      "note": "NEW_CANDIDATE — distinct SDK model fact cross-checked against pinned source and tests; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D13-SDK-005",
+        "claimId": "CLM-D13-SDK-027",
         "domain": "perks",
-        "subject": "perk.standardPerkCount",
-        "claim": "The pinned SDK catalog contains 15 standard-perk entries.",
+        "subject": "perk.consumers.perksAppliedToEnemyBase",
+        "claim": "The pinned SDK Perks knowledge model lists six perk indices as affecting enemy base stats.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000158-assertion-001 records standardPerkCount=15. `PERK_STANDARD_INDICES` in `src/save/catalogs/perks.ts` is an array of 15 indices.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
+        "evidence": "SDK assertion sdk-graph-node-000156-assertion-001 records perksAppliedToEnemyBase=6. `PERKS_APPLIED_TO_ENEMY_BASE` lists indices 40, 42, 43, 44, 45, and 48. The SDK regression test checks that each maps to an enemy/boss-related perk and that none belongs to the Ultimate Weapon perk pool.",
+        "sourceName": "TheTowerSDK 0.14.1 — Perk knowledge and catalog model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/perks/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-consumers.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; this claim describes the pinned SDK model and its tests, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The claim does not independently establish current live-game behavior."
         ],
         "limitations": [
-          "This is the pinned SDK save-catalog count, not an independently verified live-game catalog count."
+          "This is the SDK's indexed consumer list, not an independently verified statement about every live-game call site."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000158-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000157-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
+      "note": "NEW_CANDIDATE — distinct SDK model fact cross-checked against pinned source and tests; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D13-SDK-006",
+        "claimId": "CLM-D13-SDK-028",
         "domain": "perks",
-        "subject": "perk.ultimateWeaponPerkCount",
-        "claim": "The pinned SDK catalog contains nine Ultimate Weapon perk entries.",
+        "subject": "perk.applicationForm.additivePerksOmittedByWiki",
+        "claim": "The pinned SDK records four perk indices (4, 7, 8, and 12) as additive in its code map but absent from the wiki's additive-perk list.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000158-assertion-002 records ultimateWeaponPerkCount=9. `PERK_UW_INDICES` defines nine indices in `src/save/catalogs/perks.ts`.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
+        "evidence": "SDK assertion sdk-graph-node-000157-assertion-005 records additivePerksOmittedByWiki=4. `PERK_ADDITIVE_MISSING_FROM_WIKI` contains [4, 7, 8, 12], and the catalog regression test checks that each is mapped as add in `PERK_APPLIED_AS`.",
+        "sourceName": "TheTowerSDK 0.14.1 — Perk knowledge and catalog model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/perks/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-trade-off-indices.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; this claim describes the pinned SDK model and its tests, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The claim does not independently establish current live-game behavior."
         ],
         "limitations": [
-          "This is the pinned SDK save-catalog count, not an independently verified live-game catalog count."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000158-assertion-003",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-007",
-        "domain": "perks",
-        "subject": "perk.tradeOffPerkCount",
-        "claim": "The pinned SDK catalog contains ten Trade-off perk entries.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000158-assertion-003 records tradeOffPerkCount=10. `PERK_TRADE_OFF_INDICES` defines ten indices in `src/save/catalogs/perks.ts`.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/perks/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This is the pinned SDK save-catalog count, not an independently verified live-game catalog count."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000158-assertion-004",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-008",
-        "domain": "perks",
-        "subject": "perk.poolsCoverTheCatalog",
-        "claim": "The pinned SDK's Standard, Ultimate Weapon, and Trade-off perk pools together cover the catalog entries modeled by those three index lists.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000158-assertion-004 records poolsCoverTheCatalog=true; the three index arrays in `src/save/catalogs/perks.ts` define 15, 9, and 10 entries respectively.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/perks/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This records the SDK's three-pool catalog coverage check; it does not imply every catalog index is active or that there are no unused gaps."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000160-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-009",
-        "domain": "perks",
-        "subject": "perk.quantity.pricedPerkCount",
-        "claim": "The pinned SDK quantity model includes 15 standard perks with a configured maximum quantity.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000160-assertion-001 records pricedPerkCount=15; the model derives this count from the standard-perk maximum-quantity data.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/perks/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This is a count within the SDK's standard-perk quantity table, not a claim about the number of perks a player can select in one run."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000160-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-010",
-        "domain": "perks",
-        "subject": "perk.quantity.highestMaxQuantity",
-        "claim": "The highest configured maximum quantity among the pinned SDK's standard perks is five.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000160-assertion-002 records highestMaxQuantity=5; the SDK derives this from its standard-perk max-quantity table.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/perks/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This describes the maximum quantity configured in the SDK catalog, not a guarantee that every perk can be selected five times."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000160-assertion-003",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-011",
-        "domain": "perks",
-        "subject": "perk.quantity.lowestMaxQuantity",
-        "claim": "The lowest configured maximum quantity among the pinned SDK's standard perks is one.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000160-assertion-003 records lowestMaxQuantity=1; the SDK derives this from its standard-perk max-quantity table.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/perks/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This describes the minimum maximum-quantity setting in the SDK catalog, not a universal perk-selection rule."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000161-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-012",
-        "domain": "perks",
-        "subject": "perk.wavesRequired.bracketCount",
-        "claim": "The pinned SDK models four Perks Wave Requirement brackets.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000161-assertion-001 records bracketCount=4; the SDK knowledge compartment lists four wave-requirement brackets.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit-vs-save.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-values-vs-game.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This is the SDK's bracket inventory; no applicable game version is assigned."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000161-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-013",
-        "domain": "perks",
-        "subject": "perk.wavesRequired.baseWaves",
-        "claim": "The first Perks Wave Requirement bracket in the pinned SDK model is 200 waves.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000161-assertion-002 records baseWaves=200; the knowledge compartment and the save-comparison test retain the four-bracket sequence.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit-vs-save.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-values-vs-game.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This is the SDK model's base bracket value, not an independent live-game observation."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000161-assertion-003",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-014",
-        "domain": "perks",
-        "subject": "perk.wavesRequired.highestBracketWaves",
-        "claim": "The highest Perks Wave Requirement bracket in the pinned SDK model is 350 waves.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000161-assertion-003 records highestBracketWaves=350; the knowledge compartment lists the bracket sequence ending at 350.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit-vs-save.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-values-vs-game.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This is the SDK model's highest bracket value, not an independent live-game observation."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000161-assertion-004",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-015",
-        "domain": "perks",
-        "subject": "perk.wavesRequired.risesMonotonically",
-        "claim": "The four Perks Wave Requirement bracket values in the pinned SDK model increase monotonically.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000161-assertion-004 records risesMonotonically=true; the model's bracket sequence is ordered from 200 through 350 waves.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit-vs-save.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-values-vs-game.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This describes the SDK's bracket sequence and does not resolve how the resulting perk benefit is applied."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000164-assertion-008",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-016",
-        "domain": "perks",
-        "subject": "perk.pool.standard.drawChancePercent",
-        "claim": "The pinned SDK pool model assigns a 65% draw share to Standard perks.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000164-assertion-008 records drawChancePercent=65 for the Standard pool; the SDK derives this share as the residual after the two declared pool weights.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/perks/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "The 65% value is a derived residual in the SDK model, not a separately declared game constant."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000164-assertion-009",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-017",
-        "domain": "perks",
-        "subject": "perk.pool.ultimateWeapon.drawChancePercent",
-        "claim": "The pinned SDK pool model assigns a 20% draw share to Ultimate Weapon perks.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000164-assertion-009 records drawChancePercent=20 for the Ultimate Weapon pool; the SDK marks this as one of the two declared pool weights.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/perks/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This is the SDK model's pool weight, not an independently verified live-game probability."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000164-assertion-010",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-018",
-        "domain": "perks",
-        "subject": "perk.pool.tradeOff.drawChancePercent",
-        "claim": "The pinned SDK pool model assigns a 15% draw share to Trade-off perks.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000164-assertion-010 records drawChancePercent=15 for the Trade-off pool; the SDK marks this as one of the two declared pool weights.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/perks/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This is the SDK model's pool weight, not an independently verified live-game probability."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000165-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-019",
-        "domain": "perks",
-        "subject": "perk.waveRequirement.reductionPercentPerPerk",
-        "claim": "The pinned SDK model uses a 20% Perks Wave Requirement reduction per perk level.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000165-assertion-001 records reductionPercentPerPerk=20; `tests/save/catalogs/perk-values-vs-game.test.ts` checks the SDK's 0.20 value against the pinned game-value fixture.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit-vs-save.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-values-vs-game.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This records the SDK's benefit value; it does not resolve the separate code/wiki disagreement over the application form."
+          "This records the pinned SDK's code-versus-wiki comparison; it does not resolve the separate Perk Wave Requirement appliedAs conflict."
         ],
         "relatedClaims": [
-          "GKB-PERKS-0001",
-          "GKB-PERKS-0002"
+          "CLM-D13-SDK-002",
+          "CLM-D13-SDK-003"
         ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000165-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000157-assertion-006",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
+      "note": "NEW_CANDIDATE — distinct SDK model fact cross-checked against pinned source and tests; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D13-SDK-020",
+        "claimId": "CLM-D13-SDK-029",
         "domain": "perks",
-        "subject": "perk.waveRequirement.maxQuantity",
-        "claim": "The pinned SDK standard-perk catalog sets Perks Wave Requirement to a maximum quantity of three.",
+        "subject": "perk.applicationForm.integerOnlyBenefits",
+        "claim": "The pinned SDK identifies two standard-perk benefits as integer-only: Bounce Shot +2 (index 4) and Orbs +1 (index 7).",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000165-assertion-002 records maxQuantity=3; the SDK catalog row for perk index 10 carries maxLevel=3.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
+        "evidence": "SDK assertion sdk-graph-node-000157-assertion-006 records integerOnlyBenefits=2. `PERK_INTEGER_BENEFIT_INDICES` contains [4, 7]; the catalog regression test verifies both indices are additive and their catalog names express integer increments.",
+        "sourceName": "TheTowerSDK 0.14.1 — Perk knowledge and catalog model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit-vs-save.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-values-vs-game.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-trade-off-indices.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; this claim describes the pinned SDK model and its tests, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The claim does not independently establish current live-game behavior."
         ],
         "limitations": [
-          "This is the SDK catalog's maximum quantity for the perk, not a statement about how its value is applied."
+          "This describes the pinned SDK's benefit-unit classification, not independent live-game testing."
         ],
         "relatedClaims": [
-          "GKB-PERKS-0001",
-          "GKB-PERKS-0002"
-        ],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000165-assertion-003",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-021",
-        "domain": "perks",
-        "subject": "perk.waveRequirement.perkIndex",
-        "claim": "The pinned SDK save catalog identifies Perks Wave Requirement at standard-perk index 10.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000165-assertion-003 records perkIndex=10; `PERK_IMPORT_CATALOG` maps index 10 to Perk Wave Requirement.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit-vs-save.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-values-vs-game.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This is an SDK save-catalog index; it is not a user-facing order or a game-version identifier."
-        ],
-        "relatedClaims": [
-          "GKB-PERKS-0001",
-          "GKB-PERKS-0002"
-        ],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000165-assertion-004",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-022",
-        "domain": "perks",
-        "subject": "perk.standardPerksBonusResearchIndex",
-        "claim": "The pinned SDK maps the Standard Perks Bonus research to index 83.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000165-assertion-004 records standardPerksBonusResearchIndex=83; `PERK_STANDARD_BONUS_RESEARCH_INDEX` is 83 in `src/save/catalogs/perks.ts`.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit-vs-save.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-values-vs-game.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This is the SDK's research catalog index, not a lab level or an independently verified game-version value."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000165-assertion-005",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-023",
-        "domain": "perks",
-        "subject": "perk.improveTradeOffPerksResearchIndex",
-        "claim": "The pinned SDK maps Improve Trade-off Perks research to index 88.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000165-assertion-005 records improveTradeOffPerksResearchIndex=88; the knowledge compartment and save catalog identify the Trade-off research index as 88.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit-vs-save.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-values-vs-game.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This is the SDK's research catalog index, not a lab level or an independently verified game-version value."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000165-assertion-006",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-024",
-        "domain": "perks",
-        "subject": "perk.waveRequirement.roundingMode",
-        "claim": "The pinned SDK Perks Wave Requirement formula truncates the computed value rather than rounding to the nearest integer.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000165-assertion-006 records roundingMode=truncate; the SDK formula uses integer truncation and the save-comparison test exercises the computed result.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit-vs-save.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-values-vs-game.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This is the SDK formula's rounding mode; the separate code/wiki application-form conflict remains unresolved."
-        ],
-        "relatedClaims": [
-          "GKB-PERKS-0001",
-          "GKB-PERKS-0002"
-        ],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000165-assertion-007",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-025",
-        "domain": "perks",
-        "subject": "perk.waveRequirement.labSubtractedBeforePerkMultiplier",
-        "claim": "The pinned SDK Perks Wave Requirement formula subtracts the lab reduction before applying the perk multiplier.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000165-assertion-007 records labSubtractedBeforePerkMultiplier=true; the knowledge compartment documents the ordered calculation and the save-comparison test checks the steady-state result.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit-vs-save.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-values-vs-game.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This records calculation order in the SDK model, not a resolution of the application-form conflict.",
-          "The save comparison notes that early picks may reflect earlier lab levels; only the steady-state portion is used for the comparison."
-        ],
-        "relatedClaims": [
-          "GKB-PERKS-0001",
-          "GKB-PERKS-0002"
-        ],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000165-assertion-008",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct perk catalog/formula fact cross-checked against pinned SDK source and tests; retain EXTERNAL-UNVERIFIED status and preserve the existing application-form conflict.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-026",
-        "domain": "perks",
-        "subject": "perk.waveRequirement.orderedStepCount",
-        "claim": "The pinned SDK Perks Wave Requirement calculation is modeled as three ordered steps.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000165-assertion-008 records orderedStepCount=3; the SDK formula separates the lab adjustment, perk reduction, and integer truncation.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit-vs-save.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-values-vs-game.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; source assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited tests, not independently verified live-game behavior.",
-          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The canonical conflict between code-origin and wiki-origin Perk Wave Requirement application forms remains unresolved; no claim in this batch selects a winner."
-        ],
-        "limitations": [
-          "This is the SDK's formula decomposition; the code/wiki application-form conflict remains unresolved."
-        ],
-        "relatedClaims": [
-          "GKB-PERKS-0001",
-          "GKB-PERKS-0002"
+          "CLM-D13-SDK-002",
+          "CLM-D13-SDK-003"
         ],
         "relationships": []
       }
