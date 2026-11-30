@@ -46,7 +46,7 @@ assert.deepEqual(repeated.summary,{created:0,skipped:1,rejected:0});
 assert.equal(fs.readFileSync(sdkFile,'utf8'),JSON.stringify(savedSdk,null,2)+'\n','existing canonical file is not overwritten');
 const semanticDuplicate=JSON.parse(JSON.stringify(sdkPreview));
 semanticDuplicate.claims[0].claimId='TEST-PUBLISH-SDK-SEMANTIC-DUPLICATE';
-semanticDuplicate.claims[0].sourceRecord.reviewDecision.canonical.claimId='TEST-PUBLISH-SDK-SEMANTIC-DUPLICATE';
+semanticDuplicate.claims[0].sourceRecord.reviewDecision.claimId='TEST-PUBLISH-SDK-SEMANTIC-DUPLICATE';
 const semanticDuplicateReport=publishCanonicalPreview({preview:semanticDuplicate,domainsRoot});
 assert.equal(semanticDuplicateReport.summary.created,0);
 assert.equal(semanticDuplicateReport.summary.rejected,1);
