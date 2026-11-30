@@ -54,6 +54,10 @@ jobs:
         working-directory: GKB/runtime
         run: npm run validate:gkb
 
+      - name: Audit canonical GKB integrity and duplicate subjects
+        working-directory: GKB/runtime
+        run: npm run audit:canonical-integrity
+
       - name: Automatically triage all staged GRE candidate envelopes
         working-directory: GKB/runtime
         run: npm run review:gre-candidates:all
