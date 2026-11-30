@@ -164,7 +164,7 @@ jobs:
         with:
           name: samantha-gre-sdk-gkb-ingestion-${{ github.run_id }}
           path: |
-            samantha/GKB/staging/gre-source-snapshot/run-${{ github.run_id}}/
+            samantha/GKB/staging/gre-source-snapshot/run-${{ github.run_id }}/
             samantha/GKB/staging/gre-import/
             samantha/GKB/staging/sdk-claims.json
             samantha/GKB/staging/sdk-assertions.json
