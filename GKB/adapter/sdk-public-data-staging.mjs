@@ -17,7 +17,7 @@ const RULES=[
   [/lab|research/i,['research']],
   [/workshop|enhancement/i,['workshop','workshop-enhancements']],
   [/module/i,['modules']],
-  [/ultimate|\\buw\\b/i,['ultimate-weapons']],
+  [/ultimate|\buw\b/i,['ultimate-weapons']],
   [/battle.?condition|tournament.?heat/i,['battle-conditions']],
   [/enemy|enemies|spawn/i,['enemies']],
   [/card|mastery/i,['cards-and-masteries']],
@@ -44,7 +44,7 @@ function jsonClone(value,label){
 export function buildSdkPublicDataStaging({dataExports,sdkVersion,gameVersion=null,retrievedAt}){
   if(!isObject(dataExports))throw new TypeError('dataExports must be a module export object');
   if(sdkVersion!==EXPECTED_VERSION)throw new Error(`Expected thetowersdk@${EXPECTED_VERSION}, got ${sdkVersion}`);
-  if(typeof retrievedAt!=='string'||!/^\\d{4}-\\d{2}-\\d{2}$/.test(retrievedAt)||
+  if(typeof retrievedAt!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(retrievedAt)||
      Number.isNaN(new Date(retrievedAt+'T00:00:00.000Z').getTime())||
      new Date(retrievedAt+'T00:00:00.000Z').toISOString().slice(0,10)!==retrievedAt){
     throw new TypeError('retrievedAt must be a valid YYYY-MM-DD date');
@@ -113,7 +113,7 @@ async function main(){
     retrievedAt:new Date().toISOString().slice(0,10)
   });
   fs.mkdirSync(path.dirname(OUTPUT),{recursive:true});
-  fs.writeFileSync(OUTPUT,JSON.stringify(result,null,2)+'\\n');
+  fs.writeFileSync(OUTPUT,JSON.stringify(result,null,2)+'\n');
   console.log(JSON.stringify({status:'STAGED',sdkVersion:pkg.version,counts:result.counts,canonicalClaimsCreated:false,output:'GKB/staging/sdk-public-data-exports.json'},null,2));
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
