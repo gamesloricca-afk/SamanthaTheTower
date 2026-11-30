@@ -16,7 +16,7 @@ Re-reviewed the Thorns assertions previously deferred in node 000095 and the ded
 
 | Classification | Count | Disposition |
 |---|---:|---|
-| EXACT_DUPLICATE | 2 | Node 000098 repeats the 30% SDK and 60% wiki Protector penalty assertions already captured from node 000095 |
+| EXACT_DUPLICATE | 1 | Node 000095 assertion 006 (Orb total 14) repeats `CLM-D04-OR-001`; preserve the source occurrence without creating a duplicate claim |
 | VERSION_VARIANT | 0 | No version-specific alternative established |
 | SAME_SUBJECT_REVIEW | 1 | Node 000095 assertion 007 (Free Upgrade chance 0.9075) is held with node 000099's same value pending Workshop/Progression review |
 | POTENTIAL_TEXT_MATCH | 0 | No text-only match promoted |
