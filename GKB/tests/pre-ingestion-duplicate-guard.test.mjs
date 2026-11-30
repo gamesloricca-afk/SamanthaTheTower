@@ -24,13 +24,16 @@ assert.equal(report.readOnly,true);
 assert.equal(report.automaticMerges,0);
 assert.equal(report.automaticApprovals,0);
 assert.equal(report.canonicalWrites,0);
-assert.equal(report.summary.incomingCount,6);\nassert.ok(report.summary.candidateComparisons<report.summary.naiveComparisonCount, 'indexed matching should avoid a full incoming-by-existing scan');
+assert.equal(report.summary.incomingCount,6);
+assert.ok(report.summary.candidateComparisons<report.summary.naiveComparisonCount, 'indexed matching should avoid a full incoming-by-existing scan');
 assert.equal(report.summary.counts.EXACT_DUPLICATE,2);
 assert.equal(report.summary.counts.VERSION_VARIANT,1);
 assert.equal(report.summary.counts.SAME_SUBJECT_REVIEW,1);
-assert.equal(report.summary.counts.POTENTIAL_TEXT_MATCH,1);\nassert.equal(report.summary.counts.NEW_CANDIDATE,1);
+assert.equal(report.summary.counts.POTENTIAL_TEXT_MATCH,1);
+assert.equal(report.summary.counts.NEW_CANDIDATE,1);
 assert.equal(report.results[0].matches[0].origin,'CANONICAL');
-assert.ok(report.results[2].matches.some(match=>match.origin==='STAGING'));\nassert.equal(report.results[5].classification,'POTENTIAL_TEXT_MATCH');
+assert.ok(report.results[2].matches.some(match=>match.origin==='STAGING'));
+assert.equal(report.results[5].classification,'POTENTIAL_TEXT_MATCH');
 assert.deepEqual(Object.keys(report.results[4].fingerprintByDomain).sort(),['combat-mechanics','enemies']);
 
 const missingVersion=matchIncomingKnowledge({
