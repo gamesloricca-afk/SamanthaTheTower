@@ -1,0 +1,168 @@
+{
+  "claimId": "CLM-D02-SDK-EN-024",
+  "domain": "enemies",
+  "subject": "enemy.scatter",
+  "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.scatter.healthMultipleOfBasic` = 2. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "Pinned SDK graph node undefined (Scatter; enemies). Assertion: enemy.scatter.healthMultipleOfBasic = 2. Node context: ×2 health, splits in half four times with health halving at each split. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+      "limitations": [
+        "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+        "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+        "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+        "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+        "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data ENEMY_TYPE_SUMMARIES",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-17",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "Do not generalize this assertion beyond the exact source statement and its stated context.",
+    "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "enemy.scatter",
+      "predicate": "healthMultipleOfBasic",
+      "value": 2,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data ENEMY_TYPE_SUMMARIES",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      }
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000155-assertion-001",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000155",
+      "sourceNodeId": "enemy.scatter",
+      "sourceAssertionIndex": 0,
+      "subject": "enemy.scatter",
+      "predicate": "healthMultipleOfBasic",
+      "value": 2,
+      "claimPreview": "healthMultipleOfBasic = 2",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": null,
+      "sourceVerificationPresent": false,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "thetowersdk/data ENEMY_TYPE_SUMMARIES",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-17",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "enemy.scatter",
+        "predicate": "healthMultipleOfBasic",
+        "value": 2,
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data ENEMY_TYPE_SUMMARIES",
+          "verifiedAt": "2026-08-17",
+          "readAgainstVersion": "v28.3.0"
+        }
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Reviewed as an atomic Enemies-domain assertion against the pinned SDK graph and its compartment/catalog/test context. The value is retained exactly as supplied by the source. It is not promoted to VERIFIED; canonical duplicate guard must still reject exact semantic duplicates.",
+      "claimId": "CLM-D02-SDK-EN-024",
+      "domain": "enemies",
+      "subject": "enemy.scatter",
+      "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.scatter.healthMultipleOfBasic` = 2. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-11-30",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned SDK graph node undefined (Scatter; enemies). Assertion: enemy.scatter.healthMultipleOfBasic = 2. Node context: ×2 health, splits in half four times with health halving at each split. Source origin=code; source reference=thetowersdk/data ENEMY_TYPE_SUMMARIES; source verification=missing.",
+      "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data ENEMY_TYPE_SUMMARIES)",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This is a source-scoped statement from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
+        "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
+        "The SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
+        "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
+        "SDK source reference in the graph: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+        "SDK readAgainstVersion v28.3.0 is preserved as source context only, not mapped to applicableGameVersion."
+      ],
+      "limitations": [
+        "Do not generalize this assertion beyond the exact source statement and its stated context.",
+        "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
