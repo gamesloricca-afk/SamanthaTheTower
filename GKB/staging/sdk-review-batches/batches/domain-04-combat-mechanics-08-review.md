@@ -73,3 +73,15 @@ The SDK source comment argues that 60% refers to general Protector damage reduct
 ## Next priority
 
 Continue Domain 04 with Orbs, Free Upgrades, Tower Health, Attack Speed, Game Speed, Wall, Shockwave, and tower firing cadence (nodes 000097 and 000099–000105).
+
+## Publication and validation correction
+
+The first controlled-publisher run created the preview but canonical integrity validation correctly rejected two self-references in `conflict.relatedClaimIds`. No claims were committed in that failed run. The batch was corrected so each conflicting claim references only its counterpart (never itself), then the existing publisher workflow was rerun.
+
+Final result:
+- Publisher: `PUBLISHED`, created 9, skipped 0, rejected 0.
+- Canonical integrity audit: `PASSED`.
+- Full canonical validation: **46/46 checks passed**, 0 failed.
+- Persisted files verified: 9.
+- Canonical commit: `92726a5c46b06cf26ac909b94818b364b79dce4f`.
+- Protector conflict group: `CNF-D04-TH-001` remains OPEN, with both claim references verified and no self-reference.
