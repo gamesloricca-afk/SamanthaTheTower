@@ -2,11 +2,11 @@
 
 **Document:** GKB-ARCH-REF  
 **Version:** 1.0.0  
-**Map version:** 1.5.0  
+**Map version:** 1.6.0  
 **Repository:** gamesloricca-afk/SamanthaTheTower  
-**Reference branch:** `GKB`  
-**Inspection snapshot:** 2026-11-29  
-**Status:** Complete for the inspected repository snapshot; integration implementation remains at the statuses shown below.
+**Reference branch:** `integration/gre-sdk-gkb-pipeline` (feature branch based on `GKB`)  
+**Inspection snapshot:** 2026-11-30  
+**Status:** Feature-branch architecture snapshot; GRE + SDK dual-source workflow is not yet merged into `GKB` and has not been run.
 
 ## 1. Purpose and reading rules
 
@@ -333,7 +333,7 @@ The architecture map is complete for the inspected repository snapshot. The impl
 
 ## 14. Definition of map completion
 
-Map v1.5.0 is considered complete when:
+Map v1.6.0 is considered complete for its inspected feature-branch snapshot when:
 - The inspected GKB repository structure and schemas are inventoried.
 - Canonical storage and the staging-to-publish lifecycle are documented.
 - Adapter, validation, runtime, and automation responsibilities are mapped.
@@ -344,3 +344,18 @@ Map v1.5.0 is considered complete when:
 - No planned integration is represented as implemented.
 
 This completion does **not** mean every GKB domain is populated, every connector is built, or Samantha's application runtime is complete.
+
+
+## 15. GRE + TheTowerSDK dual-source ingestion
+
+The feature branch adds a manual staging workflow that captures the current GRE `TestAccount` commit and the exact TheTowerSDK 0.14.1 source commit (`9a95672578fa064d71ddd54fad2ce5027a310b3a`).
+
+The flow has separate source-specific lanes:
+
+- GRE: domain exports, audit documents, evidence reports, claims, source records, and conflicts. Claim/source/conflict files are copied into a hash-checked snapshot; structural exports and audit reports are indexed by SHA-256 and remain source material.
+- SDK: upstream source verification, source-file index, mechanics implementation files, tests, knowledge graph nodes/assertions/edges/contradictions, selected catalogs, and all array-valued public data exports.
+- Crosswalk: 20 GRE domains point to candidate SDK source paths. The crosswalk is navigation only and does not claim semantic equivalence.
+- Review: source-specific evidence remains EXTERNAL-UNVERIFIED until human assessment. Conflicts and unknowns are retained.
+- Publication: staging workflow has read-only repository permissions. The canonical publisher remains a separate explicit operation after review.
+
+**Status boundary:** the workflow, adapters, tests, and documentation exist on `integration/gre-sdk-gkb-pipeline`. It is not integrated into the base `GKB` branch and is not execution-verified until a successful workflow run is available. The feature branch does not modify `main`, `GKB`, or `TestAccount`.
