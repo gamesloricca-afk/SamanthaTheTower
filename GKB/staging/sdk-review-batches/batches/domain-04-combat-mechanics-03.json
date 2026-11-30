@@ -1,0 +1,248 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "combat-mechanics",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000085-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as an SDK implementation claim only. Preserve 98% as the SDK's cap constant and do not claim independent live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D04-DR-009",
+        "domain": "combat-mechanics",
+        "subject": "TheTowerSDK Defense Percent hard cap",
+        "claim": "TheTowerSDK@0.14.1 defines DEFENSE_PERCENT_MAX as 98 and its applyRelativeDefense helper clamps Defense % to 0–98 before calculating damage × (1 − capped Defense % / 100). This records the pinned SDK implementation only; it does not independently verify live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At TheTowerSDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/mechanics/combat/damage-reduction.ts defines DEFENSE_PERCENT_MAX = 98 and applyRelativeDefense clamps defenseRel with clamp(defenseRel, 0, DEFENSE_PERCENT_MAX) before applying damage × (1 − pct / 100) (lines 31–37). SDK graph assertion sdk-graph-node-000085-assertion-001 records defensePercent.hardCap = 0.98 with raw origin code and unverified reference-model provenance. The same value is repeated in nodes 000084, 000095, and 000096; those occurrences are retained as duplicate corroborating source locations, not separate claims.",
+        "sourceName": "TheTowerSDK 0.14.1 — damage reduction implementation and knowledge graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/damage-reduction.ts#L31-L37",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph assertion readAgainstVersion v28.3.0 (provenance only)",
+        "provenanceLimitations": [
+          "This records a pinned TheTowerSDK implementation or its wiki-cited knowledge assertion; it is not independent proof of current live-game behavior.",
+          "The SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected for this claim.",
+          "The source implementation is an SDK model; the in-game wording in its comments is not independent runtime evidence.",
+          "The repeated 0.98 assertions in graph nodes 000084, 000095, and 000096 are duplicate occurrences, not separate independent measurements."
+        ],
+        "limitations": [
+          "Do not treat the SDK constant/helper as proof of current live-game behavior or all game versions.",
+          "No applicable game version is established by SDK package version, graph generation date, or readAgainstVersion.",
+          "This claim is limited to the SDK's cap constant and helper implementation; it does not resolve the open Damage Reduction ordering conflict."
+        ],
+        "relatedClaims": [
+          "CLM-D04-DR-001",
+          "CLM-D04-DR-005"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000084-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Critical Factor base value belongs to the Attack/Workshop review, not this Damage Reduction sub-batch."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000084-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Critical Factor workshop maximum belongs to the Attack/Workshop review; retain its SDK model provenance for that domain."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000084-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Berserker cap belongs to Cards and Masteries; retain separately from Defense mechanics."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000084-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE — Same defensePercent.hardCap = 0.98 assertion as node 000085 assertion 001; keep as corroborating occurrence, do not create a second claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000084-assertion-005",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Defense Percent workshop maximum 49.5% belongs to Workshop. It is an unverified SDK reference-model assertion and should be reviewed in that domain."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000084-assertion-006",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Enemy heat-up multiplier belongs to Enemies, not this Damage Reduction sub-batch."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000085-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — The count of three reductions outside the Defense % cap is already represented by the named three effects in CLM-D04-DR-005; retain this source occurrence but do not create a separate count claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000085-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — The after-Defense-Absolute placement repeats the source position already represented in CLM-D04-DR-003 and CLM-D04-DR-005; retain provenance and keep CNF-D04-DR-001 open."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000091-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Defense Absolute workshop level count belongs to Workshop. Its SDK catalog provenance should be reviewed in that domain."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000091-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a wiki-cited source statement preserved in the SDK knowledge compartment. It does not establish independently tested live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-DR-010",
+        "domain": "combat-mechanics",
+        "subject": "TheTowerSDK knowledge graph — Defense Absolute applies per hit",
+        "claim": "TheTowerSDK@0.14.1's defenseAbsolute knowledge entry records that Defense Absolute applies per hit (appliesPerHit = true), citing a wiki source titled “Defense Absolute”. This is a source-attributed statement only; current live-game behavior has not been independently verified.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts defines the defenseAbsolute node and its assertion defenseAbsolute.appliesPerHit = true, with provenance origin wiki and ref \"Defense Absolute\" (lines 487–491). The graph assertion is sdk-graph-node-000091-assertion-002. The graph metadata records the cited page's verifiedAt date as 2026-08-16 and readAgainstVersion v28.3.0; these are source metadata, not independent runtime validation or an applicable game version.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment citing the Defense Absolute wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L487-L491",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Defense Absolute\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The graph preserves only the wiki page title, not the original page URL; do not invent or infer a page URL.",
+          "This records a pinned TheTowerSDK implementation or its wiki-cited knowledge assertion; it is not independent proof of current live-game behavior.",
+          "The SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected for this claim."
+        ],
+        "limitations": [
+          "This records what the SDK knowledge compartment says the cited wiki page states; it is not a controlled test or native method implementation.",
+          "Do not generalize to every enemy hit path or game version without runtime evidence.",
+          "The claim is limited to per-hit application and does not select a winner for the open Defense % / Defense Absolute ordering conflict."
+        ],
+        "relatedClaims": [
+          "CLM-D04-DR-001",
+          "CLM-D04-DR-002"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000091-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — The statement that Defense Absolute is not applied before Defense % is another source position in the existing order review; preserve it as corroborating wiki context and do not duplicate the ordering claims."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE — Repeats defensePercent.hardCap = 0.98 already approved from node 000085 assertion 001."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Wall rebuild floor is outside the Damage Reduction scope; defer to the appropriate Wall/Workshop review."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / DEFERRED SUBTOPIC — Shockwave frequency floor is a separate mechanic; review in a later Combat Mechanics batch."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / DEFERRED SUBTOPIC — Thorns hard cap is a separate combat mechanic; review after the Damage Reduction subtopic."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-005",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / DEFERRED SUBTOPIC — Boss-specific Thorns cap is a separate combat mechanic; retain the source/version limitation and review separately."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-006",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / DEFERRED SUBTOPIC — Orb total cap is outside the active Damage Reduction subtopic; review separately under Combat Mechanics."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-007",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Free Upgrade Chance cap is outside Combat Mechanics; defer to Workshop/Progression review."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-008",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / DEFERRED SUBTOPIC — Clockwise Orb cap is a separate mechanic; review with the Orb assertions."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-009",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / DEFERRED SUBTOPIC — Counter-clockwise Orb cap is a separate mechanic; review with the Orb assertions."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-010",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Maximum game speed belongs to Game Fundamentals/Progression, not this subtopic."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000096-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE — Repeats the Defense Percent cap value 0.98 already represented by node 000085 assertion 001."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000096-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — The eHP formula assertion belongs to Formulas and Calculations; defer it to Domain 17 rather than mapping an SDK tower compartment directly into Combat Mechanics."
+    }
+  ]
+}
