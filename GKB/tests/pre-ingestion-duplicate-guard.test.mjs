@@ -15,7 +15,8 @@ const incoming=[
   {claimId:'NEW-VERSION',domain:'enemies',subject:'Boss spawn interval',claim:'Bosses spawn every 10 waves.',applicableGameVersion:'v26'},
   {claimId:'NEW-SUBJECT',domain:'enemies',subject:'Fleet normal enemy cap',claim:'Fleets are excluded from the normal enemy population cap.',applicableGameVersion:'v25'},
   {claimId:'NEW-FRESH',domain:'workshop',subject:'Workshop cost scaling',claim:'Workshop upgrade costs increase with each purchase.',applicableGameVersion:'v25'},
-  {claimId:'NEW-MULTI',domainCandidates:['enemies','combat-mechanics'],subject:'Fleet normal enemy cap',claim:'Fleets count toward the 120 normal enemy cap.',applicableGameVersion:'v25'}
+  {claimId:'NEW-MULTI',domainCandidates:['enemies','combat-mechanics'],subject:'Fleet normal enemy cap',claim:'Fleets count toward the 120 normal enemy cap.',applicableGameVersion:'v25'},
+  {claimId:'NEW-TEXT',domain:'enemies',subject:'Boss interval rule',claim:'Bosses spawn every 10 waves.',applicableGameVersion:'v25'}
 ];
 const report=matchIncomingKnowledge({incomingRecords:incoming,canonicalRecords:existing.slice(0,2),stagingRecords:existing.slice(2)});
 assert.equal(report.format,'SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT');
@@ -23,13 +24,13 @@ assert.equal(report.readOnly,true);
 assert.equal(report.automaticMerges,0);
 assert.equal(report.automaticApprovals,0);
 assert.equal(report.canonicalWrites,0);
-assert.equal(report.summary.incomingCount,5);
+assert.equal(report.summary.incomingCount,6);
 assert.equal(report.summary.counts.EXACT_DUPLICATE,2);
 assert.equal(report.summary.counts.VERSION_VARIANT,1);
 assert.equal(report.summary.counts.SAME_SUBJECT_REVIEW,1);
-assert.equal(report.summary.counts.NEW_CANDIDATE,1);
+assert.equal(report.summary.counts.POTENTIAL_TEXT_MATCH,1);\nassert.equal(report.summary.counts.NEW_CANDIDATE,1);
 assert.equal(report.results[0].matches[0].origin,'CANONICAL');
-assert.ok(report.results[2].matches.some(match=>match.origin==='STAGING'));
+assert.ok(report.results[2].matches.some(match=>match.origin==='STAGING'));\nassert.equal(report.results[5].classification,'POTENTIAL_TEXT_MATCH');
 assert.deepEqual(Object.keys(report.results[4].fingerprintByDomain).sort(),['combat-mechanics','enemies']);
 
 const missingVersion=matchIncomingKnowledge({
