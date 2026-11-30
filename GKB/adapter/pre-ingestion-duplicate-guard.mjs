@@ -128,6 +128,13 @@ function buildMatchIndex(existing){
 export function readCanonicalKnowledge({domainsRoot=DEFAULT_DOMAINS_ROOT}={}){
   return walkCanonical(domainsRoot);
 }
+export function readStagedKnowledge({stagingRoot=path.join(GKB_ROOT,'staging')}={}){
+  const records=[];
+  for(const file of walkJsonFiles(stagingRoot)){
+    records.push(...collectRecords(readJson(file),'STAGING'));
+  }
+  return records;
+}
 function classifyOne(incoming,index,{similarityThreshold=0.82}={}){
   const candidates=new Map();
   const add=(candidate,domain)=>{
