@@ -1,0 +1,166 @@
+{
+  "claimId": "CLM-D01-SDK-GF-005",
+  "domain": "game-fundamentals",
+  "subject": "Thorns general damage cap",
+  "claim": "TheTowerSDK@0.14.1 records a general Thorns damage cap of 99% of an enemy's maximum health per hit; the separate boss-specific value is not asserted by this claim.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK Knowledge Graph",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+      "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": "2026-08-16",
+      "retrievedAt": "2026-11-30",
+      "evidence": "The pinned SDK knowledge graph includes tower.hardCap assertion subject=thorns, predicate=hardCap, value=0.99, attributed to the Thorn Damage wiki reference dated 2026-08-16.",
+      "limitations": [
+        "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+        "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+        "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+        "SDK assertion origin: wiki; source reference: Thorn Damage."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "Thorn Damage",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-16",
+      "rawOrigin": "wiki",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "wiki"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "The 99% figure is kept separate from the boss-specific 49.5% assertion and from Protector-related modifiers/conflicts.",
+    "This claim describes the source's general Thorns cap only; it does not assert target-specific exceptions."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "thorns",
+      "predicate": "hardCap",
+      "value": 0.99,
+      "provenance": {
+        "origin": "wiki",
+        "ref": "Thorn Damage",
+        "verifiedAt": "2026-08-16",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "unverified"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000095-assertion-004",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000095",
+      "sourceNodeId": "tower.hardCap",
+      "sourceAssertionIndex": 3,
+      "subject": "thorns",
+      "predicate": "hardCap",
+      "value": 0.99,
+      "claimPreview": "hardCap = 0.99",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "unverified",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "unverified",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "Thorn Damage",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-16",
+        "rawOrigin": "wiki",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "wiki"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "thorns",
+        "predicate": "hardCap",
+        "value": 0.99,
+        "provenance": {
+          "origin": "wiki",
+          "ref": "Thorn Damage",
+          "verifiedAt": "2026-08-16",
+          "readAgainstVersion": "v28.3.0"
+        },
+        "verification": "unverified"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Manually reviewed against the pinned TheTowerSDK@0.14.1 source and the current canonical Game Fundamentals domain. Published only as an externally sourced SDK statement; not promoted to VERIFIED or asserted as independently validated live-game behavior.",
+      "claimId": "CLM-D01-SDK-GF-005",
+      "domain": "game-fundamentals",
+      "subject": "Thorns general damage cap",
+      "claim": "TheTowerSDK@0.14.1 records a general Thorns damage cap of 99% of an enemy's maximum health per hit; the separate boss-specific value is not asserted by this claim.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-11-30",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The pinned SDK knowledge graph includes tower.hardCap assertion subject=thorns, predicate=hardCap, value=0.99, attributed to the Thorn Damage wiki reference dated 2026-08-16.",
+      "sourceName": "TheTowerSDK Knowledge Graph",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+      "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "publicationDate": "2026-08-16",
+      "provenanceLimitations": [
+        "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+        "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+        "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+        "SDK assertion origin: wiki; source reference: Thorn Damage."
+      ],
+      "limitations": [
+        "The 99% figure is kept separate from the boss-specific 49.5% assertion and from Protector-related modifiers/conflicts.",
+        "This claim describes the source's general Thorns cap only; it does not assert target-specific exceptions."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

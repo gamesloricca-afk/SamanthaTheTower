@@ -1,105 +1,114 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T09:35:46.051Z",
+  "publishedAt": "2026-11-30T09:51:00.983Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 4,
-    "skipped": 0,
+    "created": 3,
+    "skipped": 4,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
   },
   "records": [
     {
       "index": 0,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D01-SDK-GF-001",
       "domain": "game-fundamentals",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-001.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D01-SDK-GF-001",
-        "domainCandidates": [
-          "game-fundamentals"
-        ],
-        "subject": "Defense % hard cap",
-        "claim": "TheTowerSDK@0.14.1 records a Defense % hard cap of 0.98 (98%) in its tower.hardCap reference model.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "game-fundamentals": "f15863113eb0c1f78504e835c29ed5d64730f22688303f380fabff73d7625862"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 2126
-      }
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 1,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D01-SDK-GF-002",
       "domain": "game-fundamentals",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-002.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D01-SDK-GF-002",
-        "domainCandidates": [
-          "game-fundamentals"
-        ],
-        "subject": "Wall rebuild time floor",
-        "claim": "TheTowerSDK@0.14.1 records a Wall rebuild-time floor of 150 seconds in its tower.hardCap reference model.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "game-fundamentals": "e264c8521071d2b1f37765030ebeb7ee1de237e0211155c861243fea831ec3fd"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 17
-      }
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 2,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D01-SDK-GF-003",
       "domain": "game-fundamentals",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-003.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D01-SDK-GF-003",
-        "domainCandidates": [
-          "game-fundamentals"
-        ],
-        "subject": "Shockwave frequency floor",
-        "claim": "TheTowerSDK@0.14.1 records a Shockwave frequency floor of 7 seconds in its tower.hardCap reference model.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "game-fundamentals": "a825a90150b20c9576cb8a05ac10179add82f3a31aa108162fc0b7dbe0b7a634"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 6
-      }
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 3,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D01-SDK-GF-004",
       "domain": "game-fundamentals",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-004.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D01-SDK-GF-005",
+      "domain": "game-fundamentals",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-005.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D01-SDK-GF-004",
+        "incomingId": "CLM-D01-SDK-GF-005",
         "domainCandidates": [
           "game-fundamentals"
         ],
-        "subject": "Nominal maximum game-speed multiplier",
-        "claim": "TheTowerSDK@0.14.1 records a nominal maximum game-speed multiplier of 6.25x in its tower.hardCap reference model, while warning that measured timer speed is closer to 5x.",
+        "subject": "Thorns general damage cap",
+        "claim": "TheTowerSDK@0.14.1 records a general Thorns damage cap of 99% of an enemy's maximum health per hit; the separate boss-specific value is not asserted by this claim.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "game-fundamentals": "14ea3484e522d7746b6be105e1f36ff8082dad3c268dfe8338777b15fea86203"
+          "game-fundamentals": "2444ab0ab24cc53f496dfae8910faa9520d0c9127c68d8aef61674d31bf59eeb"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 22
+        "candidateComparisons": 48
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D01-SDK-GF-006",
+      "domain": "game-fundamentals",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-006.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D01-SDK-GF-006",
+        "domainCandidates": [
+          "game-fundamentals"
+        ],
+        "subject": "Orb total count ceiling",
+        "claim": "TheTowerSDK@0.14.1 records a maximum total of 14 orbs across the supported orb sources.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-fundamentals": "40610434420f84003e746dd75b3d7c40549d03aaabbdc049a610da332ca947b2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 352
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D01-SDK-GF-007",
+      "domain": "game-fundamentals",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-007.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D01-SDK-GF-007",
+        "domainCandidates": [
+          "game-fundamentals"
+        ],
+        "subject": "Free upgrade aggregate chance ceiling",
+        "claim": "TheTowerSDK@0.14.1 records an aggregate free-upgrade chance ceiling of 90.75% (0.9075).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-fundamentals": "90b2df7ba7140fe6fa5ac5efce7e4aa3ea28db562774b0bdcd32cdcab6af767c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 478
       }
     }
   ]
