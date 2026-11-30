@@ -14,7 +14,7 @@ try{
   const manifestPath=path.join(dynamic,'snapshot-manifest.json');
   const manifest=JSON.parse(fs.readFileSync(manifestPath,'utf8'));
   manifest.commit='d1918c66c4a2d88656800515ef648124816680ec';
-  fs.writeFileSync(manifestPath,JSON.stringify(manifest,null,2)+'\\n');
+  fs.writeFileSync(manifestPath,JSON.stringify(manifest,null,2)+'\n');
 
   assert.throws(
     ()=>buildGreStaging({snapshotDir:dynamic,retrievedAt:'2026-11-30'}),
@@ -40,7 +40,7 @@ try{
   const wrongPath=path.join(wrongBranch,'snapshot-manifest.json');
   const wrong=JSON.parse(fs.readFileSync(wrongPath,'utf8'));
   wrong.branch='main';
-  fs.writeFileSync(wrongPath,JSON.stringify(wrong,null,2)+'\\n');
+  fs.writeFileSync(wrongPath,JSON.stringify(wrong,null,2)+'\n');
   assert.throws(
     ()=>buildGreStaging({snapshotDir:wrongBranch,retrievedAt:'2026-11-30',allowDynamicSnapshot:true}),
     /identity is invalid/
@@ -49,7 +49,7 @@ try{
   const tampered=path.join(temp,'tampered');
   fs.cpSync(dynamic,tampered,{recursive:true});
   const claim=fs.readdirSync(path.join(tampered,'claims')).filter(name=>name.endsWith('.md')).sort()[0];
-  fs.appendFileSync(path.join(tampered,'claims',claim),'\\nTampered\\n');
+  fs.appendFileSync(path.join(tampered,'claims',claim),'\nTampered\n');
   assert.throws(
     ()=>buildGreStaging({snapshotDir:tampered,retrievedAt:'2026-11-30',allowDynamicSnapshot:true}),
     /snapshot file integrity mismatch/
