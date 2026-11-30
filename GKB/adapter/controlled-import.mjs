@@ -4,7 +4,7 @@ import {buildCanonicalClaimFromReviewedAssertion} from './reviewed-assertion-nor
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const domainRegistry=JSON.parse(fs.readFileSync(path.join(ROOT,'domains/canonical-domain-registry.json'),'utf8'));
 const validDomains=new Set(domainRegistry.domains.flatMap(item=>[item.domainId,item.label]));
-function validDate(v){return typeof v==='string'&&/^\\d{4}-\\d{2}-\\d{2}$/.test(v)&&!Number.isNaN(new Date(v+'T00:00:00Z').getTime())&&new Date(v+'T00:00:00Z').toISOString().slice(0,10)===v;}
+function validDate(v){return typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&!Number.isNaN(new Date(v+'T00:00:00Z').getTime())&&new Date(v+'T00:00:00Z').toISOString().slice(0,10)===v;}
 export function importReviewedBatch({stagingRecords,decisions,maxBatchSize=25}){
  if(!Array.isArray(stagingRecords)||!Array.isArray(decisions))throw new TypeError('stagingRecords and decisions must be arrays');
  if(!Number.isInteger(maxBatchSize)||maxBatchSize<1||maxBatchSize>25)throw new RangeError('maxBatchSize must be 1..25');
