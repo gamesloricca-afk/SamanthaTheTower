@@ -40,15 +40,24 @@ const missingVersion=matchIncomingKnowledge({
   incomingRecords:[{domain:'enemies',subject:'Boss spawn interval',claim:'Bosses spawn every 10 waves.'}],
   canonicalRecords:[existing[1]]
 });
-assert.equal(missingVersion.results[0].classification,'SAME_SUBJECT_REVIEW',
+assert.equal(missingVersion.results[0].classification,'VERSION_VARIANT',
   'unknown version must not silently become an exact match');
 
 const unknownLabel=matchIncomingKnowledge({
   incomingRecords:[{domain:'enemies',subject:'Boss spawn interval',claim:'Bosses spawn every 10 waves.',sourceGameVersion:'UNKNOWN'}],
   canonicalRecords:[existing[1]]
 });
-assert.equal(unknownLabel.results[0].classification,'SAME_SUBJECT_REVIEW',
+assert.equal(unknownLabel.results[0].classification,'VERSION_VARIANT',
   'literal UNKNOWN must not be interpreted as a real game version');
+
+const historicalCap=matchIncomingKnowledge({
+  canonicalRecords:[{claimId:'CAP-UNKNOWN',domain:'enemies',subject:'Normal enemy population cap',claim:'Normal enemies cap is 120.',applicableGameVersion:null}],
+  incomingRecords:[{claimId:'CAP-124500',domain:'enemies',subject:'Normal enemy population cap',claim:'Normal enemies cap is 125.',applicableGameVersion:'1.24.500'}]
+});
+assert.equal(historicalCap.results[0].classification,'VERSION_VARIANT',
+  'an unknown-version baseline and a later version-specific value must both remain visible');
+assert.equal(historicalCap.results[0].matches[0].gameVersion,null);
+assert.equal(historicalCap.results[0].matches[0].claim,'Normal enemies cap is 120.');
 
 const intraBatch=matchIncomingKnowledge({
   incomingRecords:[
