@@ -90,3 +90,9 @@ Final result:
 ## Provenance correction
 
 A post-publication source-record audit caught a node-index mismatch in the original review mapping. The two Protector penalty claims are correctly sourced from `sdk-graph-node-000098-assertion-006` (30%, SDK model) and `sdk-graph-node-000098-assertion-007` (60%, wiki-cited), not node 000095. Node 000095 assertion 006 is `orb.maxTotal = 14`; node 000095 assertion 007 is `freeUpgradeChance.hardCap = 0.9075`. The archive decisions and canonical `sourceRecord` envelopes have been corrected to preserve the actual assertions. The conflict values and OPEN status are unchanged.
+
+## Embedded provenance and review-decision correction
+
+The canonical files `CLM-D04-TH-007` and `CLM-D04-TH-008` now preserve the full source assertions from node 000098 assertions 006 and 007, respectively. Their embedded `sourceRecord.stagingEnvelope` IDs, raw origin, source reference, and `reviewDecision.verificationStatus = CONFLICTING` are aligned with the top-level claims. The conflict remains OPEN.
+
+Node 000095 assertion 006 is Orb total 14 (duplicate of `CLM-D04-OR-001`); node 000095 assertion 007 is Free Upgrade chance 0.9075 (held for Workshop/Progression review). Those two assertions are not Protector Thorns evidence.
