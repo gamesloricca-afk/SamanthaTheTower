@@ -1,0 +1,149 @@
+{
+  "format": "SAMANTHA_GKB_SDK_REVIEW_DECISIONS",
+  "formatVersion": 1,
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "domain": "game-fundamentals",
+  "reviewedAt": "2026-11-30",
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Approved for canonical inclusion only as an externally sourced SDK statement. Not promoted to VERIFIED and not asserted as independently validated live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-001",
+        "domain": "game-fundamentals",
+        "subject": "Defense % hard cap",
+        "claim": "TheTowerSDK@0.14.1 records a Defense % hard cap of 0.98 (98%) in its tower.hardCap reference model.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK source defines TOWER_HARD_CAPS.defensePercent = 0.98 and includes the corresponding tower.hardCap assertion. SDK package thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; raw source origin is code, whose reference explicitly says independent validation is not recorded.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version."
+        ],
+        "limitations": [
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "The SDK's source node is tower.hardCap; this atomic record is not a claim that every listed tower cap shares one mechanic."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Approved for canonical inclusion only as an externally sourced SDK statement. Not promoted to VERIFIED and not asserted as independently validated live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-002",
+        "domain": "game-fundamentals",
+        "subject": "Wall rebuild time floor",
+        "claim": "TheTowerSDK@0.14.1 records a Wall rebuild-time floor of 150 seconds in its tower.hardCap reference model.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK source defines TOWER_HARD_CAPS.wallRebuildSeconds = 150 and includes the corresponding tower.hardCap assertion. SDK package thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; raw source origin is code, whose reference explicitly says independent validation is not recorded.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version."
+        ],
+        "limitations": [
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "The SDK's source node is tower.hardCap; this atomic record is not a claim that every listed tower cap shares one mechanic."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Approved for canonical inclusion only as an externally sourced SDK statement. Not promoted to VERIFIED and not asserted as independently validated live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-003",
+        "domain": "game-fundamentals",
+        "subject": "Shockwave frequency floor",
+        "claim": "TheTowerSDK@0.14.1 records a Shockwave frequency floor of 7 seconds in its tower.hardCap reference model.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK source defines TOWER_HARD_CAPS.shockwaveFrequencySeconds = 7 and includes the corresponding tower.hardCap assertion. SDK package thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; raw source origin is code, whose reference explicitly says independent validation is not recorded.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version."
+        ],
+        "limitations": [
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "The SDK's source node is tower.hardCap; this atomic record is not a claim that every listed tower cap shares one mechanic."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-010",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Approved for canonical inclusion only as an externally sourced SDK statement. Not promoted to VERIFIED and not asserted as independently validated live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-004",
+        "domain": "game-fundamentals",
+        "subject": "Nominal maximum game-speed multiplier",
+        "claim": "TheTowerSDK@0.14.1 records a nominal maximum game-speed multiplier of 6.25x in its tower.hardCap reference model, while warning that measured timer speed is closer to 5x.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK source defines TOWER_HARD_CAPS.gameSpeed = 6.25 and attributes the assertion to the Game Speed wiki reference. The same source file explicitly warns that nominal 6.25x behaves closer to 5x for timer-based measurements. SDK package thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; raw source origin is wiki, so this remains externally unverified.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version."
+        ],
+        "limitations": [
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "The SDK's source node is tower.hardCap; this atomic record is not a claim that every listed tower cap shares one mechanic."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
