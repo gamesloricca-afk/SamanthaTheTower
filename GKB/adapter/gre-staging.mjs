@@ -274,7 +274,8 @@ export function buildGreStaging({snapshotDir=DEFAULT_SNAPSHOT,retrievedAt=new Da
   const records=[...claimRecords,...conflictRecords];
   const preIngestionMatchReport=matchIncomingKnowledge({
     incomingRecords:claimRecords,
-    canonicalRecords:readCanonicalKnowledge()
+    canonicalRecords:readCanonicalKnowledge(),
+    stagingRecords:readStagedKnowledge()
   });
   const matchByIncomingId=new Map(preIngestionMatchReport.results.map(item=>[item.incomingId,item]));
   for(const claim of claimRecords){
