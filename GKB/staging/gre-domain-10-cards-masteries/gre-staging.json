@@ -1,0 +1,1350 @@
+{
+  "format": "SAMANTHA_GKB_GRE_STAGING",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-11-30",
+    "manifestFormat": "SAMANTHA_GKB_GRE_SOURCE_SNAPSHOT",
+    "manifestVersion": 1
+  },
+  "sources": [
+    {
+      "sourceId": "SRC-GRE-METADATA-V39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 10 Cards and Masteries",
+      "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+      "unknownMetadataFields": [
+        "JSON blob SHA",
+        "Companion Markdown SHA",
+        "Full JSON audit SHA"
+      ],
+      "sourceType": "UNKNOWN",
+      "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "metadataFormatVersion": "v39",
+      "branchRef": "`TestAccount`",
+      "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "gameVersion": "UNKNOWN",
+      "license": null,
+      "limitations": [],
+      "sourceRecord": {
+        "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+        "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 10 Cards and Masteries\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 10 Cards and Masteries\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/10_cards_masteries.json`\n  - `GRE/1/10_cards_masteries.md`\n  - `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- JSON blob SHA: `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`\n- Companion Markdown SHA: `6dfdaf8698ae6270ab7c293ce4f85ed74f1c2ac2`\n- Full JSON audit SHA: `39664a15e94e0a1409faf66d9c240c5c9fa40996`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The complete JSON was read through the Git database blob endpoint and parsed from the exact blob SHA.\n\n## What this source supports\n\n- Exact type indices, field/method/property counts, selected member names, and enum declarations in the Domain 10 JSON export.\n- Card save-state field names and card/mastery interface declarations.\n- Decoded candidate labels as explicitly marked by the export.\n\n## What this source does not support\n\n- Native method-body logic, live-game behavior, or current game release/build.\n- Verified numeric enum assignments, save-index mappings, or decoded constants.\n- Actual card draw probabilities or mastery progression rules from declarations alone.\n- Treating metadata format v39 as a game version.\n"
+      }
+    },
+    {
+      "sourceId": "SRC-SDK-THETOWERSDK-0141",
+      "sourceName": "TheTowerSDK 0.14.1 — Cards and Masteries data/mechanics model",
+      "sourceTypeLabel": "SDK source code, model data, and tests",
+      "unknownMetadataFields": [
+        "Source files inspected"
+      ],
+      "sourceType": "UNKNOWN",
+      "authorOrMaintainer": "TheTowerSDK repository maintainers",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sourceVersion": "0.14.1",
+      "metadataFormatVersion": null,
+      "branchRef": null,
+      "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "gameVersion": "Not established globally; per-source wiki dates and code comments are retained as context only.",
+      "license": "MIT (SDK code only; does not grant rights to upstream game data)",
+      "limitations": [],
+      "sourceRecord": {
+        "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+        "rawMarkdown": "# Source — TheTowerSDK 0.14.1, pinned Cards and Masteries source model\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK 0.14.1 — Cards and Masteries data/mechanics model\n- Author/maintainer: TheTowerSDK repository maintainers\n- Source type: SDK source code, model data, and tests\n- Repository: https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a\n- Version: `0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Package license: MIT (SDK code only; does not grant rights to upstream game data)\n- Game version/build: Not established globally; per-source wiki dates and code comments are retained as context only.\n- Source files inspected:\n  - `src/data/cards/data.ts`\n  - `src/mechanics/cards/costs.ts`\n  - `src/save/cards/read.ts`\n  - `src/knowledge/compartments/cards.ts`\n  - `src/knowledge/compartments/masteries.ts`\n  - `tests/mechanics/card-costs.test.ts`\n  - `tests/knowledge/mastery-assertions.test.ts`\n  - `tests/knowledge/mastery-vocabulary.test.ts`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what SDK 0.14.1 implements and models; card/mastery graph mixes code-derived catalog facts with wiki-derived source values and is not automatic proof of live-game behavior.\n- Recency assessment: Exact package version and commit pinned; do not mix with other SDK versions.\n\n## What this source supports\n\n- The 32-entry card template catalog and the SDK's card-level/copy/gem-cost tables.\n- The SDK's 0–9 mastery effect levels versus 1–9 mastery lab levels, one mastery per catalog card, and lab-time model.\n- The SDK's 28 maximum card slots, 22 gem-purchasable slots, 30-maxed-card mastery threshold, 80/17/3 base rarity rates, and milestone-gated card model.\n- The SDK save-reader's card-related save keys and card catalog resolution behavior.\n\n## What this source does not support\n\n- Automatic verification of live-game behavior or current game-version applicability.\n- Treating SDK version 0.14.1 as a game release version.\n- Treating GRE decoded candidate values as verified solely because the SDK model contains similar values.\n- Treating base rarity rates as fixed per-card effective probabilities after rarity exhaustion.\n"
+      }
+    }
+  ],
+  "records": [
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D10-GRE-001",
+      "domainSourceLabel": "10 — Cards and Masteries",
+      "domainCandidate": "cards-and-masteries",
+      "domainCandidates": [
+        "cards-and-masteries"
+      ],
+      "domainLabel": "10 Cards and Masteries",
+      "subject": "Cards class card and mastery interface declarations",
+      "claimText": "The inspected GRE metadata declares `Cards` (type #181) with 185 fields, 63 methods, and 8 properties. Selected fields include `cardLevel`, `cardCount`, `cardRarity`, `cardUnlocked`, `cardActive`, `cardMasteryLabInts`, `cardMasteryUnlockCost`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `slotsUnlocked`, `currentPreset`, and `cardsBoughtTotal`. Selected methods include `IsCardMasteryEnabled`, `UnlockCardMastery(int cardIndex)`, `ResetAllCardMasteries`, `CalculateAllCardDropRates`, `BuyCard`, `BuyCard10`, `SlotUnlock`, `CalculateNewSlotCost`, and `CalculateBenefits`.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/10_cards_masteries.json`, type `Cards` (#181), exact JSON blob SHA `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`.",
+        "Companion export: `GRE/1/10_cards_masteries.md`, `Cards` (#181) section.",
+        "Audit: `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`, `Cards` type inventory and selected method signatures."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The fields and method signatures are metadata declarations; they do not establish method-body logic or runtime card/mastery rules.",
+        "Decoded constants on `Cards` remain candidates and are not promoted by this claim.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D10-GRE-001-cards-class-interface.md",
+        "rawMarkdown": "# Claim — Cards class interface and mastery declarations\n\n- Claim ID: `CLM-D10-GRE-001`\n- Domain: 10 — Cards and Masteries\n- Subject: Cards class card and mastery interface declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `Cards` (type #181) with 185 fields, 63 methods, and 8 properties. Selected fields include `cardLevel`, `cardCount`, `cardRarity`, `cardUnlocked`, `cardActive`, `cardMasteryLabInts`, `cardMasteryUnlockCost`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `slotsUnlocked`, `currentPreset`, and `cardsBoughtTotal`. Selected methods include `IsCardMasteryEnabled`, `UnlockCardMastery(int cardIndex)`, `ResetAllCardMasteries`, `CalculateAllCardDropRates`, `BuyCard`, `BuyCard10`, `SlotUnlock`, `CalculateNewSlotCost`, and `CalculateBenefits`.\n\n## Evidence\n\n- GRE source: `GRE/1/10_cards_masteries.json`, type `Cards` (#181), exact JSON blob SHA `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`.\n- Companion export: `GRE/1/10_cards_masteries.md`, `Cards` (#181) section.\n- Audit: `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`, `Cards` type inventory and selected method signatures.\n\n## Limitations\n\n- The fields and method signatures are metadata declarations; they do not establish method-body logic or runtime card/mastery rules.\n- Decoded constants on `Cards` remain candidates and are not promoted by this claim.\n- GRE metadata format v39 is not a game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none asserted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D10-GRE-001",
+          "sourceDomain": "10 — Cards and Masteries",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 10 Cards and Masteries",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [
+            "JSON blob SHA",
+            "Companion Markdown SHA",
+            "Full JSON audit SHA"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 10 Cards and Masteries\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 10 Cards and Masteries\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/10_cards_masteries.json`\n  - `GRE/1/10_cards_masteries.md`\n  - `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- JSON blob SHA: `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`\n- Companion Markdown SHA: `6dfdaf8698ae6270ab7c293ce4f85ed74f1c2ac2`\n- Full JSON audit SHA: `39664a15e94e0a1409faf66d9c240c5c9fa40996`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The complete JSON was read through the Git database blob endpoint and parsed from the exact blob SHA.\n\n## What this source supports\n\n- Exact type indices, field/method/property counts, selected member names, and enum declarations in the Domain 10 JSON export.\n- Card save-state field names and card/mastery interface declarations.\n- Decoded candidate labels as explicitly marked by the export.\n\n## What this source does not support\n\n- Native method-body logic, live-game behavior, or current game release/build.\n- Verified numeric enum assignments, save-index mappings, or decoded constants.\n- Actual card draw probabilities or mastery progression rules from declarations alone.\n- Treating metadata format v39 as a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D10-GRE-001-cards-class-interface.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-eb940a33b65a982f2169a6c3",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-GRE-001",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "Cards class card and mastery interface declarations",
+        "claim": "The inspected GRE metadata declares `Cards` (type #181) with 185 fields, 63 methods, and 8 properties. Selected fields include `cardLevel`, `cardCount`, `cardRarity`, `cardUnlocked`, `cardActive`, `cardMasteryLabInts`, `cardMasteryUnlockCost`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `slotsUnlocked`, `currentPreset`, and `cardsBoughtTotal`. Selected methods include `IsCardMasteryEnabled`, `UnlockCardMastery(int cardIndex)`, `ResetAllCardMasteries`, `CalculateAllCardDropRates`, `BuyCard`, `BuyCard10`, `SlotUnlock`, `CalculateNewSlotCost`, and `CalculateBenefits`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "c0e26ba8bc082ced45616518d2639d39213448195779295742cfb2e99e22c71d"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 0
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D10-GRE-002",
+      "domainSourceLabel": "10 — Cards and Masteries",
+      "domainCandidate": "cards-and-masteries",
+      "domainCandidates": [
+        "cards-and-masteries"
+      ],
+      "domainLabel": "10 Cards and Masteries",
+      "subject": "PlayerData card and mastery save-state declarations",
+      "claimText": "The inspected GRE metadata declares `PlayerData` (type #873) with 836 fields, 1,674 methods, and 835 properties. Its card-related field declarations include `cardRegistries`, `cardLevel`, `cardCount`, `cardUnlocked`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `cardActive`, `slotPresetCardAssignedBool`, `slotPresetCardInt`, `battleStartSlotCardAssignedBool`, `battleStartSlotCardInt`, `battleStartCardsSaved`, `cardsBoughtTotal`, `currentPreset`, `presetName`, and `refundedBastionCard`.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/10_cards_masteries.json`, type `PlayerData` (#873), exact JSON blob SHA `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`.",
+        "Audit: `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`, PlayerData card/mastery save-state field inventory."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "These are save-schema field declarations, not a player-specific save or proof of how each field is updated.",
+        "The type is shared across domains; this claim does not define a separate Cards-only runtime class.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D10-GRE-002-playerdata-card-save-fields.md",
+        "rawMarkdown": "# Claim — PlayerData card and mastery save fields\n\n- Claim ID: `CLM-D10-GRE-002`\n- Domain: 10 — Cards and Masteries\n- Subject: PlayerData card and mastery save-state declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `PlayerData` (type #873) with 836 fields, 1,674 methods, and 835 properties. Its card-related field declarations include `cardRegistries`, `cardLevel`, `cardCount`, `cardUnlocked`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `cardActive`, `slotPresetCardAssignedBool`, `slotPresetCardInt`, `battleStartSlotCardAssignedBool`, `battleStartSlotCardInt`, `battleStartCardsSaved`, `cardsBoughtTotal`, `currentPreset`, `presetName`, and `refundedBastionCard`.\n\n## Evidence\n\n- GRE source: `GRE/1/10_cards_masteries.json`, type `PlayerData` (#873), exact JSON blob SHA `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`.\n- Audit: `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`, PlayerData card/mastery save-state field inventory.\n\n## Limitations\n\n- These are save-schema field declarations, not a player-specific save or proof of how each field is updated.\n- The type is shared across domains; this claim does not define a separate Cards-only runtime class.\n- GRE metadata format v39 is not a game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none asserted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D10-GRE-002",
+          "sourceDomain": "10 — Cards and Masteries",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 10 Cards and Masteries",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [
+            "JSON blob SHA",
+            "Companion Markdown SHA",
+            "Full JSON audit SHA"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 10 Cards and Masteries\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 10 Cards and Masteries\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/10_cards_masteries.json`\n  - `GRE/1/10_cards_masteries.md`\n  - `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- JSON blob SHA: `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`\n- Companion Markdown SHA: `6dfdaf8698ae6270ab7c293ce4f85ed74f1c2ac2`\n- Full JSON audit SHA: `39664a15e94e0a1409faf66d9c240c5c9fa40996`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The complete JSON was read through the Git database blob endpoint and parsed from the exact blob SHA.\n\n## What this source supports\n\n- Exact type indices, field/method/property counts, selected member names, and enum declarations in the Domain 10 JSON export.\n- Card save-state field names and card/mastery interface declarations.\n- Decoded candidate labels as explicitly marked by the export.\n\n## What this source does not support\n\n- Native method-body logic, live-game behavior, or current game release/build.\n- Verified numeric enum assignments, save-index mappings, or decoded constants.\n- Actual card draw probabilities or mastery progression rules from declarations alone.\n- Treating metadata format v39 as a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D10-GRE-002-playerdata-card-save-fields.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-c7b2748f2e777606e803c287",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-GRE-002",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "PlayerData card and mastery save-state declarations",
+        "claim": "The inspected GRE metadata declares `PlayerData` (type #873) with 836 fields, 1,674 methods, and 835 properties. Its card-related field declarations include `cardRegistries`, `cardLevel`, `cardCount`, `cardUnlocked`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `cardActive`, `slotPresetCardAssignedBool`, `slotPresetCardInt`, `battleStartSlotCardAssignedBool`, `battleStartSlotCardInt`, `battleStartCardsSaved`, `cardsBoughtTotal`, `currentPreset`, `presetName`, and `refundedBastionCard`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "368ecccb63cda3a25a3d3407af19f099a47f3d68b572a2a4cc52d9b67aa61271"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D10-GRE-003",
+      "domainSourceLabel": "10 — Cards and Masteries",
+      "domainCandidate": "cards-and-masteries",
+      "domainCandidates": [
+        "cards-and-masteries"
+      ],
+      "domainLabel": "10 Cards and Masteries",
+      "subject": "CardRarity, CardDropRateData, and CardDropRateEntry declarations",
+      "claimText": "The inspected GRE metadata declares `CardRarity` (type #175) with the labels `Common`, `Rare`, and `Epic`; `CardDropRateData` (type #183) with fields `Rarity`, `DropChance`, `CardName`, and `CardIcon`; and `CardDropRateEntry` (type #1038) with fields `cardIconImage`, `cardName`, and `dropChance`, plus methods `SetEntryInfo`, `HasStringInName`, and `.ctor`. `CardDropRatesMenu` is also present as type #1039 with 14 fields and 12 methods.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/10_cards_masteries.json`, types `CardRarity` (#175), `CardDropRateData` (#183), `CardDropRateEntry` (#1038), and `CardDropRatesMenu` (#1039).",
+        "Audit: `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`, Card rarity and drop-rate UI type inventory."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The `CardRarity` numeric assignments 0, 1, and 2 are decoded candidates and are not asserted as verified values.",
+        "These declarations do not establish actual drop rates, probability weighting, or current draw behavior.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D10-GRE-003-card-drop-rate-data-types.md",
+        "rawMarkdown": "# Claim — Card rarity and drop-rate data structures\n\n- Claim ID: `CLM-D10-GRE-003`\n- Domain: 10 — Cards and Masteries\n- Subject: CardRarity, CardDropRateData, and CardDropRateEntry declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `CardRarity` (type #175) with the labels `Common`, `Rare`, and `Epic`; `CardDropRateData` (type #183) with fields `Rarity`, `DropChance`, `CardName`, and `CardIcon`; and `CardDropRateEntry` (type #1038) with fields `cardIconImage`, `cardName`, and `dropChance`, plus methods `SetEntryInfo`, `HasStringInName`, and `.ctor`. `CardDropRatesMenu` is also present as type #1039 with 14 fields and 12 methods.\n\n## Evidence\n\n- GRE source: `GRE/1/10_cards_masteries.json`, types `CardRarity` (#175), `CardDropRateData` (#183), `CardDropRateEntry` (#1038), and `CardDropRatesMenu` (#1039).\n- Audit: `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`, Card rarity and drop-rate UI type inventory.\n\n## Limitations\n\n- The `CardRarity` numeric assignments 0, 1, and 2 are decoded candidates and are not asserted as verified values.\n- These declarations do not establish actual drop rates, probability weighting, or current draw behavior.\n- GRE metadata format v39 is not a game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none asserted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D10-GRE-003",
+          "sourceDomain": "10 — Cards and Masteries",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 10 Cards and Masteries",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [
+            "JSON blob SHA",
+            "Companion Markdown SHA",
+            "Full JSON audit SHA"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 10 Cards and Masteries\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 10 Cards and Masteries\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/10_cards_masteries.json`\n  - `GRE/1/10_cards_masteries.md`\n  - `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- JSON blob SHA: `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`\n- Companion Markdown SHA: `6dfdaf8698ae6270ab7c293ce4f85ed74f1c2ac2`\n- Full JSON audit SHA: `39664a15e94e0a1409faf66d9c240c5c9fa40996`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The complete JSON was read through the Git database blob endpoint and parsed from the exact blob SHA.\n\n## What this source supports\n\n- Exact type indices, field/method/property counts, selected member names, and enum declarations in the Domain 10 JSON export.\n- Card save-state field names and card/mastery interface declarations.\n- Decoded candidate labels as explicitly marked by the export.\n\n## What this source does not support\n\n- Native method-body logic, live-game behavior, or current game release/build.\n- Verified numeric enum assignments, save-index mappings, or decoded constants.\n- Actual card draw probabilities or mastery progression rules from declarations alone.\n- Treating metadata format v39 as a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D10-GRE-003-card-drop-rate-data-types.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-48d9f8d3fdff8d94f4798028",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-GRE-003",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "CardRarity, CardDropRateData, and CardDropRateEntry declarations",
+        "claim": "The inspected GRE metadata declares `CardRarity` (type #175) with the labels `Common`, `Rare`, and `Epic`; `CardDropRateData` (type #183) with fields `Rarity`, `DropChance`, `CardName`, and `CardIcon`; and `CardDropRateEntry` (type #1038) with fields `cardIconImage`, `cardName`, and `dropChance`, plus methods `SetEntryInfo`, `HasStringInName`, and `.ctor`. `CardDropRatesMenu` is also present as type #1039 with 14 fields and 12 methods.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "eb277d380a8e3b850ca30283621555f8c7814ba42df8e15e4f1827b22e49797c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D10-GRE-004",
+      "domainSourceLabel": "10 — Cards and Masteries",
+      "domainCandidate": "cards-and-masteries",
+      "domainCandidates": [
+        "cards-and-masteries"
+      ],
+      "domainLabel": "10 Cards and Masteries",
+      "subject": "CardID and DevPanelCards enum contexts versus SDK card catalog",
+      "claimText": "The inspected GRE metadata declares `CardID` (type #513) with 35 fields including the underlying `value__` and `None` (33 named card labels), and `DevPanelCards` (type #272) with 33 fields including `value__` (32 named labels). Their member sets are not identical: `CardID` includes `InnerOrb` and `Cells`, while `DevPanelCards` includes `ExtraOrb` and `Bastion` but not `Cells` or `None`. The pinned TheTowerSDK 0.14.1 catalog contains 32 card templates, including `Extra Orb` and `Cells`. These are separate source catalogs and are not treated as one interchangeable enum.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": "0.14.1",
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39",
+        "SRC-SDK-THETOWERSDK-0141"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/10_cards_masteries.json`, `CardID` (#513) and `DevPanelCards` (#272) declarations; all decoded numeric assignments are marked `DECODED_CANDIDATE`.",
+        "Audit: `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`, enum inventory and decoded-candidate limitations.",
+        "SDK source: `src/data/cards/data.ts`, `CARD_TEMPLATES` array, 32 entries, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.",
+        "SDK graph source: `src/knowledge/compartments/cards.ts`, catalog count is derived from `CARD_TEMPLATES.length`."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This is a source-level catalog comparison, not a resolved game-version conflict.",
+        "GRE numeric enum assignments remain decoded candidates; no numeric ID mapping is promoted.",
+        "The SDK catalog is a version-pinned model and is not proof of the current live-game card set.",
+        "No game release/build is inferred from GRE metadata v39 or SDK package version 0.14.1."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D10-GRE-004-card-enum-and-catalog-source-comparison.md",
+        "rawMarkdown": "# Claim — CardID, DevPanelCards, and SDK catalog source comparison\n\n- Claim ID: `CLM-D10-GRE-004`\n- Domain: 10 — Cards and Masteries\n- Subject: CardID and DevPanelCards enum contexts versus SDK card catalog\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`; `SRC-SDK-THETOWERSDK-0141`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- SDK version: `0.14.1`\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `CardID` (type #513) with 35 fields including the underlying `value__` and `None` (33 named card labels), and `DevPanelCards` (type #272) with 33 fields including `value__` (32 named labels). Their member sets are not identical: `CardID` includes `InnerOrb` and `Cells`, while `DevPanelCards` includes `ExtraOrb` and `Bastion` but not `Cells` or `None`. The pinned TheTowerSDK 0.14.1 catalog contains 32 card templates, including `Extra Orb` and `Cells`. These are separate source catalogs and are not treated as one interchangeable enum.\n\n## Evidence\n\n- GRE source: `GRE/1/10_cards_masteries.json`, `CardID` (#513) and `DevPanelCards` (#272) declarations; all decoded numeric assignments are marked `DECODED_CANDIDATE`.\n- Audit: `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`, enum inventory and decoded-candidate limitations.\n- SDK source: `src/data/cards/data.ts`, `CARD_TEMPLATES` array, 32 entries, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.\n- SDK graph source: `src/knowledge/compartments/cards.ts`, catalog count is derived from `CARD_TEMPLATES.length`.\n\n## Limitations\n\n- This is a source-level catalog comparison, not a resolved game-version conflict.\n- GRE numeric enum assignments remain decoded candidates; no numeric ID mapping is promoted.\n- The SDK catalog is a version-pinned model and is not proof of the current live-game card set.\n- No game release/build is inferred from GRE metadata v39 or SDK package version 0.14.1.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none asserted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D10-GRE-004",
+          "sourceDomain": "10 — Cards and Masteries",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": "0.14.1",
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 10 Cards and Masteries",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [
+            "JSON blob SHA",
+            "Companion Markdown SHA",
+            "Full JSON audit SHA"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 10 Cards and Masteries\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 10 Cards and Masteries\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/10_cards_masteries.json`\n  - `GRE/1/10_cards_masteries.md`\n  - `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- JSON blob SHA: `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`\n- Companion Markdown SHA: `6dfdaf8698ae6270ab7c293ce4f85ed74f1c2ac2`\n- Full JSON audit SHA: `39664a15e94e0a1409faf66d9c240c5c9fa40996`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The complete JSON was read through the Git database blob endpoint and parsed from the exact blob SHA.\n\n## What this source supports\n\n- Exact type indices, field/method/property counts, selected member names, and enum declarations in the Domain 10 JSON export.\n- Card save-state field names and card/mastery interface declarations.\n- Decoded candidate labels as explicitly marked by the export.\n\n## What this source does not support\n\n- Native method-body logic, live-game behavior, or current game release/build.\n- Verified numeric enum assignments, save-index mappings, or decoded constants.\n- Actual card draw probabilities or mastery progression rules from declarations alone.\n- Treating metadata format v39 as a game version.\n"
+          }
+        },
+        {
+          "sourceId": "SRC-SDK-THETOWERSDK-0141",
+          "sourceName": "TheTowerSDK 0.14.1 — Cards and Masteries data/mechanics model",
+          "sourceTypeLabel": "SDK source code, model data, and tests",
+          "unknownMetadataFields": [
+            "Source files inspected"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "TheTowerSDK repository maintainers",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sourceVersion": "0.14.1",
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "Not established globally; per-source wiki dates and code comments are retained as context only.",
+          "license": "MIT (SDK code only; does not grant rights to upstream game data)",
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+            "rawMarkdown": "# Source — TheTowerSDK 0.14.1, pinned Cards and Masteries source model\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK 0.14.1 — Cards and Masteries data/mechanics model\n- Author/maintainer: TheTowerSDK repository maintainers\n- Source type: SDK source code, model data, and tests\n- Repository: https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a\n- Version: `0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Package license: MIT (SDK code only; does not grant rights to upstream game data)\n- Game version/build: Not established globally; per-source wiki dates and code comments are retained as context only.\n- Source files inspected:\n  - `src/data/cards/data.ts`\n  - `src/mechanics/cards/costs.ts`\n  - `src/save/cards/read.ts`\n  - `src/knowledge/compartments/cards.ts`\n  - `src/knowledge/compartments/masteries.ts`\n  - `tests/mechanics/card-costs.test.ts`\n  - `tests/knowledge/mastery-assertions.test.ts`\n  - `tests/knowledge/mastery-vocabulary.test.ts`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what SDK 0.14.1 implements and models; card/mastery graph mixes code-derived catalog facts with wiki-derived source values and is not automatic proof of live-game behavior.\n- Recency assessment: Exact package version and commit pinned; do not mix with other SDK versions.\n\n## What this source supports\n\n- The 32-entry card template catalog and the SDK's card-level/copy/gem-cost tables.\n- The SDK's 0–9 mastery effect levels versus 1–9 mastery lab levels, one mastery per catalog card, and lab-time model.\n- The SDK's 28 maximum card slots, 22 gem-purchasable slots, 30-maxed-card mastery threshold, 80/17/3 base rarity rates, and milestone-gated card model.\n- The SDK save-reader's card-related save keys and card catalog resolution behavior.\n\n## What this source does not support\n\n- Automatic verification of live-game behavior or current game-version applicability.\n- Treating SDK version 0.14.1 as a game release version.\n- Treating GRE decoded candidate values as verified solely because the SDK model contains similar values.\n- Treating base rarity rates as fixed per-card effective probabilities after rarity exhaustion.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D10-GRE-004-card-enum-and-catalog-source-comparison.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-d68734999f653d11630ab9fa",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-GRE-004",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "CardID and DevPanelCards enum contexts versus SDK card catalog",
+        "claim": "The inspected GRE metadata declares `CardID` (type #513) with 35 fields including the underlying `value__` and `None` (33 named card labels), and `DevPanelCards` (type #272) with 33 fields including `value__` (32 named labels). Their member sets are not identical: `CardID` includes `InnerOrb` and `Cells`, while `DevPanelCards` includes `ExtraOrb` and `Bastion` but not `Cells` or `None`. The pinned TheTowerSDK 0.14.1 catalog contains 32 card templates, including `Extra Orb` and `Cells`. These are separate source catalogs and are not treated as one interchangeable enum.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "ea1804bae8046f22bc2bb5759ac857378627b2c9cb6ebe9ad43701bb2aba0fda"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D10-GRE-005",
+      "domainSourceLabel": "10 — Cards and Masteries",
+      "domainCandidate": "cards-and-masteries",
+      "domainCandidates": [
+        "cards-and-masteries"
+      ],
+      "domainLabel": "10 Cards and Masteries",
+      "subject": "TheTowerSDK card copy and gem-cost progression model",
+      "claimText": "The pinned TheTowerSDK 0.14.1 model defines card levels 1–7 and a cumulative copy requirement of 80 copies to max a card. It models 20 gems per copy, or 1,600 gems from level 0 to level 7. Its acquired-copy ladder is 1, 2, 5, 8, 12, 20, 32 (80 total); a separate presentation ladder is 1, 3, 5, 8, 12, 20, 32 (81 total) because the unlock copy is counted in the three-copy 2-star presentation requirement. The SDK code and test explicitly preserve this one-copy distinction.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": "0.14.1",
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39",
+        "SRC-SDK-THETOWERSDK-0141"
+      ],
+      "evidence": [
+        "SDK source: `src/data/cards/data.ts`, `CARD_MAX_COPIES`, `CARD_COPIES_ACQUIRED_PER_STAR`, `CARD_COPIES_PER_STAR`, and `CARD_GEM_COST_PER_STAR`, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.",
+        "SDK source: `src/mechanics/cards/costs.ts`, `CARD_LEVEL_COPY_REQUIREMENTS` and `cardLevelUpgradeGemCost`.",
+        "SDK test: `tests/mechanics/card-costs.test.ts`, verifies level 0→7 costs 80 × 20 = 1,600 gems and the cumulative copy table.",
+        "SDK graph source: `src/knowledge/compartments/cards.ts`, `card.level` assertions and explicit off-by-one explanation."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This is a version-pinned SDK model, not independently verified live-game behavior.",
+        "The 81-copy presentation ladder is not the number of copies actually acquired; use the 80-copy acquired ladder for cost calculations.",
+        "No game release/build is inferred from SDK version 0.14.1."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D10-GRE-005-sdk-card-copy-gem-cost-model.md",
+        "rawMarkdown": "# Claim — SDK card copy and gem-cost progression model\n\n- Claim ID: `CLM-D10-GRE-005`\n- Domain: 10 — Cards and Masteries\n- Subject: TheTowerSDK card copy and gem-cost progression model\n- Claim type: `OBJECTIVE`\n- Verification status: `EXTERNAL-UNVERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`; `SRC-SDK-THETOWERSDK-0141`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- SDK version: `0.14.1`\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe pinned TheTowerSDK 0.14.1 model defines card levels 1–7 and a cumulative copy requirement of 80 copies to max a card. It models 20 gems per copy, or 1,600 gems from level 0 to level 7. Its acquired-copy ladder is 1, 2, 5, 8, 12, 20, 32 (80 total); a separate presentation ladder is 1, 3, 5, 8, 12, 20, 32 (81 total) because the unlock copy is counted in the three-copy 2-star presentation requirement. The SDK code and test explicitly preserve this one-copy distinction.\n\n## Evidence\n\n- SDK source: `src/data/cards/data.ts`, `CARD_MAX_COPIES`, `CARD_COPIES_ACQUIRED_PER_STAR`, `CARD_COPIES_PER_STAR`, and `CARD_GEM_COST_PER_STAR`, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.\n- SDK source: `src/mechanics/cards/costs.ts`, `CARD_LEVEL_COPY_REQUIREMENTS` and `cardLevelUpgradeGemCost`.\n- SDK test: `tests/mechanics/card-costs.test.ts`, verifies level 0→7 costs 80 × 20 = 1,600 gems and the cumulative copy table.\n- SDK graph source: `src/knowledge/compartments/cards.ts`, `card.level` assertions and explicit off-by-one explanation.\n\n## Limitations\n\n- This is a version-pinned SDK model, not independently verified live-game behavior.\n- The 81-copy presentation ladder is not the number of copies actually acquired; use the 80-copy acquired ladder for cost calculations.\n- No game release/build is inferred from SDK version 0.14.1.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none asserted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D10-GRE-005",
+          "sourceDomain": "10 — Cards and Masteries",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": "0.14.1",
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 10 Cards and Masteries",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [
+            "JSON blob SHA",
+            "Companion Markdown SHA",
+            "Full JSON audit SHA"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 10 Cards and Masteries\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 10 Cards and Masteries\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/10_cards_masteries.json`\n  - `GRE/1/10_cards_masteries.md`\n  - `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- JSON blob SHA: `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`\n- Companion Markdown SHA: `6dfdaf8698ae6270ab7c293ce4f85ed74f1c2ac2`\n- Full JSON audit SHA: `39664a15e94e0a1409faf66d9c240c5c9fa40996`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The complete JSON was read through the Git database blob endpoint and parsed from the exact blob SHA.\n\n## What this source supports\n\n- Exact type indices, field/method/property counts, selected member names, and enum declarations in the Domain 10 JSON export.\n- Card save-state field names and card/mastery interface declarations.\n- Decoded candidate labels as explicitly marked by the export.\n\n## What this source does not support\n\n- Native method-body logic, live-game behavior, or current game release/build.\n- Verified numeric enum assignments, save-index mappings, or decoded constants.\n- Actual card draw probabilities or mastery progression rules from declarations alone.\n- Treating metadata format v39 as a game version.\n"
+          }
+        },
+        {
+          "sourceId": "SRC-SDK-THETOWERSDK-0141",
+          "sourceName": "TheTowerSDK 0.14.1 — Cards and Masteries data/mechanics model",
+          "sourceTypeLabel": "SDK source code, model data, and tests",
+          "unknownMetadataFields": [
+            "Source files inspected"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "TheTowerSDK repository maintainers",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sourceVersion": "0.14.1",
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "Not established globally; per-source wiki dates and code comments are retained as context only.",
+          "license": "MIT (SDK code only; does not grant rights to upstream game data)",
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+            "rawMarkdown": "# Source — TheTowerSDK 0.14.1, pinned Cards and Masteries source model\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK 0.14.1 — Cards and Masteries data/mechanics model\n- Author/maintainer: TheTowerSDK repository maintainers\n- Source type: SDK source code, model data, and tests\n- Repository: https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a\n- Version: `0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Package license: MIT (SDK code only; does not grant rights to upstream game data)\n- Game version/build: Not established globally; per-source wiki dates and code comments are retained as context only.\n- Source files inspected:\n  - `src/data/cards/data.ts`\n  - `src/mechanics/cards/costs.ts`\n  - `src/save/cards/read.ts`\n  - `src/knowledge/compartments/cards.ts`\n  - `src/knowledge/compartments/masteries.ts`\n  - `tests/mechanics/card-costs.test.ts`\n  - `tests/knowledge/mastery-assertions.test.ts`\n  - `tests/knowledge/mastery-vocabulary.test.ts`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what SDK 0.14.1 implements and models; card/mastery graph mixes code-derived catalog facts with wiki-derived source values and is not automatic proof of live-game behavior.\n- Recency assessment: Exact package version and commit pinned; do not mix with other SDK versions.\n\n## What this source supports\n\n- The 32-entry card template catalog and the SDK's card-level/copy/gem-cost tables.\n- The SDK's 0–9 mastery effect levels versus 1–9 mastery lab levels, one mastery per catalog card, and lab-time model.\n- The SDK's 28 maximum card slots, 22 gem-purchasable slots, 30-maxed-card mastery threshold, 80/17/3 base rarity rates, and milestone-gated card model.\n- The SDK save-reader's card-related save keys and card catalog resolution behavior.\n\n## What this source does not support\n\n- Automatic verification of live-game behavior or current game-version applicability.\n- Treating SDK version 0.14.1 as a game release version.\n- Treating GRE decoded candidate values as verified solely because the SDK model contains similar values.\n- Treating base rarity rates as fixed per-card effective probabilities after rarity exhaustion.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D10-GRE-005-sdk-card-copy-gem-cost-model.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-e2fd506496afdf5dcabbda50",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-GRE-005",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "TheTowerSDK card copy and gem-cost progression model",
+        "claim": "The pinned TheTowerSDK 0.14.1 model defines card levels 1–7 and a cumulative copy requirement of 80 copies to max a card. It models 20 gems per copy, or 1,600 gems from level 0 to level 7. Its acquired-copy ladder is 1, 2, 5, 8, 12, 20, 32 (80 total); a separate presentation ladder is 1, 3, 5, 8, 12, 20, 32 (81 total) because the unlock copy is counted in the three-copy 2-star presentation requirement. The SDK code and test explicitly preserve this one-copy distinction.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "bff4ec01ad561f358a077538deafe2b7a3fc1bee23a6a7c74140a319973e74ec"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D10-GRE-006",
+      "domainSourceLabel": "10 — Cards and Masteries",
+      "domainCandidate": "cards-and-masteries",
+      "domainCandidates": [
+        "cards-and-masteries"
+      ],
+      "domainLabel": "10 Cards and Masteries",
+      "subject": "TheTowerSDK card mastery effect levels versus lab levels",
+      "claimText": "The pinned TheTowerSDK 0.14.1 model distinguishes ten mastery effect levels (0–9) from nine mastery lab upgrade levels (1–9). Unlocking a mastery grants the level-0 effect before any lab upgrade. The SDK models 32 card masteries, one per catalog card, and a sequential lab time of 562.5 days to take one mastery from level 1 through level 9. The code tests verify the effect/lab level counts, level-0 indexing, one-to-one card/mastery mapping, and the lab-day total.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": "0.14.1",
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39",
+        "SRC-SDK-THETOWERSDK-0141"
+      ],
+      "evidence": [
+        "SDK source: `src/data/cards/data.ts`, `CARD_MASTERY_LEVELS` and `CARD_MASTERY_EFFECT_LEVELS`.",
+        "SDK source: `src/knowledge/compartments/cards.ts`, `card.mastery` assertions and level-index explanation.",
+        "SDK source: `src/knowledge/compartments/masteries.ts`, `CARD_MASTERY_MAX_LEVEL`, `CARD_MASTERY_LAB_DAYS_BY_LEVEL`, `CARD_MASTERY_LAB_DAYS_TO_MAX`, and 32-entry mastery tables.",
+        "SDK tests: `tests/knowledge/mastery-assertions.test.ts` and `tests/knowledge/mastery-vocabulary.test.ts`, including 10 effect levels, 9 lab levels, level-0 effect, one mastery per catalog card, and lab-day sum."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This is a version-pinned SDK model, not independent verification of live-game behavior or current lab speed.",
+        "The SDK source separately records mastery stone-cost tables; the current claim does not promote the total stone cost.",
+        "No game release/build is inferred from SDK version 0.14.1."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D10-GRE-006-sdk-card-mastery-level-model.md",
+        "rawMarkdown": "# Claim — SDK card mastery effect and lab progression model\n\n- Claim ID: `CLM-D10-GRE-006`\n- Domain: 10 — Cards and Masteries\n- Subject: TheTowerSDK card mastery effect levels versus lab levels\n- Claim type: `OBJECTIVE`\n- Verification status: `EXTERNAL-UNVERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`; `SRC-SDK-THETOWERSDK-0141`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- SDK version: `0.14.1`\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe pinned TheTowerSDK 0.14.1 model distinguishes ten mastery effect levels (0–9) from nine mastery lab upgrade levels (1–9). Unlocking a mastery grants the level-0 effect before any lab upgrade. The SDK models 32 card masteries, one per catalog card, and a sequential lab time of 562.5 days to take one mastery from level 1 through level 9. The code tests verify the effect/lab level counts, level-0 indexing, one-to-one card/mastery mapping, and the lab-day total.\n\n## Evidence\n\n- SDK source: `src/data/cards/data.ts`, `CARD_MASTERY_LEVELS` and `CARD_MASTERY_EFFECT_LEVELS`.\n- SDK source: `src/knowledge/compartments/cards.ts`, `card.mastery` assertions and level-index explanation.\n- SDK source: `src/knowledge/compartments/masteries.ts`, `CARD_MASTERY_MAX_LEVEL`, `CARD_MASTERY_LAB_DAYS_BY_LEVEL`, `CARD_MASTERY_LAB_DAYS_TO_MAX`, and 32-entry mastery tables.\n- SDK tests: `tests/knowledge/mastery-assertions.test.ts` and `tests/knowledge/mastery-vocabulary.test.ts`, including 10 effect levels, 9 lab levels, level-0 effect, one mastery per catalog card, and lab-day sum.\n\n## Limitations\n\n- This is a version-pinned SDK model, not independent verification of live-game behavior or current lab speed.\n- The SDK source separately records mastery stone-cost tables; the current claim does not promote the total stone cost.\n- No game release/build is inferred from SDK version 0.14.1.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none asserted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D10-GRE-006",
+          "sourceDomain": "10 — Cards and Masteries",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": "0.14.1",
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 10 Cards and Masteries",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [
+            "JSON blob SHA",
+            "Companion Markdown SHA",
+            "Full JSON audit SHA"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 10 Cards and Masteries\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 10 Cards and Masteries\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/10_cards_masteries.json`\n  - `GRE/1/10_cards_masteries.md`\n  - `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- JSON blob SHA: `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`\n- Companion Markdown SHA: `6dfdaf8698ae6270ab7c293ce4f85ed74f1c2ac2`\n- Full JSON audit SHA: `39664a15e94e0a1409faf66d9c240c5c9fa40996`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The complete JSON was read through the Git database blob endpoint and parsed from the exact blob SHA.\n\n## What this source supports\n\n- Exact type indices, field/method/property counts, selected member names, and enum declarations in the Domain 10 JSON export.\n- Card save-state field names and card/mastery interface declarations.\n- Decoded candidate labels as explicitly marked by the export.\n\n## What this source does not support\n\n- Native method-body logic, live-game behavior, or current game release/build.\n- Verified numeric enum assignments, save-index mappings, or decoded constants.\n- Actual card draw probabilities or mastery progression rules from declarations alone.\n- Treating metadata format v39 as a game version.\n"
+          }
+        },
+        {
+          "sourceId": "SRC-SDK-THETOWERSDK-0141",
+          "sourceName": "TheTowerSDK 0.14.1 — Cards and Masteries data/mechanics model",
+          "sourceTypeLabel": "SDK source code, model data, and tests",
+          "unknownMetadataFields": [
+            "Source files inspected"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "TheTowerSDK repository maintainers",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sourceVersion": "0.14.1",
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "Not established globally; per-source wiki dates and code comments are retained as context only.",
+          "license": "MIT (SDK code only; does not grant rights to upstream game data)",
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+            "rawMarkdown": "# Source — TheTowerSDK 0.14.1, pinned Cards and Masteries source model\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK 0.14.1 — Cards and Masteries data/mechanics model\n- Author/maintainer: TheTowerSDK repository maintainers\n- Source type: SDK source code, model data, and tests\n- Repository: https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a\n- Version: `0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Package license: MIT (SDK code only; does not grant rights to upstream game data)\n- Game version/build: Not established globally; per-source wiki dates and code comments are retained as context only.\n- Source files inspected:\n  - `src/data/cards/data.ts`\n  - `src/mechanics/cards/costs.ts`\n  - `src/save/cards/read.ts`\n  - `src/knowledge/compartments/cards.ts`\n  - `src/knowledge/compartments/masteries.ts`\n  - `tests/mechanics/card-costs.test.ts`\n  - `tests/knowledge/mastery-assertions.test.ts`\n  - `tests/knowledge/mastery-vocabulary.test.ts`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what SDK 0.14.1 implements and models; card/mastery graph mixes code-derived catalog facts with wiki-derived source values and is not automatic proof of live-game behavior.\n- Recency assessment: Exact package version and commit pinned; do not mix with other SDK versions.\n\n## What this source supports\n\n- The 32-entry card template catalog and the SDK's card-level/copy/gem-cost tables.\n- The SDK's 0–9 mastery effect levels versus 1–9 mastery lab levels, one mastery per catalog card, and lab-time model.\n- The SDK's 28 maximum card slots, 22 gem-purchasable slots, 30-maxed-card mastery threshold, 80/17/3 base rarity rates, and milestone-gated card model.\n- The SDK save-reader's card-related save keys and card catalog resolution behavior.\n\n## What this source does not support\n\n- Automatic verification of live-game behavior or current game-version applicability.\n- Treating SDK version 0.14.1 as a game release version.\n- Treating GRE decoded candidate values as verified solely because the SDK model contains similar values.\n- Treating base rarity rates as fixed per-card effective probabilities after rarity exhaustion.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D10-GRE-006-sdk-card-mastery-level-model.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-8c8ac46d831cf670c204dbcd",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-GRE-006",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "TheTowerSDK card mastery effect levels versus lab levels",
+        "claim": "The pinned TheTowerSDK 0.14.1 model distinguishes ten mastery effect levels (0–9) from nine mastery lab upgrade levels (1–9). Unlocking a mastery grants the level-0 effect before any lab upgrade. The SDK models 32 card masteries, one per catalog card, and a sequential lab time of 562.5 days to take one mastery from level 1 through level 9. The code tests verify the effect/lab level counts, level-0 indexing, one-to-one card/mastery mapping, and the lab-day total.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "08dc78914f9b2fd94635cb35432c65af631f807873af58ef82bd747a6ae12bb7"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D10-GRE-007",
+      "domainSourceLabel": "10 — Cards and Masteries",
+      "domainCandidate": "cards-and-masteries",
+      "domainCandidates": [
+        "cards-and-masteries"
+      ],
+      "domainLabel": "10 Cards and Masteries",
+      "subject": "TheTowerSDK card slot ceiling and mastery unlock threshold model",
+      "claimText": "The pinned TheTowerSDK 0.14.1 model sets the maximum active card-slot count to 28, of which 22 are purchasable with gems; its model treats the remaining six as earned through key upgrades. The SDK mastery model also uses 30 maxed cards as the card-count threshold for mastery unlock. The GRE `Cards` metadata contains decoded candidates with the same values (28, 22, and 30), but those GRE values remain candidates rather than independent proof.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": "0.14.1",
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39",
+        "SRC-SDK-THETOWERSDK-0141"
+      ],
+      "evidence": [
+        "SDK source: `src/knowledge/compartments/cards.ts`, `card.slot` and `card.mastery` assertions; source references `MAX_ACTIVE_CARDS`, `MAX_ACTIVE_PAID_WITH_GEM_CARDS`, and `CARDS_MAXED_FOR_MASTERY`.",
+        "SDK source: `src/knowledge/compartments/masteries.ts`, `CARD_MASTERY_REQUIRED_MAXED_CARDS` and card mastery unlock model.",
+        "GRE source: `GRE/1/10_cards_masteries.json`, `Cards` (#181) decoded candidates `MAX_ACTIVE_CARDS=28`, `MAX_ACTIVE_PAID_WITH_GEM_CARDS=22`, and `CARDS_MAXED_FOR_MASTERY=30`; all are marked `DECODED_CANDIDATE`."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This is an SDK model cross-reference, not live-game verification.",
+        "The GRE decoded values remain candidates and are not promoted to VERIFIED.",
+        "The exact Harmony key-upgrade path and current game-version applicability are not established by this claim.",
+        "SDK version 0.14.1 is not a game release version."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D10-GRE-007-sdk-card-slot-mastery-unlock-model.md",
+        "rawMarkdown": "# Claim — SDK card slot and mastery unlock threshold model\n\n- Claim ID: `CLM-D10-GRE-007`\n- Domain: 10 — Cards and Masteries\n- Subject: TheTowerSDK card slot ceiling and mastery unlock threshold model\n- Claim type: `OBJECTIVE`\n- Verification status: `EXTERNAL-UNVERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`; `SRC-SDK-THETOWERSDK-0141`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- SDK version: `0.14.1`\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe pinned TheTowerSDK 0.14.1 model sets the maximum active card-slot count to 28, of which 22 are purchasable with gems; its model treats the remaining six as earned through key upgrades. The SDK mastery model also uses 30 maxed cards as the card-count threshold for mastery unlock. The GRE `Cards` metadata contains decoded candidates with the same values (28, 22, and 30), but those GRE values remain candidates rather than independent proof.\n\n## Evidence\n\n- SDK source: `src/knowledge/compartments/cards.ts`, `card.slot` and `card.mastery` assertions; source references `MAX_ACTIVE_CARDS`, `MAX_ACTIVE_PAID_WITH_GEM_CARDS`, and `CARDS_MAXED_FOR_MASTERY`.\n- SDK source: `src/knowledge/compartments/masteries.ts`, `CARD_MASTERY_REQUIRED_MAXED_CARDS` and card mastery unlock model.\n- GRE source: `GRE/1/10_cards_masteries.json`, `Cards` (#181) decoded candidates `MAX_ACTIVE_CARDS=28`, `MAX_ACTIVE_PAID_WITH_GEM_CARDS=22`, and `CARDS_MAXED_FOR_MASTERY=30`; all are marked `DECODED_CANDIDATE`.\n\n## Limitations\n\n- This is an SDK model cross-reference, not live-game verification.\n- The GRE decoded values remain candidates and are not promoted to VERIFIED.\n- The exact Harmony key-upgrade path and current game-version applicability are not established by this claim.\n- SDK version 0.14.1 is not a game release version.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none asserted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D10-GRE-007",
+          "sourceDomain": "10 — Cards and Masteries",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": "0.14.1",
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 10 Cards and Masteries",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [
+            "JSON blob SHA",
+            "Companion Markdown SHA",
+            "Full JSON audit SHA"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 10 Cards and Masteries\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 10 Cards and Masteries\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/10_cards_masteries.json`\n  - `GRE/1/10_cards_masteries.md`\n  - `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- JSON blob SHA: `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`\n- Companion Markdown SHA: `6dfdaf8698ae6270ab7c293ce4f85ed74f1c2ac2`\n- Full JSON audit SHA: `39664a15e94e0a1409faf66d9c240c5c9fa40996`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The complete JSON was read through the Git database blob endpoint and parsed from the exact blob SHA.\n\n## What this source supports\n\n- Exact type indices, field/method/property counts, selected member names, and enum declarations in the Domain 10 JSON export.\n- Card save-state field names and card/mastery interface declarations.\n- Decoded candidate labels as explicitly marked by the export.\n\n## What this source does not support\n\n- Native method-body logic, live-game behavior, or current game release/build.\n- Verified numeric enum assignments, save-index mappings, or decoded constants.\n- Actual card draw probabilities or mastery progression rules from declarations alone.\n- Treating metadata format v39 as a game version.\n"
+          }
+        },
+        {
+          "sourceId": "SRC-SDK-THETOWERSDK-0141",
+          "sourceName": "TheTowerSDK 0.14.1 — Cards and Masteries data/mechanics model",
+          "sourceTypeLabel": "SDK source code, model data, and tests",
+          "unknownMetadataFields": [
+            "Source files inspected"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "TheTowerSDK repository maintainers",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sourceVersion": "0.14.1",
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "Not established globally; per-source wiki dates and code comments are retained as context only.",
+          "license": "MIT (SDK code only; does not grant rights to upstream game data)",
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+            "rawMarkdown": "# Source — TheTowerSDK 0.14.1, pinned Cards and Masteries source model\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK 0.14.1 — Cards and Masteries data/mechanics model\n- Author/maintainer: TheTowerSDK repository maintainers\n- Source type: SDK source code, model data, and tests\n- Repository: https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a\n- Version: `0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Package license: MIT (SDK code only; does not grant rights to upstream game data)\n- Game version/build: Not established globally; per-source wiki dates and code comments are retained as context only.\n- Source files inspected:\n  - `src/data/cards/data.ts`\n  - `src/mechanics/cards/costs.ts`\n  - `src/save/cards/read.ts`\n  - `src/knowledge/compartments/cards.ts`\n  - `src/knowledge/compartments/masteries.ts`\n  - `tests/mechanics/card-costs.test.ts`\n  - `tests/knowledge/mastery-assertions.test.ts`\n  - `tests/knowledge/mastery-vocabulary.test.ts`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what SDK 0.14.1 implements and models; card/mastery graph mixes code-derived catalog facts with wiki-derived source values and is not automatic proof of live-game behavior.\n- Recency assessment: Exact package version and commit pinned; do not mix with other SDK versions.\n\n## What this source supports\n\n- The 32-entry card template catalog and the SDK's card-level/copy/gem-cost tables.\n- The SDK's 0–9 mastery effect levels versus 1–9 mastery lab levels, one mastery per catalog card, and lab-time model.\n- The SDK's 28 maximum card slots, 22 gem-purchasable slots, 30-maxed-card mastery threshold, 80/17/3 base rarity rates, and milestone-gated card model.\n- The SDK save-reader's card-related save keys and card catalog resolution behavior.\n\n## What this source does not support\n\n- Automatic verification of live-game behavior or current game-version applicability.\n- Treating SDK version 0.14.1 as a game release version.\n- Treating GRE decoded candidate values as verified solely because the SDK model contains similar values.\n- Treating base rarity rates as fixed per-card effective probabilities after rarity exhaustion.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D10-GRE-007-sdk-card-slot-mastery-unlock-model.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-de44fcb1d30f3c698aea1af2",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-GRE-007",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "TheTowerSDK card slot ceiling and mastery unlock threshold model",
+        "claim": "The pinned TheTowerSDK 0.14.1 model sets the maximum active card-slot count to 28, of which 22 are purchasable with gems; its model treats the remaining six as earned through key upgrades. The SDK mastery model also uses 30 maxed cards as the card-count threshold for mastery unlock. The GRE `Cards` metadata contains decoded candidates with the same values (28, 22, and 30), but those GRE values remain candidates rather than independent proof.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "a9b79f8e475ce5431a6a5b85aea4c33e4c55ef0b7f343e14a0249ea668f1c9ba"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D10-GRE-008",
+      "domainSourceLabel": "10 — Cards and Masteries",
+      "domainCandidate": "cards-and-masteries",
+      "domainCandidates": [
+        "cards-and-masteries"
+      ],
+      "domainLabel": "10 Cards and Masteries",
+      "subject": "TheTowerSDK card catalog and draw model",
+      "claimText": "The pinned TheTowerSDK 0.14.1 model contains 32 card templates and three rarity buckets. Its base draw-rate table is Common 80%, Rare 17%, and Epic 3% before rarity exhaustion. It separately lists five milestone-gated cards: Recovery Package Chance (Tier 2 Wave 750), Land Mine Stun (Tier 7 Wave 250), Nuke (Tier 11 Wave 10), Ultimate Crit (Tier 14 Wave 50), and Area of Effect (Tier 20 Wave 80). The SDK graph derives catalog counts from the shipped templates and records the rarity rates as source-model data.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": "0.14.1",
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39",
+        "SRC-SDK-THETOWERSDK-0141"
+      ],
+      "evidence": [
+        "SDK source: `src/data/cards/data.ts`, `CARD_TEMPLATES`, `RARITY_CHANCES`, and `CARD_MILESTONE_UNLOCKS`.",
+        "SDK graph source: `src/knowledge/compartments/cards.ts`, `card`, `card.rarity`, `card.rarityGrouping`, and `card.milestoneUnlock` nodes.",
+        "SDK tests: `tests/data/cards.test.ts` and `tests/knowledge/mastery-vocabulary.test.ts`, catalog and mastery/catalog consistency checks."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This is a version-pinned SDK model with mixed code and wiki provenance; it is not independently verified live-game draw behavior.",
+        "The 80/17/3 rates are base rarity rates before exhaustion and must not be treated as every card's fixed effective probability.",
+        "Milestone-gate applicability may vary by game version; no game version is assigned.",
+        "SDK version 0.14.1 is not a game release version."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D10-GRE-008-sdk-card-catalog-rarity-model.md",
+        "rawMarkdown": "# Claim — SDK card catalog, rarity odds, and milestone-gated cards\n\n- Claim ID: `CLM-D10-GRE-008`\n- Domain: 10 — Cards and Masteries\n- Subject: TheTowerSDK card catalog and draw model\n- Claim type: `OBJECTIVE`\n- Verification status: `EXTERNAL-UNVERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`; `SRC-SDK-THETOWERSDK-0141`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- SDK version: `0.14.1`\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe pinned TheTowerSDK 0.14.1 model contains 32 card templates and three rarity buckets. Its base draw-rate table is Common 80%, Rare 17%, and Epic 3% before rarity exhaustion. It separately lists five milestone-gated cards: Recovery Package Chance (Tier 2 Wave 750), Land Mine Stun (Tier 7 Wave 250), Nuke (Tier 11 Wave 10), Ultimate Crit (Tier 14 Wave 50), and Area of Effect (Tier 20 Wave 80). The SDK graph derives catalog counts from the shipped templates and records the rarity rates as source-model data.\n\n## Evidence\n\n- SDK source: `src/data/cards/data.ts`, `CARD_TEMPLATES`, `RARITY_CHANCES`, and `CARD_MILESTONE_UNLOCKS`.\n- SDK graph source: `src/knowledge/compartments/cards.ts`, `card`, `card.rarity`, `card.rarityGrouping`, and `card.milestoneUnlock` nodes.\n- SDK tests: `tests/data/cards.test.ts` and `tests/knowledge/mastery-vocabulary.test.ts`, catalog and mastery/catalog consistency checks.\n\n## Limitations\n\n- This is a version-pinned SDK model with mixed code and wiki provenance; it is not independently verified live-game draw behavior.\n- The 80/17/3 rates are base rarity rates before exhaustion and must not be treated as every card's fixed effective probability.\n- Milestone-gate applicability may vary by game version; no game version is assigned.\n- SDK version 0.14.1 is not a game release version.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none asserted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D10-GRE-008",
+          "sourceDomain": "10 — Cards and Masteries",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": "0.14.1",
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 10 Cards and Masteries",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [
+            "JSON blob SHA",
+            "Companion Markdown SHA",
+            "Full JSON audit SHA"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 10 Cards and Masteries\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 10 Cards and Masteries\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/10_cards_masteries.json`\n  - `GRE/1/10_cards_masteries.md`\n  - `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- JSON blob SHA: `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`\n- Companion Markdown SHA: `6dfdaf8698ae6270ab7c293ce4f85ed74f1c2ac2`\n- Full JSON audit SHA: `39664a15e94e0a1409faf66d9c240c5c9fa40996`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The complete JSON was read through the Git database blob endpoint and parsed from the exact blob SHA.\n\n## What this source supports\n\n- Exact type indices, field/method/property counts, selected member names, and enum declarations in the Domain 10 JSON export.\n- Card save-state field names and card/mastery interface declarations.\n- Decoded candidate labels as explicitly marked by the export.\n\n## What this source does not support\n\n- Native method-body logic, live-game behavior, or current game release/build.\n- Verified numeric enum assignments, save-index mappings, or decoded constants.\n- Actual card draw probabilities or mastery progression rules from declarations alone.\n- Treating metadata format v39 as a game version.\n"
+          }
+        },
+        {
+          "sourceId": "SRC-SDK-THETOWERSDK-0141",
+          "sourceName": "TheTowerSDK 0.14.1 — Cards and Masteries data/mechanics model",
+          "sourceTypeLabel": "SDK source code, model data, and tests",
+          "unknownMetadataFields": [
+            "Source files inspected"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "TheTowerSDK repository maintainers",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sourceVersion": "0.14.1",
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "Not established globally; per-source wiki dates and code comments are retained as context only.",
+          "license": "MIT (SDK code only; does not grant rights to upstream game data)",
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+            "rawMarkdown": "# Source — TheTowerSDK 0.14.1, pinned Cards and Masteries source model\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK 0.14.1 — Cards and Masteries data/mechanics model\n- Author/maintainer: TheTowerSDK repository maintainers\n- Source type: SDK source code, model data, and tests\n- Repository: https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a\n- Version: `0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Package license: MIT (SDK code only; does not grant rights to upstream game data)\n- Game version/build: Not established globally; per-source wiki dates and code comments are retained as context only.\n- Source files inspected:\n  - `src/data/cards/data.ts`\n  - `src/mechanics/cards/costs.ts`\n  - `src/save/cards/read.ts`\n  - `src/knowledge/compartments/cards.ts`\n  - `src/knowledge/compartments/masteries.ts`\n  - `tests/mechanics/card-costs.test.ts`\n  - `tests/knowledge/mastery-assertions.test.ts`\n  - `tests/knowledge/mastery-vocabulary.test.ts`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what SDK 0.14.1 implements and models; card/mastery graph mixes code-derived catalog facts with wiki-derived source values and is not automatic proof of live-game behavior.\n- Recency assessment: Exact package version and commit pinned; do not mix with other SDK versions.\n\n## What this source supports\n\n- The 32-entry card template catalog and the SDK's card-level/copy/gem-cost tables.\n- The SDK's 0–9 mastery effect levels versus 1–9 mastery lab levels, one mastery per catalog card, and lab-time model.\n- The SDK's 28 maximum card slots, 22 gem-purchasable slots, 30-maxed-card mastery threshold, 80/17/3 base rarity rates, and milestone-gated card model.\n- The SDK save-reader's card-related save keys and card catalog resolution behavior.\n\n## What this source does not support\n\n- Automatic verification of live-game behavior or current game-version applicability.\n- Treating SDK version 0.14.1 as a game release version.\n- Treating GRE decoded candidate values as verified solely because the SDK model contains similar values.\n- Treating base rarity rates as fixed per-card effective probabilities after rarity exhaustion.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D10-GRE-008-sdk-card-catalog-rarity-model.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-73506d7639d280f987530abc",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-GRE-008",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "TheTowerSDK card catalog and draw model",
+        "claim": "The pinned TheTowerSDK 0.14.1 model contains 32 card templates and three rarity buckets. Its base draw-rate table is Common 80%, Rare 17%, and Epic 3% before rarity exhaustion. It separately lists five milestone-gated cards: Recovery Package Chance (Tier 2 Wave 750), Land Mine Stun (Tier 7 Wave 250), Nuke (Tier 11 Wave 10), Ultimate Crit (Tier 14 Wave 50), and Area of Effect (Tier 20 Wave 80). The SDK graph derives catalog counts from the shipped templates and records the rarity rates as source-model data.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "bb6ab1af461f8466b6701cb18a462970e919939bdb03ed2353b00c9f8ad7b8a8"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D10-GRE-009",
+      "domainSourceLabel": "10 — Cards and Masteries",
+      "domainCandidate": "cards-and-masteries",
+      "domainCandidates": [
+        "cards-and-masteries"
+      ],
+      "domainLabel": "10 Cards and Masteries",
+      "subject": "Decoded card and mastery constant candidates",
+      "claimText": "The inspected GRE metadata records decoded candidate values on `Cards` and related enums, including `MAX_ACTIVE_CARDS = 28`, `MAX_ACTIVE_PAID_WITH_GEM_CARDS = 22`, `CARDS_MAXED_FOR_MASTERY = 30`, `MAX_REGISTRY_COUNT = 300`, and `CardRarity` candidate assignments `Common = 0`, `Rare = 1`, `Epic = 2`. The `CardID` and `DevPanelCards` numeric member assignments are also marked `DECODED_CANDIDATE`.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`HYPOTHESIS` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/10_cards_masteries.json`, `Cards` (#181), `CardRarity` (#175), `CardID` (#513), and `DevPanelCards` (#272).",
+        "Audit: `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`, decoded-candidate and enum-context sections."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "All numeric values are decoded candidates, not verified live-game constants or save-index mappings.",
+        "SDK source-model agreement on some values does not automatically promote the GRE candidates to VERIFIED.",
+        "No game release/build is established by GRE metadata format v39."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D10-GRE-009-decoded-card-constant-candidates.md",
+        "rawMarkdown": "# Claim — Decoded card and mastery constant candidates\n\n- Claim ID: `CLM-D10-GRE-009`\n- Domain: 10 — Cards and Masteries\n- Subject: Decoded card and mastery constant candidates\n- Claim type: `OBJECTIVE`\n- Verification status: `HYPOTHESIS` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata records decoded candidate values on `Cards` and related enums, including `MAX_ACTIVE_CARDS = 28`, `MAX_ACTIVE_PAID_WITH_GEM_CARDS = 22`, `CARDS_MAXED_FOR_MASTERY = 30`, `MAX_REGISTRY_COUNT = 300`, and `CardRarity` candidate assignments `Common = 0`, `Rare = 1`, `Epic = 2`. The `CardID` and `DevPanelCards` numeric member assignments are also marked `DECODED_CANDIDATE`.\n\n## Evidence\n\n- GRE source: `GRE/1/10_cards_masteries.json`, `Cards` (#181), `CardRarity` (#175), `CardID` (#513), and `DevPanelCards` (#272).\n- Audit: `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`, decoded-candidate and enum-context sections.\n\n## Limitations\n\n- All numeric values are decoded candidates, not verified live-game constants or save-index mappings.\n- SDK source-model agreement on some values does not automatically promote the GRE candidates to VERIFIED.\n- No game release/build is established by GRE metadata format v39.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none asserted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D10-GRE-009",
+          "sourceDomain": "10 — Cards and Masteries",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`HYPOTHESIS` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 10 Cards and Masteries",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [
+            "JSON blob SHA",
+            "Companion Markdown SHA",
+            "Full JSON audit SHA"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 10 Cards and Masteries\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 10 Cards and Masteries\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/10_cards_masteries.json`\n  - `GRE/1/10_cards_masteries.md`\n  - `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- JSON blob SHA: `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`\n- Companion Markdown SHA: `6dfdaf8698ae6270ab7c293ce4f85ed74f1c2ac2`\n- Full JSON audit SHA: `39664a15e94e0a1409faf66d9c240c5c9fa40996`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The complete JSON was read through the Git database blob endpoint and parsed from the exact blob SHA.\n\n## What this source supports\n\n- Exact type indices, field/method/property counts, selected member names, and enum declarations in the Domain 10 JSON export.\n- Card save-state field names and card/mastery interface declarations.\n- Decoded candidate labels as explicitly marked by the export.\n\n## What this source does not support\n\n- Native method-body logic, live-game behavior, or current game release/build.\n- Verified numeric enum assignments, save-index mappings, or decoded constants.\n- Actual card draw probabilities or mastery progression rules from declarations alone.\n- Treating metadata format v39 as a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D10-GRE-009-decoded-card-constant-candidates.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-f77df338a0e8d8ed10980b8a",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-GRE-009",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "Decoded card and mastery constant candidates",
+        "claim": "The inspected GRE metadata records decoded candidate values on `Cards` and related enums, including `MAX_ACTIVE_CARDS = 28`, `MAX_ACTIVE_PAID_WITH_GEM_CARDS = 22`, `CARDS_MAXED_FOR_MASTERY = 30`, `MAX_REGISTRY_COUNT = 300`, and `CardRarity` candidate assignments `Common = 0`, `Rare = 1`, `Epic = 2`. The `CardID` and `DevPanelCards` numeric member assignments are also marked `DECODED_CANDIDATE`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "315dce264606d097bc6fcd0942fa0cb64e66c9b35f2b984a478afcec24a086b0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    }
+  ],
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 9,
+      "comparableCount": 9,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 4148,
+      "batchIndexing": true,
+      "candidateComparisons": 26,
+      "naiveComparisonCount": 37368,
+      "indexBucketCounts": {
+        "exact": 4132,
+        "subject": 3983,
+        "tokens": 5724
+      },
+      "counts": {
+        "NEW_CANDIDATE": 9,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D10-GRE-001",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "Cards class card and mastery interface declarations",
+        "claim": "The inspected GRE metadata declares `Cards` (type #181) with 185 fields, 63 methods, and 8 properties. Selected fields include `cardLevel`, `cardCount`, `cardRarity`, `cardUnlocked`, `cardActive`, `cardMasteryLabInts`, `cardMasteryUnlockCost`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `slotsUnlocked`, `currentPreset`, and `cardsBoughtTotal`. Selected methods include `IsCardMasteryEnabled`, `UnlockCardMastery(int cardIndex)`, `ResetAllCardMasteries`, `CalculateAllCardDropRates`, `BuyCard`, `BuyCard10`, `SlotUnlock`, `CalculateNewSlotCost`, and `CalculateBenefits`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "c0e26ba8bc082ced45616518d2639d39213448195779295742cfb2e99e22c71d"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 0
+      },
+      {
+        "incomingId": "CLM-D10-GRE-002",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "PlayerData card and mastery save-state declarations",
+        "claim": "The inspected GRE metadata declares `PlayerData` (type #873) with 836 fields, 1,674 methods, and 835 properties. Its card-related field declarations include `cardRegistries`, `cardLevel`, `cardCount`, `cardUnlocked`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `cardActive`, `slotPresetCardAssignedBool`, `slotPresetCardInt`, `battleStartSlotCardAssignedBool`, `battleStartSlotCardInt`, `battleStartCardsSaved`, `cardsBoughtTotal`, `currentPreset`, `presetName`, and `refundedBastionCard`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "368ecccb63cda3a25a3d3407af19f099a47f3d68b572a2a4cc52d9b67aa61271"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      },
+      {
+        "incomingId": "CLM-D10-GRE-003",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "CardRarity, CardDropRateData, and CardDropRateEntry declarations",
+        "claim": "The inspected GRE metadata declares `CardRarity` (type #175) with the labels `Common`, `Rare`, and `Epic`; `CardDropRateData` (type #183) with fields `Rarity`, `DropChance`, `CardName`, and `CardIcon`; and `CardDropRateEntry` (type #1038) with fields `cardIconImage`, `cardName`, and `dropChance`, plus methods `SetEntryInfo`, `HasStringInName`, and `.ctor`. `CardDropRatesMenu` is also present as type #1039 with 14 fields and 12 methods.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "eb277d380a8e3b850ca30283621555f8c7814ba42df8e15e4f1827b22e49797c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      },
+      {
+        "incomingId": "CLM-D10-GRE-004",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "CardID and DevPanelCards enum contexts versus SDK card catalog",
+        "claim": "The inspected GRE metadata declares `CardID` (type #513) with 35 fields including the underlying `value__` and `None` (33 named card labels), and `DevPanelCards` (type #272) with 33 fields including `value__` (32 named labels). Their member sets are not identical: `CardID` includes `InnerOrb` and `Cells`, while `DevPanelCards` includes `ExtraOrb` and `Bastion` but not `Cells` or `None`. The pinned TheTowerSDK 0.14.1 catalog contains 32 card templates, including `Extra Orb` and `Cells`. These are separate source catalogs and are not treated as one interchangeable enum.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "ea1804bae8046f22bc2bb5759ac857378627b2c9cb6ebe9ad43701bb2aba0fda"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      },
+      {
+        "incomingId": "CLM-D10-GRE-005",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "TheTowerSDK card copy and gem-cost progression model",
+        "claim": "The pinned TheTowerSDK 0.14.1 model defines card levels 1–7 and a cumulative copy requirement of 80 copies to max a card. It models 20 gems per copy, or 1,600 gems from level 0 to level 7. Its acquired-copy ladder is 1, 2, 5, 8, 12, 20, 32 (80 total); a separate presentation ladder is 1, 3, 5, 8, 12, 20, 32 (81 total) because the unlock copy is counted in the three-copy 2-star presentation requirement. The SDK code and test explicitly preserve this one-copy distinction.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "bff4ec01ad561f358a077538deafe2b7a3fc1bee23a6a7c74140a319973e74ec"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      },
+      {
+        "incomingId": "CLM-D10-GRE-006",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "TheTowerSDK card mastery effect levels versus lab levels",
+        "claim": "The pinned TheTowerSDK 0.14.1 model distinguishes ten mastery effect levels (0–9) from nine mastery lab upgrade levels (1–9). Unlocking a mastery grants the level-0 effect before any lab upgrade. The SDK models 32 card masteries, one per catalog card, and a sequential lab time of 562.5 days to take one mastery from level 1 through level 9. The code tests verify the effect/lab level counts, level-0 indexing, one-to-one card/mastery mapping, and the lab-day total.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "08dc78914f9b2fd94635cb35432c65af631f807873af58ef82bd747a6ae12bb7"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      },
+      {
+        "incomingId": "CLM-D10-GRE-007",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "TheTowerSDK card slot ceiling and mastery unlock threshold model",
+        "claim": "The pinned TheTowerSDK 0.14.1 model sets the maximum active card-slot count to 28, of which 22 are purchasable with gems; its model treats the remaining six as earned through key upgrades. The SDK mastery model also uses 30 maxed cards as the card-count threshold for mastery unlock. The GRE `Cards` metadata contains decoded candidates with the same values (28, 22, and 30), but those GRE values remain candidates rather than independent proof.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "a9b79f8e475ce5431a6a5b85aea4c33e4c55ef0b7f343e14a0249ea668f1c9ba"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      },
+      {
+        "incomingId": "CLM-D10-GRE-008",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "TheTowerSDK card catalog and draw model",
+        "claim": "The pinned TheTowerSDK 0.14.1 model contains 32 card templates and three rarity buckets. Its base draw-rate table is Common 80%, Rare 17%, and Epic 3% before rarity exhaustion. It separately lists five milestone-gated cards: Recovery Package Chance (Tier 2 Wave 750), Land Mine Stun (Tier 7 Wave 250), Nuke (Tier 11 Wave 10), Ultimate Crit (Tier 14 Wave 50), and Area of Effect (Tier 20 Wave 80). The SDK graph derives catalog counts from the shipped templates and records the rarity rates as source-model data.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "bb6ab1af461f8466b6701cb18a462970e919939bdb03ed2353b00c9f8ad7b8a8"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      },
+      {
+        "incomingId": "CLM-D10-GRE-009",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "Decoded card and mastery constant candidates",
+        "claim": "The inspected GRE metadata records decoded candidate values on `Cards` and related enums, including `MAX_ACTIVE_CARDS = 28`, `MAX_ACTIVE_PAID_WITH_GEM_CARDS = 22`, `CARDS_MAXED_FOR_MASTERY = 30`, `MAX_REGISTRY_COUNT = 300`, and `CardRarity` candidate assignments `Common = 0`, `Rare = 1`, `Epic = 2`. The `CardID` and `DevPanelCards` numeric member assignments are also marked `DECODED_CANDIDATE`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "315dce264606d097bc6fcd0942fa0cb64e66c9b35f2b984a478afcec24a086b0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    ]
+  }
+}

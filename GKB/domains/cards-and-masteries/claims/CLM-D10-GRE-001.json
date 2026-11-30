@@ -1,0 +1,176 @@
+{
+  "claimId": "CLM-D10-GRE-001",
+  "domain": "cards-and-masteries",
+  "subject": "Cards class card and mastery interface declarations",
+  "claim": "The inspected GRE metadata declares `Cards` (type #181) with 185 fields, 63 methods, and 8 properties. Selected fields include `cardLevel`, `cardCount`, `cardRarity`, `cardUnlocked`, `cardActive`, `cardMasteryLabInts`, `cardMasteryUnlockCost`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `slotsUnlocked`, `currentPreset`, and `cardsBoughtTotal`. Selected methods include `IsCardMasteryEnabled`, `UnlockCardMastery(int cardIndex)`, `ResetAllCardMasteries`, `CalculateAllCardDropRates`, `BuyCard`, `BuyCard10`, `SlotUnlock`, `CalculateNewSlotCost`, and `CalculateBenefits`.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 10 Cards and Masteries",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "The pinned GRE JSON blob directly records Cards type #181, 185 fields, 63 methods, 8 properties, and the selected card/mastery fields and method declarations. The companion Markdown and full-JSON audit preserve the same source identity.",
+      "limitations": [
+        "The fields and method signatures are metadata declarations; they do not establish method-body logic or runtime card/mastery rules.",
+        "Decoded constants on `Cards` remain candidates and are not promoted by this claim.",
+        "GRE metadata format v39 is not a game release/build."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "Metadata declaration only; no method-body logic or live-game card/mastery rules are established.",
+    "Decoded constants remain candidates.",
+    "GRE metadata format v39 is not a game release/build."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D10-GRE-001",
+      "domainSourceLabel": "10 — Cards and Masteries",
+      "domainCandidate": "cards-and-masteries",
+      "domainCandidates": [
+        "cards-and-masteries"
+      ],
+      "domainLabel": "10 Cards and Masteries",
+      "subject": "Cards class card and mastery interface declarations",
+      "claimText": "The inspected GRE metadata declares `Cards` (type #181) with 185 fields, 63 methods, and 8 properties. Selected fields include `cardLevel`, `cardCount`, `cardRarity`, `cardUnlocked`, `cardActive`, `cardMasteryLabInts`, `cardMasteryUnlockCost`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `slotsUnlocked`, `currentPreset`, and `cardsBoughtTotal`. Selected methods include `IsCardMasteryEnabled`, `UnlockCardMastery(int cardIndex)`, `ResetAllCardMasteries`, `CalculateAllCardDropRates`, `BuyCard`, `BuyCard10`, `SlotUnlock`, `CalculateNewSlotCost`, and `CalculateBenefits`.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/10_cards_masteries.json`, type `Cards` (#181), exact JSON blob SHA `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`.",
+        "Companion export: `GRE/1/10_cards_masteries.md`, `Cards` (#181) section.",
+        "Audit: `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`, `Cards` type inventory and selected method signatures."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The fields and method signatures are metadata declarations; they do not establish method-body logic or runtime card/mastery rules.",
+        "Decoded constants on `Cards` remain candidates and are not promoted by this claim.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D10-GRE-001-cards-class-interface.md",
+        "rawMarkdown": "# Claim — Cards class interface and mastery declarations\n\n- Claim ID: `CLM-D10-GRE-001`\n- Domain: 10 — Cards and Masteries\n- Subject: Cards class card and mastery interface declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `Cards` (type #181) with 185 fields, 63 methods, and 8 properties. Selected fields include `cardLevel`, `cardCount`, `cardRarity`, `cardUnlocked`, `cardActive`, `cardMasteryLabInts`, `cardMasteryUnlockCost`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `slotsUnlocked`, `currentPreset`, and `cardsBoughtTotal`. Selected methods include `IsCardMasteryEnabled`, `UnlockCardMastery(int cardIndex)`, `ResetAllCardMasteries`, `CalculateAllCardDropRates`, `BuyCard`, `BuyCard10`, `SlotUnlock`, `CalculateNewSlotCost`, and `CalculateBenefits`.\n\n## Evidence\n\n- GRE source: `GRE/1/10_cards_masteries.json`, type `Cards` (#181), exact JSON blob SHA `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`.\n- Companion export: `GRE/1/10_cards_masteries.md`, `Cards` (#181) section.\n- Audit: `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`, `Cards` type inventory and selected method signatures.\n\n## Limitations\n\n- The fields and method signatures are metadata declarations; they do not establish method-body logic or runtime card/mastery rules.\n- Decoded constants on `Cards` remain candidates and are not promoted by this claim.\n- GRE metadata format v39 is not a game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none asserted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D10-GRE-001",
+          "sourceDomain": "10 — Cards and Masteries",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 10 Cards and Masteries",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [
+            "JSON blob SHA",
+            "Companion Markdown SHA",
+            "Full JSON audit SHA"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 10 Cards and Masteries\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 10 Cards and Masteries\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/10_cards_masteries.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/10_cards_masteries.json`\n  - `GRE/1/10_cards_masteries.md`\n  - `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- JSON blob SHA: `705c4d4b6d3fe8ecb6e82e158bb20fb8e371ca2d`\n- Companion Markdown SHA: `6dfdaf8698ae6270ab7c293ce4f85ed74f1c2ac2`\n- Full JSON audit SHA: `39664a15e94e0a1409faf66d9c240c5c9fa40996`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The complete JSON was read through the Git database blob endpoint and parsed from the exact blob SHA.\n\n## What this source supports\n\n- Exact type indices, field/method/property counts, selected member names, and enum declarations in the Domain 10 JSON export.\n- Card save-state field names and card/mastery interface declarations.\n- Decoded candidate labels as explicitly marked by the export.\n\n## What this source does not support\n\n- Native method-body logic, live-game behavior, or current game release/build.\n- Verified numeric enum assignments, save-index mappings, or decoded constants.\n- Actual card draw probabilities or mastery progression rules from declarations alone.\n- Treating metadata format v39 as a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D10-GRE-001-cards-class-interface.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-eb940a33b65a982f2169a6c3",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-GRE-001",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "Cards class card and mastery interface declarations",
+        "claim": "The inspected GRE metadata declares `Cards` (type #181) with 185 fields, 63 methods, and 8 properties. Selected fields include `cardLevel`, `cardCount`, `cardRarity`, `cardUnlocked`, `cardActive`, `cardMasteryLabInts`, `cardMasteryUnlockCost`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `slotsUnlocked`, `currentPreset`, and `cardsBoughtTotal`. Selected methods include `IsCardMasteryEnabled`, `UnlockCardMastery(int cardIndex)`, `ResetAllCardMasteries`, `CalculateAllCardDropRates`, `BuyCard`, `BuyCard10`, `SlotUnlock`, `CalculateNewSlotCost`, and `CalculateBenefits`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "c0e26ba8bc082ced45616518d2639d39213448195779295742cfb2e99e22c71d"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 0
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-eb940a33b65a982f2169a6c3",
+      "decision": "APPROVE",
+      "reviewer": "Samantha-2 authorized project directive",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE under the user's standing Samantha-2 authorization to publish evidence-supported, schema-compliant claims to GKB; source scope and limitations are retained.",
+      "canonical": {
+        "claimId": "CLM-D10-GRE-001",
+        "domain": "cards-and-masteries",
+        "subject": "Cards class card and mastery interface declarations",
+        "claim": "The inspected GRE metadata declares `Cards` (type #181) with 185 fields, 63 methods, and 8 properties. Selected fields include `cardLevel`, `cardCount`, `cardRarity`, `cardUnlocked`, `cardActive`, `cardMasteryLabInts`, `cardMasteryUnlockCost`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `slotsUnlocked`, `currentPreset`, and `cardsBoughtTotal`. Selected methods include `IsCardMasteryEnabled`, `UnlockCardMastery(int cardIndex)`, `ResetAllCardMasteries`, `CalculateAllCardDropRates`, `BuyCard`, `BuyCard10`, `SlotUnlock`, `CalculateNewSlotCost`, and `CalculateBenefits`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned GRE JSON blob directly records Cards type #181, 185 fields, 63 methods, 8 properties, and the selected card/mastery fields and method declarations. The companion Markdown and full-JSON audit preserve the same source identity.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "limitations": [
+          "Metadata declaration only; no method-body logic or live-game card/mastery rules are established.",
+          "Decoded constants remain candidates.",
+          "GRE metadata format v39 is not a game release/build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  }
+}
