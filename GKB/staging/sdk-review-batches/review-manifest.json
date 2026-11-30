@@ -31,14 +31,18 @@
     "rejectedAssertions": 0,
     "pendingAssertions": 0,
     "reconciliation": {
-      "NEW_CANDIDATE": 0,
-      "EXACT_DUPLICATE": 8,
-      "VERSION_VARIANT": 0,
-      "SAME_SUBJECT_REVIEW": 0,
-      "POTENTIAL_TEXT_MATCH": 0,
-      "CONFLICT": 0,
-      "INSUFFICIENT_EVIDENCE": 0,
-      "note": "The numbers above are explicit final dispositions rather than a matcher-only report. Repeated/corroborating graph assertions were deferred; same-subject predicates were reviewed as distinct atomic facts where appropriate. A duplicate source record was corrected by marking CLM-D02-SDK-EN-099 SUPERSEDED in favor of CLM-D02-SDK-EN-023."
+      "exactDuplicate": 7,
+      "versionVariant": 0,
+      "sameSubjectReview": "Reviewed as distinct atomic predicates where applicable; not conflated with duplication. Exact per-batch matcher counts were not retained in the archived reports.",
+      "potentialTextMatch": "No separate positive classification was persisted in the final disposition log.",
+      "conflict": 0,
+      "newCandidate": 100,
+      "insufficientEvidence": 2,
+      "supersededDuplicateAlias": 1,
+      "crossDomainOrInternalIdentifier": 5,
+      "lowValueCatalogFlags": 4,
+      "versionHistoryDeferred": 1,
+      "note": "Counts above reflect the final manual disposition notes for the 120 distinct source assertions, not raw lexical matcher output. The 7 exact duplicates are corroborating graph occurrences; one additional duplicate staging record was initially published under a second claim ID and then marked SUPERSEDED."
     },
     "persistedClaimIds": [
       "CLM-D02-SDK-EN-001",
