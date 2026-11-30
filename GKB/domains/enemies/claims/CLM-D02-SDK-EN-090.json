@@ -148,7 +148,7 @@
       "reviewedAt": "2026-11-30",
       "verificationStatus": "EXTERNAL-UNVERIFIED",
       "applicableGameVersion": null,
-      "evidence": "Graph node undefined (Fleet enemy; compartment=enemies). Exact assertion: enemy.fleet.thornsResistance = 0.85. Node context: The 3 enemies that arrive as a fleet — Saboteur, Commander, Overcharge — all with 20x basic health, a shared immunity profile, and their own arrival schedule. They are also the richest source of reroll shards in the game, dropping them at 80% and module shards at the other 20%. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+      "evidence": "SDK graph node sdk-graph-node-000146 (enemy.fleet) (Fleet enemy; compartment=enemies). Exact assertion: enemy.fleet.thornsResistance = 0.85. Node context: The 3 enemies that arrive as a fleet — Saboteur, Commander, Overcharge — all with 20x basic health, a shared immunity profile, and their own arrival schedule. They are also the richest source of reroll shards in the game, dropping them at 80% and module shards at the other 20%. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
       "sourceName": "TheTowerSDK@0.14.1 enemy type catalog (ENEMY_TYPE_SUMMARIES)",
       "sourceType": "OTHER",
       "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
@@ -177,5 +177,20 @@
     ],
     "status": "OPEN",
     "note": "GRE TestAccount evidence preserves four source-specific statements: TheTowerSDK 0.14.1 and Tower Hub report 85%; Fandom and a 2025-09-17 Reddit comment report 90%. The official V28.3 patch note says Thorns effectiveness changed from 10% to 15% and that damage uses remaining health, but it does not label a resistance percentage. No winner selected; the source-specific records remain in GRE/EVIDENCE/claims and GRE/EVIDENCE/conflicts/CNF-D02-EN-001-fleet-thorns-resistance.md."
+  },
+  "postPublicationReview": {
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-11-30",
+    "decision": "SET_CONFLICTING",
+    "conflictId": "CNF-D02-EN-001-THORNS-RESISTANCE",
+    "note": "After cross-referencing GRE Domain 02 evidence, this SDK 85% source statement is part of an open 85% versus 90% Fleet Thorns resistance conflict. It remains source-specific; no universal value selected.",
+    "greEvidence": [
+      "GRE/EVIDENCE/conflicts/CNF-D02-EN-001-fleet-thorns-resistance.md",
+      "GRE/EVIDENCE/claims/CLM-D02-SDK-006-sdk-fleet-thorns-resistance.md",
+      "GRE/EVIDENCE/claims/CLM-D02-FAN-001-fandom-fleet-thorns-resistance.md",
+      "GRE/EVIDENCE/claims/CLM-D02-REDDIT-001-reddit-fleet-thorns-resistance.md",
+      "GRE/EVIDENCE/claims/CLM-D02-TOWERHUB-001-towerhub-fleet-thorns-resistance.md",
+      "GRE/EVIDENCE/claims/CLM-D02-DEV-001-v28-3-fleet-thorns-effectiveness.md"
+    ]
   }
 }
