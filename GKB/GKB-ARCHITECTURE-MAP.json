@@ -8,7 +8,7 @@
     "inspectedAt": "2026-11-30",
     "scope": "Completed architecture inventory, operational lifecycle, retrieval behavior, integration ownership/contracts, SDK attribution, branch status, and implementation roadmap. Statuses are bounded to inspected artifacts and branch snapshots.",
     "mainBranchModified": false,
-    "branchHead": "61e6ce45c8ca2a6b5e687fce77f9718440ea50f7",
+    "branchHead": "f53d294331ddc78572ebb0e821b93cdd6ea7675a",
     "inspectedGkbCommit": "aa05bcaaf4e4898e5c95d1c6615a3d533e28d0d3",
     "inspectedTestAccountCommit": "d1918c66c4a2d88656800515ef648124816680ec",
     "inspectedMainCommit": "92b822bc16bc290d4158ca420e228848f172e248",
@@ -18,7 +18,7 @@
       "testAccountCommitsNotInGkb": 361,
       "mergePerformed": false
     },
-    "inspectedIntegrationBranchCommit": "61e6ce45c8ca2a6b5e687fce77f9718440ea50f7",
+    "inspectedIntegrationBranchCommit": "f53d294331ddc78572ebb0e821b93cdd6ea7675a",
     "baseBranch": "GKB"
   },
   "principles": {
@@ -326,7 +326,7 @@
         "GKB/adapter/validate-sdk-knowledge-graph.mjs"
       ],
       "inventoryCount": 57,
-      "inventoryNote": "51 adapter modules were counted from the GKB branch tree at the inspected commit. Grouping is functional; an adapter is not necessarily part of every workflow."
+      "inventoryNote": "57 adapter modules are present in the inspected feature-branch tree. Grouping is functional; an adapter is not necessarily part of every workflow."
     },
     "schemas": {
       "directory": "GKB/schema/",
@@ -403,7 +403,7 @@
       ],
       "inventory": {
         "schemaFiles": 15,
-        "testFiles": 45,
+        "testFiles": 46,
         "validationMarkdownFiles": 28,
         "workflowFiles": 9,
         "integrityChecks": [
@@ -1384,18 +1384,18 @@
   ],
   "repositoryInventory": {
     "branch": "integration/gre-sdk-gkb-pipeline",
-    "branchHead": "61e6ce45c8ca2a6b5e687fce77f9718440ea50f7",
+    "branchHead": "f53d294331ddc78572ebb0e821b93cdd6ea7675a",
     "counts": {
-      "repositoryFiles": 3976,
-      "gkbFiles": 3964,
+      "repositoryFiles": 3977,
+      "gkbFiles": 3965,
       "adapters": 57,
       "schemas": 15,
-      "tests": 45,
+      "tests": 46,
       "canonicalClaimFiles": 3722,
       "populatedClaimDomains": 9,
       "registeredDomains": 20,
       "workflows": 9,
-      "testScripts": 48
+      "testScripts": 49
     },
     "canonicalClaimFiles": [
       "GKB/domains/cards-and-masteries/claims/GKB-CARDS-AND-MASTERIES-0001.json",
@@ -5251,6 +5251,7 @@
       "GKB/tests/sdk-public-data-staging.test.mjs",
       "GKB/tests/sdk-research-cards-masteries-comparison.test.mjs",
       "GKB/tests/sdk-research-workshop-comparison.test.mjs",
+      "GKB/tests/sdk-source-index.test.mjs",
       "GKB/tests/source-comparison-validator.test.mjs",
       "GKB/tests/source-provenance-audit.test.mjs",
       "GKB/tests/unique-modules-catalog.test.mjs"
@@ -5337,7 +5338,7 @@
       {
         "branch": "integration/gre-sdk-gkb-pipeline",
         "status": "FEATURE_BRANCH_NOT_MERGED_INTO_GKB",
-        "head": "61e6ce45c8ca2a6b5e687fce77f9718440ea50f7"
+        "head": "f53d294331ddc78572ebb0e821b93cdd6ea7675a"
       }
     ],
     "gkbVsTestAccount": {
