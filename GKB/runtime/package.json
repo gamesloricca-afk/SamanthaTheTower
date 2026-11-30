@@ -80,7 +80,10 @@
     "test:source-provenance-audit": "node ../tests/source-provenance-audit.test.mjs",
     "audit:source-provenance": "node ../adapter/source-provenance-audit.mjs",
     "test:pre-ingestion-duplicate-guard": "node ../tests/pre-ingestion-duplicate-guard.test.mjs",
-    "match:pre-ingestion": "node ../adapter/pre-ingestion-duplicate-guard.mjs"
+    "match:pre-ingestion": "node ../adapter/pre-ingestion-duplicate-guard.mjs",
+    "test:gre-dynamic-snapshot": "node ../tests/gre-dynamic-snapshot.test.mjs",
+    "stage:gre-branch-snapshot": "node ../adapter/gre-branch-snapshot.mjs",
+    "stage:gre-evidence-dynamic": "node ../adapter/gre-staging.mjs"
   },
   "dependencies": {
     "ajv": "8.17.1",
