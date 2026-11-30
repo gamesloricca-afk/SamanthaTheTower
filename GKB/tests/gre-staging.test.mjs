@@ -4,7 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createRequire} from 'node:module';
-import {buildGreStaging,findUnknownMetadataKeys} from '../adapter/gre-staging.mjs';
+import {buildGreStaging,cleanDomain,findUnknownMetadataKeys} from '../adapter/gre-staging.mjs';
 const require=createRequire(new URL('../runtime/package.json',import.meta.url));
 const Ajv2020=require('ajv/dist/2020.js').default;
 const here=path.dirname(fileURLToPath(import.meta.url));
@@ -83,6 +83,9 @@ const unknownHeader=[
 ].join('\n');
 assert.deepEqual(findUnknownMetadataKeys(unknownHeader,['Claim ID']),['Future metadata field']);
 assert.match(unknownHeader,/Future metadata field: preserve me/);
+assert.deepEqual(cleanDomain('`11 — Bots`'),{label:'11 Bots',id:'bots'});
+assert.deepEqual(cleanDomain('`12 — Guardians`'),{label:'12 Guardians',id:'guardians'});
+assert.equal(cleanDomain('`11 — Unknown`'),null);
 
 const tamperDir=fs.mkdtempSync(path.join(os.tmpdir(),'samantha-gre-snapshot-'));
 const tamperedSnapshot=path.join(tamperDir,'tampered');
