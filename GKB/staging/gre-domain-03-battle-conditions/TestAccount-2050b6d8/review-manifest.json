@@ -1,0 +1,116 @@
+{
+  "format": "SAMANTHA_GKB_GRE_DOMAIN_REVIEW_MANIFEST",
+  "formatVersion": 1,
+  "domain": "battle-conditions",
+  "status": "GRE_STRUCTURAL_BATCH_REVIEWED_SDK_CROSS_REFERENCE_PENDING",
+  "reviewedAt": "2026-11-30",
+  "greSource": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "2050b6d806ae281990d0b06bab1204f63d7e9322",
+    "metadataFormat": "v39",
+    "retrievedAt": "2026-11-29",
+    "sourceFiles": [
+      "GRE/1/03_battle_conditions.md",
+      "GRE/1/03_battle_conditions.json",
+      "GRE/AUDIT/04_domain_03_battle_conditions.md"
+    ],
+    "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c"
+  },
+  "sdkCrossReference": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "graphSnapshotSha256": "5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9",
+    "relevantNodeIds": [
+      "sdk-graph-node-000208",
+      "sdk-graph-node-000211",
+      "sdk-graph-node-000212",
+      "sdk-graph-node-000220",
+      "sdk-graph-node-000221",
+      "sdk-graph-node-000234",
+      "sdk-graph-node-000235",
+      "sdk-graph-node-000236",
+      "sdk-graph-node-000237",
+      "sdk-graph-node-000315"
+    ],
+    "rawAssertionCount": 46,
+    "disposition": "DISCOVERED_PENDING_SEMANTIC_REVIEW",
+    "limitations": [
+      "The SDK graph includes versioned code/reference-model assertions and some community-origin assertions; they must be reviewed individually.",
+      "Node 000221 describes v29 tournament behavior while its assertion provenance carries readAgainstVersion v28.3.0; preserve and resolve this provenance mismatch before promotion.",
+      "SDK statements are not independent proof of current live-game behavior."
+    ]
+  },
+  "greReview": {
+    "candidateRecordCount": 4,
+    "approved": 2,
+    "deferred": 2,
+    "rejected": 0,
+    "pending": 0,
+    "decisionsFile": "GKB/staging/gre-domain-03-battle-conditions/TestAccount-2050b6d8/decisions.jsonl",
+    "approvedClaimIds": [
+      "CLM-D03-BC-001",
+      "CLM-D03-BC-002"
+    ],
+    "deferredRecords": [
+      {
+        "stagingId": "GRE-D03-CAND-GRE-D03-TOURNAMENT-STRUCTURE-001",
+        "classification": "CROSS_DOMAIN",
+        "targetDomain": "economy-and-progression",
+        "reason": "Tournament leagues, tickets, attempts, leaderboard and prizes are progression/economy content."
+      },
+      {
+        "stagingId": "GRE-D03-CAND-GRE-D03-BATTLE-HISTORY-STRUCTURE-001",
+        "classification": "CROSS_DOMAIN",
+        "targetDomains": [
+          "combat-mechanics",
+          "economy-and-progression",
+          "enemies",
+          "bots",
+          "guardians"
+        ],
+        "reason": "BattleHistoryEntry is a broad multi-domain record; do not treat 148 fields as 148 independently verified mechanics."
+      }
+    ]
+  },
+  "publication": {
+    "workflowRunId": 46401172103,
+    "workflowUrl": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46401172103",
+    "status": "SUCCESS",
+    "canonicalCommit": "e770a7d87fbccf649c68d0d2addd0ae231e8a72b",
+    "created": 2,
+    "skipped": 0,
+    "rejected": 0,
+    "canonicalBefore": 3841,
+    "canonicalAfter": 3843,
+    "netGrowth": 2,
+    "domainClaimsBefore": 0,
+    "domainClaimsAfter": 2,
+    "claimIds": [
+      "CLM-D03-BC-001",
+      "CLM-D03-BC-002"
+    ],
+    "validation": {
+      "status": "PASSED",
+      "passed": 46,
+      "failed": 0
+    },
+    "integrityAudit": {
+      "status": "PASSED_WITH_WARNINGS",
+      "errors": 0,
+      "warnings": 5941,
+      "info": 3587,
+      "totalFindings": 9528
+    }
+  },
+  "remainingGaps": [
+    "Actual Heat/Overheat condition catalogue, values, effects, activation semantics, formulas, stacking and wave timing are not established by GRE declarations.",
+    "Dissonance bonus percentages, max-wave values, research scaling, echo-mode behavior, category restrictions and live remote configuration remain unverified.",
+    "Tournament league and manager declarations are deferred to Economy and Progression.",
+    "BattleHistoryEntry is deferred for domain-by-domain decomposition.",
+    "The SDK's 46 related assertions remain pending manual reconciliation with canonical claims and the GRE declaration-only evidence."
+  ],
+  "nextPriority": "Review the 46 SDK assertions associated with Battle Conditions and Dissonance, preserve version/provenance conflicts, and only then consider additional canonical publication."
+}
