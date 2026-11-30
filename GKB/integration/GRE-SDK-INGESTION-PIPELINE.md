@@ -73,6 +73,8 @@ Steps 01–05 are performed by the new workflow. Steps 06–09 remain controlled
 The workflow captures:
 
 - `GRE/1`, `GRE/2`, and `GRE/3`: all 20 domain Markdown/JSON/text exports and supporting mechanism/constant indexes.
+- `GRE/AUDIT/`: structural audits, cross-domain reviews, source gaps, and integration readiness reports.
+- `GRE/EVIDENCE/reports/`: previous source-scoped review reports and handoff documents.
 - `GRE/EVIDENCE/claims/`: source-scoped atomic claim records.
 - `GRE/EVIDENCE/sources/`: source identity and provenance records.
 - `GRE/EVIDENCE/conflicts/`: source disagreement records.
