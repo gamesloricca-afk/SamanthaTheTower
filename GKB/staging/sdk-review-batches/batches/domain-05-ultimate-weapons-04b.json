@@ -175,16 +175,16 @@
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity. Clarification: levelCount is catalog rows including level 0, not paid upgrade count.",
       "canonical": {
         "claimId": "CLM-D05-UW-093",
         "domain": "ultimate-weapons",
         "subject": "ultimateWeapon.chainLightning.Damage",
-        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 32 upgrade levels for its Damage stat ladder.",
+        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 32 catalog level rows (including level 0, the “Unlock” row) for its Damage stat ladder.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph assertion sdk-graph-node-000081-assertion-006 records ultimateWeapon.chainLightning.Damage.levelCount = 32 from uwStoneChartData. The Chain Lightning catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 896–982. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000081-assertion-006 records ultimateWeapon.chainLightning.Damage.levelCount = 32 from uwStoneChartData. The Chain Lightning catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 896–982. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior. The source array includes a level-0 row labeled Unlock; the graph's levelCount is a row count.",
         "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L896-L982",
@@ -195,7 +195,8 @@
         ],
         "limitations": [
           "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
-          "Level counts and stone totals may change in later game/SDK versions."
+          "Level counts and stone totals may change in later game/SDK versions.",
+          "The SDK levelCount is the length of the levels array and includes level 0 (Unlock); it is not the count of paid upgrade tiers."
         ],
         "relatedClaims": [],
         "relationships": []
@@ -206,16 +207,16 @@
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity. Clarification: levelCount is catalog rows including level 0, not paid upgrade count.",
       "canonical": {
         "claimId": "CLM-D05-UW-094",
         "domain": "ultimate-weapons",
         "subject": "ultimateWeapon.chainLightning.Quantity",
-        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 5 upgrade levels for its Quantity stat ladder.",
+        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 5 catalog level rows (including level 0, the “Unlock” row) for its Quantity stat ladder.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph assertion sdk-graph-node-000081-assertion-007 records ultimateWeapon.chainLightning.Quantity.levelCount = 5 from uwStoneChartData. The Chain Lightning catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 896–982. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000081-assertion-007 records ultimateWeapon.chainLightning.Quantity.levelCount = 5 from uwStoneChartData. The Chain Lightning catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 896–982. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior. The source array includes a level-0 row labeled Unlock; the graph's levelCount is a row count.",
         "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L896-L982",
@@ -226,7 +227,8 @@
         ],
         "limitations": [
           "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
-          "Level counts and stone totals may change in later game/SDK versions."
+          "Level counts and stone totals may change in later game/SDK versions.",
+          "The SDK levelCount is the length of the levels array and includes level 0 (Unlock); it is not the count of paid upgrade tiers."
         ],
         "relatedClaims": [],
         "relationships": []
@@ -237,16 +239,16 @@
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity. Clarification: levelCount is catalog rows including level 0, not paid upgrade count.",
       "canonical": {
         "claimId": "CLM-D05-UW-095",
         "domain": "ultimate-weapons",
         "subject": "ultimateWeapon.chainLightning.Chance",
-        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 16 upgrade levels for its Chance stat ladder.",
+        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 16 catalog level rows (including level 0, the “Unlock” row) for its Chance stat ladder.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph assertion sdk-graph-node-000081-assertion-008 records ultimateWeapon.chainLightning.Chance.levelCount = 16 from uwStoneChartData. The Chain Lightning catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 896–982. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000081-assertion-008 records ultimateWeapon.chainLightning.Chance.levelCount = 16 from uwStoneChartData. The Chain Lightning catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 896–982. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior. The source array includes a level-0 row labeled Unlock; the graph's levelCount is a row count.",
         "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L896-L982",
@@ -257,7 +259,8 @@
         ],
         "limitations": [
           "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
-          "Level counts and stone totals may change in later game/SDK versions."
+          "Level counts and stone totals may change in later game/SDK versions.",
+          "The SDK levelCount is the length of the levels array and includes level 0 (Unlock); it is not the count of paid upgrade tiers."
         ],
         "relatedClaims": [],
         "relationships": []
@@ -268,16 +271,16 @@
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "note": "APPROVE as a per-weapon SDK catalog fact only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity. Clarification: levelCount is catalog rows including level 0, not paid upgrade count.",
       "canonical": {
         "claimId": "CLM-D05-UW-096",
         "domain": "ultimate-weapons",
         "subject": "ultimateWeapon.chainLightning.Smite",
-        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 12 upgrade levels for its Smite stat ladder.",
+        "claim": "TheTowerSDK@0.14.1's Chain Lightning catalog records 12 catalog level rows (including level 0, the “Unlock” row) for its Smite stat ladder.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph assertion sdk-graph-node-000081-assertion-009 records ultimateWeapon.chainLightning.Smite.levelCount = 12 from uwStoneChartData. The Chain Lightning catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 896–982. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior.",
+        "evidence": "Pinned SDK graph assertion sdk-graph-node-000081-assertion-009 records ultimateWeapon.chainLightning.Smite.levelCount = 12 from uwStoneChartData. The Chain Lightning catalog entry is in src/data/ultimate-weapons/stones.data.ts lines 896–982. tests/data/ultimate-weapon-reference.test.ts lines 45–94 compares more than 1,400 upgrade values and costs against the Effective Paths reference; tests/data/uw-catalog-vs-knowledge.test.ts lines 24–57 checks the nine-weapon catalog, three base stats plus one UW+ stat, and unique UW+ assignments. This validates SDK catalog/reference consistency, not live-game behavior. The source array includes a level-0 row labeled Unlock; the graph's levelCount is a row count.",
         "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon Stone Chart catalog (uwStoneChartData)",
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts#L896-L982",
@@ -288,7 +291,8 @@
         ],
         "limitations": [
           "The claim records the pinned SDK catalog entry only; it does not independently establish current live-game values.",
-          "Level counts and stone totals may change in later game/SDK versions."
+          "Level counts and stone totals may change in later game/SDK versions.",
+          "The SDK levelCount is the length of the levels array and includes level 0 (Unlock); it is not the count of paid upgrade tiers."
         ],
         "relatedClaims": [],
         "relationships": []
