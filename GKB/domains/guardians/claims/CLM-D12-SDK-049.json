@@ -1,0 +1,164 @@
+{
+  "claimId": "CLM-D12-SDK-049",
+  "domain": "guardians",
+  "subject": "guardian.scout",
+  "claim": "The pinned SDK Guardian cost model sums to 13,850 Bits to max all three Scout upgrade tracks.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Guardian upgrade-track model",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/guardians/upgrades.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/guardian-upgrade-tracks.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/fixtures/data/effective-paths-guardians.json",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; SDK table levels are 1-based while the Effective Paths fixture levels are 0-based.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "SDK assertion sdk-graph-node-000248-assertion-027 records totalCostToMax=13850. `GUARDIAN_CHIP_TOTAL_COST` sums the three track totals for this chip; `tests/knowledge/guardian-upgrade-tracks.test.ts` asserts that each chip total equals the sum of its own tracks. The SDK model labels per-level upgrade costs as Bits.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited source files/tests, not independently verified live-game behavior.",
+        "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+        "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data guardianUpgrades",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-18",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This is the sum of the pinned SDK cost columns, not an independently verified current in-game price.",
+    "The total includes the three separately capped tracks and uses the SDK's level-1 zero-cost convention."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "guardian.scout",
+      "predicate": "totalCostToMax",
+      "value": 13850,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data guardianUpgrades",
+        "verifiedAt": "2026-08-18",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "verified_here"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000248-assertion-027",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000248",
+      "sourceNodeId": "guardian.upgradeTrack",
+      "sourceAssertionIndex": 26,
+      "subject": "guardian.scout",
+      "predicate": "totalCostToMax",
+      "value": 13850,
+      "claimPreview": "totalCostToMax = 13850",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "verified_here",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "thetowersdk/data guardianUpgrades",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-18",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "guardian.scout",
+        "predicate": "totalCostToMax",
+        "value": 13850,
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data guardianUpgrades",
+          "verifiedAt": "2026-08-18",
+          "readAgainstVersion": "v28.3.0"
+        },
+        "verification": "verified_here"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — distinct Guardian upgrade-track inventory fact, cross-checked against the pinned SDK data and tests; retain EXTERNAL-UNVERIFIED status and do not infer a current live-game version.",
+      "claimId": "CLM-D12-SDK-049",
+      "domain": "guardians",
+      "subject": "guardian.scout",
+      "claim": "The pinned SDK Guardian cost model sums to 13,850 Bits to max all three Scout upgrade tracks.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "SDK assertion sdk-graph-node-000248-assertion-027 records totalCostToMax=13850. `GUARDIAN_CHIP_TOTAL_COST` sums the three track totals for this chip; `tests/knowledge/guardian-upgrade-tracks.test.ts` asserts that each chip total equals the sum of its own tracks. The SDK model labels per-level upgrade costs as Bits.",
+      "sourceName": "TheTowerSDK 0.14.1 — Guardian upgrade-track model",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/guardians/upgrades.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/guardian-upgrade-tracks.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/fixtures/data/effective-paths-guardians.json",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; SDK table levels are 1-based while the Effective Paths fixture levels are 0-based.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited source files/tests, not independently verified live-game behavior.",
+        "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+        "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
+      ],
+      "limitations": [
+        "This is the sum of the pinned SDK cost columns, not an independently verified current in-game price.",
+        "The total includes the three separately capped tracks and uses the SDK's level-1 zero-cost convention."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

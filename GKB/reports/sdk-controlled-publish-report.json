@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T17:17:08.270Z",
+  "publishedAt": "2026-11-30T17:19:11.084Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 24,
+    "created": 25,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,249 +13,111 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-001",
+      "claimId": "CLM-D12-SDK-025",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-001.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-025.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-001",
+        "incomingId": "CLM-D12-SDK-025",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.chipBenefits.gameChipTypeCount",
-        "claim": "The pinned SDK Guardian chip-benefit model contains 10 chip-type entries. This is a benefit-catalog count, not a count of released chips or equipped Guardian slots.",
+        "subject": "guardian.upgradeTrack.trackCount",
+        "claim": "The pinned SDK Guardian upgrade catalog contains 18 independent (chip, track) pairs: three upgrade tracks for each of six chips.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "97424c24d670b6cd07061aba39c2e16e53cffab471f2aef6932354ccf8fc195f"
+          "guardians": "e8a1e088c5b54fad08dc58439ba589cf2bf07eee73449fa4d149d86aa1b7f3d9"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 0
+        "candidateComparisons": 11
       }
     },
     {
       "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-002",
+      "claimId": "CLM-D12-SDK-026",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-002.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-026.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-002",
+        "incomingId": "CLM-D12-SDK-026",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.chipBenefits.chipTypesMissingFromSaveEnum",
-        "claim": "The SDK Guardian benefit catalog contains one chip type that is absent from the save enum: Repair.",
+        "subject": "guardian.attack.percentage",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Attack Percentage track has a maximum level of 20.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "f5dacfad414b314eb4cc3d987819d5e3089518d3c238020fb9866066edf8bed2"
+          "guardians": "57b6f5f5ae60b7446022c4dc9a6259b23369b55c8c53d1da2fa3322590414ae2"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 1
+        "candidateComparisons": 25
       }
     },
     {
       "index": 2,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-003",
+      "claimId": "CLM-D12-SDK-027",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-003.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-027.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-003",
+        "incomingId": "CLM-D12-SDK-027",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.chipBenefits.bountyBenefitIndex",
-        "claim": "The SDK Guardian chip-benefit array places the Bounty benefit at index 0.",
+        "subject": "guardian.attack.cooldown",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Attack Cooldown track has a maximum level of 90.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "3d339914406e3e389bef38f305ad858904ef4f67ce7dc5a2212844602351b628"
+          "guardians": "d68584bd8c9214c349f94c25058869bb745c63bf0923af4ba56ec2e2c6a185d4"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 2
+        "candidateComparisons": 26
       }
     },
     {
       "index": 3,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-004",
+      "claimId": "CLM-D12-SDK-028",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-004.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-028.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-004",
+        "incomingId": "CLM-D12-SDK-028",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.chipBenefits.cashMultiplierBenefitIndex",
-        "claim": "The SDK Guardian chip-benefit array places the Cash multiplier benefit at index 23; the source explicitly distinguishes Cash from Coins.",
+        "subject": "guardian.attack.targets",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Attack Targets track has a maximum level of 10.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "20e9c99cc2847620cdd1e0e22a986fbc4afb0b203ea22d705f3c2c7334dd49a1"
+          "guardians": "7fa587d25d1be41fe4c205d2e83012576554c5ecfa87f885106260b03b53116a"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 3
+        "candidateComparisons": 27
       }
     },
     {
       "index": 4,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-005",
+      "claimId": "CLM-D12-SDK-029",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-005.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-029.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-005",
+        "incomingId": "CLM-D12-SDK-029",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.chipBenefits.slotsPerChipType",
-        "claim": "The SDK Guardian chip-benefit model allocates three indexed benefit positions per chip type.",
+        "subject": "guardian.ally.recoveryAmount",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Ally Recovery Amount track has a maximum level of 25.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "022a3660fbd736baf82ac7532034249d68d4131f1ab2035afe6aedc186f791a9"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 4
-      }
-    },
-    {
-      "index": 5,
-      "status": "CREATED",
-      "claimId": "CLM-D12-SDK-006",
-      "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-006.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-006",
-        "domainCandidates": [
-          "guardians"
-        ],
-        "subject": "guardian.chipBenefits.totalSlots",
-        "claim": "The SDK Guardian chip-benefit array contains 30 indexed positions, formed by 10 chip-type entries multiplied by three benefit positions each.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "guardians": "4c7edde6bae0fd2b490571348fff6bd081f016f568350a7c92375439e3cbcd60"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 5
-      }
-    },
-    {
-      "index": 6,
-      "status": "CREATED",
-      "claimId": "CLM-D12-SDK-007",
-      "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-007.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-007",
-        "domainCandidates": [
-          "guardians"
-        ],
-        "subject": "guardian.chipBenefits.releasedChipCount",
-        "claim": "The pinned SDK Guardian source reconciliation identifies six released Guardian chips.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "guardians": "ef59256787191809ed0d996b38f7d22fd17076f4c8db3434aeeb27bc0560d051"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 6
-      }
-    },
-    {
-      "index": 7,
-      "status": "CREATED",
-      "claimId": "CLM-D12-SDK-008",
-      "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-008.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-008",
-        "domainCandidates": [
-          "guardians"
-        ],
-        "subject": "guardian.chipBenefits.unreleasedChipTypeCount",
-        "claim": "The pinned SDK Guardian model identifies one additional unreleased chip type, Repair.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "guardians": "d23cf44709928577bf7187c9c35703ce70b2eb3c26106699e281430d70c2c774"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 7
-      }
-    },
-    {
-      "index": 8,
-      "status": "CREATED",
-      "claimId": "CLM-D12-SDK-009",
-      "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-009.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-009",
-        "domainCandidates": [
-          "guardians"
-        ],
-        "subject": "guardian.chip.saveEnumEntryCount",
-        "claim": "The SDK Guardian save enum contains 10 entries, including its None sentinel and the chip identifiers through Scout.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "guardians": "b00b0a470af6bf980df21c9d40b54da1474c9094d18102c5c9bc068fffdb3c57"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 8
-      }
-    },
-    {
-      "index": 9,
-      "status": "CREATED",
-      "claimId": "CLM-D12-SDK-010",
-      "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-010.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-010",
-        "domainCandidates": [
-          "guardians"
-        ],
-        "subject": "guardian.chip.distinctLabelCount",
-        "claim": "The current SDK Guardian save enum has 10 distinct display labels.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "guardians": "1eba992edb991e3a6ee382d09702573107493552367dbaf9e587c5c909de8e1b"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 9
-      }
-    },
-    {
-      "index": 10,
-      "status": "CREATED",
-      "claimId": "CLM-D12-SDK-011",
-      "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-011.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-011",
-        "domainCandidates": [
-          "guardians"
-        ],
-        "subject": "guardian.chip.ambiguousLabelCount",
-        "claim": "The current SDK Guardian save enum contains zero duplicate display labels.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "guardians": "9d21ab9fa5e41d12cf23c3d5dce4ce64eaa8d801f321c20d10645c3e80387781"
+          "guardians": "09dc057588b579dfe0b0e3a272c167c6417e2298aabb0c04c93014d9dd7fb895"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -264,21 +126,21 @@
       }
     },
     {
-      "index": 11,
+      "index": 5,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-012",
+      "claimId": "CLM-D12-SDK-030",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-012.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-030.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-012",
+        "incomingId": "CLM-D12-SDK-030",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.chip.nullKeyCount",
-        "claim": "Four entries in the SDK Guardian save enum have no targetKey: the None sentinel plus Catch, Scare, and Rush.",
+        "subject": "guardian.ally.maxRecovery",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Ally Max Recovery track has a maximum level of 50.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "bef36f023f1471b6143a985a1381a5bbcc96821a0894575b5c69161f90a9ee4a"
+          "guardians": "922fb319498fdcf8717e987154d2f7d5875312b0d42597ae0f0bc15b3eec9b7d"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -287,90 +149,58 @@
       }
     },
     {
-      "index": 12,
+      "index": 6,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-013",
+      "claimId": "CLM-D12-SDK-031",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-013.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-031.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-013",
+        "incomingId": "CLM-D12-SDK-031",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.chip.upgradeTableChipCount",
-        "claim": "The pinned SDK Guardian upgrade data contains six chip upgrade tables: Attack, Ally, Bounty, Fetch, Summon, and Scout.",
+        "subject": "guardian.ally.cooldown",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Ally Cooldown track has a maximum level of 90.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "95861d1fa87c87f462ec02adda4b959e1b37fe8931b6fa221e36fd35c961e581"
+          "guardians": "0d03ee0ad262e0c86545a6a49bbfb4b1ab040037b3296dc8fe782b3f5a110d38"
         },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "guardians"
+            ],
+            "claimId": "CLM-D12-SDK-027",
+            "subject": "guardian.attack.cooldown",
+            "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Attack Cooldown track has a maximum level of 90.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
         "candidateComparisons": 12
       }
     },
     {
-      "index": 13,
+      "index": 7,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-014",
+      "claimId": "CLM-D12-SDK-032",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-014.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-032.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-014",
+        "incomingId": "CLM-D12-SDK-032",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.chip.saveEnumOmitsScout",
-        "claim": "Scout is present in the pinned SDK Guardian save enum.",
+        "subject": "guardian.bounty.multiplier",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Bounty Multiplier track has a maximum level of 100.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "34a6de56671d6b3c4087d4cbfb650c1dcf194e0cc5d073b30a5e7cb135d898e7"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 13
-      }
-    },
-    {
-      "index": 14,
-      "status": "CREATED",
-      "claimId": "CLM-D12-SDK-015",
-      "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-015.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-015",
-        "domainCandidates": [
-          "guardians"
-        ],
-        "subject": "guardian.chip.saveEnumOmitsRepair",
-        "claim": "Repair is absent from the pinned SDK Guardian save enum.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "guardians": "e318974816b9d4d42b7b3feebd1f24f5a654d1f7e7947e076447f058976b189f"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 14
-      }
-    },
-    {
-      "index": 15,
-      "status": "CREATED",
-      "claimId": "CLM-D12-SDK-016",
-      "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-016.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-016",
-        "domainCandidates": [
-          "guardians"
-        ],
-        "subject": "guardian.chip.uniqueLookupKey",
-        "claim": "The SDK Guardian chip lookup contract uses `chipType` as its unique lookup key rather than the display label.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "guardians": "2264a81a174410b4730e320eefcdd826954489c0c8d53da441f6279268287bdf"
+          "guardians": "fccd8538984a80e89d7c2a806723ed6c4d9ea122e7a6848a9493957dc4b7d55b"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -379,21 +209,81 @@
       }
     },
     {
-      "index": 16,
+      "index": 8,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-017",
+      "claimId": "CLM-D12-SDK-033",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-017.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-033.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-017",
+        "incomingId": "CLM-D12-SDK-033",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.unlockBitCost",
-        "claim": "The Guardian wiki source cited by the SDK describes Guardians as guild-exclusive and records an unlock cost of 200 Bits.",
+        "subject": "guardian.bounty.cooldown",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Bounty Cooldown track has a maximum level of 61.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "40db67f957933ea823724cdd284dba7e5b29ac9ce2c45ae6d10457e8a4539790"
+          "guardians": "02b16b4fc282d4a7b6db5c02ce333e66c78b1ed2c948e000d209135e6f26226f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 15
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-034",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-034.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-034",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.bounty.targets",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Bounty Targets track has a maximum level of 10.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "027b58bcbdaebf6d79f823a489f34603b388934c46aea32a9449dfa09a998ead"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "guardians"
+            ],
+            "claimId": "CLM-D12-SDK-028",
+            "subject": "guardian.attack.targets",
+            "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Attack Targets track has a maximum level of 10.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 16
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-035",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-035.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-035",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.fetch.cooldown",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Fetch Cooldown track has a maximum level of 60.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "73ecfd680b04cc9cbe0400332c2ff04fde6f1ac93bc1aff15d2e461501b08f7c"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -402,67 +292,67 @@
       }
     },
     {
-      "index": 17,
+      "index": 11,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-018",
+      "claimId": "CLM-D12-SDK-036",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-018.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-036.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-018",
+        "incomingId": "CLM-D12-SDK-036",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.baseChipCount",
-        "claim": "The Guardian wiki source cited by the SDK lists two chips as included with the Guardian unlock: Ally and Attack.",
+        "subject": "guardian.fetch.findChance",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Fetch Find Chance track has a maximum level of 41.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "5dd4e7655c2298506d47f101d86cc4e1973e9bb06f9bbb1eae2a8676680faa03"
+          "guardians": "38c82a7b10b15a1ea895f6e3b8f109f165250b6083917eb9060154eaa3839c08"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 17
+        "candidateComparisons": 35
       }
     },
     {
-      "index": 18,
+      "index": 12,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-019",
+      "claimId": "CLM-D12-SDK-037",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-019.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-037.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-019",
+        "incomingId": "CLM-D12-SDK-037",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.shopChipCount",
-        "claim": "The Guardian wiki source cited by the SDK lists four shop chips—Bounty, Fetch, Summon, and Scout—and states that each costs 200 guild tokens.",
+        "subject": "guardian.fetch.doubleFindChance",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Fetch Double Find Chance track has a maximum level of 49.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "e2786e68d49868a0aaf7dcd7e1a0f802adbc7855a110cac8560f2644061527d9"
+          "guardians": "2a2c98d92d261fcfeecd93fb1c582a0cd1f448a856057d166684fd916b436b53"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 6
+        "candidateComparisons": 16
       }
     },
     {
-      "index": 19,
+      "index": 13,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-020",
+      "claimId": "CLM-D12-SDK-038",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-020.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-038.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-020",
+        "incomingId": "CLM-D12-SDK-038",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.chipSourcesCoverReleasedChips",
-        "claim": "The Effective Paths Guardians spreadsheet source cited by the SDK is recorded as covering the released Guardian chip set in its All Chips and Master Sheet tabs.",
+        "subject": "guardian.summon.cooldown",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Summon Cooldown track has a maximum level of 71.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "16bfd55bc4d38e5321875a1927bab8614312f3870eea048dc8a3d4ca5d066131"
+          "guardians": "bb57b4814fc1743baae6ca706d52edbb697a9b3e1404d617bad8589a5f706dd1"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -471,95 +361,284 @@
       }
     },
     {
-      "index": 20,
+      "index": 14,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-021",
+      "claimId": "CLM-D12-SDK-039",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-021.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-039.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-021",
+        "incomingId": "CLM-D12-SDK-039",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.chip.upgradeTracksPerChip",
-        "claim": "The pinned SDK Guardian upgrade model gives each chip three independent upgrade tracks, each with its own level ceiling and cost ladder.",
+        "subject": "guardian.summon.duration",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Summon Duration track has a maximum level of 31.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "d6ea28065c6d597616966d7230a9fd063effe3f34ea52c06c704e613eefb27b6"
+          "guardians": "d27f3ce6c3437c54f80db01352bea9fb738e98ddad2cce8f6948c17848a77563"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 16
+        "candidateComparisons": 38
+      }
+    },
+    {
+      "index": 15,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-040",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-040.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-040",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.summon.cashBonus",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Summon Cash Bonus track has a maximum level of 10.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "8edd43aadfcd8669ad903565f7c7609627a603b5a86ef77f2dca5cf231e02c62"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 22
+      }
+    },
+    {
+      "index": 16,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-041",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-041.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-041",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.scout.cooldown",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Scout Cooldown track has a maximum level of 71.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "6c3186636c80944141c67e3ab7f2ac129eb5e7d217aa3355bec6331724a9f2a7"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "guardians"
+            ],
+            "claimId": "CLM-D12-SDK-038",
+            "subject": "guardian.summon.cooldown",
+            "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Summon Cooldown track has a maximum level of 71.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 24
+      }
+    },
+    {
+      "index": 17,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-042",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-042.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-042",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.scout.rangeBonus",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Scout Range Bonus track has a maximum level of 41.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "5a81c2468164457b15276f32bf6faa2a873aad2b569ba55e5187350bc8a338d1"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 25
+      }
+    },
+    {
+      "index": 18,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-043",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-043.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-043",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.scout.duration",
+        "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Scout Duration track has a maximum level of 31.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "5b6afe6f85fcf3108a2ce25c60b086db7268b8afdc013525203f885953a5451c"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "guardians"
+            ],
+            "claimId": "CLM-D12-SDK-039",
+            "subject": "guardian.summon.duration",
+            "claim": "In TheTowerSDK 0.14.1's Guardian upgrade table, the Summon Duration track has a maximum level of 31.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 26
+      }
+    },
+    {
+      "index": 19,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-044",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-044.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-044",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.attack",
+        "claim": "The pinned SDK Guardian cost model sums to 13,255 Bits to max all three Attack upgrade tracks.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "7cc44dcb1ee7915b62fea6539ae9ac86312521535e83bd6a3ff8ee9d948d00b4"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 17
+      }
+    },
+    {
+      "index": 20,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-045",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-045.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-045",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.ally",
+        "claim": "The pinned SDK Guardian cost model sums to 6,850 Bits to max all three Ally upgrade tracks.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "0ac7ff30496be226c3557c496431c2124b62891afe777fab5d4e9089dc7a359f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 13
       }
     },
     {
       "index": 21,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-022",
+      "claimId": "CLM-D12-SDK-046",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-022.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-046.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-022",
+        "incomingId": "CLM-D12-SDK-046",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.chip.firstLevelIsFree",
-        "claim": "The pinned SDK Guardian upgrade tables set the first level of each upgrade track to zero cost.",
+        "subject": "guardian.bounty",
+        "claim": "The pinned SDK Guardian cost model sums to 13,110 Bits to max all three Bounty upgrade tracks.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "4dae0afae889a62a124aac9474878f5125bb7e8eedb574fa925805bebded1757"
+          "guardians": "ed04b5696daad30633d0a6416a45530e9ef01a5a0f44542d0675250b6d173e9e"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 12
+        "candidateComparisons": 19
       }
     },
     {
       "index": 22,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-023",
+      "claimId": "CLM-D12-SDK-047",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-023.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-047.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-023",
+        "incomingId": "CLM-D12-SDK-047",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.chip.cheapestChipToMax",
-        "claim": "Among the six Guardian chips with upgrade tables, the SDK model identifies Ally as the cheapest chip to max across its three upgrade tracks.",
+        "subject": "guardian.fetch",
+        "claim": "The pinned SDK Guardian cost model sums to 14,360 Bits to max all three Fetch upgrade tracks.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "a35cd1655143fbe3af63d5a0db22ae39242e056938c03700f869da79e146c656"
+          "guardians": "8a6e1766e969e3ae2bfc63917dcdbc3fb8732323177adedbf880d9f22a332e30"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 11
+        "candidateComparisons": 19
       }
     },
     {
       "index": 23,
       "status": "CREATED",
-      "claimId": "CLM-D12-SDK-024",
+      "claimId": "CLM-D12-SDK-048",
       "domain": "guardians",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-024.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-048.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D12-SDK-024",
+        "incomingId": "CLM-D12-SDK-048",
         "domainCandidates": [
           "guardians"
         ],
-        "subject": "guardian.chip.irregularCostColumnCount",
-        "claim": "The pinned SDK Guardian upgrade tables contain two nonstandard cost-column mappings: Attack Percentage uses `attackCost`, and Ally Recovery Amount uses `recoveryCost`.",
+        "subject": "guardian.summon",
+        "claim": "The pinned SDK Guardian cost model sums to 14,200 Bits to max all three Summon upgrade tracks.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "guardians": "516a6709e384607a8a044ba9bedcfa375bfee917ae5ddd7ce20ee200597a7925"
+          "guardians": "32768128f31f355c16627eb7d51c168b5e9d5d94d152b312c882a7e78b0a955f"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 12
+        "candidateComparisons": 17
+      }
+    },
+    {
+      "index": 24,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-049",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-049.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-049",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.scout",
+        "claim": "The pinned SDK Guardian cost model sums to 13,850 Bits to max all three Scout upgrade tracks.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "5498ea99cc200a7ce6f2086f7e06bd916baa7bff861bc6c9d922ce309b19f8e0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 20
       }
     }
   ]
