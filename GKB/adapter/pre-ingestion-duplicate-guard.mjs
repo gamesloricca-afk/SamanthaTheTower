@@ -259,8 +259,9 @@ export function matchIncomingKnowledge({
       comparableCount:validIncoming.length,
       invalidOrUnsupportedCount:invalidCount,
       existingCount:existing.length,
+      batchIndexing:true,
       candidateComparisons,
-      naiveComparisonCount:validIncoming.length*existing.length,
+      naiveComparisonCount:validIncoming.length*existing.length+(validIncoming.length*(validIncoming.length-1))/2,
       indexBucketCounts:{exact: index.byExact.size,subject:index.bySubject.size,tokens:index.byToken.size},
       counts
     },
