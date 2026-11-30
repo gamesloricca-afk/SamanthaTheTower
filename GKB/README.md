@@ -120,12 +120,12 @@ The batch may be a JSON array or an object with a `records` array. Each comparab
 Classifications are:
 
 - `EXACT_DUPLICATE`: same normalized domain, subject, claim, and known game version. The canonical publisher rejects a second semantic copy and points to the existing claim for provenance review.
-- `VERSION_VARIANT`: same subject and statement under different explicit game versions. Keep the version contexts distinct.
-- `SAME_SUBJECT_REVIEW`: same subject but different statement, or insufficient version context. Review scope and possible conflict; this is not automatically a conflict.
+- `VERSION_VARIANT`: same subject with different version contexts, including an unknown-version record compared with a version-specific record. The statements may be identical or may contain changed values; keep both claims and their version contexts distinct.
+- `SAME_SUBJECT_REVIEW`: same subject and same/unknown version context but a different statement. Review scope and possible conflict; this is not automatically a conflict.
 - `POTENTIAL_TEXT_MATCH`: high text similarity with matching numeric tokens. Review manually; never auto-merge.
 - `NEW_CANDIDATE`: no indexed candidate found; continue through normal evidence and approval checks.
 
-Unknown game versions are never treated as equal versions for an exact-duplicate decision. The matcher is read-only: it does not merge claims, combine provenance, resolve conflicts, approve claims, or promote verification status. When a new source repeats an existing fact, a reviewer should attach the new provenance to the existing claim rather than publish a second canonical claim. Different statements and source disagreements remain separate.
+Unknown game versions are never treated as equal versions for an exact-duplicate decision. For example, an unversioned enemy-cap claim of 120 and a claim scoped to game version 1.24.500 stating 125 are retained side by side as a version variant; neither replaces the other. Retrieval should show both values with their respective version context and provenance. The matcher is read-only: it does not merge claims, combine provenance, resolve conflicts, approve claims, or promote verification status. When a new source repeats an existing fact, a reviewer should attach the new provenance to the existing claim rather than publish a second canonical claim. Different statements and source disagreements remain separate.
 
 Publisher checks apply to both supported preview formats (SDK and GRE), so the final canonical write path also rejects exact semantic duplicates even when a source adapter did not run the matcher earlier. The rejection report retains the match context for review.
 
