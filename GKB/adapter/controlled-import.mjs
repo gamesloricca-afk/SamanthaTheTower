@@ -4,7 +4,7 @@ import {buildCanonicalClaimFromReviewedAssertion} from './reviewed-assertion-nor
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const domainRegistry=JSON.parse(fs.readFileSync(path.join(ROOT,'domains/canonical-domain-registry.json'),'utf8'));
 const validDomains=new Set(domainRegistry.domains.flatMap(item=>[item.domainId,item.label]));
-function validDate(v){return typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&!Number.isNaN(new Date(v+'T00:00:00Z').getTime())&&new Date(v+'T00:00:00Z').toISOString().slice(0,10)===v;}
+function validDate(v){return typeof v==='string'&&/^\\d{4}-\\d{2}-\\d{2}$/.test(v)&&!Number.isNaN(new Date(v+'T00:00:00Z').getTime())&&new Date(v+'T00:00:00Z').toISOString().slice(0,10)===v;}
 export function importReviewedBatch({stagingRecords,decisions,maxBatchSize=25}){
  if(!Array.isArray(stagingRecords)||!Array.isArray(decisions))throw new TypeError('stagingRecords and decisions must be arrays');
  if(!Number.isInteger(maxBatchSize)||maxBatchSize<1||maxBatchSize>25)throw new RangeError('maxBatchSize must be 1..25');
@@ -39,7 +39,12 @@ export function importReviewedBatch({stagingRecords,decisions,maxBatchSize=25}){
   const review={decision:'APPROVE',reviewer:item.reviewer,reviewNote:item.note??null,claimId:c.claimId,domain:c.domain,
    subject:c.subject,claim:c.claim,classification:c.classification,reviewedAt:item.reviewedAt,
    verificationStatus:c.verificationStatus??'EXTERNAL-UNVERIFIED',applicableGameVersion:c.applicableGameVersion??null,
-   evidence:c.evidence??null,sourceName:c.sourceName??'TheTowerSDK',sourceType:c.sourceType??'UNKNOWN',conflict:c.conflict};
+   evidence:c.evidence??null,sourceName:c.sourceName??'TheTowerSDK',sourceType:c.sourceType??'UNKNOWN',
+   sourceReference:c.sourceReference??null,sourceVersion:c.sourceVersion??null,publicationDate:c.publicationDate??null,
+   provenanceLimitations:Array.isArray(c.provenanceLimitations)?c.provenanceLimitations:[],
+   limitations:Array.isArray(c.limitations)?c.limitations:[],
+   relatedClaims:Array.isArray(c.relatedClaims)?c.relatedClaims:[],
+   relationships:Array.isArray(c.relationships)?c.relationships:[],conflict:c.conflict};
   claims.push(buildCanonicalClaimFromReviewedAssertion(staging,null,review));
  }
  return {format:'SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW',formatVersion:1,importedAt:new Date().toISOString(),
@@ -50,6 +55,6 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
  const d=JSON.parse(fs.readFileSync(process.argv[3]??path.join(ROOT,'staging/review-decisions.json'),'utf8'));
  const output=process.argv[4]??path.join(ROOT,'staging/controlled-import-preview.json');
  const result=importReviewedBatch({stagingRecords:s.records??s,decisions:d.records??d,maxBatchSize:25});
- fs.writeFileSync(output,JSON.stringify(result,null,2)+'\n');
+ fs.writeFileSync(output,JSON.stringify(result,null,2)+'\\n');
  console.log(JSON.stringify({status:'PASSED',importedCount:result.importedCount,canonicalWrite:false,output:path.relative(ROOT,output)},null,2));
 }
