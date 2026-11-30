@@ -116,7 +116,7 @@ jobs:
           import fs from 'node:fs';
           import assert from 'node:assert/strict';
           const report = JSON.parse(fs.readFileSync('../reports/gre-domain-05-publish-report.json', 'utf8'));
-          assert.deepEqual(report.summary, {created:4, skipped:0, rejected:0});
+          assert.deepEqual(report.summary, {created:4, skipped:0, rejected:0, exactSemanticDuplicatesRejected:0});
           assert.equal(report.records.length, 4);
           assert.ok(report.records.every(x => x.status === 'CREATED'));
           console.log(JSON.stringify({status:'PUBLISHER_VERIFIED',summary:report.summary}, null, 2));
