@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T17:08:11.560Z",
+  "publishedAt": "2026-11-30T17:17:08.270Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 14,
+    "created": 24,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,42 +13,65 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D11-SDK-018",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-018.json",
+      "claimId": "CLM-D12-SDK-001",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-001.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-018",
+        "incomingId": "CLM-D12-SDK-001",
         "domainCandidates": [
-          "bots"
+          "guardians"
         ],
-        "subject": "bot.FlameBot.statOrder",
-        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Flame Bot's four base stats in this display order: Damage Reduction, Cooldown, Damage, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
+        "subject": "guardian.chipBenefits.gameChipTypeCount",
+        "claim": "The pinned SDK Guardian chip-benefit model contains 10 chip-type entries. This is a benefit-catalog count, not a count of released chips or equipped Guardian slots.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "bots": "a6e3dada31e468d24376652ddabdff5649c2ddd177f33ad2124e9e52e85c1215"
+          "guardians": "97424c24d670b6cd07061aba39c2e16e53cffab471f2aef6932354ccf8fc195f"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 10
+        "candidateComparisons": 0
       }
     },
     {
       "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D11-SDK-019",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-019.json",
+      "claimId": "CLM-D12-SDK-002",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-002.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-019",
+        "incomingId": "CLM-D12-SDK-002",
         "domainCandidates": [
-          "bots"
+          "guardians"
         ],
-        "subject": "bot.ThunderBot.statOrder",
-        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Thunder Bot's four base stats in this display order: Duration, Cooldown, Linger, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
+        "subject": "guardian.chipBenefits.chipTypesMissingFromSaveEnum",
+        "claim": "The SDK Guardian benefit catalog contains one chip type that is absent from the save enum: Repair.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "bots": "f2cb396b7847bafc3351576ef739c82c6d3acf0461c54149c1dbb73920589133"
+          "guardians": "f5dacfad414b314eb4cc3d987819d5e3089518d3c238020fb9866066edf8bed2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-003",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-003",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.chipBenefits.bountyBenefitIndex",
+        "claim": "The SDK Guardian chip-benefit array places the Bounty benefit at index 0.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "3d339914406e3e389bef38f305ad858904ef4f67ce7dc5a2212844602351b628"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -57,184 +80,389 @@
       }
     },
     {
-      "index": 2,
-      "status": "CREATED",
-      "claimId": "CLM-D11-SDK-020",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-020.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-020",
-        "domainCandidates": [
-          "bots"
-        ],
-        "subject": "bot.GoldenBot.statOrder",
-        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Golden Bot's four base stats in this display order: Duration, Cooldown, Bonus, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "bots": "33a05d1db82271f5fca5eb29ccdbdf3ab73b8bb73f75e5b3d95ad288fa9b2ac8"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8621,
-            "sharedDomains": [
-              "bots"
-            ],
-            "claimId": "CLM-D11-SDK-019",
-            "subject": "bot.ThunderBot.statOrder",
-            "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Thunder Bot's four base stats in this display order: Duration, Cooldown, Linger, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 4
-      }
-    },
-    {
       "index": 3,
       "status": "CREATED",
-      "claimId": "CLM-D11-SDK-021",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-021.json",
+      "claimId": "CLM-D12-SDK-004",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-004.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-021",
+        "incomingId": "CLM-D12-SDK-004",
         "domainCandidates": [
-          "bots"
+          "guardians"
         ],
-        "subject": "bot.AmplifyBot.statOrder",
-        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Amplify Bot's four base stats in this display order: Duration, Cooldown, Bonus, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
+        "subject": "guardian.chipBenefits.cashMultiplierBenefitIndex",
+        "claim": "The SDK Guardian chip-benefit array places the Cash multiplier benefit at index 23; the source explicitly distinguishes Cash from Coins.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "bots": "3ee1168201910332c96d1e994aebaf2e5f3fc3f33ed6a1cc5fbfda7d5cee8d5e"
+          "guardians": "20e9c99cc2847620cdd1e0e22a986fbc4afb0b203ea22d705f3c2c7334dd49a1"
         },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9286,
-            "sharedDomains": [
-              "bots"
-            ],
-            "claimId": "CLM-D11-SDK-020",
-            "subject": "bot.GoldenBot.statOrder",
-            "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Golden Bot's four base stats in this display order: Duration, Cooldown, Bonus, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8621,
-            "sharedDomains": [
-              "bots"
-            ],
-            "claimId": "CLM-D11-SDK-019",
-            "subject": "bot.ThunderBot.statOrder",
-            "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Thunder Bot's four base stats in this display order: Duration, Cooldown, Linger, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 6
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
       }
     },
     {
       "index": 4,
       "status": "CREATED",
-      "claimId": "CLM-D11-SDK-022",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-022.json",
+      "claimId": "CLM-D12-SDK-005",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-005.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-022",
+        "incomingId": "CLM-D12-SDK-005",
         "domainCandidates": [
-          "bots"
+          "guardians"
         ],
-        "subject": "bot.BotBot.statOrder",
-        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Bot Bot's four base stats in this display order: Duration, Cooldown, Bonus, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
+        "subject": "guardian.chipBenefits.slotsPerChipType",
+        "claim": "The SDK Guardian chip-benefit model allocates three indexed benefit positions per chip type.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "bots": "68c18c47e1a29bd48604903703049776b621c17b77e36942db9342bd4c229ad7"
+          "guardians": "022a3660fbd736baf82ac7532034249d68d4131f1ab2035afe6aedc186f791a9"
         },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.963,
-            "sharedDomains": [
-              "bots"
-            ],
-            "claimId": "CLM-D11-SDK-020",
-            "subject": "bot.GoldenBot.statOrder",
-            "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Golden Bot's four base stats in this display order: Duration, Cooldown, Bonus, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.963,
-            "sharedDomains": [
-              "bots"
-            ],
-            "claimId": "CLM-D11-SDK-021",
-            "subject": "bot.AmplifyBot.statOrder",
-            "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Amplify Bot's four base stats in this display order: Duration, Cooldown, Bonus, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8929,
-            "sharedDomains": [
-              "bots"
-            ],
-            "claimId": "CLM-D11-SDK-019",
-            "subject": "bot.ThunderBot.statOrder",
-            "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Thunder Bot's four base stats in this display order: Duration, Cooldown, Linger, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8276,
-            "sharedDomains": [
-              "bots"
-            ],
-            "claimId": "CLM-D11-SDK-018",
-            "subject": "bot.FlameBot.statOrder",
-            "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Flame Bot's four base stats in this display order: Damage Reduction, Cooldown, Damage, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 5
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
       }
     },
     {
       "index": 5,
       "status": "CREATED",
-      "claimId": "CLM-D11-SDK-023",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-023.json",
+      "claimId": "CLM-D12-SDK-006",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-006.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-023",
+        "incomingId": "CLM-D12-SDK-006",
         "domainCandidates": [
-          "bots"
+          "guardians"
         ],
-        "subject": "bot.FlameBot.maximumStatLevel",
-        "claim": "Within the pinned SDK catalog, the highest maxLevel among Flame Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
+        "subject": "guardian.chipBenefits.totalSlots",
+        "claim": "The SDK Guardian chip-benefit array contains 30 indexed positions, formed by 10 chip-type entries multiplied by three benefit positions each.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "bots": "350d8262feb873e32dbb302ec23acd6172c12e42bdc953a7bfac2b7e499ab36d"
+          "guardians": "4c7edde6bae0fd2b490571348fff6bd081f016f568350a7c92375439e3cbcd60"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-007",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-007.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-007",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.chipBenefits.releasedChipCount",
+        "claim": "The pinned SDK Guardian source reconciliation identifies six released Guardian chips.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "ef59256787191809ed0d996b38f7d22fd17076f4c8db3434aeeb27bc0560d051"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-008",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-008.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-008",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.chipBenefits.unreleasedChipTypeCount",
+        "claim": "The pinned SDK Guardian model identifies one additional unreleased chip type, Repair.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "d23cf44709928577bf7187c9c35703ce70b2eb3c26106699e281430d70c2c774"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-009",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-009.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-009",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.chip.saveEnumEntryCount",
+        "claim": "The SDK Guardian save enum contains 10 entries, including its None sentinel and the chip identifiers through Scout.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "b00b0a470af6bf980df21c9d40b54da1474c9094d18102c5c9bc068fffdb3c57"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 8
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-010",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-010.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-010",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.chip.distinctLabelCount",
+        "claim": "The current SDK Guardian save enum has 10 distinct display labels.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "1eba992edb991e3a6ee382d09702573107493552367dbaf9e587c5c909de8e1b"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 9
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-011",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-011.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-011",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.chip.ambiguousLabelCount",
+        "claim": "The current SDK Guardian save enum contains zero duplicate display labels.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "9d21ab9fa5e41d12cf23c3d5dce4ce64eaa8d801f321c20d10645c3e80387781"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 10
+      }
+    },
+    {
+      "index": 11,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-012",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-012.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-012",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.chip.nullKeyCount",
+        "claim": "Four entries in the SDK Guardian save enum have no targetKey: the None sentinel plus Catch, Scare, and Rush.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "bef36f023f1471b6143a985a1381a5bbcc96821a0894575b5c69161f90a9ee4a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 11
+      }
+    },
+    {
+      "index": 12,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-013",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-013.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-013",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.chip.upgradeTableChipCount",
+        "claim": "The pinned SDK Guardian upgrade data contains six chip upgrade tables: Attack, Ally, Bounty, Fetch, Summon, and Scout.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "95861d1fa87c87f462ec02adda4b959e1b37fe8931b6fa221e36fd35c961e581"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 12
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-014",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-014.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-014",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.chip.saveEnumOmitsScout",
+        "claim": "Scout is present in the pinned SDK Guardian save enum.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "34a6de56671d6b3c4087d4cbfb650c1dcf194e0cc5d073b30a5e7cb135d898e7"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 13
+      }
+    },
+    {
+      "index": 14,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-015",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-015.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-015",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.chip.saveEnumOmitsRepair",
+        "claim": "Repair is absent from the pinned SDK Guardian save enum.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "e318974816b9d4d42b7b3feebd1f24f5a654d1f7e7947e076447f058976b189f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 14
+      }
+    },
+    {
+      "index": 15,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-016",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-016.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-016",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.chip.uniqueLookupKey",
+        "claim": "The SDK Guardian chip lookup contract uses `chipType` as its unique lookup key rather than the display label.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "2264a81a174410b4730e320eefcdd826954489c0c8d53da441f6279268287bdf"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 15
+      }
+    },
+    {
+      "index": 16,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-017",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-017.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-017",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.unlockBitCost",
+        "claim": "The Guardian wiki source cited by the SDK describes Guardians as guild-exclusive and records an unlock cost of 200 Bits.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "40db67f957933ea823724cdd284dba7e5b29ac9ce2c45ae6d10457e8a4539790"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 16
+      }
+    },
+    {
+      "index": 17,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-018",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-018.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-018",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.baseChipCount",
+        "claim": "The Guardian wiki source cited by the SDK lists two chips as included with the Guardian unlock: Ally and Attack.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "5dd4e7655c2298506d47f101d86cc4e1973e9bb06f9bbb1eae2a8676680faa03"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 17
+      }
+    },
+    {
+      "index": 18,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-019",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-019.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-019",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.shopChipCount",
+        "claim": "The Guardian wiki source cited by the SDK lists four shop chips—Bounty, Fetch, Summon, and Scout—and states that each costs 200 guild tokens.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "e2786e68d49868a0aaf7dcd7e1a0f802adbc7855a110cac8560f2644061527d9"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    },
+    {
+      "index": 19,
+      "status": "CREATED",
+      "claimId": "CLM-D12-SDK-020",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-020.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D12-SDK-020",
+        "domainCandidates": [
+          "guardians"
+        ],
+        "subject": "guardian.chipSourcesCoverReleasedChips",
+        "claim": "The Effective Paths Guardians spreadsheet source cited by the SDK is recorded as covering the released Guardian chip set in its All Chips and Master Sheet tabs.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "guardians": "16bfd55bc4d38e5321875a1927bab8614312f3870eea048dc8a3d4ca5d066131"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -243,268 +471,95 @@
       }
     },
     {
-      "index": 6,
+      "index": 20,
       "status": "CREATED",
-      "claimId": "CLM-D11-SDK-024",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-024.json",
+      "claimId": "CLM-D12-SDK-021",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-021.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-024",
+        "incomingId": "CLM-D12-SDK-021",
         "domainCandidates": [
-          "bots"
+          "guardians"
         ],
-        "subject": "bot.GoldenBot.maximumStatLevel",
-        "claim": "Within the pinned SDK catalog, the highest maxLevel among Golden Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
+        "subject": "guardian.chip.upgradeTracksPerChip",
+        "claim": "The pinned SDK Guardian upgrade model gives each chip three independent upgrade tracks, each with its own level ceiling and cost ladder.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "bots": "695ead692798efe776992f4ddb95b238ef8c8e3dc4218a57508fd43c676468be"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9333,
-            "sharedDomains": [
-              "bots"
-            ],
-            "claimId": "CLM-D11-SDK-023",
-            "subject": "bot.FlameBot.maximumStatLevel",
-            "claim": "Within the pinned SDK catalog, the highest maxLevel among Flame Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 3
-      }
-    },
-    {
-      "index": 7,
-      "status": "CREATED",
-      "claimId": "CLM-D11-SDK-025",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-025.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-025",
-        "domainCandidates": [
-          "bots"
-        ],
-        "subject": "bot.AmplifyBot.maximumStatLevel",
-        "claim": "Within the pinned SDK catalog, the highest maxLevel among Amplify Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "bots": "12c8e1a7f0be59c3773b98c82ec37e249e46ddd68270cc53a302f26a4e6ac08a"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9333,
-            "sharedDomains": [
-              "bots"
-            ],
-            "claimId": "CLM-D11-SDK-023",
-            "subject": "bot.FlameBot.maximumStatLevel",
-            "claim": "Within the pinned SDK catalog, the highest maxLevel among Flame Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9333,
-            "sharedDomains": [
-              "bots"
-            ],
-            "claimId": "CLM-D11-SDK-024",
-            "subject": "bot.GoldenBot.maximumStatLevel",
-            "claim": "Within the pinned SDK catalog, the highest maxLevel among Golden Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 5
-      }
-    },
-    {
-      "index": 8,
-      "status": "CREATED",
-      "claimId": "CLM-D11-SDK-026",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-026.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-026",
-        "domainCandidates": [
-          "bots"
-        ],
-        "subject": "bot.BotBot.maximumStatLevel",
-        "claim": "Within the pinned SDK catalog, the highest maxLevel among Bot Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "bots": "ddede2eb08420c0e88d7a53810c605bbee915edbcd39ee40c30c6b0d61085896"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9655,
-            "sharedDomains": [
-              "bots"
-            ],
-            "claimId": "CLM-D11-SDK-023",
-            "subject": "bot.FlameBot.maximumStatLevel",
-            "claim": "Within the pinned SDK catalog, the highest maxLevel among Flame Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9655,
-            "sharedDomains": [
-              "bots"
-            ],
-            "claimId": "CLM-D11-SDK-024",
-            "subject": "bot.GoldenBot.maximumStatLevel",
-            "claim": "Within the pinned SDK catalog, the highest maxLevel among Golden Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9655,
-            "sharedDomains": [
-              "bots"
-            ],
-            "claimId": "CLM-D11-SDK-025",
-            "subject": "bot.AmplifyBot.maximumStatLevel",
-            "claim": "Within the pinned SDK catalog, the highest maxLevel among Amplify Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 4
-      }
-    },
-    {
-      "index": 9,
-      "status": "CREATED",
-      "claimId": "CLM-D11-SDK-027",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-027.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-027",
-        "domainCandidates": [
-          "bots"
-        ],
-        "subject": "bot.FlameBot.unlockIndex",
-        "claim": "The pinned SDK bot catalog assigns Flame Bot the zero-based unlockIndex 0.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "bots": "c5c25e1f910f0e464a7f697282abb8017d15279b8735d775ffd64b5931bd0e12"
+          "guardians": "d6ea28065c6d597616966d7230a9fd063effe3f34ea52c06c704e613eefb27b6"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 26
+        "candidateComparisons": 16
       }
     },
     {
-      "index": 10,
+      "index": 21,
       "status": "CREATED",
-      "claimId": "CLM-D11-SDK-028",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-028.json",
+      "claimId": "CLM-D12-SDK-022",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-022.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-028",
+        "incomingId": "CLM-D12-SDK-022",
         "domainCandidates": [
-          "bots"
+          "guardians"
         ],
-        "subject": "bot.ThunderBot.unlockIndex",
-        "claim": "The pinned SDK bot catalog assigns Thunder Bot the zero-based unlockIndex 1.",
+        "subject": "guardian.chip.firstLevelIsFree",
+        "claim": "The pinned SDK Guardian upgrade tables set the first level of each upgrade track to zero cost.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "bots": "ed576cdfe509796b54aa2633522b7fcd6ac30597dc0dbaaf6f1c30b8d0784bc5"
+          "guardians": "4dae0afae889a62a124aac9474878f5125bb7e8eedb574fa925805bebded1757"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 26
+        "candidateComparisons": 12
       }
     },
     {
-      "index": 11,
+      "index": 22,
       "status": "CREATED",
-      "claimId": "CLM-D11-SDK-029",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-029.json",
+      "claimId": "CLM-D12-SDK-023",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-023.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-029",
+        "incomingId": "CLM-D12-SDK-023",
         "domainCandidates": [
-          "bots"
+          "guardians"
         ],
-        "subject": "bot.GoldenBot.unlockIndex",
-        "claim": "The pinned SDK bot catalog assigns Golden Bot the zero-based unlockIndex 2.",
+        "subject": "guardian.chip.cheapestChipToMax",
+        "claim": "Among the six Guardian chips with upgrade tables, the SDK model identifies Ally as the cheapest chip to max across its three upgrade tracks.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "bots": "e486fa1c7cc6612e15d0fa70aaf327ffd1d9edb80d3c1ecf6dbed90181b63cb2"
+          "guardians": "a35cd1655143fbe3af63d5a0db22ae39242e056938c03700f869da79e146c656"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 27
+        "candidateComparisons": 11
       }
     },
     {
-      "index": 12,
+      "index": 23,
       "status": "CREATED",
-      "claimId": "CLM-D11-SDK-030",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-030.json",
+      "claimId": "CLM-D12-SDK-024",
+      "domain": "guardians",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/guardians/claims/CLM-D12-SDK-024.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-030",
+        "incomingId": "CLM-D12-SDK-024",
         "domainCandidates": [
-          "bots"
+          "guardians"
         ],
-        "subject": "bot.AmplifyBot.unlockIndex",
-        "claim": "The pinned SDK bot catalog assigns Amplify Bot the zero-based unlockIndex 3.",
+        "subject": "guardian.chip.irregularCostColumnCount",
+        "claim": "The pinned SDK Guardian upgrade tables contain two nonstandard cost-column mappings: Attack Percentage uses `attackCost`, and Ally Recovery Amount uses `recoveryCost`.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "bots": "b343f43a17ea703d5c22634e395cf46bf9b4ff5f93714edbd594a7a20d572337"
+          "guardians": "516a6709e384607a8a044ba9bedcfa375bfee917ae5ddd7ce20ee200597a7925"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 28
-      }
-    },
-    {
-      "index": 13,
-      "status": "CREATED",
-      "claimId": "CLM-D11-SDK-031",
-      "domain": "bots",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-031.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-031",
-        "domainCandidates": [
-          "bots"
-        ],
-        "subject": "bot.BotBot.unlockIndex",
-        "claim": "The pinned SDK bot catalog assigns Bot Bot the zero-based unlockIndex 4.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "bots": "18752c446ee5c830626e9dd071ebd2a889a05d02e87b58903997193eaa1f6a4e"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 30
+        "candidateComparisons": 12
       }
     }
   ]
