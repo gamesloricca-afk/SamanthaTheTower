@@ -84,7 +84,10 @@
     "test:gre-dynamic-snapshot": "node ../tests/gre-dynamic-snapshot.test.mjs",
     "stage:gre-branch-snapshot": "node ../adapter/gre-branch-snapshot.mjs",
     "stage:gre-evidence-dynamic": "node ../adapter/gre-staging.mjs",
-    "report:gre-sdk-ingestion": "node ../adapter/gre-sdk-ingestion-report.mjs"
+    "report:gre-sdk-ingestion": "node ../adapter/gre-sdk-ingestion-report.mjs",
+    "test:sdk-public-data-staging": "node ../tests/sdk-public-data-staging.test.mjs",
+    "stage:sdk-public-data": "node ../adapter/sdk-public-data-staging.mjs",
+    "index:sdk-source": "node ../adapter/sdk-source-index.mjs"
   },
   "dependencies": {
     "ajv": "8.17.1",
