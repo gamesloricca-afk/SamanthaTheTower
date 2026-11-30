@@ -96,3 +96,12 @@ A post-publication source-record audit caught a node-index mismatch in the origi
 The canonical files `CLM-D04-TH-007` and `CLM-D04-TH-008` now preserve the full source assertions from node 000098 assertions 006 and 007, respectively. Their embedded `sourceRecord.stagingEnvelope` IDs, raw origin, source reference, and `reviewDecision.verificationStatus = CONFLICTING` are aligned with the top-level claims. The conflict remains OPEN.
 
 Node 000095 assertion 006 is Orb total 14 (duplicate of `CLM-D04-OR-001`); node 000095 assertion 007 is Free Upgrade chance 0.9075 (held for Workshop/Progression review). Those two assertions are not Protector Thorns evidence.
+
+## Final post-correction validation
+
+The corrected canonical records were revalidated on `GKB`:
+- Canonical integrity audit: `PASSED`.
+- Full canonical validation: **46/46 checks passed, 0 failed**.
+- Repository audit: `PASSED_WITH_WARNINGS`, 0 errors.
+- Corrected Protector claims `CLM-D04-TH-007` and `CLM-D04-TH-008` are persisted with node 000098 assertion source records.
+- Canonical HEAD at validation: `bd031e1d36a25f6e422061e262e21ccdef109e04`.
