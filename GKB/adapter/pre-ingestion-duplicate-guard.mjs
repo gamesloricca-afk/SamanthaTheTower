@@ -103,13 +103,55 @@ function fingerprint(record,domain){
     domain,normalizeText(record.subject),normalizeText(record.claim),record.gameVersion
   ]));
 }
-function classifyOne(incoming,existing,{similarityThreshold=0.82}={}){
-  const matches=[];
+const STOP_WORDS=new Set(['the','and','for','with','from','that','this','into','are','was','were','will','has','have','does','not']);
+function pushIndex(index,key,candidate){
+  if(!index.has(key))index.set(key,[]);
+  index.get(key).push(candidate);
+}
+function buildMatchIndex(existing){
+  const byExact=new Map(),bySubject=new Map(),byToken=new Map();
   for(const candidate of existing){
-    const sharedDomains=incoming.domain.filter(domain=>candidate.domain.includes(domain));
-    if(!sharedDomains.length)continue;
-    const sameSubject=normalizeText(incoming.subject)===normalizeText(candidate.subject);
-    const sameClaim=normalizeText(incoming.claim)===normalizeText(candidate.claim);
+    const normalizedSubject=normalizeText(candidate.subject);
+    const normalizedClaim=normalizeText(candidate.claim);
+    for(const domain of candidate.domain){
+      const subjectKey=domain+'::'+normalizedSubject;
+      pushIndex(bySubject,subjectKey,candidate);
+      pushIndex(byExact,JSON.stringify([domain,normalizedSubject,normalizedClaim,candidate.gameVersion]),candidate);
+      for(const token of tokens(candidate.claim)){
+        if(token.length<3||STOP_WORDS.has(token))continue;
+        pushIndex(byToken,domain+'::'+token,candidate);
+      }
+    }
+  }
+  return {byExact,bySubject,byToken};
+}
+function classifyOne(incoming,index,{similarityThreshold=0.82}={}){
+  const candidates=new Map();
+  const add=(candidate,domain)=>{
+    if(!candidates.has(candidate))candidates.set(candidate,new Set());
+    candidates.get(candidate).add(domain);
+  };
+  const normalizedSubject=normalizeText(incoming.subject);
+  const normalizedClaim=normalizeText(incoming.claim);
+  const incomingTokens=[...tokens(incoming.claim)].filter(token=>token.length>=3&&!STOP_WORDS.has(token));
+  for(const domain of incoming.domain){
+    const exactKey=JSON.stringify([domain,normalizedSubject,normalizedClaim,incoming.gameVersion]);
+    for(const candidate of index.byExact.get(exactKey)??[])add(candidate,domain);
+    for(const candidate of index.bySubject.get(domain+'::'+normalizedSubject)??[])add(candidate,domain);
+    const rareTokens=incomingTokens
+      .map(token=>({token,count:(index.byToken.get(domain+'::'+token)??[]).length}))
+      .filter(item=>item.count>0)
+      .sort((a,b)=>a.count-b.count||a.token.localeCompare(b.token))
+      .slice(0,8);
+    for(const item of rareTokens)
+      for(const candidate of index.byToken.get(domain+'::'+item.token)??[])add(candidate,domain);
+  }
+  const matches=[];
+  let comparisons=0;
+  for(const [candidate,sharedDomainSet] of candidates){
+    comparisons++;
+    const sameSubject=normalizedSubject===normalizeText(candidate.subject);
+    const sameClaim=normalizedClaim===normalizeText(candidate.claim);
     const sameVersion=incoming.gameVersion===candidate.gameVersion;
     const versionKnown=incoming.gameVersion!==null&&candidate.gameVersion!==null;
     let matchType=null,score=1;
@@ -125,7 +167,7 @@ function classifyOne(incoming,existing,{similarityThreshold=0.82}={}){
       matches.push({
         matchType,
         score:Number(score.toFixed(4)),
-        sharedDomains,
+        sharedDomains:[...sharedDomainSet].sort(),
         claimId:candidate.claimId,
         subject:candidate.subject,
         claim:candidate.claim,
@@ -140,21 +182,24 @@ function classifyOne(incoming,existing,{similarityThreshold=0.82}={}){
     String(a.claimId??'').localeCompare(String(b.claimId??'')));
   const primary=matches[0]??null;
   const status=primary?.matchType??'NEW_CANDIDATE';
-  const domains=incoming.domain;
   return {
-    incomingId:incoming.claimId,
-    domainCandidates:domains,
-    subject:incoming.subject,
-    claim:incoming.claim,
-    applicableGameVersion:incoming.gameVersion,
-    fingerprintByDomain:Object.fromEntries(domains.map(domain=>[domain,fingerprint(incoming,domain)])),
-    classification:status,
-    action:status==='NEW_CANDIDATE'?'STAGE_AS_NEW':
-      status==='EXACT_DUPLICATE'?'LINK_PROVENANCE_REVIEW':
-      status==='VERSION_VARIANT'?'REVIEW_VERSION_CHANGE':
-      status==='SAME_SUBJECT_REVIEW'?'REVIEW_SCOPE_OR_CONFLICT':
-      'REVIEW_POSSIBLE_DUPLICATE',
-    matches
+    result:{
+      incomingId:incoming.claimId,
+      domainCandidates:incoming.domain,
+      subject:incoming.subject,
+      claim:incoming.claim,
+      applicableGameVersion:incoming.gameVersion,
+      fingerprintByDomain:Object.fromEntries(incoming.domain.map(domain=>[domain,fingerprint(incoming,domain)])),
+      classification:status,
+      action:status==='NEW_CANDIDATE'?'STAGE_AS_NEW':
+        status==='EXACT_DUPLICATE'?'LINK_PROVENANCE_REVIEW':
+        status==='VERSION_VARIANT'?'REVIEW_VERSION_CHANGE':
+        status==='SAME_SUBJECT_REVIEW'?'REVIEW_SCOPE_OR_CONFLICT':
+        'REVIEW_POSSIBLE_DUPLICATE',
+      matches,
+      candidateComparisons:comparisons
+    },
+    comparisons
   };
 }
 
@@ -174,7 +219,13 @@ export function matchIncomingKnowledge({
     ...canonicalRecords.map(record=>record?.origin?record:toComparable(record,'CANONICAL')).filter(Boolean),
     ...stagingRecords.map(record=>record?.origin?record:toComparable(record,'STAGING')).filter(Boolean)
   ];
-  const results=validIncoming.map(record=>classifyOne(record,existing,{similarityThreshold}));
+  const index=buildMatchIndex(existing);
+  let candidateComparisons=0;
+  const results=validIncoming.map(record=>{
+    const matched=classifyOne(record,index,{similarityThreshold});
+    candidateComparisons+=matched.comparisons;
+    return matched.result;
+  });
   const counts={NEW_CANDIDATE:0,EXACT_DUPLICATE:0,VERSION_VARIANT:0,SAME_SUBJECT_REVIEW:0,POTENTIAL_TEXT_MATCH:0};
   for(const result of results)counts[result.classification]++;
   return {
@@ -184,7 +235,16 @@ export function matchIncomingKnowledge({
     automaticMerges:0,
     automaticApprovals:0,
     canonicalWrites:0,
-    summary:{incomingCount:incomingRecords.length,comparableCount:validIncoming.length,invalidOrUnsupportedCount:invalidCount,existingCount:existing.length,counts},
+    summary:{
+      incomingCount:incomingRecords.length,
+      comparableCount:validIncoming.length,
+      invalidOrUnsupportedCount:invalidCount,
+      existingCount:existing.length,
+      candidateComparisons,
+      naiveComparisonCount:validIncoming.length*existing.length,
+      indexBucketCounts:{exact: index.byExact.size,subject:index.bySubject.size,tokens:index.byToken.size},
+      counts
+    },
     results
   };
 }
