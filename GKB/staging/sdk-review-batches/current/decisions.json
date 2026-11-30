@@ -51,6 +51,27 @@
         ],
         "relationships": []
       }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000221-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — repeats the HeatDefinition-to-heat-index mapping already represented by the corresponding assertion from SDK graph node 000208. Preserve the duplicate source location as corroborating provenance; do not create a second canonical claim without distinct semantic content."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000221-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — reports a wave-specific Legend ELS Reduction zero value overlapping the already reviewed league-cap assertion. No distinct semantic claim is established; retain source and wave context for future reconciliation."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000221-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — reports a second wave-specific Legend ELS Reduction zero value overlapping the already reviewed league-cap assertion. No distinct semantic claim is established; retain source and wave context for future reconciliation."
     }
   ]
 }
