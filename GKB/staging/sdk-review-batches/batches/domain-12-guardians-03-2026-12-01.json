@@ -1,0 +1,253 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "guardians",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-12-01",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9",
+    "sourceFiles": [
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/guardians.ts"
+    ]
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000243-assertion-009",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct Guardian implementation/slot fact, reconciled with the pinned SDK model and its cited source; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-050",
+        "domain": "guardians",
+        "subject": "guardian.repair.hasRuntimeImplementation",
+        "claim": "The pinned SDK Guardian model contains a runtime implementation for the Repair chip type, even though Repair is separately identified as unreleased and absent from the save enum.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000243-assertion-009 records hasRuntimeImplementation=true for guardian.repair. The source model also identifies Repair as the unreleased type and omits it from GUARDIAN_CHIP_TYPE_ENUM.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/guardians.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; code assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The direct Guardian wiki page URL is not recorded in the SDK provenance; wiki-derived claims retain that limitation."
+        ],
+        "limitations": [
+          "Runtime implementation presence is not evidence that Repair is currently released, obtainable, or present in player saves."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000247-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct Guardian implementation/slot fact, reconciled with the pinned SDK model and its cited source; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-051",
+        "domain": "guardians",
+        "subject": "guardian.slot.2.bitCost",
+        "claim": "The Guardian wiki source cited by the SDK lists the second Guardian chip slot at a cost of 200 Bits.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000247-assertion-001 records slot 2 bitCost=200, raw origin wiki, ref Guardian, verifiedAt 2026-08-16.",
+        "sourceName": "Guardian (community wiki), as cited by TheTowerSDK 0.14.1",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; code assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The direct Guardian wiki page URL is not recorded in the SDK provenance; wiki-derived claims retain that limitation."
+        ],
+        "limitations": [
+          "Historical community-wiki value, not independently checked against a current live game build.",
+          "The direct wiki page URL is not recorded in the SDK provenance."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000247-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct Guardian implementation/slot fact, reconciled with the pinned SDK model and its cited source; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-052",
+        "domain": "guardians",
+        "subject": "guardian.slot.3.bitCost",
+        "claim": "The Guardian wiki source cited by the SDK lists the third Guardian chip slot at a cost of 300 Bits.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000247-assertion-002 records slot 3 bitCost=300, raw origin wiki, ref Guardian, verifiedAt 2026-08-16.",
+        "sourceName": "Guardian (community wiki), as cited by TheTowerSDK 0.14.1",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; code assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The direct Guardian wiki page URL is not recorded in the SDK provenance; wiki-derived claims retain that limitation."
+        ],
+        "limitations": [
+          "Historical community-wiki value, not independently checked against a current live game build.",
+          "The direct wiki page URL is not recorded in the SDK provenance."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000247-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct Guardian implementation/slot fact, reconciled with the pinned SDK model and its cited source; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-053",
+        "domain": "guardians",
+        "subject": "guardian.slot.paidSlotCount",
+        "claim": "The SDK Guardian slot model records two paid chip slots in addition to the slot included with the unlock.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000247-assertion-003 records paidSlotCount=2, raw origin wiki, ref Guardian, verifiedAt 2026-08-16.",
+        "sourceName": "Guardian (community wiki), as cited by TheTowerSDK 0.14.1",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; code assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The direct Guardian wiki page URL is not recorded in the SDK provenance; wiki-derived claims retain that limitation."
+        ],
+        "limitations": [
+          "This reflects the SDK's historical wiki-derived slot model, not a live-game availability check.",
+          "The direct wiki page URL is not recorded in the SDK provenance."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000247-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct Guardian implementation/slot fact, reconciled with the pinned SDK model and its cited source; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-054",
+        "domain": "guardians",
+        "subject": "guardian.slot.maxSlots",
+        "claim": "The pinned SDK Guardian slot model sets the slot ceiling at three: one slot from unlock plus two paid slots.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000247-assertion-004 records maxSlots=3; assertion 005 separately checks that one free slot plus the two paid slots equals this ceiling.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/guardians.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; code assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The direct Guardian wiki page URL is not recorded in the SDK provenance; wiki-derived claims retain that limitation."
+        ],
+        "limitations": [
+          "This is the SDK model's ceiling, not an independently verified current live-game cap."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000247-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct Guardian implementation/slot fact, reconciled with the pinned SDK model and its cited source; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-055",
+        "domain": "guardians",
+        "subject": "guardian.slot.freeSlotPlusPaidMatchesMax",
+        "claim": "The SDK Guardian slot model reconciles one slot included with unlock plus two paid slots to a three-slot ceiling.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000247-assertion-005 records freeSlotPlusPaidMatchesMax=true from the model's two documented paid slot entries and maxSlots=3.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/guardians.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; code assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The direct Guardian wiki page URL is not recorded in the SDK provenance; wiki-derived claims retain that limitation."
+        ],
+        "limitations": [
+          "This is an internal consistency assertion in the SDK model; it does not independently prove current live-game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000247-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct Guardian implementation/slot fact, reconciled with the pinned SDK model and its cited source; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-056",
+        "domain": "guardians",
+        "subject": "guardian.slot.boughtSeparatelyFromChips",
+        "claim": "The Guardian wiki source cited by the SDK treats purchasing an additional chip slot as separate from acquiring the chip placed in that slot.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000247-assertion-006 records boughtSeparatelyFromChips=true, raw origin wiki, ref Guardian, verifiedAt 2026-08-16.",
+        "sourceName": "Guardian (community wiki), as cited by TheTowerSDK 0.14.1",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; code assertions verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The direct Guardian wiki page URL is not recorded in the SDK provenance; wiki-derived claims retain that limitation."
+        ],
+        "limitations": [
+          "Historical community-wiki statement, not independently verified against a current live game build.",
+          "The direct wiki page URL is not recorded in the SDK provenance."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
