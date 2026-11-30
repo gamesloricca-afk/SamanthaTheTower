@@ -1,0 +1,168 @@
+{
+  "claimId": "CLM-D05-UW-110",
+  "domain": "ultimate-weapons",
+  "subject": "UW+ shorthand — Golden Combo",
+  "claim": "TheTowerSDK UW+ table records GT+ as the player shorthand for Golden Combo, the enhancement associated with Golden Tower.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+      "sourceVersion": "v28.3",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-002; UW_PLUS_SHORTHAND and UW_PLUS_ABILITIES in src/knowledge/compartments/uw-plus.ts map GT+ to Golden Tower's Golden Combo enhancement.",
+      "limitations": [
+        "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+        "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+        "This is a statement about the SDK's shorthand/ability table, not independent verification of community usage or live-game behavior."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "UW+ upgrade tables",
+      "sdkReadAgainstVersion": null,
+      "sdkVerifiedAt": "2026-08-17",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D05-UW-047"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+    "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+    "This is a statement about the SDK's shorthand/ability table, not independent verification of community usage or live-game behavior."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "ultimateWeaponPlus.goldenCombo",
+      "predicate": "shorthand",
+      "value": "GT+",
+      "provenance": {
+        "origin": "code",
+        "ref": "UW+ upgrade tables",
+        "sourceVersion": "v28.3",
+        "verifiedAt": "2026-08-17"
+      }
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000259-assertion-002",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000259",
+      "sourceNodeId": "ultimateWeaponPlus.goldenCombo",
+      "sourceAssertionIndex": 1,
+      "subject": "ultimateWeaponPlus.goldenCombo",
+      "predicate": "shorthand",
+      "value": "GT+",
+      "claimPreview": "shorthand = \"GT+\"",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": null,
+      "sourceVerificationPresent": false,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "UW+ upgrade tables",
+        "sdkReadAgainstVersion": null,
+        "sdkVerifiedAt": "2026-08-17",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "ultimateWeaponPlus.goldenCombo",
+        "predicate": "shorthand",
+        "value": "GT+",
+        "provenance": {
+          "origin": "code",
+          "ref": "UW+ upgrade tables",
+          "sourceVersion": "v28.3",
+          "verifiedAt": "2026-08-17"
+        }
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "claimId": "CLM-D05-UW-110",
+      "domain": "ultimate-weapons",
+      "subject": "UW+ shorthand — Golden Combo",
+      "claim": "TheTowerSDK UW+ table records GT+ as the player shorthand for Golden Combo, the enhancement associated with Golden Tower.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-11-30",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-002; UW_PLUS_SHORTHAND and UW_PLUS_ABILITIES in src/knowledge/compartments/uw-plus.ts map GT+ to Golden Tower's Golden Combo enhancement.",
+      "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+      "sourceVersion": "v28.3",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+        "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+        "This is a statement about the SDK's shorthand/ability table, not independent verification of community usage or live-game behavior."
+      ],
+      "limitations": [
+        "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+        "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+        "This is a statement about the SDK's shorthand/ability table, not independent verification of community usage or live-game behavior."
+      ],
+      "relatedClaims": [
+        "CLM-D05-UW-047"
+      ],
+      "relationships": []
+    }
+  }
+}
