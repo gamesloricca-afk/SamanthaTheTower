@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T17:23:59.185Z",
+  "publishedAt": "2026-11-30T23:55:23.706Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 22,
+    "created": 3,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,507 +13,70 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D13-SDK-005",
+      "claimId": "CLM-D13-SDK-027",
       "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-005.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-027.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-005",
+        "incomingId": "CLM-D13-SDK-027",
         "domainCandidates": [
           "perks"
         ],
-        "subject": "perk.standardPerkCount",
-        "claim": "The pinned SDK catalog contains 15 standard-perk entries.",
+        "subject": "perk.consumers.perksAppliedToEnemyBase",
+        "claim": "The pinned SDK Perks knowledge model lists six perk indices as affecting enemy base stats.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "perks": "1b3aa44baa3472641022a6c94455f2ec4497fa089a484d16d815f47904d4fa94"
+          "perks": "e823a8058f902e6e10fe5663e5608b0fac3de1821e37b222328f967c03402f22"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 4
+        "candidateComparisons": 28
       }
     },
     {
       "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D13-SDK-006",
+      "claimId": "CLM-D13-SDK-028",
       "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-006.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-028.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-006",
+        "incomingId": "CLM-D13-SDK-028",
         "domainCandidates": [
           "perks"
         ],
-        "subject": "perk.ultimateWeaponPerkCount",
-        "claim": "The pinned SDK catalog contains nine Ultimate Weapon perk entries.",
+        "subject": "perk.applicationForm.additivePerksOmittedByWiki",
+        "claim": "The pinned SDK records four perk indices (4, 7, 8, and 12) as additive in its code map but absent from the wiki's additive-perk list.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "perks": "aa2873fef338b8c8065735d8fcfb3f122446c3e0a3d4ec95365f4a5032e30f53"
+          "perks": "285d3729702fa72828cec7ffd17a6ae363dbeed51578a7fd596eb8cb0bfd1280"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 5
+        "candidateComparisons": 29
       }
     },
     {
       "index": 2,
       "status": "CREATED",
-      "claimId": "CLM-D13-SDK-007",
+      "claimId": "CLM-D13-SDK-029",
       "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-007.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-029.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-007",
+        "incomingId": "CLM-D13-SDK-029",
         "domainCandidates": [
           "perks"
         ],
-        "subject": "perk.tradeOffPerkCount",
-        "claim": "The pinned SDK catalog contains ten Trade-off perk entries.",
+        "subject": "perk.applicationForm.integerOnlyBenefits",
+        "claim": "The pinned SDK identifies two standard-perk benefits as integer-only: Bounce Shot +2 (index 4) and Orbs +1 (index 7).",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "perks": "6519879a067ad3782b316a544de77f89a70346725ae8771e66fd0ec129f6658a"
+          "perks": "76033c795af4896f4583658f4b100a1e22586a40d67e212357985b6fa1ea2522"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 6
-      }
-    },
-    {
-      "index": 3,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-008",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-008.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-008",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.poolsCoverTheCatalog",
-        "claim": "The pinned SDK's Standard, Ultimate Weapon, and Trade-off perk pools together cover the catalog entries modeled by those three index lists.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "72ac1c8dbd0a9dc48ec07ede186e5ff9efd4082b50f9ec0c6773e00dba92847f"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 7
-      }
-    },
-    {
-      "index": 4,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-009",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-009.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-009",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.quantity.pricedPerkCount",
-        "claim": "The pinned SDK quantity model includes 15 standard perks with a configured maximum quantity.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "6093f346cf4d9a05be6863d2e561be221997bc4ddad1cf2bfd216d913ec123e5"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 8
-      }
-    },
-    {
-      "index": 5,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-010",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-010.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-010",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.quantity.highestMaxQuantity",
-        "claim": "The highest configured maximum quantity among the pinned SDK's standard perks is five.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "b45dbbb62ea38dfe92e8997dbb72da8a17e2640024c2df841fbae8a54e29ec92"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 9
-      }
-    },
-    {
-      "index": 6,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-011",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-011.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-011",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.quantity.lowestMaxQuantity",
-        "claim": "The lowest configured maximum quantity among the pinned SDK's standard perks is one.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "4dfba3e8ce7eed2337f006fced8b3e69642f4ebc7169518d141ae36e15a61505"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 10
-      }
-    },
-    {
-      "index": 7,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-012",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-012.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-012",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.wavesRequired.bracketCount",
-        "claim": "The pinned SDK models four Perks Wave Requirement brackets.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "b9a05d3e3500553b54082df9db78ea8b154bc5f41a770694391125086b860a41"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 11
-      }
-    },
-    {
-      "index": 8,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-013",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-013.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-013",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.wavesRequired.baseWaves",
-        "claim": "The first Perks Wave Requirement bracket in the pinned SDK model is 200 waves.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "8e96ce279ba241740dcfdf93726d7611312f597929cd73c89dfea950e42a1154"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 12
-      }
-    },
-    {
-      "index": 9,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-014",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-014.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-014",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.wavesRequired.highestBracketWaves",
-        "claim": "The highest Perks Wave Requirement bracket in the pinned SDK model is 350 waves.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "69c33ef83ffc9d5ee896e2706e6e0ec042b2d3c5d2117692f17aaf6e52fcf232"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 13
-      }
-    },
-    {
-      "index": 10,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-015",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-015.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-015",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.wavesRequired.risesMonotonically",
-        "claim": "The four Perks Wave Requirement bracket values in the pinned SDK model increase monotonically.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "7d4b845c365bf2f504ec12f5eb8463ca9332a653ffda70e077927cf65b6fb2fe"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 14
-      }
-    },
-    {
-      "index": 11,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-016",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-016.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-016",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.pool.standard.drawChancePercent",
-        "claim": "The pinned SDK pool model assigns a 65% draw share to Standard perks.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "97d3305620ea71cb5265be73b39fd5c9e9050bab491da4b107e0ae6baf145783"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 15
-      }
-    },
-    {
-      "index": 12,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-017",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-017.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-017",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.pool.ultimateWeapon.drawChancePercent",
-        "claim": "The pinned SDK pool model assigns a 20% draw share to Ultimate Weapon perks.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "0356988b59dd68598b592773ad88ef310070a60343620623f1b7d4cf05860dd5"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 10
-      }
-    },
-    {
-      "index": 13,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-018",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-018.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-018",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.pool.tradeOff.drawChancePercent",
-        "claim": "The pinned SDK pool model assigns a 15% draw share to Trade-off perks.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "42805b9eff05f6cab6f4541f33cce05552bd653b5c3bd8e0f3f48d5dcdcb1438"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 11
-      }
-    },
-    {
-      "index": 14,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-019",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-019.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-019",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.waveRequirement.reductionPercentPerPerk",
-        "claim": "The pinned SDK model uses a 20% Perks Wave Requirement reduction per perk level.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "193f41349e93a89296e83c802be3e284ed2e9975976201433af94cf07096a54f"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 18
-      }
-    },
-    {
-      "index": 15,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-020",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-020.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-020",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.waveRequirement.maxQuantity",
-        "claim": "The pinned SDK standard-perk catalog sets Perks Wave Requirement to a maximum quantity of three.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "de976af092873cef236490510839b89f99d35c0df8a133b5d3497aea99f0def8"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 17
-      }
-    },
-    {
-      "index": 16,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-021",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-021.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-021",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.waveRequirement.perkIndex",
-        "claim": "The pinned SDK save catalog identifies Perks Wave Requirement at standard-perk index 10.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "ce9d78073f9346341db05507d96f2549d14647566f8accd96a5bfdcf3882eb86"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 20
-      }
-    },
-    {
-      "index": 17,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-022",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-022.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-022",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.standardPerksBonusResearchIndex",
-        "claim": "The pinned SDK maps the Standard Perks Bonus research to index 83.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "87a4cf68fd65514e653f10624518fc3020f0053a929470a622f34cfca4e5043c"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 21
-      }
-    },
-    {
-      "index": 18,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-023",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-023.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-023",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.improveTradeOffPerksResearchIndex",
-        "claim": "The pinned SDK maps Improve Trade-off Perks research to index 88.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "16a291f450638c499458a5bbe9233d88dbd8dcd9791bee3e259dc0d9eeaef171"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 22
-      }
-    },
-    {
-      "index": 19,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-024",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-024.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-024",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.waveRequirement.roundingMode",
-        "claim": "The pinned SDK Perks Wave Requirement formula truncates the computed value rather than rounding to the nearest integer.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "0639b4dacba04e4b9a2d26c9f6d8e9ccfe0c7ae045bcfe53f19b2282fd9e4711"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 23
-      }
-    },
-    {
-      "index": 20,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-025",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-025.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-025",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.waveRequirement.labSubtractedBeforePerkMultiplier",
-        "claim": "The pinned SDK Perks Wave Requirement formula subtracts the lab reduction before applying the perk multiplier.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "6178e8a06598d949a77513e01e6d39ba862616255fdb3868de88b18b4acdab30"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 24
-      }
-    },
-    {
-      "index": 21,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-026",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-026.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-026",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.waveRequirement.orderedStepCount",
-        "claim": "The pinned SDK Perks Wave Requirement calculation is modeled as three ordered steps.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "6ae8f7f4c0d574f1e078acdcefee2a2f4cdc85ac297f6c218d4632e557e6d5c6"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 25
+        "candidateComparisons": 28
       }
     }
   ]
