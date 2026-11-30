@@ -1,0 +1,164 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "perks",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-12-01",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9",
+    "sourceFiles": [
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts"
+    ]
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000157-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — aggregate application-form count derived from the pinned SDK map and its regression test; preserve the existing source conflict and retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D13-SDK-001",
+        "domain": "perks",
+        "subject": "perk.applicationForm.perksCovered",
+        "claim": "The pinned SDK application map classifies 15 perk entries by how their returned values are consumed.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000157-assertion-001 records perksCovered=15. `PERK_APPLIED_AS` contains 15 entries; `tests/knowledge/perk-application-form.test.ts` verifies that the count is derived from this map.",
+        "sourceName": "TheTowerSDK 0.14.1 — Perk application-form model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; code mapping verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK code mapping and its tests, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The existing canonical Perk Wave Requirement source conflict is intentionally preserved: the SDK code-origin mapping says multiply, while the wiki-origin claim says add. These aggregate counts do not resolve that conflict."
+        ],
+        "limitations": [
+          "This counts the entries in the pinned SDK mapping; it is not an independent live-game perk catalog count."
+        ],
+        "relatedClaims": [
+          "GKB-PERKS-0001",
+          "GKB-PERKS-0002"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000157-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — aggregate application-form count derived from the pinned SDK map and its regression test; preserve the existing source conflict and retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D13-SDK-002",
+        "domain": "perks",
+        "subject": "perk.applicationForm.appliedAsMultiply",
+        "claim": "Within the pinned SDK application map, nine perk entries are classified as multiplicative.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000157-assertion-002 records appliedAsMultiply=9. The test derives the count from `PERK_APPLIED_AS` and checks it against the knowledge-graph assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — Perk application-form model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; code mapping verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK code mapping and its tests, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The existing canonical Perk Wave Requirement source conflict is intentionally preserved: the SDK code-origin mapping says multiply, while the wiki-origin claim says add. These aggregate counts do not resolve that conflict."
+        ],
+        "limitations": [
+          "This is the SDK code-origin classification count. The known Perk Wave Requirement code/wiki disagreement remains unresolved."
+        ],
+        "relatedClaims": [
+          "GKB-PERKS-0001",
+          "GKB-PERKS-0002"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000157-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — aggregate application-form count derived from the pinned SDK map and its regression test; preserve the existing source conflict and retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D13-SDK-003",
+        "domain": "perks",
+        "subject": "perk.applicationForm.appliedAsAdd",
+        "claim": "Within the pinned SDK application map, five perk entries are classified as additive.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000157-assertion-003 records appliedAsAdd=5. The test derives the count from `PERK_APPLIED_AS` and checks it against the knowledge-graph assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — Perk application-form model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; code mapping verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK code mapping and its tests, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The existing canonical Perk Wave Requirement source conflict is intentionally preserved: the SDK code-origin mapping says multiply, while the wiki-origin claim says add. These aggregate counts do not resolve that conflict."
+        ],
+        "limitations": [
+          "This is the SDK code-origin classification count. The known Perk Wave Requirement code/wiki disagreement remains unresolved."
+        ],
+        "relatedClaims": [
+          "GKB-PERKS-0001",
+          "GKB-PERKS-0002"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000157-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — aggregate application-form count derived from the pinned SDK map and its regression test; preserve the existing source conflict and retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D13-SDK-004",
+        "domain": "perks",
+        "subject": "perk.applicationForm.appliedAsGrant",
+        "claim": "Within the pinned SDK application map, one perk entry is classified as a grant.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000157-assertion-004 records appliedAsGrant=1. The test derives the count from `PERK_APPLIED_AS` and checks it against the knowledge-graph assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — Perk application-form model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/perk-application-form.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; code mapping verifiedAt 2026-10-15; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK code mapping and its tests, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The existing canonical Perk Wave Requirement source conflict is intentionally preserved: the SDK code-origin mapping says multiply, while the wiki-origin claim says add. These aggregate counts do not resolve that conflict."
+        ],
+        "limitations": [
+          "This is the SDK code-origin classification count, not an independent confirmation of in-game effect application."
+        ],
+        "relatedClaims": [
+          "GKB-PERKS-0001",
+          "GKB-PERKS-0002"
+        ],
+        "relationships": []
+      }
+    }
+  ]
+}
