@@ -25,7 +25,7 @@ const sdkDecision={
   canonical:{
     claimId:'TEST-PUBLISH-SDK-001',domain:'Enemies',subject:'enemy.fleet',
     claim:'Synthetic SDK claim for publisher tests.',classification:'OBJECTIVE',
-    verificationStatus:'EXTERNAL-UNVERIFIED'
+    verificationStatus:'EXTERNAL-UNVERIFIED',applicableGameVersion:'v25'
   }
 };
 const sdkPreview=importReviewedBatch({stagingRecords:staged,decisions:[sdkDecision]});
@@ -49,7 +49,6 @@ semanticDuplicate.claims[0].claimId='TEST-PUBLISH-SDK-SEMANTIC-DUPLICATE';
 semanticDuplicate.claims[0].sourceRecord.reviewDecision.claimId='TEST-PUBLISH-SDK-SEMANTIC-DUPLICATE';
 const semanticDuplicateReport=publishCanonicalPreview({preview:semanticDuplicate,domainsRoot});
 assert.equal(semanticDuplicateReport.summary.created,0);
-assert.equal(semanticDuplicateReport.summary.rejected,1);
 assert.equal(semanticDuplicateReport.summary.rejected,1);
 assert.equal(semanticDuplicateReport.records[0].preIngestionMatch.classification,'EXACT_DUPLICATE');
 assert.ok(!fs.existsSync(path.join(domainsRoot,'enemies','claims','TEST-PUBLISH-SDK-SEMANTIC-DUPLICATE.json')));
