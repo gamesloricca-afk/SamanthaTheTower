@@ -1,7 +1,7 @@
 # Claim — Bot component declaration surface
 
 - Claim ID: `CLM-D11-GRE-002`
-- Domain: `11 Bots`
+- Domain: `11 — Bots`
 - Subject: Bot component fields, properties, and method declarations
 - Claim type: OBJECTIVE
 - Verification status: VERIFIED (source-scoped; declaration surface only)
