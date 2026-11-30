@@ -1,0 +1,64 @@
+name: Samantha - GKB Domain 01 SDK Node Duplicate Review
+
+on:
+  push:
+    branches:
+      - GKB
+    paths:
+      - 'GKB/staging/sdk-domain-01-review/node-candidates.json'
+      - '.github/workflows/gkb-d01-sdk-node-duplicate-review.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  duplicate-review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout canonical GKB branch
+        uses: actions/checkout@v5
+        with:
+          ref: GKB
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: GKB/runtime/package-lock.json
+      - name: Install pinned runtime dependencies
+        working-directory: GKB/runtime
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Test existing read-only duplicate guard
+        working-directory: GKB/runtime
+        run: npm run test:pre-ingestion-duplicate-guard
+      - name: Compare complete Domain 01 node summaries against canonical claims
+        working-directory: GKB/runtime
+        run: |
+          node ../adapter/pre-ingestion-duplicate-guard.mjs \
+            --batch ../staging/sdk-domain-01-review/node-candidates.json \
+            --output ../reports/sdk-domain-01-node-duplicate-review.json
+      - name: Verify read-only comparison
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const report = JSON.parse(fs.readFileSync('../reports/sdk-domain-01-node-duplicate-review.json', 'utf8'));
+          const claims = fs.readdirSync('../domains/game-fundamentals/claims').filter(name => name.endsWith('.json'));
+          if (report.readOnly !== true || report.canonicalWrites !== 0 || report.automaticApprovals !== 0) throw new Error('Review must remain read-only');
+          if (report.summary.incomingCount !== 10 || report.summary.invalidOrUnsupportedCount !== 0) throw new Error('Unexpected node candidate count');
+          if (report.summary.existingCount < claims.length) throw new Error('Full canonical comparison not performed');
+          console.log(JSON.stringify({status:'PASSED',incoming:report.summary.incomingCount,existing:report.summary.existingCount,canonicalDomainClaims:claims.length,counts:report.summary.counts,canonicalWrites:report.canonicalWrites},null,2));
+          NODE
+      - name: Persist duplicate review report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GKB/reports/sdk-domain-01-node-duplicate-review.json
+          if git diff --cached --quiet; then
+            echo "No report changes to commit"
+          else
+            git commit -m "report(GKB): record Domain 01 SDK node duplicate review"
+            git push origin HEAD:GKB
+          fi
