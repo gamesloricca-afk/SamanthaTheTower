@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T10:16:33.969Z",
+  "publishedAt": "2026-11-30T10:45:31.497Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 1,
+    "created": 16,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,19 +13,42 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-101",
-      "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-101.json",
+      "claimId": "CLM-D03-SDK-BC-001",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-001.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-101",
+        "incomingId": "CLM-D03-SDK-BC-001",
         "domainCandidates": [
-          "enemies"
+          "battle-conditions"
         ],
-        "subject": "enemy.typeMix",
-        "claim": "TheTowerSDK@0.14.1 enemy type-mix reference model records `enemy.typeMix.shippedCoinWeightEstimate` = 2.1364014175432753. This is the SDK's estimate field, distinct from its measured average coin-weight field.",
+        "subject": "battleCondition.elsReduction",
+        "claim": "TheTowerSDK@0.14.1 records `battleCondition.elsReduction.definedName` = \"Skip Reduction - Subtract\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "c893b70de65693de7a3e3ed0a655060d3dbd2091d6772e45a5328ff7bc155a28"
+          "battle-conditions": "f1a836fb2e7547f69ab01e80fc03f1c740122f8b9ca5022aae15df787a1a9521"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 0
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-002",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-002",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "battleCondition.elsReduction",
+        "claim": "TheTowerSDK@0.14.1 records `battleCondition.elsReduction.tierTableName` = \"ELS Reduction\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "0d564210b2dcd4d89ba73b17412438ec29488dad03eafa4b9b9a30414a2447b3"
         },
         "classification": "SAME_SUBJECT_REVIEW",
         "action": "REVIEW_SCOPE_OR_CONFLICT",
@@ -34,69 +57,504 @@
             "matchType": "SAME_SUBJECT_REVIEW",
             "score": 1,
             "sharedDomains": [
-              "enemies"
+              "battle-conditions"
             ],
-            "claimId": "CLM-D02-SDK-EN-051",
-            "subject": "enemy.typeMix",
-            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "claimId": "CLM-D03-SDK-BC-001",
+            "subject": "battleCondition.elsReduction",
+            "claim": "TheTowerSDK@0.14.1 records `battleCondition.elsReduction.definedName` = \"Skip Reduction - Subtract\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-052",
-            "subject": "enemy.typeMix",
-            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-053",
-            "subject": "enemy.typeMix",
-            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-054",
-            "subject": "enemy.typeMix",
-            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.measuredAverageCoinWeight` = 2.14. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-055",
-            "subject": "enemy.typeMix",
-            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
+            "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 56
+        "candidateComparisons": 1
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-003",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-003",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.echoLabCount` = 4. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "a8206709fe408fa29237f6ec77f83b970e75bcc44c9e89e838dd40150341c6ac"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-004",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-004",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance.boost",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.boost.exponent` = 1.75. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "89ef94fd1243dd430c5f4d198f72ab7ac3daa9e15d85a1b136f5f7660ab4dea8"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-005",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-005.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-005",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance.Attack",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.Attack.boostsStat` = \"damage\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "ff601ee3a1e6cd2fe09114182c8e1e0c7869fe8351d19b9908f00af967c15825"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-006",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-006.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-006",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance.Defense",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.Defense.boostsStat` = \"health\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "abe41ebee0de66364b88f186429cd47022a88ff622cdf53a4600802c9c95b4e5"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-005",
+            "subject": "dissonance.Attack",
+            "claim": "TheTowerSDK@0.14.1 records `dissonance.Attack.boostsStat` = \"damage\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 6
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-007",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-007.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-007",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance.Utility",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.Utility.boostsStat` = \"coin\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "ff7bf05be314562a2f592a65176b2a205524cc41f2e0697981a59715ae374ec5"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-005",
+            "subject": "dissonance.Attack",
+            "claim": "TheTowerSDK@0.14.1 records `dissonance.Attack.boostsStat` = \"damage\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-006",
+            "subject": "dissonance.Defense",
+            "claim": "TheTowerSDK@0.14.1 records `dissonance.Defense.boostsStat` = \"health\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 7
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-008",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-008.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-008",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance.UltimateWeapon",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.UltimateWeapon.boostsStat` = \"ultimateWeaponDamage\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "cc3144232201f73b48a146cda1a37495963beac9aa0465923dd5bc5ffed79c1f"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-005",
+            "subject": "dissonance.Attack",
+            "claim": "TheTowerSDK@0.14.1 records `dissonance.Attack.boostsStat` = \"damage\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-006",
+            "subject": "dissonance.Defense",
+            "claim": "TheTowerSDK@0.14.1 records `dissonance.Defense.boostsStat` = \"health\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-007",
+            "subject": "dissonance.Utility",
+            "claim": "TheTowerSDK@0.14.1 records `dissonance.Utility.boostsStat` = \"coin\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 8
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-009",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-009.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-009",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance.Attack",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.Attack.echoResearchIndex` = 239. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "f1c31a33385112e06d01b2c451685158c94ef85abe10c7cfd050605e4ae13ebd"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-005",
+            "subject": "dissonance.Attack",
+            "claim": "TheTowerSDK@0.14.1 records `dissonance.Attack.boostsStat` = \"damage\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 9
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-010",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-010.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-010",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance.Defense",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.Defense.echoResearchIndex` = 240. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "068ec6d50564bfe5db4998329a979e4dd569fee994f81c9c694b18a175068202"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-006",
+            "subject": "dissonance.Defense",
+            "claim": "TheTowerSDK@0.14.1 records `dissonance.Defense.boostsStat` = \"health\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 10
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-011",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-011.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-011",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance.Utility",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.Utility.echoResearchIndex` = 238. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "1b6893347df1346d14995566b9b2be1a1c4ff2f6071d6cb135b53ac53b698438"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-007",
+            "subject": "dissonance.Utility",
+            "claim": "TheTowerSDK@0.14.1 records `dissonance.Utility.boostsStat` = \"coin\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 11
+      }
+    },
+    {
+      "index": 11,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-012",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-012.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-012",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance.UltimateWeapon",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.UltimateWeapon.echoResearchIndex` = 241. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "6a502a6b6343c3d73c568de53270a8faaad3c736853057a556ba8b93669f0cb3"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-008",
+            "subject": "dissonance.UltimateWeapon",
+            "claim": "TheTowerSDK@0.14.1 records `dissonance.UltimateWeapon.boostsStat` = \"ultimateWeaponDamage\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 12
+      }
+    },
+    {
+      "index": 12,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-013",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-013.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-013",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance.echo",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.echo.benefitPerLevel` = 0.005. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "e822aad797067228b3efff7cdfc64e4621b102c06c7ca4eeace54d6e585802bd"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 12
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-014",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-014.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-014",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance.echo",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.echo.maxBenefit` = 0.105. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "c281be81fc816d4f8ab86d38f7a3e78fe6c96e383ea316ae67675f83adeb72dd"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-013",
+            "subject": "dissonance.echo",
+            "claim": "TheTowerSDK@0.14.1 records `dissonance.echo.benefitPerLevel` = 0.005. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 13
+      }
+    },
+    {
+      "index": 14,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-015",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-015.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-015",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance.echoTierRange",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.echoTierRange.includesTiersAbove` = true. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "f32c80d8835f67cdbc9a19e4af3890f7d0b6068257a9135c7bec86004a6105b6"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 14
+      }
+    },
+    {
+      "index": 15,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-016",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-016.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-016",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "dissonance.echoTierRange",
+        "claim": "TheTowerSDK@0.14.1 records `dissonance.echoTierRange.includesCurrentTier` = false. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "27766ffb85a3f4cce2833b947c01a3062e22b81502ac6b7f5d2b2127b0c76054"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "battle-conditions"
+            ],
+            "claimId": "CLM-D03-SDK-BC-015",
+            "subject": "dissonance.echoTierRange",
+            "claim": "TheTowerSDK@0.14.1 records `dissonance.echoTierRange.includesTiersAbove` = true. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 15
       }
     }
   ]
