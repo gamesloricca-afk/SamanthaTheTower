@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T10:09:59.647Z",
+  "publishedAt": "2026-11-30T10:11:55.551Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
     "created": 25,
@@ -13,42 +13,42 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-026",
+      "claimId": "CLM-D02-SDK-EN-051",
       "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-026.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-051.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-026",
+        "incomingId": "CLM-D02-SDK-EN-051",
         "domainCandidates": [
           "enemies"
         ],
-        "subject": "enemy.movementAndTargeting",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.targetPriorityCount` = 10. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "subject": "enemy.typeMix",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "dfedf88f793992efdfbe1cc441c332c120d18de6058d9dc1daa66fc3b32a141c"
+          "enemies": "b06a5ecc10e8a76c7116e9cd150621744dde28ecfc6093caaae0b2f871dc692d"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 268
+        "candidateComparisons": 108
       }
     },
     {
       "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-027",
+      "claimId": "CLM-D02-SDK-EN-052",
       "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-027.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-052.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-027",
+        "incomingId": "CLM-D02-SDK-EN-052",
         "domainCandidates": [
           "enemies"
         ],
-        "subject": "enemy.movementAndTargeting",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.positionalPriorityCount` = 1. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "subject": "enemy.typeMix",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "4eeab1c73fce32eaea16940e2075bc47063b4dfafbd8fd12e711edd3727fef5f"
+          "enemies": "d6c6abc782006c93099f1404e584a311a40e637385497b034d52fc923d5180ce"
         },
         "classification": "SAME_SUBJECT_REVIEW",
         "action": "REVIEW_SCOPE_OR_CONFLICT",
@@ -59,33 +59,33 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-026",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.targetPriorityCount` = 10. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 58
+        "candidateComparisons": 105
       }
     },
     {
       "index": 2,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-028",
+      "claimId": "CLM-D02-SDK-EN-053",
       "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-028.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-053.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-028",
+        "incomingId": "CLM-D02-SDK-EN-053",
         "domainCandidates": [
           "enemies"
         ],
-        "subject": "enemy.movementAndTargeting",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.closestPriorityIndex` = 0. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "subject": "enemy.typeMix",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "442df79ae3a0df3d8562f99956b62afe74089faed36b9e8a49cbb8cd28d05ab7"
+          "enemies": "68719af87fbc0b77635476f60d5f29e7b24463a14e57d60165db7c5182b88ee9"
         },
         "classification": "SAME_SUBJECT_REVIEW",
         "action": "REVIEW_SCOPE_OR_CONFLICT",
@@ -96,9 +96,9 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-026",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.targetPriorityCount` = 10. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
@@ -109,33 +109,33 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-027",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.positionalPriorityCount` = 1. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 59
+        "candidateComparisons": 106
       }
     },
     {
       "index": 3,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-029",
+      "claimId": "CLM-D02-SDK-EN-054",
       "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-029.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-054.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-029",
+        "incomingId": "CLM-D02-SDK-EN-054",
         "domainCandidates": [
           "enemies"
         ],
-        "subject": "enemy.movementAndTargeting",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.spotlightPriorityIndex` = 6. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "subject": "enemy.typeMix",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.measuredAverageCoinWeight` = 2.14. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "dea6f9104a2cee896551bf82e787d7f1529aa54afaa07f9738973b056c32fa0b"
+          "enemies": "b3d944cbcec3fa2211bc8340518c47104bc99f34b5f8c39bb3b7bdf3e7c2c048"
         },
         "classification": "SAME_SUBJECT_REVIEW",
         "action": "REVIEW_SCOPE_OR_CONFLICT",
@@ -146,9 +146,9 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-026",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.targetPriorityCount` = 10. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
@@ -159,9 +159,9 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-027",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.positionalPriorityCount` = 1. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
@@ -172,33 +172,33 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-028",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.closestPriorityIndex` = 0. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 60
+        "candidateComparisons": 106
       }
     },
     {
       "index": 4,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-030",
+      "claimId": "CLM-D02-SDK-EN-055",
       "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-030.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-055.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-030",
+        "incomingId": "CLM-D02-SDK-EN-055",
         "domainCandidates": [
           "enemies"
         ],
-        "subject": "enemy.movementAndTargeting",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.speedIsComputedNotTabulated` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "subject": "enemy.typeMix",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "f9660c97fcb64d70ec22ab9c7f9a20d9192b4e0b235a8874476c91492e4adbde"
+          "enemies": "3f2cb3651ca66a27f0710fa065ab39e0ea9c23a42b341c3e1675004142024b8d"
         },
         "classification": "SAME_SUBJECT_REVIEW",
         "action": "REVIEW_SCOPE_OR_CONFLICT",
@@ -209,9 +209,9 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-026",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.targetPriorityCount` = 10. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
@@ -222,9 +222,9 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-027",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.positionalPriorityCount` = 1. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
@@ -235,9 +235,9 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-028",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.closestPriorityIndex` = 0. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
@@ -248,122 +248,109 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-029",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.spotlightPriorityIndex` = 6. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-054",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.measuredAverageCoinWeight` = 2.14. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 67
+        "candidateComparisons": 108
       }
     },
     {
       "index": 5,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-031",
+      "claimId": "CLM-D02-SDK-EN-056",
       "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-031.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-056.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-031",
+        "incomingId": "CLM-D02-SDK-EN-056",
         "domainCandidates": [
           "enemies"
         ],
-        "subject": "enemy.movementAndTargeting",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.speedModifyingPerkCount` = 2. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "subject": "enemy.damageOrder",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.levelReductionPrecedesHealthSubtraction` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "5479256ea6865f5afe6e07edd82e1288c1f89cf62d765c38f53f719d797b2f51"
+          "enemies": "d32a78b0a020a76a355ad65be750a9878c8caeb2fc7b3873af11e333ac46d1fb"
         },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
         "matches": [
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-026",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.targetPriorityCount` = 10. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-027",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.positionalPriorityCount` = 1. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-028",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.closestPriorityIndex` = 0. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-029",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.spotlightPriorityIndex` = 6. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-030",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.speedIsComputedNotTabulated` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-055",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 62
+        "candidateComparisons": 113
       }
     },
     {
       "index": 6,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-032",
+      "claimId": "CLM-D02-SDK-EN-057",
       "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-032.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-057.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-032",
+        "incomingId": "CLM-D02-SDK-EN-057",
         "domainCandidates": [
           "enemies"
         ],
-        "subject": "enemy.movementAndTargeting",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.allEnemySpeedPerkIndex` = 45. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "subject": "enemy.damageOrder",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.secondaryEffectsFollowKill` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "d147be6298ef2e2d67873119dc305fb43fcf20f00a5e19f2b0d1ab3d4372fe0c"
+          "enemies": "61cef151180de9b6ed5b4bd9d8a9b8df8178863c5b484bc5ec9b19206b72e955"
         },
         "classification": "SAME_SUBJECT_REVIEW",
         "action": "REVIEW_SCOPE_OR_CONFLICT",
@@ -374,273 +361,430 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-026",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.targetPriorityCount` = 10. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-056",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.levelReductionPrecedesHealthSubtraction` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-027",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.positionalPriorityCount` = 1. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-028",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.closestPriorityIndex` = 0. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-029",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.spotlightPriorityIndex` = 6. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-030",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.speedIsComputedNotTabulated` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-031",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.speedModifyingPerkCount` = 2. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-055",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 63
+        "candidateComparisons": 110
       }
     },
     {
       "index": 7,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-033",
+      "claimId": "CLM-D02-SDK-EN-058",
       "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-033.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-058.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-033",
+        "incomingId": "CLM-D02-SDK-EN-058",
         "domainCandidates": [
           "enemies"
         ],
-        "subject": "enemy.movementAndTargeting",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.bossSpeedPerkIndex` = 48. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "subject": "enemy.damageAndKill",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.damageCanReduceWaveLevel` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "8485b4e996b2c23215897f9bbafe76b874ef088de8a5fdbe490bde514c7db219"
+          "enemies": "4304ec902367d62a9e16bb609ec0d42fc3ed4cebefd5816cf26be6f9f86a4b84"
         },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
         "matches": [
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-026",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.targetPriorityCount` = 10. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-027",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.positionalPriorityCount` = 1. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-028",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.closestPriorityIndex` = 0. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-029",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.spotlightPriorityIndex` = 6. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-055",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-030",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.speedIsComputedNotTabulated` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-056",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.levelReductionPrecedesHealthSubtraction` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-031",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.speedModifyingPerkCount` = 2. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-032",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.allEnemySpeedPerkIndex` = 45. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-057",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.secondaryEffectsFollowKill` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 64
+        "candidateComparisons": 115
       }
     },
     {
       "index": 8,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-034",
+      "claimId": "CLM-D02-SDK-EN-059",
       "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-034.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-059.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-034",
+        "incomingId": "CLM-D02-SDK-EN-059",
         "domainCandidates": [
           "enemies"
         ],
-        "subject": "enemy.spawnComposition",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.basicUltimateSpawnChanceCount` = 3. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "subject": "enemy.damageAndKill",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.levelReductionsDiminish` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "6838314cc13f1f1a68822a8215ca258ffea0e10d094447b83bf906b40d3c0c74"
+          "enemies": "e4c1fb8f48390a39f0fe87b8410530819bb78fc49b3809c9280133b269591c36"
         },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 73
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-058",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.damageCanReduceWaveLevel` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-055",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-056",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.levelReductionPrecedesHealthSubtraction` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-057",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.secondaryEffectsFollowKill` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 112
       }
     },
     {
       "index": 9,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-035",
+      "claimId": "CLM-D02-SDK-EN-060",
       "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-035.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-060.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-035",
+        "incomingId": "CLM-D02-SDK-EN-060",
         "domainCandidates": [
           "enemies"
         ],
-        "subject": "enemy.spawnComposition",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.lowestBasicUltimateChance` = 0.01. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "subject": "enemy.waveTiming",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.waveCycleIsLengthPlusCooldown` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "2c27cb7446a48f52f8b6c90b35c478e57adcda0881d49a5b0f7878063cb6e505"
+          "enemies": "50c8916122cd59f05f3f14dad01fd50eb83e2a663a021cd542eac7230bec5251"
         },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
         "matches": [
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-034",
-            "subject": "enemy.spawnComposition",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.basicUltimateSpawnChanceCount` = 3. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-055",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-056",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.levelReductionPrecedesHealthSubtraction` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-057",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.secondaryEffectsFollowKill` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-058",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.damageCanReduceWaveLevel` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-059",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.levelReductionsDiminish` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 66
+        "candidateComparisons": 117
       }
     },
     {
       "index": 10,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-036",
+      "claimId": "CLM-D02-SDK-EN-061",
       "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-036.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-061.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-036",
+        "incomingId": "CLM-D02-SDK-EN-061",
         "domainCandidates": [
           "enemies"
         ],
-        "subject": "enemy.spawnComposition",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.highestBasicUltimateChance` = 0.1. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "subject": "enemy.waveTiming",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.baseHealthIsPerWaveNotPerEnemy` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "8b2b8218e839b5c31d67763869c8c43f01adb37dbfec181cd948564c418fd732"
+          "enemies": "e8900ba4cdb9223ea2c46fc23c42324c2f6d342a3d20fd9188540b501af86703"
         },
         "classification": "SAME_SUBJECT_REVIEW",
         "action": "REVIEW_SCOPE_OR_CONFLICT",
@@ -651,46 +795,137 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-034",
-            "subject": "enemy.spawnComposition",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.basicUltimateSpawnChanceCount` = 3. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-060",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.waveCycleIsLengthPlusCooldown` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-035",
-            "subject": "enemy.spawnComposition",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.lowestBasicUltimateChance` = 0.01. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-055",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-056",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.levelReductionPrecedesHealthSubtraction` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-057",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.secondaryEffectsFollowKill` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-058",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.damageCanReduceWaveLevel` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-059",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.levelReductionsDiminish` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 67
+        "candidateComparisons": 114
       }
     },
     {
       "index": 11,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-037",
+      "claimId": "CLM-D02-SDK-EN-062",
       "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-037.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-062.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-037",
+        "incomingId": "CLM-D02-SDK-EN-062",
         "domainCandidates": [
           "enemies"
         ],
-        "subject": "enemy.spawnComposition",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.eliteChancesAreRemoteConfigured` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "subject": "enemy.waveTiming",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.hasSeparateDoubleSpawnChance` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "30268c5e41de04c4fb61b7c72c792a39e72d0639d66984e90c7dd0fa1457c26b"
+          "enemies": "1bdd8e6f35e235fb7f02ec373dad6ac27fd271438b21434cac5947ae58ce43da"
         },
         "classification": "SAME_SUBJECT_REVIEW",
         "action": "REVIEW_SCOPE_OR_CONFLICT",
@@ -701,9 +936,9 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-034",
-            "subject": "enemy.spawnComposition",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.basicUltimateSpawnChanceCount` = 3. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-060",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.waveCycleIsLengthPlusCooldown` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
@@ -714,1048 +949,137 @@
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-035",
-            "subject": "enemy.spawnComposition",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.lowestBasicUltimateChance` = 0.01. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-036",
-            "subject": "enemy.spawnComposition",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.highestBasicUltimateChance` = 0.1. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-061",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.baseHealthIsPerWaveNotPerEnemy` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           },
           {
             "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8462,
+            "score": 0.8571,
             "sharedDomains": [
               "enemies"
             ],
-            "claimId": "CLM-D02-SDK-EN-030",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.speedIsComputedNotTabulated` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-055",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-056",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.levelReductionPrecedesHealthSubtraction` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-057",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.secondaryEffectsFollowKill` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-058",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.damageCanReduceWaveLevel` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-059",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.levelReductionsDiminish` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 74
+        "candidateComparisons": 115
       }
     },
     {
       "index": 12,
       "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-038",
+      "claimId": "CLM-D02-SDK-EN-063",
       "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-038.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-063.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-038",
-        "domainCandidates": [
-          "enemies"
-        ],
-        "subject": "enemy.spawnComposition",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.miniBossSpawnsAreSeeded` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "enemies": "9b86db4834a571521161f00395c4e0a48d96ca257998895b143ae76ffdc54a0d"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-034",
-            "subject": "enemy.spawnComposition",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.basicUltimateSpawnChanceCount` = 3. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-035",
-            "subject": "enemy.spawnComposition",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.lowestBasicUltimateChance` = 0.01. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-036",
-            "subject": "enemy.spawnComposition",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.highestBasicUltimateChance` = 0.1. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-037",
-            "subject": "enemy.spawnComposition",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.eliteChancesAreRemoteConfigured` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8462,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-030",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.speedIsComputedNotTabulated` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 75
-      }
-    },
-    {
-      "index": 13,
-      "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-039",
-      "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-039.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-039",
-        "domainCandidates": [
-          "enemies"
-        ],
-        "subject": "enemy.waveScaling",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBandCount` = 12. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "enemies": "f9b64b15d14814375a5bd2792900093912c749243d98ae54502241863f8b1676"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 78
-      }
-    },
-    {
-      "index": 14,
-      "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-040",
-      "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-040.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-040",
-        "domainCandidates": [
-          "enemies"
-        ],
-        "subject": "enemy.waveScaling",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBandCount` = 7. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "enemies": "4b3caafb4b582f4058efbd377f9298cd2e648c2ffdd25273a1d0151871134598"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-039",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBandCount` = 12. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 71
-      }
-    },
-    {
-      "index": 15,
-      "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-041",
-      "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-041.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-041",
-        "domainCandidates": [
-          "enemies"
-        ],
-        "subject": "enemy.waveScaling",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthAndDamageShareBandDivisors` = false. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "enemies": "f53db30d562ef853887fe6077fe56c02064a5c14cc850af1123e9d8673556b9b"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-039",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBandCount` = 12. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-040",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBandCount` = 7. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 76
-      }
-    },
-    {
-      "index": 16,
-      "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-042",
-      "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-042.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-042",
-        "domainCandidates": [
-          "enemies"
-        ],
-        "subject": "enemy.waveScaling",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBaseExponent` = 2.130000114440918. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "enemies": "8265757c5ff3212a8fa84e6d038d6c5084238771c711a278aa2d6993361ca435"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-039",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBandCount` = 12. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-040",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBandCount` = 7. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-041",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthAndDamageShareBandDivisors` = false. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 73
-      }
-    },
-    {
-      "index": 17,
-      "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-043",
-      "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-043.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-043",
-        "domainCandidates": [
-          "enemies"
-        ],
-        "subject": "enemy.waveScaling",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBaseExponent` = 2.006999969482422. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "enemies": "a13a291e6cc8f9221940be28314d48168bb3acd6be946c1c22c975318c3ee223"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-039",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBandCount` = 12. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-040",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBandCount` = 7. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-041",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthAndDamageShareBandDivisors` = false. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-042",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBaseExponent` = 2.130000114440918. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 74
-      }
-    },
-    {
-      "index": 18,
-      "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-044",
-      "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-044.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-044",
-        "domainCandidates": [
-          "enemies"
-        ],
-        "subject": "enemy.waveScaling",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.tiersWithOwnHealthExponentAddon` = 5. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "enemies": "78c89fe0cafc8ed29f0000027e6c68640b03c92ee8f8efc66aa5e44630c75b87"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-039",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBandCount` = 12. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-040",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBandCount` = 7. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-041",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthAndDamageShareBandDivisors` = false. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-042",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBaseExponent` = 2.130000114440918. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-043",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBaseExponent` = 2.006999969482422. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 75
-      }
-    },
-    {
-      "index": 19,
-      "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-045",
-      "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-045.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-045",
-        "domainCandidates": [
-          "enemies"
-        ],
-        "subject": "enemy.waveScaling",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthTierExponentCapAboveTier14` = 0.5099999904632568. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "enemies": "f77d9a96c31fff139c3a6ae6045bd4903d334c2640d5701818e7ffd0f319b4e1"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-039",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBandCount` = 12. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-040",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBandCount` = 7. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-041",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthAndDamageShareBandDivisors` = false. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-042",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBaseExponent` = 2.130000114440918. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-043",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBaseExponent` = 2.006999969482422. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-044",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.tiersWithOwnHealthExponentAddon` = 5. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 76
-      }
-    },
-    {
-      "index": 20,
-      "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-046",
-      "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-046.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-046",
-        "domainCandidates": [
-          "enemies"
-        ],
-        "subject": "enemy.waveScaling",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.tournamentHealthBaseExponent` = 2.308000087738037. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "enemies": "e789635ca21d49edb8465e5a5c42f10de458a7862fd167eea8759f7af9fd0316"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-039",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBandCount` = 12. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-040",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBandCount` = 7. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-041",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthAndDamageShareBandDivisors` = false. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-042",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBaseExponent` = 2.130000114440918. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-043",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBaseExponent` = 2.006999969482422. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-044",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.tiersWithOwnHealthExponentAddon` = 5. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-045",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthTierExponentCapAboveTier14` = 0.5099999904632568. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 77
-      }
-    },
-    {
-      "index": 21,
-      "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-047",
-      "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-047.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-047",
-        "domainCandidates": [
-          "enemies"
-        ],
-        "subject": "enemy.waveScaling",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.tournamentHealthBaseExponentNoLeague` = 2.4079999923706055. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "enemies": "aa56a1adce2def112dcc202ab32467992c67a81585b1d46a50a4d8b506494566"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-039",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBandCount` = 12. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-040",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBandCount` = 7. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-041",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthAndDamageShareBandDivisors` = false. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-042",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBaseExponent` = 2.130000114440918. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-043",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBaseExponent` = 2.006999969482422. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-044",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.tiersWithOwnHealthExponentAddon` = 5. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-045",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthTierExponentCapAboveTier14` = 0.5099999904632568. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-046",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.tournamentHealthBaseExponent` = 2.308000087738037. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 78
-      }
-    },
-    {
-      "index": 22,
-      "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-048",
-      "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-048.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-048",
-        "domainCandidates": [
-          "enemies"
-        ],
-        "subject": "enemy.waveScaling",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.productionScalerIsExactNotFitted` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "enemies": "609fcacd474311738c212b5a8315bd3a8d3823a34eed7e3f2946ca76f2b487fa"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-039",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBandCount` = 12. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-040",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBandCount` = 7. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-041",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthAndDamageShareBandDivisors` = false. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-042",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBaseExponent` = 2.130000114440918. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-043",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBaseExponent` = 2.006999969482422. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-044",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.tiersWithOwnHealthExponentAddon` = 5. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-045",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthTierExponentCapAboveTier14` = 0.5099999904632568. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-046",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.tournamentHealthBaseExponent` = 2.308000087738037. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-047",
-            "subject": "enemy.waveScaling",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.tournamentHealthBaseExponentNoLeague` = 2.4079999923706055. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8462,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-030",
-            "subject": "enemy.movementAndTargeting",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.speedIsComputedNotTabulated` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8462,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-037",
-            "subject": "enemy.spawnComposition",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.eliteChancesAreRemoteConfigured` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8462,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-038",
-            "subject": "enemy.spawnComposition",
-            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.miniBossSpawnsAreSeeded` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 85
-      }
-    },
-    {
-      "index": 23,
-      "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-049",
-      "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-049.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-049",
+        "incomingId": "CLM-D02-SDK-EN-063",
         "domainCandidates": [
           "enemies"
         ],
         "subject": "enemyLevelSkip",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemyLevelSkip.isDeterministic` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.chanceIsComputedWithoutRng` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "enemies": "cbe2c3add34fc2febf37c5d07dd832f893f284b93348a4d9d82ebf0cc17a6ee9"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "enemies"
-            ],
-            "claimId": "CLM-D02-SDK-EN-025",
-            "subject": "enemyLevelSkip",
-            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.workshopMaxPercent` = 35. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          }
-        ],
-        "candidateComparisons": 86
-      }
-    },
-    {
-      "index": 24,
-      "status": "CREATED",
-      "claimId": "CLM-D02-SDK-EN-050",
-      "domain": "enemies",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-050.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D02-SDK-EN-050",
-        "domainCandidates": [
-          "enemies"
-        ],
-        "subject": "enemyLevelSkip",
-        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemyLevelSkip.hardCapPercent` = 100. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "enemies": "0b2ca43d1849d2b5a1883e13025684d25aa084d3baa1cc35924cac6955bb1425"
+          "enemies": "0e3689ed55c591ecc1c554d4860b6b5333e21ef1d849022421842ffad4383861"
         },
         "classification": "SAME_SUBJECT_REVIEW",
         "action": "REVIEW_SCOPE_OR_CONFLICT",
@@ -1784,10 +1108,1478 @@
             "claim": "TheTowerSDK@0.14.1 Enemies model records `enemyLevelSkip.isDeterministic` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-050",
+            "subject": "enemyLevelSkip",
+            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemyLevelSkip.hardCapPercent` = 100. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-055",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-056",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.levelReductionPrecedesHealthSubtraction` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-057",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.secondaryEffectsFollowKill` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-058",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.damageCanReduceWaveLevel` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-059",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.levelReductionsDiminish` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-060",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.waveCycleIsLengthPlusCooldown` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-061",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.baseHealthIsPerWaveNotPerEnemy` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-062",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.hasSeparateDoubleSpawnChance` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 81
+        "candidateComparisons": 116
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D02-SDK-EN-064",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-064.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-SDK-EN-064",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "enemyLevelSkip",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.additiveSourceCount` = 5. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "dbcd7aa06a3cd1d2bcba24a64e83e2d89ba6b7877d98c3b14b4fcb14deabe715"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-025",
+            "subject": "enemyLevelSkip",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.workshopMaxPercent` = 35. This claim records the SDK's source-scoped assertion, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-049",
+            "subject": "enemyLevelSkip",
+            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemyLevelSkip.isDeterministic` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-050",
+            "subject": "enemyLevelSkip",
+            "claim": "TheTowerSDK@0.14.1 Enemies model records `enemyLevelSkip.hardCapPercent` = 100. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-063",
+            "subject": "enemyLevelSkip",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.chanceIsComputedWithoutRng` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 116
+      }
+    },
+    {
+      "index": 14,
+      "status": "CREATED",
+      "claimId": "CLM-D02-SDK-EN-065",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-065.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-SDK-EN-065",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "enemy.protector",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.protector.damageMultiplier` = 0.6. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "a96c3d74d277eb7aeefad755f2fb5c6a02fd0f0a1fd676084c784d500ed9e28e"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 173
+      }
+    },
+    {
+      "index": 15,
+      "status": "CREATED",
+      "claimId": "CLM-D02-SDK-EN-066",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-066.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-SDK-EN-066",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "enemy.protector",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.protector.appliesToItself` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "68d60549c7bd805b24607949ab2fe004cf47f6ae14d12801d961d48a35512b60"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-065",
+            "subject": "enemy.protector",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.protector.damageMultiplier` = 0.6. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-055",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-056",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.levelReductionPrecedesHealthSubtraction` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-057",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.secondaryEffectsFollowKill` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-058",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.damageCanReduceWaveLevel` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-059",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.levelReductionsDiminish` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-060",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.waveCycleIsLengthPlusCooldown` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-061",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.baseHealthIsPerWaveNotPerEnemy` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-062",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.hasSeparateDoubleSpawnChance` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-063",
+            "subject": "enemyLevelSkip",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.chanceIsComputedWithoutRng` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 175
+      }
+    },
+    {
+      "index": 16,
+      "status": "CREATED",
+      "claimId": "CLM-D02-SDK-EN-067",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-067.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-SDK-EN-067",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "enemyLevelSkip.consumer",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.consumer.counterThreshold` = 1. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "b502b0cbd8ec33cd0e673803b698d745001ac7644f963ac5de9616355ce642d8"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 119
+      }
+    },
+    {
+      "index": 17,
+      "status": "CREATED",
+      "claimId": "CLM-D02-SDK-EN-068",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-068.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-SDK-EN-068",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "enemyLevelSkip.consumer",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.consumer.thresholdIsStrictlyGreaterThan` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "9183a8dd9a444573a081c4d90f6cf631c256946e6c9a0db6f1a33a72161a7d60"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-067",
+            "subject": "enemyLevelSkip.consumer",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.consumer.counterThreshold` = 1. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-063",
+            "subject": "enemyLevelSkip",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.chanceIsComputedWithoutRng` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 119
+      }
+    },
+    {
+      "index": 18,
+      "status": "CREATED",
+      "claimId": "CLM-D02-SDK-EN-069",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-069.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-SDK-EN-069",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.freeThreshold` = 100. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "cf8bb9f89db5f63972bad36ec709665f44e8d4a7470de426dc04e194da87175c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 126
+      }
+    },
+    {
+      "index": 19,
+      "status": "CREATED",
+      "claimId": "CLM-D02-SDK-EN-070",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-070.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-SDK-EN-070",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.stepSize` = 1500. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "3679e7afe2dc1c97515faec339eebde8af26c2cc6f23b1d102598cb7d995e209"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-069",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.freeThreshold` = 100. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 119
+      }
+    },
+    {
+      "index": 20,
+      "status": "CREATED",
+      "claimId": "CLM-D02-SDK-EN-071",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-071.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-SDK-EN-071",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.asymptote` = 400. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "15f9c0758f3a26e4c43045e7fa18e14d1fc8d2d528f4cee35c70ec53eebd0d81"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-069",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.freeThreshold` = 100. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-070",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.stepSize` = 1500. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 121
+      }
+    },
+    {
+      "index": 21,
+      "status": "CREATED",
+      "claimId": "CLM-D02-SDK-EN-072",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-072.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-SDK-EN-072",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.amplitude` = 300. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "6d8a271ca6f38a75479cb9ce85f851d6fe25d7a802f9d7652616847ca2c5b426"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-069",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.freeThreshold` = 100. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-070",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.stepSize` = 1500. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-071",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.asymptote` = 400. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 126
+      }
+    },
+    {
+      "index": 22,
+      "status": "CREATED",
+      "claimId": "CLM-D02-SDK-EN-073",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-073.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-SDK-EN-073",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.exponentIsStepped` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "d5dcc366e3f97d48beaacf6e8d51b90c2a1d757bab3a970d51e09395b0dc6941"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-069",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.freeThreshold` = 100. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-070",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.stepSize` = 1500. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-071",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.asymptote` = 400. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-072",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.amplitude` = 300. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-055",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-056",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.levelReductionPrecedesHealthSubtraction` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-057",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.secondaryEffectsFollowKill` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-058",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.damageCanReduceWaveLevel` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-059",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.levelReductionsDiminish` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-060",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.waveCycleIsLengthPlusCooldown` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-061",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.baseHealthIsPerWaveNotPerEnemy` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-062",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.hasSeparateDoubleSpawnChance` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-066",
+            "subject": "enemy.protector",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.protector.appliesToItself` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-063",
+            "subject": "enemyLevelSkip",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.chanceIsComputedWithoutRng` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 126
+      }
+    },
+    {
+      "index": 23,
+      "status": "CREATED",
+      "claimId": "CLM-D02-SDK-EN-074",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-074.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-SDK-EN-074",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.resultIsTruncated` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "b9057879518df345b44656b4cdeecac8bf11d7692ca397ad81bff923f561e999"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-069",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.freeThreshold` = 100. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-070",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.stepSize` = 1500. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-071",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.asymptote` = 400. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-072",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.amplitude` = 300. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-073",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.exponentIsStepped` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-055",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-056",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.levelReductionPrecedesHealthSubtraction` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-057",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.secondaryEffectsFollowKill` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-058",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.damageCanReduceWaveLevel` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-059",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.levelReductionsDiminish` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-060",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.waveCycleIsLengthPlusCooldown` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-061",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.baseHealthIsPerWaveNotPerEnemy` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-062",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.hasSeparateDoubleSpawnChance` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-066",
+            "subject": "enemy.protector",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.protector.appliesToItself` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-063",
+            "subject": "enemyLevelSkip",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.chanceIsComputedWithoutRng` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 127
+      }
+    },
+    {
+      "index": 24,
+      "status": "CREATED",
+      "claimId": "CLM-D02-SDK-EN-075",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-SDK-EN-075.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-SDK-EN-075",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.continuousAtThreshold` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "10b56abd5c9c905642e358cc0330f97ce5978f4420976482b33d4c7b3061f298"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-069",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.freeThreshold` = 100. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-070",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.stepSize` = 1500. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-071",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.asymptote` = 400. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-072",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.amplitude` = 300. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-073",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.exponentIsStepped` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-074",
+            "subject": "enemy.levelReductionCurve",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.resultIsTruncated` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-051",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-052",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-053",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-055",
+            "subject": "enemy.typeMix",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-056",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.levelReductionPrecedesHealthSubtraction` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-057",
+            "subject": "enemy.damageOrder",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.secondaryEffectsFollowKill` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-058",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.damageCanReduceWaveLevel` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-059",
+            "subject": "enemy.damageAndKill",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.levelReductionsDiminish` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-060",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.waveCycleIsLengthPlusCooldown` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-061",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.baseHealthIsPerWaveNotPerEnemy` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-062",
+            "subject": "enemy.waveTiming",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.hasSeparateDoubleSpawnChance` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-066",
+            "subject": "enemy.protector",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.protector.appliesToItself` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8214,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-SDK-EN-063",
+            "subject": "enemyLevelSkip",
+            "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.chanceIsComputedWithoutRng` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 128
       }
     }
   ]
