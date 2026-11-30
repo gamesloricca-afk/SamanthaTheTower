@@ -1,0 +1,172 @@
+{
+  "claimId": "CLM-D06-SDK-002",
+  "domain": "workshop",
+  "subject": "Interest / Wave Workshop stat curve in SDK 0.14.1",
+  "claim": "In the pinned SDK's WORKSHOP_DATA table, Interest / Wave has levels 0 through 99: the level-0 row is 0%, the level-99 row is approximately 5.94%, and the curve increases by approximately 0.06 percentage points per purchased level (99 levels above the starting row).",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — WORKSHOP_DATA Interest / Wave table",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/workshop/table.json",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source ref WORKSHOP_DATA; verifiedAt 2026-08-17",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "SDK graph node interest (sdk-graph-node-000194), assertions 001–003: workshopLevels = 99, percentPerLevel = 0.06, maxPercent = 5.94 (code origin; ref thetowersdk/data WORKSHOP_DATA; verifiedAt 2026-08-17; readAgainstVersion v28.3.0). Independently cross-checked in the pinned src/data/workshop/table.json: key Interest / Wave has 100 rows (levels 0–99), level 0 value 0, level 1 approximately 0.06, and level 99 approximately 5.94. The decimal values in the table are floating-point approximations.",
+      "limitations": [
+        "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+        "The SDK's readAgainstVersion v28.3.0 is retained as source context and is not assigned to applicableGameVersion; the game version represented by the current source remains unknown.",
+        "The SDK's source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+        "No live-game test or version-matched native implementation was independently validated in this review.",
+        "The numeric curve is an SDK table value; it is not independently validated against a current live-game client.",
+        "The 100 table rows include the starting level 0; the graph's 99 workshopLevels count refers to levels above that starting row.",
+        "Approximate 0.06 and 5.94 values reflect the SDK's floating-point table representation."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data WORKSHOP_DATA",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-17",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "Use this as an EXTERNAL-UNVERIFIED SDK reference curve only; do not use it as a VERIFIED current-game value.",
+    "This claim covers the Interest / Wave stat curve, not the full cash-at-wave-end formula or modifier order."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "interest",
+      "predicate": "workshopLevels",
+      "value": 99,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data WORKSHOP_DATA",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "verified_here"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000194-assertion-001",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000194",
+      "sourceNodeId": "interest",
+      "sourceAssertionIndex": 0,
+      "subject": "interest",
+      "predicate": "workshopLevels",
+      "value": 99,
+      "claimPreview": "workshopLevels = 99",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "verified_here",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "thetowersdk/data WORKSHOP_DATA",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-17",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "interest",
+        "predicate": "workshopLevels",
+        "value": 99,
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data WORKSHOP_DATA",
+          "verifiedAt": "2026-08-17",
+          "readAgainstVersion": "v28.3.0"
+        },
+        "verification": "verified_here"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — aggregate the Interest / Wave level-count assertion with the matching per-level and maximum values from the same SDK node and verify the table rows at the pinned SDK commit. Keep EXTERNAL-UNVERIFIED.",
+      "claimId": "CLM-D06-SDK-002",
+      "domain": "workshop",
+      "subject": "Interest / Wave Workshop stat curve in SDK 0.14.1",
+      "claim": "In the pinned SDK's WORKSHOP_DATA table, Interest / Wave has levels 0 through 99: the level-0 row is 0%, the level-99 row is approximately 5.94%, and the curve increases by approximately 0.06 percentage points per purchased level (99 levels above the starting row).",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-11-30",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "SDK graph node interest (sdk-graph-node-000194), assertions 001–003: workshopLevels = 99, percentPerLevel = 0.06, maxPercent = 5.94 (code origin; ref thetowersdk/data WORKSHOP_DATA; verifiedAt 2026-08-17; readAgainstVersion v28.3.0). Independently cross-checked in the pinned src/data/workshop/table.json: key Interest / Wave has 100 rows (levels 0–99), level 0 value 0, level 1 approximately 0.06, and level 99 approximately 5.94. The decimal values in the table are floating-point approximations.",
+      "sourceName": "TheTowerSDK 0.14.1 — WORKSHOP_DATA Interest / Wave table",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/workshop/table.json",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source ref WORKSHOP_DATA; verifiedAt 2026-08-17",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+        "The SDK's readAgainstVersion v28.3.0 is retained as source context and is not assigned to applicableGameVersion; the game version represented by the current source remains unknown.",
+        "The SDK's source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+        "No live-game test or version-matched native implementation was independently validated in this review.",
+        "The numeric curve is an SDK table value; it is not independently validated against a current live-game client.",
+        "The 100 table rows include the starting level 0; the graph's 99 workshopLevels count refers to levels above that starting row.",
+        "Approximate 0.06 and 5.94 values reflect the SDK's floating-point table representation."
+      ],
+      "limitations": [
+        "Use this as an EXTERNAL-UNVERIFIED SDK reference curve only; do not use it as a VERIFIED current-game value.",
+        "This claim covers the Interest / Wave stat curve, not the full cash-at-wave-end formula or modifier order."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

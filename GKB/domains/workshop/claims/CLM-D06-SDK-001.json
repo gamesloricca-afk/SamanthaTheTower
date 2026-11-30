@@ -1,0 +1,176 @@
+{
+  "claimId": "CLM-D06-SDK-001",
+  "domain": "workshop",
+  "subject": "Base Workshop categories and purchase contexts in SDK knowledge graph",
+  "claim": "The pinned TheTowerSDK knowledge graph describes the base Workshop as three categories—Attack, Defense, and Utility. Its Wiki-derived Workshop Upgrades entry says coin purchases between rounds persist until a respec, while cash purchases made during a battle reset each battle.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Workshop knowledge graph and Workshop Upgrades reference",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/workshop.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; Wiki source ref Workshop Upgrades; verifiedAt 2026-08-16",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "SDK graph node workshop (sdk-graph-node-000192), assertion 001 (categoryCount = 3; raw origin wiki; ref Workshop Upgrades; verifiedAt 2026-08-16; readAgainstVersion v28.3.0). The node's source summary records the between-round coin purchase/persistence and in-battle cash purchase/reset descriptions. GRE cross-reference: CLM-D06-GRE-001 (UpgradeType declarations) and CLM-D06-GRE-002 (WorkshopPanelTabs labels); these represent different declaration layers and do not establish a conflict.",
+      "limitations": [
+        "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+        "The SDK's readAgainstVersion v28.3.0 is retained as source context and is not assigned to applicableGameVersion; the game version represented by the current source remains unknown.",
+        "The SDK's source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+        "No live-game test or version-matched native implementation was independently validated in this review.",
+        "The category count and purchase-context description are Wiki-derived SDK knowledge, not a direct GRE runtime declaration.",
+        "The claim is limited to the SDK's base Workshop description; it does not include Workshop Enhancements or Ultimate Weapon purchases.",
+        "The three broad Workshop categories are not asserted to be a one-to-one mapping to UpgradeType or WorkshopPanelTabs."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "Workshop Upgrades",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-16",
+      "rawOrigin": "wiki",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "wiki"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D06-GRE-001",
+    "CLM-D06-GRE-002"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "Do not promote the purchase persistence/reset behavior to VERIFIED without independent game evidence.",
+    "No claim is made about respec refund amounts, purchase ordering, tier gates, or the exact set of upgrades available to every player."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "workshop",
+      "predicate": "categoryCount",
+      "value": 3,
+      "provenance": {
+        "origin": "wiki",
+        "ref": "Workshop Upgrades",
+        "verifiedAt": "2026-08-16",
+        "readAgainstVersion": "v28.3.0"
+      }
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000192-assertion-001",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000192",
+      "sourceNodeId": "workshop",
+      "sourceAssertionIndex": 0,
+      "subject": "workshop",
+      "predicate": "categoryCount",
+      "value": 3,
+      "claimPreview": "categoryCount = 3",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": null,
+      "sourceVerificationPresent": false,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "Workshop Upgrades",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-16",
+        "rawOrigin": "wiki",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "wiki"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "workshop",
+        "predicate": "categoryCount",
+        "value": 3,
+        "provenance": {
+          "origin": "wiki",
+          "ref": "Workshop Upgrades",
+          "verifiedAt": "2026-08-16",
+          "readAgainstVersion": "v28.3.0"
+        }
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "SAME_SUBJECT_REVIEW — this describes the base Workshop's three broad categories and its purchase contexts. It is distinct from GRE's nine UpgradeType labels and four WorkshopPanelTabs labels; preserve as a different abstraction, not a conflict.",
+      "claimId": "CLM-D06-SDK-001",
+      "domain": "workshop",
+      "subject": "Base Workshop categories and purchase contexts in SDK knowledge graph",
+      "claim": "The pinned TheTowerSDK knowledge graph describes the base Workshop as three categories—Attack, Defense, and Utility. Its Wiki-derived Workshop Upgrades entry says coin purchases between rounds persist until a respec, while cash purchases made during a battle reset each battle.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-11-30",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "SDK graph node workshop (sdk-graph-node-000192), assertion 001 (categoryCount = 3; raw origin wiki; ref Workshop Upgrades; verifiedAt 2026-08-16; readAgainstVersion v28.3.0). The node's source summary records the between-round coin purchase/persistence and in-battle cash purchase/reset descriptions. GRE cross-reference: CLM-D06-GRE-001 (UpgradeType declarations) and CLM-D06-GRE-002 (WorkshopPanelTabs labels); these represent different declaration layers and do not establish a conflict.",
+      "sourceName": "TheTowerSDK 0.14.1 — Workshop knowledge graph and Workshop Upgrades reference",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/workshop.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; Wiki source ref Workshop Upgrades; verifiedAt 2026-08-16",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+        "The SDK's readAgainstVersion v28.3.0 is retained as source context and is not assigned to applicableGameVersion; the game version represented by the current source remains unknown.",
+        "The SDK's source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+        "No live-game test or version-matched native implementation was independently validated in this review.",
+        "The category count and purchase-context description are Wiki-derived SDK knowledge, not a direct GRE runtime declaration.",
+        "The claim is limited to the SDK's base Workshop description; it does not include Workshop Enhancements or Ultimate Weapon purchases.",
+        "The three broad Workshop categories are not asserted to be a one-to-one mapping to UpgradeType or WorkshopPanelTabs."
+      ],
+      "limitations": [
+        "Do not promote the purchase persistence/reset behavior to VERIFIED without independent game evidence.",
+        "No claim is made about respec refund amounts, purchase ordering, tier gates, or the exact set of upgrades available to every player."
+      ],
+      "relatedClaims": [
+        "CLM-D06-GRE-001",
+        "CLM-D06-GRE-002"
+      ],
+      "relationships": []
+    }
+  }
+}

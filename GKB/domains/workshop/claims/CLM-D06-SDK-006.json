@@ -1,0 +1,168 @@
+{
+  "claimId": "CLM-D06-SDK-006",
+  "domain": "workshop",
+  "subject": "Selected base Workshop stat ceilings in SDK 0.14.1",
+  "claim": "The pinned SDK's base WORKSHOP_DATA table records these Workshop-only terminal values: Defense Percent 49.5, Thorns 99, Orbs 4, and Shockwave Frequency 14.0 seconds. These are terminal values in the SDK's Workshop tables, not asserted global stat caps.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — WORKSHOP_DATA selected terminal values",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/workshop/table.json",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source ref WORKSHOP_DATA; verifiedAt 2026-08-17",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "SDK graph node workshop.upgradeCeiling (sdk-graph-node-000196), assertions 001–004: defensePercentWorkshopMax = 49.5, thornsWorkshopMax = 99, orbsWorkshopMax = 4, shockwaveFrequencyWorkshopFloorSeconds = 14 (code origin; ref thetowersdk/data WORKSHOP_DATA; verifiedAt 2026-08-17; readAgainstVersion v28.3.0). Cross-checked against src/data/workshop/table.json: Defense Percent level 99 = 49.5; Thorns level 99 = 99; Orbs level 4 = 4; Shockwave Frequency level 40 = 14.0.",
+      "limitations": [
+        "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+        "The SDK's readAgainstVersion v28.3.0 is retained as source context and is not assigned to applicableGameVersion; the game version represented by the current source remains unknown.",
+        "The SDK's source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+        "No live-game test or version-matched native implementation was independently validated in this review.",
+        "These are terminal values in the SDK Workshop data table, not independent verification of live-game values or global stat caps.",
+        "The source graph's 98% Defense Percent hard-cap comparison and 14-Orb possible total are omitted because they are not needed to establish these Workshop table terminal values."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data WORKSHOP_DATA",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-17",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "Do not substitute these Workshop-only terminal values for total stat caps that may include other systems.",
+    "No global hard-cap or cross-system maximum is asserted."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "workshop.upgradeCeiling",
+      "predicate": "defensePercentWorkshopMax",
+      "value": 49.5,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data WORKSHOP_DATA",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      }
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000196-assertion-001",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000196",
+      "sourceNodeId": "workshop.upgradeCeiling",
+      "sourceAssertionIndex": 0,
+      "subject": "workshop.upgradeCeiling",
+      "predicate": "defensePercentWorkshopMax",
+      "value": 49.5,
+      "claimPreview": "defensePercentWorkshopMax = 49.5",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": null,
+      "sourceVerificationPresent": false,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "thetowersdk/data WORKSHOP_DATA",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-17",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "workshop.upgradeCeiling",
+        "predicate": "defensePercentWorkshopMax",
+        "value": 49.5,
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data WORKSHOP_DATA",
+          "verifiedAt": "2026-08-17",
+          "readAgainstVersion": "v28.3.0"
+        }
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — aggregate the four workshop-only values from the same SDK node after direct table inspection. Keep them distinct from global hard caps.",
+      "claimId": "CLM-D06-SDK-006",
+      "domain": "workshop",
+      "subject": "Selected base Workshop stat ceilings in SDK 0.14.1",
+      "claim": "The pinned SDK's base WORKSHOP_DATA table records these Workshop-only terminal values: Defense Percent 49.5, Thorns 99, Orbs 4, and Shockwave Frequency 14.0 seconds. These are terminal values in the SDK's Workshop tables, not asserted global stat caps.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-11-30",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "SDK graph node workshop.upgradeCeiling (sdk-graph-node-000196), assertions 001–004: defensePercentWorkshopMax = 49.5, thornsWorkshopMax = 99, orbsWorkshopMax = 4, shockwaveFrequencyWorkshopFloorSeconds = 14 (code origin; ref thetowersdk/data WORKSHOP_DATA; verifiedAt 2026-08-17; readAgainstVersion v28.3.0). Cross-checked against src/data/workshop/table.json: Defense Percent level 99 = 49.5; Thorns level 99 = 99; Orbs level 4 = 4; Shockwave Frequency level 40 = 14.0.",
+      "sourceName": "TheTowerSDK 0.14.1 — WORKSHOP_DATA selected terminal values",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/workshop/table.json",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source ref WORKSHOP_DATA; verifiedAt 2026-08-17",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+        "The SDK's readAgainstVersion v28.3.0 is retained as source context and is not assigned to applicableGameVersion; the game version represented by the current source remains unknown.",
+        "The SDK's source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+        "No live-game test or version-matched native implementation was independently validated in this review.",
+        "These are terminal values in the SDK Workshop data table, not independent verification of live-game values or global stat caps.",
+        "The source graph's 98% Defense Percent hard-cap comparison and 14-Orb possible total are omitted because they are not needed to establish these Workshop table terminal values."
+      ],
+      "limitations": [
+        "Do not substitute these Workshop-only terminal values for total stat caps that may include other systems.",
+        "No global hard-cap or cross-system maximum is asserted."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
