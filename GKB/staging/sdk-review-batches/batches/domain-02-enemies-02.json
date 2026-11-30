@@ -1,0 +1,869 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "enemies",
+  "batch": 2,
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "graphSnapshotSha256": "5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "reviewedAt": "2026-11-30",
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000131-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-026",
+        "domain": "enemies",
+        "subject": "enemy.movementAndTargeting",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.targetPriorityCount` = 10. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy speed and what the tower shoots). Exact assertion: enemy.movementAndTargeting.targetPriorityCount = 10. Node context: Enemy speed modifiers and tower targeting priorities affect which enemies reach the tower and which enemies it attacks. The SDK test tests/knowledge/movement-targeting.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/movement-targeting.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000131-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-027",
+        "domain": "enemies",
+        "subject": "enemy.movementAndTargeting",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.positionalPriorityCount` = 1. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy speed and what the tower shoots). Exact assertion: enemy.movementAndTargeting.positionalPriorityCount = 1. Node context: Enemy speed modifiers and tower targeting priorities affect which enemies reach the tower and which enemies it attacks. The SDK test tests/knowledge/movement-targeting.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/movement-targeting.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000131-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-028",
+        "domain": "enemies",
+        "subject": "enemy.movementAndTargeting",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.closestPriorityIndex` = 0. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy speed and what the tower shoots). Exact assertion: enemy.movementAndTargeting.closestPriorityIndex = 0. Node context: Enemy speed modifiers and tower targeting priorities affect which enemies reach the tower and which enemies it attacks. The SDK test tests/knowledge/movement-targeting.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/movement-targeting.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000131-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-029",
+        "domain": "enemies",
+        "subject": "enemy.movementAndTargeting",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.spotlightPriorityIndex` = 6. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy speed and what the tower shoots). Exact assertion: enemy.movementAndTargeting.spotlightPriorityIndex = 6. Node context: Enemy speed modifiers and tower targeting priorities affect which enemies reach the tower and which enemies it attacks. The SDK test tests/knowledge/movement-targeting.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/movement-targeting.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000131-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-030",
+        "domain": "enemies",
+        "subject": "enemy.movementAndTargeting",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.speedIsComputedNotTabulated` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy speed and what the tower shoots). Exact assertion: enemy.movementAndTargeting.speedIsComputedNotTabulated = true. Node context: Enemy speed modifiers and tower targeting priorities affect which enemies reach the tower and which enemies it attacks. The SDK test tests/knowledge/movement-targeting.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/movement-targeting.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000131-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-031",
+        "domain": "enemies",
+        "subject": "enemy.movementAndTargeting",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.speedModifyingPerkCount` = 2. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy speed and what the tower shoots). Exact assertion: enemy.movementAndTargeting.speedModifyingPerkCount = 2. Node context: Enemy speed modifiers and tower targeting priorities affect which enemies reach the tower and which enemies it attacks. The SDK test tests/knowledge/movement-targeting.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/movement-targeting.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000131-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-032",
+        "domain": "enemies",
+        "subject": "enemy.movementAndTargeting",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.allEnemySpeedPerkIndex` = 45. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy speed and what the tower shoots). Exact assertion: enemy.movementAndTargeting.allEnemySpeedPerkIndex = 45. Node context: Enemy speed modifiers and tower targeting priorities affect which enemies reach the tower and which enemies it attacks. The SDK test tests/knowledge/movement-targeting.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/movement-targeting.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000131-assertion-008",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-033",
+        "domain": "enemies",
+        "subject": "enemy.movementAndTargeting",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.movementAndTargeting.bossSpeedPerkIndex` = 48. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy speed and what the tower shoots). Exact assertion: enemy.movementAndTargeting.bossSpeedPerkIndex = 48. Node context: Enemy speed modifiers and tower targeting priorities affect which enemies reach the tower and which enemies it attacks. The SDK test tests/knowledge/movement-targeting.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/movement-targeting.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000132-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-034",
+        "domain": "enemies",
+        "subject": "enemy.spawnComposition",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.basicUltimateSpawnChanceCount` = 3. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (What spawns, and who decides). Exact assertion: enemy.spawnComposition.basicUltimateSpawnChanceCount = 3. Node context: Spawn composition combines ordinary enemies, ultimate enemies and elites. Not every chance is a fixed catalog constant. The SDK test tests/knowledge/spawn-composition.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/spawn-composition.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000132-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-035",
+        "domain": "enemies",
+        "subject": "enemy.spawnComposition",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.lowestBasicUltimateChance` = 0.01. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (What spawns, and who decides). Exact assertion: enemy.spawnComposition.lowestBasicUltimateChance = 0.01. Node context: Spawn composition combines ordinary enemies, ultimate enemies and elites. Not every chance is a fixed catalog constant. The SDK test tests/knowledge/spawn-composition.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/spawn-composition.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000132-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-036",
+        "domain": "enemies",
+        "subject": "enemy.spawnComposition",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.highestBasicUltimateChance` = 0.1. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (What spawns, and who decides). Exact assertion: enemy.spawnComposition.highestBasicUltimateChance = 0.1. Node context: Spawn composition combines ordinary enemies, ultimate enemies and elites. Not every chance is a fixed catalog constant. The SDK test tests/knowledge/spawn-composition.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/spawn-composition.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000132-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-037",
+        "domain": "enemies",
+        "subject": "enemy.spawnComposition",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.eliteChancesAreRemoteConfigured` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (What spawns, and who decides). Exact assertion: enemy.spawnComposition.eliteChancesAreRemoteConfigured = true. Node context: Spawn composition combines ordinary enemies, ultimate enemies and elites. Not every chance is a fixed catalog constant. The SDK test tests/knowledge/spawn-composition.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/spawn-composition.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000132-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-038",
+        "domain": "enemies",
+        "subject": "enemy.spawnComposition",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.spawnComposition.miniBossSpawnsAreSeeded` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (What spawns, and who decides). Exact assertion: enemy.spawnComposition.miniBossSpawnsAreSeeded = true. Node context: Spawn composition combines ordinary enemies, ultimate enemies and elites. Not every chance is a fixed catalog constant. The SDK test tests/knowledge/spawn-composition.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/spawn-composition.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000133-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-039",
+        "domain": "enemies",
+        "subject": "enemy.waveScaling",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBandCount` = 12. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy health and damage by wave and tier). Exact assertion: enemy.waveScaling.healthBandCount = 12. Node context: Base enemy health and damage depend on wave and tier. Use the versioned wave-scaling calculators rather than a constant per-enemy estimate. The SDK test tests/knowledge/wave-scaling-claims.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/wave-scaling-claims.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000133-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-040",
+        "domain": "enemies",
+        "subject": "enemy.waveScaling",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBandCount` = 7. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy health and damage by wave and tier). Exact assertion: enemy.waveScaling.damageBandCount = 7. Node context: Base enemy health and damage depend on wave and tier. Use the versioned wave-scaling calculators rather than a constant per-enemy estimate. The SDK test tests/knowledge/wave-scaling-claims.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/wave-scaling-claims.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000133-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-041",
+        "domain": "enemies",
+        "subject": "enemy.waveScaling",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthAndDamageShareBandDivisors` = false. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy health and damage by wave and tier). Exact assertion: enemy.waveScaling.healthAndDamageShareBandDivisors = false. Node context: Base enemy health and damage depend on wave and tier. Use the versioned wave-scaling calculators rather than a constant per-enemy estimate. The SDK test tests/knowledge/wave-scaling-claims.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/wave-scaling-claims.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000133-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-042",
+        "domain": "enemies",
+        "subject": "enemy.waveScaling",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthBaseExponent` = 2.130000114440918. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy health and damage by wave and tier). Exact assertion: enemy.waveScaling.healthBaseExponent = 2.130000114440918. Node context: Base enemy health and damage depend on wave and tier. Use the versioned wave-scaling calculators rather than a constant per-enemy estimate. The SDK test tests/knowledge/wave-scaling-claims.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/wave-scaling-claims.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000133-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-043",
+        "domain": "enemies",
+        "subject": "enemy.waveScaling",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.damageBaseExponent` = 2.006999969482422. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy health and damage by wave and tier). Exact assertion: enemy.waveScaling.damageBaseExponent = 2.006999969482422. Node context: Base enemy health and damage depend on wave and tier. Use the versioned wave-scaling calculators rather than a constant per-enemy estimate. The SDK test tests/knowledge/wave-scaling-claims.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/wave-scaling-claims.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000133-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-044",
+        "domain": "enemies",
+        "subject": "enemy.waveScaling",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.tiersWithOwnHealthExponentAddon` = 5. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy health and damage by wave and tier). Exact assertion: enemy.waveScaling.tiersWithOwnHealthExponentAddon = 5. Node context: Base enemy health and damage depend on wave and tier. Use the versioned wave-scaling calculators rather than a constant per-enemy estimate. The SDK test tests/knowledge/wave-scaling-claims.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/wave-scaling-claims.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000133-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-045",
+        "domain": "enemies",
+        "subject": "enemy.waveScaling",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.healthTierExponentCapAboveTier14` = 0.5099999904632568. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy health and damage by wave and tier). Exact assertion: enemy.waveScaling.healthTierExponentCapAboveTier14 = 0.5099999904632568. Node context: Base enemy health and damage depend on wave and tier. Use the versioned wave-scaling calculators rather than a constant per-enemy estimate. The SDK test tests/knowledge/wave-scaling-claims.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/wave-scaling-claims.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000133-assertion-008",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-046",
+        "domain": "enemies",
+        "subject": "enemy.waveScaling",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.tournamentHealthBaseExponent` = 2.308000087738037. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy health and damage by wave and tier). Exact assertion: enemy.waveScaling.tournamentHealthBaseExponent = 2.308000087738037. Node context: Base enemy health and damage depend on wave and tier. Use the versioned wave-scaling calculators rather than a constant per-enemy estimate. The SDK test tests/knowledge/wave-scaling-claims.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/wave-scaling-claims.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000133-assertion-009",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-047",
+        "domain": "enemies",
+        "subject": "enemy.waveScaling",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.tournamentHealthBaseExponentNoLeague` = 2.4079999923706055. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy health and damage by wave and tier). Exact assertion: enemy.waveScaling.tournamentHealthBaseExponentNoLeague = 2.4079999923706055. Node context: Base enemy health and damage depend on wave and tier. Use the versioned wave-scaling calculators rather than a constant per-enemy estimate. The SDK test tests/knowledge/wave-scaling-claims.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/wave-scaling-claims.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000133-assertion-010",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-048",
+        "domain": "enemies",
+        "subject": "enemy.waveScaling",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemy.waveScaling.productionScalerIsExactNotFitted` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy health and damage by wave and tier). Exact assertion: enemy.waveScaling.productionScalerIsExactNotFitted = true. Node context: Base enemy health and damage depend on wave and tier. Use the versioned wave-scaling calculators rather than a constant per-enemy estimate. The SDK test tests/knowledge/wave-scaling-claims.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/wave-scaling-claims.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000134-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-049",
+        "domain": "enemies",
+        "subject": "enemyLevelSkip",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemyLevelSkip.isDeterministic` = true. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy Level Skip (ELS)). Exact assertion: enemyLevelSkip.isDeterministic = true. Node context: A chance to skip an enemy stat level-up after a wave. Separate stats for Attack and Health, each 699 workshop levels of +0.05% to a 35% maximum, plus 20 lab levels and some relics. Unlocked for 1 billion coins after Recovery Packages. The SDK test tests/mechanics/enemy-level-skip.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/enemy-level-skip.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000134-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed against the exact SDK assertion, its parent node context, and the named SDK test. Test parity validates the SDK model's internal consistency only; it does not independently prove current live-game behavior. Kept EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-050",
+        "domain": "enemies",
+        "subject": "enemyLevelSkip",
+        "claim": "TheTowerSDK@0.14.1 Enemies model records `enemyLevelSkip.hardCapPercent` = 100. This is a version-pinned SDK model statement, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy Level Skip (ELS)). Exact assertion: enemyLevelSkip.hardCapPercent = 100. Node context: A chance to skip an enemy stat level-up after a wave. Separate stats for Attack and Health, each 699 workshop levels of +0.05% to a 35% maximum, plus 20 lab levels and some relics. Unlocked for 1 billion coins after Recovery Packages. The SDK test tests/mechanics/enemy-level-skip.test.ts checks the corresponding graph/model rule.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph and SDK test suite",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK tests establish consistency of the pinned SDK implementation and graph, not live-game verification.",
+          "SDK verification labels are upstream metadata and are not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not mapped to applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/enemy-level-skip.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are preserved in the staged source assertion."
+        ],
+        "limitations": [
+          "The assertion is limited to the exact pinned SDK model and test behavior.",
+          "Do not infer current live-game behavior without independent game evidence."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
