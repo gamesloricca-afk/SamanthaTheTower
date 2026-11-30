@@ -1,0 +1,7 @@
+# Domain 05 — Individual UW catalog review, batch 03A
+
+- Scope: Golden Tower and Chrono Field; SDK graph nodes 000076–000077.
+- Assertions: 18; approvals: 18.
+- Claims: `CLM-D05-UW-043..060`.
+- Evidence: pinned `uwStoneChartData` entries in `src/data/ultimate-weapons/stones.data.ts` lines 388–504 and 505–600; more than 1,400 values/costs are checked against the Effective Paths reference by the SDK test suite.
+- All claims are source-scoped catalog facts with `EXTERNAL-UNVERIFIED` status; no live-game parity is inferred.
