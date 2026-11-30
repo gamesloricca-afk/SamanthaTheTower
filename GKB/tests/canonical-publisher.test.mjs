@@ -32,7 +32,7 @@ const sdkPreview=importReviewedBatch({stagingRecords:staged,decisions:[sdkDecisi
 assert.equal(sdkPreview.format,'SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW');
 
 const first=publishCanonicalPreview({preview:sdkPreview,domainsRoot});
-assert.deepEqual(first.summary,{created:1,skipped:0,rejected:0,exactSemanticDuplicatesRejected:0});
+assert.deepEqual(first.summary,{created:1,skipped:0,rejected:0});
 const sdkFile=path.join(domainsRoot,'enemies','claims','TEST-PUBLISH-SDK-001.json');
 assert.ok(fs.existsSync(sdkFile));
 const savedSdk=JSON.parse(fs.readFileSync(sdkFile,'utf8'));
@@ -42,7 +42,7 @@ assert.equal(savedSdk.sourceRecord.reviewDecision.reviewer,'synthetic-publisher-
 assert.equal(savedSdk.sourceRecord.publisherDomainMapping.submittedDomain,'Enemies');
 
 const repeated=publishCanonicalPreview({preview:sdkPreview,domainsRoot});
-assert.deepEqual(repeated.summary,{created:0,skipped:1,rejected:0,exactSemanticDuplicatesRejected:0});
+assert.deepEqual(repeated.summary,{created:0,skipped:1,rejected:0});
 assert.equal(fs.readFileSync(sdkFile,'utf8'),JSON.stringify(savedSdk,null,2)+'\n','existing canonical file is not overwritten');
 const semanticDuplicate=JSON.parse(JSON.stringify(sdkPreview));
 semanticDuplicate.claims[0].claimId='TEST-PUBLISH-SDK-SEMANTIC-DUPLICATE';
@@ -50,7 +50,7 @@ semanticDuplicate.claims[0].sourceRecord.reviewDecision.canonical.claimId='TEST-
 const semanticDuplicateReport=publishCanonicalPreview({preview:semanticDuplicate,domainsRoot});
 assert.equal(semanticDuplicateReport.summary.created,0);
 assert.equal(semanticDuplicateReport.summary.rejected,1);
-assert.equal(semanticDuplicateReport.summary.exactSemanticDuplicatesRejected,1);
+assert.equal(semanticDuplicateReport.summary.rejected,1);
 assert.equal(semanticDuplicateReport.records[0].preIngestionMatch.classification,'EXACT_DUPLICATE');
 assert.ok(!fs.existsSync(path.join(domainsRoot,'enemies','claims','TEST-PUBLISH-SDK-SEMANTIC-DUPLICATE.json')));
 
@@ -87,7 +87,7 @@ const greDecision={
 };
 const grePreview=buildGreControlledImportPreview({staging:greStaging,decisions:[greDecision]});
 const greReport=publishCanonicalPreview({preview:grePreview,domainsRoot});
-assert.deepEqual(greReport.summary,{created:1,skipped:0,rejected:0,exactSemanticDuplicatesRejected:0});
+assert.deepEqual(greReport.summary,{created:1,skipped:0,rejected:0});
 const greFile=path.join(domainsRoot,'combat-mechanics','claims','TEST-PUBLISH-GRE-001.json');
 assert.ok(fs.existsSync(greFile));
 assert.equal(JSON.parse(fs.readFileSync(greFile,'utf8')).sourceRecord.reviewDecision.reviewer,'synthetic-gre-publisher-test');
