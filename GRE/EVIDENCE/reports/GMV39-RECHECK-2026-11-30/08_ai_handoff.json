@@ -1,0 +1,167 @@
+{
+  "document_id": "GRE-GMV39-RECHECK-2026-11-30",
+  "title": "Global Metadata v39 Revalidation and AI Handoff",
+  "review_date": "2026-11-30",
+  "repository": "gamesloricca-afk/SamanthaTheTower",
+  "branch": "TestAccount",
+  "path": "GRE/EVIDENCE/reports/GMV39-RECHECK-2026-11-30/",
+  "source": {
+    "uploaded_filename": "global-metadata.dat",
+    "size_bytes": 11069036,
+    "sha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+    "metadata_magic": "0xFAB11BAF",
+    "metadata_format_version": 39,
+    "game_release_or_build": "UNKNOWN",
+    "sha256_match_with_existing_GRE_manifest": true,
+    "source_binary_committed_to_repository": false
+  },
+  "evidence": {
+    "gre_level": 1,
+    "level_name": "Declarations and metadata",
+    "runtime_status": "NOT_TESTED",
+    "gre_outcome": "SOURCE-SUPPORTED",
+    "gkb_promotion": "NONE",
+    "note": "SOURCE-SUPPORTED applies only to the identity/hash match and presence of the declarations in the matching extraction package; it does not establish live-game mechanics."
+  },
+  "package_coverage": {
+    "domain_count": 20,
+    "domain_memberships": 1059,
+    "distinct_type_indices": 475,
+    "overlapping_memberships": true,
+    "domains": [
+      {
+        "id": "01",
+        "name": "Game Fundamentals",
+        "type_records": 53
+      },
+      {
+        "id": "02",
+        "name": "Enemies",
+        "type_records": 31
+      },
+      {
+        "id": "03",
+        "name": "Battle Conditions",
+        "type_records": 48
+      },
+      {
+        "id": "04",
+        "name": "Combat Mechanics",
+        "type_records": 79
+      },
+      {
+        "id": "05",
+        "name": "Ultimate Weapons",
+        "type_records": 70
+      },
+      {
+        "id": "06",
+        "name": "Workshop",
+        "type_records": 35
+      },
+      {
+        "id": "07",
+        "name": "Workshop Enhancements",
+        "type_records": 34
+      },
+      {
+        "id": "08",
+        "name": "Research",
+        "type_records": 15
+      },
+      {
+        "id": "09",
+        "name": "Modules",
+        "type_records": 108
+      },
+      {
+        "id": "10",
+        "name": "Cards and Masteries",
+        "type_records": 49
+      },
+      {
+        "id": "11",
+        "name": "Bots",
+        "type_records": 42
+      },
+      {
+        "id": "12",
+        "name": "Guardians",
+        "type_records": 65
+      },
+      {
+        "id": "13",
+        "name": "Perks",
+        "type_records": 39
+      },
+      {
+        "id": "14",
+        "name": "Relics",
+        "type_records": 45
+      },
+      {
+        "id": "15",
+        "name": "Vault",
+        "type_records": 59
+      },
+      {
+        "id": "16",
+        "name": "Economy and Progression",
+        "type_records": 137
+      },
+      {
+        "id": "17",
+        "name": "Formulas and Calculations",
+        "type_records": 57
+      },
+      {
+        "id": "18",
+        "name": "Strategy Interactions",
+        "type_records": 58
+      },
+      {
+        "id": "19",
+        "name": "Version History / Save and Migration",
+        "type_records": 23
+      },
+      {
+        "id": "20",
+        "name": "Experimental In-client Features",
+        "type_records": 12
+      }
+    ]
+  },
+  "key_findings": [
+    "Lab declarations include cost/rush/upgrade interfaces; exact lab price and duration tables are not present in the inspected metadata evidence.",
+    "Workshop cost calculation and purchase interfaces are declared; per-upgrade prices and formulas are not established.",
+    "Enemy taxonomy, behavior handlers, base-stat getters, and candidate decay/interval constants are declared; enemy growth curves and runtime behavior are not established.",
+    "Nine UW identifiers and multiple stat getter/Enemy handler declarations are present; UW synergy order and stacking are not established.",
+    "Module families, rarity/effect taxonomy, ModuleManager interfaces, and a candidate NUM_DEFINED_MODULES=53 are present; the 53 player-facing names are not established."
+  ],
+  "critical_unknowns": [
+    "Game release/build corresponding to metadata format v39",
+    "Native method bodies and call graph",
+    "Serialized assets and remote configuration",
+    "Exact Lab price and duration tables",
+    "Exact Workshop cost curves and purchase rounding",
+    "Enemy HP/damage/speed/mass growth formulas",
+    "UW interaction order, stacking, conditions, and numeric curves",
+    "Complete named module catalogue and live balance values",
+    "Live runtime behavior"
+  ],
+  "required_next_actions": [
+    "Read this README and the relevant domain Markdown before detailed analysis.",
+    "Inspect matching GRE JSON records for exact signatures, tokens, offsets, and raw bytes.",
+    "Register any additional source in GRE/EVIDENCE/sources with version and date.",
+    "Keep decoded candidates separate from verified values.",
+    "Create atomic claims and conflict records using the existing GRE Evidence workflow.",
+    "Do not promote to GKB without explicit review and Project Owner approval."
+  ],
+  "source_references": [
+    "GRE/3/manifest.json",
+    "GRE/3/IMPORTANT_CONSTANTS.md",
+    "GRE/3/MECHANISMS.md",
+    "GRE/AUDIT/51_gre_package_structural_audit_closure.md",
+    "GRE/EVIDENCE/sources/SRC-GRE-METADATA-V39.md"
+  ]
+}
