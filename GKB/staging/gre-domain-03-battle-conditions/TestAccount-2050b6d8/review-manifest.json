@@ -43,13 +43,13 @@
       "SDK source code and tests validate the SDK model, not the game's runtime implementation.",
       "Official v28.0.0 patch notes independently verify Dissonance unlock and Dissonant Echo lab unlock milestones only for v28.0.0.",
       "The 5,000-wave Dissonance cap is supported by unofficial community references and remains EXTERNAL-UNVERIFIED.",
-      "Sixteen assertions remain deferred, including internal catalog aggregates, decoded enum assignments, node 000221 tournament ELS assertions with unresolved version context, and node 000315 raw origin 'game' compatibility/completeness issues."
+      "Fifteen assertions remain deferred, including internal catalog aggregates, decoded enum assignments, three remaining node 000221 assertions with duplicate/version-context limitations, and node 000315 raw origin 'game' compatibility/completeness issues."
     ],
     "reviewedAt": "2026-11-30",
     "reviewedAssertionCount": 46,
     "reviewDecisionCounts": {
-      "approved": 30,
-      "deferred": 16,
+      "approved": 31,
+      "deferred": 15,
       "rejected": 0,
       "pending": 0
     },
@@ -84,7 +84,8 @@
       "CLM-D03-SDK-BC-027",
       "CLM-D03-SDK-BC-028",
       "CLM-D03-SDK-BC-029",
-      "CLM-D03-SDK-BC-030"
+      "CLM-D03-SDK-BC-030",
+      "CLM-D03-SDK-BC-031"
     ],
     "publication": {
       "workflowRunId": 46402926282,
@@ -174,6 +175,25 @@
             "checks": 46,
             "failed": 0
           }
+        },
+        {
+          "batch": "domain-03-battle-conditions-06.json",
+          "workflowRunId": 46411756850,
+          "workflowUrl": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46411756850",
+          "status": "SUCCESS",
+          "canonicalCommit": "7aea7d8d0014b9972614fbaaac0bb961b6790524",
+          "created": 1,
+          "skipped": 0,
+          "rejected": 0,
+          "canonicalBefore": 3873,
+          "canonicalAfter": 3874,
+          "netGrowth": 1,
+          "validation": {
+            "status": "PASSED",
+            "command": "npm run validate:gkb",
+            "checks": 46,
+            "failed": 0
+          }
         }
       ],
       "integrityAudit": {
@@ -260,6 +280,35 @@
             "totalFindings": 9579
           }
         }
+      },
+      {
+        "batch": "GKB/staging/sdk-review-batches/batches/domain-03-battle-conditions-06.json",
+        "reviewedAt": "2026-11-30",
+        "reviewedAssertionCount": 1,
+        "approved": 1,
+        "deferred": 0,
+        "rejected": 0,
+        "claimIds": [
+          "CLM-D03-SDK-BC-031"
+        ],
+        "publication": {
+          "workflowRunId": 46411756850,
+          "workflowUrl": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46411756850",
+          "status": "SUCCESS",
+          "canonicalCommit": "7aea7d8d0014b9972614fbaaac0bb961b6790524",
+          "created": 1,
+          "skipped": 0,
+          "rejected": 0,
+          "canonicalBefore": 3873,
+          "canonicalAfter": 3874,
+          "netGrowth": 1,
+          "validation": {
+            "status": "PASSED",
+            "command": "npm run validate:gkb",
+            "checks": 46,
+            "failed": 0
+          }
+        }
       }
     ]
   },
@@ -328,19 +377,19 @@
   "remainingGaps": [
     "Actual Heat/Overheat condition catalogue, complete values, effects, activation semantics, formulas, stacking and wave timing are not fully established by GRE declarations.",
     "The v29-labeled SDK tournament heat implementation and its graph readAgainstVersion v28.3.0 mismatch remain unresolved as game-version provenance; source-scoped SDK claims must not be generalized to live gameplay.",
-    "Four node 000221 tournament ELS assertions remain deferred because their v29 implementation context conflicts with graph readAgainstVersion v28.3.0; preserve the index/value assertions for further review.",
+    "Three node 000221 assertions remain deferred: one repeats the heat-index mapping from node 000208 and two report wave-specific Legend zero values that overlap existing league-cap claims; preserve their source/version context and do not promote without distinct semantic purpose.",
     "Internal SDK catalog counts/collision statistics remain deferred because they do not establish player-facing mechanics.",
     "Decoded Dissonance enum numeric assignments remain candidates, not verified runtime values.",
     "Tournament league, ticket, attempt, leaderboard and prize declarations remain cross-domain candidates for Economy and Progression.",
     "BattleHistoryEntry remains a broad 148-field record requiring domain-by-domain decomposition; do not turn its fields into 148 independently verified mechanics.",
     "Resolve SDK node 000315 raw origin 'game' compatibility and incomplete name-set limitation before considering naming assertions."
   ],
-  "nextPriority": "Continue Domain 03 by reviewing the official v28.0.0 Overheat statements against the pinned GRE declarations and determine whether an existing supported canonical ingestion route can publish version-scoped claims without changing workflow infrastructure. Keep all SDK implementation-only claims EXTERNAL-UNVERIFIED.",
+  "nextPriority": "Continue Domain 03 by reviewing the remaining node 000221 assertions and the official v28.0.0 Overheat statements against the pinned GRE declarations. Keep SDK implementation-only claims EXTERNAL-UNVERIFIED and use only the existing controlled ingestion route.",
   "canonicalResult": {
     "baselineBeforeSdkBatch": 3843,
-    "afterAllSdkBatches": 3873,
-    "netSdkClaimsPersisted": 30,
-    "battleConditionsClaims": 32,
-    "latestCanonicalBranchCommit": "49a4af2cc4d092fa0723fe6e068472a8061941ca"
+    "afterAllSdkBatches": 3874,
+    "netSdkClaimsPersisted": 31,
+    "battleConditionsClaims": 33,
+    "latestCanonicalBranchCommit": "7aea7d8d0014b9972614fbaaac0bb961b6790524"
   }
 }
