@@ -6,3 +6,10 @@
 - Evidence: pinned `uwStoneChartData` entry in `src/data/ultimate-weapons/stones.data.ts` lines 601–692; catalog/reference tests compare more than 1,400 values/costs and check UW+ assignment correspondence.
 - All claims are source-scoped catalog facts with `EXTERNAL-UNVERIFIED` status; no live-game parity is inferred.
 - The SDK catalog label is `Charged Mines` (plural). The pending-approval GKB draft uses `Charged Mine` (singular); preserve both terms until UW+ review establishes whether this is only a naming variant.
+
+## Publication and validation
+
+- Publisher workflow: `46443216865` — **SUCCESS**.
+- Canonical publisher summary: **9 created, 0 skipped, 0 rejected**.
+- All claims `CLM-D05-UW-061..069` are persisted under `GKB/domains/ultimate-weapons/claims/`.
+- Full canonical validation completed successfully before the publisher commit.
