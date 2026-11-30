@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T14:19:39.167Z",
+  "publishedAt": "2026-11-30T14:21:42.793Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 9,
+    "created": 4,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,19 +13,19 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D04-SV-001",
+      "claimId": "CLM-D04-SV-010",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-001.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-010.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-SV-001",
+        "incomingId": "CLM-D04-SV-010",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Death prevention chain length without Vault",
-        "claim": "TheTowerSDK@0.14.1's deathPrevention knowledge entry records chainLengthWithoutVault = 3, citing a wiki page titled “Death Defy”. This is a source-attributed statement only.",
+        "subject": "Health Regen applies per second",
+        "claim": "TheTowerSDK@0.14.1's healthRegen knowledge entry records appliesPerSecond = true, citing the wiki page titled “Health Regen”. This is a source-attributed statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "b5b4988e4999c0054fca53e4f4c41fbdc211eeafbebb454e34d6afd029a29ae0"
+          "combat-mechanics": "6bbd85f51863410d8c2a508de735d9b75f19d8b95703fcd71adc0d4836fdfc81"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -36,185 +36,98 @@
     {
       "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D04-SV-002",
+      "claimId": "CLM-D04-SV-011",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-002.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-011.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-SV-002",
+        "incomingId": "CLM-D04-SV-011",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Death Defy workshop maximum chance",
-        "claim": "TheTowerSDK@0.14.1's survival knowledge model records Death Defy's workshop maximum chance as 0.3 (30%), using its WORKSHOP_DATA-backed catalog value. This is an SDK source statement only.",
+        "subject": "Health Regen cannot exceed maximum health",
+        "claim": "TheTowerSDK@0.14.1's healthRegen knowledge entry records canExceedMaxHealth = false, citing the wiki page titled “Health Regen”. This is a source-attributed statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "e71ee462adf3eefb633caa3f5296b49f9e845491376b183e780c45167c45e4c3"
+          "combat-mechanics": "ec70efd6b1e8ae6090ef7fe21ee136cca2d15bc72ef3602445d2142aa26e3685"
         },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8519,
+            "sharedDomains": [
+              "combat-mechanics"
+            ],
+            "claimId": "CLM-D04-SV-010",
+            "subject": "Health Regen applies per second",
+            "claim": "TheTowerSDK@0.14.1's healthRegen knowledge entry records appliesPerSecond = true, citing the wiki page titled “Health Regen”. This is a source-attributed statement only.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
         "candidateComparisons": 25
       }
     },
     {
       "index": 2,
       "status": "CREATED",
-      "claimId": "CLM-D04-SV-003",
+      "claimId": "CLM-D04-SV-012",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-003.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-012.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-SV-003",
+        "incomingId": "CLM-D04-SV-012",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Death Defy position in modeled death-prevention order",
-        "claim": "TheTowerSDK@0.14.1's DEATH_PREVENTION_PRIORITY model places Death Defy at position 1. This records the SDK's modeled order, not independently verified live-game behavior.",
+        "subject": "Lifesteal scales with damage dealt",
+        "claim": "TheTowerSDK@0.14.1's lifesteal knowledge entry records scalesWithDamageDealt = true, citing the wiki page titled “Lifesteal”. This is a source-attributed statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "8db550e939df1a88593aa5914360de3c2bd9adba7942e9237b65c76f7f24ed86"
+          "combat-mechanics": "aada34959aec94486f04adb33cb1c1b609d5bc20d4708cd2b10ab897d5ffe3a7"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 23
+        "candidateComparisons": 30
       }
     },
     {
       "index": 3,
       "status": "CREATED",
-      "claimId": "CLM-D04-SV-004",
+      "claimId": "CLM-D04-SV-013",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-004.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-013.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-SV-004",
+        "incomingId": "CLM-D04-SV-013",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "SDK modeled death-prevention priority step count",
-        "claim": "TheTowerSDK@0.14.1's DEATH_PREVENTION_PRIORITY array contains five entries. Demon Mode and Nuke entries are explicitly conditional on their Smart Automation Vault nodes.",
+        "subject": "Lifesteal is independent of maximum health",
+        "claim": "TheTowerSDK@0.14.1's lifesteal knowledge entry records independentOfMaxHealth = true, citing the wiki page titled “Lifesteal”. This is a source-attributed statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "ec0386766c0436c715070739bf319c7f2b2752cb1fa9fdcdb0ecb95cf8520bf4"
+          "combat-mechanics": "d7b21812c80a6b1049bf65de0fe3f1ca7d96909efd9f4509a89bcc4b7d061e12"
         },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 34
-      }
-    },
-    {
-      "index": 4,
-      "status": "CREATED",
-      "claimId": "CLM-D04-SV-005",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-005.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-SV-005",
-        "domainCandidates": [
-          "combat-mechanics"
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9167,
+            "sharedDomains": [
+              "combat-mechanics"
+            ],
+            "claimId": "CLM-D04-SV-012",
+            "subject": "Lifesteal scales with damage dealt",
+            "claim": "TheTowerSDK@0.14.1's lifesteal knowledge entry records scalesWithDamageDealt = true, citing the wiki page titled “Lifesteal”. This is a source-attributed statement only.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
         ],
-        "subject": "Energy Shield position in death-prevention order",
-        "claim": "TheTowerSDK@0.14.1's energyShield knowledge entry records Energy Shield at deathPreventionPosition = 2, citing the wiki page titled “Death Defy”. This is a source-attributed statement only.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "654105410477c1e5ded28f002636ed1baaf36d4b1cda97e04cf3a7c515b39202"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 22
-      }
-    },
-    {
-      "index": 5,
-      "status": "CREATED",
-      "claimId": "CLM-D04-SV-006",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-006.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-SV-006",
-        "domainCandidates": [
-          "combat-mechanics"
-        ],
-        "subject": "Recovery Package maximum health multiple",
-        "claim": "TheTowerSDK@0.14.1's survival knowledge model records Recovery Package Max Recovery as a maximum health multiple of 16.5, sourced from its WORKSHOP_DATA-backed catalog. This is an SDK model statement only.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "c6ae33afe8a0414bf71e6355706857a971aab95a561b3b53c94fbdd83b7fe5b8"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 12
-      }
-    },
-    {
-      "index": 6,
-      "status": "CREATED",
-      "claimId": "CLM-D04-SV-007",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-007.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-SV-007",
-        "domainCandidates": [
-          "combat-mechanics"
-        ],
-        "subject": "Recovery Packages can exceed maximum health",
-        "claim": "TheTowerSDK@0.14.1's recoveryPackage knowledge entry records canExceedMaxHealth = true, citing the wiki page titled “Recovery Packages”. This is a source-attributed statement only.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "83db4b273e51059a171856988ba25e79b993e24712960b130f0a4631f193e90b"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 22
-      }
-    },
-    {
-      "index": 7,
-      "status": "CREATED",
-      "claimId": "CLM-D04-SV-008",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-008.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-SV-008",
-        "domainCandidates": [
-          "combat-mechanics"
-        ],
-        "subject": "Knockback weakens as enemy mass rises",
-        "claim": "TheTowerSDK@0.14.1's knockback knowledge entry records that Knockback weakens as enemy mass rises, citing a wiki page titled “Knockback”. This is a source-attributed statement only.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "696f9008b8b161b2badf65778fffeb45eb212ade5bdbe8b96cfc746ac79712bf"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 27
-      }
-    },
-    {
-      "index": 8,
-      "status": "CREATED",
-      "claimId": "CLM-D04-SV-009",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SV-009.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-SV-009",
-        "domainCandidates": [
-          "combat-mechanics"
-        ],
-        "subject": "Knockback is not damage",
-        "claim": "TheTowerSDK@0.14.1's knockback knowledge entry records knockback.isDamage = false, citing a wiki page titled “Knockback”. This is a source-attributed statement only.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "2a56326de6926917050e67ba7c19403cc1b7657f078324a9a1b1a676ee03dd61"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 27
+        "candidateComparisons": 28
       }
     }
   ]
