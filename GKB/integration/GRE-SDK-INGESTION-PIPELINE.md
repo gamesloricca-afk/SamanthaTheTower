@@ -154,11 +154,12 @@ The workflow uploads a 30-day artifact containing:
 - SDK public data export staging.
 - SDK source index and mechanics function inventory.
 - SDK import drift and staging integrity reports.
+- SDK knowledge-graph schema/origin compatibility report (including unresolved origin vocabulary conflicts).
 - SDK catalog audit and comparison reports.
 - Combined GRE + SDK ingestion report.
 - Exact GRE and SDK source trees needed to inspect the captured code/data.
 
-The combined report is `GKB/reports/gre-sdk-ingestion-report.json`. It records source identities, staged counts, domain coverage, validation findings, and publication safeguards.
+The combined report is `GKB/reports/gre-sdk-ingestion-report.json`. It records source identities, staged counts, domain coverage, validation findings, and publication safeguards. It also records the live SDK graph/schema compatibility result from `GKB/reports/sdk-knowledge-graph-validation-report.json`.
 
 ## 8. Controlled canonical publication
 
@@ -200,7 +201,8 @@ Approval is permission to publish a reviewed record; it does not automatically m
 
 ## 9. Failure and retry behavior
 
-- Source commit mismatch, SDK package/commit mismatch, missing required source folders, missing manifest, invalid file hash, invalid schema, or failed tests stop the run.
+- Source commit mismatch, SDK package/commit mismatch, missing required source folders, missing manifest, invalid file hash, non-origin schema errors, or failed tests stop the run.
+- The pinned SDK 0.14.1 knowledge graph currently contains 70 `game` origin occurrences that are not accepted by its own JSON Schema/TypeScript origin vocabulary. The validator classifies this as an expected origin-only conflict (`COMPLETED_WITH_CONFLICTS` / execution passed, schema validation failed); the original values are preserved and bulk import remains disabled. Do not normalize `game` to `in-game` or `game-files` without an explicit evidence-backed decision.
 - A changed SDK package version or graph/schema checksum is a drift candidate; it does not replace the approved baseline automatically.
 - Unmapped domains, missing source references, unknown metadata fields, duplicate IDs, and unresolved conflicts remain visible in reports and review queues.
 - Re-running staging creates a new run snapshot. It does not overwrite canonical claims or prior human decisions.
@@ -208,4 +210,4 @@ Approval is permission to publish a reviewed record; it does not automatically m
 
 ## 10. Operational status
 
-The workflow and adapters are committed on the integration development branch for review. Until the workflow is run successfully on branch `GKB`, report its execution status as **NOT RUN**. A successful staging run still means only that the source material was captured and structurally staged; it does not mean the claims have been reviewed or published.
+The workflow and adapters are committed on the integration development branch for review. The PR regression run has passed the GKB validation suite (49/49 checks) and the three new GRE/SDK adapter tests. The end-to-end dual-source workflow itself remains **NOT RUN** until it is dispatched from branch `GKB`. A successful staging run still means only that the source material was captured and structurally staged; it does not mean the claims have been reviewed or published. A successful staging run still means only that the source material was captured and structurally staged; it does not mean the claims have been reviewed or published.
