@@ -211,3 +211,33 @@ A connector is IMPLEMENTED only when all applicable items are complete:
 - [ ] Architecture Map and REL register reflect verified status.
 
 Until then, keep the connector marked PARTIAL, DESIGN_ONLY, PLANNED, or NOT_VERIFIED.
+
+
+## 11. GRE + TheTowerSDK dual-source ingestion pipeline
+
+**Workflow:** `.github/workflows/gkb-gre-sdk-ingestion.yml`  
+**Detailed contract:** [GKB/integration/GRE-SDK-INGESTION-PIPELINE.md](integration/GRE-SDK-INGESTION-PIPELINE.md)  
+**Domain crosswalk:** [GKB/integration/gre-sdk-domain-crosswalk.json](integration/gre-sdk-domain-crosswalk.json)
+
+### Inputs
+
+- GRE source: `gamesloricca-afk/SamanthaTheTower`, branch `TestAccount`, full commit SHA captured per run.
+- SDK source: `TmRxJD/TheTowerSDK`, pinned release commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, package `thetowersdk@0.14.1`.
+- GKB integration code and runtime: branch `GKB`, Node 20, lockfile-pinned dependencies.
+
+### Staging behavior
+
+The workflow captures GRE domain export hashes and source-scoped claims/sources/conflicts; indexes the exact SDK source files; runs upstream SDK verification; stages SDK graph nodes/assertions/edges/contradictions, selected catalogs, all array-valued public data exports, and mechanics function inventory; then generates a combined report.
+
+The domain crosswalk is candidate navigation only. It does not automatically join semantically equivalent records or create verified relationships.
+
+### Write boundary and status
+
+- Workflow permission: `contents: read`.
+- Canonical writes: **0**.
+- Automatic approvals: **0**.
+- Automatic verification promotion: **0**.
+- Automatic conflict resolution: **0**.
+- Review and publication remain separate human-controlled steps through the existing preview and canonical publisher.
+
+**Implementation status:** workflow and adapters are present on `integration/gre-sdk-gkb-pipeline`; not yet merged into `GKB` and not yet executed. Do not report the pipeline as operationally tested until a successful workflow run is available.
