@@ -1,0 +1,190 @@
+{
+  "claimId": "CLM-D05-UW-121",
+  "domain": "ultimate-weapons",
+  "subject": "Golden Combo SDK table-versus-helper formula conflict",
+  "claim": "The pinned TheTowerSDK@0.14.1 contains two incompatible Golden Combo source descriptions: the UW_PLUS_ABILITIES['Golden Tower'].effect string describes the reward as “X% PER COMBO”, while the separate goldenComboMultiplier helper computes benefitBase^combo - 1. The SDK source comments say the earlier linear interpretation was corrected to exponential, but the table string remains. This records the unresolved SDK-source disagreement; it does not establish which formula the live game uses.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "CONFLICTING",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Golden Combo table and reference helper",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; UW+ table sourceVersion v28.3; helper readAgainstVersion v28.3.0",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-006 records the helper's exponential formula. The pinned src/knowledge/compartments/uw-plus.ts retains the UW_PLUS_ABILITIES['Golden Tower'].effect wording “X% PER COMBO” and comments acknowledging the prior linear reading; src/mechanics/combat/golden-combo.ts implements benefitBase^combo - 1. The SDK labels the helper a reference model with independent validation not recorded. GRE Domain 05 metadata declares HandleGoldenTowerPlusReward but does not include its method body.",
+      "limitations": [
+        "This claim compares two components of the pinned SDK and is not independent proof of live-game behavior.",
+        "The UW+ table context is v28.3; the helper graph context is readAgainstVersion v28.3.0. These are retained separately and not assigned to applicableGameVersion.",
+        "GRE metadata supplies only the Golden Tower reward method declaration; method body and runtime call flow are unavailable.",
+        "The helper is labeled a reference model with independent validation not recorded."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "SDK reference model; independent validation not recorded",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-10-15",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D05-UW-113",
+    "CLM-D05-UW-118"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "OPEN source conflict CNF-D05-UW-GC-001; preserve both source statements and do not choose a winner.",
+    "No version-matched native method body or reproducible live-game test establishes the current formula."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "ultimateWeaponPlus.goldenCombo",
+      "predicate": "multiplierIsExponentialInCombo",
+      "value": true,
+      "provenance": {
+        "origin": "code",
+        "ref": "SDK reference model; independent validation not recorded",
+        "verifiedAt": "2026-10-15",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "unverified"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000259-assertion-006",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000259",
+      "sourceNodeId": "ultimateWeaponPlus.goldenCombo",
+      "sourceAssertionIndex": 5,
+      "subject": "ultimateWeaponPlus.goldenCombo",
+      "predicate": "multiplierIsExponentialInCombo",
+      "value": true,
+      "claimPreview": "multiplierIsExponentialInCombo = true",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "unverified",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "SDK reference model; independent validation not recorded",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-10-15",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "ultimateWeaponPlus.goldenCombo",
+        "predicate": "multiplierIsExponentialInCombo",
+        "value": true,
+        "provenance": {
+          "origin": "code",
+          "ref": "SDK reference model; independent validation not recorded",
+          "verifiedAt": "2026-10-15",
+          "readAgainstVersion": "v28.3.0"
+        },
+        "verification": "unverified"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — canonical conflict summary linking the already-persisted Golden Combo table and helper source claims; no source is selected as correct.",
+      "claimId": "CLM-D05-UW-121",
+      "domain": "ultimate-weapons",
+      "subject": "Golden Combo SDK table-versus-helper formula conflict",
+      "claim": "The pinned TheTowerSDK@0.14.1 contains two incompatible Golden Combo source descriptions: the UW_PLUS_ABILITIES['Golden Tower'].effect string describes the reward as “X% PER COMBO”, while the separate goldenComboMultiplier helper computes benefitBase^combo - 1. The SDK source comments say the earlier linear interpretation was corrected to exponential, but the table string remains. This records the unresolved SDK-source disagreement; it does not establish which formula the live game uses.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-11-30",
+      "verificationStatus": "CONFLICTING",
+      "applicableGameVersion": null,
+      "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-006 records the helper's exponential formula. The pinned src/knowledge/compartments/uw-plus.ts retains the UW_PLUS_ABILITIES['Golden Tower'].effect wording “X% PER COMBO” and comments acknowledging the prior linear reading; src/mechanics/combat/golden-combo.ts implements benefitBase^combo - 1. The SDK labels the helper a reference model with independent validation not recorded. GRE Domain 05 metadata declares HandleGoldenTowerPlusReward but does not include its method body.",
+      "sourceName": "TheTowerSDK 0.14.1 — Golden Combo table and reference helper",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; UW+ table sourceVersion v28.3; helper readAgainstVersion v28.3.0",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim compares two components of the pinned SDK and is not independent proof of live-game behavior.",
+        "The UW+ table context is v28.3; the helper graph context is readAgainstVersion v28.3.0. These are retained separately and not assigned to applicableGameVersion.",
+        "GRE metadata supplies only the Golden Tower reward method declaration; method body and runtime call flow are unavailable.",
+        "The helper is labeled a reference model with independent validation not recorded."
+      ],
+      "limitations": [
+        "OPEN source conflict CNF-D05-UW-GC-001; preserve both source statements and do not choose a winner.",
+        "No version-matched native method body or reproducible live-game test establishes the current formula."
+      ],
+      "relatedClaims": [
+        "CLM-D05-UW-113",
+        "CLM-D05-UW-118"
+      ],
+      "relationships": [],
+      "conflict": {
+        "conflictId": "CNF-D05-UW-GC-001",
+        "relatedClaimIds": [
+          "CLM-D05-UW-113",
+          "CLM-D05-UW-118"
+        ],
+        "status": "OPEN",
+        "note": "OPEN. The UW_PLUS_ABILITIES['Golden Tower'].effect field describes the reward as “X% PER COMBO”, wording that can be read as linear. The separate SDK goldenComboMultiplier helper computes benefitBase^combo - 1, and the SDK source comments say the earlier linear interpretation was corrected to exponential. The table string remains unchanged. The helper is labeled a reference model with independent validation not recorded; GRE metadata exposes the HandleGoldenTowerPlusReward declaration but not its method body. Preserve both source positions; no live-game winner is selected."
+      }
+    }
+  },
+  "conflict": {
+    "conflictId": "CNF-D05-UW-GC-001",
+    "relatedClaimIds": [
+      "CLM-D05-UW-113",
+      "CLM-D05-UW-118"
+    ],
+    "status": "OPEN",
+    "note": "OPEN. The UW_PLUS_ABILITIES['Golden Tower'].effect field describes the reward as “X% PER COMBO”, wording that can be read as linear. The separate SDK goldenComboMultiplier helper computes benefitBase^combo - 1, and the SDK source comments say the earlier linear interpretation was corrected to exponential. The table string remains unchanged. The helper is labeled a reference model with independent validation not recorded; GRE metadata exposes the HandleGoldenTowerPlusReward declaration but not its method body. Preserve both source positions; no live-game winner is selected."
+  }
+}
