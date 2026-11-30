@@ -1,0 +1,1097 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "ultimate-weapons",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000250-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — weapon-to-UW+ ability mapping is already recorded by the per-weapon plusStat catalog claim; retain this table occurrence as corroborating source evidence."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000250-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-097",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "UW+ shorthand — CoverFire",
+        "claim": "TheTowerSDK UW+ table records SM+ as the player shorthand for CoverFire, the enhancement associated with Smart Missiles.",
+        "evidence": "SDK graph assertion sdk-graph-node-000250-assertion-002; the pinned UW+ knowledge table maps shorthand SM+ to the CoverFire enhancement for Smart Missiles.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000250-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — per-ability maxTier=15 repeats the global UW_PLUS_MAX_TIER declaration reviewed in node 000257."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000250-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / INTERNAL METADATA — catalog-membership assertion is an SDK consistency check, not separate player-facing knowledge."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000251-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — weapon-to-UW+ ability mapping is already recorded by the per-weapon plusStat catalog claim; retain this table occurrence as corroborating source evidence."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000251-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-098",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "UW+ shorthand — DeathCreep",
+        "claim": "TheTowerSDK UW+ table records PS+ as the player shorthand for DeathCreep, the enhancement associated with Poison Swamp.",
+        "evidence": "SDK graph assertion sdk-graph-node-000251-assertion-002; the pinned UW+ knowledge table maps shorthand PS+ to the DeathCreep enhancement for Poison Swamp.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000251-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — per-ability maxTier=15 repeats the global UW_PLUS_MAX_TIER declaration reviewed in node 000257."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000251-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / INTERNAL METADATA — catalog-membership assertion is an SDK consistency check, not separate player-facing knowledge."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000252-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — weapon-to-UW+ ability mapping is already recorded by the per-weapon plusStat catalog claim; retain this table occurrence as corroborating source evidence."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000252-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-099",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "UW+ shorthand — ChargedMines",
+        "claim": "TheTowerSDK UW+ table records ILM+ as the player shorthand for ChargedMines, the enhancement associated with Inner Land Mines.",
+        "evidence": "SDK graph assertion sdk-graph-node-000252-assertion-002; the pinned UW+ knowledge table maps shorthand ILM+ to the ChargedMines enhancement for Inner Land Mines.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000252-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — per-ability maxTier=15 repeats the global UW_PLUS_MAX_TIER declaration reviewed in node 000257."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000252-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / INTERNAL METADATA — catalog-membership assertion is an SDK consistency check, not separate player-facing knowledge."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000253-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — weapon-to-UW+ ability mapping is already recorded by the per-weapon plusStat catalog claim; retain this table occurrence as corroborating source evidence."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000253-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-100",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "UW+ shorthand — KillWall",
+        "claim": "TheTowerSDK UW+ table records DW+ as the player shorthand for KillWall, the enhancement associated with Death Wave.",
+        "evidence": "SDK graph assertion sdk-graph-node-000253-assertion-002; the pinned UW+ knowledge table maps shorthand DW+ to the KillWall enhancement for Death Wave.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000253-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — per-ability maxTier=15 repeats the global UW_PLUS_MAX_TIER declaration reviewed in node 000257."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000253-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / INTERNAL METADATA — catalog-membership assertion is an SDK consistency check, not separate player-facing knowledge."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000254-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — weapon-to-UW+ ability mapping is already recorded by the per-weapon plusStat catalog claim; retain this table occurrence as corroborating source evidence."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000254-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-101",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "UW+ shorthand — Consume",
+        "claim": "TheTowerSDK UW+ table records BH+ as the player shorthand for Consume, the enhancement associated with Black Hole.",
+        "evidence": "SDK graph assertion sdk-graph-node-000254-assertion-002; the pinned UW+ knowledge table maps shorthand BH+ to the Consume enhancement for Black Hole.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-029"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000254-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — per-ability maxTier=15 repeats the global UW_PLUS_MAX_TIER declaration reviewed in node 000257."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000254-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / INTERNAL METADATA — catalog-membership assertion is an SDK consistency check, not separate player-facing knowledge."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000255-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — weapon-to-UW+ ability mapping is already recorded by the per-weapon plusStat catalog claim; retain this table occurrence as corroborating source evidence."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000255-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-102",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "UW+ shorthand — ChronoLoop",
+        "claim": "TheTowerSDK UW+ table records CF+ as the player shorthand for ChronoLoop, the enhancement associated with Chrono Field.",
+        "evidence": "SDK graph assertion sdk-graph-node-000255-assertion-002; the pinned UW+ knowledge table maps shorthand CF+ to the ChronoLoop enhancement for Chrono Field.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000255-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — per-ability maxTier=15 repeats the global UW_PLUS_MAX_TIER declaration reviewed in node 000257."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000255-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / INTERNAL METADATA — catalog-membership assertion is an SDK consistency check, not separate player-facing knowledge."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000256-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — weapon-to-UW+ ability mapping is already recorded by the per-weapon plusStat catalog claim; retain this table occurrence as corroborating source evidence."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000256-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-103",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "UW+ shorthand — LightRange",
+        "claim": "TheTowerSDK UW+ table records SL+ as the player shorthand for LightRange, the enhancement associated with Spotlight.",
+        "evidence": "SDK graph assertion sdk-graph-node-000256-assertion-002; the pinned UW+ knowledge table maps shorthand SL+ to the LightRange enhancement for Spotlight.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000256-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — per-ability maxTier=15 repeats the global UW_PLUS_MAX_TIER declaration reviewed in node 000257."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000256-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / INTERNAL METADATA — catalog-membership assertion is an SDK consistency check, not separate player-facing knowledge."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000257-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-104",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "UW+ total positional unlock cost",
+        "claim": "TheTowerSDK@0.14.1 UW+ unlock-cost array totals 14,650 stones across the nine UW+ abilities. This is the unlock ladder only and excludes subsequent ability upgrade tiers.",
+        "evidence": "SDK graph assertion sdk-graph-node-000257-assertion-001; inspected UW_PLUS_UNLOCK_STONE_COST and UW_PLUS_ABILITIES in src/knowledge/compartments/uw-plus.ts. tests/data/uw-and-plus-correspond.test.ts checks the nine-entry correspondence and total cost.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK's unlock-cost table is a reference dataset; it does not independently verify the current live-game purchase interface or later balance changes."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK's unlock-cost table is a reference dataset; it does not independently verify the current live-game purchase interface or later balance changes."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000257-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-105",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "Number of UW+ abilities in SDK catalog",
+        "claim": "TheTowerSDK@0.14.1 UW+ table contains 9 named enhancement abilities, associated one-to-one with the nine base Ultimate Weapons.",
+        "evidence": "SDK graph assertion sdk-graph-node-000257-assertion-002; inspected UW_PLUS_UNLOCK_STONE_COST and UW_PLUS_ABILITIES in src/knowledge/compartments/uw-plus.ts. tests/data/uw-and-plus-correspond.test.ts checks the nine-entry correspondence and total cost.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK's unlock-cost table is a reference dataset; it does not independently verify the current live-game purchase interface or later balance changes."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK's unlock-cost table is a reference dataset; it does not independently verify the current live-game purchase interface or later balance changes."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-001"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000257-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-106",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "CONFLICTING",
+        "subject": "TheTowerSDK UW+ maximum-tier declaration",
+        "claim": "TheTowerSDK@0.14.1 UW+ knowledge compartment defines UW_PLUS_MAX_TIER as 15 and describes each enhancement as upgrading through 15 tiers above its unlock tier. This records the SDK table's declaration; its relationship to the per-weapon fourth-stat row counts remains openly conflicting.",
+        "evidence": "SDK graph assertion sdk-graph-node-000257-assertion-003; inspected src/knowledge/compartments/uw-plus.ts defines UW_PLUS_MAX_TIER=15 and its accompanying description states 15 tiers above unlock. The SDK's uw-catalog-vs-knowledge test maps each weapon's fourth stone-chart stat to its UW+ ability; the associated row counts are preserved in CLM-D05-UW-024, CLM-D05-UW-033, CLM-D05-UW-042, CLM-D05-UW-051, CLM-D05-UW-060, CLM-D05-UW-069, CLM-D05-UW-078, CLM-D05-UW-087, CLM-D05-UW-096.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a source-specific SDK declaration, not verified live-game tier availability.",
+          "An OPEN SDK-internal discrepancy is recorded against the per-weapon fourth-stat row counts; no source is selected as correct."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a source-specific SDK declaration, not verified live-game tier availability.",
+          "An OPEN SDK-internal discrepancy is recorded against the per-weapon fourth-stat row counts; no source is selected as correct."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-024",
+          "CLM-D05-UW-033",
+          "CLM-D05-UW-042",
+          "CLM-D05-UW-051",
+          "CLM-D05-UW-060",
+          "CLM-D05-UW-069",
+          "CLM-D05-UW-078",
+          "CLM-D05-UW-087",
+          "CLM-D05-UW-096"
+        ],
+        "relationships": [],
+        "conflict": {
+          "conflictId": "CNF-D05-UW-001",
+          "relatedClaimIds": [
+            "CLM-D05-SDK-UW-107",
+            "CLM-D05-UW-024",
+            "CLM-D05-UW-033",
+            "CLM-D05-UW-042",
+            "CLM-D05-UW-051",
+            "CLM-D05-UW-060",
+            "CLM-D05-UW-069",
+            "CLM-D05-UW-078",
+            "CLM-D05-UW-087",
+            "CLM-D05-UW-096"
+          ],
+          "status": "OPEN",
+          "note": "OPEN — SDK-internal tier discrepancy. The UW+ knowledge compartment defines UW_PLUS_MAX_TIER=15 and describes each enhancement as having 15 upgrade tiers above unlock. In the same pinned SDK, the fourth stat for each weapon is mapped to its UW+ ability, but the corresponding stone-chart arrays contain 20/15/15/15/14/15/15/12/12 rows (including level 0 Unlock). The SDK tests confirm the fourth-stat-to-ability mapping but do not reconcile these row counts with the 15-tier statement. Preserve both source positions; do not choose a winner or infer live-game behavior."
+        }
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000257-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / INTERNAL METADATA — minTier=0 is a zero-based SDK table indexing convention, not a standalone player-facing mechanic."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000257-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-107",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "First positional UW+ unlock cost",
+        "claim": "The first position in the TheTowerSDK@0.14.1 UW+ unlock-cost array costs 500 stones.",
+        "evidence": "SDK graph assertion sdk-graph-node-000257-assertion-005; inspected UW_PLUS_UNLOCK_STONE_COST and UW_PLUS_ABILITIES in src/knowledge/compartments/uw-plus.ts. tests/data/uw-and-plus-correspond.test.ts checks the nine-entry correspondence and total cost.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK's unlock-cost table is a reference dataset; it does not independently verify the current live-game purchase interface or later balance changes."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK's unlock-cost table is a reference dataset; it does not independently verify the current live-game purchase interface or later balance changes."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000257-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-108",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "Ninth positional UW+ unlock cost",
+        "claim": "The ninth position in the TheTowerSDK@0.14.1 UW+ unlock-cost array costs 3,800 stones.",
+        "evidence": "SDK graph assertion sdk-graph-node-000257-assertion-006; inspected UW_PLUS_UNLOCK_STONE_COST and UW_PLUS_ABILITIES in src/knowledge/compartments/uw-plus.ts. tests/data/uw-and-plus-correspond.test.ts checks the nine-entry correspondence and total cost.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK's unlock-cost table is a reference dataset; it does not independently verify the current live-game purchase interface or later balance changes."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK's unlock-cost table is a reference dataset; it does not independently verify the current live-game purchase interface or later balance changes."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000257-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-109",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "UW+ unlock cost indexing",
+        "claim": "TheTowerSDK@0.14.1 UW+ unlock costs are positional: the cost is selected by the number of UW+ abilities already owned, rather than by a fixed price assigned to each named ability.",
+        "evidence": "SDK graph assertion sdk-graph-node-000257-assertion-007; inspected UW_PLUS_UNLOCK_STONE_COST and UW_PLUS_ABILITIES in src/knowledge/compartments/uw-plus.ts. tests/data/uw-and-plus-correspond.test.ts checks the nine-entry correspondence and total cost.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK's unlock-cost table is a reference dataset; it does not independently verify the current live-game purchase interface or later balance changes."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK's unlock-cost table is a reference dataset; it does not independently verify the current live-game purchase interface or later balance changes."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000257-assertion-008",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — shorthandCount and abilityCount repeat the nine-entry count assertion; retain as corroborating table checks."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000257-assertion-009",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — shorthandCount and abilityCount repeat the nine-entry count assertion; retain as corroborating table checks."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000257-assertion-010",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "CROSS-DOMAIN DEFER — relative UW+ versus base-UW unlock cost comparison belongs in Domain 16 (Economy and Progression)."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000258-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / AMBIGUOUS PREDICATE — UW_PLUS_SHORTHAND is keyed by shorthand code and maps to weapon names, while UW_PLUS_ABILITIES is keyed by weapon name and maps to ability records. The graph's shorthandKeyedBy=weapon does not specify key direction; do not promote."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000258-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / INTERNAL METADATA — abilityTableCount and abilityTablesAgree describe SDK table consistency, not separate game knowledge."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000258-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / INTERNAL METADATA — abilityTableCount and abilityTablesAgree describe SDK table consistency, not separate game knowledge."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000258-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — repeats the global four-catalog-entry / three-base-stat distinction already canonicalized."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000258-assertion-005",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — repeats the global four-catalog-entry / three-base-stat distinction already canonicalized."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000259-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — Golden Tower-to-Golden Combo association is already recorded by the per-weapon plusStat catalog claim CLM-D05-UW-047."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000259-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-110",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "UW+ shorthand — Golden Combo",
+        "claim": "TheTowerSDK UW+ table records GT+ as the player shorthand for Golden Combo, the enhancement associated with Golden Tower.",
+        "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-002; UW_PLUS_SHORTHAND and UW_PLUS_ABILITIES in src/knowledge/compartments/uw-plus.ts map GT+ to Golden Tower's Golden Combo enhancement.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification of community usage or live-game behavior."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification of community usage or live-game behavior."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-047"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000259-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — per-ability maxTier repeats the global UW_PLUS_MAX_TIER declaration in node 000257."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000259-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-111",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — Golden Combo reference helper",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/golden-combo.ts",
+        "sourceVersion": "v28.3.0",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "Golden Combo SDK benefit array index",
+        "claim": "TheTowerSDK@0.14.1 Golden Combo reference helper reads its benefit base from index 5 of the ultimateWeaponPlusBenefit array.",
+        "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-004; inspected src/mechanics/combat/golden-combo.ts and tests/mechanics/golden-combo.test.ts, which exercise the pinned helper behavior. The SDK source labels this a reference model with independent validation not recorded.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-111"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000259-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-112",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — Golden Combo reference helper",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/golden-combo.ts",
+        "sourceVersion": "v28.3.0",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "Golden Combo SDK minimum benefit array length",
+        "claim": "TheTowerSDK@0.14.1 Golden Combo reference helper defines 6 as the minimum benefit-array length required for the index it reads.",
+        "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-005; inspected src/mechanics/combat/golden-combo.ts and tests/mechanics/golden-combo.test.ts, which exercise the pinned helper behavior. The SDK source labels this a reference model with independent validation not recorded.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-111"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000259-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-113",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — Golden Combo reference helper",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/golden-combo.ts",
+        "sourceVersion": "v28.3.0",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "Golden Combo SDK multiplier formula",
+        "claim": "TheTowerSDK@0.14.1 goldenComboMultiplier helper calculates the multiplier as benefitBase raised to combo, minus one (base^combo − 1).",
+        "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-006; inspected src/mechanics/combat/golden-combo.ts and tests/mechanics/golden-combo.test.ts, which exercise the pinned helper behavior. The SDK source labels this a reference model with independent validation not recorded.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-111"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000259-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-114",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — Golden Combo reference helper",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/golden-combo.ts",
+        "sourceVersion": "v28.3.0",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "Golden Combo SDK float32 rounding",
+        "claim": "TheTowerSDK@0.14.1 goldenComboMultiplier helper applies Math.fround to the benefit base, combo value, and powered result before producing the multiplier.",
+        "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-007; inspected src/mechanics/combat/golden-combo.ts and tests/mechanics/golden-combo.test.ts, which exercise the pinned helper behavior. The SDK source labels this a reference model with independent validation not recorded.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-111"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000259-assertion-008",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-115",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — Golden Combo reference helper",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/golden-combo.ts",
+        "sourceVersion": "v28.3.0",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "Golden Combo SDK cash and coin inputs",
+        "claim": "TheTowerSDK@0.14.1 goldenComboPayout helper accepts separate cashBonus and coinsBonus fields and applies the combo multiplier to each independently.",
+        "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-008; inspected src/mechanics/combat/golden-combo.ts and tests/mechanics/golden-combo.test.ts, which exercise the pinned helper behavior. The SDK source labels this a reference model with independent validation not recorded.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-111"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000259-assertion-009",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-116",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — Golden Combo reference helper",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/golden-combo.ts",
+        "sourceVersion": "v28.3.0",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "Golden Combo SDK zero-combo result",
+        "claim": "TheTowerSDK@0.14.1 goldenComboMultiplier helper returns 0 when combo is zero.",
+        "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-009; inspected src/mechanics/combat/golden-combo.ts and tests/mechanics/golden-combo.test.ts, which exercise the pinned helper behavior. The SDK source labels this a reference model with independent validation not recorded.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-111"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000259-assertion-010",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-117",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "Golden Combo counter trigger in SDK UW+ table",
+        "claim": "TheTowerSDK UW+ knowledge table describes Golden Combo's combo counter as increasing by one per enemy killed while Golden Tower is active.",
+        "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-010; inspected Golden Combo entry in src/knowledge/compartments/uw-plus.ts. This is the table's description, not independent runtime testing.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This records the SDK UW+ table's source statement only; the trigger and payout timing have not been independently verified in a matching live-game build."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This records the SDK UW+ table's source statement only; the trigger and payout timing have not been independently verified in a matching live-game build."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-111"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000259-assertion-011",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-118",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "Golden Combo payout timing in SDK UW+ table",
+        "claim": "TheTowerSDK UW+ knowledge table describes Golden Combo's cash and coin payout as occurring when the Golden Tower activation window ends.",
+        "evidence": "SDK graph assertion sdk-graph-node-000259-assertion-011; inspected Golden Combo entry in src/knowledge/compartments/uw-plus.ts. This is the table's description, not independent runtime testing.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This records the SDK UW+ table's source statement only; the trigger and payout timing have not been independently verified in a matching live-game build."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This records the SDK UW+ table's source statement only; the trigger and payout timing have not been independently verified in a matching live-game build."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-111"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000259-assertion-012",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / INTERNAL METADATA — catalog-membership assertion is an SDK consistency check, not a separate player-facing fact."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000073-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped SDK evidence; retain the stated verification limitation.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-119",
+        "domain": "ultimate-weapons",
+        "classification": "OBJECTIVE",
+        "applicableGameVersion": null,
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon catalog implementation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "subject": "Ultimate Weapon catalog levelCount semantics",
+        "claim": "In TheTowerSDK@0.14.1, a stat levelCount is generated from the length of the stat's levels array. The arrays include a level-0 row labeled Unlock, so levelCount is a catalog row count including the unlock row; it must not be read as the number of paid upgrade tiers.",
+        "evidence": "The source assertion sdk-graph-node-000073-assertion-006 supplies an example levelCount. In src/knowledge/compartments/ultimate-weapons.ts the graph builder uses stat.levels.length; in src/data/ultimate-weapons/stones.data.ts the level arrays include level:0 with cost \"Unlock\". tests/data/ultimate-weapon-reference.test.ts checks catalog level values and costs.",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This clarifies the SDK data representation only. It does not infer the number of paid upgrade tiers or resolve the separate UW_PLUS_MAX_TIER discrepancy."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This clarifies the SDK data representation only. It does not infer the number of paid upgrade tiers or resolve the separate UW_PLUS_MAX_TIER discrepancy."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-021",
+          "CLM-D05-UW-022",
+          "CLM-D05-UW-023",
+          "CLM-D05-UW-024",
+          "CLM-D05-UW-030",
+          "CLM-D05-UW-031",
+          "CLM-D05-UW-032",
+          "CLM-D05-UW-033",
+          "CLM-D05-UW-039",
+          "CLM-D05-UW-040",
+          "CLM-D05-UW-041",
+          "CLM-D05-UW-042",
+          "CLM-D05-UW-048",
+          "CLM-D05-UW-049",
+          "CLM-D05-UW-050",
+          "CLM-D05-UW-051",
+          "CLM-D05-UW-057",
+          "CLM-D05-UW-058",
+          "CLM-D05-UW-059",
+          "CLM-D05-UW-060",
+          "CLM-D05-UW-066",
+          "CLM-D05-UW-067",
+          "CLM-D05-UW-068",
+          "CLM-D05-UW-069",
+          "CLM-D05-UW-075",
+          "CLM-D05-UW-076",
+          "CLM-D05-UW-077",
+          "CLM-D05-UW-078",
+          "CLM-D05-UW-084",
+          "CLM-D05-UW-085",
+          "CLM-D05-UW-086",
+          "CLM-D05-UW-087",
+          "CLM-D05-UW-093",
+          "CLM-D05-UW-094",
+          "CLM-D05-UW-095",
+          "CLM-D05-UW-096"
+        ],
+        "relationships": []
+      }
+    }
+  ]
+}
