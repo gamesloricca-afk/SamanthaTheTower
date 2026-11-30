@@ -1,0 +1,31 @@
+{
+  "claimId": "GKB-MODULES-0002",
+  "domain": "modules",
+  "subject": "Assist Module efficiency progression interfaces",
+  "claim": "The extracted module metadata declares three distinct Assist Module efficiency categories—unique effect, main effect, and substat—with separate cost lookup methods. It also declares level-to-efficiency and efficiency-to-level lookup methods for main-effect and substat efficiency, while unique-effect efficiency has a level-to-rarity lookup and a separate string-formatting method.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "Samantha extracted The Tower module metadata (GRE/1/09_modules.json)",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/TestAccount/GRE/1/09_modules.json",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "The ModuleManager metadata declares GetAssistModuleUniqueEffectEfficiency(Int32), GetAssistModuleUniqueEffectEfficiencyString(Int32), GetAssistModuleUniqueEffectCost(Int32), GetAssistModuleMainEffectEfficiency(AssistModuleSlot), GetAssistModuleMainEffectEfficiency(Int32, AssistModuleSlotType), GetAssistModuleMainEffectLevel(Single, AssistModuleSlotType), GetAssistModuleMainEffectCost(Int32), GetAssistModuleSubstatEfficiency(AssistModuleSlot), GetAssistModuleSubstatEfficiency(Int32, AssistModuleSlotType), GetAssistModuleSubstatLevel(Single, AssistModuleSlotType), and GetAssistModuleSubstatCost(Int32). Source blob SHA recorded in the audit: 016cc346998a2c3fafcc945ca0d01308a74e66d5.",
+      "limitations": [
+        "This claim records declared method signatures in extracted metadata, not confirmed runtime behavior.",
+        "Method bodies are unavailable; no formula, exact conversion, cost curve, rounding rule, or resource type can be established.",
+        "The artifact does not establish the applicable game release version."
+      ]
+    }
+  ],
+  "limitations": [
+    "Do not infer numerical efficiency values, maximum levels, upgrade prices, resource deduction, or equivalence between forward and inverse conversions from method signatures alone."
+  ]
+}
