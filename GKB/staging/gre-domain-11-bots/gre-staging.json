@@ -1,0 +1,559 @@
+{
+  "format": "SAMANTHA_GKB_GRE_STAGING",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-11-30",
+    "manifestFormat": "SAMANTHA_GKB_GRE_SOURCE_SNAPSHOT",
+    "manifestVersion": 1
+  },
+  "sources": [
+    {
+      "sourceId": "SRC-GRE-METADATA-V39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 11 Bots",
+      "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+      "unknownMetadataFields": [],
+      "sourceType": "UNKNOWN",
+      "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "metadataFormatVersion": "v39",
+      "branchRef": "`TestAccount`",
+      "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "gameVersion": "UNKNOWN",
+      "license": null,
+      "limitations": [],
+      "sourceRecord": {
+        "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+        "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 11 Bots\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 11 Bots\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/11_bots.json`\n  - `GRE/2/11_bots.md`\n  - `GRE/AUDIT/23_domain_11_bots_initial_audit.md`\n  - `GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: The exact TestAccount source commit and JSON blob identity are pinned. The complete 42-record JSON was read through the Git database blob endpoint and parsed.\n\n## What this source supports\n\n- The 42 type records and their field, method, and property declarations in Domain 11.\n- Exact BotType and AiState member labels.\n- Selected Bot and Bots method signatures, property types, and data-model members.\n- The structural inventory and limitations recorded in GRE Audit 24.\n\n## What this source does not support\n\n- Native method-body logic, call order, or current live-game behavior.\n- Verified numeric enum assignments or decoded constant values.\n- Actual Bot/Bot+ costs, benefits, cooldowns, synchronization rules, or preset restrictions from declarations alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+      }
+    }
+  ],
+  "records": [
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D11-GRE-001",
+      "domainSourceLabel": "11 — Bots",
+      "domainCandidate": "bots",
+      "domainCandidates": [
+        "bots"
+      ],
+      "domainLabel": "11 Bots",
+      "subject": "BotType and AiState enum declarations",
+      "claimText": "The inspected GRE metadata declares `BotType` (type #139) with members `Flame`, `Thunder`, `Golden`, `Amplify`, and `Bot`; and `AiState` (type #140) with members `Attacking` and `Moving`. This claim records the enum member labels only. Numeric assignments shown in the companion index remain decoded candidates and are not asserted here.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED (source-scoped; declaration labels only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "`GRE/2/11_bots.json`, type indices #139 and #140 and their field records.",
+        "`GRE/2/11_bots.md`, the BotType and AiState sections.",
+        "`GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`, section 2, BotType and AiState."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This verifies declaration labels in the inspected metadata only.",
+        "Numeric assignments remain `DECODED_CANDIDATE`; no stable save IDs or player-facing ordering are established.",
+        "The labels are not proof of runtime bot behavior or state-machine semantics.",
+        "GRE metadata format v39 is not a game release/build version."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D11-GRE-001-bot-enum-declarations.md",
+        "rawMarkdown": "# Claim — BotType and AiState enum declarations\n\n- Claim ID: `CLM-D11-GRE-001`\n- Domain: 11 — Bots\n- Subject: BotType and AiState enum declarations\n- Claim type: OBJECTIVE\n- Verification status: VERIFIED (source-scoped; declaration labels only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `BotType` (type #139) with members `Flame`, `Thunder`, `Golden`, `Amplify`, and `Bot`; and `AiState` (type #140) with members `Attacking` and `Moving`. This claim records the enum member labels only. Numeric assignments shown in the companion index remain decoded candidates and are not asserted here.\n\n## Evidence\n\n- `GRE/2/11_bots.json`, type indices #139 and #140 and their field records.\n- `GRE/2/11_bots.md`, the BotType and AiState sections.\n- `GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`, section 2, BotType and AiState.\n\n## Limitations\n\n- This verifies declaration labels in the inspected metadata only.\n- Numeric assignments remain `DECODED_CANDIDATE`; no stable save IDs or player-facing ordering are established.\n- The labels are not proof of runtime bot behavior or state-machine semantics.\n- GRE metadata format v39 is not a game release/build version.\n",
+        "parsedFields": {
+          "claimId": "CLM-D11-GRE-001",
+          "sourceDomain": "11 — Bots",
+          "claimType": "OBJECTIVE",
+          "sourceVerificationLabel": "VERIFIED (source-scoped; declaration labels only)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 11 Bots",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 11 Bots\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 11 Bots\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/11_bots.json`\n  - `GRE/2/11_bots.md`\n  - `GRE/AUDIT/23_domain_11_bots_initial_audit.md`\n  - `GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: The exact TestAccount source commit and JSON blob identity are pinned. The complete 42-record JSON was read through the Git database blob endpoint and parsed.\n\n## What this source supports\n\n- The 42 type records and their field, method, and property declarations in Domain 11.\n- Exact BotType and AiState member labels.\n- Selected Bot and Bots method signatures, property types, and data-model members.\n- The structural inventory and limitations recorded in GRE Audit 24.\n\n## What this source does not support\n\n- Native method-body logic, call order, or current live-game behavior.\n- Verified numeric enum assignments or decoded constant values.\n- Actual Bot/Bot+ costs, benefits, cooldowns, synchronization rules, or preset restrictions from declarations alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D11-GRE-001-bot-enum-declarations.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-e17419580bec307ee0f5f7f8",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-GRE-001",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "BotType and AiState enum declarations",
+        "claim": "The inspected GRE metadata declares `BotType` (type #139) with members `Flame`, `Thunder`, `Golden`, `Amplify`, and `Bot`; and `AiState` (type #140) with members `Attacking` and `Moving`. This claim records the enum member labels only. Numeric assignments shown in the companion index remain decoded candidates and are not asserted here.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "80226ec05a2119088d6557dbbc39ebccc4a6a7022220e74078b416051af804b1"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 30
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D11-GRE-002",
+      "domainSourceLabel": "11 — Bots",
+      "domainCandidate": "bots",
+      "domainCandidates": [
+        "bots"
+      ],
+      "domainLabel": "11 Bots",
+      "subject": "Bot component fields, properties, and method declarations",
+      "claimText": "The inspected GRE metadata declares `Bot` (type #141) as deriving from `UnityEngine.MonoBehaviour`, with 16 fields, 19 methods, and 5 properties. The getter-backed properties are `Active` (Boolean), `Cooldown` (Single), `Duration` (Single), `BotMoveSpeed` (Single), and `Synchronized` (Boolean). Selected methods include `BotUpdate(deltaTime: System.Single)`, `ChangeState(state: AiState, customDuration: unresolved)`, `SetRandomDestination()`, `ResetForRound()`, `InitializePosition()`, and `ToggleActiveIfPossible()`. These are declaration facts; this claim does not infer the implementation of movement, activation, cooldown, or synchronization.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED (source-scoped; declaration surface only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "`GRE/2/11_bots.json`, type #141, base type, fields, method signatures, and property records.",
+        "`GRE/2/11_bots.md`, Bot type summary.",
+        "`GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`, section 2, Bot record."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "Method bodies and a complete call graph are not present in the inspected metadata export.",
+        "The `customDuration` parameter type remains unresolved in this extract.",
+        "Field and method names do not establish movement speed, radius, targeting, uptime, cooldown formulas, or state-transition behavior.",
+        "Numeric defaults remain decoded candidates and are not promoted as gameplay values.",
+        "GRE metadata format v39 is not a game release/build version."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D11-GRE-002-bot-component-declarations.md",
+        "rawMarkdown": "# Claim — Bot component declaration surface\n\n- Claim ID: `CLM-D11-GRE-002`\n- Domain: 11 — Bots\n- Subject: Bot component fields, properties, and method declarations\n- Claim type: OBJECTIVE\n- Verification status: VERIFIED (source-scoped; declaration surface only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `Bot` (type #141) as deriving from `UnityEngine.MonoBehaviour`, with 16 fields, 19 methods, and 5 properties. The getter-backed properties are `Active` (Boolean), `Cooldown` (Single), `Duration` (Single), `BotMoveSpeed` (Single), and `Synchronized` (Boolean). Selected methods include `BotUpdate(deltaTime: System.Single)`, `ChangeState(state: AiState, customDuration: unresolved)`, `SetRandomDestination()`, `ResetForRound()`, `InitializePosition()`, and `ToggleActiveIfPossible()`. These are declaration facts; this claim does not infer the implementation of movement, activation, cooldown, or synchronization.\n\n## Evidence\n\n- `GRE/2/11_bots.json`, type #141, base type, fields, method signatures, and property records.\n- `GRE/2/11_bots.md`, Bot type summary.\n- `GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`, section 2, Bot record.\n\n## Limitations\n\n- Method bodies and a complete call graph are not present in the inspected metadata export.\n- The `customDuration` parameter type remains unresolved in this extract.\n- Field and method names do not establish movement speed, radius, targeting, uptime, cooldown formulas, or state-transition behavior.\n- Numeric defaults remain decoded candidates and are not promoted as gameplay values.\n- GRE metadata format v39 is not a game release/build version.\n",
+        "parsedFields": {
+          "claimId": "CLM-D11-GRE-002",
+          "sourceDomain": "11 — Bots",
+          "claimType": "OBJECTIVE",
+          "sourceVerificationLabel": "VERIFIED (source-scoped; declaration surface only)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 11 Bots",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 11 Bots\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 11 Bots\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/11_bots.json`\n  - `GRE/2/11_bots.md`\n  - `GRE/AUDIT/23_domain_11_bots_initial_audit.md`\n  - `GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: The exact TestAccount source commit and JSON blob identity are pinned. The complete 42-record JSON was read through the Git database blob endpoint and parsed.\n\n## What this source supports\n\n- The 42 type records and their field, method, and property declarations in Domain 11.\n- Exact BotType and AiState member labels.\n- Selected Bot and Bots method signatures, property types, and data-model members.\n- The structural inventory and limitations recorded in GRE Audit 24.\n\n## What this source does not support\n\n- Native method-body logic, call order, or current live-game behavior.\n- Verified numeric enum assignments or decoded constant values.\n- Actual Bot/Bot+ costs, benefits, cooldowns, synchronization rules, or preset restrictions from declarations alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D11-GRE-002-bot-component-declarations.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-366057ef55668a331b44d42c",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-GRE-002",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "Bot component fields, properties, and method declarations",
+        "claim": "The inspected GRE metadata declares `Bot` (type #141) as deriving from `UnityEngine.MonoBehaviour`, with 16 fields, 19 methods, and 5 properties. The getter-backed properties are `Active` (Boolean), `Cooldown` (Single), `Duration` (Single), `BotMoveSpeed` (Single), and `Synchronized` (Boolean). Selected methods include `BotUpdate(deltaTime: System.Single)`, `ChangeState(state: AiState, customDuration: unresolved)`, `SetRandomDestination()`, `ResetForRound()`, `InitializePosition()`, and `ToggleActiveIfPossible()`. These are declaration facts; this claim does not infer the implementation of movement, activation, cooldown, or synchronization.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "be8807afc1eafd38200939f6a0d55049bca2d8d32e84c484190329ed376668f3"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D11-GRE-003",
+      "domainSourceLabel": "11 — Bots",
+      "domainCandidate": "bots",
+      "domainCandidates": [
+        "bots"
+      ],
+      "domainLabel": "11 Bots",
+      "subject": "Bots manager upgrade, Bot+, preset, and Synchronicity interface declarations",
+      "claimText": "The inspected GRE metadata declares `Bots` (type #145) with 47 fields, 58 methods, and 7 properties. Its declaration surface includes bot-level and benefit accessors (`GetBotLevelUpCost`, `GetBotBenefit`, `LevelUpBot`); Bot+ accessors and operations (`GetBotPlusUpgradeCost`, `GetBotPlusUpgradeCostAtLevel`, `GetBotPlusBenefit`, `BotPlusUnlock`, `BotPlusLevelUp`); preset interfaces (`ApplyPresetWithCharge`, `CanApplyPresetForBattle`, `TryGetPresetLockedByMedalSpend`); and Synchronicity interfaces (`SynchronicityUpgrade`, `SynchronicityUnlock`, `FindSynchronicityLeadBot`, `GetSynchronicityLeadBotPosition`, `IsBotSynchronized`). It also declares correction/refund-named methods including `ApplyBotPlusCorrection` and `LockBotPlusAndRefund`. Related field names include `BOT_PLUS_UNLOCK_COST`, `WILDFIRE_DAMAGE_BOOST`, `SYNCHRONICITY_UNLOCK_COST`, `SYNCHRONICITY_UPGRADE_COSTS`, `BOT_BASE_PRESETS`, `BOT_MAX_PRESETS`, and preset/Synchronicity state members. This claim records names and interface declarations only; it does not assert decoded numeric values or the behavior implied by method names.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED (source-scoped; declaration surface only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "`GRE/2/11_bots.json`, type #145, field records, method records, and property records.",
+        "`GRE/2/11_bots.md`, Bots manager summary.",
+        "`GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`, section 2, Bots controller."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "Some generic and collection parameter/return types remain unresolved in the metadata extract.",
+        "No method bodies are included; costs, benefits, unlock prerequisites, preset restrictions, synchronization behavior, correction behavior, and refunds are not established.",
+        "Field names such as `BOT_PLUS_UNLOCK_COST` and `SYNCHRONICITY_UNLOCK_COST` do not verify their decoded values or current effective prices.",
+        "Remote configuration, save migration, and runtime state may affect effective behavior.",
+        "GRE metadata format v39 is not a game release/build version."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D11-GRE-003-bots-manager-interface-declarations.md",
+        "rawMarkdown": "# Claim — Bots manager Bot+, preset, and Synchronicity declarations\n\n- Claim ID: `CLM-D11-GRE-003`\n- Domain: 11 — Bots\n- Subject: Bots manager upgrade, Bot+, preset, and Synchronicity interface declarations\n- Claim type: OBJECTIVE\n- Verification status: VERIFIED (source-scoped; declaration surface only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `Bots` (type #145) with 47 fields, 58 methods, and 7 properties. Its declaration surface includes bot-level and benefit accessors (`GetBotLevelUpCost`, `GetBotBenefit`, `LevelUpBot`); Bot+ accessors and operations (`GetBotPlusUpgradeCost`, `GetBotPlusUpgradeCostAtLevel`, `GetBotPlusBenefit`, `BotPlusUnlock`, `BotPlusLevelUp`); preset interfaces (`ApplyPresetWithCharge`, `CanApplyPresetForBattle`, `TryGetPresetLockedByMedalSpend`); and Synchronicity interfaces (`SynchronicityUpgrade`, `SynchronicityUnlock`, `FindSynchronicityLeadBot`, `GetSynchronicityLeadBotPosition`, `IsBotSynchronized`). It also declares correction/refund-named methods including `ApplyBotPlusCorrection` and `LockBotPlusAndRefund`. Related field names include `BOT_PLUS_UNLOCK_COST`, `WILDFIRE_DAMAGE_BOOST`, `SYNCHRONICITY_UNLOCK_COST`, `SYNCHRONICITY_UPGRADE_COSTS`, `BOT_BASE_PRESETS`, `BOT_MAX_PRESETS`, and preset/Synchronicity state members. This claim records names and interface declarations only; it does not assert decoded numeric values or the behavior implied by method names.\n\n## Evidence\n\n- `GRE/2/11_bots.json`, type #145, field records, method records, and property records.\n- `GRE/2/11_bots.md`, Bots manager summary.\n- `GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`, section 2, Bots controller.\n\n## Limitations\n\n- Some generic and collection parameter/return types remain unresolved in the metadata extract.\n- No method bodies are included; costs, benefits, unlock prerequisites, preset restrictions, synchronization behavior, correction behavior, and refunds are not established.\n- Field names such as `BOT_PLUS_UNLOCK_COST` and `SYNCHRONICITY_UNLOCK_COST` do not verify their decoded values or current effective prices.\n- Remote configuration, save migration, and runtime state may affect effective behavior.\n- GRE metadata format v39 is not a game release/build version.\n",
+        "parsedFields": {
+          "claimId": "CLM-D11-GRE-003",
+          "sourceDomain": "11 — Bots",
+          "claimType": "OBJECTIVE",
+          "sourceVerificationLabel": "VERIFIED (source-scoped; declaration surface only)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 11 Bots",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 11 Bots\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 11 Bots\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/11_bots.json`\n  - `GRE/2/11_bots.md`\n  - `GRE/AUDIT/23_domain_11_bots_initial_audit.md`\n  - `GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: The exact TestAccount source commit and JSON blob identity are pinned. The complete 42-record JSON was read through the Git database blob endpoint and parsed.\n\n## What this source supports\n\n- The 42 type records and their field, method, and property declarations in Domain 11.\n- Exact BotType and AiState member labels.\n- Selected Bot and Bots method signatures, property types, and data-model members.\n- The structural inventory and limitations recorded in GRE Audit 24.\n\n## What this source does not support\n\n- Native method-body logic, call order, or current live-game behavior.\n- Verified numeric enum assignments or decoded constant values.\n- Actual Bot/Bot+ costs, benefits, cooldowns, synchronization rules, or preset restrictions from declarations alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D11-GRE-003-bots-manager-interface-declarations.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-1c72b176790411ad1a53388a",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-GRE-003",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "Bots manager upgrade, Bot+, preset, and Synchronicity interface declarations",
+        "claim": "The inspected GRE metadata declares `Bots` (type #145) with 47 fields, 58 methods, and 7 properties. Its declaration surface includes bot-level and benefit accessors (`GetBotLevelUpCost`, `GetBotBenefit`, `LevelUpBot`); Bot+ accessors and operations (`GetBotPlusUpgradeCost`, `GetBotPlusUpgradeCostAtLevel`, `GetBotPlusBenefit`, `BotPlusUnlock`, `BotPlusLevelUp`); preset interfaces (`ApplyPresetWithCharge`, `CanApplyPresetForBattle`, `TryGetPresetLockedByMedalSpend`); and Synchronicity interfaces (`SynchronicityUpgrade`, `SynchronicityUnlock`, `FindSynchronicityLeadBot`, `GetSynchronicityLeadBotPosition`, `IsBotSynchronized`). It also declares correction/refund-named methods including `ApplyBotPlusCorrection` and `LockBotPlusAndRefund`. Related field names include `BOT_PLUS_UNLOCK_COST`, `WILDFIRE_DAMAGE_BOOST`, `SYNCHRONICITY_UNLOCK_COST`, `SYNCHRONICITY_UPGRADE_COSTS`, `BOT_BASE_PRESETS`, `BOT_MAX_PRESETS`, and preset/Synchronicity state members. This claim records names and interface declarations only; it does not assert decoded numeric values or the behavior implied by method names.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "acb3c4ee3c044537c26a6436b9685d5024677260bd071f8d99e3c6ef2408df90"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D11-GRE-004",
+      "domainSourceLabel": "11 — Bots",
+      "domainCandidate": "bots",
+      "domainCandidates": [
+        "bots"
+      ],
+      "domainLabel": "11 Bots",
+      "subject": "UserBotData and UserSynchronicityData member declarations",
+      "claimText": "The inspected GRE metadata declares `UserBotData` (type #146) with six fields and six properties: `unlocked`, `active`, `levels`, `selectedLevels`, `plusUnlocked`, and `plusLevel`. It declares getter/setter members for those properties and a `Reset(isRespec: System.Boolean)` method. It also declares `UserSynchronicityData` (type #147) with a `synchronicityBots` field/property, getter/setter declarations, and a `Reset()` method. This records the data-model members present in the inspected metadata only.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED (source-scoped; data-model declarations only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "`GRE/2/11_bots.json`, type indices #146 and #147, fields, methods, and property records.",
+        "`GRE/2/11_bots.md`, UserBotData and UserSynchronicityData summaries.",
+        "`GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`, section 2, UserBotData and UserSynchronicityData."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "Collection types for level and Synchronicity data remain unresolved in this extract.",
+        "These declarations do not establish save-file serialization, migration behavior, persistence timing, or player progression rules.",
+        "The `Reset` method names do not establish what is reset or whether any resource refund occurs.",
+        "GRE metadata format v39 is not a game release/build version."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D11-GRE-004-user-bot-data-declarations.md",
+        "rawMarkdown": "# Claim — UserBotData and UserSynchronicityData declarations\n\n- Claim ID: `CLM-D11-GRE-004`\n- Domain: 11 — Bots\n- Subject: UserBotData and UserSynchronicityData member declarations\n- Claim type: OBJECTIVE\n- Verification status: VERIFIED (source-scoped; data-model declarations only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `UserBotData` (type #146) with six fields and six properties: `unlocked`, `active`, `levels`, `selectedLevels`, `plusUnlocked`, and `plusLevel`. It declares getter/setter members for those properties and a `Reset(isRespec: System.Boolean)` method. It also declares `UserSynchronicityData` (type #147) with a `synchronicityBots` field/property, getter/setter declarations, and a `Reset()` method. This records the data-model members present in the inspected metadata only.\n\n## Evidence\n\n- `GRE/2/11_bots.json`, type indices #146 and #147, fields, methods, and property records.\n- `GRE/2/11_bots.md`, UserBotData and UserSynchronicityData summaries.\n- `GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`, section 2, UserBotData and UserSynchronicityData.\n\n## Limitations\n\n- Collection types for level and Synchronicity data remain unresolved in this extract.\n- These declarations do not establish save-file serialization, migration behavior, persistence timing, or player progression rules.\n- The `Reset` method names do not establish what is reset or whether any resource refund occurs.\n- GRE metadata format v39 is not a game release/build version.\n",
+        "parsedFields": {
+          "claimId": "CLM-D11-GRE-004",
+          "sourceDomain": "11 — Bots",
+          "claimType": "OBJECTIVE",
+          "sourceVerificationLabel": "VERIFIED (source-scoped; data-model declarations only)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 11 Bots",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 11 Bots\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 11 Bots\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/11_bots.json`\n  - `GRE/2/11_bots.md`\n  - `GRE/AUDIT/23_domain_11_bots_initial_audit.md`\n  - `GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: The exact TestAccount source commit and JSON blob identity are pinned. The complete 42-record JSON was read through the Git database blob endpoint and parsed.\n\n## What this source supports\n\n- The 42 type records and their field, method, and property declarations in Domain 11.\n- Exact BotType and AiState member labels.\n- Selected Bot and Bots method signatures, property types, and data-model members.\n- The structural inventory and limitations recorded in GRE Audit 24.\n\n## What this source does not support\n\n- Native method-body logic, call order, or current live-game behavior.\n- Verified numeric enum assignments or decoded constant values.\n- Actual Bot/Bot+ costs, benefits, cooldowns, synchronization rules, or preset restrictions from declarations alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D11-GRE-004-user-bot-data-declarations.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-d9f02491a8e654fec754a4c9",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-GRE-004",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "UserBotData and UserSynchronicityData member declarations",
+        "claim": "The inspected GRE metadata declares `UserBotData` (type #146) with six fields and six properties: `unlocked`, `active`, `levels`, `selectedLevels`, `plusUnlocked`, and `plusLevel`. It declares getter/setter members for those properties and a `Reset(isRespec: System.Boolean)` method. It also declares `UserSynchronicityData` (type #147) with a `synchronicityBots` field/property, getter/setter declarations, and a `Reset()` method. This records the data-model members present in the inspected metadata only.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "980140fc022ba2a585b6d8c70664eca3b517a15e9e8d0d029a44913572460b39"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    }
+  ],
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 4,
+      "comparableCount": 4,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 4198,
+      "batchIndexing": true,
+      "candidateComparisons": 42,
+      "naiveComparisonCount": 16798,
+      "indexBucketCounts": {
+        "exact": 4169,
+        "subject": 4020,
+        "tokens": 6003
+      },
+      "counts": {
+        "NEW_CANDIDATE": 4,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D11-GRE-001",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "BotType and AiState enum declarations",
+        "claim": "The inspected GRE metadata declares `BotType` (type #139) with members `Flame`, `Thunder`, `Golden`, `Amplify`, and `Bot`; and `AiState` (type #140) with members `Attacking` and `Moving`. This claim records the enum member labels only. Numeric assignments shown in the companion index remain decoded candidates and are not asserted here.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "80226ec05a2119088d6557dbbc39ebccc4a6a7022220e74078b416051af804b1"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 30
+      },
+      {
+        "incomingId": "CLM-D11-GRE-002",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "Bot component fields, properties, and method declarations",
+        "claim": "The inspected GRE metadata declares `Bot` (type #141) as deriving from `UnityEngine.MonoBehaviour`, with 16 fields, 19 methods, and 5 properties. The getter-backed properties are `Active` (Boolean), `Cooldown` (Single), `Duration` (Single), `BotMoveSpeed` (Single), and `Synchronized` (Boolean). Selected methods include `BotUpdate(deltaTime: System.Single)`, `ChangeState(state: AiState, customDuration: unresolved)`, `SetRandomDestination()`, `ResetForRound()`, `InitializePosition()`, and `ToggleActiveIfPossible()`. These are declaration facts; this claim does not infer the implementation of movement, activation, cooldown, or synchronization.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "be8807afc1eafd38200939f6a0d55049bca2d8d32e84c484190329ed376668f3"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      },
+      {
+        "incomingId": "CLM-D11-GRE-003",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "Bots manager upgrade, Bot+, preset, and Synchronicity interface declarations",
+        "claim": "The inspected GRE metadata declares `Bots` (type #145) with 47 fields, 58 methods, and 7 properties. Its declaration surface includes bot-level and benefit accessors (`GetBotLevelUpCost`, `GetBotBenefit`, `LevelUpBot`); Bot+ accessors and operations (`GetBotPlusUpgradeCost`, `GetBotPlusUpgradeCostAtLevel`, `GetBotPlusBenefit`, `BotPlusUnlock`, `BotPlusLevelUp`); preset interfaces (`ApplyPresetWithCharge`, `CanApplyPresetForBattle`, `TryGetPresetLockedByMedalSpend`); and Synchronicity interfaces (`SynchronicityUpgrade`, `SynchronicityUnlock`, `FindSynchronicityLeadBot`, `GetSynchronicityLeadBotPosition`, `IsBotSynchronized`). It also declares correction/refund-named methods including `ApplyBotPlusCorrection` and `LockBotPlusAndRefund`. Related field names include `BOT_PLUS_UNLOCK_COST`, `WILDFIRE_DAMAGE_BOOST`, `SYNCHRONICITY_UNLOCK_COST`, `SYNCHRONICITY_UPGRADE_COSTS`, `BOT_BASE_PRESETS`, `BOT_MAX_PRESETS`, and preset/Synchronicity state members. This claim records names and interface declarations only; it does not assert decoded numeric values or the behavior implied by method names.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "acb3c4ee3c044537c26a6436b9685d5024677260bd071f8d99e3c6ef2408df90"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      },
+      {
+        "incomingId": "CLM-D11-GRE-004",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "UserBotData and UserSynchronicityData member declarations",
+        "claim": "The inspected GRE metadata declares `UserBotData` (type #146) with six fields and six properties: `unlocked`, `active`, `levels`, `selectedLevels`, `plusUnlocked`, and `plusLevel`. It declares getter/setter members for those properties and a `Reset(isRespec: System.Boolean)` method. It also declares `UserSynchronicityData` (type #147) with a `synchronicityBots` field/property, getter/setter declarations, and a `Reset()` method. This records the data-model members present in the inspected metadata only.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "980140fc022ba2a585b6d8c70664eca3b517a15e9e8d0d029a44913572460b39"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-11-30T17:15:14.625Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 4,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D11-GRE-001",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-GRE-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-GRE-001",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "BotType and AiState enum declarations",
+        "claim": "The inspected GRE metadata declares BotType (type #139) with members Flame, Thunder, Golden, Amplify, and Bot; and AiState (type #140) with members Attacking and Moving. This claim records the enum member labels only. Numeric assignments shown in the companion index remain decoded candidates and are not asserted here.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "80226ec05a2119088d6557dbbc39ebccc4a6a7022220e74078b416051af804b1"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 30
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D11-GRE-002",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-GRE-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-GRE-002",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "Bot component fields, properties, and method declarations",
+        "claim": "The inspected GRE metadata declares Bot (type #141) as deriving from UnityEngine.MonoBehaviour, with 16 fields, 19 methods, and 5 properties. The getter-backed properties are Active (Boolean), Cooldown (Single), Duration (Single), BotMoveSpeed (Single), and Synchronized (Boolean). Selected methods include BotUpdate(deltaTime: System.Single), ChangeState(state: AiState, customDuration: unresolved), SetRandomDestination(), ResetForRound(), InitializePosition(), and ToggleActiveIfPossible(). These are declaration facts; this claim does not infer the implementation of movement, activation, cooldown, or synchronization.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "be8807afc1eafd38200939f6a0d55049bca2d8d32e84c484190329ed376668f3"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D11-GRE-003",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-GRE-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-GRE-003",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "Bots manager upgrade, Bot+, preset, and Synchronicity interface declarations",
+        "claim": "The inspected GRE metadata declares Bots (type #145) with 47 fields, 58 methods, and 7 properties. Its declaration surface includes bot-level and benefit accessors (GetBotLevelUpCost, GetBotBenefit, LevelUpBot); Bot+ accessors and operations (GetBotPlusUpgradeCost, GetBotPlusUpgradeCostAtLevel, GetBotPlusBenefit, BotPlusUnlock, BotPlusLevelUp); preset interfaces (ApplyPresetWithCharge, CanApplyPresetForBattle, TryGetPresetLockedByMedalSpend); and Synchronicity interfaces (SynchronicityUpgrade, SynchronicityUnlock, FindSynchronicityLeadBot, GetSynchronicityLeadBotPosition, IsBotSynchronized). It also declares correction/refund-named methods including ApplyBotPlusCorrection and LockBotPlusAndRefund. Related field names include BOT_PLUS_UNLOCK_COST, WILDFIRE_DAMAGE_BOOST, SYNCHRONICITY_UNLOCK_COST, SYNCHRONICITY_UPGRADE_COSTS, BOT_BASE_PRESETS, BOT_MAX_PRESETS, and preset/Synchronicity state members. This claim records names and interface declarations only; it does not assert decoded numeric values or the behavior implied by method names.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "acb3c4ee3c044537c26a6436b9685d5024677260bd071f8d99e3c6ef2408df90"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D11-GRE-004",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-GRE-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-GRE-004",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "UserBotData and UserSynchronicityData member declarations",
+        "claim": "The inspected GRE metadata declares UserBotData (type #146) with six fields and six properties: unlocked, active, levels, selectedLevels, plusUnlocked, and plusLevel. It declares getter/setter members for those properties and a Reset(isRespec: System.Boolean) method. It also declares UserSynchronicityData (type #147) with a synchronicityBots field/property, getter/setter declarations, and a Reset() method. This records the data-model members present in the inspected metadata only.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "980140fc022ba2a585b6d8c70664eca3b517a15e9e8d0d029a44913572460b39"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    }
+  ]
+}

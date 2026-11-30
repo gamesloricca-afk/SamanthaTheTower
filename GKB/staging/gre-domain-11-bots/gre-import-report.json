@@ -1,0 +1,144 @@
+{
+  "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-11-30"
+  },
+  "counts": {
+    "claimsParsed": 4,
+    "sourcesParsed": 1,
+    "conflictsParsed": 0,
+    "recordsStaged": 4,
+    "invalid": 0,
+    "unmappedDomain": 0,
+    "missingSource": 0,
+    "unresolvedConflictReference": 0,
+    "unresolvedClaimConflictReference": 0,
+    "unknownFields": 0,
+    "rawSourceRecordsPreserved": 5,
+    "pending": 4,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "preIngestionMatchCounts": {
+      "NEW_CANDIDATE": 4,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "preIngestionMatchComparisons": 42
+  },
+  "duplicateIds": [],
+  "unmappedDomainRecords": [],
+  "unresolvedSourceReferences": [],
+  "unresolvedConflictReferences": [],
+  "unresolvedClaimConflictReferences": [],
+  "unknownFieldRecords": [],
+  "unknownFieldDetection": "TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records",
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 4,
+      "comparableCount": 4,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 4198,
+      "batchIndexing": true,
+      "candidateComparisons": 42,
+      "naiveComparisonCount": 16798,
+      "indexBucketCounts": {
+        "exact": 4169,
+        "subject": 4020,
+        "tokens": 6003
+      },
+      "counts": {
+        "NEW_CANDIDATE": 4,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D11-GRE-001",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "BotType and AiState enum declarations",
+        "claim": "The inspected GRE metadata declares `BotType` (type #139) with members `Flame`, `Thunder`, `Golden`, `Amplify`, and `Bot`; and `AiState` (type #140) with members `Attacking` and `Moving`. This claim records the enum member labels only. Numeric assignments shown in the companion index remain decoded candidates and are not asserted here.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "80226ec05a2119088d6557dbbc39ebccc4a6a7022220e74078b416051af804b1"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 30
+      },
+      {
+        "incomingId": "CLM-D11-GRE-002",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "Bot component fields, properties, and method declarations",
+        "claim": "The inspected GRE metadata declares `Bot` (type #141) as deriving from `UnityEngine.MonoBehaviour`, with 16 fields, 19 methods, and 5 properties. The getter-backed properties are `Active` (Boolean), `Cooldown` (Single), `Duration` (Single), `BotMoveSpeed` (Single), and `Synchronized` (Boolean). Selected methods include `BotUpdate(deltaTime: System.Single)`, `ChangeState(state: AiState, customDuration: unresolved)`, `SetRandomDestination()`, `ResetForRound()`, `InitializePosition()`, and `ToggleActiveIfPossible()`. These are declaration facts; this claim does not infer the implementation of movement, activation, cooldown, or synchronization.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "be8807afc1eafd38200939f6a0d55049bca2d8d32e84c484190329ed376668f3"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      },
+      {
+        "incomingId": "CLM-D11-GRE-003",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "Bots manager upgrade, Bot+, preset, and Synchronicity interface declarations",
+        "claim": "The inspected GRE metadata declares `Bots` (type #145) with 47 fields, 58 methods, and 7 properties. Its declaration surface includes bot-level and benefit accessors (`GetBotLevelUpCost`, `GetBotBenefit`, `LevelUpBot`); Bot+ accessors and operations (`GetBotPlusUpgradeCost`, `GetBotPlusUpgradeCostAtLevel`, `GetBotPlusBenefit`, `BotPlusUnlock`, `BotPlusLevelUp`); preset interfaces (`ApplyPresetWithCharge`, `CanApplyPresetForBattle`, `TryGetPresetLockedByMedalSpend`); and Synchronicity interfaces (`SynchronicityUpgrade`, `SynchronicityUnlock`, `FindSynchronicityLeadBot`, `GetSynchronicityLeadBotPosition`, `IsBotSynchronized`). It also declares correction/refund-named methods including `ApplyBotPlusCorrection` and `LockBotPlusAndRefund`. Related field names include `BOT_PLUS_UNLOCK_COST`, `WILDFIRE_DAMAGE_BOOST`, `SYNCHRONICITY_UNLOCK_COST`, `SYNCHRONICITY_UPGRADE_COSTS`, `BOT_BASE_PRESETS`, `BOT_MAX_PRESETS`, and preset/Synchronicity state members. This claim records names and interface declarations only; it does not assert decoded numeric values or the behavior implied by method names.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "acb3c4ee3c044537c26a6436b9685d5024677260bd071f8d99e3c6ef2408df90"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      },
+      {
+        "incomingId": "CLM-D11-GRE-004",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "UserBotData and UserSynchronicityData member declarations",
+        "claim": "The inspected GRE metadata declares `UserBotData` (type #146) with six fields and six properties: `unlocked`, `active`, `levels`, `selectedLevels`, `plusUnlocked`, and `plusLevel`. It declares getter/setter members for those properties and a `Reset(isRespec: System.Boolean)` method. It also declares `UserSynchronicityData` (type #147) with a `synchronicityBots` field/property, getter/setter declarations, and a `Reset()` method. This records the data-model members present in the inspected metadata only.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "980140fc022ba2a585b6d8c70664eca3b517a15e9e8d0d029a44913572460b39"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    ]
+  },
+  "limitations": [
+    "GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.",
+    "All source types remain UNKNOWN until attribution is explicitly reviewed.",
+    "Game version, SDK version, metadata version, publication date, and retrieval date remain separate.",
+    "Conflicting source statements remain separate; no source is ranked or selected.",
+    "This report validates staged Markdown records, not live-game mechanics."
+  ],
+  "status": "STAGED"
+}

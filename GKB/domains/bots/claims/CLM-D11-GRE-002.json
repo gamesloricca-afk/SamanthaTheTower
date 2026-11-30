@@ -1,0 +1,180 @@
+{
+  "claimId": "CLM-D11-GRE-002",
+  "domain": "bots",
+  "subject": "Bot component fields, properties, and method declarations",
+  "claim": "The inspected GRE metadata declares Bot (type #141) as deriving from UnityEngine.MonoBehaviour, with 16 fields, 19 methods, and 5 properties. The getter-backed properties are Active (Boolean), Cooldown (Single), Duration (Single), BotMoveSpeed (Single), and Synchronized (Boolean). Selected methods include BotUpdate(deltaTime: System.Single), ChangeState(state: AiState, customDuration: unresolved), SetRandomDestination(), ResetForRound(), InitializePosition(), and ToggleActiveIfPossible(). These are declaration facts; this claim does not infer the implementation of movement, activation, cooldown, or synchronization.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 11 Bots",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "GRE/2/11_bots.json type #141 contains the base type, 16 fields, 19 method declarations, and 5 properties with the listed names and types. GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md section 2 records the same type summary and unresolved customDuration type.",
+      "limitations": [
+        "Method bodies and a complete call graph are not present in the inspected metadata export.",
+        "The `customDuration` parameter type remains unresolved in this extract.",
+        "Field and method names do not establish movement speed, radius, targeting, uptime, cooldown formulas, or state-transition behavior.",
+        "Numeric defaults remain decoded candidates and are not promoted as gameplay values.",
+        "GRE metadata format v39 is not a game release/build version."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "Method bodies and a complete call graph are not present in the inspected metadata export.",
+    "The customDuration parameter type remains unresolved in this extract.",
+    "Field and method names do not establish movement speed, radius, targeting, uptime, cooldown formulas, or state-transition behavior.",
+    "Numeric defaults remain decoded candidates and are not promoted as gameplay values.",
+    "GRE metadata format v39 is not a game release/build version."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D11-GRE-002",
+      "domainSourceLabel": "11 — Bots",
+      "domainCandidate": "bots",
+      "domainCandidates": [
+        "bots"
+      ],
+      "domainLabel": "11 Bots",
+      "subject": "Bot component fields, properties, and method declarations",
+      "claimText": "The inspected GRE metadata declares `Bot` (type #141) as deriving from `UnityEngine.MonoBehaviour`, with 16 fields, 19 methods, and 5 properties. The getter-backed properties are `Active` (Boolean), `Cooldown` (Single), `Duration` (Single), `BotMoveSpeed` (Single), and `Synchronized` (Boolean). Selected methods include `BotUpdate(deltaTime: System.Single)`, `ChangeState(state: AiState, customDuration: unresolved)`, `SetRandomDestination()`, `ResetForRound()`, `InitializePosition()`, and `ToggleActiveIfPossible()`. These are declaration facts; this claim does not infer the implementation of movement, activation, cooldown, or synchronization.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED (source-scoped; declaration surface only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "`GRE/2/11_bots.json`, type #141, base type, fields, method signatures, and property records.",
+        "`GRE/2/11_bots.md`, Bot type summary.",
+        "`GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`, section 2, Bot record."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "Method bodies and a complete call graph are not present in the inspected metadata export.",
+        "The `customDuration` parameter type remains unresolved in this extract.",
+        "Field and method names do not establish movement speed, radius, targeting, uptime, cooldown formulas, or state-transition behavior.",
+        "Numeric defaults remain decoded candidates and are not promoted as gameplay values.",
+        "GRE metadata format v39 is not a game release/build version."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D11-GRE-002-bot-component-declarations.md",
+        "rawMarkdown": "# Claim — Bot component declaration surface\n\n- Claim ID: `CLM-D11-GRE-002`\n- Domain: 11 — Bots\n- Subject: Bot component fields, properties, and method declarations\n- Claim type: OBJECTIVE\n- Verification status: VERIFIED (source-scoped; declaration surface only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `Bot` (type #141) as deriving from `UnityEngine.MonoBehaviour`, with 16 fields, 19 methods, and 5 properties. The getter-backed properties are `Active` (Boolean), `Cooldown` (Single), `Duration` (Single), `BotMoveSpeed` (Single), and `Synchronized` (Boolean). Selected methods include `BotUpdate(deltaTime: System.Single)`, `ChangeState(state: AiState, customDuration: unresolved)`, `SetRandomDestination()`, `ResetForRound()`, `InitializePosition()`, and `ToggleActiveIfPossible()`. These are declaration facts; this claim does not infer the implementation of movement, activation, cooldown, or synchronization.\n\n## Evidence\n\n- `GRE/2/11_bots.json`, type #141, base type, fields, method signatures, and property records.\n- `GRE/2/11_bots.md`, Bot type summary.\n- `GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`, section 2, Bot record.\n\n## Limitations\n\n- Method bodies and a complete call graph are not present in the inspected metadata export.\n- The `customDuration` parameter type remains unresolved in this extract.\n- Field and method names do not establish movement speed, radius, targeting, uptime, cooldown formulas, or state-transition behavior.\n- Numeric defaults remain decoded candidates and are not promoted as gameplay values.\n- GRE metadata format v39 is not a game release/build version.\n",
+        "parsedFields": {
+          "claimId": "CLM-D11-GRE-002",
+          "sourceDomain": "11 — Bots",
+          "claimType": "OBJECTIVE",
+          "sourceVerificationLabel": "VERIFIED (source-scoped; declaration surface only)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 11 Bots",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 11 Bots\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 11 Bots\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/11_bots.json`\n  - `GRE/2/11_bots.md`\n  - `GRE/AUDIT/23_domain_11_bots_initial_audit.md`\n  - `GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: The exact TestAccount source commit and JSON blob identity are pinned. The complete 42-record JSON was read through the Git database blob endpoint and parsed.\n\n## What this source supports\n\n- The 42 type records and their field, method, and property declarations in Domain 11.\n- Exact BotType and AiState member labels.\n- Selected Bot and Bots method signatures, property types, and data-model members.\n- The structural inventory and limitations recorded in GRE Audit 24.\n\n## What this source does not support\n\n- Native method-body logic, call order, or current live-game behavior.\n- Verified numeric enum assignments or decoded constant values.\n- Actual Bot/Bot+ costs, benefits, cooldowns, synchronization rules, or preset restrictions from declarations alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D11-GRE-002-bot-component-declarations.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-366057ef55668a331b44d42c",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-GRE-002",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "Bot component fields, properties, and method declarations",
+        "claim": "The inspected GRE metadata declares `Bot` (type #141) as deriving from `UnityEngine.MonoBehaviour`, with 16 fields, 19 methods, and 5 properties. The getter-backed properties are `Active` (Boolean), `Cooldown` (Single), `Duration` (Single), `BotMoveSpeed` (Single), and `Synchronized` (Boolean). Selected methods include `BotUpdate(deltaTime: System.Single)`, `ChangeState(state: AiState, customDuration: unresolved)`, `SetRandomDestination()`, `ResetForRound()`, `InitializePosition()`, and `ToggleActiveIfPossible()`. These are declaration facts; this claim does not infer the implementation of movement, activation, cooldown, or synchronization.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "be8807afc1eafd38200939f6a0d55049bca2d8d32e84c484190329ed376668f3"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-366057ef55668a331b44d42c",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE: Bot component fields, properties, and method signatures are not represented by the existing SDK catalog-count claims. Approval is declaration-only.",
+      "canonical": {
+        "claimId": "CLM-D11-GRE-002",
+        "domain": "bots",
+        "subject": "Bot component fields, properties, and method declarations",
+        "claim": "The inspected GRE metadata declares Bot (type #141) as deriving from UnityEngine.MonoBehaviour, with 16 fields, 19 methods, and 5 properties. The getter-backed properties are Active (Boolean), Cooldown (Single), Duration (Single), BotMoveSpeed (Single), and Synchronized (Boolean). Selected methods include BotUpdate(deltaTime: System.Single), ChangeState(state: AiState, customDuration: unresolved), SetRandomDestination(), ResetForRound(), InitializePosition(), and ToggleActiveIfPossible(). These are declaration facts; this claim does not infer the implementation of movement, activation, cooldown, or synchronization.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "GRE/2/11_bots.json type #141 contains the base type, 16 fields, 19 method declarations, and 5 properties with the listed names and types. GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md section 2 records the same type summary and unresolved customDuration type.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "relatedClaims": [],
+        "relationships": [],
+        "limitations": [
+          "Method bodies and a complete call graph are not present in the inspected metadata export.",
+          "The customDuration parameter type remains unresolved in this extract.",
+          "Field and method names do not establish movement speed, radius, targeting, uptime, cooldown formulas, or state-transition behavior.",
+          "Numeric defaults remain decoded candidates and are not promoted as gameplay values.",
+          "GRE metadata format v39 is not a game release/build version."
+        ]
+      }
+    }
+  }
+}

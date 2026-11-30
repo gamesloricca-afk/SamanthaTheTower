@@ -1,0 +1,180 @@
+{
+  "claimId": "CLM-D11-GRE-003",
+  "domain": "bots",
+  "subject": "Bots manager upgrade, Bot+, preset, and Synchronicity interface declarations",
+  "claim": "The inspected GRE metadata declares Bots (type #145) with 47 fields, 58 methods, and 7 properties. Its declaration surface includes bot-level and benefit accessors (GetBotLevelUpCost, GetBotBenefit, LevelUpBot); Bot+ accessors and operations (GetBotPlusUpgradeCost, GetBotPlusUpgradeCostAtLevel, GetBotPlusBenefit, BotPlusUnlock, BotPlusLevelUp); preset interfaces (ApplyPresetWithCharge, CanApplyPresetForBattle, TryGetPresetLockedByMedalSpend); and Synchronicity interfaces (SynchronicityUpgrade, SynchronicityUnlock, FindSynchronicityLeadBot, GetSynchronicityLeadBotPosition, IsBotSynchronized). It also declares correction/refund-named methods including ApplyBotPlusCorrection and LockBotPlusAndRefund. Related field names include BOT_PLUS_UNLOCK_COST, WILDFIRE_DAMAGE_BOOST, SYNCHRONICITY_UNLOCK_COST, SYNCHRONICITY_UPGRADE_COSTS, BOT_BASE_PRESETS, BOT_MAX_PRESETS, and preset/Synchronicity state members. This claim records names and interface declarations only; it does not assert decoded numeric values or the behavior implied by method names.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 11 Bots",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "GRE/2/11_bots.json type #145 contains the 47 field, 58 method, and 7 property declarations. The listed method and field names are present in the JSON record and are summarized in GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md section 2.",
+      "limitations": [
+        "Some generic and collection parameter/return types remain unresolved in the metadata extract.",
+        "No method bodies are included; costs, benefits, unlock prerequisites, preset restrictions, synchronization behavior, correction behavior, and refunds are not established.",
+        "Field names such as `BOT_PLUS_UNLOCK_COST` and `SYNCHRONICITY_UNLOCK_COST` do not verify their decoded values or current effective prices.",
+        "Remote configuration, save migration, and runtime state may affect effective behavior.",
+        "GRE metadata format v39 is not a game release/build version."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "Some generic and collection parameter/return types remain unresolved in the metadata extract.",
+    "No method bodies are included; costs, benefits, unlock prerequisites, preset restrictions, synchronization behavior, correction behavior, and refunds are not established.",
+    "Field names such as BOT_PLUS_UNLOCK_COST and SYNCHRONICITY_UNLOCK_COST do not verify their decoded values or current effective prices.",
+    "Remote configuration, save migration, and runtime state may affect effective behavior.",
+    "GRE metadata format v39 is not a game release/build version."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D11-GRE-003",
+      "domainSourceLabel": "11 — Bots",
+      "domainCandidate": "bots",
+      "domainCandidates": [
+        "bots"
+      ],
+      "domainLabel": "11 Bots",
+      "subject": "Bots manager upgrade, Bot+, preset, and Synchronicity interface declarations",
+      "claimText": "The inspected GRE metadata declares `Bots` (type #145) with 47 fields, 58 methods, and 7 properties. Its declaration surface includes bot-level and benefit accessors (`GetBotLevelUpCost`, `GetBotBenefit`, `LevelUpBot`); Bot+ accessors and operations (`GetBotPlusUpgradeCost`, `GetBotPlusUpgradeCostAtLevel`, `GetBotPlusBenefit`, `BotPlusUnlock`, `BotPlusLevelUp`); preset interfaces (`ApplyPresetWithCharge`, `CanApplyPresetForBattle`, `TryGetPresetLockedByMedalSpend`); and Synchronicity interfaces (`SynchronicityUpgrade`, `SynchronicityUnlock`, `FindSynchronicityLeadBot`, `GetSynchronicityLeadBotPosition`, `IsBotSynchronized`). It also declares correction/refund-named methods including `ApplyBotPlusCorrection` and `LockBotPlusAndRefund`. Related field names include `BOT_PLUS_UNLOCK_COST`, `WILDFIRE_DAMAGE_BOOST`, `SYNCHRONICITY_UNLOCK_COST`, `SYNCHRONICITY_UPGRADE_COSTS`, `BOT_BASE_PRESETS`, `BOT_MAX_PRESETS`, and preset/Synchronicity state members. This claim records names and interface declarations only; it does not assert decoded numeric values or the behavior implied by method names.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED (source-scoped; declaration surface only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "`GRE/2/11_bots.json`, type #145, field records, method records, and property records.",
+        "`GRE/2/11_bots.md`, Bots manager summary.",
+        "`GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`, section 2, Bots controller."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "Some generic and collection parameter/return types remain unresolved in the metadata extract.",
+        "No method bodies are included; costs, benefits, unlock prerequisites, preset restrictions, synchronization behavior, correction behavior, and refunds are not established.",
+        "Field names such as `BOT_PLUS_UNLOCK_COST` and `SYNCHRONICITY_UNLOCK_COST` do not verify their decoded values or current effective prices.",
+        "Remote configuration, save migration, and runtime state may affect effective behavior.",
+        "GRE metadata format v39 is not a game release/build version."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D11-GRE-003-bots-manager-interface-declarations.md",
+        "rawMarkdown": "# Claim — Bots manager Bot+, preset, and Synchronicity declarations\n\n- Claim ID: `CLM-D11-GRE-003`\n- Domain: 11 — Bots\n- Subject: Bots manager upgrade, Bot+, preset, and Synchronicity interface declarations\n- Claim type: OBJECTIVE\n- Verification status: VERIFIED (source-scoped; declaration surface only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `Bots` (type #145) with 47 fields, 58 methods, and 7 properties. Its declaration surface includes bot-level and benefit accessors (`GetBotLevelUpCost`, `GetBotBenefit`, `LevelUpBot`); Bot+ accessors and operations (`GetBotPlusUpgradeCost`, `GetBotPlusUpgradeCostAtLevel`, `GetBotPlusBenefit`, `BotPlusUnlock`, `BotPlusLevelUp`); preset interfaces (`ApplyPresetWithCharge`, `CanApplyPresetForBattle`, `TryGetPresetLockedByMedalSpend`); and Synchronicity interfaces (`SynchronicityUpgrade`, `SynchronicityUnlock`, `FindSynchronicityLeadBot`, `GetSynchronicityLeadBotPosition`, `IsBotSynchronized`). It also declares correction/refund-named methods including `ApplyBotPlusCorrection` and `LockBotPlusAndRefund`. Related field names include `BOT_PLUS_UNLOCK_COST`, `WILDFIRE_DAMAGE_BOOST`, `SYNCHRONICITY_UNLOCK_COST`, `SYNCHRONICITY_UPGRADE_COSTS`, `BOT_BASE_PRESETS`, `BOT_MAX_PRESETS`, and preset/Synchronicity state members. This claim records names and interface declarations only; it does not assert decoded numeric values or the behavior implied by method names.\n\n## Evidence\n\n- `GRE/2/11_bots.json`, type #145, field records, method records, and property records.\n- `GRE/2/11_bots.md`, Bots manager summary.\n- `GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`, section 2, Bots controller.\n\n## Limitations\n\n- Some generic and collection parameter/return types remain unresolved in the metadata extract.\n- No method bodies are included; costs, benefits, unlock prerequisites, preset restrictions, synchronization behavior, correction behavior, and refunds are not established.\n- Field names such as `BOT_PLUS_UNLOCK_COST` and `SYNCHRONICITY_UNLOCK_COST` do not verify their decoded values or current effective prices.\n- Remote configuration, save migration, and runtime state may affect effective behavior.\n- GRE metadata format v39 is not a game release/build version.\n",
+        "parsedFields": {
+          "claimId": "CLM-D11-GRE-003",
+          "sourceDomain": "11 — Bots",
+          "claimType": "OBJECTIVE",
+          "sourceVerificationLabel": "VERIFIED (source-scoped; declaration surface only)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 11 Bots",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 11 Bots\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 11 Bots\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/11_bots.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/11_bots.json`\n  - `GRE/2/11_bots.md`\n  - `GRE/AUDIT/23_domain_11_bots_initial_audit.md`\n  - `GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: The exact TestAccount source commit and JSON blob identity are pinned. The complete 42-record JSON was read through the Git database blob endpoint and parsed.\n\n## What this source supports\n\n- The 42 type records and their field, method, and property declarations in Domain 11.\n- Exact BotType and AiState member labels.\n- Selected Bot and Bots method signatures, property types, and data-model members.\n- The structural inventory and limitations recorded in GRE Audit 24.\n\n## What this source does not support\n\n- Native method-body logic, call order, or current live-game behavior.\n- Verified numeric enum assignments or decoded constant values.\n- Actual Bot/Bot+ costs, benefits, cooldowns, synchronization rules, or preset restrictions from declarations alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D11-GRE-003-bots-manager-interface-declarations.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-1c72b176790411ad1a53388a",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-GRE-003",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "Bots manager upgrade, Bot+, preset, and Synchronicity interface declarations",
+        "claim": "The inspected GRE metadata declares `Bots` (type #145) with 47 fields, 58 methods, and 7 properties. Its declaration surface includes bot-level and benefit accessors (`GetBotLevelUpCost`, `GetBotBenefit`, `LevelUpBot`); Bot+ accessors and operations (`GetBotPlusUpgradeCost`, `GetBotPlusUpgradeCostAtLevel`, `GetBotPlusBenefit`, `BotPlusUnlock`, `BotPlusLevelUp`); preset interfaces (`ApplyPresetWithCharge`, `CanApplyPresetForBattle`, `TryGetPresetLockedByMedalSpend`); and Synchronicity interfaces (`SynchronicityUpgrade`, `SynchronicityUnlock`, `FindSynchronicityLeadBot`, `GetSynchronicityLeadBotPosition`, `IsBotSynchronized`). It also declares correction/refund-named methods including `ApplyBotPlusCorrection` and `LockBotPlusAndRefund`. Related field names include `BOT_PLUS_UNLOCK_COST`, `WILDFIRE_DAMAGE_BOOST`, `SYNCHRONICITY_UNLOCK_COST`, `SYNCHRONICITY_UPGRADE_COSTS`, `BOT_BASE_PRESETS`, `BOT_MAX_PRESETS`, and preset/Synchronicity state members. This claim records names and interface declarations only; it does not assert decoded numeric values or the behavior implied by method names.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "acb3c4ee3c044537c26a6436b9685d5024677260bd071f8d99e3c6ef2408df90"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-1c72b176790411ad1a53388a",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW against CLM-D11-SDK-002 and CLM-D11-SDK-007–017: manager method/field declarations are distinct from the SDK's modeled cost and Bot+ values. Do not infer behavior from method names or decoded constants.",
+      "canonical": {
+        "claimId": "CLM-D11-GRE-003",
+        "domain": "bots",
+        "subject": "Bots manager upgrade, Bot+, preset, and Synchronicity interface declarations",
+        "claim": "The inspected GRE metadata declares Bots (type #145) with 47 fields, 58 methods, and 7 properties. Its declaration surface includes bot-level and benefit accessors (GetBotLevelUpCost, GetBotBenefit, LevelUpBot); Bot+ accessors and operations (GetBotPlusUpgradeCost, GetBotPlusUpgradeCostAtLevel, GetBotPlusBenefit, BotPlusUnlock, BotPlusLevelUp); preset interfaces (ApplyPresetWithCharge, CanApplyPresetForBattle, TryGetPresetLockedByMedalSpend); and Synchronicity interfaces (SynchronicityUpgrade, SynchronicityUnlock, FindSynchronicityLeadBot, GetSynchronicityLeadBotPosition, IsBotSynchronized). It also declares correction/refund-named methods including ApplyBotPlusCorrection and LockBotPlusAndRefund. Related field names include BOT_PLUS_UNLOCK_COST, WILDFIRE_DAMAGE_BOOST, SYNCHRONICITY_UNLOCK_COST, SYNCHRONICITY_UPGRADE_COSTS, BOT_BASE_PRESETS, BOT_MAX_PRESETS, and preset/Synchronicity state members. This claim records names and interface declarations only; it does not assert decoded numeric values or the behavior implied by method names.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "GRE/2/11_bots.json type #145 contains the 47 field, 58 method, and 7 property declarations. The listed method and field names are present in the JSON record and are summarized in GRE/AUDIT/24_domain_11_bots_complete_type_inventory.md section 2.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "relatedClaims": [],
+        "relationships": [],
+        "limitations": [
+          "Some generic and collection parameter/return types remain unresolved in the metadata extract.",
+          "No method bodies are included; costs, benefits, unlock prerequisites, preset restrictions, synchronization behavior, correction behavior, and refunds are not established.",
+          "Field names such as BOT_PLUS_UNLOCK_COST and SYNCHRONICITY_UNLOCK_COST do not verify their decoded values or current effective prices.",
+          "Remote configuration, save migration, and runtime state may affect effective behavior.",
+          "GRE metadata format v39 is not a game release/build version."
+        ]
+      }
+    }
+  }
+}
