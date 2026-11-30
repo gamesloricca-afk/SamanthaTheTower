@@ -1,0 +1,217 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "combat-mechanics",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000086-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a wiki-cited damage-formula statement preserved in the SDK knowledge compartment. Do not promote it to independently verified live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-DMG-001",
+        "domain": "combat-mechanics",
+        "subject": "Berserker damage bonus is additive outside the damage product",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge entry records that the Berserker bonus is added outside the multiplicative damage product (addedOutsideTheDamageProduct = true), citing a wiki source titled “Damage”. This is a source-attributed statement only; it does not independently verify the live game's damage calculation.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts defines DAMAGE_FORMULA as a multiplicative product followed by \"+ Berserker\" and the damage.berserker node asserts addedOutsideTheDamageProduct = true (lines 95–105 and 339–355). The corresponding graph record is sdk-graph-node-000086-assertion-005; its provenance is origin wiki, ref \"Damage\", verifiedAt 2026-08-16, readAgainstVersion v28.3.0. This verifies the SDK's representation of the cited wiki statement, not current live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment citing the Damage wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L95-L105",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Damage\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge compartment and its cited source; it is not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected for these claims.",
+          "The original wiki URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This records the wiki-cited formula placement represented by the SDK; it does not validate all terms or intermediate arithmetic in a current game build.",
+          "Do not reinterpret the additive placement as a multiplicative ×8 damage factor.",
+          "No applicable game version is established by SDK package version, graph generation date, or readAgainstVersion."
+        ],
+        "relatedClaims": [
+          "CLM-D04-DMG-002"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000086-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a separate source-attributed numeric statement. Preserve total multiplier ×8 distinctly from the bonus increment ×7 in the card catalog.",
+      "canonical": {
+        "claimId": "CLM-D04-DMG-002",
+        "domain": "combat-mechanics",
+        "subject": "Berserker total damage multiple at cap",
+        "claim": "TheTowerSDK@0.14.1's damage.berserker knowledge entry records totalMultipleAtCap = 8, citing a wiki source titled “Damage”. This records the cited source assertion only and does not independently verify live-game damage behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts defines BERSERKER_MAX_BONUS_MULTIPLE = 7 and the damage.berserker graph node separately asserts totalMultipleAtCap = BERSERKER_MAX_BONUS_MULTIPLE + 1 = 8 (lines 126–127 and 339–355). The corresponding graph record is sdk-graph-node-000086-assertion-006; its provenance is origin wiki, ref \"Damage\", verifiedAt 2026-08-16, readAgainstVersion v28.3.0. The card-catalog assertion maxBonusMultiple = 7 is a distinct bonus-increment statement and is not silently substituted for this total-multiple statement.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment citing the Damage wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L126-L127",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Damage\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge compartment and its cited source; it is not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected for these claims.",
+          "The original wiki URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is the SDK knowledge graph's source-attributed total-multiple value, not independent runtime verification.",
+          "Keep this total multiplier separate from the card catalog's +7 bonus multiple; do not collapse the two values into one field.",
+          "No applicable game version is established by SDK package version, graph generation date, or readAgainstVersion."
+        ],
+        "relatedClaims": [
+          "CLM-D04-DMG-001"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000086-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW / CROSS-DOMAIN — The card catalog's maxBonusMultiple = 7 is a bonus increment, distinct from the wiki-cited totalMultipleAtCap = 8. Defer the card-specific cap assertion to Cards and Masteries and preserve both meanings."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000086-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE — This is an internal boolean checking whether the catalog description contains a particular text string, not an independently useful mechanic claim. Keep it as SDK validation metadata."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000086-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Berserker mastery cap 500 belongs to Cards and Masteries; review the mastery description and gate separately in that domain."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000086-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Berserker mastery Death Defy gate belongs to Cards and Masteries; retain the catalog-derived source evidence for that domain."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000087-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Super Tower card application scope belongs to Cards and Masteries; the graph's wiki verification metadata is missing."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000087-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Super Tower mastery extension to Ultimate Weapons belongs to Cards and Masteries; the graph's wiki verification metadata is missing."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000087-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — The 0.35 Ultimate Weapon bonus factor is a Super Tower card/mastery interaction; defer to Cards and Masteries and preserve its unverified SDK-model origin."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000088-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Critical Chance workshop maximum 80% comes from WORKSHOP_DATA and belongs to Workshop review; preserve raw origin game without mapping it to a canonical provenance type."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000088-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — The 100% total maximum and the separate statement that values above 100% matter need scope clarification. Do not label them a conflict or select a value without resolving what each quantity measures."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000088-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Critical Chance workshop level count belongs to Workshop; preserve the SDK catalog provenance and readAgainstVersion context."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000088-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — The statement that Critical Chance matters above 100% has ambiguous scope relative to totalMaxPercent = 100. Defer both assertions together for source-level clarification."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000089-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Critical Factor base value belongs to Workshop/Attack-stat review; preserve extracted WORKSHOP_DATA source version v28.3.0 and raw origin game."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000089-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Critical Factor maximum belongs to Workshop/Attack-stat review; preserve extracted WORKSHOP_DATA source version v28.3.0 and raw origin game."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000089-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Critical Factor workshop level count belongs to Workshop; do not map SDK catalog verification labels to Samantha VERIFIED."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000089-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — The ladder-reaches-maximum assertion belongs to Workshop; review with the Critical Factor progression curve and source catalog."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000090-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Super Critical Multiplier base value belongs to Workshop/Attack-stat review; assertion-level verification metadata is missing."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000090-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Super Critical Multiplier maximum belongs to Workshop/Attack-stat review; assertion-level verification metadata is missing."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000090-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Super Critical Multiplier workshop level count belongs to Workshop; assertion-level verification metadata is missing."
+    }
+  ]
+}
