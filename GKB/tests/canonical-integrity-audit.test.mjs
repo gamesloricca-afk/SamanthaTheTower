@@ -37,15 +37,15 @@ write('enemies','AUDIT-A.json',{
   conflict:{conflictId:'AUDIT-CONFLICT',status:'OPEN',note:'Source A note',relatedClaimIds:['AUDIT-B','AUDIT-B','AUDIT-A','MISSING-CONFLICT']}
 });
 write('enemies','AUDIT-B.json',{
-  ...base,claimId:'AUDIT-B',verificationStatus:'CONFLICTING',
+  ...base,claimId:'AUDIT-B',subject:'  EXAMPLE   SUBJECT ',verificationStatus:'CONFLICTING',
   conflict:{conflictId:'AUDIT-CONFLICT',status:'OPEN',note:'Source A note',relatedClaimIds:['AUDIT-A']}
 });
 write('workshop','AUDIT-C.json',{
-  ...base,domain:'workshop',claimId:'AUDIT-C',
+  ...base,domain:'workshop',subject:'Another subject',claimId:'AUDIT-C',
   conflict:{conflictId:'AUDIT-CONFLICT',status:'UNDER_REVIEW',note:'Different source note',relatedClaimIds:['AUDIT-A']}
 });
-write('enemies','DUPLICATE.json',{...base,claimId:'AUDIT-A',classification:'UNSUPPORTED',conflict:undefined});
-write('unregistered','AUDIT-E.json',{...base,domain:'unregistered',claimId:'AUDIT-E',conflict:undefined});
+write('enemies','DUPLICATE.json',{...base,subject:'Duplicate ID subject',claimId:'AUDIT-A',classification:'UNSUPPORTED',conflict:undefined});
+write('unregistered','AUDIT-E.json',{...base,domain:'unregistered',subject:'Unregistered subject',claimId:'AUDIT-E',conflict:undefined});
 const invalidDir=path.join(domainsRoot,'enemies','claims');
 fs.writeFileSync(path.join(invalidDir,'BROKEN.json'),'{not valid json');
 fs.writeFileSync(path.join(invalidDir,'unexpected.txt'),'not a canonical claim file');
@@ -67,11 +67,14 @@ assert.equal(report.status,'FAILED');
 assert.ok(report.sourceCount>=5);
 const codes=new Set(report.findings.map(item=>item.code));
 for(const code of [
-  'JSON_READABILITY','CLAIM_SCHEMA','CLAIM_ID_UNIQUENESS',
+  'JSON_READABILITY','CLAIM_SCHEMA','CLAIM_ID_UNIQUENESS','CLAIM_SUBJECT_DUPLICATES',
   'DOMAIN_AND_STORAGE_MAPPING','PROVENANCE_COMPLETENESS',
   'DATE_AND_VERSION_CONTEXT','REFERENCE_SELF_AND_DUPLICATE',
   'REFERENCE_RESOLUTION','CONFLICT_GROUP_CONSISTENCY','CANONICAL_STORAGE_LAYOUT'
 ])assert.ok(codes.has(code),'expected audit finding category '+code);
+assert.ok(report.findings.some(item=>item.code==='CLAIM_SUBJECT_DUPLICATES'&&
+  item.severity==='WARNING'&&item.claimIds.includes('AUDIT-A')&&item.claimIds.includes('AUDIT-B')),
+  'case and whitespace variants of the same subject must be grouped for human review');
 assert.ok(report.findings.some(item=>item.code==='REFERENCE_SELF_AND_DUPLICATE'&&item.severity==='ERROR'));
 assert.ok(report.findings.some(item=>item.code==='REFERENCE_RESOLUTION'&&item.targetClaimId==='MISSING-RELATED'));
 assert.ok(report.findings.some(item=>item.code==='CONFLICT_GROUP_CONSISTENCY'&&item.severity==='WARNING'));

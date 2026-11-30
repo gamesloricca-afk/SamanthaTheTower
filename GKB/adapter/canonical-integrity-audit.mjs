@@ -16,6 +16,7 @@ const CHECKS=[
   'JSON_READABILITY',
   'CLAIM_SCHEMA',
   'CLAIM_ID_UNIQUENESS',
+  'CLAIM_SUBJECT_DUPLICATES',
   'DOMAIN_AND_STORAGE_MAPPING',
   'PROVENANCE_COMPLETENESS',
   'DATE_AND_VERSION_CONTEXT',
@@ -25,6 +26,10 @@ const CHECKS=[
   'CANONICAL_STORAGE_LAYOUT'
 ];
 
+function normalizeSubject(value){
+  if(typeof value!=='string')return '';
+  return value.normalize('NFKC').trim().replace(/\s+/gu,' ').toLocaleLowerCase('en-US');
+}
 function validDate(value){
   if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;
   const date=new Date(value+'T00:00:00.000Z');
@@ -185,6 +190,29 @@ export function auditCanonicalIntegrity({
   }
   for(const [claimId,files] of idFiles){
     if(files.length>1)add('CLAIM_ID_UNIQUENESS','ERROR','Duplicate claimId appears in multiple canonical files.',{claimId,files});
+  }
+  const subjectGroups=new Map();
+  for(const item of records){
+    const subject=item.record?.subject;
+    const normalizedSubject=normalizeSubject(subject);
+    if(!normalizedSubject)continue;
+    const group=subjectGroups.get(normalizedSubject)??[];
+    group.push(item);
+    subjectGroups.set(normalizedSubject,group);
+  }
+  for(const group of subjectGroups.values()){
+    if(group.length<2)continue;
+    add(
+      'CLAIM_SUBJECT_DUPLICATES',
+      'WARNING',
+      'Multiple canonical claims share the same normalized subject; review whether they are distinct sourced claims, duplicates, or conflicts. No records were changed.',
+      {
+        subject:group[0].record.subject,
+        normalizedSubject:normalizeSubject(group[0].record.subject),
+        claimIds:group.map(item=>item.record.claimId??null),
+        files:group.map(item=>item.file)
+      }
+    );
   }
   const byId=new Map();
   for(const item of records)if(typeof item.record?.claimId==='string'&&!byId.has(item.record.claimId))byId.set(item.record.claimId,item);
