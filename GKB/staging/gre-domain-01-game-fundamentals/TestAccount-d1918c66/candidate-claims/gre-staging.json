@@ -1,0 +1,271 @@
+{
+  "format": "SAMANTHA_GKB_GRE_STAGING",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-11-30"
+  },
+  "sources": [
+    {
+      "sourceId": "SRC-GRE-METADATA-V39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 01 Game Fundamentals",
+      "sourceType": "UNKNOWN",
+      "sourceRecord": {
+        "relativePath": "GRE/1/01_game_fundamentals.json",
+        "rawMarkdown": "# Game Fundamentals\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n53 type records. Full field, method and property records in 01_game_fundamentals.json.\n\n## StatType\nType #75. Fields: 5; methods: 0; properties: 0.\nCandidate decoded constants: Cash = 0, Coins = 1, Damage = 2, CoinsWithoutFetch = 3.\n\n## UpgradeType\nType #589. Fields: 10; methods: 0; properties: 0.\nCandidate decoded values 0 through 8 in the listed member order."
+      },
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/01_game_fundamentals.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39",
+      "metadataFormatVersion": "v39",
+      "inspectedCommit": "d1918c66c4a2d88656800515ef648124816680ec",
+      "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "gameVersion": null
+    },
+    {
+      "sourceId": "SRC-GRE-AUDIT-D01-TESTACCOUNT-D1918C66",
+      "sourceName": "GRE Audit 02 — Domain 01: Game Fundamentals",
+      "sourceType": "UNKNOWN",
+      "sourceRecord": {
+        "relativePath": "GRE/AUDIT/02_domain_01_game_fundamentals.md",
+        "rawMarkdown": "# GRE Audit 02 — Domain 01: Game Fundamentals\n\nSource binary identity: manifest SHA-256 8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c. Metadata format: v39.\n\n## 2.1 StatType\nThe enum declaration has members: Cash, Coins, Damage, CoinsWithoutFetch.\nThe audit marks these names and field declarations VERIFIED; numeric assignments are DECODED_CANDIDATE and must not be promoted until independently validated.\n\n## 2.2 UpgradeType\nThe enum declares: Attack, Defense, Utility, WorkshopAttack, WorkshopDefense, WorkshopUtility, EnhancementAttack, EnhancementDefense, EnhancementUtility.\nThe audit marks the labels VERIFIED as declarations; numeric assignments 0–8 remain DECODED_CANDIDATE."
+      },
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/AUDIT/02_domain_01_game_fundamentals.md",
+      "sourceVersion": "Audit of Assembly-CSharp.dll metadata v39",
+      "metadataFormatVersion": "v39",
+      "inspectedCommit": "d1918c66c4a2d88656800515ef648124816680ec",
+      "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "gameVersion": null
+    }
+  ],
+  "records": [
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "GRE-D01-STATTYPE-DECLARATION-01",
+      "stagingId": "GRE-D01-CAND-STATTYPE-DECLARATION-01",
+      "domainSourceLabel": "01 Game Fundamentals",
+      "domainCandidate": "game-fundamentals",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "domainLabel": "01 Game Fundamentals",
+      "subject": "StatType enum member declarations",
+      "claimText": "The inspected GRE metadata export declares a StatType enum with the members Cash, Coins, Damage, and CoinsWithoutFetch.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "stagingStatus": "PENDING_REVIEW",
+      "sourceGameVersion": null,
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec",
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39",
+        "SRC-GRE-AUDIT-D01-TESTACCOUNT-D1918C66"
+      ],
+      "evidence": [
+        "GRE Audit 02, section 2.1 lists the four member names; the detailed metadata JSON records StatType at type index 75. Verification scope is limited to the declaration in the inspected metadata artifact."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "VERIFIED only as member declarations in the inspected GRE metadata artifact; this is not proof that the members are active or used in every live game version.",
+        "Numeric enum assignments are DECODED_CANDIDATE and are intentionally excluded.",
+        "Metadata format v39 is not a game release version; applicable game version remains unknown."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "metadataSourcePath": "GRE/1/01_game_fundamentals.json",
+        "metadataBlobSha": "9e254db404a2b4760d6864483b32a7a81a9fa15e",
+        "auditSourcePath": "GRE/AUDIT/02_domain_01_game_fundamentals.md",
+        "auditBlobSha": "a44ff90614a559b50ed00864737e4fdfa76f1b91",
+        "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+        "metadataFormatVersion": "v39",
+        "typeIndex": 75
+      },
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 01 Game Fundamentals",
+          "sourceType": "UNKNOWN",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/01_game_fundamentals.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39",
+          "metadataFormatVersion": "v39",
+          "branchRef": "TestAccount",
+          "inspectedCommit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": null,
+          "sourceRecord": {
+            "relativePath": "GRE/1/01_game_fundamentals.json",
+            "blobSha": "9e254db404a2b4760d6864483b32a7a81a9fa15e",
+            "companionMarkdownPath": "GRE/1/01_game_fundamentals.md",
+            "companionMarkdownBlobSha": "6bae1d60da7ea169744f1a5cf643cf5b4c2e2528",
+            "rawMarkdown": "# Game Fundamentals\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n53 type records. Full field, method and property records in 01_game_fundamentals.json.\n\n## StatType\nType #75. Fields: 5; methods: 0; properties: 0.\nCandidate decoded constants: Cash = 0, Coins = 1, Damage = 2, CoinsWithoutFetch = 3.\n\n## UpgradeType\nType #589. Fields: 10; methods: 0; properties: 0.\nCandidate decoded values 0 through 8 in the listed member order."
+          }
+        },
+        {
+          "sourceId": "SRC-GRE-AUDIT-D01-TESTACCOUNT-D1918C66",
+          "sourceName": "GRE Audit 02 — Domain 01: Game Fundamentals",
+          "sourceType": "UNKNOWN",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/AUDIT/02_domain_01_game_fundamentals.md",
+          "sourceVersion": "Audit of Assembly-CSharp.dll metadata v39",
+          "metadataFormatVersion": "v39",
+          "branchRef": "TestAccount",
+          "inspectedCommit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": null,
+          "sourceRecord": {
+            "relativePath": "GRE/AUDIT/02_domain_01_game_fundamentals.md",
+            "blobSha": "a44ff90614a559b50ed00864737e4fdfa76f1b91",
+            "rawMarkdown": "# GRE Audit 02 — Domain 01: Game Fundamentals\n\nSource binary identity: manifest SHA-256 8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c. Metadata format: v39.\n\n## 2.1 StatType\nThe enum declaration has members: Cash, Coins, Damage, CoinsWithoutFetch.\nThe audit marks these names and field declarations VERIFIED; numeric assignments are DECODED_CANDIDATE and must not be promoted until independently validated.\n\n## 2.2 UpgradeType\nThe enum declares: Attack, Defense, Utility, WorkshopAttack, WorkshopDefense, WorkshopUtility, EnhancementAttack, EnhancementDefense, EnhancementUtility.\nThe audit marks the labels VERIFIED as declarations; numeric assignments 0–8 remain DECODED_CANDIDATE."
+          }
+        }
+      ],
+      "resolvedConflicts": [],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "retrievedAt": "2026-11-30"
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "GRE-D01-UPGRADETYPE-DECLARATION-01",
+      "stagingId": "GRE-D01-CAND-UPGRADETYPE-DECLARATION-01",
+      "domainSourceLabel": "01 Game Fundamentals",
+      "domainCandidate": "game-fundamentals",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "domainLabel": "01 Game Fundamentals",
+      "subject": "UpgradeType enum member declarations",
+      "claimText": "The inspected GRE metadata export declares an UpgradeType enum with the members Attack, Defense, Utility, WorkshopAttack, WorkshopDefense, WorkshopUtility, EnhancementAttack, EnhancementDefense, and EnhancementUtility.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED as metadata declaration in GRE audit; not verified as live game behavior",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "stagingStatus": "PENDING_REVIEW",
+      "sourceGameVersion": null,
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec",
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39",
+        "SRC-GRE-AUDIT-D01-TESTACCOUNT-D1918C66"
+      ],
+      "evidence": [
+        "GRE Audit 02, section 2.2 lists the nine member names; the detailed metadata JSON records UpgradeType at type index 589. Verification scope is limited to the declaration in the inspected metadata artifact."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "VERIFIED only as member declarations in the inspected GRE metadata artifact; this is not proof that the members are active or used in every live game version.",
+        "Numeric enum assignments are DECODED_CANDIDATE and are intentionally excluded.",
+        "Metadata format v39 is not a game release version; applicable game version remains unknown."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "metadataSourcePath": "GRE/1/01_game_fundamentals.json",
+        "metadataBlobSha": "9e254db404a2b4760d6864483b32a7a81a9fa15e",
+        "auditSourcePath": "GRE/AUDIT/02_domain_01_game_fundamentals.md",
+        "auditBlobSha": "a44ff90614a559b50ed00864737e4fdfa76f1b91",
+        "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+        "metadataFormatVersion": "v39",
+        "typeIndex": 589
+      },
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 01 Game Fundamentals",
+          "sourceType": "UNKNOWN",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/01_game_fundamentals.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39",
+          "metadataFormatVersion": "v39",
+          "branchRef": "TestAccount",
+          "inspectedCommit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": null,
+          "sourceRecord": {
+            "relativePath": "GRE/1/01_game_fundamentals.json",
+            "blobSha": "9e254db404a2b4760d6864483b32a7a81a9fa15e",
+            "companionMarkdownPath": "GRE/1/01_game_fundamentals.md",
+            "companionMarkdownBlobSha": "6bae1d60da7ea169744f1a5cf643cf5b4c2e2528",
+            "rawMarkdown": "# Game Fundamentals\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n53 type records. Full field, method and property records in 01_game_fundamentals.json.\n\n## StatType\nType #75. Fields: 5; methods: 0; properties: 0.\nCandidate decoded constants: Cash = 0, Coins = 1, Damage = 2, CoinsWithoutFetch = 3.\n\n## UpgradeType\nType #589. Fields: 10; methods: 0; properties: 0.\nCandidate decoded values 0 through 8 in the listed member order."
+          }
+        },
+        {
+          "sourceId": "SRC-GRE-AUDIT-D01-TESTACCOUNT-D1918C66",
+          "sourceName": "GRE Audit 02 — Domain 01: Game Fundamentals",
+          "sourceType": "UNKNOWN",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/AUDIT/02_domain_01_game_fundamentals.md",
+          "sourceVersion": "Audit of Assembly-CSharp.dll metadata v39",
+          "metadataFormatVersion": "v39",
+          "branchRef": "TestAccount",
+          "inspectedCommit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": null,
+          "sourceRecord": {
+            "relativePath": "GRE/AUDIT/02_domain_01_game_fundamentals.md",
+            "blobSha": "a44ff90614a559b50ed00864737e4fdfa76f1b91",
+            "rawMarkdown": "# GRE Audit 02 — Domain 01: Game Fundamentals\n\nSource binary identity: manifest SHA-256 8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c. Metadata format: v39.\n\n## 2.1 StatType\nThe enum declaration has members: Cash, Coins, Damage, CoinsWithoutFetch.\nThe audit marks these names and field declarations VERIFIED; numeric assignments are DECODED_CANDIDATE and must not be promoted until independently validated.\n\n## 2.2 UpgradeType\nThe enum declares: Attack, Defense, Utility, WorkshopAttack, WorkshopDefense, WorkshopUtility, EnhancementAttack, EnhancementDefense, EnhancementUtility.\nThe audit marks the labels VERIFIED as declarations; numeric assignments 0–8 remain DECODED_CANDIDATE."
+          }
+        }
+      ],
+      "resolvedConflicts": [],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "retrievedAt": "2026-11-30"
+      }
+    }
+  ],
+  "reviewQueue": [
+    {
+      "stagingRecordId": "GRE-D01-CAND-STATTYPE-DECLARATION-01",
+      "sourceClaimId": "GRE-D01-STATTYPE-DECLARATION-01",
+      "recordKind": "GRE_CLAIM",
+      "decision": "PENDING"
+    },
+    {
+      "stagingRecordId": "GRE-D01-CAND-UPGRADETYPE-DECLARATION-01",
+      "sourceClaimId": "GRE-D01-UPGRADETYPE-DECLARATION-01",
+      "recordKind": "GRE_CLAIM",
+      "decision": "PENDING"
+    }
+  ],
+  "report": {
+    "counts": {
+      "records": 2,
+      "claims": 2,
+      "conflicts": 0,
+      "pendingReview": 2,
+      "automaticApprovals": 0,
+      "canonicalWrites": 0
+    },
+    "notes": [
+      "Declaration-level candidates only.",
+      "No numeric enum assignments included.",
+      "No canonical claims have been published."
+    ]
+  }
+}
