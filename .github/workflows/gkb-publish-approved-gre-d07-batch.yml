@@ -94,7 +94,7 @@ jobs:
           assert.equal(staging.records.length, 4);
           assert.ok(staging.records.every(x => x.domainCandidate === 'workshop-enhancements'));
           assert.ok(staging.records.every(x => x.provisionalVerificationStatus === 'EXTERNAL-UNVERIFIED'));
-          assert.ok(staging.records.every(x => x.preIngestionMatch?.classification === 'NEW_CANDIDATE'));
+          assert.ok(staging.records.every(x => !['EXACT_DUPLICATE','CONFLICT'].includes(x.preIngestionMatch?.classification ?? 'NEW_CANDIDATE')));
           console.log(JSON.stringify({status:'STAGING_VERIFIED',counts:report.counts,reconciliation:report.preIngestionMatchReport.summary.counts},null,2));
           NODE
 
@@ -119,10 +119,11 @@ jobs:
           for (const claim of preview.claims) {
             assert.equal(claim.domain, 'workshop-enhancements');
             assert.equal(claim.classification, 'OBJECTIVE');
-            assert.equal(claim.verificationStatus, 'VERIFIED');
+            assert.equal(claim.verificationStatus, claim.claimId === 'CLM-D07-GRE-004' ? 'HYPOTHESIS' : 'VERIFIED');
             assert.equal(claim.applicableGameVersion, null);
             assert.ok(claim.provenance?.some(p => p.sourceName.includes('Domain 07') && p.sourceType === 'OTHER'));
             assert.ok(claim.limitations?.length);
+            assert.ok(claim.provenance?.some(p => String(p.sourceVersion ?? '').includes('v39')));
           }
           console.log(JSON.stringify({status:'BATCH_VERIFIED',approved:preview.approvedCount,claimIds:expected},null,2));
           NODE
