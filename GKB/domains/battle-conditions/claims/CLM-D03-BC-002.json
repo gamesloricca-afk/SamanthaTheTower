@@ -1,0 +1,338 @@
+{
+  "claimId": "CLM-D03-BC-002",
+  "domain": "battle-conditions",
+  "subject": "Dissonance metadata declarations",
+  "claim": "The inspected GRE metadata declares DissonanceType members None, Attack, Defense, Utility, and UltimateWeapon; DissonantBoostDisplay members BoostPlusEcho, BoostOnly, and EchoOnly; DissonanceRemoteData fields maxWave, attackBonus, defenseBonus, utilityBonus, and ultimateBonus; and DissonanceBoost/DissonanceManager fields and method declarations.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "GRE Domain 03 Battle Conditions metadata export",
+      "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/1/03_battle_conditions.md and GRE/1/03_battle_conditions.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "GRE Audit 04, section 3, types #284 and #286–289: DissonanceType declares the five category labels; DissonantBoostDisplay declares the three display labels; DissonanceRemoteData declares maxWave and four bonus fields; DissonanceBoost and DissonanceManager declare the documented boost, research, selected-run state, and related methods. Verification scope is limited to declarations in the inspected metadata artifact.",
+      "limitations": [
+        "Metadata format v39 is not a verified game release version.",
+        "The metadata export does not establish runtime behavior or method-body logic.",
+        "Original binary attribution and redistribution rights are not established in the audit.",
+        "This candidate records declarations in the inspected metadata only; it does not establish live runtime behavior.",
+        "Metadata format v39 is not a verified game release version; applicable game version is unknown.",
+        "Names and method declarations do not establish formulas, activation rules, units, stacking, or execution order.",
+        "Decoded numeric assignments are intentionally excluded because the audit classifies them as DECODED_CANDIDATE.",
+        "The metadata does not establish bonus percentages, max-wave values, research scaling, echo-mode behavior, category restrictions, or live remote-config values."
+      ]
+    },
+    {
+      "sourceType": "OTHER",
+      "sourceName": "GRE Audit 04 — Domain 03: Battle Conditions",
+      "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/AUDIT/04_domain_03_battle_conditions.md",
+      "sourceVersion": "Audit of Assembly-CSharp.dll metadata v39",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "GRE Audit 04, section 3, types #284 and #286–289: DissonanceType declares the five category labels; DissonantBoostDisplay declares the three display labels; DissonanceRemoteData declares maxWave and four bonus fields; DissonanceBoost and DissonanceManager declare the documented boost, research, selected-run state, and related methods. Verification scope is limited to declarations in the inspected metadata artifact.",
+      "limitations": [
+        "Audit status is content reviewed; behavioral verification incomplete.",
+        "Audit interpretations are limited to the inspected metadata declarations.",
+        "This candidate records declarations in the inspected metadata only; it does not establish live runtime behavior.",
+        "Metadata format v39 is not a verified game release version; applicable game version is unknown.",
+        "Names and method declarations do not establish formulas, activation rules, units, stacking, or execution order.",
+        "Decoded numeric assignments are intentionally excluded because the audit classifies them as DECODED_CANDIDATE.",
+        "The metadata does not establish bonus percentages, max-wave values, research scaling, echo-mode behavior, category restrictions, or live remote-config values."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "VERIFIED only as declarations in the inspected GRE metadata artifact; this is not proof of current live-game behavior.",
+    "Metadata format v39 is not a verified game release version; applicable game version is unknown.",
+    "Actual bonus percentages, max-wave values, research scaling, echo-mode behavior, category restrictions, and current remote-config values are not established.",
+    "Decoded numeric enum assignments were excluded because the GRE audit classifies them as DECODED_CANDIDATE."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "GRE-D03-DISSONANCE-STRUCTURE-001",
+      "stagingId": "GRE-D03-CAND-GRE-D03-DISSONANCE-STRUCTURE-001",
+      "domainSourceLabel": "03 — Battle Conditions",
+      "domainCandidate": "battle-conditions",
+      "domainCandidates": [
+        "battle-conditions"
+      ],
+      "domainLabel": "03 Battle Conditions",
+      "subject": "Dissonance metadata declarations",
+      "claimText": "The inspected metadata declares `DissonanceType` members `None`, `Attack`, `Defense`, `Utility`, and `UltimateWeapon`; `DissonantBoostDisplay` members `BoostPlusEcho`, `BoostOnly`, and `EchoOnly`; `DissonanceRemoteData` fields `maxWave`, `attackBonus`, `defenseBonus`, `utilityBonus`, and `ultimateBonus`; and Dissonance boost/manager fields and method declarations recorded in the source evidence.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED as declarations in the inspected metadata only; runtime behavior not verified",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": null,
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "Assembly-CSharp.dll metadata v39; TestAccount commit 2050b6d806ae281990d0b06bab1204f63d7e9322",
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "2026-11-29",
+      "sourceReferences": [
+        "SRC-GRE-D03-TESTACCOUNT-2050B6D8",
+        "SRC-GRE-AUDIT-D03-TESTACCOUNT-2050B6D8"
+      ],
+      "evidence": [
+        "GRE Audit 04, section 3, type #286: DissonanceType declares the category labels; the section also lists DissonantBoostDisplay and DissonanceRemoteData fields.",
+        "GRE Audit 04, section 3, type #289: DissonanceManager declares boost and selected-run state; DissonanceBoost methods and fields are listed in the same section."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This candidate records declarations in the inspected metadata only; it does not establish live runtime behavior.",
+        "Metadata format v39 is not a verified game release version; applicable game version is unknown.",
+        "Names and method declarations do not establish formulas, activation rules, units, stacking, or execution order.",
+        "Decoded numeric assignments are intentionally excluded because the audit classifies them as DECODED_CANDIDATE.",
+        "The metadata does not establish bonus percentages, max-wave values, research scaling, echo-mode behavior, category restrictions, or live remote-config values."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "metadataSourcePath": "GRE/1/03_battle_conditions.md",
+        "metadataJsonPath": "GRE/1/03_battle_conditions.json",
+        "auditSourcePath": "GRE/AUDIT/04_domain_03_battle_conditions.md",
+        "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+        "metadataFormatVersion": "v39",
+        "typeIndex": 286,
+        "typeIndices": [
+          286,
+          287,
+          288,
+          284,
+          289
+        ],
+        "selectedTypeEvidence": [
+          {
+            "typeIndex": 286,
+            "name": "DissonanceType",
+            "token": "0x02000120",
+            "offset": 8839156,
+            "fields": [
+              "value__",
+              "None",
+              "Attack",
+              "Defense",
+              "Utility",
+              "UltimateWeapon"
+            ],
+            "methods": [],
+            "propertyCount": 0
+          },
+          {
+            "typeIndex": 287,
+            "name": "DissonantBoostDisplay",
+            "token": "0x02000121",
+            "offset": 8839232,
+            "fields": [
+              "value__",
+              "BoostPlusEcho",
+              "BoostOnly",
+              "EchoOnly"
+            ],
+            "methods": [],
+            "propertyCount": 0
+          },
+          {
+            "typeIndex": 288,
+            "name": "DissonanceRemoteData",
+            "token": "0x02000122",
+            "offset": 8839308,
+            "fields": [
+              "maxWave",
+              "attackBonus",
+              "defenseBonus",
+              "utilityBonus",
+              "ultimateBonus"
+            ],
+            "methods": [],
+            "propertyCount": 0
+          },
+          {
+            "typeIndex": 284,
+            "name": "DissonanceBoost",
+            "token": "0x0200011d",
+            "offset": 8839004,
+            "fields": [
+              "waveReached",
+              "_researchIndex",
+              "_bonus",
+              "_maxWave",
+              "_globalBonusCache",
+              "_cachedForTier",
+              "ValueChanged"
+            ],
+            "methods": [
+              "get_WaveReached",
+              "get_ResearchIndex",
+              "add_ValueChanged",
+              "remove_ValueChanged",
+              ".ctor",
+              "GetValue",
+              "GetValueWithoutLab",
+              "GetResearchBonus",
+              "GetWaveReached",
+              "IsMaxed",
+              "SetRecord",
+              "SetBonus",
+              "SetMaxWave",
+              "CalculateGlobalBonus",
+              "ResearchBonus"
+            ],
+            "propertyCount": 2
+          },
+          {
+            "typeIndex": 289,
+            "name": "DissonanceManager",
+            "token": "0x0200011f",
+            "offset": 8839384,
+            "fields": [
+              "<Instance>k__BackingField",
+              "dissonanceInfoWindowPrefab",
+              "damageBoost",
+              "healthBoost",
+              "coinBoost",
+              "ultDamageBoost",
+              "dissonantBoostDisplay",
+              "infoShownOnce",
+              "dissonantRunActive",
+              "selectedDissonance",
+              "_newRecord",
+              "OnSelectedDissonanceChanged"
+            ],
+            "methods": [
+              "get_Instance",
+              "set_Instance",
+              "get_Active",
+              "set_Active",
+              "get_IsUnlocked",
+              "get_NewRecord",
+              "get_DamageBoost",
+              "get_HealthBoost",
+              "get_CoinBoost",
+              "get_UltDamageBoost",
+              "get_IsAttackDisabled",
+              "get_IsDefenseDisabled",
+              "get_IsUtilityDisabled",
+              "get_IsUltimateWeaponDisabled",
+              "get_SelectedDissonance",
+              "set_SelectedDissonance",
+              "add_OnSelectedDissonanceChanged",
+              "remove_OnSelectedDissonanceChanged",
+              "Awake",
+              "UpdateFromRemoteData",
+              "StartDissonantRun",
+              "SetRecord",
+              "ConsumeNewRecord",
+              "GetBoost",
+              "GetBoostValue",
+              "GetBoostLocalizationNumber",
+              "GetTabLocalizationNumber",
+              "GetSelectedBoostValue",
+              "OpenDissonanceInfoWindow",
+              ".ctor"
+            ],
+            "propertyCount": 13
+          }
+        ]
+      },
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-D03-TESTACCOUNT-2050B6D8",
+          "sourceName": "GRE Domain 03 Battle Conditions metadata export",
+          "sourceType": "UNKNOWN",
+          "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/1/03_battle_conditions.md and GRE/1/03_battle_conditions.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39",
+          "metadataFormatVersion": "v39",
+          "branchRef": "TestAccount",
+          "inspectedCommit": "2050b6d806ae281990d0b06bab1204f63d7e9322",
+          "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-29",
+          "gameVersion": null,
+          "sourceRecord": {
+            "relativePath": "GRE/1/03_battle_conditions.md",
+            "rawMarkdown": "# Battle Conditions\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n## DissonanceBoost\nType #284, offset `0x86df5c`. Fields: 7; methods: 15; properties: 2.\nMethods: `GetValue`, `GetValueWithoutLab`, `GetResearchBonus`, `GetWaveReached`, `IsMaxed`, `SetRecord`, `SetBonus`, `SetMaxWave`, `CalculateGlobalBonus`, `ResearchBonus`\n\n\n## DissonanceType\nType #286, offset `0x86dff4`. Fields: 6; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = 0`, `Attack = 1`, `Defense = 2`, `Utility = 3`, `UltimateWeapon = 4`\n\n\n## DissonantBoostDisplay\nType #287, offset `0x86e040`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `BoostPlusEcho = 0`, `BoostOnly = 1`, `EchoOnly = 2`\n\n\n## DissonanceRemoteData\nType #288, offset `0x86e08c`. Fields: 5; methods: 0; properties: 0.\nMethods: none selected\n\n\n## DissonanceManager\nType #289, offset `0x86e0d8`. Fields: 12; methods: 30; properties: 13.\nMethods: `Awake`, `UpdateFromRemoteData`, `StartDissonantRun`, `SetRecord`, `ConsumeNewRecord`, `GetBoost`, `GetBoostValue`, `GetBoostLocalizationNumber`, `GetTabLocalizationNumber`, `GetSelectedBoostValue`, `OpenDissonanceInfoWindow`\n"
+          },
+          "limitations": [
+            "Metadata format v39 is not a verified game release version.",
+            "The metadata export does not establish runtime behavior or method-body logic.",
+            "Original binary attribution and redistribution rights are not established in the audit."
+          ]
+        },
+        {
+          "sourceId": "SRC-GRE-AUDIT-D03-TESTACCOUNT-2050B6D8",
+          "sourceName": "GRE Audit 04 — Domain 03: Battle Conditions",
+          "sourceType": "UNKNOWN",
+          "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/AUDIT/04_domain_03_battle_conditions.md",
+          "sourceVersion": "Audit of Assembly-CSharp.dll metadata v39",
+          "metadataFormatVersion": "v39",
+          "branchRef": "TestAccount",
+          "inspectedCommit": "2050b6d806ae281990d0b06bab1204f63d7e9322",
+          "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-29",
+          "gameVersion": null,
+          "sourceRecord": {
+            "relativePath": "GRE/AUDIT/04_domain_03_battle_conditions.md",
+            "rawMarkdown": "## 3. Dissonance subsystem\n\nThe domain contains:\n- `DissonanceType`\n- `DissonantBoostDisplay`\n- `DissonanceRemoteData`\n- `DissonanceBoost`\n- `DissonanceManager`\n- related UI and icon types.\n\n### DissonanceType\n\nDeclared labels:\n- `None`\n- `Attack`\n- `Defense`\n- `Utility`\n- `UltimateWeapon`\n\nCandidate decoded values: 0–4 in the listed order.\n\n### DissonantBoostDisplay\n\nDeclared labels:\n- `BoostPlusEcho`\n- `BoostOnly`\n- `EchoOnly`\n\nCandidate decoded values: 0–2 in the listed order.\n\n### DissonanceRemoteData\n\nFields:\n- `maxWave`\n- `attackBonus`\n- `defenseBonus`\n- `utilityBonus`\n- `ultimateBonus`\n\n### DissonanceBoost\n\nFields include `waveReached`, `_researchIndex`, `_bonus`, `_maxWave`, and cached values. Methods include:\n- `GetValue(int tier)`\n- `GetValueWithoutLab(int tier)`\n- `GetResearchBonus(int tier)`\n- `GetWaveReached()`\n- `IsMaxed()`\n- `SetRecord`\n- `SetBonus`\n- `SetMaxWave`\n- `CalculateGlobalBonus`\n- `ResearchBonus(int tier)`\n\n### DissonanceManager\n\nFields include:\n- `damageBoost`\n- `healthBoost`\n- `coinBoost`\n- `ultDamageBoost`\n- `dissonantBoostDisplay`\n- `dissonantRunActive`\n- `selectedDissonance`\n- `_newRecord`\n\nMethods include `UpdateFromRemoteData`, `StartDissonantRun`, `GetBoost`, `GetBoostValue`, and `GetSelectedBoostValue`.\n\n**VERIFIED:** the declaration model distinguishes Dissonance categories, boost objects, remote data fields, research-related methods, and selected/run state.\n\n**INFERRED:** Dissonance has per-category boost values and a wave-related record/max-wave dimension. Research contributes through separate method declarations.\n\n**NOT ESTABLISHED:** actual bonus percentages, max-wave values, research scaling, whether the “echo” modes add or replace bonuses, category restrictions, and the runtime rules for starting a Dissonant run. The remote values and method bodies are unavailable.\n"
+          },
+          "limitations": [
+            "Audit status is content reviewed; behavioral verification incomplete.",
+            "Audit interpretations are limited to the inspected metadata declarations."
+          ]
+        }
+      ],
+      "resolvedConflicts": [],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "2050b6d806ae281990d0b06bab1204f63d7e9322",
+        "retrievedAt": "2026-11-29"
+      },
+      "stagingStatus": "PENDING_REVIEW"
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-D03-CAND-GRE-D03-DISSONANCE-STRUCTURE-001",
+      "decision": "APPROVE",
+      "reviewer": "gamesloricca-afk",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE strictly for declared Dissonance enum members, data fields, boost/manager fields and method declarations. Does not assert actual boost percentages, max-wave values, research scaling, echo behavior, category restrictions, or live remote configuration.",
+      "canonical": {
+        "claimId": "CLM-D03-BC-002",
+        "domain": "battle-conditions",
+        "subject": "Dissonance metadata declarations",
+        "claim": "The inspected GRE metadata declares DissonanceType members None, Attack, Defense, Utility, and UltimateWeapon; DissonantBoostDisplay members BoostPlusEcho, BoostOnly, and EchoOnly; DissonanceRemoteData fields maxWave, attackBonus, defenseBonus, utilityBonus, and ultimateBonus; and DissonanceBoost/DissonanceManager fields and method declarations.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "GRE Audit 04, section 3, types #284 and #286–289: DissonanceType declares the five category labels; DissonantBoostDisplay declares the three display labels; DissonanceRemoteData declares maxWave and four bonus fields; DissonanceBoost and DissonanceManager declare the documented boost, research, selected-run state, and related methods. Verification scope is limited to declarations in the inspected metadata artifact.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-D03-TESTACCOUNT-2050B6D8": "OTHER",
+          "SRC-GRE-AUDIT-D03-TESTACCOUNT-2050B6D8": "OTHER"
+        },
+        "limitations": [
+          "VERIFIED only as declarations in the inspected GRE metadata artifact; this is not proof of current live-game behavior.",
+          "Metadata format v39 is not a verified game release version; applicable game version is unknown.",
+          "Actual bonus percentages, max-wave values, research scaling, echo-mode behavior, category restrictions, and current remote-config values are not established.",
+          "Decoded numeric enum assignments were excluded because the GRE audit classifies them as DECODED_CANDIDATE."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-11-30T10:34:06.657Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 2,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D03-BC-001",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-BC-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-BC-001",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "Heat and Overheat metadata record declarations",
+        "claim": "The inspected GRE metadata declares HeatDefinition fields IsOverheat, ConditionIndex, ActivationWave, and Levels; Entry fields ConditionIndex, DisplayLevel, and ActivationWave; and BattleConditionsSnapshot fields HeatEntries and OverheatEntries.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "8028af1fe409ba7d906208be626d1e53d1b00e172e05bcf9c15839e329d28792"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 0
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D03-BC-002",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-BC-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-BC-002",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "Dissonance metadata declarations",
+        "claim": "The inspected GRE metadata declares DissonanceType members None, Attack, Defense, Utility, and UltimateWeapon; DissonantBoostDisplay members BoostPlusEcho, BoostOnly, and EchoOnly; DissonanceRemoteData fields maxWave, attackBonus, defenseBonus, utilityBonus, and ultimateBonus; and DissonanceBoost/DissonanceManager fields and method declarations.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "2924e3e63fce578b71cd40e647c571c08d03d95edb92578985c6e3ba85664af6"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      }
+    }
+  ]
+}
