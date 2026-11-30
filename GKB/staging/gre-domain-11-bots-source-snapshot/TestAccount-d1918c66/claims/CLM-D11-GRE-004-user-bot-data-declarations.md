@@ -1,7 +1,7 @@
 # Claim — UserBotData and UserSynchronicityData declarations
 
 - Claim ID: `CLM-D11-GRE-004`
-- Domain: `11 — Bots`
+- Domain: 11 — Bots
 - Subject: UserBotData and UserSynchronicityData member declarations
 - Claim type: OBJECTIVE
 - Verification status: VERIFIED (source-scoped; data-model declarations only)
