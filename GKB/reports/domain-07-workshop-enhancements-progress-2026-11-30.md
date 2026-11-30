@@ -67,9 +67,14 @@ SDK sources and tests reviewed:
 - `src/save/catalogs/indexes.data.ts`
 - `src/data/workshop/costs.ts`
 - `src/data/workshop/discounted-costs.ts`
+- `src/data/workshop/enhancement-costs.json`
 - `src/data/workshop/enhancement-progress-definitions.ts`
+- `src/mechanics/effective-paths/enhancement-costs.ts`
 - `tests/data/workshop-cost-bounds.test.ts`
 - `tests/data/workshop-cost-conventions.test.ts`
+- `tests/data/enhancement-ladders.test.ts`
+- `tests/knowledge/enhancement-cost-curves.test.ts`
+- `tests/mechanics/effective-paths-enhancement-costs.test.ts`
 
 The SDK catalog describes 18 enhancement records, six in each of Attack, Defense, and Utility. Its shorthand labels and catalog metadata are model/source facts, not independent confirmation of the current live client. SDK `readAgainstVersion: v28.3.0` remains source context and was not mapped to Samantha `applicableGameVersion`.
 
@@ -103,7 +108,7 @@ The SDK save-catalog index assertions were not promoted as game binary offsets. 
 ### GRE — 4 claims
 
 - `CLM-D07-GRE-001` — Main enhancement stat, cost, level, tier, multi-buy, preset, and multiplier field declarations.
-- `CLM-D07-GRE-002` — Main enhancement cost-calculation, unlock, category purchase, and respec method declarations, including the extracted `CalculateEnhancementCosts` signature.
+- `CLM-D07-GRE-002` — Main enhancement-specific cost-calculation, unlock, category purchase, and respec method declarations. The GRE audit also lists `CalculateEnhancementCosts`, but that general method was not separately promoted in this canonical claim.
 - `CLM-D07-GRE-003` — PlayerData enhancement progression, tier-unlock, spending, buy-multiplier, and preset field declarations.
 - `CLM-D07-GRE-004` — candidate decoded values of 6 for each Attack/Defense/Utility enhancement-count constant; status `HYPOTHESIS`.
 
