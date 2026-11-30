@@ -328,7 +328,7 @@
       "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE / INTERNAL METADATA — resistanceConditionIndex = 2 is an internal SDK condition index, not a player-facing mechanic value. Preserve it in source evidence, not canonical gameplay knowledge."
+      "note": "INSUFFICIENT_EVIDENCE — resistanceConditionIndex = 2 is an internal SDK condition index, not a player-facing mechanic value; preserve it as implementation metadata only."
     },
     {
       "stagingRecordId": "sdk-graph-node-000095-assertion-006",
@@ -349,7 +349,7 @@
       "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE / INTERNAL METADATA — protectorLabResearchIndex = 123 is an internal SDK lab research index, not a player-facing mechanic value. Defer to source/adapter documentation."
+      "note": "INSUFFICIENT_EVIDENCE — protectorLabResearchIndex = 123 is an internal SDK research-table index; the corresponding research identity is not independently cross-referenced here."
     }
   ]
 }
