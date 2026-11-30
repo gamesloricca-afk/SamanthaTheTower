@@ -66,213 +66,45 @@
     },
     {
       "stagingRecordId": "sdk-graph-node-000212-assertion-001",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-001",
-        "domain": "battle-conditions",
-        "subject": "battleCondition.elsReduction",
-        "claim": "TheTowerSDK@0.14.1 records `battleCondition.elsReduction.definedName` = \"Skip Reduction - Subtract\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000212. Assertion: battleCondition.elsReduction.definedName = \"Skip Reduction - Subtract\". Node context: The SDK battle-condition model records the definition name for the ELS Reduction condition; the SDK itself does not independently validate live behavior.. Source origin=code; source reference=SDK battle-condition model; independent validation not recorded; upstream assertion verification=unverified.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (SDK battle-condition model; independent validation not recorded)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/meta-game.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; sourceVersion:v28.3",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: SDK battle-condition model; independent validation not recorded.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-001"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000212-assertion-002",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-002",
-        "domain": "battle-conditions",
-        "subject": "battleCondition.elsReduction",
-        "claim": "TheTowerSDK@0.14.1 records `battleCondition.elsReduction.tierTableName` = \"ELS Reduction\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000212. Assertion: battleCondition.elsReduction.tierTableName = \"ELS Reduction\". Node context: The SDK tier data uses ELS Reduction as the tier-table display name for the same condition represented by the SDK definition name.. Source origin=code; source reference=thetowersdk/data TIER_DATA, TIER_BATTLE_CONDITION_DEFINITIONS; upstream assertion verification=not supplied.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data TIER_DATA, TIER_BATTLE_CONDITION_DEFINITIONS)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/meta-game.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: thetowersdk/data TIER_DATA, TIER_BATTLE_CONDITION_DEFINITIONS.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-001"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000220-assertion-001",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE only as a source-scoped fact about the pinned TheTowerSDK implementation. Explicitly preserve the source-code v29 label versus graph assertion readAgainstVersion v28.3.0 mismatch. Do not assert live-game behavior or assign a game version. Verification status remains EXTERNAL-UNVERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-017",
-        "domain": "battle-conditions",
-        "subject": "SDK tournament heat model — leagues with heat",
-        "claim": "In TheTowerSDK@0.14.1, the tournament-heat implementation counts six league profiles as having heat. This is a statement about the pinned SDK model only: its source comments label the model v29, while the corresponding graph assertion records readAgainstVersion v28.3.0; the applicable game version and live-game behavior remain unresolved.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned TheTowerSDK source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a: src/data/tournaments/data.ts builds seven profiles with hasHeat set to league !== 'Copper'; src/mechanics/battle-conditions/tournament-heat-bc.ts uses those profiles. The knowledge-graph assertion for tournament.heat.leaguesWithHeat has value 6 and provenance readAgainstVersion v28.3.0. Source comments in the implementation label Mythic/v29 behavior. This evidence establishes the SDK implementation and the provenance discrepancy, not in-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 source implementation and knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/battle-conditions",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source-code label v29; graph assertion readAgainstVersion v28.3.0",
-        "provenanceLimitations": [
-          "This claim records the pinned SDK implementation only; SDK code and tests are not independent proof of live-game behavior.",
-          "The source code labels the tournament heat model v29, but the corresponding graph assertion provenance records readAgainstVersion v28.3.0. Preserve both contexts without choosing a game version.",
-          "SDK package version 0.14.1 is not a game version; applicableGameVersion remains null."
-        ],
-        "limitations": [
-          "Do not generalize this SDK implementation fact to live game behavior.",
-          "The source code's v29 labeling conflicts with graph assertion provenance readAgainstVersion v28.3.0. Do not assign this value to either game version or treat it as live-game truth until independently corroborated."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-001"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000220-assertion-002",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE only as a source-scoped fact about the pinned TheTowerSDK implementation. Explicitly preserve the source-code v29 label versus graph assertion readAgainstVersion v28.3.0 mismatch. Do not assert live-game behavior or assign a game version. Verification status remains EXTERNAL-UNVERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-018",
-        "domain": "battle-conditions",
-        "subject": "SDK tournament heat model — ramp at wave 0",
-        "claim": "In TheTowerSDK@0.14.1, the tournament-heat helper returns a 5% heat ramp at wave 0 for a league with heat (the Legend profile). This describes the pinned SDK implementation only; its source comments label the model v29, while the corresponding graph assertion records readAgainstVersion v28.3.0, so game-version applicability remains unresolved.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a: TOURNAMENT_HEAT_WAVE_TABLE begins at wave 0 with t11=95 and t14=95; getHeatRampPercent returns 100 - getHeatEffectivenessPercent; tests/mechanics/tournament-heat-claims.test.ts asserts ramp values are the complement of effectiveness and monotonic. The graph assertion rampPercentAtWave0=5 records readAgainstVersion v28.3.0, while source comments label the model v29. This is SDK implementation evidence only.",
-        "sourceName": "TheTowerSDK 0.14.1 source implementation and knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/battle-conditions",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source-code label v29; graph assertion readAgainstVersion v28.3.0",
-        "provenanceLimitations": [
-          "This claim records the pinned SDK implementation only; SDK code and tests are not independent proof of live-game behavior.",
-          "The source code labels the tournament heat model v29, but the corresponding graph assertion provenance records readAgainstVersion v28.3.0. Preserve both contexts without choosing a game version.",
-          "SDK package version 0.14.1 is not a game version; applicableGameVersion remains null."
-        ],
-        "limitations": [
-          "Do not generalize this SDK implementation fact to live game behavior.",
-          "SDK test results validate the SDK's own model, not game runtime. Preserve the v29 code label and v28.3.0 graph provenance mismatch; do not set applicableGameVersion."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-001"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000220-assertion-003",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE only as a source-scoped fact about the pinned TheTowerSDK implementation. Explicitly preserve the source-code v29 label versus graph assertion readAgainstVersion v28.3.0 mismatch. Do not assert live-game behavior or assign a game version. Verification status remains EXTERNAL-UNVERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-019",
-        "domain": "battle-conditions",
-        "subject": "SDK tournament heat model — ramp at wave 1000",
-        "claim": "In TheTowerSDK@0.14.1, the tournament-heat helper returns a 95% heat ramp at wave 1000 for a league with heat (the Legend profile). This describes the pinned SDK implementation only; its source comments label the model v29, while the corresponding graph assertion records readAgainstVersion v28.3.0, so game-version applicability remains unresolved.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a: TOURNAMENT_HEAT_WAVE_TABLE ends at wave 1000 with t11=20 and t14=5; getHeatRampPercent returns 100 - getHeatEffectivenessPercent. tests/mechanics/tournament-heat-claims.test.ts asserts heat ramp is the complement of the resistance-effectiveness curve. The graph assertion rampPercentAtWave1000=95 records readAgainstVersion v28.3.0, while source comments label the model v29. This is SDK implementation evidence only.",
-        "sourceName": "TheTowerSDK 0.14.1 source implementation and knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/battle-conditions",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source-code label v29; graph assertion readAgainstVersion v28.3.0",
-        "provenanceLimitations": [
-          "This claim records the pinned SDK implementation only; SDK code and tests are not independent proof of live-game behavior.",
-          "The source code labels the tournament heat model v29, but the corresponding graph assertion provenance records readAgainstVersion v28.3.0. Preserve both contexts without choosing a game version.",
-          "SDK package version 0.14.1 is not a game version; applicableGameVersion remains null."
-        ],
-        "limitations": [
-          "Do not generalize this SDK implementation fact to live game behavior.",
-          "SDK test results validate the SDK's own model, not game runtime. Preserve the v29 code label and v28.3.0 graph provenance mismatch; do not set applicableGameVersion."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-001"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000220-assertion-004",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE only as a source-scoped fact about the pinned TheTowerSDK implementation. Explicitly preserve the source-code v29 label versus graph assertion readAgainstVersion v28.3.0 mismatch. Do not assert live-game behavior or assign a game version. Verification status remains EXTERNAL-UNVERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-020",
-        "domain": "battle-conditions",
-        "subject": "SDK tournament heat model — wave breakpoint table size",
-        "claim": "TheTowerSDK@0.14.1 defines a tournament heat effectiveness table with 19 wave breakpoints. This describes the pinned SDK source only; its source comments label the model v29, while the corresponding graph assertion records readAgainstVersion v28.3.0, so game-version applicability remains unresolved.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a: src/mechanics/battle-conditions/tournament-heat-bc.ts declares TOURNAMENT_HEAT_WAVE_TABLE as 19 explicit wave rows from 0 through 1000. The corresponding graph assertion tournament.heat.waveBreakpointCount=19 records readAgainstVersion v28.3.0; the implementation comments label tournament heat as v29. This is a source-code structure fact, not a verified game mechanic.",
-        "sourceName": "TheTowerSDK 0.14.1 source implementation and knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/battle-conditions",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source-code label v29; graph assertion readAgainstVersion v28.3.0",
-        "provenanceLimitations": [
-          "This claim records the pinned SDK implementation only; SDK code and tests are not independent proof of live-game behavior.",
-          "The source code labels the tournament heat model v29, but the corresponding graph assertion provenance records readAgainstVersion v28.3.0. Preserve both contexts without choosing a game version.",
-          "SDK package version 0.14.1 is not a game version; applicableGameVersion remains null."
-        ],
-        "limitations": [
-          "Do not generalize this SDK implementation fact to live game behavior.",
-          "A breakpoint count describes the SDK's table, not necessarily the current game. Preserve the v29 code label and v28.3.0 graph provenance mismatch; do not set applicableGameVersion."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-001"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000220-assertion-005",
@@ -1357,137 +1189,31 @@
     },
     {
       "stagingRecordId": "sdk-graph-node-000234-assertion-003",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-003",
-        "domain": "battle-conditions",
-        "subject": "dissonance",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.echoLabCount` = 4. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000234. Assertion: dissonance.echoLabCount = 4. Node context: The SDK reference model counts four Dissonant Echo labs from its LAB_CATALOG. This establishes the SDK catalog's count only, not live-game availability or effects.. Source origin=code; source reference=SDK reference model; independent validation not recorded; upstream assertion verification=unverified.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (SDK reference model; independent validation not recorded)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: SDK reference model; independent validation not recorded.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000234-assertion-004",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE: independent corroboration found in Tech Tree Games' official v28.0.0 patch notes. Publish only as a historical v28.0.0 fact; preserve the original SDK graph community-origin assertion as source context.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-021",
-        "domain": "battle-conditions",
-        "subject": "Dissonance unlock milestone — Tier 4 Wave 90",
-        "claim": "Tech Tree Games' official v28.0.0 patch notes state that Dissonance unlocks at Tier 4 Wave 90. This is a version-scoped historical unlock requirement, not a claim that the requirement has remained unchanged in every later version.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "VERIFIED",
-        "applicableGameVersion": "v28.0.0",
-        "evidence": "Official Tech Tree Games v28.0.0 patch notes, section 'Dissonant Runs', state: 'Dissonance is unlocked at Tier 4 Wave 90.' The same statement appears in the update's Dissonant Runs description. This direct developer release note corroborates the SDK graph's community-origin unlockTier=4 and unlockWave=90 assertions.",
-        "sourceName": "Tech Tree Games — official v28.0.0 patch notes",
-        "sourceType": "OTHER",
-        "sourceReference": "https://techtreegames.zendesk.com/hc/en-us/articles/50090926690715-v28-0-0-Patch-Notes-2026-04-07",
-        "sourceVersion": "The Tower v28.0.0; official patch notes dated 2026-04-07 (updated 2026-05-08)",
-        "provenanceLimitations": [
-          "The original SDK graph assertion is preserved in sourceRecord, including its original community/code origin and readAgainstVersion context.",
-          "The verification scope is the official v28.0.0 patch-note statement; this does not establish that later game versions retain the same requirement."
-        ],
-        "limitations": [
-          "This verifies the requirement announced for v28.0.0 only; do not infer that later versions could not change the milestone."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000234-assertion-005",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE: independent corroboration found in Tech Tree Games' official v28.0.0 patch notes. Publish only as a historical v28.0.0 fact; preserve the original SDK graph community-origin assertion as source context.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-022",
-        "domain": "battle-conditions",
-        "subject": "Dissonant Echo lab unlock milestone — Tier 17 Wave 60",
-        "claim": "Tech Tree Games' official v28.0.0 patch notes state that four Dissonant Echo labs unlock at Tier 17 Wave 60, one for each workshop type: Attack, Defense, Utility, and Ultimate Weapon. This is a version-scoped historical unlock requirement.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "VERIFIED",
-        "applicableGameVersion": "v28.0.0",
-        "evidence": "Official Tech Tree Games v28.0.0 patch notes, section 'Dissonant Runs', state that at Tier 17, Wave 60 players unlock four Dissonant Echo labs for each workshop type (Attack, Defense, Utility, Ultimate Weapon).",
-        "sourceName": "Tech Tree Games — official v28.0.0 patch notes",
-        "sourceType": "OTHER",
-        "sourceReference": "https://techtreegames.zendesk.com/hc/en-us/articles/50090926690715-v28-0-0-Patch-Notes-2026-04-07",
-        "sourceVersion": "The Tower v28.0.0; official patch notes dated 2026-04-07 (updated 2026-05-08)",
-        "provenanceLimitations": [
-          "The original SDK graph assertion is preserved in sourceRecord, including its original community/code origin and readAgainstVersion context.",
-          "The verification scope is the official v28.0.0 patch-note statement; this does not establish that later game versions retain the same requirement."
-        ],
-        "limitations": [
-          "This verifies the requirement announced for v28.0.0 only; do not infer that later versions could not change the milestone."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000235-assertion-001",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-004",
-        "domain": "battle-conditions",
-        "subject": "dissonance.boost",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.boost.exponent` = 1.75. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000235. Assertion: dissonance.boost.exponent = 1.75. Node context: The SDK reference model defines the exponent used in its per-tier Dissonance boost calculation. This is a statement about the pinned SDK model only.. Source origin=code; source reference=SDK reference model; independent validation not recorded; upstream assertion verification=unverified.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (SDK reference model; independent validation not recorded)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: SDK reference model; independent validation not recorded.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000235-assertion-002",
@@ -1498,479 +1224,94 @@
     },
     {
       "stagingRecordId": "sdk-graph-node-000235-assertion-003",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE only as EXTERNAL-UNVERIFIED: an independent community reference cross-checks the SDK graph's 5,000-wave cap. Preserve the community provenance and version limitations; do not claim official verification.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-023",
-        "domain": "battle-conditions",
-        "subject": "Dissonance boost cap wave — community-reported 5,000-wave ceiling",
-        "claim": "Tower Hub's Dissonance reference states that reaching Wave 5,000 caps the Dissonance boost at 5x for Attack, Defense, and Ultimate Weapons, and 3x for Utility. Tower Hub identifies itself as an unofficial fan project and says its figures were cross-checked against decoded save data and the community Fandom wiki; this remains EXTERNAL-UNVERIFIED.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Tower Hub Dissonance page (last verified 2026-07-29), section 'Dissonant Boost', states Wave 5,000 caps boosts at 5x for Attack, Defense and Ultimate Weapons and 3x for Utility. Its source note says numbers and mechanics were cross-checked against decoded save data and the community Fandom wiki. This independently corroborates the SDK graph's community-origin capWave=5000 assertion, but is not an official developer source.",
-        "sourceName": "Tower Hub — Dissonance community reference",
-        "sourceType": "OTHER",
-        "sourceReference": "https://www.tower-hub.com/wiki/system/dissonance",
-        "sourceVersion": "Community reference last verified 2026-07-29; SDK graph assertion readAgainstVersion v28.3.0",
-        "provenanceLimitations": [
-          "The original SDK graph assertion is preserved in sourceRecord, including its original community/code origin and readAgainstVersion context.",
-          "This is independent community corroboration, not official developer verification."
-        ],
-        "limitations": [
-          "Unofficial community reference, not an official developer source. The SDK graph's underlying community guide is dated 2026-08 and tagged readAgainstVersion v28.3.0; Tower Hub's last-verified date is 2026-07-29. Preserve these source/version contexts and do not promote to VERIFIED without an authoritative game source."
-        ],
-        "relatedClaims": [
-          "CLM-D03-SDK-BC-004"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000236-assertion-001",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-005",
-        "domain": "battle-conditions",
-        "subject": "dissonance.Attack",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.Attack.boostsStat` = \"damage\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000236. Assertion: dissonance.Attack.boostsStat = \"damage\". Node context: The SDK Dissonance reference model maps each disabled category to a boosted stat and an associated Dissonant Echo research index. The graph also lists a community guide as contextual corroboration; no independent game verification is claimed.. Source origin=code; source reference=Versioned SDK reference model; independent validation not recorded; upstream assertion verification=not supplied.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (Versioned SDK reference model; independent validation not recorded)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: Versioned SDK reference model; independent validation not recorded.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000236-assertion-002",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-006",
-        "domain": "battle-conditions",
-        "subject": "dissonance.Defense",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.Defense.boostsStat` = \"health\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000236. Assertion: dissonance.Defense.boostsStat = \"health\". Node context: The SDK Dissonance reference model maps each disabled category to a boosted stat and an associated Dissonant Echo research index. The graph also lists a community guide as contextual corroboration; no independent game verification is claimed.. Source origin=code; source reference=Versioned SDK reference model; independent validation not recorded; upstream assertion verification=not supplied.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (Versioned SDK reference model; independent validation not recorded)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: Versioned SDK reference model; independent validation not recorded.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000236-assertion-003",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-007",
-        "domain": "battle-conditions",
-        "subject": "dissonance.Utility",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.Utility.boostsStat` = \"coin\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000236. Assertion: dissonance.Utility.boostsStat = \"coin\". Node context: The SDK Dissonance reference model maps each disabled category to a boosted stat and an associated Dissonant Echo research index. The graph also lists a community guide as contextual corroboration; no independent game verification is claimed.. Source origin=code; source reference=Versioned SDK reference model; independent validation not recorded; upstream assertion verification=not supplied.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (Versioned SDK reference model; independent validation not recorded)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: Versioned SDK reference model; independent validation not recorded.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000236-assertion-004",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-008",
-        "domain": "battle-conditions",
-        "subject": "dissonance.UltimateWeapon",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.UltimateWeapon.boostsStat` = \"ultimateWeaponDamage\". This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000236. Assertion: dissonance.UltimateWeapon.boostsStat = \"ultimateWeaponDamage\". Node context: The SDK Dissonance reference model maps each disabled category to a boosted stat and an associated Dissonant Echo research index. The graph also lists a community guide as contextual corroboration; no independent game verification is claimed.. Source origin=code; source reference=Versioned SDK reference model; independent validation not recorded; upstream assertion verification=not supplied.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (Versioned SDK reference model; independent validation not recorded)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: Versioned SDK reference model; independent validation not recorded.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000236-assertion-005",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-009",
-        "domain": "battle-conditions",
-        "subject": "dissonance.Attack",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.Attack.echoResearchIndex` = 239. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000236. Assertion: dissonance.Attack.echoResearchIndex = 239. Node context: The SDK Dissonance reference model maps each disabled category to a boosted stat and an associated Dissonant Echo research index. The graph also lists a community guide as contextual corroboration; no independent game verification is claimed.. Source origin=code; source reference=Versioned SDK reference model; independent validation not recorded; upstream assertion verification=not supplied.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (Versioned SDK reference model; independent validation not recorded)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: Versioned SDK reference model; independent validation not recorded.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000236-assertion-006",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-010",
-        "domain": "battle-conditions",
-        "subject": "dissonance.Defense",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.Defense.echoResearchIndex` = 240. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000236. Assertion: dissonance.Defense.echoResearchIndex = 240. Node context: The SDK Dissonance reference model maps each disabled category to a boosted stat and an associated Dissonant Echo research index. The graph also lists a community guide as contextual corroboration; no independent game verification is claimed.. Source origin=code; source reference=Versioned SDK reference model; independent validation not recorded; upstream assertion verification=not supplied.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (Versioned SDK reference model; independent validation not recorded)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: Versioned SDK reference model; independent validation not recorded.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000236-assertion-007",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-011",
-        "domain": "battle-conditions",
-        "subject": "dissonance.Utility",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.Utility.echoResearchIndex` = 238. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000236. Assertion: dissonance.Utility.echoResearchIndex = 238. Node context: The SDK Dissonance reference model maps each disabled category to a boosted stat and an associated Dissonant Echo research index. The graph also lists a community guide as contextual corroboration; no independent game verification is claimed.. Source origin=code; source reference=Versioned SDK reference model; independent validation not recorded; upstream assertion verification=not supplied.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (Versioned SDK reference model; independent validation not recorded)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: Versioned SDK reference model; independent validation not recorded.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000236-assertion-008",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-012",
-        "domain": "battle-conditions",
-        "subject": "dissonance.UltimateWeapon",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.UltimateWeapon.echoResearchIndex` = 241. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000236. Assertion: dissonance.UltimateWeapon.echoResearchIndex = 241. Node context: The SDK Dissonance reference model maps each disabled category to a boosted stat and an associated Dissonant Echo research index. The graph also lists a community guide as contextual corroboration; no independent game verification is claimed.. Source origin=code; source reference=Versioned SDK reference model; independent validation not recorded; upstream assertion verification=not supplied.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (Versioned SDK reference model; independent validation not recorded)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: Versioned SDK reference model; independent validation not recorded.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000236-assertion-009",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-013",
-        "domain": "battle-conditions",
-        "subject": "dissonance.echo",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.echo.benefitPerLevel` = 0.005. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000236. Assertion: dissonance.echo.benefitPerLevel = 0.005. Node context: The SDK lab catalog records the Dissonant Echo per-level step and computed maximum benefit.. Source origin=code; source reference=thetowersdk/data LAB_CATALOG dissonant_echo_*; upstream assertion verification=not supplied.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data LAB_CATALOG dissonant_echo_*)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: thetowersdk/data LAB_CATALOG dissonant_echo_*.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000236-assertion-010",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-014",
-        "domain": "battle-conditions",
-        "subject": "dissonance.echo",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.echo.maxBenefit` = 0.105. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000236. Assertion: dissonance.echo.maxBenefit = 0.105. Node context: The SDK lab catalog records the Dissonant Echo per-level step and computed maximum benefit.. Source origin=code; source reference=thetowersdk/data LAB_CATALOG dissonant_echo_*; upstream assertion verification=not supplied.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (thetowersdk/data LAB_CATALOG dissonant_echo_*)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: thetowersdk/data LAB_CATALOG dissonant_echo_*.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000237-assertion-001",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-015",
-        "domain": "battle-conditions",
-        "subject": "dissonance.echoTierRange",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.echoTierRange.includesTiersAbove` = true. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000237. Assertion: dissonance.echoTierRange.includesTiersAbove = true. Node context: The SDK reference model states that Dissonant Echo includes progress from tiers above the tier currently being evaluated.. Source origin=code; source reference=SDK reference model; independent validation not recorded; upstream assertion verification=not supplied.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (SDK reference model; independent validation not recorded)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: SDK reference model; independent validation not recorded.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000237-assertion-002",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "Reviewed as an atomic Battle Conditions / Dissonance source assertion against the pinned SDK graph and its source compartment. Retained exactly as supplied and classified EXTERNAL-UNVERIFIED; no claim is promoted to VERIFIED. Canonical duplicate guard and validators remain mandatory.",
-      "canonical": {
-        "claimId": "CLM-D03-SDK-BC-016",
-        "domain": "battle-conditions",
-        "subject": "dissonance.echoTierRange",
-        "claim": "TheTowerSDK@0.14.1 records `dissonance.echoTierRange.includesCurrentTier` = false. This is a source-scoped SDK assertion, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "Pinned SDK graph node 000237. Assertion: dissonance.echoTierRange.includesCurrentTier = false. Node context: The SDK reference model excludes the tier currently being evaluated from the Echo contribution; the current tier's direct boost is represented separately.. Source origin=code; source reference=SDK reference model; independent validation not recorded; upstream assertion verification=not supplied.",
-        "sourceName": "TheTowerSDK Knowledge Graph — code source (SDK reference model; independent validation not recorded)",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; readAgainstVersion:v28.3.0",
-        "provenanceLimitations": [
-          "This is a source-scoped assertion from TheTowerSDK@0.14.1, not independent proof of live in-game behavior.",
-          "SDK assertion verification metadata is preserved as upstream context and is not mapped to Samantha VERIFIED.",
-          "SDK package version and graph generated date are not the applicable game version; applicableGameVersion remains null.",
-          "Raw SDK origin 'code' is preserved; no source-origin normalization is performed.",
-          "SDK source reference in the graph: SDK reference model; independent validation not recorded.",
-          "Version context is preserved as source metadata only, not mapped to applicableGameVersion."
-        ],
-        "limitations": [
-          "Do not generalize this assertion beyond the exact SDK source statement and its stated context.",
-          "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching game build."
-        ],
-        "relatedClaims": [
-          "CLM-D03-BC-002"
-        ],
-        "relationships": []
-      }
+      "note": "DEFER from active queue — this reviewed claim was already published and is preserved in its archived batch. Do not reprocess it in the current controlled publish run."
     },
     {
       "stagingRecordId": "sdk-graph-node-000315-assertion-001",
