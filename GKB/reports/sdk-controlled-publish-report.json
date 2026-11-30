@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T23:56:23.624Z",
+  "publishedAt": "2026-11-30T23:57:16.336Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
     "created": 3,
@@ -13,70 +13,70 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D13-SDK-030",
+      "claimId": "CLM-D13-SDK-033",
       "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-030.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-033.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-030",
+        "incomingId": "CLM-D13-SDK-033",
         "domainCandidates": [
           "perks"
         ],
-        "subject": "perk.tradeOff.usesItsOwnLab",
-        "claim": "The pinned SDK routes trade-off perk benefit calculations through the dedicated Improve Trade-off Perks lab.",
+        "subject": "perk.pool.standardShareIsResidual",
+        "claim": "The pinned SDK derives the Standard perk-pool share as the residual after the explicit Ultimate Weapon and Trade-off pool rates.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "perks": "dfbd3699429e741c3fad2d5dacfc740a7eb025ee75eeb0c09fad6feea78392b8"
+          "perks": "9b5e389a90fe10b78ffdf76ee0a6530cee12183a5cef1d7d16e4cd01e76b0a70"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 29
+        "candidateComparisons": 10
       }
     },
     {
       "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D13-SDK-031",
+      "claimId": "CLM-D13-SDK-034",
       "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-031.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-034.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-031",
+        "incomingId": "CLM-D13-SDK-034",
         "domainCandidates": [
           "perks"
         ],
-        "subject": "perk.tradeOff.labScalesThePenaltyToo",
-        "claim": "The pinned SDK models the Improve Trade-off Perks lab as scaling the benefit side only; the trade-off penalty calculation has no lab term.",
+        "subject": "perk.benefitFormula.perksIgnoringBothLabs",
+        "claim": "The pinned SDK benefit model exempts 11 perk indices from both perk-lab scaling paths: indices 4 and 7, plus Ultimate Weapon indices 20–28.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "perks": "ec7cdb0e6b9aa5b31f9e3f6bf15e538adfd9bdfea7ade532013d5a3e04e63454"
+          "perks": "0751e1a0ae7dddf368a3361dbae4539aba146774d7c1e7e2310ebef980b69155"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 9
+        "candidateComparisons": 26
       }
     },
     {
       "index": 2,
       "status": "CREATED",
-      "claimId": "CLM-D13-SDK-032",
+      "claimId": "CLM-D13-SDK-035",
       "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-032.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-035.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-032",
+        "incomingId": "CLM-D13-SDK-035",
         "domainCandidates": [
           "perks"
         ],
-        "subject": "perk.pool.ratesDeclaredAsGameConstants",
-        "claim": "The pinned SDK models two perk-pool draw rates as explicit game constants: Ultimate Weapon and Trade-off.",
+        "subject": "perk.benefitFormula.perksReturningComplement",
+        "claim": "The pinned SDK models four trade-off perk indices (42, 43, 45, and 48) as returning a complement value rather than the raw benefit.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "perks": "483f676f142c1cbe4a38452e406237c1497cb4d9ad70d5b76e56df4045d01f24"
+          "perks": "e696df6864fb8616afa711346b420f5b68af1613d1c8b3291985fefa7d8534e3"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 11
+        "candidateComparisons": 14
       }
     }
   ]
