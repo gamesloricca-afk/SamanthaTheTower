@@ -17,7 +17,7 @@
       "sdkVersion": "0.14.1",
       "publicationDate": null,
       "retrievedAt": "2026-11-30",
-      "evidence": "Graph assertion sdk-graph-node-000095-assertion-006 records thorns.protectorPenaltyPercent = 30 with SDK reference-model provenance. The pinned source defines THORNS_PROTECTOR_BASE_PENALTY_PERCENT = 30 and thornsProtectorMultiplier at lines 167–178; tests/knowledge/tower-thorns.test.ts lines 131–156 assert a 0.70 base multiplier and the lab's effect. The same 30 value repeats in graph node 000098 assertion 006.",
+      "evidence": "Graph assertion sdk-graph-node-000098-assertion-006 records thorns.protectorPenaltyPercent = 30 with SDK reference-model provenance. The pinned source defines THORNS_PROTECTOR_BASE_PENALTY_PERCENT = 30 and thornsProtectorMultiplier at lines 167–178; tests/knowledge/tower-thorns.test.ts lines 131–156 assert a 0.70 base multiplier and the lab's effect. This is the primary 30% SDK model assertion for the open conflict.",
       "limitations": [
         "The raw SDK origin is code/reference-model; this records the SDK's implementation or model, not live-game parity.",
         "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
@@ -54,9 +54,9 @@
   ],
   "sourceRecord": {
     "sourceAssertion": {
-      "subject": "orb",
-      "predicate": "maxTotal",
-      "value": 14,
+      "subject": "thorns",
+      "predicate": "protectorPenaltyPercent",
+      "value": 30,
       "provenance": {
         "origin": "code",
         "ref": "SDK reference model; independent validation not recorded",
@@ -68,15 +68,15 @@
     "sourceNode": null,
     "stagingEnvelope": {
       "stagingVersion": "1.0.0",
-      "stagingId": "sdk-graph-node-000095-assertion-006",
+      "stagingId": "sdk-graph-node-000098-assertion-006",
       "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
-      "sourceNodeStagingId": "sdk-graph-node-000095",
-      "sourceNodeId": "tower.hardCap",
+      "sourceNodeStagingId": "sdk-graph-node-000098",
+      "sourceNodeId": "thorns",
       "sourceAssertionIndex": 5,
-      "subject": "orb",
-      "predicate": "maxTotal",
-      "value": 14,
-      "claimPreview": "maxTotal = 14",
+      "subject": "thorns",
+      "predicate": "protectorPenaltyPercent",
+      "value": 30,
+      "claimPreview": "protectorPenaltyPercent = 30",
       "classificationCandidate": "OBJECTIVE",
       "sourceNodeClaimType": "objective",
       "sourceVerification": "unverified",
@@ -109,9 +109,9 @@
         "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
       },
       "sourceRecord": {
-        "subject": "orb",
-        "predicate": "maxTotal",
-        "value": 14,
+        "subject": "thorns",
+        "predicate": "protectorPenaltyPercent",
+        "value": 30,
         "provenance": {
           "origin": "code",
           "ref": "SDK reference model; independent validation not recorded",
@@ -135,16 +135,16 @@
     "reviewDecision": {
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewNote": "APPROVE as a conflicting source statement only. Preserve the competing value and keep the conflict OPEN; do not select a winner.",
+      "reviewNote": "APPROVE as a source-scoped claim only; preserve EXTERNAL-UNVERIFIED and do not promote SDK model/test evidence to live-game VERIFIED.",
       "claimId": "CLM-D04-TH-007",
       "domain": "combat-mechanics",
       "subject": "TheTowerSDK Protector Thorns penalty model",
       "claim": "TheTowerSDK@0.14.1's thorns implementation defines the base Protector Thorns penalty as 30%; its thornsProtectorMultiplier(0) returns 0.70, and the pinned SDK test asserts that model behavior. This conflicts with a separate wiki-cited 60% statement; no live-game winner is selected.",
       "classification": "OBJECTIVE",
       "reviewedAt": "2026-11-30",
-      "verificationStatus": "CONFLICTING",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
       "applicableGameVersion": null,
-      "evidence": "Graph assertion sdk-graph-node-000095-assertion-006 records thorns.protectorPenaltyPercent = 30 with SDK reference-model provenance. The pinned source defines THORNS_PROTECTOR_BASE_PENALTY_PERCENT = 30 and thornsProtectorMultiplier at lines 167–178; tests/knowledge/tower-thorns.test.ts lines 131–156 assert a 0.70 base multiplier and the lab's effect. The same 30 value repeats in graph node 000098 assertion 006.",
+      "evidence": "Graph assertion sdk-graph-node-000098-assertion-006 records thorns.protectorPenaltyPercent = 30 with SDK reference-model provenance. The pinned source defines THORNS_PROTECTOR_BASE_PENALTY_PERCENT = 30 and thornsProtectorMultiplier at lines 167–178; tests/knowledge/tower-thorns.test.ts lines 131–156 assert a 0.70 base multiplier and the lab's effect. This is the primary 30% SDK model assertion for the open conflict.",
       "sourceName": "TheTowerSDK 0.14.1 — thorns implementation and tests",
       "sourceType": "OTHER",
       "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts#L167-L178",
@@ -156,21 +156,16 @@
         "No live-game controlled test or version-matched native game method body was inspected."
       ],
       "limitations": [
+        "Created only after explicit Samantha review approval.",
+        "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+        "Game version and source version are only populated from explicit review input.",
         "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
         "Do not generalize to all game versions or enemy categories without matching evidence."
       ],
       "relatedClaims": [
         "CLM-D04-TH-008"
       ],
-      "relationships": [],
-      "conflict": {
-        "conflictId": "CNF-D04-TH-001",
-        "relatedClaimIds": [
-          "CLM-D04-TH-008"
-        ],
-        "status": "OPEN",
-        "note": "OPEN. The pinned SDK thorns implementation defines a 30% base Protector penalty and its test expects a 0.70 multiplier at zero lab benefit; a separate wiki-cited Thorn Damage assertion in the same SDK knowledge graph records 60%. The SDK source comment argues that 60% refers to general Protector damage reduction rather than Thorns, but that explanation is not independent live-game evidence. Preserve both source statements; do not select a winner."
-      }
+      "relationships": []
     }
   },
   "conflict": {
