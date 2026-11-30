@@ -19,6 +19,8 @@ export function buildGreSdkIngestionReport(){
   const sdkEdges=readJson('staging/sdk-edges.json');
   const sdkContradictions=readJson('staging/sdk-contradictions.json');
   const sdkCatalogs=readJson('staging/sdk-domain-catalogs.json');
+  const sdkPublicData=readJson('staging/sdk-public-data-exports.json');
+  const sdkSourceIndex=readJson('staging/sdk-source-index.json');
   const mechanics=readJson('staging/sdk-mechanics-function-inventory.json');
   const sdkIntegrity=readJson('reports/sdk-staging-integrity-report.json');
   const greDomains=crosswalk.domains.map(domain=>{
@@ -50,6 +52,9 @@ export function buildGreSdkIngestionReport(){
       sdk:{
         package:sdkManifest.sdk.package,
         version:sdkManifest.sdk.version,
+        sourceRepository:sdkSourceIndex.source.repository,
+        sourceCommit:sdkSourceIndex.source.commit,
+        sourceFileCount:sdkSourceIndex.counts.sourceFileCount,
         retrievedAt:sdkManifest.retrieval.retrievedAt,
         applicableGameVersion:null,
         gameVersionStatus:'UNKNOWN_NOT_INFERRED_FROM_GRAPH_GENERATED_FOR',
@@ -70,6 +75,10 @@ export function buildGreSdkIngestionReport(){
       sdkContradictions:countRecords(sdkContradictions),
       sdkCatalogs:sdkCatalogs.catalogs.length,
       sdkCatalogRecords:sdkCatalogs.catalogs.reduce((sum,item)=>sum+item.recordCount,0),
+      sdkPublicDataArrayExports:sdkPublicData.counts.arrayExportCount,
+      sdkPublicDataRawRecords:sdkPublicData.counts.rawRecordCount,
+      sdkSourceFiles:sdkSourceIndex.counts.sourceFileCount,
+      sdkMechanicsSourceFiles:sdkSourceIndex.counts.mechanicsFileCount,
       sdkMechanicsFunctionExports:mechanics.functionExportCount
     },
     domainCrosswalk:{
@@ -114,6 +123,8 @@ export function buildGreSdkIngestionReport(){
       'GKB/staging/sdk-edges.json',
       'GKB/staging/sdk-contradictions.json',
       'GKB/staging/sdk-domain-catalogs.json',
+      'GKB/staging/sdk-public-data-exports.json',
+      'GKB/staging/sdk-source-index.json',
       'GKB/staging/sdk-mechanics-function-inventory.json',
       'GKB/reports/sdk-staging-integrity-report.json',
       'GKB/reports/sdk-import-drift-report.json'
