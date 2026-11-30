@@ -131,6 +131,11 @@ export function readCanonicalKnowledge({domainsRoot=DEFAULT_DOMAINS_ROOT}={}){
 export function readStagedKnowledge({stagingRoot=path.join(GKB_ROOT,'staging')}={}){
   const records=[];
   for(const file of walkJsonFiles(stagingRoot)){
+    const relative=path.relative(stagingRoot,file).split(path.sep);
+    const name=path.basename(file);
+    const isCandidateQueue=relative.includes('candidate-claims');
+    const isStagingEnvelope=/(?:staging|claims|assertions)\.json$/iu.test(name);
+    if(!isCandidateQueue&&!isStagingEnvelope)continue;
     records.push(...collectRecords(readJson(file),'STAGING'));
   }
   return records;
