@@ -80,8 +80,7 @@ const unknownHeader=[
   '',
   '## Evidence',
   '- Example'
-].join('
-');
+].join('\\n');
 assert.deepEqual(findUnknownMetadataKeys(unknownHeader,['Claim ID']),['Future metadata field']);
 assert.match(unknownHeader,/Future metadata field: preserve me/);
 
@@ -89,9 +88,7 @@ const tamperDir=fs.mkdtempSync(path.join(os.tmpdir(),'samantha-gre-snapshot-'));
 const tamperedSnapshot=path.join(tamperDir,'tampered');
 fs.cpSync(snapshot,tamperedSnapshot,{recursive:true});
 const firstClaim=fs.readdirSync(path.join(tamperedSnapshot,'claims')).filter(name=>name.endsWith('.md')).sort()[0];
-fs.appendFileSync(path.join(tamperedSnapshot,'claims',firstClaim),'
-- Tampered after snapshot pin
-');
+fs.appendFileSync(path.join(tamperedSnapshot,'claims',firstClaim),'\\n- Tampered after snapshot pin\\n');
 assert.throws(()=>buildGreStaging({snapshotDir:tamperedSnapshot,retrievedAt:'2026-11-27'}),/snapshot file integrity mismatch/);
 const missingManifest=path.join(tamperDir,'missing-manifest');
 fs.cpSync(snapshot,missingManifest,{recursive:true});
@@ -102,8 +99,7 @@ fs.cpSync(snapshot,wrongManifest,{recursive:true});
 const manifestPath=path.join(wrongManifest,'snapshot-manifest.json');
 const manifest=JSON.parse(fs.readFileSync(manifestPath,'utf8'));
 manifest.commit='0000000000000000000000000000000000000000';
-fs.writeFileSync(manifestPath,JSON.stringify(manifest,null,2)+'
-');
+fs.writeFileSync(manifestPath,JSON.stringify(manifest,null,2)+'\\n');
 assert.throws(()=>buildGreStaging({snapshotDir:wrongManifest,retrievedAt:'2026-11-27'}),/manifest identity mismatch/);
 assert.throws(()=>buildGreStaging({snapshotDir:snapshot,retrievedAt:'2026-02-30'}),/real YYYY-MM-DD date/);
 fs.rmSync(tamperDir,{recursive:true,force:true});
