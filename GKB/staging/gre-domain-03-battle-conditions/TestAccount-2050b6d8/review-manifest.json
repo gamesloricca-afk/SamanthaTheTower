@@ -36,12 +36,66 @@
       "sdk-graph-node-000315"
     ],
     "rawAssertionCount": 46,
-    "disposition": "DISCOVERED_PENDING_SEMANTIC_REVIEW",
+    "disposition": "REVIEWED_WITH_VERSION_AND_ORIGIN_LIMITATIONS",
     "limitations": [
       "The SDK graph includes versioned code/reference-model assertions and some community-origin assertions; they must be reviewed individually.",
       "Node 000221 describes v29 tournament behavior while its assertion provenance carries readAgainstVersion v28.3.0; preserve and resolve this provenance mismatch before promotion.",
-      "SDK statements are not independent proof of current live-game behavior."
-    ]
+      "SDK statements are not independent proof of current live-game behavior.",
+      "Sixteen source-scoped SDK assertions were published as EXTERNAL-UNVERIFIED; they are not independently verified live-game mechanics.",
+      "Thirty assertions remain deferred: internal SDK catalog aggregates, v29/v28.3 provenance mismatches, community-origin unlock/cap values, decoded enum numeric assignments, and unresolved raw origin 'game'.",
+      "The tournament heat assertions in nodes 000220 and 000221 were not promoted because their content describes v29 while assertion provenance records readAgainstVersion v28.3.0."
+    ],
+    "reviewedAt": "2026-11-30",
+    "reviewedAssertionCount": 46,
+    "reviewDecisionCounts": {
+      "approved": 16,
+      "deferred": 30,
+      "rejected": 0,
+      "pending": 0
+    },
+    "decisionBatch": "GKB/staging/sdk-review-batches/batches/domain-03-battle-conditions-01.json",
+    "persistedClaimIds": [
+      "CLM-D03-SDK-BC-001",
+      "CLM-D03-SDK-BC-002",
+      "CLM-D03-SDK-BC-003",
+      "CLM-D03-SDK-BC-004",
+      "CLM-D03-SDK-BC-005",
+      "CLM-D03-SDK-BC-006",
+      "CLM-D03-SDK-BC-007",
+      "CLM-D03-SDK-BC-008",
+      "CLM-D03-SDK-BC-009",
+      "CLM-D03-SDK-BC-010",
+      "CLM-D03-SDK-BC-011",
+      "CLM-D03-SDK-BC-012",
+      "CLM-D03-SDK-BC-013",
+      "CLM-D03-SDK-BC-014",
+      "CLM-D03-SDK-BC-015",
+      "CLM-D03-SDK-BC-016"
+    ],
+    "publication": {
+      "workflowRunId": 46402926282,
+      "workflowUrl": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46402926282",
+      "status": "SUCCESS",
+      "canonicalCommit": "34897a1c9ade2471001c86a27a0c17873707c30c",
+      "created": 16,
+      "skipped": 0,
+      "rejected": 0,
+      "canonicalBefore": 3843,
+      "canonicalAfter": 3859,
+      "netGrowth": 16,
+      "validation": {
+        "status": "PASSED",
+        "checks": 46,
+        "failed": 0
+      },
+      "integrityAudit": {
+        "status": "PASSED_WITH_WARNINGS",
+        "errors": 0,
+        "warnings": 5964,
+        "info": 3603,
+        "totalFindings": 9567
+      }
+    }
   },
   "greReview": {
     "candidateRecordCount": 4,
@@ -106,11 +160,12 @@
     }
   },
   "remainingGaps": [
-    "Actual Heat/Overheat condition catalogue, values, effects, activation semantics, formulas, stacking and wave timing are not established by GRE declarations.",
-    "Dissonance bonus percentages, max-wave values, research scaling, echo-mode behavior, category restrictions and live remote configuration remain unverified.",
-    "Tournament league and manager declarations are deferred to Economy and Progression.",
-    "BattleHistoryEntry is deferred for domain-by-domain decomposition.",
-    "The SDK's 46 related assertions remain pending manual reconciliation with canonical claims and the GRE declaration-only evidence."
+    "Actual Heat/Overheat condition catalogue, values, effects, activation semantics, formulas, stacking and wave timing remain unestablished by GRE declarations.",
+    "Dissonance unlock tier/wave and the 5,000-wave cap remain deferred community-origin values; obtain independent matching-version evidence.",
+    "Tournament league, ticket, attempt, leaderboard and prize declarations remain deferred to Economy and Progression.",
+    "BattleHistoryEntry remains a broad 148-field record requiring domain-by-domain decomposition; do not turn its fields into verified mechanics.",
+    "Resolve the SDK node 000220/000221 v29-content versus v28.3.0 provenance mismatch before publishing tournament heat mechanics.",
+    "Resolve the SDK node 000315 raw origin 'game' compatibility issue and incomplete name-set limitation before considering naming assertions."
   ],
-  "nextPriority": "Review the 46 SDK assertions associated with Battle Conditions and Dissonance, preserve version/provenance conflicts, and only then consider additional canonical publication."
+  "nextPriority": "Inspect GRE structural declarations and SDK source/test provenance for the actual Heat/Overheat catalogue and v28.3-to-v29 changes; keep runtime behavior unverified until matching-version evidence is found."
 }
