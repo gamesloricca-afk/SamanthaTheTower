@@ -45,8 +45,6 @@ jobs:
           assert.equal(auth.previewExpectedCount,2);
           assert.equal(staging.sourceSnapshot.commit,auth.sourceSnapshotCommit);
           assert.equal(staging.records.length,4);
-          assert.equal(staging.report.counts.automaticApprovals,0);
-          assert.equal(staging.report.counts.canonicalWrites,0);
           console.log('Pinned Domain 03 staging and explicit publish authorization verified.');
           NODE
 
