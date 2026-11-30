@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T14:24:33.616Z",
+  "publishedAt": "2026-11-30T14:26:21.433Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 9,
+    "created": 8,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,19 +13,42 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D04-TH-001",
+      "claimId": "CLM-D04-OR-001",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TH-001.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-OR-001.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-TH-001",
+        "incomingId": "CLM-D04-OR-001",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Thorns hard cap",
-        "claim": "TheTowerSDK@0.14.1's tower hard-cap knowledge entry records thorns.hardCap = 0.99 (99%), citing the wiki page titled “Thorn Damage”. This is a source-attributed cap statement only.",
+        "subject": "Orb total maximum",
+        "claim": "TheTowerSDK@0.14.1's tower reference model records orb.maxTotal = 14. This is an SDK model statement only, not independent live-game verification.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "afcd10403519c1e7d5acb084dfac3ba955c578c4a1e8716f4edc1ff72ac7852b"
+          "combat-mechanics": "63fe573efc40126a62077e3739e684ed20546f13b6ca8e465a5bf00c40d1e43c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 45
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D04-OR-002",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-OR-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-OR-002",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "Orb clockwise maximum",
+        "claim": "TheTowerSDK@0.14.1's Orbs knowledge entry records a maximum of 11 clockwise orbs, citing a wiki page titled “Orbs”. This is a source-attributed statement only.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "2c96457259e63fc1a82315eb023d5a3849f408640060f1d5dead49b68a022c72"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -34,187 +57,169 @@
       }
     },
     {
-      "index": 1,
-      "status": "CREATED",
-      "claimId": "CLM-D04-TH-002",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TH-002.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-TH-002",
-        "domainCandidates": [
-          "combat-mechanics"
-        ],
-        "subject": "Thorns boss hard cap",
-        "claim": "TheTowerSDK@0.14.1's tower hard-cap knowledge entry records thorns.hardCapVsBoss = 0.495 (49.5%), citing the wiki page titled “Thorn Damage”. This is a source-attributed cap statement only.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "8826442f8f37cf49c5d88dc6f5ef54beaa9d743e90414d050e87f7eaa041540a"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 33
-      }
-    },
-    {
       "index": 2,
       "status": "CREATED",
-      "claimId": "CLM-D04-TH-003",
+      "claimId": "CLM-D04-OR-003",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TH-003.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-OR-003.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-TH-003",
+        "incomingId": "CLM-D04-OR-003",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Thorns scales from enemy maximum health",
-        "claim": "TheTowerSDK@0.14.1's thorns knowledge model records that Thorns scales from enemy maximum health rather than current health. This is an SDK reference-model statement, not independently verified live-game behavior.",
+        "subject": "Orb counter-clockwise maximum",
+        "claim": "TheTowerSDK@0.14.1's Orbs knowledge entry records a maximum of 3 counter-clockwise orbs, citing a wiki page titled “Orbs”. This is a source-attributed statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "d59814f51b342f6eae6dab59ef637a64bf7b20cf3ac3b9917406b4885bb92f63"
+          "combat-mechanics": "4c9bf57b94311379366ea0cb4169dd4444906686f52c9099993980cc3eca9820"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 21
+        "candidateComparisons": 40
       }
     },
     {
       "index": 3,
       "status": "CREATED",
-      "claimId": "CLM-D04-TH-004",
+      "claimId": "CLM-D04-WL-001",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TH-004.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-WL-001.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-TH-004",
+        "incomingId": "CLM-D04-WL-001",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Thorns boss damage multiplier",
-        "claim": "TheTowerSDK@0.14.1's thorns knowledge entry records a boss multiplier of 0.5, citing the wiki page titled “Thorn Damage”. The SDK source also defines THORNS_BOSS_MULTIPLIER = 0.5; neither source independently verifies current live-game behavior.",
+        "subject": "Wall rebuild time improves downward",
+        "claim": "TheTowerSDK@0.14.1's Wall knowledge entry records rebuildImprovesDownward = true, citing a wiki page titled “Wall”. This is a source-attributed optimization-direction statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "8bc508554889bbe3d0c25871f86dcbfc54f424bd077912767e1333b7597b1bd0"
+          "combat-mechanics": "b5df0dd7e02ff42a98dd1c45ea2af4b37b9b729b90a1866f857b84bc10b37f8e"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 18
+        "candidateComparisons": 41
       }
     },
     {
       "index": 4,
       "status": "CREATED",
-      "claimId": "CLM-D04-TH-005",
+      "claimId": "CLM-D04-SW-001",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TH-005.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SW-001.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-TH-005",
+        "incomingId": "CLM-D04-SW-001",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Thorns model breakpoint count",
-        "claim": "TheTowerSDK@0.14.1's thorns reference model contains nine normal-enemy kill breakpoints. This records the SDK's breakpoint list and tests, not independently verified live-game outcomes.",
+        "subject": "Shockwave frequency improves downward",
+        "claim": "TheTowerSDK@0.14.1's Shockwave knowledge entry records frequencyImprovesDownward = true, citing a wiki page titled “Shockwave”. This is a source-attributed optimization-direction statement only.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "da9101aef0c6ff471e880c4f7214d1319ab335788d44258a4ffc65a9cf92a699"
+          "combat-mechanics": "7a65d941285247c52c563ee6e71d9ba1704c7eae8511bd98508cd593fa51e289"
         },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 22
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8462,
+            "sharedDomains": [
+              "combat-mechanics"
+            ],
+            "claimId": "CLM-D04-WL-001",
+            "subject": "Wall rebuild time improves downward",
+            "claim": "TheTowerSDK@0.14.1's Wall knowledge entry records rebuildImprovesDownward = true, citing a wiki page titled “Wall”. This is a source-attributed optimization-direction statement only.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 39
       }
     },
     {
       "index": 5,
       "status": "CREATED",
-      "claimId": "CLM-D04-TH-006",
+      "claimId": "CLM-D04-TF-001",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TH-006.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TF-001.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-TH-006",
+        "incomingId": "CLM-D04-TF-001",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Thorns kill condition exceeds maximum health",
-        "claim": "TheTowerSDK@0.14.1's thorns reference model records that cumulative Thorns damage must exceed enemy maximum health to kill; reaching exactly 100% is not sufficient in the model. This is not independent live-game verification.",
+        "subject": "SDK tower firing-loop burst shot cap",
+        "claim": "TheTowerSDK@0.14.1's tower firing-loop reference model records a per-update burstShotCap of 1000 shots. This is a model assertion only; no live-game implementation or dedicated test was found in the inspected SDK source.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "7a86448584bd0106443bb7c46bc3f47cb8ddeca026da8d58fb9219ab55f6bce6"
+          "combat-mechanics": "bf829822da3482e08f65a672a8f46301f9f5ee718b6ceade63fa41eb1b13463d"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 16
+        "candidateComparisons": 28
       }
     },
     {
       "index": 6,
       "status": "CREATED",
-      "claimId": "CLM-D04-TH-007",
+      "claimId": "CLM-D04-TF-002",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TH-007.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TF-002.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-TH-007",
+        "incomingId": "CLM-D04-TF-002",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "TheTowerSDK Protector Thorns penalty model",
-        "claim": "TheTowerSDK@0.14.1's thorns implementation defines the base Protector Thorns penalty as 30%; its thornsProtectorMultiplier(0) returns 0.70, and the pinned SDK test asserts that model behavior. This conflicts with a separate wiki-cited 60% statement; no live-game winner is selected.",
+        "subject": "SDK tower firing interval is reciprocal to attack speed",
+        "claim": "TheTowerSDK@0.14.1's tower firing-loop reference model records intervalIsReciprocalOfAttackSpeed = true. This is an SDK model assertion only, not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "a809c557f6da35778afa1a338f291cf038e802ea2cc3eb586147d7160ae9ecf0"
+          "combat-mechanics": "2484b8cbce2c186bb62494b71bb47b45c0c0e8e4dbfbadfce44e84b01f154e47"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 24
+        "candidateComparisons": 34
       }
     },
     {
       "index": 7,
       "status": "CREATED",
-      "claimId": "CLM-D04-TH-008",
+      "claimId": "CLM-D04-TF-003",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TH-008.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TF-003.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-TH-008",
+        "incomingId": "CLM-D04-TF-003",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "Wiki-cited Protector Thorns penalty statement",
-        "claim": "TheTowerSDK@0.14.1's tower knowledge graph records a wiki-cited Thorn Damage assertion that the Protector Thorns penalty is 60%. This is the cited wiki statement only and conflicts with the SDK implementation/test model's 30% value; no live-game winner is selected.",
+        "subject": "SDK tower firing accumulator remainder carries between updates",
+        "claim": "TheTowerSDK@0.14.1's tower firing-loop reference model records accumulatorRemainderCarries = true. This is an SDK model assertion only, not independently verified live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "4ae9b7b63946715f4c579f0b571aea0c19436804115914b35b8c81b28a687fa1"
+          "combat-mechanics": "f24b295b79a89e2aa78a7b97dad4fad1bc153d7f29ed5ca90b47e86793a7b6f9"
         },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 3
-      }
-    },
-    {
-      "index": 8,
-      "status": "CREATED",
-      "claimId": "CLM-D04-TH-009",
-      "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TH-009.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D04-TH-009",
-        "domainCandidates": [
-          "combat-mechanics"
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9231,
+            "sharedDomains": [
+              "combat-mechanics"
+            ],
+            "claimId": "CLM-D04-TF-002",
+            "subject": "SDK tower firing interval is reciprocal to attack speed",
+            "claim": "TheTowerSDK@0.14.1's tower firing-loop reference model records intervalIsReciprocalOfAttackSpeed = true. This is an SDK model assertion only, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
         ],
-        "subject": "Thorns boss three-hit breakpoint",
-        "claim": "TheTowerSDK@0.14.1's thorns reference model records a boss breakpoint of 67% for its three-hit threshold. This is a model-derived SDK value, not independently verified live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "combat-mechanics": "28354a0d665ff8effc805d23943d007c22e9998c5ac190fbf94e868b1a7bea1e"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 33
+        "candidateComparisons": 35
       }
     }
   ]
