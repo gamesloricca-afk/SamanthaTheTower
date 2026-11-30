@@ -24,6 +24,7 @@ export function buildGreSdkIngestionReport(){
   const mechanics=readJson('staging/sdk-mechanics-function-inventory.json');
   const sdkIntegrity=readJson('reports/sdk-staging-integrity-report.json');
   const sdkDrift=readJson('reports/sdk-import-drift-report.json');
+  const sdkGraphValidation=readJson('reports/sdk-knowledge-graph-validation-report.json');
   const greDomains=crosswalk.domains.map(domain=>{
     const prefix=domain.greSource.split('/').slice(0,2).join('/')+'/';
     const sourceFilePresent=greIndex.domainExports.some(item=>item.path===domain.greSource);
@@ -105,6 +106,9 @@ export function buildGreSdkIngestionReport(){
       canonicalWrites:0,
       automaticApprovals:0,
       verificationPromotion:0,
+      sdkGraphBulkImportAllowed:sdkGraphValidation.importReadiness?.bulkImportAllowed??false,
+      sdkGraphSchemaValidationStatus:sdkGraphValidation.schemaValidationStatus,
+      sdkGraphOriginConflictCount:sdkGraphValidation.validation.originErrorCount,
       conflictResolution:0,
       status:'STAGING_ONLY_REQUIRES_HUMAN_REVIEW',
       nextStep:'Review source-specific records and candidate crosswalks; create explicit decisions and controlled previews before invoking the canonical publisher.'
@@ -131,7 +135,8 @@ export function buildGreSdkIngestionReport(){
       'GKB/staging/sdk-source-index.json',
       'GKB/staging/sdk-mechanics-function-inventory.json',
       'GKB/reports/sdk-staging-integrity-report.json',
-      'GKB/reports/sdk-import-drift-report.json'
+      'GKB/reports/sdk-import-drift-report.json',
+      'GKB/reports/sdk-knowledge-graph-validation-report.json'
     ]
   };
   return report;
@@ -140,7 +145,7 @@ async function main(){
   const report=buildGreSdkIngestionReport();
   const output=path.join(ROOT,'reports/gre-sdk-ingestion-report.json');
   fs.mkdirSync(path.dirname(output),{recursive:true});
-  fs.writeFileSync(output,JSON.stringify(report,null,2)+'\\n');
+  fs.writeFileSync(output,JSON.stringify(report,null,2)+'\n');
   console.log(JSON.stringify({
     status:'STAGING_REPORT_READY',
     sourceCommits:{gre:report.sources.gre.commit,sdkVersion:report.sources.sdk.version},
