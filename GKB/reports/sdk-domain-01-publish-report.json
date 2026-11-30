@@ -1,11 +1,11 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T09:51:00.983Z",
+  "publishedAt": "2026-11-30T09:53:01.188Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 3,
-    "skipped": 4,
+    "created": 8,
+    "skipped": 7,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
   },
@@ -44,71 +44,210 @@
     },
     {
       "index": 4,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D01-SDK-GF-005",
       "domain": "game-fundamentals",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-005.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D01-SDK-GF-005",
-        "domainCandidates": [
-          "game-fundamentals"
-        ],
-        "subject": "Thorns general damage cap",
-        "claim": "TheTowerSDK@0.14.1 records a general Thorns damage cap of 99% of an enemy's maximum health per hit; the separate boss-specific value is not asserted by this claim.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "game-fundamentals": "2444ab0ab24cc53f496dfae8910faa9520d0c9127c68d8aef61674d31bf59eeb"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 48
-      }
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 5,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D01-SDK-GF-006",
       "domain": "game-fundamentals",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-006.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D01-SDK-GF-006",
-        "domainCandidates": [
-          "game-fundamentals"
-        ],
-        "subject": "Orb total count ceiling",
-        "claim": "TheTowerSDK@0.14.1 records a maximum total of 14 orbs across the supported orb sources.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "game-fundamentals": "40610434420f84003e746dd75b3d7c40549d03aaabbdc049a610da332ca947b2"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 352
-      }
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 6,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D01-SDK-GF-007",
       "domain": "game-fundamentals",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-007.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D01-SDK-GF-008",
+      "domain": "game-fundamentals",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-008.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D01-SDK-GF-007",
+        "incomingId": "CLM-D01-SDK-GF-008",
         "domainCandidates": [
           "game-fundamentals"
         ],
-        "subject": "Free upgrade aggregate chance ceiling",
-        "claim": "TheTowerSDK@0.14.1 records an aggregate free-upgrade chance ceiling of 90.75% (0.9075).",
+        "subject": "Thorns boss-target damage cap",
+        "claim": "TheTowerSDK@0.14.1 records a Thorns damage cap of 49.5% against bosses.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "game-fundamentals": "90b2df7ba7140fe6fa5ac5efce7e4aa3ea28db562774b0bdcd32cdcab6af767c"
+          "game-fundamentals": "cce1ba779f0f8b0e3782590a2b4a44368ea733c567d4ebdaeed97e4153085249"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 478
+        "candidateComparisons": 319
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D01-SDK-GF-009",
+      "domain": "game-fundamentals",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-009.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D01-SDK-GF-009",
+        "domainCandidates": [
+          "game-fundamentals"
+        ],
+        "subject": "Clockwise orb count ceiling",
+        "claim": "TheTowerSDK@0.14.1 records a maximum of 11 clockwise orbs.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-fundamentals": "899354ba2e27c94c0833edaee5f5fa46929bf73ff7eafbf652bcdb0efb5f2090"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 330
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D01-SDK-GF-010",
+      "domain": "game-fundamentals",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-010.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D01-SDK-GF-010",
+        "domainCandidates": [
+          "game-fundamentals"
+        ],
+        "subject": "Counter-clockwise orb count ceiling",
+        "claim": "TheTowerSDK@0.14.1 records a maximum of 3 counter-clockwise orbs.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-fundamentals": "3244aa8bcaad99bf14231523762dabec3620e5fc8d2f30b66068cc5eff7ba2e7"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 338
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D01-SDK-GF-011",
+      "domain": "game-fundamentals",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-011.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D01-SDK-GF-011",
+        "domainCandidates": [
+          "game-fundamentals"
+        ],
+        "subject": "Separate workshop free-upgrade chances",
+        "claim": "TheTowerSDK@0.14.1 records that Workshop free-upgrade chances are separate for the Attack, Defense, and Utility categories.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-fundamentals": "f7f694fa63d84435043ecfa1f736bceb0c39b151d671858629bce939d99b37b5"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 125
+      }
+    },
+    {
+      "index": 11,
+      "status": "CREATED",
+      "claimId": "CLM-D01-SDK-GF-012",
+      "domain": "game-fundamentals",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-012.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D01-SDK-GF-012",
+        "domainCandidates": [
+          "game-fundamentals"
+        ],
+        "subject": "Displayed game-speed rounding",
+        "claim": "TheTowerSDK@0.14.1 records that the displayed game-speed value is rounded.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-fundamentals": "75a93aa13fe2dd9c7c0c781a947fe0621b6afa3e05e8f8f628903cabdbf29e33"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 348
+      }
+    },
+    {
+      "index": 12,
+      "status": "CREATED",
+      "claimId": "CLM-D01-SDK-GF-013",
+      "domain": "game-fundamentals",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-013.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D01-SDK-GF-013",
+        "domainCandidates": [
+          "game-fundamentals"
+        ],
+        "subject": "Base game-speed ladder ceiling",
+        "claim": "TheTowerSDK@0.14.1 records a base game-speed ladder top multiplier of 5 before the additional speed modifier lookup.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-fundamentals": "b352754b57ce9f8ace05531998c3a21411924a7b9ca6493790122b527638dfb4"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 432
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D01-SDK-GF-014",
+      "domain": "game-fundamentals",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-014.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D01-SDK-GF-014",
+        "domainCandidates": [
+          "game-fundamentals"
+        ],
+        "subject": "Wall rebuild time reduction direction",
+        "claim": "TheTowerSDK@0.14.1 records that Wall rebuild time improves downward as its value is reduced.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-fundamentals": "976c49a318ba07b51d7bf5af153608e3e76be6c13419a4e0bf4d31f2445f4a87"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 349
+      }
+    },
+    {
+      "index": 14,
+      "status": "CREATED",
+      "claimId": "CLM-D01-SDK-GF-015",
+      "domain": "game-fundamentals",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-015.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D01-SDK-GF-015",
+        "domainCandidates": [
+          "game-fundamentals"
+        ],
+        "subject": "Shockwave frequency reduction direction",
+        "claim": "TheTowerSDK@0.14.1 records that Shockwave frequency improves downward as its interval is reduced.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-fundamentals": "40a6a41fc66ddc3bd0c87c309be590b9ec9e00d0eeb75c1d292da7431beee90b"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 330
       }
     }
   ]
