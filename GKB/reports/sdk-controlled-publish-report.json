@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T14:07:39.215Z",
+  "publishedAt": "2026-11-30T14:10:55.896Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 4,
+    "created": 6,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,93 +13,139 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D04-SDK-CM-001",
+      "claimId": "CLM-D04-SDK-CM-006",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-001.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-006.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-SDK-CM-001",
+        "incomingId": "CLM-D04-SDK-CM-006",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "combat.damageAttribution source counter count",
-        "claim": "TheTowerSDK@0.14.1's combat knowledge compartment defines 14 per-source round-damage counters in ROUND_DAMAGE_SOURCE_FIELDS. This records the SDK reference model only.",
+        "subject": "combat.chainLightningAndSmite shared counter count",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge model records four counters shared by Chain Lightning and Smite.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "d670d278a62f4d62a4c1251650f410a6ad7c21322eb515d48a7d3a0db81cbd63"
+          "combat-mechanics": "494180492bdba7c762cb6e577fe46ebbdcdf128db159cdee41b1d66541cacd15"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 5
+        "candidateComparisons": 10
       }
     },
     {
       "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D04-SDK-CM-002",
+      "claimId": "CLM-D04-SDK-CM-007",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-002.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-007.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-SDK-CM-002",
+        "incomingId": "CLM-D04-SDK-CM-007",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "combat.damageAttribution round counter partition",
-        "claim": "TheTowerSDK@0.14.1's combat knowledge compartment states that its 14 per-source round-damage counters partition damageDealtThisRound. This is an SDK source assertion, not independently verified live-game behavior.",
+        "subject": "combat.chainLightningAndSmite Smite damage counter attribution",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge model states that Smite writes to the Chain Lightning damage counter.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "6b3a676f9b55be02d1639d0ebc0b3763f9fe320cac21c098de27f483f8e5e575"
+          "combat-mechanics": "0f03f82f35ec6a0ee9f728f7f6341a93a5198b76fe83362d67c6facae4df2846"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 7
+        "candidateComparisons": 11
       }
     },
     {
       "index": 2,
       "status": "CREATED",
-      "claimId": "CLM-D04-SDK-CM-003",
+      "claimId": "CLM-D04-SDK-CM-008",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-003.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-008.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-SDK-CM-003",
+        "incomingId": "CLM-D04-SDK-CM-008",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "combat.damageAttribution Rend Armor summand treatment",
-        "claim": "TheTowerSDK@0.14.1's combat damage-attribution model records Rend Armor as not being a separate summand in its per-source round-damage accounting. This is limited to the SDK model.",
+        "subject": "combat.chainLightningAndSmite base Chain Lightning-only counter count",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge model records two counters written only by base Chain Lightning.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "0c04bb7505e98688b7c1bfd7a563a7fdfd5d6687b346fe47550de456f60412b6"
+          "combat-mechanics": "724c0c44d8986e79e7095ac98624f4b184eec12b8376b1d78463e3085b7bd158"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 7
+        "candidateComparisons": 13
       }
     },
     {
       "index": 3,
       "status": "CREATED",
-      "claimId": "CLM-D04-SDK-CM-004",
+      "claimId": "CLM-D04-SDK-CM-009",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-004.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-009.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-SDK-CM-004",
+        "incomingId": "CLM-D04-SDK-CM-009",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "combat.damageAttribution field suffix exception",
-        "claim": "TheTowerSDK@0.14.1's combat knowledge compartment records one round-damage source field without the ThisRound suffix: damageByElectrons. This is an SDK model statement only.",
+        "subject": "combat.chainLightningAndSmite Smite hit counter attribution",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge model states that Smite does not write to the base Chain Lightning hit counter.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "7088a78ef0cf0b38b37b4ec859a92cfb05052e34ed4b2993f095f96d8b5501ea"
+          "combat-mechanics": "f9ddfe972be11f4c37302adbe97a58d340faae5ffde2e2b8675584f27f4b5c8d"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 5
+        "candidateComparisons": 13
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D04-SDK-CM-010",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-010.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-SDK-CM-010",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "combat.chainLightningAndSmite Smite damage wave-HP scaling",
+        "claim": "TheTowerSDK@0.14.1 models Smite damage as scaling with basic wave HP.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "4bf6b7daeb1d19c2c63cd9cc1264894c9acb3f2f12fe999b3bcbef8ab00cf402"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 13
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D04-SDK-CM-011",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-011.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-SDK-CM-011",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "combat.chainLightningAndSmite Smite and Chain Lightning save separation",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge model states that its save data cannot separate Smite damage from Chain Lightning damage.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "2974fe53871c39166c8aca65660e905de368e2c02c40f102433db6a7a648491b"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 17
       }
     }
   ]
