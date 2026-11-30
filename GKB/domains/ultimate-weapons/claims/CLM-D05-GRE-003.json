@@ -1,0 +1,168 @@
+{
+  "claimId": "CLM-D05-GRE-003",
+  "domain": "ultimate-weapons",
+  "subject": "UltimateWeaponPlusStats field declarations",
+  "claim": "The GRE Domain 05 metadata declares ten fields on UltimateWeaponPlusStats: SmiteDamage, CoverFireCooldown, KillWallDamage, ChronoLoopBonus, ChargedMinesDamage, GoldenComboBonus, DeathCreepDamage, ConsumeDamage, LightRangeBonus, and GoldenComboCost.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 05 Ultimate Weapons",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "GRE/1/05_ultimate_weapons.json, type UltimateWeaponPlusStats (type index 1087); GRE/AUDIT/06_domain_05_ultimate_weapons.md, section 5; GRE/AUDIT/44_domain_05_ultimate_weapons_complete_structural_inventory.md records ten fields.",
+      "limitations": [
+        "The exported fields have no decoded defaults in this domain JSON. Names do not establish numeric values, units, formulas, caps, unlock conditions, or the exact implementation of each Plus mechanic."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "VERIFIED applies only to the presence and names of the ten extracted fields.",
+    "The fields have no decoded defaults in the Domain 05 JSON; no numeric values, units, formulas, caps, unlock conditions, or exact mechanic implementations are asserted.",
+    "GRE metadata format v39 is not a game release/build version; applicableGameVersion remains null."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D05-GRE-003",
+      "domainSourceLabel": "05 — Ultimate Weapons",
+      "domainCandidate": "ultimate-weapons",
+      "domainCandidates": [
+        "ultimate-weapons"
+      ],
+      "domainLabel": "05 Ultimate Weapons",
+      "subject": "Ultimate Weapon Plus stats field inventory",
+      "claimText": "The Domain 05 GRE metadata declares ten fields on `UltimateWeaponPlusStats`: `SmiteDamage`, `CoverFireCooldown`, `KillWallDamage`, `ChronoLoopBonus`, `ChargedMinesDamage`, `GoldenComboBonus`, `DeathCreepDamage`, `ConsumeDamage`, `LightRangeBonus`, and `GoldenComboCost`.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "Exact source: `GRE/1/05_ultimate_weapons.json`, type `UltimateWeaponPlusStats` (type index 1087).",
+        "Audit: `GRE/AUDIT/06_domain_05_ultimate_weapons.md`, section 5.",
+        "Structural inventory: `GRE/AUDIT/44_domain_05_ultimate_weapons_complete_structural_inventory.md`; the type declares ten fields.",
+        "Evidence form: extracted field declarations."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The exported fields have no decoded defaults in this domain JSON. Names do not establish numeric values, units, formulas, caps, unlock conditions, or the exact implementation of each Plus mechanic."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D05-GRE-003-uw-plus-stats-fields.md",
+        "rawMarkdown": "# Claim — UltimateWeaponPlusStats field declarations\n\n- Claim ID: `CLM-D05-GRE-003`\n- Domain: 05 — Ultimate Weapons\n- Subject: Ultimate Weapon Plus stats field inventory\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declaration only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe Domain 05 GRE metadata declares ten fields on `UltimateWeaponPlusStats`: `SmiteDamage`, `CoverFireCooldown`, `KillWallDamage`, `ChronoLoopBonus`, `ChargedMinesDamage`, `GoldenComboBonus`, `DeathCreepDamage`, `ConsumeDamage`, `LightRangeBonus`, and `GoldenComboCost`.\n\n## Evidence\n\n- Exact source: `GRE/1/05_ultimate_weapons.json`, type `UltimateWeaponPlusStats` (type index 1087).\n- Audit: `GRE/AUDIT/06_domain_05_ultimate_weapons.md`, section 5.\n- Structural inventory: `GRE/AUDIT/44_domain_05_ultimate_weapons_complete_structural_inventory.md`; the type declares ten fields.\n- Evidence form: extracted field declarations.\n\n## Limitations\n\nThe exported fields have no decoded defaults in this domain JSON. Names do not establish numeric values, units, formulas, caps, unlock conditions, or the exact implementation of each Plus mechanic.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D05-GRE-003",
+          "sourceDomain": "05 — Ultimate Weapons",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+          "metadataVersion": "v39",
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 05 Ultimate Weapons",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+          "sourceVersion": null,
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE metadata export (format v39)\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 05 Ultimate Weapons\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/05_ultimate_weapons.json`\n  - `GRE/1/05_ultimate_weapons.md`\n  - `GRE/AUDIT/06_domain_05_ultimate_weapons.md`\n  - `GRE/AUDIT/44_domain_05_ultimate_weapons_complete_structural_inventory.md`\n  - `GRE/EVIDENCE/reports/GMV39-RECHECK-2026-11-30/05_ultimate_weapons_interactions.md`\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 05 JSON export.\n- Cross-domain declaration references explicitly encoded in the export.\n- Structural inventory counts and the exact named declarations described in the Domain 05 audit.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime execution order, formulas, caps, stacking, or conditions from names alone.\n- A verified game release/build number.\n- Treating decoded candidate defaults as verified gameplay values.\n\n## Related records\n\n- Claims: `CLM-D05-GRE-001`, `CLM-D05-GRE-002`, `CLM-D05-GRE-003`, `CLM-D05-GRE-004`\n- Audit: `GRE/AUDIT/06_domain_05_ultimate_weapons.md`\n- Structural inventory: `GRE/AUDIT/44_domain_05_ultimate_weapons_complete_structural_inventory.md`\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D05-GRE-003-uw-plus-stats-fields.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-3b4ef14c79ac551c2da9d5d9",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-GRE-003",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "Ultimate Weapon Plus stats field inventory",
+        "claim": "The Domain 05 GRE metadata declares ten fields on `UltimateWeaponPlusStats`: `SmiteDamage`, `CoverFireCooldown`, `KillWallDamage`, `ChronoLoopBonus`, `ChargedMinesDamage`, `GoldenComboBonus`, `DeathCreepDamage`, `ConsumeDamage`, `LightRangeBonus`, and `GoldenComboCost`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "2c5806f610d8a000d0e48e314a8a72f58ea0b47939631c31bc30cacce4b70ebc"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-3b4ef14c79ac551c2da9d5d9",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — distinct Plus-stat field inventory; names are preserved without inferring numeric values or mechanics.",
+      "canonical": {
+        "claimId": "CLM-D05-GRE-003",
+        "domain": "ultimate-weapons",
+        "subject": "UltimateWeaponPlusStats field declarations",
+        "claim": "The GRE Domain 05 metadata declares ten fields on UltimateWeaponPlusStats: SmiteDamage, CoverFireCooldown, KillWallDamage, ChronoLoopBonus, ChargedMinesDamage, GoldenComboBonus, DeathCreepDamage, ConsumeDamage, LightRangeBonus, and GoldenComboCost.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "GRE/1/05_ultimate_weapons.json, type UltimateWeaponPlusStats (type index 1087); GRE/AUDIT/06_domain_05_ultimate_weapons.md, section 5; GRE/AUDIT/44_domain_05_ultimate_weapons_complete_structural_inventory.md records ten fields.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "relatedClaims": [],
+        "limitations": [
+          "VERIFIED applies only to the presence and names of the ten extracted fields.",
+          "The fields have no decoded defaults in the Domain 05 JSON; no numeric values, units, formulas, caps, unlock conditions, or exact mechanic implementations are asserted.",
+          "GRE metadata format v39 is not a game release/build version; applicableGameVersion remains null."
+        ]
+      }
+    }
+  }
+}

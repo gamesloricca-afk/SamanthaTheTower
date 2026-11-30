@@ -1,0 +1,106 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-11-30T15:14:03.116Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 4,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D05-GRE-001",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-GRE-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-GRE-001",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "Main Ultimate Weapon stat getter interface",
+        "claim": "The GRE Domain 05 metadata declares Main methods for retrieving Ultimate Weapon benefit values. The reviewed getter signatures for Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Golden Tower, Poison Swamp, Black Hole, and Spotlight accept a boolean parameter named includeInBattleModifiers and return System.Double. The export also declares GetUltimateWeaponAppliedLevel and GetUltimateWeaponFullBenefit.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "3c8df2430a84f8eb3b8201a657142aea774170c3889bcb505f76b51ccf732084"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 35
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D05-GRE-002",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-GRE-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-GRE-002",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "SmartMissileType named variants",
+        "claim": "The GRE Domain 05 metadata declares four named SmartMissileType values: UltimateWeapon, UltimateWeaponPlus, Barrage, and TacticalBarrage.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "73d5c29f64f5afdad9f853ec0afa2b86b6eaf22f3ee87b35dbd9174d2ce6acfa"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D05-GRE-003",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-GRE-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-GRE-003",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "UltimateWeaponPlusStats field declarations",
+        "claim": "The GRE Domain 05 metadata declares ten fields on UltimateWeaponPlusStats: SmiteDamage, CoverFireCooldown, KillWallDamage, ChronoLoopBonus, ChargedMinesDamage, GoldenComboBonus, DeathCreepDamage, ConsumeDamage, LightRangeBonus, and GoldenComboCost.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "cdec8852a1b04a7a6eda1b67ff37919aa39562c32feeb2382fe6ac8fe48aa2af"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D05-GRE-004",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-GRE-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-GRE-004",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "GoldenTower Plus reward method declaration",
+        "claim": "The GRE Domain 05 metadata declares a method named HandleGoldenTowerPlusReward on the GoldenTower type.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "a9606d0174a50d21bba3348d46981998be16191fcabb46192dc0acfd12af98c6"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    }
+  ]
+}

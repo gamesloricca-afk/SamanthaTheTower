@@ -1,0 +1,170 @@
+{
+  "claimId": "CLM-D05-GRE-001",
+  "domain": "ultimate-weapons",
+  "subject": "Main Ultimate Weapon stat getter interface",
+  "claim": "The GRE Domain 05 metadata declares Main methods for retrieving Ultimate Weapon benefit values. The reviewed getter signatures for Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Golden Tower, Poison Swamp, Black Hole, and Spotlight accept a boolean parameter named includeInBattleModifiers and return System.Double. The export also declares GetUltimateWeaponAppliedLevel and GetUltimateWeaponFullBenefit.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 05 Ultimate Weapons",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "GRE/1/05_ultimate_weapons.json, type Main (type index 618); GRE/AUDIT/06_domain_05_ultimate_weapons.md section 3; GRE/AUDIT/44_domain_05_ultimate_weapons_complete_structural_inventory.md. The GRE audit records the selected signatures and explicitly distinguishes declarations from modifier semantics.",
+      "limitations": [
+        "The declaration does not establish which modifiers are included, the meaning of the boolean beyond its parameter name, formulas, upgrade-level mapping, caps, or the order of lab/card/module/perk modifiers. No native method body or call graph is present in this evidence."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "VERIFIED refers only to the presence of the extracted method and parameter declarations in this GRE metadata export.",
+    "The declaration does not establish which modifiers are included, the behavior controlled by the boolean, formulas, upgrade-level mapping, caps, or modifier order.",
+    "GRE metadata format v39 is not a game release/build version; applicableGameVersion remains null.",
+    "Native method bodies and a call graph are unavailable in the inspected evidence."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D05-GRE-001",
+      "domainSourceLabel": "05 — Ultimate Weapons",
+      "domainCandidate": "ultimate-weapons",
+      "domainCandidates": [
+        "ultimate-weapons"
+      ],
+      "domainLabel": "05 Ultimate Weapons",
+      "subject": "Main Ultimate Weapon stat getter interface",
+      "claimText": "The Domain 05 GRE metadata declares a family of `Main` methods that retrieve Ultimate Weapon benefit values. The reviewed signatures for Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Golden Tower, Poison Swamp, Black Hole, and Spotlight accept a boolean parameter named `includeInBattleModifiers` and return `System.Double`. The export also declares `GetUltimateWeaponAppliedLevel` and `GetUltimateWeaponFullBenefit`.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "Exact source: `GRE/1/05_ultimate_weapons.json`, type `Main` (type index 618).",
+        "Audit: `GRE/AUDIT/06_domain_05_ultimate_weapons.md`, section 3.",
+        "Structural inventory: `GRE/AUDIT/44_domain_05_ultimate_weapons_complete_structural_inventory.md`; `Main` has 946 fields, 487 methods, and 62 properties.",
+        "Evidence form: extracted method and parameter declarations."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The declaration does not establish which modifiers are included, the meaning of the boolean beyond its parameter name, formulas, upgrade-level mapping, caps, or the order of lab/card/module/perk modifiers. No native method body or call graph is present in this evidence."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D05-GRE-001-main-uw-getter-interface.md",
+        "rawMarkdown": "# Claim — Main Ultimate Weapon getter interface declarations\n\n- Claim ID: `CLM-D05-GRE-001`\n- Domain: 05 — Ultimate Weapons\n- Subject: Main Ultimate Weapon stat getter interface\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declaration only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe Domain 05 GRE metadata declares a family of `Main` methods that retrieve Ultimate Weapon benefit values. The reviewed signatures for Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Golden Tower, Poison Swamp, Black Hole, and Spotlight accept a boolean parameter named `includeInBattleModifiers` and return `System.Double`. The export also declares `GetUltimateWeaponAppliedLevel` and `GetUltimateWeaponFullBenefit`.\n\n## Evidence\n\n- Exact source: `GRE/1/05_ultimate_weapons.json`, type `Main` (type index 618).\n- Audit: `GRE/AUDIT/06_domain_05_ultimate_weapons.md`, section 3.\n- Structural inventory: `GRE/AUDIT/44_domain_05_ultimate_weapons_complete_structural_inventory.md`; `Main` has 946 fields, 487 methods, and 62 properties.\n- Evidence form: extracted method and parameter declarations.\n\n## Limitations\n\nThe declaration does not establish which modifiers are included, the meaning of the boolean beyond its parameter name, formulas, upgrade-level mapping, caps, or the order of lab/card/module/perk modifiers. No native method body or call graph is present in this evidence.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D05-GRE-001",
+          "sourceDomain": "05 — Ultimate Weapons",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+          "metadataVersion": "v39",
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 05 Ultimate Weapons",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower",
+          "sourceVersion": null,
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE metadata export (format v39)\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 05 Ultimate Weapons\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/05_ultimate_weapons.json`\n  - `GRE/1/05_ultimate_weapons.md`\n  - `GRE/AUDIT/06_domain_05_ultimate_weapons.md`\n  - `GRE/AUDIT/44_domain_05_ultimate_weapons_complete_structural_inventory.md`\n  - `GRE/EVIDENCE/reports/GMV39-RECHECK-2026-11-30/05_ultimate_weapons_interactions.md`\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 05 JSON export.\n- Cross-domain declaration references explicitly encoded in the export.\n- Structural inventory counts and the exact named declarations described in the Domain 05 audit.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Runtime execution order, formulas, caps, stacking, or conditions from names alone.\n- A verified game release/build number.\n- Treating decoded candidate defaults as verified gameplay values.\n\n## Related records\n\n- Claims: `CLM-D05-GRE-001`, `CLM-D05-GRE-002`, `CLM-D05-GRE-003`, `CLM-D05-GRE-004`\n- Audit: `GRE/AUDIT/06_domain_05_ultimate_weapons.md`\n- Structural inventory: `GRE/AUDIT/44_domain_05_ultimate_weapons_complete_structural_inventory.md`\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D05-GRE-001-main-uw-getter-interface.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-12765a21f4ebf2d41caf026f",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-GRE-001",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "Main Ultimate Weapon stat getter interface",
+        "claim": "The Domain 05 GRE metadata declares a family of `Main` methods that retrieve Ultimate Weapon benefit values. The reviewed signatures for Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Golden Tower, Poison Swamp, Black Hole, and Spotlight accept a boolean parameter named `includeInBattleModifiers` and return `System.Double`. The export also declares `GetUltimateWeaponAppliedLevel` and `GetUltimateWeaponFullBenefit`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "164fb89b7f3373df5c45bf00206b7bc9505fd05857c9d5b24871092a9f659322"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 35
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-12765a21f4ebf2d41caf026f",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — distinct GRE declaration evidence. VERIFIED applies only to the extracted interface declaration; no gameplay formula or runtime behavior is inferred.",
+      "canonical": {
+        "claimId": "CLM-D05-GRE-001",
+        "domain": "ultimate-weapons",
+        "subject": "Main Ultimate Weapon stat getter interface",
+        "claim": "The GRE Domain 05 metadata declares Main methods for retrieving Ultimate Weapon benefit values. The reviewed getter signatures for Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Golden Tower, Poison Swamp, Black Hole, and Spotlight accept a boolean parameter named includeInBattleModifiers and return System.Double. The export also declares GetUltimateWeaponAppliedLevel and GetUltimateWeaponFullBenefit.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "GRE/1/05_ultimate_weapons.json, type Main (type index 618); GRE/AUDIT/06_domain_05_ultimate_weapons.md section 3; GRE/AUDIT/44_domain_05_ultimate_weapons_complete_structural_inventory.md. The GRE audit records the selected signatures and explicitly distinguishes declarations from modifier semantics.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "relatedClaims": [],
+        "limitations": [
+          "VERIFIED refers only to the presence of the extracted method and parameter declarations in this GRE metadata export.",
+          "The declaration does not establish which modifiers are included, the behavior controlled by the boolean, formulas, upgrade-level mapping, caps, or modifier order.",
+          "GRE metadata format v39 is not a game release/build version; applicableGameVersion remains null.",
+          "Native method bodies and a call graph are unavailable in the inspected evidence."
+        ]
+      }
+    }
+  }
+}
