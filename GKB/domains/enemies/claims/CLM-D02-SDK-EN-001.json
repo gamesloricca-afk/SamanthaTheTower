@@ -44,14 +44,17 @@
       "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
     }
   ],
-  "relatedClaims": [],
+  "relatedClaims": [
+    "CLM-D02-EN-001"
+  ],
   "relationships": [],
   "limitations": [
     "Created only after explicit Samantha review approval.",
     "SDK verification labels remain in sourceRecord and are not automatically mapped.",
     "Game version and source version are only populated from explicit review input.",
     "Do not generalize this assertion beyond the exact source statement and its stated context.",
-    "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build."
+    "The claim remains EXTERNAL-UNVERIFIED until independently checked against appropriate live-game evidence or an authoritative matching build.",
+    "Cross-source taxonomy distinction: this count refers only to the 12 entries in TheTowerSDK ENEMY_TYPE_SUMMARIES catalog. GRE Domain 02 metadata separately declares 14 EnemyType enum members, including None, ScatterMain, and ScatterChild. The catalog count and enum member count are not treated as a contradiction or silently reconciled."
   ],
   "sourceRecord": {
     "sourceAssertion": {
