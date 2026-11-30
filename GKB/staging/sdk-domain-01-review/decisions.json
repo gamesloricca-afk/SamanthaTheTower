@@ -513,6 +513,40 @@
         "relatedClaims": [],
         "relationships": []
       }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct Thorns mechanic, not a duplicate of the cap claims. Source code explicitly describes Thorns as a share of enemy maximum health; retained as EXTERNAL-UNVERIFIED because SDK verification is not independent in-game validation.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-016",
+        "domain": "game-fundamentals",
+        "subject": "Thorns damage basis",
+        "claim": "TheTowerSDK@0.14.1 records that Thorns damage scales from an enemy's maximum health rather than its current health.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes thorns assertion subject=thorns, predicate=scalesOffMaxHealth, value=true. In the same pinned source file, the THORNS_KILL_BREAKPOINTS documentation explicitly states that Thorns deals a share of an enemy's maximum health, not its current health.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-10-15",
+        "provenanceLimitations": [
+          "This records the SDK's model/source statement and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; the claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only, not the applicable game version.",
+          "Raw assertion origin is code with no independent validation recorded."
+        ],
+        "limitations": [
+          "The claim specifies the health basis only; it does not assert the complete Thorns damage formula or all target-specific modifiers.",
+          "Boss and Protector-specific behavior is retained in separate source-scoped claims and conflicts."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     }
   ]
 }
