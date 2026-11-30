@@ -35,3 +35,11 @@ All 27 claims describe the pinned SDK catalog's own entries. No game-version val
 
 - Continue with Golden Tower, Chrono Field, and Inner Land Mines (nodes 000076–000078).
 - Preserve the SDK catalog's UW+ stat labels verbatim; reconcile any naming differences against the separate UW+ compartment and the pending-approval GKB draft.
+
+## Execution split
+
+The initial attempt to execute all 27 approvals together was rejected by the existing controlled-import adapter before preview generation because its maximum is 25 approved claims per batch. **No canonical claims were created by that failed attempt.** The reviewed 27 assertions are now split into:
+- Batch 02A: 18 approvals, claims `CLM-D05-UW-016..033`.
+- Batch 02B: 9 approvals, claims `CLM-D05-UW-034..042`.
+
+Both execution batches are within the existing limit; no pipeline or schema changes were made.
