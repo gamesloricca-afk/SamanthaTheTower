@@ -1,0 +1,869 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "enemies",
+  "batch": 3,
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "graphSnapshotSha256": "5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "reviewedAt": "2026-11-30",
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000127-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-051",
+        "domain": "enemies",
+        "subject": "enemy.typeMix",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.normalChanceIsResidual` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Which enemy types a wave spawns). Assertion: enemy.typeMix.normalChanceIsResidual = true. Context: Enemy composition depends on tier, wave, battle conditions and the spawn model selected by the caller. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000127-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-052",
+        "domain": "enemies",
+        "subject": "enemy.typeMix",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.fastAndRangedChancesLiveInSceneAssets` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Which enemy types a wave spawns). Assertion: enemy.typeMix.fastAndRangedChancesLiveInSceneAssets = true. Context: Enemy composition depends on tier, wave, battle conditions and the spawn model selected by the caller. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000127-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-053",
+        "domain": "enemies",
+        "subject": "enemy.typeMix",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.rewrittenEveryWave` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Which enemy types a wave spawns). Assertion: enemy.typeMix.rewrittenEveryWave = true. Context: Enemy composition depends on tier, wave, battle conditions and the spawn model selected by the caller. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000127-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-054",
+        "domain": "enemies",
+        "subject": "enemy.typeMix",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.measuredAverageCoinWeight` = 2.14. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Which enemy types a wave spawns). Assertion: enemy.typeMix.measuredAverageCoinWeight = 2.14. Context: Enemy composition depends on tier, wave, battle conditions and the spawn model selected by the caller. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000127-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-055",
+        "domain": "enemies",
+        "subject": "enemy.typeMix",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.typeMix.perTypeKillCountersPartitionTheRound` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Which enemy types a wave spawns). Assertion: enemy.typeMix.perTypeKillCountersPartitionTheRound = true. Context: Enemy composition depends on tier, wave, battle conditions and the spawn model selected by the caller. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000128-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-056",
+        "domain": "enemies",
+        "subject": "enemy.damageOrder",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.levelReductionPrecedesHealthSubtraction` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (The order damage is applied in). Assertion: enemy.damageOrder.levelReductionPrecedesHealthSubtraction = true. Context: Damage can trigger conditional effects. This SDK does not certify one universal execution order for every hit. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000128-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-057",
+        "domain": "enemies",
+        "subject": "enemy.damageOrder",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageOrder.secondaryEffectsFollowKill` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (The order damage is applied in). Assertion: enemy.damageOrder.secondaryEffectsFollowKill = true. Context: Damage can trigger conditional effects. This SDK does not certify one universal execution order for every hit. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000129-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-058",
+        "domain": "enemies",
+        "subject": "enemy.damageAndKill",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.damageCanReduceWaveLevel` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Applying damage, and paying out a kill). Assertion: enemy.damageAndKill.damageCanReduceWaveLevel = true. Context: Enemy damage, level reductions and kill rewards are separate quantities. Applying damage does not by itself prove a kill. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000129-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-059",
+        "domain": "enemies",
+        "subject": "enemy.damageAndKill",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.damageAndKill.levelReductionsDiminish` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Applying damage, and paying out a kill). Assertion: enemy.damageAndKill.levelReductionsDiminish = true. Context: Enemy damage, level reductions and kill rewards are separate quantities. Applying damage does not by itself prove a kill. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000130-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-060",
+        "domain": "enemies",
+        "subject": "enemy.waveTiming",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.waveCycleIsLengthPlusCooldown` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (How a wave is scheduled). Assertion: enemy.waveTiming.waveCycleIsLengthPlusCooldown = true. Context: Waves have active and cooldown periods. Spawn timing, reward timing and elapsed time must be modeled separately. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000130-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-061",
+        "domain": "enemies",
+        "subject": "enemy.waveTiming",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.baseHealthIsPerWaveNotPerEnemy` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (How a wave is scheduled). Assertion: enemy.waveTiming.baseHealthIsPerWaveNotPerEnemy = true. Context: Waves have active and cooldown periods. Spawn timing, reward timing and elapsed time must be modeled separately. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000130-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-062",
+        "domain": "enemies",
+        "subject": "enemy.waveTiming",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.waveTiming.hasSeparateDoubleSpawnChance` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (How a wave is scheduled). Assertion: enemy.waveTiming.hasSeparateDoubleSpawnChance = true. Context: Waves have active and cooldown periods. Spawn timing, reward timing and elapsed time must be modeled separately. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000134-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-063",
+        "domain": "enemies",
+        "subject": "enemyLevelSkip",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.chanceIsComputedWithoutRng` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy Level Skip (ELS)). Assertion: enemyLevelSkip.chanceIsComputedWithoutRng = true. Context: A chance to skip an enemy stat level-up after a wave. Separate stats for Attack and Health, each 699 workshop levels of +0.05% to a 35% maximum, plus 20 lab levels and some relics. Unlocked for 1 billion coins after Recovery Packages. SDK test/source context: tests/mechanics/enemy-level-skip.test.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/enemy-level-skip.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000134-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-064",
+        "domain": "enemies",
+        "subject": "enemyLevelSkip",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.additiveSourceCount` = 5. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Enemy Level Skip (ELS)). Assertion: enemyLevelSkip.additiveSourceCount = 5. Context: A chance to skip an enemy stat level-up after a wave. Separate stats for Attack and Health, each 699 workshop levels of +0.05% to a 35% maximum, plus 20 lab levels and some relics. Unlocked for 1 billion coins after Recovery Packages. SDK test/source context: tests/mechanics/enemy-level-skip.test.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/enemy-level-skip.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000136-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-065",
+        "domain": "enemies",
+        "subject": "enemy.protector",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.protector.damageMultiplier` = 0.6. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Protector). Assertion: enemy.protector.damageMultiplier = 0.6. Context: Prevents insta-kills and multiplies damage against enemies in range by 0.6 — reduced TO sixty percent, not BY it. One spawns per wave at most, with a cooldown, and only from tier 2 upward. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000136-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-066",
+        "domain": "enemies",
+        "subject": "enemy.protector",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.protector.appliesToItself` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Protector). Assertion: enemy.protector.appliesToItself = true. Context: Prevents insta-kills and multiplies damage against enemies in range by 0.6 — reduced TO sixty percent, not BY it. One spawns per wave at most, with a cooldown, and only from tier 2 upward. SDK test/source context: src/knowledge/compartments/enemies.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000137-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-067",
+        "domain": "enemies",
+        "subject": "enemyLevelSkip.consumer",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.consumer.counterThreshold` = 1. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (How a skip chance becomes a skip). Assertion: enemyLevelSkip.consumer.counterThreshold = 1. Context: Enemy-level skips affect future enemy stat levels. The level-skip model tracks fractional progress across waves. SDK test/source context: tests/mechanics/enemy-level-skip-counter.test.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/enemy-level-skip-counter.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000137-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-068",
+        "domain": "enemies",
+        "subject": "enemyLevelSkip.consumer",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemyLevelSkip.consumer.thresholdIsStrictlyGreaterThan` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (How a skip chance becomes a skip). Assertion: enemyLevelSkip.consumer.thresholdIsStrictlyGreaterThan = true. Context: Enemy-level skips affect future enemy stat levels. The level-skip model tracks fractional progress across waves. SDK test/source context: tests/mechanics/enemy-level-skip-counter.test.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/enemy-level-skip-counter.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000138-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-069",
+        "domain": "enemies",
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.freeThreshold` = 100. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Diminishing returns on enemy level reductions). Assertion: enemy.levelReductionCurve.freeThreshold = 100. Context: Up to 100 raw reductions count in full. Above that the effective count is 400 minus 300 times e to the minus floor((raw - 100) / 1500) — a STEP function, not a smooth curve. SDK test/source context: tests/knowledge/level-reduction-curve.test.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/level-reduction-curve.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000138-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-070",
+        "domain": "enemies",
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.stepSize` = 1500. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Diminishing returns on enemy level reductions). Assertion: enemy.levelReductionCurve.stepSize = 1500. Context: Up to 100 raw reductions count in full. Above that the effective count is 400 minus 300 times e to the minus floor((raw - 100) / 1500) — a STEP function, not a smooth curve. SDK test/source context: tests/knowledge/level-reduction-curve.test.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/level-reduction-curve.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000138-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-071",
+        "domain": "enemies",
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.asymptote` = 400. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Diminishing returns on enemy level reductions). Assertion: enemy.levelReductionCurve.asymptote = 400. Context: Up to 100 raw reductions count in full. Above that the effective count is 400 minus 300 times e to the minus floor((raw - 100) / 1500) — a STEP function, not a smooth curve. SDK test/source context: tests/knowledge/level-reduction-curve.test.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/level-reduction-curve.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000138-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-072",
+        "domain": "enemies",
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.amplitude` = 300. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Diminishing returns on enemy level reductions). Assertion: enemy.levelReductionCurve.amplitude = 300. Context: Up to 100 raw reductions count in full. Above that the effective count is 400 minus 300 times e to the minus floor((raw - 100) / 1500) — a STEP function, not a smooth curve. SDK test/source context: tests/knowledge/level-reduction-curve.test.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/level-reduction-curve.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000138-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-073",
+        "domain": "enemies",
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.exponentIsStepped` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Diminishing returns on enemy level reductions). Assertion: enemy.levelReductionCurve.exponentIsStepped = true. Context: Up to 100 raw reductions count in full. Above that the effective count is 400 minus 300 times e to the minus floor((raw - 100) / 1500) — a STEP function, not a smooth curve. SDK test/source context: tests/knowledge/level-reduction-curve.test.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/level-reduction-curve.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000138-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-074",
+        "domain": "enemies",
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.resultIsTruncated` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Diminishing returns on enemy level reductions). Assertion: enemy.levelReductionCurve.resultIsTruncated = true. Context: Up to 100 raw reductions count in full. Above that the effective count is 400 minus 300 times e to the minus floor((raw - 100) / 1500) — a STEP function, not a smooth curve. SDK test/source context: tests/knowledge/level-reduction-curve.test.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/level-reduction-curve.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000138-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic Enemies assertion. The exact SDK source record and its stated node context are retained. Where a companion test exists it checks SDK-model behavior only, not independent live-game parity. EXTERNAL-UNVERIFIED is retained.",
+      "canonical": {
+        "claimId": "CLM-D02-SDK-EN-075",
+        "domain": "enemies",
+        "subject": "enemy.levelReductionCurve",
+        "claim": "TheTowerSDK@0.14.1 Enemies graph records `enemy.levelReductionCurve.continuousAtThreshold` = true. This records the pinned SDK model statement only; it is not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph node undefined (Diminishing returns on enemy level reductions). Assertion: enemy.levelReductionCurve.continuousAtThreshold = true. Context: Up to 100 raw reductions count in full. Above that the effective count is 400 minus 300 times e to the minus floor((raw - 100) / 1500) — a STEP function, not a smooth curve. SDK test/source context: tests/knowledge/level-reduction-curve.test.ts.",
+        "sourceName": "TheTowerSDK@0.14.1 Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "provenanceLimitations": [
+          "SDK source/model statement only; no independent in-game verification is claimed.",
+          "The SDK graph's upstream verification field is not mapped to Samantha VERIFIED.",
+          "SDK readAgainstVersion is not applicableGameVersion; applicableGameVersion remains null.",
+          "Companion SDK source/test: https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/level-reduction-curve.test.ts.",
+          "Raw origin 'code' and source reference 'SDK reference model; independent validation not recorded' are retained in the source assertion."
+        ],
+        "limitations": [
+          "Do not generalize beyond the pinned SDK statement and its context.",
+          "The numeric/value semantics remain externally unverified against live game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
