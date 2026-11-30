@@ -15,64 +15,29 @@
     "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9",
     "sourceFiles": [
       "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts",
       "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/perks/benefit.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit.test.ts"
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit.test.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-trade-off-indices.test.ts"
     ]
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000164-assertion-006",
+      "stagingRecordId": "sdk-graph-node-000166-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct SDK formula-model fact cross-checked against the pinned source and regression tests; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct SDK catalog/formula fact cross-checked against the pinned source and regression tests; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D13-SDK-033",
+        "claimId": "CLM-D13-SDK-036",
         "domain": "perks",
-        "subject": "perk.pool.standardShareIsResidual",
-        "claim": "The pinned SDK derives the Standard perk-pool share as the residual after the explicit Ultimate Weapon and Trade-off pool rates.",
+        "subject": "perk.benefitFormula.perkWithHalfLab",
+        "claim": "The pinned SDK applies only half of the Improve Trade-off Perks lab effect to trade-off perk index 48.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000164-assertion-006 records standardShareIsResidual=true. `PERK_POOL_WEIGHTS.standard` is computed as `1 - 0.2 - 0.15`; the SDK separately identifies the Ultimate Weapon and Trade-off rates as explicit constants.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk pool and benefit formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; this claim describes the pinned SDK model and its tests, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The claim does not independently establish current live-game behavior."
-        ],
-        "limitations": [
-          "This describes the SDK's pool-weight representation; it does not independently verify the live game's random-selection implementation."
-        ],
-        "relatedClaims": [
-          "CLM-D13-SDK-016",
-          "CLM-D13-SDK-017",
-          "CLM-D13-SDK-018"
-        ],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000166-assertion-003",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct SDK formula-model fact cross-checked against the pinned source and regression tests; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-034",
-        "domain": "perks",
-        "subject": "perk.benefitFormula.perksIgnoringBothLabs",
-        "claim": "The pinned SDK benefit model exempts 11 perk indices from both perk-lab scaling paths: indices 4 and 7, plus Ultimate Weapon indices 20–28.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000166-assertion-003 records perksIgnoringBothLabs=11. `PERK_INDICES_WITHOUT_LAB_SCALING` contains [4, 7, 20, 21, 22, 23, 24, 25, 26, 27, 28]. The regression test verifies that adding either lab input does not change the returned benefit for these indices.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk pool and benefit formula model",
+        "evidence": "SDK assertion sdk-graph-node-000166-assertion-005 records perkWithHalfLab=48. `PERK_INDEX_WITH_HALF_LAB` is 48; `computePerkBenefitUp` applies `improveTradeOffPerks / 2` for that index, and the regression test checks the half-lab result against other complement perks.",
+        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and benefit formula model",
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/perks/benefit.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit.test.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
@@ -83,46 +48,82 @@
           "The claim does not independently establish current live-game behavior."
         ],
         "limitations": [
-          "The claim describes the pinned SDK's routing list and test behavior, not independent live-game verification."
+          "This is the pinned SDK's formula routing for index 48; it is not independent live-game verification."
         ],
         "relatedClaims": [
-          "CLM-D13-SDK-022",
-          "CLM-D13-SDK-023"
-        ],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000166-assertion-004",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct SDK formula-model fact cross-checked against the pinned source and regression tests; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D13-SDK-035",
-        "domain": "perks",
-        "subject": "perk.benefitFormula.perksReturningComplement",
-        "claim": "The pinned SDK models four trade-off perk indices (42, 43, 45, and 48) as returning a complement value rather than the raw benefit.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000166-assertion-004 records perksReturningComplement=4. `PERK_INDICES_RETURNING_COMPLEMENT` contains [42, 43, 45, 48], and `computePerkBenefitUp` returns `1 - raw * (1 + improveTradeOffPerks)` for these indices, with index 48 handled separately for its half-lab rule.",
-        "sourceName": "TheTowerSDK 0.14.1 — Perk pool and benefit formula model",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/perks/benefit.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/perk-benefit.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; this claim describes the pinned SDK model and its tests, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
-          "The claim does not independently establish current live-game behavior."
-        ],
-        "limitations": [
-          "This describes the SDK's returned-value model; call-site application and current live-game behavior are not independently verified here."
-        ],
-        "relatedClaims": [
+          "CLM-D13-SDK-023",
           "CLM-D13-SDK-030",
-          "CLM-D13-SDK-031"
+          "CLM-D13-SDK-035"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000167-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct SDK catalog/formula fact cross-checked against the pinned source and regression tests; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D13-SDK-037",
+        "domain": "perks",
+        "subject": "perk.index.namesCorrectedFromGame",
+        "claim": "The pinned SDK records 13 perk indices in its list of names corrected against game-derived mappings.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000167-assertion-002 records namesCorrectedFromGame=13. `PERK_INDICES_CORRECTED_FROM_GAME` contains 13 indices, and the regression test verifies each corrected index exists in the catalog while confirming the Ultimate Weapon block was not included.",
+        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and benefit formula model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-trade-off-indices.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; this claim describes the pinned SDK model and its tests, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The claim does not independently establish current live-game behavior."
+        ],
+        "limitations": [
+          "This is a historical correction count in the pinned SDK catalog; it does not independently prove that every current live-game name is correct."
+        ],
+        "relatedClaims": [
+          "CLM-D13-SDK-005",
+          "CLM-D13-SDK-006",
+          "CLM-D13-SDK-007"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000167-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct SDK catalog/formula fact cross-checked against the pinned source and regression tests; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D13-SDK-038",
+        "domain": "perks",
+        "subject": "perk.index.flagOnlyPerk",
+        "claim": "The pinned SDK identifies perk index 44 as a flag-only perk rather than a scalar benefit.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000167-assertion-003 records flagOnlyPerk=44. The SDK catalog test explains that index 44 stores a zero benefit because it is a flag, and verifies its catalog maximum is one.",
+        "sourceName": "TheTowerSDK 0.14.1 — Perk catalog and benefit formula model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/perks.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/catalogs/perk-trade-off-indices.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; this claim describes the pinned SDK model and its tests, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0; this is preserved as SDK context and is not assigned as the applicable game version.",
+          "The claim does not independently establish current live-game behavior."
+        ],
+        "limitations": [
+          "This describes the pinned SDK's index classification and test rationale; the claim does not infer additional effect semantics."
+        ],
+        "relatedClaims": [
+          "CLM-D13-SDK-007"
         ],
         "relationships": []
       }
