@@ -21,8 +21,8 @@ SDK source and tests establish the pinned SDK's data/model behavior only. They d
 
 | Classification | Count | Disposition |
 |---|---:|---|
-| NEW_CANDIDATE | 22 | Approve source-scoped UW+ shorthand, unlock-cost, count and Golden Combo facts |
-| CONFLICT | 1 | Approve the `UW_PLUS_MAX_TIER=15` source statement with an OPEN conflict record |
+| NEW_CANDIDATE | 20 | Approve source-scoped UW+ shorthand, unlock-cost, count and Golden Combo facts |
+| CONFLICT | 3 | Approve the `UW_PLUS_MAX_TIER=15` source statement with an OPEN conflict record |
 | SAME_SUBJECT_REVIEW | 22 | Defer duplicate weapon mappings, repeated max-tier values and repeated catalog counts |
 | CROSS-DOMAIN | 1 | Defer UW+ versus base-UW unlock-cost ratio to Domain 16 |
 | INSUFFICIENT_EVIDENCE | 13 | Defer internal consistency metadata and ambiguous shorthand-key direction |
@@ -51,6 +51,10 @@ The UW+ knowledge compartment defines `UW_PLUS_MAX_TIER = 15` and describes each
 
 The SDK does not reconcile whether these catalog row counts and the 15-tier statement describe the same scale. The global max-tier claim is therefore published as `CONFLICTING`, with all nine per-weapon UW+ row-count claims linked. **No source is selected as correct.** This is an SDK-internal discrepancy, not proof of current live-game behavior.
 
+## OPEN conflict — `CNF-D05-UW-GC-001`
+
+The `UW_PLUS_ABILITIES['Golden Tower'].effect` string describes the reward as “X% PER COMBO”, while the separate `goldenComboMultiplier` helper implements `benefitBase^combo - 1`. The SDK source comments say the earlier linear reading was corrected to exponential, but the table string remains. The helper is labeled a reference model with independent validation not recorded; GRE metadata exposes the `HandleGoldenTowerPlusReward` declaration but not its method body. Both source statements are preserved as `CONFLICTING`; no live-game winner is selected.
+
 ## Deferrals
 
 - Eight ability-to-weapon mappings are already represented by the per-weapon `plusStat` claims; retain the UW+ table entries as corroborating source occurrences.
@@ -62,7 +66,7 @@ The SDK does not reconcile whether these catalog row counts and the 15-tier stat
 
 ## Canonical decisions
 
-- SDK assertion approvals: 23 (22 `EXTERNAL-UNVERIFIED`, 1 `CONFLICTING`).
+- SDK assertion approvals: 23 (20 `EXTERNAL-UNVERIFIED`, 3 `CONFLICTING`).
 - Additional levelCount-semantics clarification: 1 `EXTERNAL-UNVERIFIED`.
 - Total canonical additions in this batch: 24, IDs `CLM-D05-UW-097` through `CLM-D05-UW-120`.
 - Deferred SDK assertions: 36.
