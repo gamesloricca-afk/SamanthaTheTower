@@ -16,7 +16,7 @@
 
 ## Revalidation result
 
-The SHA-256 was computed directly from the uploaded file and exactly matches the SHA-256 recorded in the existing GRE package and [GRE Audit 51](../../../../AUDIT/51_gre_package_structural_audit_closure.md).
+The SHA-256 was computed directly from the uploaded file and exactly matches the SHA-256 recorded in the existing GRE package and [GRE Audit 51](../../../AUDIT/51_gre_package_structural_audit_closure.md).
 
 This confirms that the uploaded file has the same binary identity as the source recorded by the existing GRE extraction package. It does not identify the game release/build, prove that the binary is current, or validate runtime behavior.
 
