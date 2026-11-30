@@ -1,0 +1,129 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-11-30T16:29:52.212Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 5,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D08-GRE-001",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-GRE-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-GRE-001",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "ResearchCategory named labels",
+        "claim": "The inspected GRE metadata declares `ResearchCategory` (type index 527) with the labels `Main`, `Attack`, `Defense`, `Utility`, `Ultimate`, `Cards`, `Perks`, `Bots`, `Enemies`, `Modules`, and `Favorites`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "287842cd1088b2b6a016796a0eb54d8e6814b28c3238b3f865df800730ff8383"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 0
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D08-GRE-002",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-GRE-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-GRE-002",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "Lab research fields and workflow declarations",
+        "claim": "The inspected GRE metadata declares `Lab` (type index 525) with fields for research identity and presentation, current and maximum level, base and current coin cost and time, progress and benefits, tier and milestone requirements, active and unlocked lab state, completion history, favorites, speed-up state, and research queue state. It also declares methods for requirement checks, research assignment, level changes, completion, unlocking, instant completion, lab upgrades, and Gold Box rush discount calculation.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "340e07d80d4801864f99ed92fa15d0688442b3157f153ac39b21794922b250f7"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D08-GRE-003",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-GRE-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-GRE-003",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "LabClock and LabTimeManager progression interfaces",
+        "claim": "The inspected GRE metadata declares `LabClock` (type index 530) methods `ProgressLabs`, `ProcessLabProgress`, `GetCurrentSpeed`, `ApplyTimeStep`, `HandleEvents`, `HandleBoostExpiration`, and `TryAutoQueueSpeedUp`; it declares `LabTimeManager` (type index 536) methods for lab progress update and restart, `ApplyOfflineProgress`, and `UpdateActiveLabTimesFromSideEffect`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "2a4037d4b391602344cd1d51cb8dbde6d1819a421920ce681a5eee09a58fc3ae"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D08-GRE-004",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-GRE-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-GRE-004",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "LabSpeedUp remote configuration and boost interfaces",
+        "claim": "The inspected GRE metadata declares `LabSpeedUp` (type index 534) methods `UpdateSpeedUpCostsFromRemoteConfig`, `BoostDurationSeconds`, `SetBoost`, and `ClearBoost`; `Lab` (type index 525) also declares `BoostHours`, `BoostMultiplier`, and `CalculateLabRushGoldBoxDiscount`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "3bb8d16f022c6b530dc2d94b9223f378d8acb975494f6cb34d83206bbffc2d3a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D08-GRE-005",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-GRE-005.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-GRE-005",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "PlayerData research progression field declarations",
+        "claim": "The inspected GRE metadata declares `PlayerData` (type index 873) fields for lab unlock, level, research index and active state; research level and progress; completion date and completed-lab history; favorite labs; lab queue and speed-up queue state and selections; and total coins spent on research.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "54dd1e22b9cdf2f2f46965045691d58f7264636ca8823e6534325d1dace1909f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    }
+  ]
+}

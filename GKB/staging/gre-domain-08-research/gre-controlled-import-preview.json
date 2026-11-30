@@ -1,0 +1,929 @@
+{
+  "format": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-11-30",
+    "manifestFormat": "SAMANTHA_GKB_GRE_SOURCE_SNAPSHOT",
+    "manifestVersion": 1
+  },
+  "decisionHistoryCount": 6,
+  "latestDecisionCount": 6,
+  "approvedCount": 5,
+  "rejectedCount": 0,
+  "deferredCount": 1,
+  "pendingCount": 0,
+  "claims": [
+    {
+      "claimId": "CLM-D08-GRE-001",
+      "domain": "research",
+      "subject": "ResearchCategory named labels",
+      "claim": "The inspected GRE metadata declares `ResearchCategory` (type index 527) with the labels `Main`, `Attack`, `Defense`, `Utility`, `Ultimate`, `Cards`, `Perks`, `Bots`, `Enemies`, `Modules`, and `Favorites`.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "VERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-11-30",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+          "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "evidence": "GRE `ResearchCategory` type index 527 directly records the eleven listed labels. The companion Markdown export and the complete structural audit index the same declaration in the pinned TestAccount source snapshot.",
+          "limitations": [
+            "This claim verifies the presence of enum labels in the inspected GRE metadata only.",
+            "The decoded numeric assignments 0–10 remain candidates and are not promoted as runtime-verified values.",
+            "The labels do not establish the current research catalogue, exact UI grouping, or the mapping of individual research entries to categories.",
+            "GRE metadata format v39 is not a verified game release/build."
+          ]
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+        "GRE source verification labels are retained as source context and are not automatically mapped.",
+        "Declaration-only: this does not establish runtime category behavior or the current visible research catalogue.",
+        "Numeric assignments are decoded candidates, not verified runtime values.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "sourceRecord": {
+        "greStagingEnvelope": {
+          "recordKind": "GRE_CLAIM",
+          "sourceClaimId": "CLM-D08-GRE-001",
+          "domainSourceLabel": "08 — Research",
+          "domainCandidate": "research",
+          "domainCandidates": [
+            "research"
+          ],
+          "domainLabel": "08 Research",
+          "subject": "ResearchCategory named labels",
+          "claimText": "The inspected GRE metadata declares `ResearchCategory` (type index 527) with the labels `Main`, `Attack`, `Defense`, `Utility`, `Ultimate`, `Cards`, `Perks`, `Bots`, `Enemies`, `Modules`, and `Favorites`.",
+          "classificationCandidate": null,
+          "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+          "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "sourceGameVersion": "UNKNOWN",
+          "sourceSdkVersion": null,
+          "sourceMetadataVersion": "v39",
+          "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+          "sourcePublicationDate": "UNKNOWN",
+          "sourceAccessDate": "2026-11-30",
+          "sourceReferences": [
+            "SRC-GRE-METADATA-V39-D08"
+          ],
+          "evidence": [
+            "Exact source: `GRE/1/08_research.json`, type `ResearchCategory` (type index 527); JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56` as recorded in the structural audit.",
+            "Companion export: `GRE/1/08_research.md`, `ResearchCategory` section.",
+            "Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `ResearchCategory (#527)` section."
+          ],
+          "relatedSourceClaimIds": [],
+          "sourceConflictIds": [],
+          "limitations": [
+            "This claim verifies the presence of enum labels in the inspected GRE metadata only.",
+            "The decoded numeric assignments 0–10 remain candidates and are not promoted as runtime-verified values.",
+            "The labels do not establish the current research catalogue, exact UI grouping, or the mapping of individual research entries to categories.",
+            "GRE metadata format v39 is not a verified game release/build."
+          ],
+          "unknownMetadataFields": [],
+          "sourceRecord": {
+            "relativePath": "claims/CLM-D08-GRE-001-research-category-labels.md",
+            "rawMarkdown": "# Claim — ResearchCategory named labels\n\n- Claim ID: `CLM-D08-GRE-001`\n- Domain: 08 — Research\n- Subject: ResearchCategory named labels\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39-D08`\n- Source version/ref: `TestAccount`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `ResearchCategory` (type index 527) with the labels `Main`, `Attack`, `Defense`, `Utility`, `Ultimate`, `Cards`, `Perks`, `Bots`, `Enemies`, `Modules`, and `Favorites`.\n\n## Evidence\n\n- Exact source: `GRE/1/08_research.json`, type `ResearchCategory` (type index 527); JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56` as recorded in the structural audit.\n- Companion export: `GRE/1/08_research.md`, `ResearchCategory` section.\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `ResearchCategory (#527)` section.\n\n## Limitations\n\n- This claim verifies the presence of enum labels in the inspected GRE metadata only.\n- The decoded numeric assignments 0–10 remain candidates and are not promoted as runtime-verified values.\n- The labels do not establish the current research catalogue, exact UI grouping, or the mapping of individual research entries to categories.\n- GRE metadata format v39 is not a verified game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none.\n- Relationship(s): none asserted.\n",
+            "parsedFields": {
+              "claimId": "CLM-D08-GRE-001",
+              "sourceDomain": "08 — Research",
+              "claimType": "`OBJECTIVE`",
+              "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+              "gameVersion": "UNKNOWN",
+              "sdkVersion": null,
+              "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+              "metadataVersion": "v39",
+              "publicationDate": "UNKNOWN",
+              "accessDate": "2026-11-30"
+            }
+          },
+          "unresolvedSourceReferences": [],
+          "resolvedSources": [
+            {
+              "sourceId": "SRC-GRE-METADATA-V39-D08",
+              "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+              "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+              "unknownMetadataFields": [],
+              "sourceType": "UNKNOWN",
+              "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+              "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+              "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+              "metadataFormatVersion": "v39",
+              "branchRef": "`TestAccount`",
+              "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+              "publicationDate": null,
+              "retrievedAt": "2026-11-30",
+              "gameVersion": "UNKNOWN",
+              "license": null,
+              "limitations": [],
+              "sourceRecord": {
+                "relativePath": "sources/SRC-GRE-METADATA-V39-D08.md",
+                "rawMarkdown": "# Source — Samantha GRE extracted metadata package (format v39), Domain 08 Research\n\n- Source ID: `SRC-GRE-METADATA-V39-D08`\n- Title/name: Samantha GRE extracted metadata package — Domain 08 Research\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/08_research.json`\n  - `GRE/1/08_research.md`\n  - `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- Version: GRE metadata format v39 (metadata format, not a game release version)\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 08 JSON export.\n- The structural inventory and declaration details described in the Domain 08 audit.\n- ResearchCategory enum labels, Lab/LabClock/LabSpeedUp/LabTimeManager interface declarations, and shared PlayerData research-state fields.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Complete current research catalog, exact benefits, coin costs, research durations, prerequisites, speed-up prices, or boost stacking from names alone.\n- Current remote-config values or live-game behavior.\n- Treating decoded candidate constants as verified current gameplay values.\n- Treating PlayerData declarations as universal research mechanics or player-specific account values.\n- A verified game release/build number; metadata format v39 is not a game version.\n\n## Related records\n\n- Claims: `CLM-D08-GRE-001` through `CLM-D08-GRE-006`\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- SDK comparison: TheTowerSDK `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n"
+              }
+            }
+          ],
+          "sourceSnapshot": {
+            "repository": "gamesloricca-afk/SamanthaTheTower",
+            "branch": "TestAccount",
+            "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+            "relativePath": "claims/CLM-D08-GRE-001-research-category-labels.md",
+            "retrievedAt": "2026-11-30"
+          },
+          "stagingId": "GRE-27b62b1a3add26ae6174e65d",
+          "stagingStatus": "PENDING_REVIEW",
+          "resolvedConflicts": [],
+          "preIngestionMatch": {
+            "incomingId": "CLM-D08-GRE-001",
+            "domainCandidates": [
+              "research"
+            ],
+            "subject": "ResearchCategory named labels",
+            "claim": "The inspected GRE metadata declares `ResearchCategory` (type index 527) with the labels `Main`, `Attack`, `Defense`, `Utility`, `Ultimate`, `Cards`, `Perks`, `Bots`, `Enemies`, `Modules`, and `Favorites`.",
+            "applicableGameVersion": null,
+            "fingerprintByDomain": {
+              "research": "287842cd1088b2b6a016796a0eb54d8e6814b28c3238b3f865df800730ff8383"
+            },
+            "classification": "NEW_CANDIDATE",
+            "action": "STAGE_AS_NEW",
+            "matches": [],
+            "candidateComparisons": 0
+          }
+        },
+        "reviewDecision": {
+          "stagingRecordId": "GRE-27b62b1a3add26ae6174e65d",
+          "decision": "APPROVE",
+          "reviewer": "Samantha-2 authorized project directive",
+          "reviewedAt": "2026-11-30",
+          "note": "APPROVE under the user's standing Samantha-2 authorization to publish evidence-supported, schema-compliant claims to GKB; verification is limited to GRE metadata declarations.",
+          "canonical": {
+            "claimId": "CLM-D08-GRE-001",
+            "domain": "research",
+            "subject": "ResearchCategory named labels",
+            "claim": "The inspected GRE metadata declares `ResearchCategory` (type index 527) with the labels `Main`, `Attack`, `Defense`, `Utility`, `Ultimate`, `Cards`, `Perks`, `Bots`, `Enemies`, `Modules`, and `Favorites`.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "VERIFIED",
+            "applicableGameVersion": null,
+            "evidence": "GRE `ResearchCategory` type index 527 directly records the eleven listed labels. The companion Markdown export and the complete structural audit index the same declaration in the pinned TestAccount source snapshot.",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+            "sourceType": "OTHER",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+            "sourceTypeOverrides": {
+              "SRC-GRE-METADATA-V39-D08": "OTHER"
+            },
+            "provenanceLimitations": [
+              "Declaration-only: this does not establish runtime category behavior or the current visible research catalogue.",
+              "Numeric assignments are decoded candidates, not verified runtime values.",
+              "GRE metadata format v39 is not a game release/build."
+            ],
+            "limitations": [
+              "Declaration-only: this does not establish runtime category behavior or the current visible research catalogue.",
+              "Numeric assignments are decoded candidates, not verified runtime values.",
+              "GRE metadata format v39 is not a game release/build."
+            ],
+            "relatedClaims": [],
+            "relationships": []
+          }
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D08-GRE-002",
+      "domain": "research",
+      "subject": "Lab research fields and workflow declarations",
+      "claim": "The inspected GRE metadata declares `Lab` (type index 525) with fields for research identity and presentation, current and maximum level, base and current coin cost and time, progress and benefits, tier and milestone requirements, active and unlocked lab state, completion history, favorites, speed-up state, and research queue state. It also declares methods for requirement checks, research assignment, level changes, completion, unlocking, instant completion, lab upgrades, and Gold Box rush discount calculation.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "VERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-11-30",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+          "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "evidence": "The pinned GRE metadata records Lab type index 525 with the listed field groups and method declarations. The companion export enumerates the method names; the structural audit describes the corresponding field groups and explicitly marks behavioral details as not established.",
+          "limitations": [
+            "The field groups and method names are metadata declarations; native method bodies and a complete runtime call graph are not present in the GRE export.",
+            "This does not establish the research catalogue, exact benefits, costs, durations, prerequisites, purchase order, or rush formulas.",
+            "Remote configuration and current game-version behavior are not established by these declarations.",
+            "GRE metadata format v39 is not a verified game release/build."
+          ]
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+        "GRE source verification labels are retained as source context and are not automatically mapped.",
+        "Metadata declarations only; no native method-body behavior or exact call graph is established.",
+        "Research catalog entries, benefits, costs, durations, prerequisites, and rush formulas remain unverified.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "sourceRecord": {
+        "greStagingEnvelope": {
+          "recordKind": "GRE_CLAIM",
+          "sourceClaimId": "CLM-D08-GRE-002",
+          "domainSourceLabel": "08 — Research",
+          "domainCandidate": "research",
+          "domainCandidates": [
+            "research"
+          ],
+          "domainLabel": "08 Research",
+          "subject": "Lab research fields and workflow declarations",
+          "claimText": "The inspected GRE metadata declares `Lab` (type index 525) with fields for research identity and presentation, current and maximum level, base and current coin cost and time, progress and benefits, tier and milestone requirements, active and unlocked lab state, completion history, favorites, speed-up state, and research queue state. It also declares methods for requirement checks, research assignment, level changes, completion, unlocking, instant completion, lab upgrades, and Gold Box rush discount calculation.",
+          "classificationCandidate": null,
+          "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+          "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "sourceGameVersion": "UNKNOWN",
+          "sourceSdkVersion": null,
+          "sourceMetadataVersion": "v39",
+          "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+          "sourcePublicationDate": "UNKNOWN",
+          "sourceAccessDate": "2026-11-30",
+          "sourceReferences": [
+            "SRC-GRE-METADATA-V39-D08"
+          ],
+          "evidence": [
+            "Exact source: `GRE/1/08_research.json`, `Lab` type index 525; JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56` as recorded in the structural audit.",
+            "Companion export: `GRE/1/08_research.md`, `Lab` section, including the listed research and UI methods.",
+            "Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `Lab (#525)` section."
+          ],
+          "relatedSourceClaimIds": [],
+          "sourceConflictIds": [],
+          "limitations": [
+            "The field groups and method names are metadata declarations; native method bodies and a complete runtime call graph are not present in the GRE export.",
+            "This does not establish the research catalogue, exact benefits, costs, durations, prerequisites, purchase order, or rush formulas.",
+            "Remote configuration and current game-version behavior are not established by these declarations.",
+            "GRE metadata format v39 is not a verified game release/build."
+          ],
+          "unknownMetadataFields": [],
+          "sourceRecord": {
+            "relativePath": "claims/CLM-D08-GRE-002-lab-research-interfaces.md",
+            "rawMarkdown": "# Claim — Lab research fields and workflow declarations\n\n- Claim ID: `CLM-D08-GRE-002`\n- Domain: 08 — Research\n- Subject: Lab research fields and workflow declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39-D08`\n- Source version/ref: `TestAccount`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `Lab` (type index 525) with fields for research identity and presentation, current and maximum level, base and current coin cost and time, progress and benefits, tier and milestone requirements, active and unlocked lab state, completion history, favorites, speed-up state, and research queue state. It also declares methods for requirement checks, research assignment, level changes, completion, unlocking, instant completion, lab upgrades, and Gold Box rush discount calculation.\n\n## Evidence\n\n- Exact source: `GRE/1/08_research.json`, `Lab` type index 525; JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56` as recorded in the structural audit.\n- Companion export: `GRE/1/08_research.md`, `Lab` section, including the listed research and UI methods.\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `Lab (#525)` section.\n\n## Limitations\n\n- The field groups and method names are metadata declarations; native method bodies and a complete runtime call graph are not present in the GRE export.\n- This does not establish the research catalogue, exact benefits, costs, durations, prerequisites, purchase order, or rush formulas.\n- Remote configuration and current game-version behavior are not established by these declarations.\n- GRE metadata format v39 is not a verified game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none.\n- Relationship(s): none asserted.\n",
+            "parsedFields": {
+              "claimId": "CLM-D08-GRE-002",
+              "sourceDomain": "08 — Research",
+              "claimType": "`OBJECTIVE`",
+              "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+              "gameVersion": "UNKNOWN",
+              "sdkVersion": null,
+              "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+              "metadataVersion": "v39",
+              "publicationDate": "UNKNOWN",
+              "accessDate": "2026-11-30"
+            }
+          },
+          "unresolvedSourceReferences": [],
+          "resolvedSources": [
+            {
+              "sourceId": "SRC-GRE-METADATA-V39-D08",
+              "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+              "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+              "unknownMetadataFields": [],
+              "sourceType": "UNKNOWN",
+              "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+              "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+              "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+              "metadataFormatVersion": "v39",
+              "branchRef": "`TestAccount`",
+              "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+              "publicationDate": null,
+              "retrievedAt": "2026-11-30",
+              "gameVersion": "UNKNOWN",
+              "license": null,
+              "limitations": [],
+              "sourceRecord": {
+                "relativePath": "sources/SRC-GRE-METADATA-V39-D08.md",
+                "rawMarkdown": "# Source — Samantha GRE extracted metadata package (format v39), Domain 08 Research\n\n- Source ID: `SRC-GRE-METADATA-V39-D08`\n- Title/name: Samantha GRE extracted metadata package — Domain 08 Research\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/08_research.json`\n  - `GRE/1/08_research.md`\n  - `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- Version: GRE metadata format v39 (metadata format, not a game release version)\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 08 JSON export.\n- The structural inventory and declaration details described in the Domain 08 audit.\n- ResearchCategory enum labels, Lab/LabClock/LabSpeedUp/LabTimeManager interface declarations, and shared PlayerData research-state fields.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Complete current research catalog, exact benefits, coin costs, research durations, prerequisites, speed-up prices, or boost stacking from names alone.\n- Current remote-config values or live-game behavior.\n- Treating decoded candidate constants as verified current gameplay values.\n- Treating PlayerData declarations as universal research mechanics or player-specific account values.\n- A verified game release/build number; metadata format v39 is not a game version.\n\n## Related records\n\n- Claims: `CLM-D08-GRE-001` through `CLM-D08-GRE-006`\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- SDK comparison: TheTowerSDK `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n"
+              }
+            }
+          ],
+          "sourceSnapshot": {
+            "repository": "gamesloricca-afk/SamanthaTheTower",
+            "branch": "TestAccount",
+            "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+            "relativePath": "claims/CLM-D08-GRE-002-lab-research-interfaces.md",
+            "retrievedAt": "2026-11-30"
+          },
+          "stagingId": "GRE-930f447f9c03bccc301a2340",
+          "stagingStatus": "PENDING_REVIEW",
+          "resolvedConflicts": [],
+          "preIngestionMatch": {
+            "incomingId": "CLM-D08-GRE-002",
+            "domainCandidates": [
+              "research"
+            ],
+            "subject": "Lab research fields and workflow declarations",
+            "claim": "The inspected GRE metadata declares `Lab` (type index 525) with fields for research identity and presentation, current and maximum level, base and current coin cost and time, progress and benefits, tier and milestone requirements, active and unlocked lab state, completion history, favorites, speed-up state, and research queue state. It also declares methods for requirement checks, research assignment, level changes, completion, unlocking, instant completion, lab upgrades, and Gold Box rush discount calculation.",
+            "applicableGameVersion": null,
+            "fingerprintByDomain": {
+              "research": "340e07d80d4801864f99ed92fa15d0688442b3157f153ac39b21794922b250f7"
+            },
+            "classification": "NEW_CANDIDATE",
+            "action": "STAGE_AS_NEW",
+            "matches": [],
+            "candidateComparisons": 2
+          }
+        },
+        "reviewDecision": {
+          "stagingRecordId": "GRE-930f447f9c03bccc301a2340",
+          "decision": "APPROVE",
+          "reviewer": "Samantha-2 authorized project directive",
+          "reviewedAt": "2026-11-30",
+          "note": "APPROVE under the user's standing Samantha-2 authorization to publish evidence-supported, schema-compliant claims to GKB; verification is limited to GRE metadata declarations.",
+          "canonical": {
+            "claimId": "CLM-D08-GRE-002",
+            "domain": "research",
+            "subject": "Lab research fields and workflow declarations",
+            "claim": "The inspected GRE metadata declares `Lab` (type index 525) with fields for research identity and presentation, current and maximum level, base and current coin cost and time, progress and benefits, tier and milestone requirements, active and unlocked lab state, completion history, favorites, speed-up state, and research queue state. It also declares methods for requirement checks, research assignment, level changes, completion, unlocking, instant completion, lab upgrades, and Gold Box rush discount calculation.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "VERIFIED",
+            "applicableGameVersion": null,
+            "evidence": "The pinned GRE metadata records Lab type index 525 with the listed field groups and method declarations. The companion export enumerates the method names; the structural audit describes the corresponding field groups and explicitly marks behavioral details as not established.",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+            "sourceType": "OTHER",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+            "sourceTypeOverrides": {
+              "SRC-GRE-METADATA-V39-D08": "OTHER"
+            },
+            "provenanceLimitations": [
+              "Metadata declarations only; no native method-body behavior or exact call graph is established.",
+              "Research catalog entries, benefits, costs, durations, prerequisites, and rush formulas remain unverified.",
+              "GRE metadata format v39 is not a game release/build."
+            ],
+            "limitations": [
+              "Metadata declarations only; no native method-body behavior or exact call graph is established.",
+              "Research catalog entries, benefits, costs, durations, prerequisites, and rush formulas remain unverified.",
+              "GRE metadata format v39 is not a game release/build."
+            ],
+            "relatedClaims": [],
+            "relationships": []
+          }
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D08-GRE-003",
+      "domain": "research",
+      "subject": "LabClock and LabTimeManager progression interfaces",
+      "claim": "The inspected GRE metadata declares `LabClock` (type index 530) methods `ProgressLabs`, `ProcessLabProgress`, `GetCurrentSpeed`, `ApplyTimeStep`, `HandleEvents`, `HandleBoostExpiration`, and `TryAutoQueueSpeedUp`; it declares `LabTimeManager` (type index 536) methods for lab progress update and restart, `ApplyOfflineProgress`, and `UpdateActiveLabTimesFromSideEffect`.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "VERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-11-30",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+          "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "evidence": "The pinned GRE metadata and companion export directly list the LabClock and LabTimeManager method declarations. The structural audit confirms their roles as time-progress and offline-progress interfaces while retaining behavioral limitations.",
+          "limitations": [
+            "These are method declarations, not implementations.",
+            "The export does not establish the time-step unit, speed multiplier calculation, offline-progress cap, boost stacking, or auto-queue rules.",
+            "Decoded month-length constants remain candidates and are not promoted by this claim.",
+            "GRE metadata format v39 is not a verified game release/build."
+          ]
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+        "GRE source verification labels are retained as source context and are not automatically mapped.",
+        "Declaration-only: no time-step implementation, speed formula, offline-progress cap, boost stacking, or queue rule is established.",
+        "Decoded time constants remain candidates.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "sourceRecord": {
+        "greStagingEnvelope": {
+          "recordKind": "GRE_CLAIM",
+          "sourceClaimId": "CLM-D08-GRE-003",
+          "domainSourceLabel": "08 — Research",
+          "domainCandidate": "research",
+          "domainCandidates": [
+            "research"
+          ],
+          "domainLabel": "08 Research",
+          "subject": "LabClock and LabTimeManager progression interfaces",
+          "claimText": "The inspected GRE metadata declares `LabClock` (type index 530) methods `ProgressLabs`, `ProcessLabProgress`, `GetCurrentSpeed`, `ApplyTimeStep`, `HandleEvents`, `HandleBoostExpiration`, and `TryAutoQueueSpeedUp`; it declares `LabTimeManager` (type index 536) methods for lab progress update and restart, `ApplyOfflineProgress`, and `UpdateActiveLabTimesFromSideEffect`.",
+          "classificationCandidate": null,
+          "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+          "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "sourceGameVersion": "UNKNOWN",
+          "sourceSdkVersion": null,
+          "sourceMetadataVersion": "v39",
+          "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+          "sourcePublicationDate": "UNKNOWN",
+          "sourceAccessDate": "2026-11-30",
+          "sourceReferences": [
+            "SRC-GRE-METADATA-V39-D08"
+          ],
+          "evidence": [
+            "Exact source: `GRE/1/08_research.json`, `LabClock` type index 530 and `LabTimeManager` type index 536; JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56` as recorded in the structural audit.",
+            "Companion export: `GRE/1/08_research.md`, `LabClock` and `LabTimeManager` sections.",
+            "Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `Lab time, offline progress, and speed-up declarations` section."
+          ],
+          "relatedSourceClaimIds": [],
+          "sourceConflictIds": [],
+          "limitations": [
+            "These are method declarations, not implementations.",
+            "The export does not establish the time-step unit, speed multiplier calculation, offline-progress cap, boost stacking, or auto-queue rules.",
+            "Decoded month-length constants remain candidates and are not promoted by this claim.",
+            "GRE metadata format v39 is not a verified game release/build."
+          ],
+          "unknownMetadataFields": [],
+          "sourceRecord": {
+            "relativePath": "claims/CLM-D08-GRE-003-lab-clock-progression-interfaces.md",
+            "rawMarkdown": "# Claim — LabClock and LabTimeManager progression interfaces\n\n- Claim ID: `CLM-D08-GRE-003`\n- Domain: 08 — Research\n- Subject: LabClock and LabTimeManager progression interfaces\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39-D08`\n- Source version/ref: `TestAccount`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `LabClock` (type index 530) methods `ProgressLabs`, `ProcessLabProgress`, `GetCurrentSpeed`, `ApplyTimeStep`, `HandleEvents`, `HandleBoostExpiration`, and `TryAutoQueueSpeedUp`; it declares `LabTimeManager` (type index 536) methods for lab progress update and restart, `ApplyOfflineProgress`, and `UpdateActiveLabTimesFromSideEffect`.\n\n## Evidence\n\n- Exact source: `GRE/1/08_research.json`, `LabClock` type index 530 and `LabTimeManager` type index 536; JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56` as recorded in the structural audit.\n- Companion export: `GRE/1/08_research.md`, `LabClock` and `LabTimeManager` sections.\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `Lab time, offline progress, and speed-up declarations` section.\n\n## Limitations\n\n- These are method declarations, not implementations.\n- The export does not establish the time-step unit, speed multiplier calculation, offline-progress cap, boost stacking, or auto-queue rules.\n- Decoded month-length constants remain candidates and are not promoted by this claim.\n- GRE metadata format v39 is not a verified game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none.\n- Relationship(s): none asserted.\n",
+            "parsedFields": {
+              "claimId": "CLM-D08-GRE-003",
+              "sourceDomain": "08 — Research",
+              "claimType": "`OBJECTIVE`",
+              "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+              "gameVersion": "UNKNOWN",
+              "sdkVersion": null,
+              "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+              "metadataVersion": "v39",
+              "publicationDate": "UNKNOWN",
+              "accessDate": "2026-11-30"
+            }
+          },
+          "unresolvedSourceReferences": [],
+          "resolvedSources": [
+            {
+              "sourceId": "SRC-GRE-METADATA-V39-D08",
+              "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+              "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+              "unknownMetadataFields": [],
+              "sourceType": "UNKNOWN",
+              "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+              "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+              "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+              "metadataFormatVersion": "v39",
+              "branchRef": "`TestAccount`",
+              "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+              "publicationDate": null,
+              "retrievedAt": "2026-11-30",
+              "gameVersion": "UNKNOWN",
+              "license": null,
+              "limitations": [],
+              "sourceRecord": {
+                "relativePath": "sources/SRC-GRE-METADATA-V39-D08.md",
+                "rawMarkdown": "# Source — Samantha GRE extracted metadata package (format v39), Domain 08 Research\n\n- Source ID: `SRC-GRE-METADATA-V39-D08`\n- Title/name: Samantha GRE extracted metadata package — Domain 08 Research\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/08_research.json`\n  - `GRE/1/08_research.md`\n  - `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- Version: GRE metadata format v39 (metadata format, not a game release version)\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 08 JSON export.\n- The structural inventory and declaration details described in the Domain 08 audit.\n- ResearchCategory enum labels, Lab/LabClock/LabSpeedUp/LabTimeManager interface declarations, and shared PlayerData research-state fields.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Complete current research catalog, exact benefits, coin costs, research durations, prerequisites, speed-up prices, or boost stacking from names alone.\n- Current remote-config values or live-game behavior.\n- Treating decoded candidate constants as verified current gameplay values.\n- Treating PlayerData declarations as universal research mechanics or player-specific account values.\n- A verified game release/build number; metadata format v39 is not a game version.\n\n## Related records\n\n- Claims: `CLM-D08-GRE-001` through `CLM-D08-GRE-006`\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- SDK comparison: TheTowerSDK `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n"
+              }
+            }
+          ],
+          "sourceSnapshot": {
+            "repository": "gamesloricca-afk/SamanthaTheTower",
+            "branch": "TestAccount",
+            "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+            "relativePath": "claims/CLM-D08-GRE-003-lab-clock-progression-interfaces.md",
+            "retrievedAt": "2026-11-30"
+          },
+          "stagingId": "GRE-81e42456280679e004cca8d2",
+          "stagingStatus": "PENDING_REVIEW",
+          "resolvedConflicts": [],
+          "preIngestionMatch": {
+            "incomingId": "CLM-D08-GRE-003",
+            "domainCandidates": [
+              "research"
+            ],
+            "subject": "LabClock and LabTimeManager progression interfaces",
+            "claim": "The inspected GRE metadata declares `LabClock` (type index 530) methods `ProgressLabs`, `ProcessLabProgress`, `GetCurrentSpeed`, `ApplyTimeStep`, `HandleEvents`, `HandleBoostExpiration`, and `TryAutoQueueSpeedUp`; it declares `LabTimeManager` (type index 536) methods for lab progress update and restart, `ApplyOfflineProgress`, and `UpdateActiveLabTimesFromSideEffect`.",
+            "applicableGameVersion": null,
+            "fingerprintByDomain": {
+              "research": "2a4037d4b391602344cd1d51cb8dbde6d1819a421920ce681a5eee09a58fc3ae"
+            },
+            "classification": "NEW_CANDIDATE",
+            "action": "STAGE_AS_NEW",
+            "matches": [],
+            "candidateComparisons": 2
+          }
+        },
+        "reviewDecision": {
+          "stagingRecordId": "GRE-81e42456280679e004cca8d2",
+          "decision": "APPROVE",
+          "reviewer": "Samantha-2 authorized project directive",
+          "reviewedAt": "2026-11-30",
+          "note": "APPROVE under the user's standing Samantha-2 authorization to publish evidence-supported, schema-compliant claims to GKB; verification is limited to GRE metadata declarations.",
+          "canonical": {
+            "claimId": "CLM-D08-GRE-003",
+            "domain": "research",
+            "subject": "LabClock and LabTimeManager progression interfaces",
+            "claim": "The inspected GRE metadata declares `LabClock` (type index 530) methods `ProgressLabs`, `ProcessLabProgress`, `GetCurrentSpeed`, `ApplyTimeStep`, `HandleEvents`, `HandleBoostExpiration`, and `TryAutoQueueSpeedUp`; it declares `LabTimeManager` (type index 536) methods for lab progress update and restart, `ApplyOfflineProgress`, and `UpdateActiveLabTimesFromSideEffect`.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "VERIFIED",
+            "applicableGameVersion": null,
+            "evidence": "The pinned GRE metadata and companion export directly list the LabClock and LabTimeManager method declarations. The structural audit confirms their roles as time-progress and offline-progress interfaces while retaining behavioral limitations.",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+            "sourceType": "OTHER",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+            "sourceTypeOverrides": {
+              "SRC-GRE-METADATA-V39-D08": "OTHER"
+            },
+            "provenanceLimitations": [
+              "Declaration-only: no time-step implementation, speed formula, offline-progress cap, boost stacking, or queue rule is established.",
+              "Decoded time constants remain candidates.",
+              "GRE metadata format v39 is not a game release/build."
+            ],
+            "limitations": [
+              "Declaration-only: no time-step implementation, speed formula, offline-progress cap, boost stacking, or queue rule is established.",
+              "Decoded time constants remain candidates.",
+              "GRE metadata format v39 is not a game release/build."
+            ],
+            "relatedClaims": [],
+            "relationships": []
+          }
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D08-GRE-004",
+      "domain": "research",
+      "subject": "LabSpeedUp remote configuration and boost interfaces",
+      "claim": "The inspected GRE metadata declares `LabSpeedUp` (type index 534) methods `UpdateSpeedUpCostsFromRemoteConfig`, `BoostDurationSeconds`, `SetBoost`, and `ClearBoost`; `Lab` (type index 525) also declares `BoostHours`, `BoostMultiplier`, and `CalculateLabRushGoldBoxDiscount`.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "VERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-11-30",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+          "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "evidence": "The pinned GRE metadata directly declares the listed LabSpeedUp and Lab methods. The companion export and structural audit preserve the exact interface names and their source context.",
+          "limitations": [
+            "The method names establish declarations only; they do not establish remote-config values, speed-up prices, boost durations, multiplier behavior, stacking, or rush formula.",
+            "The decoded `LAB_RUSH_GOLD_BOX_DISCOUNT` value is handled separately as a candidate and is not promoted here.",
+            "GRE metadata format v39 is not a verified game release/build."
+          ]
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+        "GRE source verification labels are retained as source context and are not automatically mapped.",
+        "Declaration-only: no remote-config values, speed-up prices, boost duration, multiplier, stacking, or rush formula is established.",
+        "Decoded constants remain candidates.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "sourceRecord": {
+        "greStagingEnvelope": {
+          "recordKind": "GRE_CLAIM",
+          "sourceClaimId": "CLM-D08-GRE-004",
+          "domainSourceLabel": "08 — Research",
+          "domainCandidate": "research",
+          "domainCandidates": [
+            "research"
+          ],
+          "domainLabel": "08 Research",
+          "subject": "LabSpeedUp remote configuration and boost interfaces",
+          "claimText": "The inspected GRE metadata declares `LabSpeedUp` (type index 534) methods `UpdateSpeedUpCostsFromRemoteConfig`, `BoostDurationSeconds`, `SetBoost`, and `ClearBoost`; `Lab` (type index 525) also declares `BoostHours`, `BoostMultiplier`, and `CalculateLabRushGoldBoxDiscount`.",
+          "classificationCandidate": null,
+          "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+          "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "sourceGameVersion": "UNKNOWN",
+          "sourceSdkVersion": null,
+          "sourceMetadataVersion": "v39",
+          "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+          "sourcePublicationDate": "UNKNOWN",
+          "sourceAccessDate": "2026-11-30",
+          "sourceReferences": [
+            "SRC-GRE-METADATA-V39-D08"
+          ],
+          "evidence": [
+            "Exact source: `GRE/1/08_research.json`, `LabSpeedUp` type index 534 and `Lab` type index 525; JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56` as recorded in the structural audit.",
+            "Companion export: `GRE/1/08_research.md`, `Lab` and `LabSpeedUp` sections.",
+            "Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `Lab time, offline progress, and speed-up declarations` section."
+          ],
+          "relatedSourceClaimIds": [],
+          "sourceConflictIds": [],
+          "limitations": [
+            "The method names establish declarations only; they do not establish remote-config values, speed-up prices, boost durations, multiplier behavior, stacking, or rush formula.",
+            "The decoded `LAB_RUSH_GOLD_BOX_DISCOUNT` value is handled separately as a candidate and is not promoted here.",
+            "GRE metadata format v39 is not a verified game release/build."
+          ],
+          "unknownMetadataFields": [],
+          "sourceRecord": {
+            "relativePath": "claims/CLM-D08-GRE-004-lab-speedup-remote-config-interfaces.md",
+            "rawMarkdown": "# Claim — LabSpeedUp remote configuration and boost interfaces\n\n- Claim ID: `CLM-D08-GRE-004`\n- Domain: 08 — Research\n- Subject: LabSpeedUp remote configuration and boost interfaces\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39-D08`\n- Source version/ref: `TestAccount`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `LabSpeedUp` (type index 534) methods `UpdateSpeedUpCostsFromRemoteConfig`, `BoostDurationSeconds`, `SetBoost`, and `ClearBoost`; `Lab` (type index 525) also declares `BoostHours`, `BoostMultiplier`, and `CalculateLabRushGoldBoxDiscount`.\n\n## Evidence\n\n- Exact source: `GRE/1/08_research.json`, `LabSpeedUp` type index 534 and `Lab` type index 525; JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56` as recorded in the structural audit.\n- Companion export: `GRE/1/08_research.md`, `Lab` and `LabSpeedUp` sections.\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `Lab time, offline progress, and speed-up declarations` section.\n\n## Limitations\n\n- The method names establish declarations only; they do not establish remote-config values, speed-up prices, boost durations, multiplier behavior, stacking, or rush formula.\n- The decoded `LAB_RUSH_GOLD_BOX_DISCOUNT` value is handled separately as a candidate and is not promoted here.\n- GRE metadata format v39 is not a verified game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none.\n- Relationship(s): none asserted.\n",
+            "parsedFields": {
+              "claimId": "CLM-D08-GRE-004",
+              "sourceDomain": "08 — Research",
+              "claimType": "`OBJECTIVE`",
+              "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+              "gameVersion": "UNKNOWN",
+              "sdkVersion": null,
+              "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+              "metadataVersion": "v39",
+              "publicationDate": "UNKNOWN",
+              "accessDate": "2026-11-30"
+            }
+          },
+          "unresolvedSourceReferences": [],
+          "resolvedSources": [
+            {
+              "sourceId": "SRC-GRE-METADATA-V39-D08",
+              "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+              "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+              "unknownMetadataFields": [],
+              "sourceType": "UNKNOWN",
+              "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+              "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+              "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+              "metadataFormatVersion": "v39",
+              "branchRef": "`TestAccount`",
+              "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+              "publicationDate": null,
+              "retrievedAt": "2026-11-30",
+              "gameVersion": "UNKNOWN",
+              "license": null,
+              "limitations": [],
+              "sourceRecord": {
+                "relativePath": "sources/SRC-GRE-METADATA-V39-D08.md",
+                "rawMarkdown": "# Source — Samantha GRE extracted metadata package (format v39), Domain 08 Research\n\n- Source ID: `SRC-GRE-METADATA-V39-D08`\n- Title/name: Samantha GRE extracted metadata package — Domain 08 Research\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/08_research.json`\n  - `GRE/1/08_research.md`\n  - `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- Version: GRE metadata format v39 (metadata format, not a game release version)\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 08 JSON export.\n- The structural inventory and declaration details described in the Domain 08 audit.\n- ResearchCategory enum labels, Lab/LabClock/LabSpeedUp/LabTimeManager interface declarations, and shared PlayerData research-state fields.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Complete current research catalog, exact benefits, coin costs, research durations, prerequisites, speed-up prices, or boost stacking from names alone.\n- Current remote-config values or live-game behavior.\n- Treating decoded candidate constants as verified current gameplay values.\n- Treating PlayerData declarations as universal research mechanics or player-specific account values.\n- A verified game release/build number; metadata format v39 is not a game version.\n\n## Related records\n\n- Claims: `CLM-D08-GRE-001` through `CLM-D08-GRE-006`\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- SDK comparison: TheTowerSDK `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n"
+              }
+            }
+          ],
+          "sourceSnapshot": {
+            "repository": "gamesloricca-afk/SamanthaTheTower",
+            "branch": "TestAccount",
+            "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+            "relativePath": "claims/CLM-D08-GRE-004-lab-speedup-remote-config-interfaces.md",
+            "retrievedAt": "2026-11-30"
+          },
+          "stagingId": "GRE-8231fbbaca3fbc5dd903c267",
+          "stagingStatus": "PENDING_REVIEW",
+          "resolvedConflicts": [],
+          "preIngestionMatch": {
+            "incomingId": "CLM-D08-GRE-004",
+            "domainCandidates": [
+              "research"
+            ],
+            "subject": "LabSpeedUp remote configuration and boost interfaces",
+            "claim": "The inspected GRE metadata declares `LabSpeedUp` (type index 534) methods `UpdateSpeedUpCostsFromRemoteConfig`, `BoostDurationSeconds`, `SetBoost`, and `ClearBoost`; `Lab` (type index 525) also declares `BoostHours`, `BoostMultiplier`, and `CalculateLabRushGoldBoxDiscount`.",
+            "applicableGameVersion": null,
+            "fingerprintByDomain": {
+              "research": "3bb8d16f022c6b530dc2d94b9223f378d8acb975494f6cb34d83206bbffc2d3a"
+            },
+            "classification": "NEW_CANDIDATE",
+            "action": "STAGE_AS_NEW",
+            "matches": [],
+            "candidateComparisons": 3
+          }
+        },
+        "reviewDecision": {
+          "stagingRecordId": "GRE-8231fbbaca3fbc5dd903c267",
+          "decision": "APPROVE",
+          "reviewer": "Samantha-2 authorized project directive",
+          "reviewedAt": "2026-11-30",
+          "note": "APPROVE under the user's standing Samantha-2 authorization to publish evidence-supported, schema-compliant claims to GKB; verification is limited to GRE metadata declarations.",
+          "canonical": {
+            "claimId": "CLM-D08-GRE-004",
+            "domain": "research",
+            "subject": "LabSpeedUp remote configuration and boost interfaces",
+            "claim": "The inspected GRE metadata declares `LabSpeedUp` (type index 534) methods `UpdateSpeedUpCostsFromRemoteConfig`, `BoostDurationSeconds`, `SetBoost`, and `ClearBoost`; `Lab` (type index 525) also declares `BoostHours`, `BoostMultiplier`, and `CalculateLabRushGoldBoxDiscount`.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "VERIFIED",
+            "applicableGameVersion": null,
+            "evidence": "The pinned GRE metadata directly declares the listed LabSpeedUp and Lab methods. The companion export and structural audit preserve the exact interface names and their source context.",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+            "sourceType": "OTHER",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+            "sourceTypeOverrides": {
+              "SRC-GRE-METADATA-V39-D08": "OTHER"
+            },
+            "provenanceLimitations": [
+              "Declaration-only: no remote-config values, speed-up prices, boost duration, multiplier, stacking, or rush formula is established.",
+              "Decoded constants remain candidates.",
+              "GRE metadata format v39 is not a game release/build."
+            ],
+            "limitations": [
+              "Declaration-only: no remote-config values, speed-up prices, boost duration, multiplier, stacking, or rush formula is established.",
+              "Decoded constants remain candidates.",
+              "GRE metadata format v39 is not a game release/build."
+            ],
+            "relatedClaims": [],
+            "relationships": []
+          }
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D08-GRE-005",
+      "domain": "research",
+      "subject": "PlayerData research progression field declarations",
+      "claim": "The inspected GRE metadata declares `PlayerData` (type index 873) fields for lab unlock, level, research index and active state; research level and progress; completion date and completed-lab history; favorite labs; lab queue and speed-up queue state and selections; and total coins spent on research.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "VERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-11-30",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+          "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "evidence": "The GRE audit identifies the research-related fields in the shared PlayerData type index 873; the pinned JSON and companion export provide the underlying declaration source.",
+          "limitations": [
+            "This is a player-state schema declaration, not a universal research mechanic or a player-specific account value.",
+            "It does not establish serialization details, save migration, field update timing, or whether every field is active in the inspected build.",
+            "`PlayerData` is shared across domains; this claim does not create a separate Research-specific runtime class.",
+            "GRE metadata format v39 is not a verified game release/build."
+          ]
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+        "GRE source verification labels are retained as source context and are not automatically mapped.",
+        "Player-state schema only; not a universal mechanic or account value.",
+        "Serialization, save migration, and update timing are not established.",
+        "PlayerData is shared across domains; this is not a separate Research runtime class.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "sourceRecord": {
+        "greStagingEnvelope": {
+          "recordKind": "GRE_CLAIM",
+          "sourceClaimId": "CLM-D08-GRE-005",
+          "domainSourceLabel": "08 — Research",
+          "domainCandidate": "research",
+          "domainCandidates": [
+            "research"
+          ],
+          "domainLabel": "08 Research",
+          "subject": "PlayerData research progression field declarations",
+          "claimText": "The inspected GRE metadata declares `PlayerData` (type index 873) fields for lab unlock, level, research index and active state; research level and progress; completion date and completed-lab history; favorite labs; lab queue and speed-up queue state and selections; and total coins spent on research.",
+          "classificationCandidate": null,
+          "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+          "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "sourceGameVersion": "UNKNOWN",
+          "sourceSdkVersion": null,
+          "sourceMetadataVersion": "v39",
+          "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+          "sourcePublicationDate": "UNKNOWN",
+          "sourceAccessDate": "2026-11-30",
+          "sourceReferences": [
+            "SRC-GRE-METADATA-V39-D08"
+          ],
+          "evidence": [
+            "Exact source: `GRE/1/08_research.json`, shared `PlayerData` type index 873; JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56` as recorded in the structural audit.",
+            "Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `Shared PlayerData overlap` section.",
+            "Companion export: `GRE/1/08_research.md`, `PlayerData` section."
+          ],
+          "relatedSourceClaimIds": [],
+          "sourceConflictIds": [],
+          "limitations": [
+            "This is a player-state schema declaration, not a universal research mechanic or a player-specific account value.",
+            "It does not establish serialization details, save migration, field update timing, or whether every field is active in the inspected build.",
+            "`PlayerData` is shared across domains; this claim does not create a separate Research-specific runtime class.",
+            "GRE metadata format v39 is not a verified game release/build."
+          ],
+          "unknownMetadataFields": [],
+          "sourceRecord": {
+            "relativePath": "claims/CLM-D08-GRE-005-playerdata-research-state-fields.md",
+            "rawMarkdown": "# Claim — PlayerData research progression field declarations\n\n- Claim ID: `CLM-D08-GRE-005`\n- Domain: 08 — Research\n- Subject: PlayerData research progression field declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39-D08`\n- Source version/ref: `TestAccount`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `PlayerData` (type index 873) fields for lab unlock, level, research index and active state; research level and progress; completion date and completed-lab history; favorite labs; lab queue and speed-up queue state and selections; and total coins spent on research.\n\n## Evidence\n\n- Exact source: `GRE/1/08_research.json`, shared `PlayerData` type index 873; JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56` as recorded in the structural audit.\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `Shared PlayerData overlap` section.\n- Companion export: `GRE/1/08_research.md`, `PlayerData` section.\n\n## Limitations\n\n- This is a player-state schema declaration, not a universal research mechanic or a player-specific account value.\n- It does not establish serialization details, save migration, field update timing, or whether every field is active in the inspected build.\n- `PlayerData` is shared across domains; this claim does not create a separate Research-specific runtime class.\n- GRE metadata format v39 is not a verified game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none.\n- Relationship(s): none asserted.\n",
+            "parsedFields": {
+              "claimId": "CLM-D08-GRE-005",
+              "sourceDomain": "08 — Research",
+              "claimType": "`OBJECTIVE`",
+              "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+              "gameVersion": "UNKNOWN",
+              "sdkVersion": null,
+              "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+              "metadataVersion": "v39",
+              "publicationDate": "UNKNOWN",
+              "accessDate": "2026-11-30"
+            }
+          },
+          "unresolvedSourceReferences": [],
+          "resolvedSources": [
+            {
+              "sourceId": "SRC-GRE-METADATA-V39-D08",
+              "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+              "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+              "unknownMetadataFields": [],
+              "sourceType": "UNKNOWN",
+              "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+              "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+              "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+              "metadataFormatVersion": "v39",
+              "branchRef": "`TestAccount`",
+              "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+              "publicationDate": null,
+              "retrievedAt": "2026-11-30",
+              "gameVersion": "UNKNOWN",
+              "license": null,
+              "limitations": [],
+              "sourceRecord": {
+                "relativePath": "sources/SRC-GRE-METADATA-V39-D08.md",
+                "rawMarkdown": "# Source — Samantha GRE extracted metadata package (format v39), Domain 08 Research\n\n- Source ID: `SRC-GRE-METADATA-V39-D08`\n- Title/name: Samantha GRE extracted metadata package — Domain 08 Research\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/08_research.json`\n  - `GRE/1/08_research.md`\n  - `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- Version: GRE metadata format v39 (metadata format, not a game release version)\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 08 JSON export.\n- The structural inventory and declaration details described in the Domain 08 audit.\n- ResearchCategory enum labels, Lab/LabClock/LabSpeedUp/LabTimeManager interface declarations, and shared PlayerData research-state fields.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Complete current research catalog, exact benefits, coin costs, research durations, prerequisites, speed-up prices, or boost stacking from names alone.\n- Current remote-config values or live-game behavior.\n- Treating decoded candidate constants as verified current gameplay values.\n- Treating PlayerData declarations as universal research mechanics or player-specific account values.\n- A verified game release/build number; metadata format v39 is not a game version.\n\n## Related records\n\n- Claims: `CLM-D08-GRE-001` through `CLM-D08-GRE-006`\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- SDK comparison: TheTowerSDK `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n"
+              }
+            }
+          ],
+          "sourceSnapshot": {
+            "repository": "gamesloricca-afk/SamanthaTheTower",
+            "branch": "TestAccount",
+            "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+            "relativePath": "claims/CLM-D08-GRE-005-playerdata-research-state-fields.md",
+            "retrievedAt": "2026-11-30"
+          },
+          "stagingId": "GRE-a8e1a5de348b7450b99894b8",
+          "stagingStatus": "PENDING_REVIEW",
+          "resolvedConflicts": [],
+          "preIngestionMatch": {
+            "incomingId": "CLM-D08-GRE-005",
+            "domainCandidates": [
+              "research"
+            ],
+            "subject": "PlayerData research progression field declarations",
+            "claim": "The inspected GRE metadata declares `PlayerData` (type index 873) fields for lab unlock, level, research index and active state; research level and progress; completion date and completed-lab history; favorite labs; lab queue and speed-up queue state and selections; and total coins spent on research.",
+            "applicableGameVersion": null,
+            "fingerprintByDomain": {
+              "research": "54dd1e22b9cdf2f2f46965045691d58f7264636ca8823e6534325d1dace1909f"
+            },
+            "classification": "NEW_CANDIDATE",
+            "action": "STAGE_AS_NEW",
+            "matches": [],
+            "candidateComparisons": 2
+          }
+        },
+        "reviewDecision": {
+          "stagingRecordId": "GRE-a8e1a5de348b7450b99894b8",
+          "decision": "APPROVE",
+          "reviewer": "Samantha-2 authorized project directive",
+          "reviewedAt": "2026-11-30",
+          "note": "APPROVE under the user's standing Samantha-2 authorization to publish evidence-supported, schema-compliant claims to GKB; verification is limited to GRE metadata declarations.",
+          "canonical": {
+            "claimId": "CLM-D08-GRE-005",
+            "domain": "research",
+            "subject": "PlayerData research progression field declarations",
+            "claim": "The inspected GRE metadata declares `PlayerData` (type index 873) fields for lab unlock, level, research index and active state; research level and progress; completion date and completed-lab history; favorite labs; lab queue and speed-up queue state and selections; and total coins spent on research.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "VERIFIED",
+            "applicableGameVersion": null,
+            "evidence": "The GRE audit identifies the research-related fields in the shared PlayerData type index 873; the pinned JSON and companion export provide the underlying declaration source.",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+            "sourceType": "OTHER",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+            "sourceTypeOverrides": {
+              "SRC-GRE-METADATA-V39-D08": "OTHER"
+            },
+            "provenanceLimitations": [
+              "Player-state schema only; not a universal mechanic or account value.",
+              "Serialization, save migration, and update timing are not established.",
+              "PlayerData is shared across domains; this is not a separate Research runtime class.",
+              "GRE metadata format v39 is not a game release/build."
+            ],
+            "limitations": [
+              "Player-state schema only; not a universal mechanic or account value.",
+              "Serialization, save migration, and update timing are not established.",
+              "PlayerData is shared across domains; this is not a separate Research runtime class.",
+              "GRE metadata format v39 is not a game release/build."
+            ],
+            "relatedClaims": [],
+            "relationships": []
+          }
+        }
+      }
+    }
+  ],
+  "canonicalWrites": 0,
+  "automaticApprovals": 0,
+  "note": "Preview only. A separate authorized ingestion step is required to write canonical GKB domain files."
+}

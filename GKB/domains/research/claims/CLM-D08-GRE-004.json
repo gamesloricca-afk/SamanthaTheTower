@@ -1,0 +1,179 @@
+{
+  "claimId": "CLM-D08-GRE-004",
+  "domain": "research",
+  "subject": "LabSpeedUp remote configuration and boost interfaces",
+  "claim": "The inspected GRE metadata declares `LabSpeedUp` (type index 534) methods `UpdateSpeedUpCostsFromRemoteConfig`, `BoostDurationSeconds`, `SetBoost`, and `ClearBoost`; `Lab` (type index 525) also declares `BoostHours`, `BoostMultiplier`, and `CalculateLabRushGoldBoxDiscount`.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+      "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "The pinned GRE metadata directly declares the listed LabSpeedUp and Lab methods. The companion export and structural audit preserve the exact interface names and their source context.",
+      "limitations": [
+        "The method names establish declarations only; they do not establish remote-config values, speed-up prices, boost durations, multiplier behavior, stacking, or rush formula.",
+        "The decoded `LAB_RUSH_GOLD_BOX_DISCOUNT` value is handled separately as a candidate and is not promoted here.",
+        "GRE metadata format v39 is not a verified game release/build."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "Declaration-only: no remote-config values, speed-up prices, boost duration, multiplier, stacking, or rush formula is established.",
+    "Decoded constants remain candidates.",
+    "GRE metadata format v39 is not a game release/build."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D08-GRE-004",
+      "domainSourceLabel": "08 — Research",
+      "domainCandidate": "research",
+      "domainCandidates": [
+        "research"
+      ],
+      "domainLabel": "08 Research",
+      "subject": "LabSpeedUp remote configuration and boost interfaces",
+      "claimText": "The inspected GRE metadata declares `LabSpeedUp` (type index 534) methods `UpdateSpeedUpCostsFromRemoteConfig`, `BoostDurationSeconds`, `SetBoost`, and `ClearBoost`; `Lab` (type index 525) also declares `BoostHours`, `BoostMultiplier`, and `CalculateLabRushGoldBoxDiscount`.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39-D08"
+      ],
+      "evidence": [
+        "Exact source: `GRE/1/08_research.json`, `LabSpeedUp` type index 534 and `Lab` type index 525; JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56` as recorded in the structural audit.",
+        "Companion export: `GRE/1/08_research.md`, `Lab` and `LabSpeedUp` sections.",
+        "Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `Lab time, offline progress, and speed-up declarations` section."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The method names establish declarations only; they do not establish remote-config values, speed-up prices, boost durations, multiplier behavior, stacking, or rush formula.",
+        "The decoded `LAB_RUSH_GOLD_BOX_DISCOUNT` value is handled separately as a candidate and is not promoted here.",
+        "GRE metadata format v39 is not a verified game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D08-GRE-004-lab-speedup-remote-config-interfaces.md",
+        "rawMarkdown": "# Claim — LabSpeedUp remote configuration and boost interfaces\n\n- Claim ID: `CLM-D08-GRE-004`\n- Domain: 08 — Research\n- Subject: LabSpeedUp remote configuration and boost interfaces\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39-D08`\n- Source version/ref: `TestAccount`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `LabSpeedUp` (type index 534) methods `UpdateSpeedUpCostsFromRemoteConfig`, `BoostDurationSeconds`, `SetBoost`, and `ClearBoost`; `Lab` (type index 525) also declares `BoostHours`, `BoostMultiplier`, and `CalculateLabRushGoldBoxDiscount`.\n\n## Evidence\n\n- Exact source: `GRE/1/08_research.json`, `LabSpeedUp` type index 534 and `Lab` type index 525; JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56` as recorded in the structural audit.\n- Companion export: `GRE/1/08_research.md`, `Lab` and `LabSpeedUp` sections.\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `Lab time, offline progress, and speed-up declarations` section.\n\n## Limitations\n\n- The method names establish declarations only; they do not establish remote-config values, speed-up prices, boost durations, multiplier behavior, stacking, or rush formula.\n- The decoded `LAB_RUSH_GOLD_BOX_DISCOUNT` value is handled separately as a candidate and is not promoted here.\n- GRE metadata format v39 is not a verified game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D08-GRE-004",
+          "sourceDomain": "08 — Research",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+          "metadataVersion": "v39",
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39-D08",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+          "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39-D08.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package (format v39), Domain 08 Research\n\n- Source ID: `SRC-GRE-METADATA-V39-D08`\n- Title/name: Samantha GRE extracted metadata package — Domain 08 Research\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/08_research.json`\n  - `GRE/1/08_research.md`\n  - `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- Version: GRE metadata format v39 (metadata format, not a game release version)\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 08 JSON export.\n- The structural inventory and declaration details described in the Domain 08 audit.\n- ResearchCategory enum labels, Lab/LabClock/LabSpeedUp/LabTimeManager interface declarations, and shared PlayerData research-state fields.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Complete current research catalog, exact benefits, coin costs, research durations, prerequisites, speed-up prices, or boost stacking from names alone.\n- Current remote-config values or live-game behavior.\n- Treating decoded candidate constants as verified current gameplay values.\n- Treating PlayerData declarations as universal research mechanics or player-specific account values.\n- A verified game release/build number; metadata format v39 is not a game version.\n\n## Related records\n\n- Claims: `CLM-D08-GRE-001` through `CLM-D08-GRE-006`\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- SDK comparison: TheTowerSDK `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D08-GRE-004-lab-speedup-remote-config-interfaces.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-8231fbbaca3fbc5dd903c267",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-GRE-004",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "LabSpeedUp remote configuration and boost interfaces",
+        "claim": "The inspected GRE metadata declares `LabSpeedUp` (type index 534) methods `UpdateSpeedUpCostsFromRemoteConfig`, `BoostDurationSeconds`, `SetBoost`, and `ClearBoost`; `Lab` (type index 525) also declares `BoostHours`, `BoostMultiplier`, and `CalculateLabRushGoldBoxDiscount`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "3bb8d16f022c6b530dc2d94b9223f378d8acb975494f6cb34d83206bbffc2d3a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-8231fbbaca3fbc5dd903c267",
+      "decision": "APPROVE",
+      "reviewer": "Samantha-2 authorized project directive",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE under the user's standing Samantha-2 authorization to publish evidence-supported, schema-compliant claims to GKB; verification is limited to GRE metadata declarations.",
+      "canonical": {
+        "claimId": "CLM-D08-GRE-004",
+        "domain": "research",
+        "subject": "LabSpeedUp remote configuration and boost interfaces",
+        "claim": "The inspected GRE metadata declares `LabSpeedUp` (type index 534) methods `UpdateSpeedUpCostsFromRemoteConfig`, `BoostDurationSeconds`, `SetBoost`, and `ClearBoost`; `Lab` (type index 525) also declares `BoostHours`, `BoostMultiplier`, and `CalculateLabRushGoldBoxDiscount`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned GRE metadata directly declares the listed LabSpeedUp and Lab methods. The companion export and structural audit preserve the exact interface names and their source context.",
+        "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39-D08": "OTHER"
+        },
+        "provenanceLimitations": [
+          "Declaration-only: no remote-config values, speed-up prices, boost duration, multiplier, stacking, or rush formula is established.",
+          "Decoded constants remain candidates.",
+          "GRE metadata format v39 is not a game release/build."
+        ],
+        "limitations": [
+          "Declaration-only: no remote-config values, speed-up prices, boost duration, multiplier, stacking, or rush formula is established.",
+          "Decoded constants remain candidates.",
+          "GRE metadata format v39 is not a game release/build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  }
+}
