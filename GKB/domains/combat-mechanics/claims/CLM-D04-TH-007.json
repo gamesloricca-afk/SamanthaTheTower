@@ -135,14 +135,14 @@
     "reviewDecision": {
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewNote": "APPROVE as a source-scoped claim only; preserve EXTERNAL-UNVERIFIED and do not promote SDK model/test evidence to live-game VERIFIED.",
+      "reviewNote": "APPROVE as a conflicting source statement only. Preserve the competing Protector Thorns value and keep CNF-D04-TH-001 OPEN; do not select a live-game winner.",
       "claimId": "CLM-D04-TH-007",
       "domain": "combat-mechanics",
       "subject": "TheTowerSDK Protector Thorns penalty model",
       "claim": "TheTowerSDK@0.14.1's thorns implementation defines the base Protector Thorns penalty as 30%; its thornsProtectorMultiplier(0) returns 0.70, and the pinned SDK test asserts that model behavior. This conflicts with a separate wiki-cited 60% statement; no live-game winner is selected.",
       "classification": "OBJECTIVE",
       "reviewedAt": "2026-11-30",
-      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "verificationStatus": "CONFLICTING",
       "applicableGameVersion": null,
       "evidence": "Graph assertion sdk-graph-node-000098-assertion-006 records thorns.protectorPenaltyPercent = 30 with SDK reference-model provenance. The pinned source defines THORNS_PROTECTOR_BASE_PENALTY_PERCENT = 30 and thornsProtectorMultiplier at lines 167–178; tests/knowledge/tower-thorns.test.ts lines 131–156 assert a 0.70 base multiplier and the lab's effect. This is the primary 30% SDK model assertion for the open conflict.",
       "sourceName": "TheTowerSDK 0.14.1 — thorns implementation and tests",
@@ -165,7 +165,15 @@
       "relatedClaims": [
         "CLM-D04-TH-008"
       ],
-      "relationships": []
+      "relationships": [],
+      "conflict": {
+        "conflictId": "CNF-D04-TH-001",
+        "relatedClaimIds": [
+          "CLM-D04-TH-008"
+        ],
+        "status": "OPEN",
+        "note": "OPEN. The pinned SDK thorns implementation defines a 30% base Protector penalty and its test expects a 0.70 multiplier at zero lab benefit; a separate wiki-cited Thorn Damage assertion in the same SDK knowledge graph records 60%. The SDK source comment argues that 60% refers to general Protector damage reduction rather than Thorns, but that explanation is not independent live-game evidence. Preserve both source statements; do not select a winner."
+      }
     }
   },
   "conflict": {
