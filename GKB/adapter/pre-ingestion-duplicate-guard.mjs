@@ -173,7 +173,10 @@ function classifyOne(incoming,index,{similarityThreshold=0.82}={}){
     const versionKnown=incoming.gameVersion!==null&&candidate.gameVersion!==null;
     let matchType=null,score=1;
     if(sameSubject&&sameClaim&&sameVersion&&versionKnown)matchType='EXACT_DUPLICATE';
-    else if(sameSubject&&sameClaim&&versionKnown)matchType='VERSION_VARIANT';
+    // A missing game version is an unknown historical context, not a wildcard
+    // that proves equality. Keep it as a version variant when compared with a
+    // version-scoped record; do not collapse either claim.
+    else if(sameSubject&&(!sameVersion)&&(incoming.gameVersion!==null||candidate.gameVersion!==null))matchType='VERSION_VARIANT';
     else if(sameSubject)matchType='SAME_SUBJECT_REVIEW';
     else {
       score=jaccard(incoming.claim,candidate.claim);
