@@ -107,7 +107,29 @@ npm run search:canonical -- --query Fleet --json
 
 Supported filters are `--query` (all whitespace-separated terms must match; term order does not matter), `--domain` (exact canonical domain ID), `--subject` (substring), `--source` (substring across the complete preserved provenance record), `--status` (exact verification status), `--classification` (`OBJECTIVE` or `SENTIMENT`), `--game-version` (exact `applicableGameVersion`), `--conflict` (exact conflict ID), `--relationship` (exact relationship type), and `--related-claim` (exact related, conflict-linked, or relationship-target claim ID). Search includes source type, references, source/SDK versions, publication/retrieval dates, evidence, limitations, and preserved unknown provenance fields. A game-version filter excludes claims with unknown or different game versions; source and SDK versions remain separate provenance fields. Use `--limit` (1-1000) and zero-based `--offset` for pagination. JSON output reports `totalMatches`, `returnedCount`, `offset`, `limit`, `hasMore`, and `nextOffset`. It also includes `sourceComparisons`: a presentation-ready comparison group with one report row per provenance entry, preserving each claim statement, source name/type/reference, source and SDK versions, publication/retrieval dates, evidence, limitations, applicable game version, verification status, and raw `sourceRecord`. A claim with multiple provenance entries produces multiple source rows. Filtered results still include the other claims in the same conflict group as unmatched context. `winnerSelected` is always `false`; no source is ranked or selected as correct. Search also reports `sameSubjectGroups`: claims in the same domain whose subjects match after case folding and whitespace normalization, where the claims do not all share one declared `conflictId`. These are discovery candidates only, not confirmed conflicts; the output preserves each claim, status, game version, and provenance separately. Existing conflict groups are not duplicated as same-subject candidates. A candidate group is included when at least one member matches the active search filters, with other members retained as context. The normal terminal search output now renders these candidates with an explicit `NOT CONFIRMED CONFLICTS` label. It also lists claims with no declared conflict and no same-subject peer as `CLAIMS WITHOUT A SAME-SUBJECT MATCH`. This means no matching canonical subject was found in the current domain corpus; it does not imply that no external source or differently named claim exists. The search result exposes these records as `unpairedClaims` with status `NO_SAME_SUBJECT_MATCH`. The normal terminal search output now renders each conflict group as compact, separate source-report blocks using `adapter/source-comparison-view.mjs`; each block shows the statement, source, version context, dates, evidence, and limitations. Filtered-out members of the same conflict group remain labelled as context. Use `--json` when a consuming Samantha component needs the full structured result. This is a lightweight CLI presentation, not a new dashboard or a player-facing application interface.
 
-## 4. Simple operating workflow
+## 4. Pre-ingestion duplicate guard
+
+New source batches must be compared with canonical claims and recognized staging records before they are approved for canonical publication. GRE staging runs this matching automatically and attaches the result to each comparable incoming claim. Other normalized source batches can use the same matcher:
+
+```sh
+npm run match:pre-ingestion -- --batch <normalized-batch.json> [--staging <file-or-directory>] [--output <match-report.json>]
+```
+
+The batch may be a JSON array or an object with a `records` array. Each comparable record needs a canonical domain (or `domainCandidate` / `domainCandidates`), `subject`, `claim` (or `claimText`), and game-version context (`applicableGameVersion` or `sourceGameVersion`). Unsupported records are counted rather than guessed. The matcher indexes normalized domain, subject, content, and explicit game version; it also checks earlier records in the same batch.
+
+Classifications are:
+
+- `EXACT_DUPLICATE`: same normalized domain, subject, claim, and known game version. The canonical publisher rejects a second semantic copy and points to the existing claim for provenance review.
+- `VERSION_VARIANT`: same subject and statement under different explicit game versions. Keep the version contexts distinct.
+- `SAME_SUBJECT_REVIEW`: same subject but different statement, or insufficient version context. Review scope and possible conflict; this is not automatically a conflict.
+- `POTENTIAL_TEXT_MATCH`: high text similarity with matching numeric tokens. Review manually; never auto-merge.
+- `NEW_CANDIDATE`: no indexed candidate found; continue through normal evidence and approval checks.
+
+Unknown game versions are never treated as equal versions for an exact-duplicate decision. The matcher is read-only: it does not merge claims, combine provenance, resolve conflicts, approve claims, or promote verification status. When a new source repeats an existing fact, a reviewer should attach the new provenance to the existing claim rather than publish a second canonical claim. Different statements and source disagreements remain separate.
+
+Publisher checks apply to both supported preview formats (SDK and GRE), so the final canonical write path also rejects exact semantic duplicates even when a source adapter did not run the matcher earlier. The rejection report retains the match context for review.
+
+## 5. Simple operating workflow
 
 1. **Collect:** obtain information from a registered source or supported adapter.
 2. **Stage:** preserve the original record, source, versions, and retrieval context.
@@ -150,7 +172,7 @@ npm run validate:gkb
 
 The runner executes each declared test entry point directly with Node.js, continues after individual failures, and prints a JSON summary with passed/failed checks and a non-zero exit code if any check fails. It performs tests only; it does not publish claims or modify canonical records. CI's GKB PR Regression remains the broader repository workflow and also runs compatibility and SDK checks.
 
-## 5. Runtime and tests
+## 6. Runtime and tests
 
 Run commands from `GKB/runtime`:
 
