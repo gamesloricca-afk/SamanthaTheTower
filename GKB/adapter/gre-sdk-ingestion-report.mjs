@@ -23,6 +23,7 @@ export function buildGreSdkIngestionReport(){
   const sdkSourceIndex=readJson('staging/sdk-source-index.json');
   const mechanics=readJson('staging/sdk-mechanics-function-inventory.json');
   const sdkIntegrity=readJson('reports/sdk-staging-integrity-report.json');
+  const sdkDrift=readJson('reports/sdk-import-drift-report.json');
   const greDomains=crosswalk.domains.map(domain=>{
     const prefix=domain.greSource.split('/').slice(0,2).join('/')+'/';
     const sourceFilePresent=greIndex.domainExports.some(item=>item.path===domain.greSource);
@@ -57,6 +58,7 @@ export function buildGreSdkIngestionReport(){
         sourceFileCount:sdkSourceIndex.counts.sourceFileCount,
         retrievedAt:sdkManifest.retrieval.retrievedAt,
         applicableGameVersion:null,
+        sdkGameVersion:sdkPublicData.source.sdkGameVersion,
         gameVersionStatus:'UNKNOWN_NOT_INFERRED_FROM_GRAPH_GENERATED_FOR',
         graphVersion:sdkManifest.graph.graphVersion??null,
         schemaVersion:sdkManifest.graph.schemaVersion??null,
@@ -89,7 +91,7 @@ export function buildGreSdkIngestionReport(){
     },
     validation:{
       sdkStagingIntegrityStatus:sdkIntegrity.status??sdkIntegrity.report?.status??'SEE_REPORT',
-      sdkImportBaselineStatus:sdkManifest.baselineComparison?.status??sdkManifest.comparison?.status??null,
+      sdkImportBaselineStatus:sdkDrift.status,
       greStagingStatus:gre.status,
       unresolvedGreSourceReferences:gre.unresolvedSourceReferences.length,
       unresolvedGreConflictReferences:gre.unresolvedConflictReferences.length,
