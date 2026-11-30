@@ -26,7 +26,6 @@ jobs:
     env:
       GRE_REF: ${{ inputs.gre_ref }}
       SDK_COMMIT: 9a95672578fa064d71ddd54fad2ce5027a310b3a
-      RETRIEVED_AT: ${{ github.run_started_at && format('{0:yyyy-MM-dd}', github.run_started_at) || '' }}
 
     steps:
       - name: Checkout Samantha GKB integration branch
@@ -51,6 +50,10 @@ jobs:
           ref: 9a95672578fa064d71ddd54fad2ce5027a310b3a
           path: source/sdk
           fetch-depth: 1
+
+      - name: Set UTC retrieval date
+        shell: bash
+        run: echo "RETRIEVED_AT=$(date -u +%F)" >> "$GITHUB_ENV"
 
       - name: Verify immutable source identities
         shell: bash
