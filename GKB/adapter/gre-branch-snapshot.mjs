@@ -73,9 +73,14 @@ export function buildGreBranchSnapshot({greRoot,snapshotDir,outputDir,commit,bra
     files
   };
   fs.writeFileSync(path.join(snapshotDir,'snapshot-manifest.json'),JSON.stringify(manifest,null,2)+'\\n');
+  const supportedExtensions=new Set(['.md','.json','.txt','.py']);
   const domainRoots=['1','2','3'].map(folder=>path.join(greRoot,folder));
-  const domainFiles=domainRoots.flatMap(dir=>walkFiles(dir,new Set(['.md','.json','.txt','.py'])));
-  const domainExports=domainFiles.map(file=>{
+  const domainFiles=domainRoots.flatMap(dir=>walkFiles(dir,supportedExtensions));
+  const auditFiles=walkFiles(path.join(greRoot,'AUDIT'),supportedExtensions);
+  const evidenceReportFiles=walkFiles(path.join(evidenceRoot,'reports'),supportedExtensions);
+  const rootReadmes=['readme.txt','AUDIT/README.md','EVIDENCE/README.md']
+    .map(relative=>path.join(greRoot,relative)).filter(file=>fs.existsSync(file));
+  const describeFiles=files=>files.map(file=>{
     const bytes=fs.readFileSync(file);
     return {
       path:path.relative(path.dirname(greRoot),file).split(path.sep).join('/'),
@@ -84,6 +89,10 @@ export function buildGreBranchSnapshot({greRoot,snapshotDir,outputDir,commit,bra
       extension:path.extname(file).toLowerCase()
     };
   });
+  const domainExports=describeFiles(domainFiles);
+  const auditDocuments=describeFiles(auditFiles);
+  const evidenceReports=describeFiles(evidenceReportFiles);
+  const readmeDocuments=describeFiles(rootReadmes);
   const index={
     format:'SAMANTHA_GKB_GRE_DOMAIN_EXPORT_INDEX',
     formatVersion:1,
@@ -92,9 +101,15 @@ export function buildGreBranchSnapshot({greRoot,snapshotDir,outputDir,commit,bra
       evidenceClaims:claimFiles.length,
       evidenceSources:sourceFiles.length,
       evidenceConflicts:conflictFiles.length,
-      structuralDomainFiles:domainExports.length
+      structuralDomainFiles:domainExports.length,
+      auditDocumentFiles:auditDocuments.length,
+      evidenceReportFiles:evidenceReports.length,
+      readmeDocuments:readmeDocuments.length
     },
     domainExports,
+    auditDocuments,
+    evidenceReports,
+    readmeDocuments,
     policy:{
       sourceFilesAreNotCanonicalClaims:true,
       metadataDeclarationsAreNotRuntimeProof:true,
