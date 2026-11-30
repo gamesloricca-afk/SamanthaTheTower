@@ -188,4 +188,6 @@ jobs:
           git add GKB/domains/bots/claims/CLM-D11-GRE-00*.json GKB/staging/gre-domain-11-bots-source-snapshot GKB/staging/gre-domain-11-bots GKB/staging/gre-import/decisions-d11-d1918c66.jsonl GKB/reports/gre-domain-11-publish-report.json GKB/reports/gre-domain-11-integrity-audit.json
           git rm GKB/staging/gre-import/publish-d11-d1918c66.json
           git commit -m "data(GKB): publish GRE Domain 11 reviewed claims"
+          git fetch origin GKB
+          git rebase origin/GKB
           git push origin HEAD:GKB
