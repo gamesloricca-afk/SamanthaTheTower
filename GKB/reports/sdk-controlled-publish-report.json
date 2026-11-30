@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T11:09:55.420Z",
+  "publishedAt": "2026-11-30T11:42:38.574Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 2,
+    "created": 1,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,192 +13,24 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D03-SDK-BC-029",
+      "claimId": "CLM-D03-SDK-BC-031",
       "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-029.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-031.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D03-SDK-BC-029",
+        "incomingId": "CLM-D03-SDK-BC-031",
         "domainCandidates": [
           "battle-conditions"
         ],
-        "subject": "SDK tournament heat — Legend guaranteed ELS Reduction cap",
-        "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Legend league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
+        "subject": "Campaign ELS Reduction wave step in TheTowerSDK 0.14.1",
+        "claim": "TheTowerSDK@0.14.1 defines CAMPAIGN_ELS_REDUCTION_HEAT_WAVES_PER_LEVEL as 366. Its campaign ELS Reduction helper calculates the level as the tier's ELS Reduction cap plus floor((wave - 1) / 366) for waves of at least 1, returning 0 when the tier cap is 0 or lower. This records the pinned SDK implementation only and does not independently verify live-game behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "battle-conditions": "19189ee5a92a29130b631a050f61579c5821a234afb5f0f61f2babc9f543fae8"
+          "battle-conditions": "094cd053fca2ae206464532e5984af19bbee93ace431fbab7697bc38b0e48201"
         },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9583,
-            "sharedDomains": [
-              "battle-conditions"
-            ],
-            "claimId": "CLM-D03-SDK-BC-024",
-            "subject": "SDK tournament heat — Copper guaranteed ELS Reduction cap",
-            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Copper league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9583,
-            "sharedDomains": [
-              "battle-conditions"
-            ],
-            "claimId": "CLM-D03-SDK-BC-025",
-            "subject": "SDK tournament heat — Silver guaranteed ELS Reduction cap",
-            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Silver league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9583,
-            "sharedDomains": [
-              "battle-conditions"
-            ],
-            "claimId": "CLM-D03-SDK-BC-026",
-            "subject": "SDK tournament heat — Gold guaranteed ELS Reduction cap",
-            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Gold league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9583,
-            "sharedDomains": [
-              "battle-conditions"
-            ],
-            "claimId": "CLM-D03-SDK-BC-027",
-            "subject": "SDK tournament heat — Platinum guaranteed ELS Reduction cap",
-            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Platinum league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9583,
-            "sharedDomains": [
-              "battle-conditions"
-            ],
-            "claimId": "CLM-D03-SDK-BC-028",
-            "subject": "SDK tournament heat — Champion guaranteed ELS Reduction cap",
-            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Champion league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          }
-        ],
-        "candidateComparisons": 8
-      }
-    },
-    {
-      "index": 1,
-      "status": "CREATED",
-      "claimId": "CLM-D03-SDK-BC-030",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-030.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D03-SDK-BC-030",
-        "domainCandidates": [
-          "battle-conditions"
-        ],
-        "subject": "SDK tournament heat — Mythic guaranteed ELS Reduction cap",
-        "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Mythic league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "battle-conditions": "d288728f525b54ec4df5341f6f18d16cedc7387ca61cfa56d125e3048e67bc48"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9583,
-            "sharedDomains": [
-              "battle-conditions"
-            ],
-            "claimId": "CLM-D03-SDK-BC-024",
-            "subject": "SDK tournament heat — Copper guaranteed ELS Reduction cap",
-            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Copper league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9583,
-            "sharedDomains": [
-              "battle-conditions"
-            ],
-            "claimId": "CLM-D03-SDK-BC-025",
-            "subject": "SDK tournament heat — Silver guaranteed ELS Reduction cap",
-            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Silver league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9583,
-            "sharedDomains": [
-              "battle-conditions"
-            ],
-            "claimId": "CLM-D03-SDK-BC-026",
-            "subject": "SDK tournament heat — Gold guaranteed ELS Reduction cap",
-            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Gold league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9583,
-            "sharedDomains": [
-              "battle-conditions"
-            ],
-            "claimId": "CLM-D03-SDK-BC-027",
-            "subject": "SDK tournament heat — Platinum guaranteed ELS Reduction cap",
-            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Platinum league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9583,
-            "sharedDomains": [
-              "battle-conditions"
-            ],
-            "claimId": "CLM-D03-SDK-BC-028",
-            "subject": "SDK tournament heat — Champion guaranteed ELS Reduction cap",
-            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Champion league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9583,
-            "sharedDomains": [
-              "battle-conditions"
-            ],
-            "claimId": "CLM-D03-SDK-BC-029",
-            "subject": "SDK tournament heat — Legend guaranteed ELS Reduction cap",
-            "claim": "In TheTowerSDK@0.14.1, the v29-labeled tournament heat implementation assigns a guaranteed ELS Reduction cap of 0 to the Legend league. The corresponding SDK graph assertion records readAgainstVersion v28.3.0; this is a statement about the pinned SDK model only and does not establish live-game behavior or an applicable game version.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 8
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 16
       }
     }
   ]
