@@ -16,392 +16,160 @@
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000122-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000092-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW / CROSS-DOMAIN — rule.enemyHeatUp.damageFactorPerHit = 1.04 overlaps node 000084's enemyHeatUp multiplier = 1.04. Preserve the predicate difference and review in Enemies rather than creating a second Combat Mechanics claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000092-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Enemy heat-up compounding per hit is an Enemies mechanic; preserve the wiki-cited statement for the Enemies domain review."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000093-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Health Regen workshop level count 6000 belongs to Workshop; preserve the catalog source and upstream verified_here label without mapping it to Samantha VERIFIED."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000093-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a wiki-cited source assertion only; do not treat it as verified current death-prevention runtime order.",
+      "note": "APPROVE only as a wiki-cited SDK knowledge statement. Preserve EXTERNAL-UNVERIFIED and do not promote it to live-game VERIFIED.",
       "canonical": {
-        "claimId": "CLM-D04-SV-001",
+        "claimId": "CLM-D04-SV-010",
         "domain": "combat-mechanics",
-        "subject": "Death prevention chain length without Vault",
-        "claim": "TheTowerSDK@0.14.1's deathPrevention knowledge entry records chainLengthWithoutVault = 3, citing a wiki page titled “Death Defy”. This is a source-attributed statement only.",
+        "subject": "Health Regen applies per second",
+        "claim": "TheTowerSDK@0.14.1's healthRegen knowledge entry records appliesPerSecond = true, citing the wiki page titled “Health Regen”. This is a source-attributed statement only.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the deathPrevention node records deathPrevention.chainLengthWithoutVault = 3 with provenance origin wiki, ref \"Death Defy\", verifiedAt 2026-08-16, readAgainstVersion v28.3.0. The corresponding graph record is sdk-graph-node-000122-assertion-002.",
-        "sourceName": "TheTowerSDK 0.14.1 — survival knowledge compartment citing the Death Defy wiki page",
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts records the assertion sdk-graph-node-000093-assertion-002 with provenance origin wiki and ref \"Health Regen\" (lines 541-546). The SDK graph source metadata gives verifiedAt 2026-08-16 and readAgainstVersion v28.3.0. This establishes what the SDK knowledge compartment records, not independently tested current live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment citing the Health Regen wiki page",
         "sourceType": "COMMUNITY",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/survival.ts#L112-L119",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Death Defy\", source metadata verifiedAt 2026-08-16",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L541-546",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Health Regen\", source metadata verifiedAt 2026-08-16",
         "provenanceLimitations": [
-          "The graph preserves only the wiki page title \"Death Defy\", not the original page URL; do not invent a URL.",
+          "The graph preserves the wiki page title \"Health Regen\", not the original page URL; do not invent a URL.",
           "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
           "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected."
         ],
         "limitations": [
-          "This is a source-scoped SDK knowledge assertion, not independent proof of current live-game behavior.",
-          "Do not generalize to every game version or runtime path without matching evidence.",
-          "Do not infer additional ordering, probabilities, or interaction semantics beyond the exact assertion."
+          "This is a source-attributed SDK knowledge statement, not independent proof of current live-game behavior.",
+          "Do not generalize to all game versions or infer additional conditions beyond the exact assertion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000122-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000093-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a pinned SDK catalog/model statement only. Preserve 0.3 as the SDK value and do not promote it to live-game VERIFIED.",
+      "note": "APPROVE only as a wiki-cited SDK knowledge statement. Preserve EXTERNAL-UNVERIFIED and do not promote it to live-game VERIFIED.",
       "canonical": {
-        "claimId": "CLM-D04-SV-002",
+        "claimId": "CLM-D04-SV-011",
         "domain": "combat-mechanics",
-        "subject": "Death Defy workshop maximum chance",
-        "claim": "TheTowerSDK@0.14.1's survival knowledge model records Death Defy's workshop maximum chance as 0.3 (30%), using its WORKSHOP_DATA-backed catalog value. This is an SDK source statement only.",
+        "subject": "Health Regen cannot exceed maximum health",
+        "claim": "TheTowerSDK@0.14.1's healthRegen knowledge entry records canExceedMaxHealth = false, citing the wiki page titled “Health Regen”. This is a source-attributed statement only.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, survival.ts defines DEATH_DEFY_WORKSHOP_MAX = 0.3 and describes it as matching the WORKSHOP_DATA Death Defy maximum of 30% (lines 44–58 and 77–79). The deathPrevention node's graph assertion sdk-graph-node-000122-assertion-004 records deathDefy.workshopMaxChance = 0.3 with raw origin code.",
-        "sourceName": "TheTowerSDK 0.14.1 — survival knowledge compartment and extracted WORKSHOP_DATA reference",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/survival.ts#L44-L58",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph assertion readAgainstVersion v28.3.0; source reference DEATH_DEFY_WORKSHOP_MAX / WORKSHOP_DATA",
-        "provenanceLimitations": [
-          "The raw SDK origin is code and the upstream verification label is not mapped to Samantha VERIFIED.",
-          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
-          "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected."
-        ],
-        "limitations": [
-          "This is a source-scoped SDK knowledge assertion, not independent proof of current live-game behavior.",
-          "Do not generalize to every game version or runtime path without matching evidence.",
-          "Do not infer additional ordering, probabilities, or interaction semantics beyond the exact assertion."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000123-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "APPROVE only as a statement about the SDK's ordered priority array. The separate wiki first-link assertion is retained as a corroborating source occurrence.",
-      "canonical": {
-        "claimId": "CLM-D04-SV-003",
-        "domain": "combat-mechanics",
-        "subject": "Death Defy position in modeled death-prevention order",
-        "claim": "TheTowerSDK@0.14.1's DEATH_PREVENTION_PRIORITY model places Death Defy at position 1. This records the SDK's modeled order, not independently verified live-game behavior.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, DEATH_PREVENTION_PRIORITY begins with \"Death Defy\" (lines 69–75), and the deathDefy node computes positionInDeathPreventionOrder as the index plus one. Graph assertion sdk-graph-node-000123-assertion-002 records the resulting value 1.",
-        "sourceName": "TheTowerSDK 0.14.1 — survival knowledge compartment and extracted WORKSHOP_DATA reference",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/survival.ts#L69-L75",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph assertion readAgainstVersion v28.3.0; source reference DEATH_PREVENTION_PRIORITY",
-        "provenanceLimitations": [
-          "The raw SDK origin is code and the upstream verification label is not mapped to Samantha VERIFIED.",
-          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
-          "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected."
-        ],
-        "limitations": [
-          "This is a source-scoped SDK knowledge assertion, not independent proof of current live-game behavior.",
-          "Do not generalize to every game version or runtime path without matching evidence.",
-          "Do not infer additional ordering, probabilities, or interaction semantics beyond the exact assertion."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000123-assertion-003",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "APPROVE as an SDK model list/count only; the conditional Vault entries must remain explicit.",
-      "canonical": {
-        "claimId": "CLM-D04-SV-004",
-        "domain": "combat-mechanics",
-        "subject": "SDK modeled death-prevention priority step count",
-        "claim": "TheTowerSDK@0.14.1's DEATH_PREVENTION_PRIORITY array contains five entries. Demon Mode and Nuke entries are explicitly conditional on their Smart Automation Vault nodes.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, DEATH_PREVENTION_PRIORITY contains five entries: Death Defy, Energy Shield, Second Wind, Demon Mode with Smart Demon Mode Automation, and Nuke with Smart Nuke Automation (lines 63–75). Graph assertion sdk-graph-node-000123-assertion-003 records deathPreventionStepCount = 5.",
-        "sourceName": "TheTowerSDK 0.14.1 — survival knowledge compartment and extracted WORKSHOP_DATA reference",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/survival.ts#L63-L75",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph assertion readAgainstVersion v28.3.0; source reference DEATH_PREVENTION_PRIORITY",
-        "provenanceLimitations": [
-          "The raw SDK origin is code and the upstream verification label is not mapped to Samantha VERIFIED.",
-          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
-          "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected."
-        ],
-        "limitations": [
-          "This is a source-scoped SDK knowledge assertion, not independent proof of current live-game behavior.",
-          "Do not generalize to every game version or runtime path without matching evidence.",
-          "Do not infer additional ordering, probabilities, or interaction semantics beyond the exact assertion."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000124-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a wiki-cited source assertion only; do not infer shield activation behavior from the priority position.",
-      "canonical": {
-        "claimId": "CLM-D04-SV-005",
-        "domain": "combat-mechanics",
-        "subject": "Energy Shield position in death-prevention order",
-        "claim": "TheTowerSDK@0.14.1's energyShield knowledge entry records Energy Shield at deathPreventionPosition = 2, citing the wiki page titled “Death Defy”. This is a source-attributed statement only.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the energyShield node records deathPreventionPosition = DEATH_PREVENTION_PRIORITY.indexOf(\"Energy Shield\") + 1, with provenance origin wiki, ref \"Death Defy\" (lines 149–173). The graph assertion is sdk-graph-node-000124-assertion-001.",
-        "sourceName": "TheTowerSDK 0.14.1 — survival knowledge compartment citing the Death Defy wiki page",
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts records the assertion sdk-graph-node-000093-assertion-003 with provenance origin wiki and ref \"Health Regen\" (lines 541-546). The SDK graph source metadata gives verifiedAt 2026-08-16 and readAgainstVersion v28.3.0. This establishes what the SDK knowledge compartment records, not independently tested current live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment citing the Health Regen wiki page",
         "sourceType": "COMMUNITY",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/survival.ts#L149-L173",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Death Defy\", source metadata verifiedAt 2026-08-16",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L541-546",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Health Regen\", source metadata verifiedAt 2026-08-16",
         "provenanceLimitations": [
-          "The graph preserves only the wiki page title \"Death Defy\", not the original page URL; do not invent a URL.",
+          "The graph preserves the wiki page title \"Health Regen\", not the original page URL; do not invent a URL.",
           "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
           "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected."
         ],
         "limitations": [
-          "This is a source-scoped SDK knowledge assertion, not independent proof of current live-game behavior.",
-          "Do not generalize to every game version or runtime path without matching evidence.",
-          "Do not infer additional ordering, probabilities, or interaction semantics beyond the exact assertion."
+          "This is a source-attributed SDK knowledge statement, not independent proof of current live-game behavior.",
+          "Do not generalize to all game versions or infer additional conditions beyond the exact assertion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000125-assertion-004",
-      "decision": "APPROVE",
+      "stagingRecordId": "sdk-graph-node-000094-assertion-001",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as an SDK extracted-table assertion only; do not treat upstream verified_here as Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D04-SV-006",
-        "domain": "combat-mechanics",
-        "subject": "Recovery Package maximum health multiple",
-        "claim": "TheTowerSDK@0.14.1's survival knowledge model records Recovery Package Max Recovery as a maximum health multiple of 16.5, sourced from its WORKSHOP_DATA-backed catalog. This is an SDK model statement only.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, survival.ts defines RECOVERY_MAX_HEALTH_MULTIPLE = 16.5 (lines 81–84) and the recoveryPackage node reads the Max Recovery table value into maxHealthMultiple (lines 213–220). Graph assertion sdk-graph-node-000125-assertion-004 records 16.5 with raw origin code and upstream verification label verified_here; this label is not mapped to Samantha VERIFIED.",
-        "sourceName": "TheTowerSDK 0.14.1 — survival knowledge compartment and extracted WORKSHOP_DATA reference",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/survival.ts#L81-L84",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph assertion readAgainstVersion v28.3.0; source reference RECOVERY_MAX_HEALTH_MULTIPLE / Max Recovery table",
-        "provenanceLimitations": [
-          "The raw SDK origin is code and the upstream verification label is not mapped to Samantha VERIFIED.",
-          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
-          "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected."
-        ],
-        "limitations": [
-          "This is a source-scoped SDK knowledge assertion, not independent proof of current live-game behavior.",
-          "Do not generalize to every game version or runtime path without matching evidence.",
-          "Do not infer additional ordering, probabilities, or interaction semantics beyond the exact assertion."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Lifesteal workshop level count 80 belongs to Workshop; preserve the SDK catalog provenance for that domain review."
     },
     {
-      "stagingRecordId": "sdk-graph-node-000125-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000094-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE as a wiki-cited source statement only; retain the current live-game limitation.",
+      "note": "APPROVE only as a wiki-cited SDK knowledge statement. Preserve EXTERNAL-UNVERIFIED and do not promote it to live-game VERIFIED.",
       "canonical": {
-        "claimId": "CLM-D04-SV-007",
+        "claimId": "CLM-D04-SV-012",
         "domain": "combat-mechanics",
-        "subject": "Recovery Packages can exceed maximum health",
-        "claim": "TheTowerSDK@0.14.1's recoveryPackage knowledge entry records canExceedMaxHealth = true, citing the wiki page titled “Recovery Packages”. This is a source-attributed statement only.",
+        "subject": "Lifesteal scales with damage dealt",
+        "claim": "TheTowerSDK@0.14.1's lifesteal knowledge entry records scalesWithDamageDealt = true, citing the wiki page titled “Lifesteal”. This is a source-attributed statement only.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the recoveryPackage node asserts canExceedMaxHealth = RECOVERY_MAX_HEALTH_MULTIPLE > 1 and attributes it to the wiki page \"Recovery Packages\" (lines 213–220). The graph assertion is sdk-graph-node-000125-assertion-005.",
-        "sourceName": "TheTowerSDK 0.14.1 — survival knowledge compartment citing the Recovery Packages wiki page",
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts records the assertion sdk-graph-node-000094-assertion-002 with provenance origin wiki and ref \"Lifesteal\" (lines 566-571). The SDK graph source metadata gives verifiedAt 2026-08-16 and readAgainstVersion v28.3.0. This establishes what the SDK knowledge compartment records, not independently tested current live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment citing the Lifesteal wiki page",
         "sourceType": "COMMUNITY",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/survival.ts#L213-L220",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Recovery Packages\", source metadata verifiedAt 2026-08-16",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L566-571",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Lifesteal\", source metadata verifiedAt 2026-08-16",
         "provenanceLimitations": [
-          "The graph preserves only the wiki page title \"Recovery Packages\", not the original page URL; do not invent a URL.",
+          "The graph preserves the wiki page title \"Lifesteal\", not the original page URL; do not invent a URL.",
           "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
           "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected."
         ],
         "limitations": [
-          "This is a source-scoped SDK knowledge assertion, not independent proof of current live-game behavior.",
-          "Do not generalize to every game version or runtime path without matching evidence.",
-          "Do not infer additional ordering, probabilities, or interaction semantics beyond the exact assertion."
+          "This is a source-attributed SDK knowledge statement, not independent proof of current live-game behavior.",
+          "Do not generalize to all game versions or infer additional conditions beyond the exact assertion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000126-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000094-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "APPROVE only as a wiki-cited qualitative statement; do not infer a force formula or documented unit.",
+      "note": "APPROVE only as a wiki-cited SDK knowledge statement. Preserve EXTERNAL-UNVERIFIED and do not promote it to live-game VERIFIED.",
       "canonical": {
-        "claimId": "CLM-D04-SV-008",
+        "claimId": "CLM-D04-SV-013",
         "domain": "combat-mechanics",
-        "subject": "Knockback weakens as enemy mass rises",
-        "claim": "TheTowerSDK@0.14.1's knockback knowledge entry records that Knockback weakens as enemy mass rises, citing a wiki page titled “Knockback”. This is a source-attributed statement only.",
+        "subject": "Lifesteal is independent of maximum health",
+        "claim": "TheTowerSDK@0.14.1's lifesteal knowledge entry records independentOfMaxHealth = true, citing the wiki page titled “Lifesteal”. This is a source-attributed statement only.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the knockback node records knockback.weakensAsEnemyMassRises = true with provenance origin wiki, ref \"Knockback\" (lines 225–247). The corresponding graph assertion is sdk-graph-node-000126-assertion-001.",
-        "sourceName": "TheTowerSDK 0.14.1 — survival knowledge compartment citing the Knockback wiki page",
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts records the assertion sdk-graph-node-000094-assertion-003 with provenance origin wiki and ref \"Lifesteal\" (lines 566-571). The SDK graph source metadata gives verifiedAt 2026-08-16 and readAgainstVersion v28.3.0. This establishes what the SDK knowledge compartment records, not independently tested current live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment citing the Lifesteal wiki page",
         "sourceType": "COMMUNITY",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/survival.ts#L225-L247",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Knockback\", source metadata verifiedAt 2026-08-16",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L566-571",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Lifesteal\", source metadata verifiedAt 2026-08-16",
         "provenanceLimitations": [
-          "The graph preserves only the wiki page title \"Knockback\", not the original page URL; do not invent a URL.",
+          "The graph preserves the wiki page title \"Lifesteal\", not the original page URL; do not invent a URL.",
           "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
           "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected."
         ],
         "limitations": [
-          "This is a source-scoped SDK knowledge assertion, not independent proof of current live-game behavior.",
-          "Do not generalize to every game version or runtime path without matching evidence.",
-          "Do not infer additional ordering, probabilities, or interaction semantics beyond the exact assertion."
+          "This is a source-attributed SDK knowledge statement, not independent proof of current live-game behavior.",
+          "Do not generalize to all game versions or infer additional conditions beyond the exact assertion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000126-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "APPROVE only as a wiki-cited classification statement; do not infer all possible damage-related interactions.",
-      "canonical": {
-        "claimId": "CLM-D04-SV-009",
-        "domain": "combat-mechanics",
-        "subject": "Knockback is not damage",
-        "claim": "TheTowerSDK@0.14.1's knockback knowledge entry records knockback.isDamage = false, citing a wiki page titled “Knockback”. This is a source-attributed statement only.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the knockback node records knockback.isDamage = false with provenance origin wiki, ref \"Knockback\" (lines 225–247). The corresponding graph assertion is sdk-graph-node-000126-assertion-002.",
-        "sourceName": "TheTowerSDK 0.14.1 — survival knowledge compartment citing the Knockback wiki page",
-        "sourceType": "COMMUNITY",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/survival.ts#L225-L247",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Knockback\", source metadata verifiedAt 2026-08-16",
-        "provenanceLimitations": [
-          "The graph preserves only the wiki page title \"Knockback\", not the original page URL; do not invent a URL.",
-          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
-          "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected."
-        ],
-        "limitations": [
-          "This is a source-scoped SDK knowledge assertion, not independent proof of current live-game behavior.",
-          "Do not generalize to every game version or runtime path without matching evidence.",
-          "Do not infer additional ordering, probabilities, or interaction semantics beyond the exact assertion."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000122-assertion-001",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "SAME_SUBJECT_REVIEW — deathPrevention.chainLength = 5 and node 000123's deathPreventionStepCount = 5 describe the same modeled chain count through different predicates. Retain the wiki occurrence but do not create a second count claim."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000122-assertion-003",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "SAME_SUBJECT_REVIEW — deathPrevention.firstLink = Death Defy overlaps the more explicit SDK modeled position claim from node 000123 assertion 002. Preserve the wiki source occurrence without a second claim."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000122-assertion-005",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "EXACT_DUPLICATE — recoveryPackage.maxHealthMultiple = 16.5 is repeated by node 000125 assertion 004. Publish one claim and retain this earlier occurrence as duplicate corroborating source context."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000122-assertion-006",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "SAME_SUBJECT_REVIEW — maxChanceAllSources = 0.82 overlaps node 000125's maxChance = 0.82. The different predicates may encode scope; defer both until their semantics are reconciled."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000123-assertion-001",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "EXACT_DUPLICATE — deathDefy.workshopMaxChance = 0.3 repeats node 000122 assertion 004. Retain the wiki occurrence as corroborating source context; do not create a second claim."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000124-assertion-002",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Energy Shield mastery maxRepelPercent = 50 belongs to Cards and Masteries; preserve its LAB_CATALOG provenance for that domain review."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000125-assertion-001",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "SAME_SUBJECT_REVIEW — maxChance = 0.82 overlaps node 000122's maxChanceAllSources = 0.82; defer until it is clear whether the predicates are equivalent or context-specific."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000125-assertion-002",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Recovery Package workshop chance maximum 0.3000000119 is a Workshop stat; defer to Workshop and preserve float32 precision."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000125-assertion-003",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "SAME_SUBJECT_REVIEW / DERIVED ASSERTION — workshopChanceIsBelowTotal is a boolean comparison of the workshop 0.30 value and total chance 0.82. Preserve the assertion but do not create a redundant derived claim."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000126-assertion-003",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Knockback workshop chance maximum 80% belongs to Workshop; defer the table value to that domain review."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000126-assertion-004",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Knockback workshop chance level count 80 belongs to Workshop; defer to that domain review."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000126-assertion-005",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Knockback force maximum 6.08 is a Workshop stat; retain the source value but do not infer a physical unit or displacement."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000126-assertion-006",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Knockback force level count 40 belongs to Workshop; defer to that domain review."
     }
   ]
 }
