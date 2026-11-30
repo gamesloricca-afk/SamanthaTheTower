@@ -99,7 +99,7 @@ The pinned GKB npm runtime is separately installed from `GKB/runtime/package-loc
 - SDK import manifest/drift report.
 - SDK catalog shape, crosswalk, and Research/Workshop/Cards comparison reports.
 
-The source index includes implementation files under `src/data`, `src/mechanics`, `src/builders`, `src/knowledge`, `src/calculators`, `facts`, and `tests` where present. Reviewers use the exact indexed source path and commit to inspect the actual method body, data definition, and relevant tests.
+The source index includes implementation files under `src/data`, `src/mechanics`, `src/builders`, `src/knowledge`, `src/calculators`, `src/wiki`, `src/contributions`, `src/charts`, `facts`, and `tests` where present. Reviewers use the exact indexed source path and commit to inspect the actual method body, data definition, and relevant tests.
 
 The public data-export inventory covers array-valued exports only. It does not claim to include non-array exports or private internal constants. The source index covers files, not semantic review of every function.
 
