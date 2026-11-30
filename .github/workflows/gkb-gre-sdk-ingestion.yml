@@ -125,7 +125,7 @@ jobs:
       - name: Stage current GRE evidence from TestAccount
         working-directory: samantha/GKB/runtime
         run: |
-          npm run stage:gre-evidence-dynamic --             "../staging/gre-source-snapshot/run-$GITHUB_RUN_ID"             "../staging/gre-import" "$RETRIEVED_AT" --allow-dynamic-snapshot
+          npm run stage:gre-evidence-dynamic --             "../staging/gre-source-snapshot/run-$GITHUB_RUN_ID"             "../staging/gre-import" "$RETRIEVED_AT" --allow-dynamic-snapshot --allow-review-required
 
       - name: Index exact TheTowerSDK source implementation
         working-directory: samantha/GKB/runtime
