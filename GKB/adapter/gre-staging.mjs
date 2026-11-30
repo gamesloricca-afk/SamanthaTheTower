@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import {matchIncomingKnowledge,readCanonicalKnowledge} from './pre-ingestion-duplicate-guard.mjs';
+import {matchIncomingKnowledge,readCanonicalKnowledge,readStagedKnowledge} from './pre-ingestion-duplicate-guard.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const GKB_ROOT = path.resolve(HERE, '..');
