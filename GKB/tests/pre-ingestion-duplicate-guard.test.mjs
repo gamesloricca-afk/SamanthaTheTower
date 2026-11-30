@@ -24,7 +24,7 @@ assert.equal(report.readOnly,true);
 assert.equal(report.automaticMerges,0);
 assert.equal(report.automaticApprovals,0);
 assert.equal(report.canonicalWrites,0);
-assert.equal(report.summary.incomingCount,6);
+assert.equal(report.summary.incomingCount,6);\nassert.ok(report.summary.candidateComparisons<report.summary.naiveComparisonCount, 'indexed matching should avoid a full incoming-by-existing scan');
 assert.equal(report.summary.counts.EXACT_DUPLICATE,2);
 assert.equal(report.summary.counts.VERSION_VARIANT,1);
 assert.equal(report.summary.counts.SAME_SUBJECT_REVIEW,1);
