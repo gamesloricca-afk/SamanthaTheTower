@@ -108,22 +108,25 @@ function pushIndex(index,key,candidate){
   if(!index.has(key))index.set(key,[]);
   index.get(key).push(candidate);
 }
-function buildMatchIndex(existing){
-  const byExact=new Map(),bySubject=new Map(),byToken=new Map();
-  for(const candidate of existing){
-    const normalizedSubject=normalizeText(candidate.subject);
-    const normalizedClaim=normalizeText(candidate.claim);
-    for(const domain of candidate.domain){
-      const subjectKey=domain+'::'+normalizedSubject;
-      pushIndex(bySubject,subjectKey,candidate);
-      pushIndex(byExact,JSON.stringify([domain,normalizedSubject,normalizedClaim,candidate.gameVersion]),candidate);
-      for(const token of tokens(candidate.claim)){
-        if(token.length<3||STOP_WORDS.has(token))continue;
-        pushIndex(byToken,domain+'::'+token,candidate);
-      }
+function addComparableToIndex(index,candidate){
+  const normalizedSubject=normalizeText(candidate.subject);
+  const normalizedClaim=normalizeText(candidate.claim);
+  for(const domain of candidate.domain){
+    pushIndex(index.bySubject,domain+'::'+normalizedSubject,candidate);
+    pushIndex(index.byExact,JSON.stringify([domain,normalizedSubject,normalizedClaim,candidate.gameVersion]),candidate);
+    for(const token of tokens(candidate.claim)){
+      if(token.length<3||STOP_WORDS.has(token))continue;
+      pushIndex(index.byToken,domain+'::'+token,candidate);
     }
   }
-  return {byExact,bySubject,byToken};
+}
+function buildMatchIndex(existing){
+  const index={byExact:new Map(),bySubject:new Map(),byToken:new Map()};
+  for(const candidate of existing)addComparableToIndex(index,candidate);
+  return index;
+}
+export function readCanonicalKnowledge({domainsRoot=DEFAULT_DOMAINS_ROOT}={}){
+  return walkCanonical(domainsRoot);
 }
 function classifyOne(incoming,index,{similarityThreshold=0.82}={}){
   const candidates=new Map();
@@ -212,7 +215,7 @@ export function matchIncomingKnowledge({
   if(!Array.isArray(incomingRecords))throw new TypeError('incomingRecords must be an array');
   if(!Number.isFinite(similarityThreshold)||similarityThreshold<0.5||similarityThreshold>1)
     throw new RangeError('similarityThreshold must be between 0.5 and 1');
-  const incoming=incomingRecords.map(record=>toComparable(record,'INCOMING'));
+  const incoming=incomingRecords.map(record=>toComparable(record,'INCOMING_BATCH'));
   const invalidCount=incoming.filter(record=>!record).length;
   const validIncoming=incoming.filter(Boolean);
   const existing=[
@@ -221,11 +224,15 @@ export function matchIncomingKnowledge({
   ];
   const index=buildMatchIndex(existing);
   let candidateComparisons=0;
-  const results=validIncoming.map(record=>{
+  const results=[];
+  for(const record of validIncoming){
     const matched=classifyOne(record,index,{similarityThreshold});
     candidateComparisons+=matched.comparisons;
-    return matched.result;
-  });
+    results.push(matched.result);
+    // Later records in the same batch must also be checked against earlier
+    // records; this prevents duplicates hidden inside a single import batch.
+    addComparableToIndex(index,record);
+  }
   const counts={NEW_CANDIDATE:0,EXACT_DUPLICATE:0,VERSION_VARIANT:0,SAME_SUBJECT_REVIEW:0,POTENTIAL_TEXT_MATCH:0};
   for(const result of results)counts[result.classification]++;
   return {
