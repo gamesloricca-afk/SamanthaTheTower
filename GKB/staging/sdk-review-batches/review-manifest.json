@@ -223,5 +223,90 @@
     "Twenty assertions were explicitly deferred as internal identifiers, version-history material, duplicate corroboration, catalog-coverage metadata, or ambiguous predicate semantics.",
     "The Protector Thorns 30% versus 60% conflict from Domain 01 remains unresolved and is not decided by this Enemies batch."
   ],
-  "nextPriority": "Proceed to Domain 03 Battle Conditions only after preserving the 20 deferred Enemies assertions for later cross-domain review."
+  "nextPriority": "Proceed to Domain 03 Battle Conditions after the Domain 02 open Fleet Thorns conflict and two structural GRE candidates remain documented as unresolved/deferred.",
+  "greCrossReference": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "headAtReview": "d1918c66c4a2d88656800515ef648124816680ec",
+    "sourceFiles": [
+      "GRE/1/02_enemies.json",
+      "GRE/1/02_enemies.md",
+      "GRE/AUDIT/03_domain_02_enemies.md",
+      "GRE/AUDIT/41_domain_02_enemies_complete_structural_inventory.md"
+    ],
+    "sourceBinaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+    "metadataFormat": "v39",
+    "structuralInventory": {
+      "typeRecords": 31,
+      "namedTypes": 21,
+      "helperTypes": 10,
+      "fields": 387,
+      "methods": 244,
+      "properties": 37,
+      "decodedCandidateFields": 103,
+      "fieldTypeRefsResolved": 0,
+      "methodReturnRefsResolved": "243/244",
+      "methodParameterRefsResolved": "113/131"
+    },
+    "limitations": [
+      "GRE evidence is direct metadata declarations and decoded candidates; it does not establish runtime behavior.",
+      "Metadata format v39 is not a verified game release version.",
+      "The current TestAccount Domain 02 source blobs match the earlier staged snapshot blobs, so the staged source files remain unchanged at the current reviewed branch head."
+    ],
+    "taxonomyDifference": {
+      "sdkCatalogCount": 12,
+      "greEnemyTypeEnumMemberCount": 14,
+      "greAdditionalMembers": [
+        "None",
+        "ScatterMain",
+        "ScatterChild"
+      ],
+      "disposition": "Different catalog granularity; not treated as a semantic conflict or silently reconciled. Added limitation to CLM-D02-SDK-EN-001."
+    },
+    "existingGreCanonicalClaims": [
+      "CLM-D02-EN-001",
+      "CLM-D02-EN-002",
+      "CLM-D02-EN-003"
+    ],
+    "pendingGreCandidates": [
+      {
+        "id": "CLM-D02-EN-004",
+        "disposition": "DEFERRED",
+        "reason": "DamageSource enum declaration is structural navigation metadata; can be promoted later with declaration-only scope if useful."
+      },
+      {
+        "id": "CLM-D02-EN-005",
+        "disposition": "DEFERRED",
+        "reason": "Enemy.ApplyStun method signature is a declaration only; does not establish stun behavior, duration semantics, eligibility, or call graph."
+      }
+    ],
+    "conflict": {
+      "id": "CNF-D02-EN-001-THORNS-RESISTANCE",
+      "status": "OPEN",
+      "sourceValues": [
+        {
+          "claim": "CLM-D02-SDK-006",
+          "source": "TheTowerSDK 0.14.1",
+          "value": "85%"
+        },
+        {
+          "claim": "CLM-D02-TOWERHUB-001",
+          "source": "Tower Hub, last verified 2026-07-29",
+          "value": "85%"
+        },
+        {
+          "claim": "CLM-D02-FAN-001",
+          "source": "Fandom Enemies page",
+          "value": "90%"
+        },
+        {
+          "claim": "CLM-D02-REDDIT-001",
+          "source": "Reddit comment, 2025-09-17",
+          "value": "90%"
+        }
+      ],
+      "developerContext": "CLM-D02-DEV-001 / V28.3 patch notes: effectiveness changed from 10% to 15%; Thorns uses remaining health rather than absolute health. This does not define a resistance percentage.",
+      "canonicalUpdate": "CLM-D02-SDK-EN-090 is now CONFLICTING and references the open conflict; no winning percentage selected."
+    }
+  }
 }
