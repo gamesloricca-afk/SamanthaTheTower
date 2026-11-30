@@ -12,6 +12,7 @@
   - `GRE/1/07_workshop_enhancements.md`
   - `GRE/AUDIT/08_domain_07_workshop_enhancements.md`
   - `GRE/AUDIT/46_domain_07_workshop_enhancements_complete_structural_inventory.md`
+- Version: GRE metadata format v39 (metadata format, not a game release version)
 - GRE metadata format: `v39` (not a game release version)
 - Game version/build: UNKNOWN
 - Access date: 2026-11-30
