@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0",
+  "stagingId": "GRE-D01-TESTACCOUNT-D1918C66",
+  "status": "REVIEWED_APPROVED_PENDING_PUBLISH",
+  "purpose": "Controlled, source-specific claim handoff for GKB Domain 01 Game Fundamentals.",
+  "source": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "sourceBinaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c",
+    "metadataFormat": "v39",
+    "gameReleaseVersion": "NOT_IDENTIFIED"
+  },
+  "target": {
+    "branch": "GKB",
+    "baseCommit": "5fd0c0a19a4a046222dd22b18f0238a8655dc2e3",
+    "path": "GKB/staging/gre-domain-01-game-fundamentals/TestAccount-d1918c66"
+  },
+  "artifacts": [
+    {
+      "sourcePath": "GRE/1/01_game_fundamentals.json",
+      "blobSha": "9e254db404a2b4760d6864483b32a7a81a9fa15e"
+    },
+    {
+      "sourcePath": "GRE/1/01_game_fundamentals.md",
+      "blobSha": "6bae1d60da7ea169744f1a5cf643cf5b4c2e2528"
+    },
+    {
+      "sourcePath": "GRE/AUDIT/02_domain_01_game_fundamentals.md",
+      "blobSha": "a44ff90614a559b50ed00864737e4fdfa76f1b91"
+    }
+  ],
+  "review": {
+    "reviewer": "gamesloricca-afk",
+    "reviewedAt": "2026-11-30",
+    "approvedStagingIds": [
+      "GRE-D01-CAND-STATTYPE-DECLARATION-01",
+      "GRE-D01-CAND-UPGRADETYPE-DECLARATION-01"
+    ],
+    "approvedCanonicalClaimIds": [
+      "CLM-D01-GF-001",
+      "CLM-D01-GF-002"
+    ]
+  },
+  "handling": {
+    "canonicalClaimsModified": false,
+    "publishExecuted": false,
+    "mainModified": false,
+    "testAccountModified": false
+  },
+  "limitations": [
+    "Approval scope is limited to enum member declarations in metadata.",
+    "Numeric enum values remain unverified decoded candidates.",
+    "Metadata v39 is not a game release version."
+  ]
+}
