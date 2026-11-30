@@ -1,0 +1,162 @@
+{
+  "claimId": "CLM-D11-SDK-007",
+  "domain": "bots",
+  "subject": "bot.upgradeLadder.baseCostLadderEntries",
+  "claim": "The pinned SDK bot model uses a shared base medal-cost ladder containing 31 entries; the SDK test checks that all five bots carry the same ladder.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "The SDK graph assertion records `bot.baseCostLadderEntries = 31`. `BOT_BASE_COST_LADDER` is read from the bot tables, and `tests/knowledge/bot-upgrade-ladder.test.ts` verifies the same ladder is used by every bot and is longer than each stat's own level ceiling.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
+        "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
+        "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data BOT_UPGRADES_DATA",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-17",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "A 31-entry cost array is not a 31-level cap for every bot stat."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "bot",
+      "predicate": "baseCostLadderEntries",
+      "value": 31,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data BOT_UPGRADES_DATA",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "verified_here"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000198-assertion-001",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000198",
+      "sourceNodeId": "bot.upgradeLadder",
+      "sourceAssertionIndex": 0,
+      "subject": "bot",
+      "predicate": "baseCostLadderEntries",
+      "value": 31,
+      "claimPreview": "baseCostLadderEntries = 31",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "verified_here",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "thetowersdk/data BOT_UPGRADES_DATA",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-17",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "bot",
+        "predicate": "baseCostLadderEntries",
+        "value": 31,
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data BOT_UPGRADES_DATA",
+          "verifiedAt": "2026-08-17",
+          "readAgainstVersion": "v28.3.0"
+        },
+        "verification": "verified_here"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — atomic SDK source assertion cross-checked against the pinned data table and relevant regression tests; retain EXTERNAL-UNVERIFIED status and version context.",
+      "claimId": "CLM-D11-SDK-007",
+      "domain": "bots",
+      "subject": "bot.upgradeLadder.baseCostLadderEntries",
+      "claim": "The pinned SDK bot model uses a shared base medal-cost ladder containing 31 entries; the SDK test checks that all five bots carry the same ladder.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-11-30",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The SDK graph assertion records `bot.baseCostLadderEntries = 31`. `BOT_BASE_COST_LADDER` is read from the bot tables, and `tests/knowledge/bot-upgrade-ladder.test.ts` verifies the same ladder is used by every bot and is longer than each stat's own level ceiling.",
+      "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and knowledge graph",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/bot-upgrade-ladder.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
+        "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
+        "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+      ],
+      "limitations": [
+        "A 31-entry cost array is not a 31-level cap for every bot stat."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

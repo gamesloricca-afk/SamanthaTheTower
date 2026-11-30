@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T16:50:12.592Z",
+  "publishedAt": "2026-11-30T17:00:53.578Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 2,
+    "created": 17,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,19 +13,111 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D09-SDK-001",
-      "domain": "modules",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-001.json",
+      "claimId": "CLM-D11-SDK-001",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-001.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D09-SDK-001",
+        "incomingId": "CLM-D11-SDK-001",
         "domainCandidates": [
-          "modules"
+          "bots"
         ],
-        "subject": "Module sub-effect slot 8 opening level — SDK code/reference-model position",
-        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records `module.subEffect.slot8` with `opensAtLevel = 241`. The assertion's raw provenance is `origin: code`, ref `SDK reference model; independent validation not recorded`, verifiedAt `2026-10-15`, readAgainstVersion `v28.3.0`. The same source file's `SUB_MODULE_SLOT_LEVELS` array ends at 241 and its comment describes repo-owner confirmation; that comment is preserved as SDK context, not treated here as independent live-game evidence.",
+        "subject": "bot.catalog.botCount",
+        "claim": "The pinned TheTowerSDK `BOT_UPGRADES_DATA` catalog contains five bot records: Flame Bot, Thunder Bot, Golden Bot, Amplify Bot, and Bot Bot.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "modules": "c85c17cb93cc0b6f6a648819f30c7069a5a2e646e9ae526256143b62f9b41046"
+          "bots": "02d509821eaa3f396fcaa45bd8a24fd2ff99525827070184f79bb415ae7132e0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 0
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-002",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-002",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.catalog.statsPerBot",
+        "claim": "Each of the five bot records in the pinned SDK catalog contains four upgrade-stat entries; the stat names are not identical across bots.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "ac498059e13494bb6bc6386ae7db801e939ef16bc8326777aeed375e6118ae91"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-003",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-003",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.catalog.distinctStatOrderCount",
+        "claim": "The pinned SDK catalog contains three distinct four-stat ordering patterns across its five bot records.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "bc64856389429fcf798da0d16eb58d4a02634dc7de075e97156c838719f10683"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-004",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-004",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.catalog.universalStats",
+        "claim": "The SDK model identifies exactly two upgrade stats shared by all five bots: Cooldown and Range.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "46eddde203cc95542d5332fe9db103772c8c35768bdceea95d893ead9146f655"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-005",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-005.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-005",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.catalog.statUnionCount",
+        "claim": "The union of all upgrade-stat names across the five SDK bot records contains seven distinct names.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "f302b7d86afab5938df5551655b3bfc48ad9a1e35a6fae0746a682ec4ee68abb"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -34,26 +126,293 @@
       }
     },
     {
-      "index": 1,
+      "index": 5,
       "status": "CREATED",
-      "claimId": "CLM-D09-SDK-002",
-      "domain": "modules",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-002.json",
+      "claimId": "CLM-D11-SDK-006",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-006.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D09-SDK-002",
+        "incomingId": "CLM-D11-SDK-006",
         "domainCandidates": [
-          "modules"
+          "bots"
         ],
-        "subject": "Module sub-effect slot 8 opening level — community-guide position",
-        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph preserves a community-guide assertion that `module.subEffect.slot8` opens at level 242. Its raw provenance is `origin: wiki`, ref `The Tower: Early Game Tower Guide (community, 2026-08)`, verifiedAt `2026-08-18`, readAgainstVersion `v28.3.0`. This is retained as the guide's reported value, not adopted as the live-game value.",
+        "subject": "bot.catalog.unlockCostEntryCount",
+        "claim": "The pinned SDK `BOT_BASE_UNLOCK_COSTS` array contains six entries for five bot records. The SDK test explicitly treats the extra entry as an unexplained spare, not evidence of a sixth bot.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "modules": "172cc1124b7248fffd65b02022b2974ed83854c5b1988f5ca70350f5e40d8aca"
+          "bots": "b23e140ab051f5b99510c763c479d568f09fb22c113b834d52776e4b7321a167"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 1
+        "candidateComparisons": 5
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-007",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-007.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-007",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.upgradeLadder.baseCostLadderEntries",
+        "claim": "The pinned SDK bot model uses a shared base medal-cost ladder containing 31 entries; the SDK test checks that all five bots carry the same ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "b79f644a38693ee2eef4ee21c26c8f2cf9761c3d1e2a8d75b181f22edea03ddd"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-008",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-008.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-008",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.upgradeLadder.baseUpgradeFirstCost",
+        "claim": "The pinned SDK base bot-upgrade medal ladder starts with a first nonzero upgrade cost of 100 medals.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "0482dbe57d92b9bd3e0b01d9e86d163388c2f3d54af4410148eeae247fdd6a89"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-009",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-009.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-009",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.upgradeLadder.baseUpgradeCostStep",
+        "claim": "The pinned SDK base bot-upgrade medal ladder increases by 40 medals per subsequent level.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "757ecc6640f0406aea97518e2a20e51d52fa7e89413d1ae026885ce1a1d6168b"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 8
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-010",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-010.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-010",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.plus.irregularLadderCount",
+        "claim": "The pinned SDK model flags exactly one Bot+ upgrade ladder as irregular: Amplify Bot, whose cost step is 200 medals rather than the 50-medal step used by the other four.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "224d67f2f5c0f7b4d4fd8e05033109329dbdd1db51f1afe6a2a00dcb148f5a2c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-011",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-011.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-011",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.plus.Wildfire.maxLevel",
+        "claim": "The pinned SDK Bot+ catalog sets the Wildfire ability's maximum level to 20.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "8167ab006f57bef6c40333acc9aa075445bb22e748806938fb5a2f2a0597b2ba"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 10
+      }
+    },
+    {
+      "index": 11,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-012",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-012.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-012",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.plus.TitanShock.maxLevel",
+        "claim": "The pinned SDK Bot+ catalog sets the Titan Shock ability's maximum level to 20.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "f0fce525303268ccc8b72bc2dbd71d93dfdf49f1ca46f476c30f833861c09d10"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 11
+      }
+    },
+    {
+      "index": 12,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-013",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-013.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-013",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.plus.BonusCell.maxLevel",
+        "claim": "The pinned SDK Bot+ catalog sets the Bonus Cell ability's maximum level to 25.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "fe0cf0bc48cab88814cce49f6fee0e46634c808e3cb798ac3510efdd0794cc3c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 12
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-014",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-014.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-014",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.plus.EchoingShot.maxLevel",
+        "claim": "The pinned SDK Bot+ catalog sets the Echoing Shot ability's maximum level to 9.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "21edd878a76dbcdd040506d0486e9e2b3bd5cb5d12fea82fbfaf77214e69cead"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 13
+      }
+    },
+    {
+      "index": 14,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-015",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-015.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-015",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.plus.MaximumPower.maxLevel",
+        "claim": "The pinned SDK Bot+ catalog sets the Maximum Power ability's maximum level to 20.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "c7357d7822d6c520b45ce5e2d2d8219e1eda64e1d8084a6ee047d7e4ad35d04e"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "bots"
+            ],
+            "claimId": "CLM-D11-SDK-011",
+            "subject": "bot.plus.Wildfire.maxLevel",
+            "claim": "The pinned SDK Bot+ catalog sets the Wildfire ability's maximum level to 20.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 14
+      }
+    },
+    {
+      "index": 15,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-016",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-016.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-016",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "botPlus.abilityCount",
+        "claim": "The pinned SDK model contains five Bot+ ability entries, one for each bot in its five-bot catalog.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "6795949ddaabeca0666736128fb468a3595858d3bd893db507575cbb540eea84"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 13
+      }
+    },
+    {
+      "index": 16,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-017",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-017.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-017",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "botPlus.stoneCost",
+        "claim": "The pinned SDK data model sets the Bot+ ability unlock cost to 1,250 stones.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "df5e7cb639f035a9cf219754c81f1d58563bae6d48499cdabb6da34282ae329a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 16
       }
     }
   ]
