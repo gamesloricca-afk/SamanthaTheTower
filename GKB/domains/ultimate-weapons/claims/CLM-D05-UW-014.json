@@ -1,0 +1,162 @@
+{
+  "claimId": "CLM-D05-UW-014",
+  "domain": "ultimate-weapons",
+  "subject": "Ultimate Weapon catalog entries per weapon",
+  "claim": "TheTowerSDK@0.14.1's catalog records four stat entries per Ultimate Weapon: three base Stone-upgrade stats plus one UW+ stat. The fourth entry must not be confused with a fourth base stat.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon catalog and knowledge implementation",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L75-L93",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "Graph assertion sdk-graph-node-000071-assertion-002 records ultimateWeapon.statNaming.catalogStatsPerWeapon = 4. The pinned SDK's ULTIMATE_WEAPON_PLUS_STAT map contains one UW+ stat for each of the nine weapons at lines 83–93; the surrounding comment distinguishes three base stats from the fourth UW+ entry at lines 75–81.",
+      "limitations": [
+        "The catalog and tests establish what the pinned SDK records and checks; they do not independently prove live-game parity.",
+        "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+        "No live-game controlled test or version-matched native game method body was inspected."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data uwStoneChartData",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-17",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+    "Do not generalize beyond the exact catalog field or source statement."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "ultimateWeapon.statNaming",
+      "predicate": "catalogStatsPerWeapon",
+      "value": 4,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data uwStoneChartData",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      }
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000071-assertion-002",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000071",
+      "sourceNodeId": "ultimateWeapon.statNaming",
+      "sourceAssertionIndex": 1,
+      "subject": "ultimateWeapon.statNaming",
+      "predicate": "catalogStatsPerWeapon",
+      "value": 4,
+      "claimPreview": "catalogStatsPerWeapon = 4",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": null,
+      "sourceVerificationPresent": false,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "thetowersdk/data uwStoneChartData",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-17",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "ultimateWeapon.statNaming",
+        "predicate": "catalogStatsPerWeapon",
+        "value": 4,
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data uwStoneChartData",
+          "verifiedAt": "2026-08-17",
+          "readAgainstVersion": "v28.3.0"
+        }
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "claimId": "CLM-D05-UW-014",
+      "domain": "ultimate-weapons",
+      "subject": "Ultimate Weapon catalog entries per weapon",
+      "claim": "TheTowerSDK@0.14.1's catalog records four stat entries per Ultimate Weapon: three base Stone-upgrade stats plus one UW+ stat. The fourth entry must not be confused with a fourth base stat.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-11-30",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Graph assertion sdk-graph-node-000071-assertion-002 records ultimateWeapon.statNaming.catalogStatsPerWeapon = 4. The pinned SDK's ULTIMATE_WEAPON_PLUS_STAT map contains one UW+ stat for each of the nine weapons at lines 83–93; the surrounding comment distinguishes three base stats from the fourth UW+ entry at lines 75–81.",
+      "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon catalog and knowledge implementation",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L75-L93",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "The catalog and tests establish what the pinned SDK records and checks; they do not independently prove live-game parity.",
+        "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+        "No live-game controlled test or version-matched native game method body was inspected."
+      ],
+      "limitations": [
+        "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+        "Do not generalize beyond the exact catalog field or source statement."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
