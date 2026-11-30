@@ -17,7 +17,7 @@ Declared Lab/research interfaces include:
 - `BoostHours` and `BoostMultiplier`
 - `ResearchComplete` and research-completion handlers.
 
-Related types include `CompletedLab`, `ResearchCategory`, `Step`, `LabClock`, `LabSpeedUp`, and `LabTimeManager`. The `LabSpeedUp` declarations include `UpdateResearchCostsFromRemoteConfig`-style remote-config updating for speed-up costs (see exact source export before quoting the exact signature).
+Related types include `CompletedLab`, `ResearchCategory`, `Step`, `LabClock`, `LabSpeedUp`, and `LabTimeManager`. The `LabSpeedUp` declarations include `UpdateSpeedUpCostsFromRemoteConfig`-style remote-config updating for speed-up costs (see exact source export before quoting the exact signature).
 
 ### Research categories
 
