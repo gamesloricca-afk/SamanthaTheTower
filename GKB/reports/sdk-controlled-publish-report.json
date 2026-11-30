@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T14:13:23.501Z",
+  "publishedAt": "2026-11-30T14:15:33.656Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
     "created": 2,
@@ -13,47 +13,47 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D04-DR-009",
+      "claimId": "CLM-D04-DMG-001",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-DR-009.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-DMG-001.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-DR-009",
+        "incomingId": "CLM-D04-DMG-001",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "TheTowerSDK Defense Percent hard cap",
-        "claim": "TheTowerSDK@0.14.1 defines DEFENSE_PERCENT_MAX as 98 and its applyRelativeDefense helper clamps Defense % to 0–98 before calculating damage × (1 − capped Defense % / 100). This records the pinned SDK implementation only; it does not independently verify live-game behavior.",
+        "subject": "Berserker damage bonus is additive outside the damage product",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge entry records that the Berserker bonus is added outside the multiplicative damage product (addedOutsideTheDamageProduct = true), citing a wiki source titled “Damage”. This is a source-attributed statement only; it does not independently verify the live game's damage calculation.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "7f6ddccf0fb36489216bdd47fc54825426d1b33a469a4a962e6b38d579ef91dd"
+          "combat-mechanics": "168b493c108e706cd6d2277f0ad7d183889226b2e7cca2496cfd2d9d9b3cd385"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 7
+        "candidateComparisons": 3
       }
     },
     {
       "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D04-DR-010",
+      "claimId": "CLM-D04-DMG-002",
       "domain": "combat-mechanics",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-DR-010.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-DMG-002.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D04-DR-010",
+        "incomingId": "CLM-D04-DMG-002",
         "domainCandidates": [
           "combat-mechanics"
         ],
-        "subject": "TheTowerSDK knowledge graph — Defense Absolute applies per hit",
-        "claim": "TheTowerSDK@0.14.1's defenseAbsolute knowledge entry records that Defense Absolute applies per hit (appliesPerHit = true), citing a wiki source titled “Defense Absolute”. This is a source-attributed statement only; current live-game behavior has not been independently verified.",
+        "subject": "Berserker total damage multiple at cap",
+        "claim": "TheTowerSDK@0.14.1's damage.berserker knowledge entry records totalMultipleAtCap = 8, citing a wiki source titled “Damage”. This records the cited source assertion only and does not independently verify live-game damage behavior.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "combat-mechanics": "2c592f5872c95b6a58170036748251098c85026a2a1dae7aac78dfedbf253382"
+          "combat-mechanics": "117fa0d969ca109f79e88c248521a9cff10ed96aeb33f17f3bc3bece51088a5f"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 6
+        "candidateComparisons": 4
       }
     }
   ]
