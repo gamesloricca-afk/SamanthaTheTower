@@ -1,37 +1,22 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T11:42:38.574Z",
+  "publishedAt": "2026-11-30T13:40:06.030Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 1,
-    "skipped": 0,
+    "created": 0,
+    "skipped": 1,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
   },
   "records": [
     {
       "index": 0,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-031",
       "domain": "battle-conditions",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-031.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D03-SDK-BC-031",
-        "domainCandidates": [
-          "battle-conditions"
-        ],
-        "subject": "Campaign ELS Reduction wave step in TheTowerSDK 0.14.1",
-        "claim": "TheTowerSDK@0.14.1 defines CAMPAIGN_ELS_REDUCTION_HEAT_WAVES_PER_LEVEL as 366. Its campaign ELS Reduction helper calculates the level as the tier's ELS Reduction cap plus floor((wave - 1) / 366) for waves of at least 1, returning 0 when the tier cap is 0 or lower. This records the pinned SDK implementation only and does not independently verify live-game behavior.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "battle-conditions": "094cd053fca2ae206464532e5984af19bbee93ace431fbab7697bc38b0e48201"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 16
-      }
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     }
   ]
 }
