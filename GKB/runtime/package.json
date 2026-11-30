@@ -87,7 +87,8 @@
     "report:gre-sdk-ingestion": "node ../adapter/gre-sdk-ingestion-report.mjs",
     "test:sdk-public-data-staging": "node ../tests/sdk-public-data-staging.test.mjs",
     "stage:sdk-public-data": "node ../adapter/sdk-public-data-staging.mjs",
-    "index:sdk-source": "node ../adapter/sdk-source-index.mjs"
+    "index:sdk-source": "node ../adapter/sdk-source-index.mjs",
+    "test:sdk-source-index": "node ../tests/sdk-source-index.test.mjs"
   },
   "dependencies": {
     "ajv": "8.17.1",
