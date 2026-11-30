@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "GRE to TheTowerSDK candidate domain crosswalk",
+  "policy": {
+    "purpose": "Navigation and coverage planning only; not a semantic equivalence map.",
+    "sourceBranch": "TestAccount",
+    "sdkPackage": "thetowersdk",
+    "sdkVersion": "0.14.1",
+    "mappingStatus": "CANDIDATE_SCOPE_ONLY",
+    "automaticClaimMerge": false,
+    "automaticConflictResolution": false,
+    "automaticVerificationPromotion": false,
+    "note": "A shared domain label or nearby SDK path does not prove that a particular GRE declaration is implemented by the SDK."
+  },
+  "domains": [
+    {
+      "domainId": "game-fundamentals",
+      "greSource": "GRE/1/01_game_fundamentals.md",
+      "sdkCandidates": [
+        "thetowersdk/data",
+        "thetowersdk/knowledge",
+        "thetowersdk/data/glossary"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "enemies",
+      "greSource": "GRE/1/02_enemies.md",
+      "sdkCandidates": [
+        "thetowersdk/data/enemies",
+        "thetowersdk/mechanics (enemy and wave functions)",
+        "thetowersdk/builders/enemy-wave",
+        "thetowersdk/builders/enemy-drops"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "battle-conditions",
+      "greSource": "GRE/1/03_battle_conditions.md",
+      "sdkCandidates": [
+        "thetowersdk/data/battle-conditions",
+        "thetowersdk/mechanics/battle-conditions"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "combat-mechanics",
+      "greSource": "GRE/1/04_combat_mechanics.md",
+      "sdkCandidates": [
+        "thetowersdk/mechanics/combat",
+        "thetowersdk/builders/damage-reduction",
+        "thetowersdk/builders/thorns",
+        "thetowersdk/builders/inner-land-mines"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "ultimate-weapons",
+      "greSource": "GRE/1/05_ultimate_weapons.md",
+      "sdkCandidates": [
+        "thetowersdk/data/ultimate-weapons",
+        "thetowersdk/mechanics/combat/ultimates",
+        "thetowersdk/builders/ultimate-weapon"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "workshop",
+      "greSource": "GRE/1/06_workshop.md",
+      "sdkCandidates": [
+        "thetowersdk/data/workshop",
+        "thetowersdk/builders/workshop-upgrade",
+        "thetowersdk/mechanics/effective-paths"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "workshop-enhancements",
+      "greSource": "GRE/1/07_workshop_enhancements.md",
+      "sdkCandidates": [
+        "thetowersdk/data/workshop/enhancement-costs.json",
+        "thetowersdk/data/workshop",
+        "thetowersdk/builders/workshop-upgrade"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "research",
+      "greSource": "GRE/1/08_research.md",
+      "sdkCandidates": [
+        "thetowersdk/data/labs",
+        "thetowersdk/builders/lab-research"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "modules",
+      "greSource": "GRE/1/09_modules.md",
+      "sdkCandidates": [
+        "thetowersdk/data/modules",
+        "thetowersdk/builders/module-cost"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "cards-and-masteries",
+      "greSource": "GRE/1/10_cards_masteries.md",
+      "sdkCandidates": [
+        "thetowersdk/data/cards",
+        "thetowersdk/mechanics/cards"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "bots",
+      "greSource": "GRE/2/11_bots.md",
+      "sdkCandidates": [
+        "thetowersdk/data/bots",
+        "thetowersdk/mechanics/bots",
+        "thetowersdk/builders/bot-upgrade"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "guardians",
+      "greSource": "GRE/2/12_guardians.md",
+      "sdkCandidates": [
+        "thetowersdk/data/guardians",
+        "thetowersdk/mechanics/guardian",
+        "thetowersdk/builders/guardian"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "perks",
+      "greSource": "GRE/2/13_perks.md",
+      "sdkCandidates": [
+        "thetowersdk/data/perks",
+        "thetowersdk/knowledge/compartments/perks"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "relics",
+      "greSource": "GRE/2/14_relics.md",
+      "sdkCandidates": [
+        "thetowersdk/data/relics",
+        "thetowersdk/knowledge/compartments"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "vault",
+      "greSource": "GRE/2/15_vault.md",
+      "sdkCandidates": [
+        "thetowersdk/data/vault",
+        "thetowersdk/knowledge/compartments/vault"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "economy-and-progression",
+      "greSource": "GRE/2/16_economy_progression.md",
+      "sdkCandidates": [
+        "thetowersdk/data/currency",
+        "thetowersdk/data/daily-missions",
+        "thetowersdk/mechanics/bots",
+        "thetowersdk/builders/coins-per-kill",
+        "thetowersdk/builders/enemy-drops"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "formulas-and-calculations",
+      "greSource": "GRE/2/17_formulas_calculations.md",
+      "sdkCandidates": [
+        "thetowersdk/mechanics",
+        "thetowersdk/builders",
+        "thetowersdk/calculators"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "strategies-and-build-interactions",
+      "greSource": "GRE/3/18_strategy_interactions.md",
+      "sdkCandidates": [
+        "thetowersdk/knowledge",
+        "thetowersdk/knowledge-graph.json",
+        "thetowersdk/knowledge/substrate/graph"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "game-version-history",
+      "greSource": "GRE/3/19_version_history.md",
+      "sdkCandidates": [
+        "thetowersdk/knowledge/history",
+        "thetowersdk/knowledge/substrate/game-version-timeline",
+        "thetowersdk/knowledge/generated/patch-notes.generated.ts"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    },
+    {
+      "domainId": "experimental-and-community-knowledge",
+      "greSource": "GRE/3/20_experimental_community.md",
+      "sdkCandidates": [
+        "thetowersdk/wiki",
+        "thetowersdk/contributions",
+        "thetowersdk/data/reference",
+        "thetowersdk/data/charts"
+      ],
+      "mappingStatus": "CANDIDATE_SCOPE_ONLY"
+    }
+  ]
+}
