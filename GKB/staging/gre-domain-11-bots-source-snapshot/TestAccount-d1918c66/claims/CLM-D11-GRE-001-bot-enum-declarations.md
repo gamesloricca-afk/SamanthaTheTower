@@ -1,7 +1,7 @@
 # Claim — BotType and AiState enum declarations
 
 - Claim ID: `CLM-D11-GRE-001`
-- Domain: `11 — Bots`
+- Domain: 11 — Bots
 - Subject: BotType and AiState enum declarations
 - Claim type: OBJECTIVE
 - Verification status: VERIFIED (source-scoped; declaration labels only)
