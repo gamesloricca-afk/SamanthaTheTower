@@ -347,9 +347,10 @@ export function writeGreStaging({snapshotDir=DEFAULT_SNAPSHOT,outputDir=DEFAULT_
 }
 
 if(process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
-  const [snapshotDir,outputDir,retrievedAt,mode]=process.argv.slice(2);
-  const allowDynamicSnapshot=mode==='--allow-dynamic-snapshot';
+  const [snapshotDir,outputDir,retrievedAt,...flags]=process.argv.slice(2);
+  const allowDynamicSnapshot=flags.includes('--allow-dynamic-snapshot');
+  const allowReviewRequired=flags.includes('--allow-review-required');
   const report=writeGreStaging({snapshotDir:snapshotDir??DEFAULT_SNAPSHOT,outputDir:outputDir??DEFAULT_OUTPUT,retrievedAt:retrievedAt??new Date().toISOString().slice(0,10),allowDynamicSnapshot});
   console.log(JSON.stringify(report,null,2));
-  if(report.status!=='STAGED') process.exitCode=1;
+  if(report.status!=='STAGED'&&!allowReviewRequired) process.exitCode=1;
 }
