@@ -1,0 +1,83 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-11-30T15:50:20.590Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 3,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D07-GRE-001",
+      "domain": "workshop-enhancements",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop-enhancements/claims/CLM-D07-GRE-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D07-GRE-001",
+        "domainCandidates": [
+          "workshop-enhancements"
+        ],
+        "subject": "Main enhancement stat and state field declarations",
+        "claim": "The Domain 07 GRE metadata declares enhancement-specific fields on the shared Main type, including damageEnhancement, attackSpeedEnhancement, criticalMultEnhancement, impetusEnhancement, superCritMultEnhancement, renderArmorMaxEnhancement, towerHealthEnhancement, towerHealthRegenEnhancement, defenseAbsEnhancement, landmineEnhancement, wallHealthEnhancement, orbSizeEnhancement, cashBonusEnhancement, coinsBonusEnhancement, cellsBonusEnhancement, allFreeUpgradesEnhancement, recoveryPackageEnhancement, and enemyLevelSkipEnhancement. The audit also records enhancement level/max-level, tier-unlock, cost, buy-multiplier, and preset-related fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop-enhancements": "dec027c8bf8620f29a17794c53bb55e34ec5c98203a9027930ce926246a8d477"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 0
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D07-GRE-002",
+      "domain": "workshop-enhancements",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop-enhancements/claims/CLM-D07-GRE-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D07-GRE-002",
+        "domainCandidates": [
+          "workshop-enhancements"
+        ],
+        "subject": "Main enhancement purchase, unlock, and respec interface declarations",
+        "claim": "The Domain 07 GRE metadata declares enhancement-specific methods on the shared Main type, including UpgradeEnhancementCostCalc, UpgradeUltimateEnhancementCostCalc, EnhancementAttackButton, EnhancementDefenseButton, EnhancementUtilityButton, UnlockEnhancementButton, UnlockEnhancementDefenseButton, UnlockEnhancementUtilityButton, WorkshopEnhancementRespec, and FreeWorkshopEnhancementRespec.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop-enhancements": "d209ca71ffae678d83ce4e44271df873aa0e21de65b0218ff8f705b5f172d259"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D07-GRE-003",
+      "domain": "workshop-enhancements",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/workshop-enhancements/claims/CLM-D07-GRE-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D07-GRE-003",
+        "domainCandidates": [
+          "workshop-enhancements"
+        ],
+        "subject": "PlayerData enhancement progression and spending field declarations",
+        "claim": "The Domain 07 GRE metadata declares PlayerData fields for Attack, Defense, and Utility enhancement levels (enhancementLevel, enhancementDefenseLevel, and enhancementUtilityLevel), corresponding tier-unlock state, preset-specific copies of enhancement levels and tier unlocks, total enhancement coins spent with category breakdowns, and the enhancement buy multiplier.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop-enhancements": "61d74cb3df93e4642956786baf5b568583e0c87f7ca183d0d6df032a4c43bcd7"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    }
+  ]
+}

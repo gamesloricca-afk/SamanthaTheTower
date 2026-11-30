@@ -1,0 +1,128 @@
+{
+  "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-11-30"
+  },
+  "counts": {
+    "claimsParsed": 3,
+    "sourcesParsed": 1,
+    "conflictsParsed": 0,
+    "recordsStaged": 3,
+    "invalid": 0,
+    "unmappedDomain": 0,
+    "missingSource": 0,
+    "unresolvedConflictReference": 0,
+    "unresolvedClaimConflictReference": 0,
+    "unknownFields": 0,
+    "rawSourceRecordsPreserved": 4,
+    "pending": 3,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "preIngestionMatchCounts": {
+      "NEW_CANDIDATE": 3,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "preIngestionMatchComparisons": 3
+  },
+  "duplicateIds": [],
+  "unmappedDomainRecords": [],
+  "unresolvedSourceReferences": [],
+  "unresolvedConflictReferences": [],
+  "unresolvedClaimConflictReferences": [],
+  "unknownFieldRecords": [],
+  "unknownFieldDetection": "TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records",
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 3,
+      "comparableCount": 3,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 4086,
+      "batchIndexing": true,
+      "candidateComparisons": 3,
+      "naiveComparisonCount": 12261,
+      "indexBucketCounts": {
+        "exact": 4081,
+        "subject": 3932,
+        "tokens": 4983
+      },
+      "counts": {
+        "NEW_CANDIDATE": 3,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D07-GRE-001",
+        "domainCandidates": [
+          "workshop-enhancements"
+        ],
+        "subject": "Main enhancement stat and state field declarations",
+        "claim": "The Domain 07 GRE metadata declares enhancement-specific fields on the shared `Main` type, including `damageEnhancement`, `attackSpeedEnhancement`, `criticalMultEnhancement`, `impetusEnhancement`, `superCritMultEnhancement`, `renderArmorMaxEnhancement`, `towerHealthEnhancement`, `towerHealthRegenEnhancement`, `defenseAbsEnhancement`, `landmineEnhancement`, `wallHealthEnhancement`, `orbSizeEnhancement`, `cashBonusEnhancement`, `coinsBonusEnhancement`, `cellsBonusEnhancement`, `allFreeUpgradesEnhancement`, `recoveryPackageEnhancement`, and `enemyLevelSkipEnhancement`. The audit also records enhancement level/max-level, tier-unlock, cost, buy-multiplier, and preset-related fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop-enhancements": "dec027c8bf8620f29a17794c53bb55e34ec5c98203a9027930ce926246a8d477"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 0
+      },
+      {
+        "incomingId": "CLM-D07-GRE-002",
+        "domainCandidates": [
+          "workshop-enhancements"
+        ],
+        "subject": "Main enhancement purchase, unlock, and respec interface declarations",
+        "claim": "The Domain 07 GRE metadata declares enhancement-specific methods on the shared `Main` type, including `UpgradeEnhancementCostCalc`, `UpgradeUltimateEnhancementCostCalc`, `EnhancementAttackButton`, `EnhancementDefenseButton`, `EnhancementUtilityButton`, `UnlockEnhancementButton`, `UnlockEnhancementDefenseButton`, `UnlockEnhancementUtilityButton`, `WorkshopEnhancementRespec`, and `FreeWorkshopEnhancementRespec`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop-enhancements": "d209ca71ffae678d83ce4e44271df873aa0e21de65b0218ff8f705b5f172d259"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      },
+      {
+        "incomingId": "CLM-D07-GRE-003",
+        "domainCandidates": [
+          "workshop-enhancements"
+        ],
+        "subject": "PlayerData enhancement progression and spending field declarations",
+        "claim": "The Domain 07 GRE metadata declares `PlayerData` fields for Attack, Defense, and Utility enhancement levels (`enhancementLevel`, `enhancementDefenseLevel`, and `enhancementUtilityLevel`), corresponding tier-unlock state, preset-specific copies of enhancement levels and tier unlocks, total enhancement coins spent with category breakdowns, and the enhancement buy multiplier.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "workshop-enhancements": "61d74cb3df93e4642956786baf5b568583e0c87f7ca183d0d6df032a4c43bcd7"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    ]
+  },
+  "limitations": [
+    "GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.",
+    "All source types remain UNKNOWN until attribution is explicitly reviewed.",
+    "Game version, SDK version, metadata version, publication date, and retrieval date remain separate.",
+    "Conflicting source statements remain separate; no source is ranked or selected.",
+    "This report validates staged Markdown records, not live-game mechanics."
+  ],
+  "status": "STAGED"
+}
