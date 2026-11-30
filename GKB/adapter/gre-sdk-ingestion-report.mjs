@@ -86,6 +86,8 @@ export function buildGreSdkIngestionReport(){
     domainCrosswalk:{
       sourceDomainCount:greDomains.length,
       greDomainFiles:greIndex.counts.structuralDomainFiles,
+      greAuditFiles:greIndex.counts.auditDocumentFiles,
+      greEvidenceReports:greIndex.counts.evidenceReportFiles,
       rows:greDomains,
       semanticMatchesPerformed:false
     },
