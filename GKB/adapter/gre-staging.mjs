@@ -115,9 +115,10 @@ function idsFrom(markdown, label) {
   }
   return [...new Set(found)];
 }
-function cleanDomain(value) {
+export function cleanDomain(value) {
   if (!value) return null;
-  const normalized = value.replace(/^\d{2}\s*[—-]\s*/,'').trim();
+  const unwrapped = cleanInlineCode(value);
+  const normalized = unwrapped.replace(/^\d{2}\s*[—-]\s*/,'').trim();
   for (const [label,id] of DOMAIN_MAP) if (label.replace(/^\d{2}\s*/,'') === normalized) return {label,id};
   return null;
 }
