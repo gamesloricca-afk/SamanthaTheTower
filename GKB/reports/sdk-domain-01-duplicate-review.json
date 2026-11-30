@@ -1,0 +1,2021 @@
+{
+  "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+  "formatVersion": 1,
+  "readOnly": true,
+  "automaticMerges": 0,
+  "automaticApprovals": 0,
+  "canonicalWrites": 0,
+  "summary": {
+    "incomingCount": 42,
+    "comparableCount": 42,
+    "invalidOrUnsupportedCount": 0,
+    "existingCount": 3724,
+    "batchIndexing": true,
+    "candidateComparisons": 191,
+    "naiveComparisonCount": 157269,
+    "indexBucketCounts": {
+      "exact": 3762,
+      "subject": 3706,
+      "tokens": 3854
+    },
+    "counts": {
+      "NEW_CANDIDATE": 12,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 30,
+      "POTENTIAL_TEXT_MATCH": 0
+    }
+  },
+  "results": [
+    {
+      "incomingId": "sdk-graph-node-000095-assertion-001",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "defensePercent",
+      "claim": "hardCap = 0.98",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "47a7c84d54b3f086dd160d769fb5d0c4f257ac86a3c058863497123f8d23db39"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 0
+    },
+    {
+      "incomingId": "sdk-graph-node-000095-assertion-002",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "wall",
+      "claim": "rebuildFloorSeconds = 150",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "ec761c89fecb32e2ccd8e9eed53be641b80c64740cc1caf53e3216b50bef17d8"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 24
+    },
+    {
+      "incomingId": "sdk-graph-node-000095-assertion-003",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "shockwave",
+      "claim": "frequencyFloorSeconds = 7",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "546ed2f9283db9984509763991bb76898b1afd9709fe4942d7cd3871be36a140"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 0
+    },
+    {
+      "incomingId": "sdk-graph-node-000095-assertion-004",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "thorns",
+      "claim": "hardCap = 0.99",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "b31351025489d2dbaca3016b254c657c702a824f37d26598a62e2c2640d47f2d"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 1
+    },
+    {
+      "incomingId": "sdk-graph-node-000095-assertion-005",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "thorns",
+      "claim": "hardCapVsBoss = 0.495",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "a76d659722886794473f895d9e7e26fb0d85f9d48afeb16fb779e4125a1dea0a"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-004",
+          "subject": "thorns",
+          "claim": "hardCap = 0.99",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 2
+    },
+    {
+      "incomingId": "sdk-graph-node-000095-assertion-006",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "orb",
+      "claim": "maxTotal = 14",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "35d7b3f5260990b6b4fcaf2267564a9b686a963e7d27c6616b21a8486e7d688e"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 0
+    },
+    {
+      "incomingId": "sdk-graph-node-000095-assertion-007",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "freeUpgradeChance",
+      "claim": "hardCap = 0.9075",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "2eff6518ca9fcc6e9902f05530d894e31b07da200b9313d43086fa6d30d2ce51"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 2
+    },
+    {
+      "incomingId": "sdk-graph-node-000095-assertion-008",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "orb",
+      "claim": "maxClockwise = 11",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "5a260e48390358cc4fda3262e0856e8c5673e9936fe876622b8439ae6deb546f"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-006",
+          "subject": "orb",
+          "claim": "maxTotal = 14",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 1
+    },
+    {
+      "incomingId": "sdk-graph-node-000095-assertion-009",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "orb",
+      "claim": "maxCounterClockwise = 3",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "0c825fc4685933b830e16bc6861b86cb65b007e7b68bdd169f9b69fed60a6d36"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-006",
+          "subject": "orb",
+          "claim": "maxTotal = 14",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-008",
+          "subject": "orb",
+          "claim": "maxClockwise = 11",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 2
+    },
+    {
+      "incomingId": "sdk-graph-node-000095-assertion-010",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "tower",
+      "claim": "maxGameSpeed = 6.25",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "f43840f7b2dedea1c057170c657b8d7e1c536f908a846becc42fca1868acd3c9"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 0
+    },
+    {
+      "incomingId": "sdk-graph-node-000096-assertion-001",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "effectiveHp",
+      "claim": "defensePercentCap = 0.98",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "66473e9db475dac1a353094a0a1bc539209250b67dd563127d574500c800362e"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 0
+    },
+    {
+      "incomingId": "sdk-graph-node-000096-assertion-002",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "effectiveHp",
+      "claim": "formulaDividesByOneMinusDefense = true",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "c2fdeee8474ba38d5f546dcd04b7853f898490dcef75ee1db96574ebd0da1d2c"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000096-assertion-001",
+          "subject": "effectiveHp",
+          "claim": "defensePercentCap = 0.98",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 1
+    },
+    {
+      "incomingId": "sdk-graph-node-000097-assertion-001",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "orb",
+      "claim": "maxTotal = 14",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "35d7b3f5260990b6b4fcaf2267564a9b686a963e7d27c6616b21a8486e7d688e"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-006",
+          "subject": "orb",
+          "claim": "maxTotal = 14",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-008",
+          "subject": "orb",
+          "claim": "maxClockwise = 11",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-009",
+          "subject": "orb",
+          "claim": "maxCounterClockwise = 3",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 3
+    },
+    {
+      "incomingId": "sdk-graph-node-000097-assertion-002",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "orb",
+      "claim": "maxClockwise = 11",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "5a260e48390358cc4fda3262e0856e8c5673e9936fe876622b8439ae6deb546f"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-006",
+          "subject": "orb",
+          "claim": "maxTotal = 14",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-008",
+          "subject": "orb",
+          "claim": "maxClockwise = 11",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-009",
+          "subject": "orb",
+          "claim": "maxCounterClockwise = 3",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000097-assertion-001",
+          "subject": "orb",
+          "claim": "maxTotal = 14",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 4
+    },
+    {
+      "incomingId": "sdk-graph-node-000097-assertion-003",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "orb",
+      "claim": "maxCounterClockwise = 3",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "0c825fc4685933b830e16bc6861b86cb65b007e7b68bdd169f9b69fed60a6d36"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-006",
+          "subject": "orb",
+          "claim": "maxTotal = 14",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-008",
+          "subject": "orb",
+          "claim": "maxClockwise = 11",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-009",
+          "subject": "orb",
+          "claim": "maxCounterClockwise = 3",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000097-assertion-001",
+          "subject": "orb",
+          "claim": "maxTotal = 14",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000097-assertion-002",
+          "subject": "orb",
+          "claim": "maxClockwise = 11",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 5
+    },
+    {
+      "incomingId": "sdk-graph-node-000097-assertion-004",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "orb",
+      "claim": "directionsSumToTotal = true",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "9aef238cd34faf8c68454d03c4f0c53a3688a56fc3237627fcd20f0037bac90c"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-006",
+          "subject": "orb",
+          "claim": "maxTotal = 14",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-008",
+          "subject": "orb",
+          "claim": "maxClockwise = 11",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-009",
+          "subject": "orb",
+          "claim": "maxCounterClockwise = 3",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000097-assertion-001",
+          "subject": "orb",
+          "claim": "maxTotal = 14",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000097-assertion-002",
+          "subject": "orb",
+          "claim": "maxClockwise = 11",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000097-assertion-003",
+          "subject": "orb",
+          "claim": "maxCounterClockwise = 3",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 7
+    },
+    {
+      "incomingId": "sdk-graph-node-000098-assertion-001",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "thorns",
+      "claim": "scalesOffMaxHealth = true",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "7ab167e298d4f56445a42274346e94271404d16475ae44067df64736a3314bd2"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-004",
+          "subject": "thorns",
+          "claim": "hardCap = 0.99",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-005",
+          "subject": "thorns",
+          "claim": "hardCapVsBoss = 0.495",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 4
+    },
+    {
+      "incomingId": "sdk-graph-node-000098-assertion-002",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "thorns",
+      "claim": "bossMultiplier = 0.5",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "fc640cef65187190771a8c693758d5cd74615607ac59a20f3fe0f6b49a0617ca"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-004",
+          "subject": "thorns",
+          "claim": "hardCap = 0.99",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-005",
+          "subject": "thorns",
+          "claim": "hardCapVsBoss = 0.495",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-001",
+          "subject": "thorns",
+          "claim": "scalesOffMaxHealth = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 3
+    },
+    {
+      "incomingId": "sdk-graph-node-000098-assertion-003",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "thorns",
+      "claim": "breakpointCount = 9",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "7d1be664be4d4afda3ac971cb821e99c4d1e70631fea3e398085bc3e99a5a3b3"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-004",
+          "subject": "thorns",
+          "claim": "hardCap = 0.99",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-005",
+          "subject": "thorns",
+          "claim": "hardCapVsBoss = 0.495",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-001",
+          "subject": "thorns",
+          "claim": "scalesOffMaxHealth = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-002",
+          "subject": "thorns",
+          "claim": "bossMultiplier = 0.5",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 4
+    },
+    {
+      "incomingId": "sdk-graph-node-000098-assertion-004",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "thorns",
+      "claim": "killRequiresExceedingMaxHealth = true",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "9712ee22435a12238c2255b37616dcabafbeb151c15ed073fc137e21a7249c8c"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-004",
+          "subject": "thorns",
+          "claim": "hardCap = 0.99",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-005",
+          "subject": "thorns",
+          "claim": "hardCapVsBoss = 0.495",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-001",
+          "subject": "thorns",
+          "claim": "scalesOffMaxHealth = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-002",
+          "subject": "thorns",
+          "claim": "bossMultiplier = 0.5",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-003",
+          "subject": "thorns",
+          "claim": "breakpointCount = 9",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 7
+    },
+    {
+      "incomingId": "sdk-graph-node-000098-assertion-005",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "thorns",
+      "claim": "resistanceConditionIndex = 2",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "f83bf1c6050e658e0fd2815ee6ae11c233b661adc30eb0a730d0609e9ea4f2b1"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-004",
+          "subject": "thorns",
+          "claim": "hardCap = 0.99",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-005",
+          "subject": "thorns",
+          "claim": "hardCapVsBoss = 0.495",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-001",
+          "subject": "thorns",
+          "claim": "scalesOffMaxHealth = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-002",
+          "subject": "thorns",
+          "claim": "bossMultiplier = 0.5",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-003",
+          "subject": "thorns",
+          "claim": "breakpointCount = 9",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-004",
+          "subject": "thorns",
+          "claim": "killRequiresExceedingMaxHealth = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 6
+    },
+    {
+      "incomingId": "sdk-graph-node-000098-assertion-006",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "thorns",
+      "claim": "protectorPenaltyPercent = 30",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "6e2be4a1b0ee467d750acbbbfde8af11c79677eb049da941d80d151c7d44d643"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-004",
+          "subject": "thorns",
+          "claim": "hardCap = 0.99",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-005",
+          "subject": "thorns",
+          "claim": "hardCapVsBoss = 0.495",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-001",
+          "subject": "thorns",
+          "claim": "scalesOffMaxHealth = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-002",
+          "subject": "thorns",
+          "claim": "bossMultiplier = 0.5",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-003",
+          "subject": "thorns",
+          "claim": "breakpointCount = 9",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-004",
+          "subject": "thorns",
+          "claim": "killRequiresExceedingMaxHealth = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-005",
+          "subject": "thorns",
+          "claim": "resistanceConditionIndex = 2",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 7
+    },
+    {
+      "incomingId": "sdk-graph-node-000098-assertion-007",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "thorns",
+      "claim": "protectorPenaltyPercent = 60",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "679d69c919ccc594eb39944f108ac14880c75c6e378dc520b852956f1b1bbea1"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-004",
+          "subject": "thorns",
+          "claim": "hardCap = 0.99",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-005",
+          "subject": "thorns",
+          "claim": "hardCapVsBoss = 0.495",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-001",
+          "subject": "thorns",
+          "claim": "scalesOffMaxHealth = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-002",
+          "subject": "thorns",
+          "claim": "bossMultiplier = 0.5",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-003",
+          "subject": "thorns",
+          "claim": "breakpointCount = 9",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-004",
+          "subject": "thorns",
+          "claim": "killRequiresExceedingMaxHealth = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-005",
+          "subject": "thorns",
+          "claim": "resistanceConditionIndex = 2",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-006",
+          "subject": "thorns",
+          "claim": "protectorPenaltyPercent = 30",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 8
+    },
+    {
+      "incomingId": "sdk-graph-node-000098-assertion-008",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "thorns",
+      "claim": "protectorLabResearchIndex = 123",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "fc5d30a1663cf69cd91051025e1e056bebfb488d4eae02994855185c9f63de57"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-004",
+          "subject": "thorns",
+          "claim": "hardCap = 0.99",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-005",
+          "subject": "thorns",
+          "claim": "hardCapVsBoss = 0.495",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-001",
+          "subject": "thorns",
+          "claim": "scalesOffMaxHealth = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-002",
+          "subject": "thorns",
+          "claim": "bossMultiplier = 0.5",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-003",
+          "subject": "thorns",
+          "claim": "breakpointCount = 9",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-004",
+          "subject": "thorns",
+          "claim": "killRequiresExceedingMaxHealth = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-005",
+          "subject": "thorns",
+          "claim": "resistanceConditionIndex = 2",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-006",
+          "subject": "thorns",
+          "claim": "protectorPenaltyPercent = 30",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-007",
+          "subject": "thorns",
+          "claim": "protectorPenaltyPercent = 60",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 14
+    },
+    {
+      "incomingId": "sdk-graph-node-000098-assertion-009",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "thorns",
+      "claim": "bossBreakpointPercent = 67",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "cbc6dec9ba08cf664ec5450364a865ce8b1948c8392ebe53d75b75cbb0087813"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-004",
+          "subject": "thorns",
+          "claim": "hardCap = 0.99",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-005",
+          "subject": "thorns",
+          "claim": "hardCapVsBoss = 0.495",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-001",
+          "subject": "thorns",
+          "claim": "scalesOffMaxHealth = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-002",
+          "subject": "thorns",
+          "claim": "bossMultiplier = 0.5",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-003",
+          "subject": "thorns",
+          "claim": "breakpointCount = 9",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-004",
+          "subject": "thorns",
+          "claim": "killRequiresExceedingMaxHealth = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-005",
+          "subject": "thorns",
+          "claim": "resistanceConditionIndex = 2",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-006",
+          "subject": "thorns",
+          "claim": "protectorPenaltyPercent = 30",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-007",
+          "subject": "thorns",
+          "claim": "protectorPenaltyPercent = 60",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000098-assertion-008",
+          "subject": "thorns",
+          "claim": "protectorLabResearchIndex = 123",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 10
+    },
+    {
+      "incomingId": "sdk-graph-node-000099-assertion-001",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "freeUpgrades",
+      "claim": "chanceCap = 0.9075",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "cba73aad69c6128f36fd1291bef6a236007c22c0943edec3d655d66af26a0b1a"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 1
+    },
+    {
+      "incomingId": "sdk-graph-node-000099-assertion-002",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "freeUpgrades",
+      "claim": "workshopChancesAreSeparate = true",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "9f141b704852f754a4805c37197b50f54c02f88333d0fefb0e35e8bc884ec8b3"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000099-assertion-001",
+          "subject": "freeUpgrades",
+          "claim": "chanceCap = 0.9075",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 5
+    },
+    {
+      "incomingId": "sdk-graph-node-000100-assertion-001",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "health",
+      "claim": "workshopMaxLevel = 6000",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "842aa0db1728b3c4932dc3ebf86872da883dbc34e98a8009a488aa6f85863a6c"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 0
+    },
+    {
+      "incomingId": "sdk-graph-node-000100-assertion-002",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "health",
+      "claim": "workshopRowCount = 6001",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "7e68c2e7d8539f1d340086fe65a5926e23cd38eb8488af397469fa0c73b8a143"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000100-assertion-001",
+          "subject": "health",
+          "claim": "workshopMaxLevel = 6000",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 1
+    },
+    {
+      "incomingId": "sdk-graph-node-000100-assertion-003",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "health",
+      "claim": "workshopLevel0Value = 5",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "f3f4b72b64ecd3426c99d0556035f64533480712667a39fabc5e4e93f386cdf5"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000100-assertion-001",
+          "subject": "health",
+          "claim": "workshopMaxLevel = 6000",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000100-assertion-002",
+          "subject": "health",
+          "claim": "workshopRowCount = 6001",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 2
+    },
+    {
+      "incomingId": "sdk-graph-node-000101-assertion-001",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "attackSpeed",
+      "claim": "workshopBase = 1",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "6f3c989f45ee33c2b928ea9862927ec3108f436b1cb7628a49243f29b56deeb2"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 0
+    },
+    {
+      "incomingId": "sdk-graph-node-000101-assertion-002",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "attackSpeed",
+      "claim": "workshopStep = 0.05",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "b83ae3d3297cf924735ae817c2b8ac3a5ef11f90a8c6fe8a85939ca4ea64efe2"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000101-assertion-001",
+          "subject": "attackSpeed",
+          "claim": "workshopBase = 1",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 1
+    },
+    {
+      "incomingId": "sdk-graph-node-000101-assertion-003",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "attackSpeed",
+      "claim": "workshopMax = 5.95",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "a1b3f23845f8fae4cfc70574da9c110ef4cf07cb3942ddbd179731fc54eb2d7f"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000101-assertion-001",
+          "subject": "attackSpeed",
+          "claim": "workshopBase = 1",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000101-assertion-002",
+          "subject": "attackSpeed",
+          "claim": "workshopStep = 0.05",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 2
+    },
+    {
+      "incomingId": "sdk-graph-node-000101-assertion-004",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "attackSpeed",
+      "claim": "workshopLevels = 99",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "d618ce36a1089f4e831f5cefc8a8d30c173520a49172cc3332be87dc2f91ffa5"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000101-assertion-001",
+          "subject": "attackSpeed",
+          "claim": "workshopBase = 1",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000101-assertion-002",
+          "subject": "attackSpeed",
+          "claim": "workshopStep = 0.05",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000101-assertion-003",
+          "subject": "attackSpeed",
+          "claim": "workshopMax = 5.95",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 3
+    },
+    {
+      "incomingId": "sdk-graph-node-000102-assertion-001",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "rule.gameSpeed",
+      "claim": "maxMultiplier = 6.25",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "af200cbd5bccd6cec76fa4a1f0b5f5ffe7e8596da7efbeb85872b0ab973514db"
+      },
+      "classification": "NEW_CANDIDATE",
+      "action": "STAGE_AS_NEW",
+      "matches": [],
+      "candidateComparisons": 0
+    },
+    {
+      "incomingId": "sdk-graph-node-000102-assertion-002",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "rule.gameSpeed",
+      "claim": "displayedValueIsRounded = true",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "b6f44aad2149bc6c02f0040ca47aedc6a350f3f01c111503892354561abd068c"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000102-assertion-001",
+          "subject": "rule.gameSpeed",
+          "claim": "maxMultiplier = 6.25",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 6
+    },
+    {
+      "incomingId": "sdk-graph-node-000102-assertion-003",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "rule.gameSpeed",
+      "claim": "baseLadderTopMultiplier = 5",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "fab5a24c5b67b0000e5c8f497f13fa7fcc5c76060ea5c845fa45ad7afc88d014"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000102-assertion-001",
+          "subject": "rule.gameSpeed",
+          "claim": "maxMultiplier = 6.25",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000102-assertion-002",
+          "subject": "rule.gameSpeed",
+          "claim": "displayedValueIsRounded = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 2
+    },
+    {
+      "incomingId": "sdk-graph-node-000102-assertion-004",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "rule.gameSpeed",
+      "claim": "scalesViaPerSpeedModifierLookup = true",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "9211a5dde86162b50ed62887b9ba81a9fa9f4cd175a1c80543cf53be0594e53e"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000102-assertion-001",
+          "subject": "rule.gameSpeed",
+          "claim": "maxMultiplier = 6.25",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000102-assertion-002",
+          "subject": "rule.gameSpeed",
+          "claim": "displayedValueIsRounded = true",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000102-assertion-003",
+          "subject": "rule.gameSpeed",
+          "claim": "baseLadderTopMultiplier = 5",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 8
+    },
+    {
+      "incomingId": "sdk-graph-node-000103-assertion-001",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "wall",
+      "claim": "rebuildSecondsCap = 150",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "b0a696b360ff719c2955a88d6c99e8c499b586e0cd01b9496b7a81aa55770dfc"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-002",
+          "subject": "wall",
+          "claim": "rebuildFloorSeconds = 150",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 25
+    },
+    {
+      "incomingId": "sdk-graph-node-000103-assertion-002",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "wall",
+      "claim": "rebuildImprovesDownward = true",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "00fbe17ff24b6d62f894a7822cd43ef68c708db1a1ff6276e01c41f21ad914cc"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-002",
+          "subject": "wall",
+          "claim": "rebuildFloorSeconds = 150",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000103-assertion-001",
+          "subject": "wall",
+          "claim": "rebuildSecondsCap = 150",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 9
+    },
+    {
+      "incomingId": "sdk-graph-node-000104-assertion-001",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "shockwave",
+      "claim": "frequencySecondsCap = 7",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "aec99d1d577430bd4e1d36b61ee78d8331d84717bdd825234040fa9ab19ff274"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-003",
+          "subject": "shockwave",
+          "claim": "frequencyFloorSeconds = 7",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 1
+    },
+    {
+      "incomingId": "sdk-graph-node-000104-assertion-002",
+      "domainCandidates": [
+        "game-fundamentals"
+      ],
+      "subject": "shockwave",
+      "claim": "frequencyImprovesDownward = true",
+      "applicableGameVersion": null,
+      "fingerprintByDomain": {
+        "game-fundamentals": "472f1f45cc311237f299044cfe11b3c1413517b25059507ffa691e39eb80b9ea"
+      },
+      "classification": "SAME_SUBJECT_REVIEW",
+      "action": "REVIEW_SCOPE_OR_CONFLICT",
+      "matches": [
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000095-assertion-003",
+          "subject": "shockwave",
+          "claim": "frequencyFloorSeconds = 7",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        },
+        {
+          "matchType": "SAME_SUBJECT_REVIEW",
+          "score": 1,
+          "sharedDomains": [
+            "game-fundamentals"
+          ],
+          "claimId": "sdk-graph-node-000104-assertion-001",
+          "subject": "shockwave",
+          "claim": "frequencySecondsCap = 7",
+          "gameVersion": null,
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "origin": "INCOMING_BATCH"
+        }
+      ],
+      "candidateComparisons": 10
+    }
+  ],
+  "generatedAt": "2026-11-30T08:42:47.607Z"
+}
