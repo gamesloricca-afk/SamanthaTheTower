@@ -1,0 +1,175 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "combat-mechanics",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000092-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW / CROSS-DOMAIN — rule.enemyHeatUp.damageFactorPerHit = 1.04 overlaps node 000084's enemyHeatUp multiplier = 1.04. Preserve the predicate difference and review in Enemies rather than creating a second Combat Mechanics claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000092-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Enemy heat-up compounding per hit is an Enemies mechanic; preserve the wiki-cited statement for the Enemies domain review."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000093-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Health Regen workshop level count 6000 belongs to Workshop; preserve the catalog source and upstream verified_here label without mapping it to Samantha VERIFIED."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000093-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a wiki-cited SDK knowledge statement. Preserve EXTERNAL-UNVERIFIED and do not promote it to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D04-SV-010",
+        "domain": "combat-mechanics",
+        "subject": "Health Regen applies per second",
+        "claim": "TheTowerSDK@0.14.1's healthRegen knowledge entry records appliesPerSecond = true, citing the wiki page titled “Health Regen”. This is a source-attributed statement only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts records the assertion sdk-graph-node-000093-assertion-002 with provenance origin wiki and ref \"Health Regen\" (lines 541-546). The SDK graph source metadata gives verifiedAt 2026-08-16 and readAgainstVersion v28.3.0. This establishes what the SDK knowledge compartment records, not independently tested current live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment citing the Health Regen wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L541-546",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Health Regen\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The graph preserves the wiki page title \"Health Regen\", not the original page URL; do not invent a URL.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is a source-attributed SDK knowledge statement, not independent proof of current live-game behavior.",
+          "Do not generalize to all game versions or infer additional conditions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000093-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a wiki-cited SDK knowledge statement. Preserve EXTERNAL-UNVERIFIED and do not promote it to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D04-SV-011",
+        "domain": "combat-mechanics",
+        "subject": "Health Regen cannot exceed maximum health",
+        "claim": "TheTowerSDK@0.14.1's healthRegen knowledge entry records canExceedMaxHealth = false, citing the wiki page titled “Health Regen”. This is a source-attributed statement only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts records the assertion sdk-graph-node-000093-assertion-003 with provenance origin wiki and ref \"Health Regen\" (lines 541-546). The SDK graph source metadata gives verifiedAt 2026-08-16 and readAgainstVersion v28.3.0. This establishes what the SDK knowledge compartment records, not independently tested current live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment citing the Health Regen wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L541-546",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Health Regen\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The graph preserves the wiki page title \"Health Regen\", not the original page URL; do not invent a URL.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is a source-attributed SDK knowledge statement, not independent proof of current live-game behavior.",
+          "Do not generalize to all game versions or infer additional conditions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000094-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — Lifesteal workshop level count 80 belongs to Workshop; preserve the SDK catalog provenance for that domain review."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000094-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a wiki-cited SDK knowledge statement. Preserve EXTERNAL-UNVERIFIED and do not promote it to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D04-SV-012",
+        "domain": "combat-mechanics",
+        "subject": "Lifesteal scales with damage dealt",
+        "claim": "TheTowerSDK@0.14.1's lifesteal knowledge entry records scalesWithDamageDealt = true, citing the wiki page titled “Lifesteal”. This is a source-attributed statement only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts records the assertion sdk-graph-node-000094-assertion-002 with provenance origin wiki and ref \"Lifesteal\" (lines 566-571). The SDK graph source metadata gives verifiedAt 2026-08-16 and readAgainstVersion v28.3.0. This establishes what the SDK knowledge compartment records, not independently tested current live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment citing the Lifesteal wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L566-571",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Lifesteal\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The graph preserves the wiki page title \"Lifesteal\", not the original page URL; do not invent a URL.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is a source-attributed SDK knowledge statement, not independent proof of current live-game behavior.",
+          "Do not generalize to all game versions or infer additional conditions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000094-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a wiki-cited SDK knowledge statement. Preserve EXTERNAL-UNVERIFIED and do not promote it to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D04-SV-013",
+        "domain": "combat-mechanics",
+        "subject": "Lifesteal is independent of maximum health",
+        "claim": "TheTowerSDK@0.14.1's lifesteal knowledge entry records independentOfMaxHealth = true, citing the wiki page titled “Lifesteal”. This is a source-attributed statement only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts records the assertion sdk-graph-node-000094-assertion-003 with provenance origin wiki and ref \"Lifesteal\" (lines 566-571). The SDK graph source metadata gives verifiedAt 2026-08-16 and readAgainstVersion v28.3.0. This establishes what the SDK knowledge compartment records, not independently tested current live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment citing the Lifesteal wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L566-571",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Lifesteal\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The graph preserves the wiki page title \"Lifesteal\", not the original page URL; do not invent a URL.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No matching live-game build, controlled runtime test, or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is a source-attributed SDK knowledge statement, not independent proof of current live-game behavior.",
+          "Do not generalize to all game versions or infer additional conditions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
