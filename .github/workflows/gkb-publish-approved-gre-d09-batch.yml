@@ -38,7 +38,7 @@ jobs:
           assert.equal(marker.branch, 'GKB');
           assert.equal(marker.sourceSnapshotCommit, 'd1918c66c4a2d88656800515ef648124816680ec');
           assert.equal(marker.snapshotManifestBlobSha, 'ce9c65029368f18c12a32184e63c406c48c870af');
-          assert.equal(marker.decisionsBlobSha, '238e63fa9177baf3d6007d8632ecd138051d75c8');
+          assert.equal(marker.decisionsBlobSha, '4926dcd3bdfee034b596ef7f71b83c651df15a6e');
           assert.equal(marker.previewExpectedCount, 8);
           assert.deepEqual([...marker.claimIds].sort(), [
             'CLM-D09-GRE-001','CLM-D09-GRE-002','CLM-D09-GRE-003','CLM-D09-GRE-004',
