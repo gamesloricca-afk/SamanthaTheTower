@@ -1,0 +1,171 @@
+{
+  "claimId": "CLM-D09-GRE-003",
+  "domain": "modules",
+  "subject": "ModuleManager inventory, merge, drop, reroll, and preset interfaces",
+  "claim": "The inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "The pinned GRE metadata export and structural audit directly record ModuleManager type #703, its 110 fields, 294 methods, 89 properties, and the selected method declarations.",
+      "limitations": [
+        "Method names and counts do not establish algorithms, merge recipes, drop rates, reroll probabilities, costs, or purchase behavior.",
+        "Assist Module-specific claims remain separately represented by existing canonical claims `GKB-MODULES-0001` and `GKB-MODULES-0002`.",
+        "GRE metadata format v39 is not a game release/build."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "Declaration-only; no merge, drop, reroll, cost, or purchase algorithm is established.",
+    "Assist Module-specific claims remain separately represented in canonical GKB.",
+    "GRE metadata format v39 is not a game release/build."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-003",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "ModuleManager inventory, merge, drop, reroll, and preset interfaces",
+      "claimText": "The inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/09_modules.md`, `ModuleManager` type #703 method inventory.",
+        "GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, `ModuleManager (#703)` section."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "Method names and counts do not establish algorithms, merge recipes, drop rates, reroll probabilities, costs, or purchase behavior.",
+        "Assist Module-specific claims remain separately represented by existing canonical claims `GKB-MODULES-0001` and `GKB-MODULES-0002`.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-003-module-manager-interface-surface.md",
+        "rawMarkdown": "# Claim — ModuleManager interface surface declarations\n\n- Claim ID: `CLM-D09-GRE-003`\n- Domain: 09 — Modules\n- Subject: ModuleManager inventory, merge, drop, reroll, and preset interfaces\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).\n\n## Evidence\n\n- GRE source: `GRE/1/09_modules.md`, `ModuleManager` type #703 method inventory.\n- GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, `ModuleManager (#703)` section.\n\n## Limitations\n\n- Method names and counts do not establish algorithms, merge recipes, drop rates, reroll probabilities, costs, or purchase behavior.\n- Assist Module-specific claims remain separately represented by existing canonical claims `GKB-MODULES-0001` and `GKB-MODULES-0002`.\n- GRE metadata format v39 is not a game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-003",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-003-module-manager-interface-surface.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-2ceb267372b3067f01dd2075",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-003",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "ModuleManager inventory, merge, drop, reroll, and preset interfaces",
+        "claim": "The inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "cb88a348d112aa0bd9e8b5a37b1b1a0d84ecae8750305bfa7c63a19ada3e5ed3"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-2ceb267372b3067f01dd2075",
+      "decision": "APPROVE",
+      "reviewer": "Samantha-2 authorized project directive",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE under the user's standing Samantha-2 authorization to publish evidence-supported, schema-compliant claims to GKB; source scope and limitations are retained.",
+      "canonical": {
+        "claimId": "CLM-D09-GRE-003",
+        "domain": "modules",
+        "subject": "ModuleManager inventory, merge, drop, reroll, and preset interfaces",
+        "claim": "The inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned GRE metadata export and structural audit directly record ModuleManager type #703, its 110 fields, 294 methods, 89 properties, and the selected method declarations.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "limitations": [
+          "Declaration-only; no merge, drop, reroll, cost, or purchase algorithm is established.",
+          "Assist Module-specific claims remain separately represented in canonical GKB.",
+          "GRE metadata format v39 is not a game release/build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  }
+}

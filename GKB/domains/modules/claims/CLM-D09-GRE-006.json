@@ -1,0 +1,221 @@
+{
+  "claimId": "CLM-D09-GRE-006",
+  "domain": "modules",
+  "subject": "SubstatsCluster declarations versus SDK substat catalog",
+  "claim": "The inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "The pinned GRE export declares 75 SubstatsCluster identifiers. The pinned SDK 0.14.1 data and graph separately record a 74-row substat pool, one missing-from-chart item, and a Poison Swamp label discrepancy. The claim preserves both source representations without merging them.",
+      "limitations": [
+        "This claim records a source-level count and label comparison, not proof that a live-game substat is missing.",
+        "The 75 GRE identifiers and the SDK's 74-row pool plus one missing-from-chart record are not assumed to be identical sets without a full mapping.",
+        "The Poison Swamp label discrepancy is preserved; no winner is selected.",
+        "SDK data is a supporting model, not automatic proof of live-game behavior."
+      ]
+    },
+    {
+      "sourceType": "OTHER",
+      "sourceId": "thetowersdk",
+      "sourceName": "TheTowerSDK 0.14.1 — module data and mechanics model",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sourceVersion": "0.14.1",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "The pinned GRE export declares 75 SubstatsCluster identifiers. The pinned SDK 0.14.1 data and graph separately record a 74-row substat pool, one missing-from-chart item, and a Poison Swamp label discrepancy. The claim preserves both source representations without merging them.",
+      "limitations": [
+        "This claim records a source-level count and label comparison, not proof that a live-game substat is missing.",
+        "The 75 GRE identifiers and the SDK's 74-row pool plus one missing-from-chart record are not assumed to be identical sets without a full mapping.",
+        "The Poison Swamp label discrepancy is preserved; no winner is selected.",
+        "SDK data is a supporting model, not automatic proof of live-game behavior."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "Source-level comparison only; not proof of a live-game missing substat.",
+    "Exact mapping between the GRE enum, SDK pool, and missing-from-chart record remains unresolved.",
+    "The Poison Swamp label discrepancy remains unresolved; no winner selected.",
+    "SDK model is not proof of live-game behavior."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-006",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "SubstatsCluster declarations versus SDK substat catalog",
+      "claimText": "The inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": "0.14.1",
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39",
+        "SRC-SDK-THETOWERSDK-0141"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/09_modules.md`, `SubstatsClusterType` (#712) and `SubstatsCluster` (#713) sections; the companion export lists 75 identifiers.",
+        "GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, SubstatsCluster inventory.",
+        "SDK source: `src/data/modules/enums.data.ts`, `MODULE_SUBSTATS_CLUSTER` and related missing-from-chart records, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.",
+        "SDK graph source: `src/knowledge/compartments/modules.ts`, `module.subEffect` node and source-level discrepancy notes."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This claim records a source-level count and label comparison, not proof that a live-game substat is missing.",
+        "The 75 GRE identifiers and the SDK's 74-row pool plus one missing-from-chart record are not assumed to be identical sets without a full mapping.",
+        "The Poison Swamp label discrepancy is preserved; no winner is selected.",
+        "SDK data is a supporting model, not automatic proof of live-game behavior."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-006-substat-catalog-source-comparison.md",
+        "rawMarkdown": "# Claim — Substat enum and SDK catalog source comparison\n\n- Claim ID: `CLM-D09-GRE-006`\n- Domain: 09 — Modules\n- Subject: SubstatsCluster declarations versus SDK substat catalog\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`; `SRC-SDK-THETOWERSDK-0141`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- SDK version: `0.14.1`\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.\n\n## Evidence\n\n- GRE source: `GRE/1/09_modules.md`, `SubstatsClusterType` (#712) and `SubstatsCluster` (#713) sections; the companion export lists 75 identifiers.\n- GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, SubstatsCluster inventory.\n- SDK source: `src/data/modules/enums.data.ts`, `MODULE_SUBSTATS_CLUSTER` and related missing-from-chart records, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.\n- SDK graph source: `src/knowledge/compartments/modules.ts`, `module.subEffect` node and source-level discrepancy notes.\n\n## Limitations\n\n- This claim records a source-level count and label comparison, not proof that a live-game substat is missing.\n- The 75 GRE identifiers and the SDK's 74-row pool plus one missing-from-chart record are not assumed to be identical sets without a full mapping.\n- The Poison Swamp label discrepancy is preserved; no winner is selected.\n- SDK data is a supporting model, not automatic proof of live-game behavior.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-006",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": "0.14.1",
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        },
+        {
+          "sourceId": "SRC-SDK-THETOWERSDK-0141",
+          "sourceName": "TheTowerSDK 0.14.1 — module data and mechanics model",
+          "sourceTypeLabel": "SDK source code and model data",
+          "unknownMetadataFields": [
+            "Source files inspected"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "TheTowerSDK repository maintainers",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sourceVersion": "0.14.1",
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "Not established globally; retain per-file comments such as `v28.3+` only as source context.",
+          "license": "MIT (SDK code only; does not grant rights to upstream game data)",
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+            "rawMarkdown": "# Source — TheTowerSDK 0.14.1, pinned source model\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK 0.14.1 — module data and mechanics model\n- Author/maintainer: TheTowerSDK repository maintainers\n- Source type: SDK source code and model data\n- Repository: https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a\n- Version: `0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Package license: MIT (SDK code only; does not grant rights to upstream game data)\n- Game version/build: Not established globally; retain per-file comments such as `v28.3+` only as source context.\n- Source files inspected:\n  - `src/data/modules/levels.ts`\n  - `src/data/modules/enums.data.ts`\n  - `src/data/modules/merge.ts`\n  - `src/mechanics/modules/assist-module-efficiency.ts`\n  - `tests/mechanics/assist-module-efficiency.test.ts`\n  - `tests/data/module-merge.test.ts`\n  - `src/knowledge/compartments/modules.ts`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what SDK 0.14.1 implements and models; not automatic proof of current live-game behavior.\n- Recency assessment: Exact package version and commit pinned; do not mix with other SDK versions.\n\n## What this source supports\n\n- The SDK's 15 display rarity labels and rarity-level-cap table.\n- The SDK's 100% Assist Module slot-efficiency cap and 130% combined multiplier-efficiency cap, including test behavior.\n- The SDK's substat pool and its separately tracked missing-from-chart/label discrepancies.\n- The SDK's separate merge code model and community-guide table, including the unresolved discrepancy noted in source.\n\n## What this source does not support\n\n- Automatic verification of live-game behavior.\n- Applying a model value to game versions not established by the source.\n- Selecting a winner between the SDK merge recipe model and the separate community-guide table.\n- Treating SDK version 0.14.1 as a game release version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-006-substat-catalog-source-comparison.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-d4f99cc2ebbb4489b1d60502",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-006",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "SubstatsCluster declarations versus SDK substat catalog",
+        "claim": "The inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "e1ee22c3dab5fa927606aca890941b797b209caf11936fb39a01277c337efe2c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-d4f99cc2ebbb4489b1d60502",
+      "decision": "APPROVE",
+      "reviewer": "Samantha-2 authorized project directive",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE under the user's standing Samantha-2 authorization to publish evidence-supported, schema-compliant claims to GKB; source scope and limitations are retained.",
+      "canonical": {
+        "claimId": "CLM-D09-GRE-006",
+        "domain": "modules",
+        "subject": "SubstatsCluster declarations versus SDK substat catalog",
+        "claim": "The inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned GRE export declares 75 SubstatsCluster identifiers. The pinned SDK 0.14.1 data and graph separately record a 74-row substat pool, one missing-from-chart item, and a Poison Swamp label discrepancy. The claim preserves both source representations without merging them.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER",
+          "SRC-SDK-THETOWERSDK-0141": "OTHER"
+        },
+        "limitations": [
+          "Source-level comparison only; not proof of a live-game missing substat.",
+          "Exact mapping between the GRE enum, SDK pool, and missing-from-chart record remains unresolved.",
+          "The Poison Swamp label discrepancy remains unresolved; no winner selected.",
+          "SDK model is not proof of live-game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  }
+}

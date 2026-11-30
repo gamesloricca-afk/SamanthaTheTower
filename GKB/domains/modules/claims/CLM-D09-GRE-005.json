@@ -1,0 +1,171 @@
+{
+  "claimId": "CLM-D09-GRE-005",
+  "domain": "modules",
+  "subject": "BetaModuleConfig and BetaModule declarations",
+  "claim": "The inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "The pinned GRE export and structural audit record the exact BetaModuleConfig and BetaModule type indices and member counts.",
+      "limitations": [
+        "The declarations do not establish whether Beta Modules are enabled, available, or active in a live build.",
+        "No remote-config values, rollout rules, or gameplay effects are inferred.",
+        "GRE metadata format v39 is not a game release/build."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "Declaration-only; no live availability or activation state is established.",
+    "Remote-config values, rollout rules, and gameplay effects remain unknown.",
+    "GRE metadata format v39 is not a game release/build."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-005",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "BetaModuleConfig and BetaModule declarations",
+      "claimText": "The inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/09_modules.md`, `BetaModuleConfig` (#874) and `BetaModule` (#875) sections.",
+        "GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, Beta Module configuration inventory."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The declarations do not establish whether Beta Modules are enabled, available, or active in a live build.",
+        "No remote-config values, rollout rules, or gameplay effects are inferred.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-005-beta-module-config-structures.md",
+        "rawMarkdown": "# Claim — Beta module configuration declarations\n\n- Claim ID: `CLM-D09-GRE-005`\n- Domain: 09 — Modules\n- Subject: BetaModuleConfig and BetaModule declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.\n\n## Evidence\n\n- GRE source: `GRE/1/09_modules.md`, `BetaModuleConfig` (#874) and `BetaModule` (#875) sections.\n- GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, Beta Module configuration inventory.\n\n## Limitations\n\n- The declarations do not establish whether Beta Modules are enabled, available, or active in a live build.\n- No remote-config values, rollout rules, or gameplay effects are inferred.\n- GRE metadata format v39 is not a game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-005",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-005-beta-module-config-structures.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-add089f5fc68b8a352e9a957",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-005",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "BetaModuleConfig and BetaModule declarations",
+        "claim": "The inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "4d58c9fb5ce09353aeaad2239832fe1aa5be3945488ea694b6613d64ca1d47cd"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-add089f5fc68b8a352e9a957",
+      "decision": "APPROVE",
+      "reviewer": "Samantha-2 authorized project directive",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE under the user's standing Samantha-2 authorization to publish evidence-supported, schema-compliant claims to GKB; source scope and limitations are retained.",
+      "canonical": {
+        "claimId": "CLM-D09-GRE-005",
+        "domain": "modules",
+        "subject": "BetaModuleConfig and BetaModule declarations",
+        "claim": "The inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned GRE export and structural audit record the exact BetaModuleConfig and BetaModule type indices and member counts.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "limitations": [
+          "Declaration-only; no live availability or activation state is established.",
+          "Remote-config values, rollout rules, and gameplay effects remain unknown.",
+          "GRE metadata format v39 is not a game release/build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  }
+}

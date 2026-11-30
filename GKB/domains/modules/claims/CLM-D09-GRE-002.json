@@ -1,0 +1,171 @@
+{
+  "claimId": "CLM-D09-GRE-002",
+  "domain": "modules",
+  "subject": "ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations",
+  "claim": "The inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "The pinned GRE companion export and complete structural audit record the exact type indices and field/method/property counts.",
+      "limitations": [
+        "The counts and selected method name are metadata inventory facts; the claim does not infer field meanings or runtime behavior.",
+        "The inspected export does not provide native method bodies or a complete call graph.",
+        "GRE metadata format v39 is not a game release/build."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "Metadata inventory only; field semantics and runtime behavior are not established.",
+    "No native method-body logic or complete call graph is established.",
+    "GRE metadata format v39 is not a game release/build."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-002",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations",
+      "claimText": "The inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/09_modules.md`, `ModuleItem` (#704), `ModuleInfo` (#705), `ModuleEffect` (#706), and `ModuleRegistry` (#714) sections.",
+        "GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, module data-model inventory."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The counts and selected method name are metadata inventory facts; the claim does not infer field meanings or runtime behavior.",
+        "The inspected export does not provide native method bodies or a complete call graph.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-002-module-item-data-model.md",
+        "rawMarkdown": "# Claim — Module item and registry data-model declarations\n\n- Claim ID: `CLM-D09-GRE-002`\n- Domain: 09 — Modules\n- Subject: ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.\n\n## Evidence\n\n- GRE source: `GRE/1/09_modules.md`, `ModuleItem` (#704), `ModuleInfo` (#705), `ModuleEffect` (#706), and `ModuleRegistry` (#714) sections.\n- GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, module data-model inventory.\n\n## Limitations\n\n- The counts and selected method name are metadata inventory facts; the claim does not infer field meanings or runtime behavior.\n- The inspected export does not provide native method bodies or a complete call graph.\n- GRE metadata format v39 is not a game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-002",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-002-module-item-data-model.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-de4291c542194c0ad15a91e8",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-002",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations",
+        "claim": "The inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "a4d4ab6af0350e3b3bc8461bf2a0e53e57b347c503b5366fc2a5c6256b0d6655"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-de4291c542194c0ad15a91e8",
+      "decision": "APPROVE",
+      "reviewer": "Samantha-2 authorized project directive",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE under the user's standing Samantha-2 authorization to publish evidence-supported, schema-compliant claims to GKB; source scope and limitations are retained.",
+      "canonical": {
+        "claimId": "CLM-D09-GRE-002",
+        "domain": "modules",
+        "subject": "ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations",
+        "claim": "The inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned GRE companion export and complete structural audit record the exact type indices and field/method/property counts.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "limitations": [
+          "Metadata inventory only; field semantics and runtime behavior are not established.",
+          "No native method-body logic or complete call graph is established.",
+          "GRE metadata format v39 is not a game release/build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  }
+}

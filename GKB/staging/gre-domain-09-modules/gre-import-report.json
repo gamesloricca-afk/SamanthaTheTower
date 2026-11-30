@@ -1,0 +1,248 @@
+{
+  "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-11-30"
+  },
+  "counts": {
+    "claimsParsed": 10,
+    "sourcesParsed": 2,
+    "conflictsParsed": 0,
+    "recordsStaged": 10,
+    "invalid": 0,
+    "unmappedDomain": 0,
+    "missingSource": 0,
+    "unresolvedConflictReference": 0,
+    "unresolvedClaimConflictReference": 0,
+    "unknownFields": 1,
+    "rawSourceRecordsPreserved": 12,
+    "pending": 10,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "preIngestionMatchCounts": {
+      "NEW_CANDIDATE": 10,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "preIngestionMatchComparisons": 42
+  },
+  "duplicateIds": [],
+  "unmappedDomainRecords": [],
+  "unresolvedSourceReferences": [],
+  "unresolvedConflictReferences": [],
+  "unresolvedClaimConflictReferences": [],
+  "unknownFieldRecords": [
+    {
+      "recordId": "SRC-SDK-THETOWERSDK-0141",
+      "fields": [
+        "Source files inspected"
+      ],
+      "rawPreserved": true
+    }
+  ],
+  "unknownFieldDetection": "TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records",
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 10,
+      "comparableCount": 10,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 4130,
+      "batchIndexing": true,
+      "candidateComparisons": 42,
+      "naiveComparisonCount": 41345,
+      "indexBucketCounts": {
+        "exact": 4123,
+        "subject": 3974,
+        "tokens": 5502
+      },
+      "counts": {
+        "NEW_CANDIDATE": 10,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D09-GRE-001",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "Module type and rarity enum declarations",
+        "claim": "The inspected GRE metadata declares `ModuleType` (type #708) with `Cannon`, `Armor`, `Generator`, and `Core`; `EffectRarity` (type #709) with `Common`, `Rare`, `Epic`, `Legendary`, `Mythic`, and `Ancestral`; and `ModuleRarity` (type #710) with `None`, `Common`, `Rare`, `RarePlus`, `Epic`, `EpicPlus`, `Legendary`, `LegendaryPlus`, `Mythic`, `MythicPlus`, `Ancestral`, and `Ancestral1` through `Ancestral5`. The pinned TheTowerSDK 0.14.1 model represents 15 non-empty module rarity display labels and a 16-entry save enum including `None`; its display strings normalize plus-tier spellings.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "f78c0a05ae34f6be947618f46336b8dba82098a82efcff46d29e0761ba053c56"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      },
+      {
+        "incomingId": "CLM-D09-GRE-002",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations",
+        "claim": "The inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "a4d4ab6af0350e3b3bc8461bf2a0e53e57b347c503b5366fc2a5c6256b0d6655"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      },
+      {
+        "incomingId": "CLM-D09-GRE-003",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "ModuleManager inventory, merge, drop, reroll, and preset interfaces",
+        "claim": "The inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "cb88a348d112aa0bd9e8b5a37b1b1a0d84ecae8750305bfa7c63a19ada3e5ed3"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      },
+      {
+        "incomingId": "CLM-D09-GRE-004",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "Module banner and preset data-model declarations",
+        "claim": "The inspected GRE metadata declares `ModuleBannerData` (type #672) with 10 fields, 21 methods, and 10 properties; `BannerModuleData` (type #674) with 2 fields, 5 methods, and 2 properties; `ModuleBanner` (type #715) with 13 fields and 1 method; `ModuleBannerModule` (type #716) with 4 fields and 1 method; and `ModulePresetData` (type #717) with 3 fields, 8 methods, and 3 properties, including the selected method `CreateDefault`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "4eba20de9c55cdd2edd2b24cd08369f201b3392827263406520cae1d18e4b743"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      },
+      {
+        "incomingId": "CLM-D09-GRE-005",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "BetaModuleConfig and BetaModule declarations",
+        "claim": "The inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "4d58c9fb5ce09353aeaad2239832fe1aa5be3945488ea694b6613d64ca1d47cd"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      },
+      {
+        "incomingId": "CLM-D09-GRE-006",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "SubstatsCluster declarations versus SDK substat catalog",
+        "claim": "The inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "e1ee22c3dab5fa927606aca890941b797b209caf11936fb39a01277c337efe2c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      },
+      {
+        "incomingId": "CLM-D09-GRE-007",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "TheTowerSDK module rarity level-cap model",
+        "claim": "The pinned TheTowerSDK 0.14.1 model maps its 15 module rarity display labels to level caps: Common 20, Rare 30, Rare + 40, Epic 60, Epic + 80, Legendary 100, Legendary + 120, Mythic 140, Mythic + 160, Ancestral 200, Ancestral 1 220, Ancestral 2 240, Ancestral 3 260, Ancestral 4 280, and Ancestral 5 300. The GRE metadata separately declares the corresponding ModuleRarity label family, but this SDK table remains a version-pinned model rather than verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "285cece91864543add1f6a622600b03f2f81baa3e962b7da979842795449326b"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      },
+      {
+        "incomingId": "CLM-D09-GRE-008",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "TheTowerSDK Assist Module efficiency cap model",
+        "claim": "The pinned TheTowerSDK 0.14.1 model defines an Assist Module slot-efficiency cap of 100% and a combined multiplier-efficiency cap of 130%; its factor function returns the capped combined percentage divided by 100, up to 1.3. The SDK source comment labels this model `v28.3+` and states that the combined cap was 100% pre-v28.3. This remains an SDK model claim, not a verified live-game rule.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "30ac57c45534f1bf56c64ec3dba0cddbe50090a36aaf6a3e58b3c7b3305bcf7d"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      },
+      {
+        "incomingId": "CLM-D09-GRE-009",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "Decoded ModuleManager constant candidates",
+        "claim": "The inspected GRE export records decoded candidates on `ModuleManager`, including `INVENTORY_LIMIT = 350`, `PITY = 150`, `RARE_PITY = 10`, `MODULE_DROP_COOLDOWN = 5`, `ASSIST_MODULE_SLOT_UNLOCK_COST = 1000`, `MODULE_BASE_PRESETS = 2`, and `NUM_DEFINED_MODULES = 53`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "823f12e8afd4ff23ca29bcb5a75d56fc71eb0f30ae277bdb28105087b7a6ddd2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      },
+      {
+        "incomingId": "CLM-D09-GRE-010",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "SDK module merge model versus community-guide table",
+        "claim": "The GRE metadata declares ModuleManager merge and unmerge interfaces. The pinned TheTowerSDK 0.14.1 source preserves both a `MODULE_MERGE_RECIPES` code model and a separate `MODULE_MERGE_COST_PER_COMMUNITY_GUIDE` table; the SDK source explicitly notes that the community-guide table does not reconcile with the code model. The two representations must remain side by side until their source scope is resolved; no in-game winner is selected.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "dd480fb9c70d075484041ce94e66f1974bf7e778f06a246e735e65085262bcc4"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    ]
+  },
+  "limitations": [
+    "GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.",
+    "All source types remain UNKNOWN until attribution is explicitly reviewed.",
+    "Game version, SDK version, metadata version, publication date, and retrieval date remain separate.",
+    "Conflicting source statements remain separate; no source is ranked or selected.",
+    "This report validates staged Markdown records, not live-game mechanics."
+  ],
+  "status": "STAGED"
+}
