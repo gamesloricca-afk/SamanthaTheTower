@@ -73,3 +73,11 @@ All approved claims are `EXTERNAL-UNVERIFIED`; none establishes current live-gam
 ## Next priority
 
 Review individual UW catalog nodes 000073–000081 against the exact stone ladders, per-weapon stat names, and existing tests before publishing per-weapon values.
+
+## Publication and validation
+
+- Publisher workflow: `46441977319` — **SUCCESS**.
+- Canonical publisher summary: **15 created, 0 skipped, 0 rejected**.
+- All 15 claim files `CLM-D05-UW-001..015` were verified on branch `GKB`.
+- The workflow ran the full canonical validation step successfully before committing the batch.
+- Canonical claim count increased by 15; the dedicated `ultimate-weapons` claim folder now exists.
