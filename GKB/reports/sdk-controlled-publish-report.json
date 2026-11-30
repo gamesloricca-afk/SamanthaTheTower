@@ -1,11 +1,11 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T11:03:57.136Z",
+  "publishedAt": "2026-11-30T11:06:22.657Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 4,
-    "skipped": 16,
+    "created": 3,
+    "skipped": 20,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
   },
@@ -28,95 +28,35 @@
     },
     {
       "index": 2,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-017",
       "domain": "battle-conditions",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-017.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D03-SDK-BC-017",
-        "domainCandidates": [
-          "battle-conditions"
-        ],
-        "subject": "SDK tournament heat model — leagues with heat",
-        "claim": "In TheTowerSDK@0.14.1, the tournament-heat implementation counts six league profiles as having heat. This is a statement about the pinned SDK model only: its source comments label the model v29, while the corresponding graph assertion records readAgainstVersion v28.3.0; the applicable game version and live-game behavior remain unresolved.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "battle-conditions": "078c8b20c00dcc72abf9b22ce718c38ead5b272be2b5c778320a6c6b68d073b1"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 18
-      }
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 3,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-018",
       "domain": "battle-conditions",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-018.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D03-SDK-BC-018",
-        "domainCandidates": [
-          "battle-conditions"
-        ],
-        "subject": "SDK tournament heat model — ramp at wave 0",
-        "claim": "In TheTowerSDK@0.14.1, the tournament-heat helper returns a 5% heat ramp at wave 0 for a league with heat (the Legend profile). This describes the pinned SDK implementation only; its source comments label the model v29, while the corresponding graph assertion records readAgainstVersion v28.3.0, so game-version applicability remains unresolved.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "battle-conditions": "451350cef4c09a39154918614d463354a174321b95e34cbefeaca611a4869d57"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 1
-      }
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 4,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-019",
       "domain": "battle-conditions",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-019.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D03-SDK-BC-019",
-        "domainCandidates": [
-          "battle-conditions"
-        ],
-        "subject": "SDK tournament heat model — ramp at wave 1000",
-        "claim": "In TheTowerSDK@0.14.1, the tournament-heat helper returns a 95% heat ramp at wave 1000 for a league with heat (the Legend profile). This describes the pinned SDK implementation only; its source comments label the model v29, while the corresponding graph assertion records readAgainstVersion v28.3.0, so game-version applicability remains unresolved.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "battle-conditions": "ed80e4db529c0667a28c5f40b09493aeb38a79419cb03ac534cfa0a4e277ecea"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 1
-      }
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 5,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-020",
       "domain": "battle-conditions",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-020.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D03-SDK-BC-020",
-        "domainCandidates": [
-          "battle-conditions"
-        ],
-        "subject": "SDK tournament heat model — wave breakpoint table size",
-        "claim": "TheTowerSDK@0.14.1 defines a tournament heat effectiveness table with 19 wave breakpoints. This describes the pinned SDK source only; its source comments label the model v29, while the corresponding graph assertion records readAgainstVersion v28.3.0, so game-version applicability remains unresolved.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "battle-conditions": "382c43938724ff25c426cde78b867aedc1d343a09f2d6db17efca01aecd7b902"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 3
-      }
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 6,
@@ -128,6 +68,52 @@
     },
     {
       "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-021",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-021.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-021",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "Dissonance unlock milestone — Tier 4 Wave 90",
+        "claim": "Tech Tree Games' official v28.0.0 patch notes state that Dissonance unlocks at Tier 4 Wave 90. This is a version-scoped historical unlock requirement, not a claim that the requirement has remained unchanged in every later version.",
+        "applicableGameVersion": "v28.0.0",
+        "fingerprintByDomain": {
+          "battle-conditions": "3a122a266fca4c2c5ad80b6c7d69c0541c0d3aeddf0122f4bd75a8bc6535f3f4"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 27
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-022",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-022.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-022",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "Dissonant Echo lab unlock milestone — Tier 17 Wave 60",
+        "claim": "Tech Tree Games' official v28.0.0 patch notes state that four Dissonant Echo labs unlock at Tier 17 Wave 60, one for each workshop type: Attack, Defense, Utility, and Ultimate Weapon. This is a version-scoped historical unlock requirement.",
+        "applicableGameVersion": "v28.0.0",
+        "fingerprintByDomain": {
+          "battle-conditions": "5c68a6f4f8d1d4d46b1e747d9150c197b765dd117e067a39af762b3f48b60de4"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      }
+    },
+    {
+      "index": 9,
       "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-004",
       "domain": "battle-conditions",
@@ -135,7 +121,30 @@
       "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
-      "index": 8,
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D03-SDK-BC-023",
+      "domain": "battle-conditions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-023.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D03-SDK-BC-023",
+        "domainCandidates": [
+          "battle-conditions"
+        ],
+        "subject": "Dissonance boost cap wave — community-reported 5,000-wave ceiling",
+        "claim": "Tower Hub's Dissonance reference states that reaching Wave 5,000 caps the Dissonance boost at 5x for Attack, Defense, and Ultimate Weapons, and 3x for Utility. Tower Hub identifies itself as an unofficial fan project and says its figures were cross-checked against decoded save data and the community Fandom wiki; this remains EXTERNAL-UNVERIFIED.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "battle-conditions": "db3399ba3566621f7fd6656ee7ec78e5f9079ae8f354823288e741393c654486"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 19
+      }
+    },
+    {
+      "index": 11,
       "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-005",
       "domain": "battle-conditions",
@@ -143,7 +152,7 @@
       "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
-      "index": 9,
+      "index": 12,
       "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-006",
       "domain": "battle-conditions",
@@ -151,7 +160,7 @@
       "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
-      "index": 10,
+      "index": 13,
       "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-007",
       "domain": "battle-conditions",
@@ -159,7 +168,7 @@
       "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
-      "index": 11,
+      "index": 14,
       "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-008",
       "domain": "battle-conditions",
@@ -167,7 +176,7 @@
       "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
-      "index": 12,
+      "index": 15,
       "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-009",
       "domain": "battle-conditions",
@@ -175,7 +184,7 @@
       "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
-      "index": 13,
+      "index": 16,
       "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-010",
       "domain": "battle-conditions",
@@ -183,7 +192,7 @@
       "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
-      "index": 14,
+      "index": 17,
       "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-011",
       "domain": "battle-conditions",
@@ -191,7 +200,7 @@
       "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
-      "index": 15,
+      "index": 18,
       "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-012",
       "domain": "battle-conditions",
@@ -199,7 +208,7 @@
       "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
-      "index": 16,
+      "index": 19,
       "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-013",
       "domain": "battle-conditions",
@@ -207,7 +216,7 @@
       "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
-      "index": 17,
+      "index": 20,
       "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-014",
       "domain": "battle-conditions",
@@ -215,7 +224,7 @@
       "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
-      "index": 18,
+      "index": 21,
       "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-015",
       "domain": "battle-conditions",
@@ -223,7 +232,7 @@
       "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
-      "index": 19,
+      "index": 22,
       "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D03-SDK-BC-016",
       "domain": "battle-conditions",
