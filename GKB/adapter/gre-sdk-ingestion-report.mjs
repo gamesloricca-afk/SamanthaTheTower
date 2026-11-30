@@ -22,7 +22,7 @@ export function buildGreSdkIngestionReport(){
   const mechanics=readJson('staging/sdk-mechanics-function-inventory.json');
   const sdkIntegrity=readJson('reports/sdk-staging-integrity-report.json');
   const greDomains=crosswalk.domains.map(domain=>{
-    const prefix=domain.greSource.split('/')[1]+'/';
+    const prefix=domain.greSource.split('/').slice(0,2).join('/')+'/';
     const sourceFilePresent=greIndex.domainExports.some(item=>item.path===domain.greSource);
     const relatedFiles=greIndex.domainExports.filter(item=>item.path.startsWith(prefix));
     return {
