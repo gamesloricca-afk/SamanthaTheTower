@@ -28,7 +28,7 @@ const CHECKS=[
 
 function normalizeSubject(value){
   if(typeof value!=='string')return '';
-  return value.normalize('NFKC').trim().replace(/\\s+/gu,' ').toLocaleLowerCase('en-US');
+  return value.normalize('NFKC').trim().replace(/\s+/gu,' ').toLocaleLowerCase('en-US');
 }
 function validDate(value){
   if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;
