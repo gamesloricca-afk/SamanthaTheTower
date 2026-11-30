@@ -14,7 +14,7 @@ const REPOSITORY='gamesloricca-afk/SamanthaTheTower';
 const EXPECTED_BRANCH='TestAccount';
 const sha1Blob=bytes=>createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
 const sha256=bytes=>createHash('sha256').update(bytes).digest('hex');
-const validDate=value=>typeof value==='string'&&/^\\d{4}-\\d{2}-\\d{2}$/.test(value)&&
+const validDate=value=>typeof value==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(value)&&
   !Number.isNaN(new Date(value+'T00:00:00.000Z').getTime())&&
   new Date(value+'T00:00:00.000Z').toISOString().slice(0,10)===value;
 
@@ -72,7 +72,7 @@ export function buildGreBranchSnapshot({greRoot,snapshotDir,outputDir,commit,bra
     retrievedAt,
     files
   };
-  fs.writeFileSync(path.join(snapshotDir,'snapshot-manifest.json'),JSON.stringify(manifest,null,2)+'\\n');
+  fs.writeFileSync(path.join(snapshotDir,'snapshot-manifest.json'),JSON.stringify(manifest,null,2)+'\n');
   const supportedExtensions=new Set(['.md','.json','.txt','.py']);
   const domainRoots=['1','2','3'].map(folder=>path.join(greRoot,folder));
   const domainFiles=domainRoots.flatMap(dir=>walkFiles(dir,supportedExtensions));
@@ -118,7 +118,7 @@ export function buildGreBranchSnapshot({greRoot,snapshotDir,outputDir,commit,bra
     }
   };
   fs.mkdirSync(outputDir,{recursive:true});
-  fs.writeFileSync(path.join(outputDir,'gre-domain-export-index.json'),JSON.stringify(index,null,2)+'\\n');
+  fs.writeFileSync(path.join(outputDir,'gre-domain-export-index.json'),JSON.stringify(index,null,2)+'\n');
   return {snapshotDir,outputDir,manifest,index};
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
