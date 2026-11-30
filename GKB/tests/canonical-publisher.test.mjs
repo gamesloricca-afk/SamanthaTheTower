@@ -12,7 +12,7 @@ import {publishCanonicalPreview} from '../adapter/canonical-publisher.mjs';
 const here=path.dirname(fileURLToPath(import.meta.url));
 const temporary=fs.mkdtempSync(path.join(os.tmpdir(),'samantha-canonical-publish-'));
 const domainsRoot=path.join(temporary,'domains');
-const registry={registryVersion:'1.0.0',gameVersion:null,sdk:{package:'thetowersdk',version:'0.14.1'},sources:[{id:'sdk-knowledge-graph'}]};
+const registry={registryVersion:'1.0.0',gameVersion:'v25',sdk:{package:'thetowersdk',version:'0.14.1'},sources:[{id:'sdk-knowledge-graph'}]};
 const node={id:'node.publish',claimType:'objective',assertions:[{
   subject:'enemy.fleet',predicate:'hasSeparateSupportSpawnCap',value:true,
   provenance:{origin:'wiki',readAgainstVersion:'v28.3',verifiedAt:'2026-11-27'}
@@ -44,6 +44,15 @@ assert.equal(savedSdk.sourceRecord.publisherDomainMapping.submittedDomain,'Enemi
 const repeated=publishCanonicalPreview({preview:sdkPreview,domainsRoot});
 assert.deepEqual(repeated.summary,{created:0,skipped:1,rejected:0});
 assert.equal(fs.readFileSync(sdkFile,'utf8'),JSON.stringify(savedSdk,null,2)+'\n','existing canonical file is not overwritten');
+const semanticDuplicate=JSON.parse(JSON.stringify(sdkPreview));
+semanticDuplicate.claims[0].claimId='TEST-PUBLISH-SDK-SEMANTIC-DUPLICATE';
+semanticDuplicate.claims[0].sourceRecord.reviewDecision.canonical.claimId='TEST-PUBLISH-SDK-SEMANTIC-DUPLICATE';
+const semanticDuplicateReport=publishCanonicalPreview({preview:semanticDuplicate,domainsRoot});
+assert.equal(semanticDuplicateReport.summary.created,0);
+assert.equal(semanticDuplicateReport.summary.rejected,1);
+assert.equal(semanticDuplicateReport.summary.exactSemanticDuplicatesRejected,1);
+assert.equal(semanticDuplicateReport.records[0].preIngestionMatch.classification,'EXACT_DUPLICATE');
+assert.ok(!fs.existsSync(path.join(domainsRoot,'enemies','claims','TEST-PUBLISH-SDK-SEMANTIC-DUPLICATE.json')));
 
 const tampered=JSON.parse(JSON.stringify(sdkPreview));
 tampered.claims[0].claim='A modified claim not supported by the approval record.';
