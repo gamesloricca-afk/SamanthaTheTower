@@ -1,7 +1,7 @@
 # Claim — Bots manager Bot+, preset, and Synchronicity declarations
 
 - Claim ID: `CLM-D11-GRE-003`
-- Domain: `11 Bots`
+- Domain: `11 — Bots`
 - Subject: Bots manager upgrade, Bot+, preset, and Synchronicity interface declarations
 - Claim type: OBJECTIVE
 - Verification status: VERIFIED (source-scoped; declaration surface only)
