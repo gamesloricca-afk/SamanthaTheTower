@@ -1,0 +1,520 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "ultimate-weapons",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000067-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-001",
+        "domain": "ultimate-weapons",
+        "subject": "Ultimate Weapon catalog count",
+        "claim": "TheTowerSDK@0.14.1's pinned Ultimate Weapon catalog contains nine named Ultimate Weapons. This is a catalog-count statement, not proof that no later live-game weapon has been added.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000067-assertion-001 records ultimateWeapon.weaponCount = 9 from uwStoneChartData. The pinned knowledge node computes the count from Object.keys(uwStoneChartData).length at lines 251–270. GRE Domain 05 metadata separately declares nine named UW identifiers plus None; that verifies the inspected metadata declaration only.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon catalog and knowledge implementation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L251-L270",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The catalog and tests establish what the pinned SDK records and checks; they do not independently prove live-game parity.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000067-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-002",
+        "domain": "ultimate-weapons",
+        "subject": "Total Ultimate Weapon unlock Stone cost",
+        "claim": "TheTowerSDK@0.14.1's wiki-cited Ultimate Weapons knowledge entry records a total unlock cost of 9,705 Stones for the nine Ultimate Weapons. The pinned SDK also defines the positional unlock-cost ladder whose values sum to 9,705.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000067-assertion-002 records ultimateWeapon.totalUnlockStoneCost = 9705 with wiki provenance ref \"Ultimate Weapons\". The pinned SDK knowledge file records this value at lines 271–275; its unlock cost ladder is preserved separately from the catalog cost to max upgrade stats.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapons knowledge entry citing community wiki",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L271-L275",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph cited wiki page; verifiedAt 2026-08-16; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The graph preserves the wiki page title and section, not the original page URL; do not invent a URL.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000067-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-003",
+        "domain": "ultimate-weapons",
+        "subject": "Stones to max all Ultimate Weapon stats",
+        "claim": "TheTowerSDK@0.14.1's Ultimate Weapon catalog calculates 423,792 Stones to max every stat on every Ultimate Weapon, excluding the separate cost to unlock the weapons.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000067-assertion-003 records ultimateWeapon.stonesToMaxEveryStat = 423792. The pinned SDK defines ULTIMATE_WEAPON_STONES_TO_MAX_ALL by summing each weapon's stonesToMaxAllStats at lines 149–152; the per-weapon catalog totals are generated from uwStoneChartData. The knowledge-node summary explicitly distinguishes this from the 9,705-Stone unlock cost.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon catalog and knowledge implementation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L149-L152",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The catalog and tests establish what the pinned SDK records and checks; they do not independently prove live-game parity.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000067-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-004",
+        "domain": "ultimate-weapons",
+        "subject": "Ultimate Weapon toggle limit per run",
+        "claim": "TheTowerSDK@0.14.1's wiki-cited Ultimate Weapons knowledge entry records a limit of 40 UW toggles per run. This remains a community-source statement, not independently verified runtime behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000067-assertion-004 records ultimateWeapon.toggleLimitPerRun = 40 with wiki provenance ref \"Ultimate Weapons\". The pinned SDK knowledge node's trap text also repeats the 40-toggle statement at lines 261–266; no native runtime method or controlled test was inspected.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapons knowledge entry citing community wiki",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L263-L280",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph cited wiki page; verifiedAt 2026-08-16; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The graph preserves the wiki page title and section, not the original page URL; do not invent a URL.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000068-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-005",
+        "domain": "ultimate-weapons",
+        "subject": "Base upgradeable stats per Ultimate Weapon",
+        "claim": "TheTowerSDK@0.14.1's catalog records three base upgradeable stats per Ultimate Weapon. The catalog's fourth entry is the separate UW+ stat and must not be counted as a fourth base Stone-upgrade stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000068-assertion-001 records ultimateWeapon.stat.statsPerWeapon = 3. ULTIMATE_WEAPON_STATS and the catalog comparison test support three base stats per weapon; the SDK knowledge file distinguishes the fourth catalog entry as the UW+ stat at lines 75–93 and 290–312.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon catalog and knowledge implementation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L290-L312",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The catalog and tests establish what the pinned SDK records and checks; they do not independently prove live-game parity.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000068-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-006",
+        "domain": "ultimate-weapons",
+        "subject": "Distinct base Ultimate Weapon stat names",
+        "claim": "TheTowerSDK@0.14.1's ULTIMATE_WEAPON_STATS catalog contains nine distinct base Ultimate Weapon stat names. This describes the pinned SDK's stat-name set, not every possible UW+ stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000068-assertion-002 records ultimateWeapon.stat.distinctStatNames = 9. The pinned SDK computes this as the Set size of all values in ULTIMATE_WEAPON_STATS at line 311.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon catalog and knowledge implementation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L290-L312",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The catalog and tests establish what the pinned SDK records and checks; they do not independently prove live-game parity.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000068-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-007",
+        "domain": "ultimate-weapons",
+        "subject": "Ultimate Weapons without a cooldown stat",
+        "claim": "TheTowerSDK@0.14.1's base UW stat catalog records two Ultimate Weapons without a Cooldown upgrade stat. The individual catalog entries identify these as Spotlight and Chain Lightning.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000068-assertion-003 records ultimateWeapon.stat.weaponsWithoutCooldown = 2. The pinned SDK computes this from ULTIMATE_WEAPONS_WITHOUT_COOLDOWN.length at line 312; the per-weapon catalog nodes 000073 (Spotlight) and 000081 (Chain Lightning) record hasCooldownStat = false.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon catalog and knowledge implementation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L290-L318",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The catalog and tests establish what the pinned SDK records and checks; they do not independently prove live-game parity.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000068-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-008",
+        "domain": "ultimate-weapons",
+        "subject": "Ultimate Weapon cooldown improves downward",
+        "claim": "TheTowerSDK@0.14.1's wiki-cited Ultimate Weapons knowledge entry records that a lower Cooldown value is better. This is an optimization-direction statement; it does not by itself establish any specific cooldown formula or cap.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000068-assertion-004 records ultimateWeapon.stat.cooldownImprovesDownward = true with wiki provenance ref \"Ultimate Weapons\". The SDK knowledge text gives Smart Missiles 180 seconds to 20 seconds as an example at lines 302–304.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapons knowledge entry citing community wiki",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L302-L318",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph cited wiki page; verifiedAt 2026-08-16; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The graph preserves the wiki page title and section, not the original page URL; do not invent a URL.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000068-assertion-005",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / SOURCE DISCREPANCY — renamedStatCount = 2 matches the explicit ULTIMATE_WEAPON_STAT_NAME_MAP's two entries, but the same SDK file's statNaming summary/comment says three stats carry two names. Preserve both source statements and do not promote a selected count until the map/comment discrepancy is reconciled."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000069-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-009",
+        "domain": "ultimate-weapons",
+        "subject": "Ultimate Weapon damage includes Core Module multiplier",
+        "claim": "TheTowerSDK@0.14.1's wiki-cited Ultimate Weapons Damage Calculations entry states that the Ultimate Weapon damage formula includes a Core Module multiplier. This records the cited formula statement only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000069-assertion-001 records ultimateWeapon.damage.includesCoreModuleMultiplier = true with wiki provenance, section \"Damage Calculations\". The SDK knowledge formula summary at lines 327–328 includes the Core Module multiplier term; this does not establish the native game's evaluation order.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapons knowledge entry citing community wiki",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L323-L346",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph cited wiki page; verifiedAt 2026-08-16; readAgainstVersion v28.3.0; cited section \"Damage Calculations\"",
+        "provenanceLimitations": [
+          "The graph preserves the wiki page title and section, not the original page URL; do not invent a URL.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000069-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-010",
+        "domain": "ultimate-weapons",
+        "subject": "Ultimate Weapon damage already includes critical damage",
+        "claim": "TheTowerSDK@0.14.1's wiki-cited Ultimate Weapons Damage Calculations entry states that critical damage is already included in the Ultimate Weapon damage result; applying ordinary critical damage again would double-count it. This is a source-attributed formula statement.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000069-assertion-002 records ultimateWeapon.damage.critIsAlreadyApplied = true. The SDK knowledge text warns that crit is baked into the displayed number at lines 331–334; the Effective Paths model separately comments that ordinary critical/super-critical damage is already folded into UW damage at src/mechanics/effective-paths/ultimate-weapons.ts lines 223–225.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapons knowledge entry citing community wiki",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L327-L346",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph cited wiki page; verifiedAt 2026-08-16; readAgainstVersion v28.3.0; cited section \"Damage Calculations\"",
+        "provenanceLimitations": [
+          "The graph preserves the wiki page title and section, not the original page URL; do not invent a URL.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000069-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-011",
+        "domain": "ultimate-weapons",
+        "subject": "Ultimate Weapon damage formula has two critical factors",
+        "claim": "TheTowerSDK@0.14.1's wiki-cited Ultimate Weapons Damage Calculations entry records two separate critical-factor terms in the UW damage formula: ordinary Critical and Super Critical. Preserve them as separate factors rather than collapsing them into one.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000069-assertion-003 records ultimateWeapon.damage.critFactorCount = 2. The SDK knowledge formula summary at lines 327–328 lists separate Crit and Super Crit terms and its trap text at lines 337–339 explicitly says the two terms are separate factors.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapons knowledge entry citing community wiki",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L327-L346",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph cited wiki page; verifiedAt 2026-08-16; readAgainstVersion v28.3.0; cited section \"Damage Calculations\"",
+        "provenanceLimitations": [
+          "The graph preserves the wiki page title and section, not the original page URL; do not invent a URL.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000070-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-012",
+        "domain": "ultimate-weapons",
+        "subject": "Ultimate Crit card uses Workshop Critical Factor",
+        "claim": "TheTowerSDK@0.14.1's wiki-cited Ultimate Crit card entry states that the card uses the Workshop Critical Factor for its critical UW damage. The SDK Effective Paths helper accepts a criticalFactor input, but this does not independently prove the live-game source of that value.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000070-assertion-001 records rule.ultimateCritCard.usesWorkshopCritFactor = true. The SDK Effective Paths model's ultimateCritCardMultiplier accepts criticalFactor and documents it as the tower's crit factor at src/mechanics/effective-paths/ultimate-weapons.ts lines 223–237; the workshop attribution remains the wiki-cited statement.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapons knowledge entry citing community wiki",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L349-L366",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph cited wiki page; verifiedAt 2026-08-16; readAgainstVersion v28.3.0; cited section \"Card\"",
+        "provenanceLimitations": [
+          "The graph preserves the wiki page title and section, not the original page URL; do not invent a URL.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000070-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-013",
+        "domain": "ultimate-weapons",
+        "subject": "Ultimate Crit card excludes percentage-based damage",
+        "claim": "TheTowerSDK@0.14.1's wiki-cited Ultimate Crit card entry states that the card does not apply to percentage-based damage. This records the source statement only; no independent live-game test was inspected.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000070-assertion-002 records rule.ultimateCritCard.appliesToPercentageDamage = false. The SDK knowledge text says percentage-based damage does not receive the card at lines 356–360.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapons knowledge entry citing community wiki",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L349-L366",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph cited wiki page; verifiedAt 2026-08-16; readAgainstVersion v28.3.0; cited section \"Card\"",
+        "provenanceLimitations": [
+          "The graph preserves the wiki page title and section, not the original page URL; do not invent a URL.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000071-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — renamedStatCount = 2 repeats the count from node 000068 assertion 005 under a more specific statNaming subject. Both remain held because the SDK map count conflicts with its narrative statement that three names differ."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000071-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-014",
+        "domain": "ultimate-weapons",
+        "subject": "Ultimate Weapon catalog entries per weapon",
+        "claim": "TheTowerSDK@0.14.1's catalog records four stat entries per Ultimate Weapon: three base Stone-upgrade stats plus one UW+ stat. The fourth entry must not be confused with a fourth base stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000071-assertion-002 records ultimateWeapon.statNaming.catalogStatsPerWeapon = 4. The pinned SDK's ULTIMATE_WEAPON_PLUS_STAT map contains one UW+ stat for each of the nine weapons at lines 83–93; the surrounding comment distinguishes three base stats from the fourth UW+ entry at lines 75–81.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapon catalog and knowledge implementation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L75-L93",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph source ref \"thetowersdk/data uwStoneChartData\"; graph verifiedAt 2026-08-17; readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The catalog and tests establish what the pinned SDK records and checks; they do not independently prove live-game parity.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000071-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — baseStatsPerWeapon = 3 is the wiki-cited counterpart to node 000068 assertion 001 statsPerWeapon = 3. Preserve the different predicates and sources; do not create a second claim for the same base-stat count."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000072-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped SDK catalog or wiki statement only. Preserve EXTERNAL-UNVERIFIED; do not infer current live-game parity.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-015",
+        "domain": "ultimate-weapons",
+        "subject": "Ultimate Weapons with a Duration stat",
+        "claim": "TheTowerSDK@0.14.1's wiki-cited Ultimate Weapons entry records four weapons with an upgradeable Duration stat. The SDK catalog's ULTIMATE_WEAPON_STATS list is the corresponding implementation source used to identify those weapons.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Graph assertion sdk-graph-node-000072-assertion-001 records ultimateWeapon.duration.weaponsWithDurationStat = 4 with wiki provenance. The SDK knowledge node describes Duration as an upgradable stat on only a subset of weapons and derives the set from ULTIMATE_WEAPON_STATS at lines 400–434.",
+        "sourceName": "TheTowerSDK 0.14.1 — Ultimate Weapons knowledge entry citing community wiki",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts#L400-L435",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph cited wiki page; verifiedAt 2026-08-16; readAgainstVersion v28.3.0; cited section \"List of Ultimate Weapons\"",
+        "provenanceLimitations": [
+          "The graph preserves the wiki page title and section, not the original page URL; do not invent a URL.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "No live-game controlled test or version-matched native game method body was inspected."
+        ],
+        "limitations": [
+          "This is source-scoped SDK or wiki evidence, not independent proof of current live-game behavior.",
+          "Do not generalize beyond the exact catalog field or source statement."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
