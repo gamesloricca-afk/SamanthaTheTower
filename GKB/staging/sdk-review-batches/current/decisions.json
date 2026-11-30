@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
   "formatVersion": 1,
-  "domain": "bots",
+  "domain": "guardians",
   "sdk": {
     "package": "thetowersdk",
     "version": "0.14.1",
@@ -14,495 +14,787 @@
     "packageVersion": "0.14.1",
     "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9",
     "sourceFiles": [
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json"
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/guardians/upgrades.data.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/guardian-upgrade-tracks.test.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/fixtures/data/effective-paths-guardians.json",
+      "https://docs.google.com/spreadsheets/d/1YwZtKP6B4WYhRba5T6APJ1YxKNdfnIGQnprgnxmO7zc/edit?gid=1834866099"
     ]
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000203-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000243-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-018",
-        "domain": "bots",
-        "subject": "bot.FlameBot.statOrder",
-        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Flame Bot's four base stats in this display order: Damage Reduction, Cooldown, Damage, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
+        "claimId": "CLM-D12-SDK-001",
+        "domain": "guardians",
+        "subject": "guardian.chipBenefits.gameChipTypeCount",
+        "claim": "The pinned SDK Guardian chip-benefit model contains 10 chip-type entries. This is a benefit-catalog count, not a count of released chips or equipped Guardian slots.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000203-assertion-001 records Flame Bot statOrder. `src/data/bots/data.ts` supplies the ordered list; `facts/v29.0.0/bots.json` records the game's stat slot indices separately, and `tests/data/bots-reference-values.test.ts` compares stat-name sets.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000243-assertion-001 records gameChipTypeCount=10. `src/mechanics/guardians/compute.ts` and the Guardian knowledge compartment model the benefit array; the same graph records one unreleased type and one type missing from the save enum.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian chip-benefit model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "Do not interpret this display order as the numeric save-slot order; the v29.0.0 fixture stores slot indices separately."
+          "Do not interpret 10 benefit-catalog entries as 10 released chips or 10 simultaneously equipped Guardian slots.",
+          "Repair is the unreleased type; the save enum uses a different membership set."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000204-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000243-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-019",
-        "domain": "bots",
-        "subject": "bot.ThunderBot.statOrder",
-        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Thunder Bot's four base stats in this display order: Duration, Cooldown, Linger, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
+        "claimId": "CLM-D12-SDK-002",
+        "domain": "guardians",
+        "subject": "guardian.chipBenefits.chipTypesMissingFromSaveEnum",
+        "claim": "The SDK Guardian benefit catalog contains one chip type that is absent from the save enum: Repair.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000204-assertion-001 records Thunder Bot statOrder. `src/data/bots/data.ts` supplies the ordered list; `facts/v29.0.0/bots.json` records the game's stat slot indices separately, and `tests/data/bots-reference-values.test.ts` compares stat-name sets.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000243-assertion-002 records one type missing from the save enum. `src/data/player-stats/fields.data.ts` omits Repair from `GUARDIAN_CHIP_TYPE_ENUM`; the graph separately marks Repair as unreleased.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian chip/save encoding model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "Do not interpret this display order as the numeric save-slot order; the v29.0.0 fixture stores slot indices separately."
+          "This is a source-model membership difference; it does not establish that Repair is currently obtainable in-game."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000205-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000243-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-020",
-        "domain": "bots",
-        "subject": "bot.GoldenBot.statOrder",
-        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Golden Bot's four base stats in this display order: Duration, Cooldown, Bonus, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
+        "claimId": "CLM-D12-SDK-003",
+        "domain": "guardians",
+        "subject": "guardian.chipBenefits.bountyBenefitIndex",
+        "claim": "The SDK Guardian chip-benefit array places the Bounty benefit at index 0.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000205-assertion-001 records Golden Bot statOrder. `src/data/bots/data.ts` supplies the ordered list; `facts/v29.0.0/bots.json` records the game's stat slot indices separately, and `tests/data/bots-reference-values.test.ts` compares stat-name sets.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000243-assertion-003 records bountyBenefitIndex=0 in the chip-benefit reference model.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian chip-benefit model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "Do not interpret this display order as the numeric save-slot order; the v29.0.0 fixture stores slot indices separately."
+          "This is a zero-based index into the SDK benefit array, not a Guardian equipment slot number."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000206-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000243-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-021",
-        "domain": "bots",
-        "subject": "bot.AmplifyBot.statOrder",
-        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Amplify Bot's four base stats in this display order: Duration, Cooldown, Bonus, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
+        "claimId": "CLM-D12-SDK-004",
+        "domain": "guardians",
+        "subject": "guardian.chipBenefits.cashMultiplierBenefitIndex",
+        "claim": "The SDK Guardian chip-benefit array places the Cash multiplier benefit at index 23; the source explicitly distinguishes Cash from Coins.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000206-assertion-001 records Amplify Bot statOrder. `src/data/bots/data.ts` supplies the ordered list; `facts/v29.0.0/bots.json` records the game's stat slot indices separately, and `tests/data/bots-reference-values.test.ts` compares stat-name sets.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000243-assertion-004 records cashMultiplierBenefitIndex=23. The node-level source note warns not to interpret a Cash bonus as a Coin bonus.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian chip-benefit model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "Do not interpret this display order as the numeric save-slot order; the v29.0.0 fixture stores slot indices separately."
+          "Preserve the game's Cash terminology; do not rename this benefit to Coins.",
+          "This is an index in the SDK benefit array, not a chip-slot number."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000207-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000243-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-022",
-        "domain": "bots",
-        "subject": "bot.BotBot.statOrder",
-        "claim": "The pinned SDK `BOT_UPGRADES_DATA` catalog lists Bot Bot's four base stats in this display order: Duration, Cooldown, Bonus, Range. This is the SDK catalog order, not the game's numeric save-slot order.",
+        "claimId": "CLM-D12-SDK-005",
+        "domain": "guardians",
+        "subject": "guardian.chipBenefits.slotsPerChipType",
+        "claim": "The SDK Guardian chip-benefit model allocates three indexed benefit positions per chip type.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000207-assertion-001 records Bot Bot statOrder. `src/data/bots/data.ts` supplies the ordered list; `facts/v29.0.0/bots.json` records the game's stat slot indices separately, and `tests/data/bots-reference-values.test.ts` compares stat-name sets.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000243-assertion-005 records slotsPerChipType=3; the source models 10 chip-type entries with three benefit positions each.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian chip-benefit model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "Do not interpret this display order as the numeric save-slot order; the v29.0.0 fixture stores slot indices separately."
+          "These are benefit-array positions, not the number of Guardian chips that can be equipped."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000203-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000243-assertion-006",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-023",
-        "domain": "bots",
-        "subject": "bot.FlameBot.maximumStatLevel",
-        "claim": "Within the pinned SDK catalog, the highest maxLevel among Flame Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
+        "claimId": "CLM-D12-SDK-006",
+        "domain": "guardians",
+        "subject": "guardian.chipBenefits.totalSlots",
+        "claim": "The SDK Guardian chip-benefit array contains 30 indexed positions, formed by 10 chip-type entries multiplied by three benefit positions each.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000203-assertion-002 records Flame Bot maxUpgradeLevel 30. `src/data/bots/data.ts` shows Flame Bot stat ceilings of 25, 15, 30, and 15; `facts/v29.0.0/bots.json` records the same per-stat caps, and the reference-values test compares them.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000243-assertion-006 records totalSlots=30; assertions 001 and 005 record the 10 type entries and three positions per type.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian chip-benefit model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "The 30 value is the highest cap among Flame Bot's stats; its individual stats have different ceilings."
+          "The 30 positions are internal benefit-array positions, not 30 Guardian equipment slots."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000205-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000243-assertion-007",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-024",
-        "domain": "bots",
-        "subject": "bot.GoldenBot.maximumStatLevel",
-        "claim": "Within the pinned SDK catalog, the highest maxLevel among Golden Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
+        "claimId": "CLM-D12-SDK-007",
+        "domain": "guardians",
+        "subject": "guardian.chipBenefits.releasedChipCount",
+        "claim": "The pinned SDK Guardian source reconciliation identifies six released Guardian chips.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000205-assertion-002 records Golden Bot maxUpgradeLevel 30. `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` show Duration and Bonus at 30, Cooldown at 15, and Range at 20; the reference-values test compares the per-stat caps.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000243-assertion-007 records releasedChipCount=6; the Guardian wiki and Effective Paths source references cover the six released chips.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian chip catalog reconciliation",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "The 30 value is the highest cap among Golden Bot's stats; its individual stats have different ceilings."
+          "This is the SDK's source reconciliation, not an independent live-game availability check."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000206-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000243-assertion-008",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-025",
-        "domain": "bots",
-        "subject": "bot.AmplifyBot.maximumStatLevel",
-        "claim": "Within the pinned SDK catalog, the highest maxLevel among Amplify Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
+        "claimId": "CLM-D12-SDK-008",
+        "domain": "guardians",
+        "subject": "guardian.chipBenefits.unreleasedChipTypeCount",
+        "claim": "The pinned SDK Guardian model identifies one additional unreleased chip type, Repair.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000206-assertion-002 records Amplify Bot maxUpgradeLevel 30. `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` show Duration and Bonus at 30, Cooldown at 15, and Range at 18; the reference-values test compares the per-stat caps.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000243-assertion-008 records unreleasedChipTypeCount=1; the adjacent source model identifies Repair as implemented but unreleased.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian chip catalog reconciliation",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "The 30 value is the highest cap among Amplify Bot's stats; its individual stats have different ceilings."
+          "An SDK implementation does not establish release or player availability."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000207-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000244-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-026",
-        "domain": "bots",
-        "subject": "bot.BotBot.maximumStatLevel",
-        "claim": "Within the pinned SDK catalog, the highest maxLevel among Bot Bot's four base stats is 30; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
+        "claimId": "CLM-D12-SDK-009",
+        "domain": "guardians",
+        "subject": "guardian.chip.saveEnumEntryCount",
+        "claim": "The SDK Guardian save enum contains 10 entries, including its None sentinel and the chip identifiers through Scout.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000207-assertion-002 records Bot Bot maxUpgradeLevel 30. `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` show Duration at 30, Bonus at 19, Cooldown at 15, and Range at 20; the reference-values test compares the per-stat caps.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000244-assertion-001 records saveEnumEntryCount=10. `GUARDIAN_CHIP_TYPE_ENUM` in `src/data/player-stats/fields.data.ts` contains None and values 0 through 8.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian save-enum model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "The 30 value is the highest cap among Bot Bot's stats; its individual stats have different ceilings."
+          "This 10-entry save enum includes None and omits Repair; it is not the same membership set as the 10-entry chip-benefit catalog."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000203-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000244-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-027",
-        "domain": "bots",
-        "subject": "bot.FlameBot.unlockIndex",
-        "claim": "The pinned SDK bot catalog assigns Flame Bot the zero-based unlockIndex 0.",
+        "claimId": "CLM-D12-SDK-010",
+        "domain": "guardians",
+        "subject": "guardian.chip.distinctLabelCount",
+        "claim": "The current SDK Guardian save enum has 10 distinct display labels.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000203-assertion-003 records Flame Bot unlockIndex 0; `src/data/bots/data.ts` and the v29.0.0 fixture carry the same catalog index.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000244-assertion-002 records distinctLabelCount=10; the pinned enum data lists 10 unique labels.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian save-enum model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "This is the SDK catalog's zero-based index; it does not independently establish live-game unlock ordering or medal price."
+          "Display labels are not the canonical save lookup key."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000204-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000244-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-028",
-        "domain": "bots",
-        "subject": "bot.ThunderBot.unlockIndex",
-        "claim": "The pinned SDK bot catalog assigns Thunder Bot the zero-based unlockIndex 1.",
+        "claimId": "CLM-D12-SDK-011",
+        "domain": "guardians",
+        "subject": "guardian.chip.ambiguousLabelCount",
+        "claim": "The current SDK Guardian save enum contains zero duplicate display labels.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000204-assertion-003 records Thunder Bot unlockIndex 1; `src/data/bots/data.ts` and the v29.0.0 fixture carry the same catalog index.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000244-assertion-003 records ambiguousLabelCount=0; the current enum labels are unique in the pinned source.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian save-enum model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "This is the SDK catalog's zero-based index; it does not independently establish live-game unlock ordering or medal price."
+          "This describes the current pinned SDK enum; historical label ambiguity is not erased by this current-state statement."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000205-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000244-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-029",
-        "domain": "bots",
-        "subject": "bot.GoldenBot.unlockIndex",
-        "claim": "The pinned SDK bot catalog assigns Golden Bot the zero-based unlockIndex 2.",
+        "claimId": "CLM-D12-SDK-012",
+        "domain": "guardians",
+        "subject": "guardian.chip.nullKeyCount",
+        "claim": "Four entries in the SDK Guardian save enum have no targetKey: the None sentinel plus Catch, Scare, and Rush.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000205-assertion-003 records Golden Bot unlockIndex 2; `src/data/bots/data.ts` and the v29.0.0 fixture carry the same catalog index.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000244-assertion-004 records nullKeyCount=4. The pinned enum source shows None, Catch, Scare, and Rush with null target keys.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian save-enum model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "This is the SDK catalog's zero-based index; it does not independently establish live-game unlock ordering or medal price."
+          "A null targetKey does not mean the enum entry is absent; it means the SDK does not map that entry to a target key."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000206-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000244-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-030",
-        "domain": "bots",
-        "subject": "bot.AmplifyBot.unlockIndex",
-        "claim": "The pinned SDK bot catalog assigns Amplify Bot the zero-based unlockIndex 3.",
+        "claimId": "CLM-D12-SDK-013",
+        "domain": "guardians",
+        "subject": "guardian.chip.upgradeTableChipCount",
+        "claim": "The pinned SDK Guardian upgrade data contains six chip upgrade tables: Attack, Ally, Bounty, Fetch, Summon, and Scout.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000206-assertion-003 records Amplify Bot unlockIndex 3; `src/data/bots/data.ts` and the v29.0.0 fixture carry the same catalog index.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000244-assertion-005 records upgradeTableChipCount=6. `src/data/guardians/upgrades.data.ts` defines the six tables.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian upgrade-table model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/guardians/upgrades.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/guardian-upgrade-tracks.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/fixtures/data/effective-paths-guardians.json",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "This is the SDK catalog's zero-based index; it does not independently establish live-game unlock ordering or medal price."
+          "The unreleased Repair implementation is not one of these six upgrade tables."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000207-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000244-assertion-006",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "NEW_CANDIDATE — source-scoped Bot catalog assertion cross-checked against the pinned data file and v29.0.0 reference fixture; retain EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D11-SDK-031",
-        "domain": "bots",
-        "subject": "bot.BotBot.unlockIndex",
-        "claim": "The pinned SDK bot catalog assigns Bot Bot the zero-based unlockIndex 4.",
+        "claimId": "CLM-D12-SDK-014",
+        "domain": "guardians",
+        "subject": "guardian.chip.saveEnumOmitsScout",
+        "claim": "Scout is present in the pinned SDK Guardian save enum.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000207-assertion-003 records Bot Bot unlockIndex 4; `src/data/bots/data.ts` and the v29.0.0 fixture carry the same catalog index.",
-        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "evidence": "SDK assertion sdk-graph-node-000244-assertion-006 records saveEnumOmitsScout=false; the enum includes Scout at value 8.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian save-enum model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
         ],
         "limitations": [
-          "This is the SDK catalog's zero-based index; it does not independently establish live-game unlock ordering or medal price."
+          "This describes the SDK save enum; it does not independently establish live-game release status."
         ],
-        "relatedClaims": [
-          "CLM-D11-SDK-001"
-        ],
+        "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000204-assertion-002",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000244-assertion-007",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "VERSION_VARIANT / SOURCE-MODEL MISMATCH — the SDK graph assertion says Thunder Bot maxUpgradeLevel=30, but the pinned BOT_UPGRADES_DATA table and v29.0.0 fixture show per-stat ceilings 20, 20, 15, and 15. The graph's readAgainstVersion is v28.3.0 while the fixture is v29.0.0. Preserve the differing contexts; do not publish a single max-level value until version applicability is reconciled."
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-015",
+        "domain": "guardians",
+        "subject": "guardian.chip.saveEnumOmitsRepair",
+        "claim": "Repair is absent from the pinned SDK Guardian save enum.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000244-assertion-007 records saveEnumOmitsRepair=true; the SDK source describes Repair as built but unreleased.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian save-enum model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
+        ],
+        "limitations": [
+          "The presence of a runtime implementation does not imply that Repair is released or obtainable."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000244-assertion-008",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-016",
+        "domain": "guardians",
+        "subject": "guardian.chip.uniqueLookupKey",
+        "claim": "The SDK Guardian chip lookup contract uses `chipType` as its unique lookup key rather than the display label.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000244-assertion-008 records uniqueLookupKey=`chipType`; the save/catalog tests exercise chipType-based matching.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian save-enum model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/guardians/compute.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/guardian-reference.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/guardian-chip-slots.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
+        ],
+        "limitations": [
+          "Use chipType for identity; do not use a localized or presentation label as a stable identifier."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000245-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-017",
+        "domain": "guardians",
+        "subject": "guardian.unlockBitCost",
+        "claim": "The Guardian wiki source cited by the SDK describes Guardians as guild-exclusive and records an unlock cost of 200 Bits.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000245-assertion-001 records unlockBitCost=200, raw origin wiki, ref `Guardian`, verifiedAt 2026-08-16. The node summary describes the feature as available only through guilds.",
+        "sourceName": "Guardian (community wiki), as cited by TheTowerSDK 0.14.1",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts",
+        "sourceVersion": "Guardian wiki citation in thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; raw origin wiki; verifiedAt 2026-08-16; readAgainstVersion v28.3.0; direct wiki URL not recorded in SDK provenance.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
+        ],
+        "limitations": [
+          "The direct wiki page URL is not recorded in the SDK provenance; this is a cited community statement, not an independently verified live-game price."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000245-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-018",
+        "domain": "guardians",
+        "subject": "guardian.baseChipCount",
+        "claim": "The Guardian wiki source cited by the SDK lists two chips as included with the Guardian unlock: Ally and Attack.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000245-assertion-002 records baseChipCount=2, raw origin wiki, ref `Guardian`, verifiedAt 2026-08-16. The node summary names Ally and Attack as the included chips.",
+        "sourceName": "Guardian (community wiki), as cited by TheTowerSDK 0.14.1",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts",
+        "sourceVersion": "Guardian wiki citation in thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; raw origin wiki; verifiedAt 2026-08-16; readAgainstVersion v28.3.0; direct wiki URL not recorded in SDK provenance.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
+        ],
+        "limitations": [
+          "This is a historical community-wiki statement from August 2026, not an independently verified current shop state."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000245-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-019",
+        "domain": "guardians",
+        "subject": "guardian.shopChipCount",
+        "claim": "The Guardian wiki source cited by the SDK lists four shop chips—Bounty, Fetch, Summon, and Scout—and states that each costs 200 guild tokens.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000245-assertion-003 records shopChipCount=4, raw origin wiki, ref `Guardian`, verifiedAt 2026-08-16. The node summary names the four shop chips and their 200-token price.",
+        "sourceName": "Guardian (community wiki), as cited by TheTowerSDK 0.14.1",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts",
+        "sourceVersion": "Guardian wiki citation in thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; raw origin wiki; verifiedAt 2026-08-16; readAgainstVersion v28.3.0; direct wiki URL not recorded in SDK provenance.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
+        ],
+        "limitations": [
+          "This is a historical community-wiki statement from August 2026, not an independently verified current shop state."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000245-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-020",
+        "domain": "guardians",
+        "subject": "guardian.chipSourcesCoverReleasedChips",
+        "claim": "The Effective Paths Guardians spreadsheet source cited by the SDK is recorded as covering the released Guardian chip set in its All Chips and Master Sheet tabs.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000245-assertion-004 records chipSourcesCoverReleasedChips=true, raw origin sheet, ref `Effective Paths Guardians template, tabs All Chips / Master Sheet`, verifiedAt 2026-08-18. The fixture `effective-paths-guardians.json` preserves the spreadsheet URL.",
+        "sourceName": "Effective Paths Guardians spreadsheet — DVT_Guardians / All Chips / Master Sheet",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://docs.google.com/spreadsheets/d/1YwZtKP6B4WYhRba5T6APJ1YxKNdfnIGQnprgnxmO7zc/edit?gid=1834866099; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/fixtures/data/effective-paths-guardians.json; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts",
+        "sourceVersion": "Effective Paths spreadsheet fixture; source URL https://docs.google.com/spreadsheets/d/1YwZtKP6B4WYhRba5T6APJ1YxKNdfnIGQnprgnxmO7zc/edit?gid=1834866099; cited in thetowersdk@0.14.1 commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; raw origin sheet; verifiedAt 2026-08-18; readAgainstVersion v28.3.0.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
+        ],
+        "limitations": [
+          "This records the SDK's source-coverage assessment; it does not independently prove the live game's current release list."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000246-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-021",
+        "domain": "guardians",
+        "subject": "guardian.chip.upgradeTracksPerChip",
+        "claim": "The pinned SDK Guardian upgrade model gives each chip three independent upgrade tracks, each with its own level ceiling and cost ladder.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000246-assertion-001 records upgradeTracksPerChip=3. `src/data/guardians/upgrades.data.ts` defines three track columns per chip, and `tests/knowledge/guardian-upgrade-tracks.test.ts` checks the independent track structure.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian upgrade-track model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/guardians/upgrades.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/guardian-upgrade-tracks.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/fixtures/data/effective-paths-guardians.json",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
+        ],
+        "limitations": [
+          "This is the SDK's upgrade-table model; it is not an independent runtime test of the live game."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000246-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-022",
+        "domain": "guardians",
+        "subject": "guardian.chip.firstLevelIsFree",
+        "claim": "The pinned SDK Guardian upgrade tables set the first level of each upgrade track to zero cost.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000246-assertion-002 records firstLevelIsFree=true; the upgrade table data and tests check the zero-cost first entry.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian upgrade-track model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/guardians/upgrades.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/guardian-upgrade-tracks.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/fixtures/data/effective-paths-guardians.json",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
+        ],
+        "limitations": [
+          "This is the SDK table's level-1 convention; the Effective Paths fixture numbers its first row as level 0."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000246-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-023",
+        "domain": "guardians",
+        "subject": "guardian.chip.cheapestChipToMax",
+        "claim": "Among the six Guardian chips with upgrade tables, the SDK model identifies Ally as the cheapest chip to max across its three upgrade tracks.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000246-assertion-003 records cheapestChipToMax=`ally`; `guardianUpgrades` totals and the upgrade-track tests support the comparison.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian upgrade-track model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/guardians/upgrades.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/guardian-upgrade-tracks.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/fixtures/data/effective-paths-guardians.json",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
+        ],
+        "limitations": [
+          "The comparison is limited to the six SDK upgrade tables and their recorded cost units; no currency unit is inferred here."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000246-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — atomic Guardian source assertion cross-checked against pinned SDK code/tests or its cited community sheet; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D12-SDK-024",
+        "domain": "guardians",
+        "subject": "guardian.chip.irregularCostColumnCount",
+        "claim": "The pinned SDK Guardian upgrade tables contain two nonstandard cost-column mappings: Attack Percentage uses `attackCost`, and Ally Recovery Amount uses `recoveryCost`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000246-assertion-004 records irregularCostColumnCount=2. The source map in `guardian.ts` and `guardianUpgrades` data identifies the two exceptional columns.",
+        "sourceName": "TheTowerSDK 0.14.1 — Guardian upgrade-track model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/guardian.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/guardians/upgrades.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/guardian-upgrade-tracks.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/fixtures/data/effective-paths-guardians.json",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; Guardian wiki assertions verifiedAt 2026-08-16; Effective Paths sheet assertion verifiedAt 2026-08-18; guardian upgrade tables verifiedAt 2026-08-18; no applicableGameVersion assigned; Effective Paths fixture levels are 0-based while SDK table levels are 1-based.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model and its cited sources, not independently verified live-game behavior.",
+          "The SDK graph records readAgainstVersion v28.3.0; no applicable game version is assigned to these claims.",
+          "The Effective Paths fixture numbers levels from 0 while the SDK upgrade tables number levels from 1; keep the two conventions distinct."
+        ],
+        "limitations": [
+          "This is a data-column mapping detail, not an additional upgrade track or extra cost currency."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     }
   ]
 }
