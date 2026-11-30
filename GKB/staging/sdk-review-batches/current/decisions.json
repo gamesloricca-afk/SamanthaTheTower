@@ -509,7 +509,7 @@
         "conflict": {
           "conflictId": "CNF-D05-UW-001",
           "relatedClaimIds": [
-            "CLM-D05-SDK-UW-107",
+            "CLM-D05-UW-106",
             "CLM-D05-UW-024",
             "CLM-D05-UW-033",
             "CLM-D05-UW-042",
@@ -766,7 +766,8 @@
           "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
         ],
         "relatedClaims": [
-          "CLM-D05-UW-111"
+          "CLM-D05-UW-047",
+          "CLM-D05-UW-110"
         ],
         "relationships": []
       }
@@ -801,7 +802,8 @@
           "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
         ],
         "relatedClaims": [
-          "CLM-D05-UW-111"
+          "CLM-D05-UW-047",
+          "CLM-D05-UW-110"
         ],
         "relationships": []
       }
@@ -836,7 +838,8 @@
           "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
         ],
         "relatedClaims": [
-          "CLM-D05-UW-111"
+          "CLM-D05-UW-047",
+          "CLM-D05-UW-110"
         ],
         "relationships": []
       }
@@ -871,7 +874,8 @@
           "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
         ],
         "relatedClaims": [
-          "CLM-D05-UW-111"
+          "CLM-D05-UW-047",
+          "CLM-D05-UW-110"
         ],
         "relationships": []
       }
@@ -906,7 +910,8 @@
           "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
         ],
         "relatedClaims": [
-          "CLM-D05-UW-111"
+          "CLM-D05-UW-047",
+          "CLM-D05-UW-110"
         ],
         "relationships": []
       }
@@ -941,7 +946,8 @@
           "The SDK labels the Golden Combo implementation a reference model with independent validation not recorded; tests establish only the helper's behavior, not parity with the live game."
         ],
         "relatedClaims": [
-          "CLM-D05-UW-111"
+          "CLM-D05-UW-047",
+          "CLM-D05-UW-110"
         ],
         "relationships": []
       }
@@ -976,7 +982,8 @@
           "This records the SDK UW+ table's source statement only; the trigger and payout timing have not been independently verified in a matching live-game build."
         ],
         "relatedClaims": [
-          "CLM-D05-UW-111"
+          "CLM-D05-UW-047",
+          "CLM-D05-UW-110"
         ],
         "relationships": []
       }
@@ -1011,7 +1018,8 @@
           "This records the SDK UW+ table's source statement only; the trigger and payout timing have not been independently verified in a matching live-game build."
         ],
         "relatedClaims": [
-          "CLM-D05-UW-111"
+          "CLM-D05-UW-047",
+          "CLM-D05-UW-110"
         ],
         "relationships": []
       }
@@ -1089,6 +1097,62 @@
           "CLM-D05-UW-094",
           "CLM-D05-UW-095",
           "CLM-D05-UW-096"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000249-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — Chain Lightning-to-Smite association is already recorded by per-weapon plusStat claim CLM-D05-UW-092; retain this UW+ table occurrence as corroborating source evidence."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000249-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW — per-ability maxTier=15 repeats the global UW_PLUS_MAX_TIER declaration CLM-D05-UW-106."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000249-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "INSUFFICIENT_EVIDENCE / INTERNAL METADATA — catalog-membership assertion is an SDK consistency check, not separate player-facing knowledge."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000249-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE — source-scoped UW+ shorthand mapping; retain EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D05-UW-120",
+        "domain": "ultimate-weapons",
+        "subject": "UW+ shorthand — Smite",
+        "claim": "TheTowerSDK UW+ table records CL+ as the player shorthand for Smite, the enhancement associated with Chain Lightning.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK graph assertion sdk-graph-node-000249-assertion-004; the pinned UW_PLUS_SHORTHAND and UW_PLUS_ABILITIES tables in src/knowledge/compartments/uw-plus.ts map CL+ to Chain Lightning's Smite enhancement.",
+        "sourceName": "TheTowerSDK 0.14.1 — UW+ knowledge table",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/uw-plus.ts",
+        "sourceVersion": "v28.3",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 source or reference model; it is not independent proof of current live-game behavior.",
+          "SDK package version 0.14.1 and graph generatedFor 2026-10-15 are not game versions. SourceVersion/readAgainstVersion is retained as provenance and is not assigned to applicableGameVersion.",
+          "This is a statement about the SDK's shorthand/ability table, not independent verification that the shorthand is used by all players or that the effect behaves as described in the live game."
+        ],
+        "relatedClaims": [
+          "CLM-D05-UW-092"
         ],
         "relationships": []
       }
