@@ -1,0 +1,166 @@
+{
+  "claimId": "CLM-D03-SDK-BC-018",
+  "domain": "battle-conditions",
+  "subject": "SDK tournament heat model — ramp at wave 0",
+  "claim": "In TheTowerSDK@0.14.1, the tournament-heat helper returns a 5% heat ramp at wave 0 for a league with heat (the Legend profile). This describes the pinned SDK implementation only; its source comments label the model v29, while the corresponding graph assertion records readAgainstVersion v28.3.0, so game-version applicability remains unresolved.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 source implementation and knowledge graph",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/battle-conditions",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source-code label v29; graph assertion readAgainstVersion v28.3.0",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "Pinned source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a: TOURNAMENT_HEAT_WAVE_TABLE begins at wave 0 with t11=95 and t14=95; getHeatRampPercent returns 100 - getHeatEffectivenessPercent; tests/mechanics/tournament-heat-claims.test.ts asserts ramp values are the complement of effectiveness and monotonic. The graph assertion rampPercentAtWave0=5 records readAgainstVersion v28.3.0, while source comments label the model v29. This is SDK implementation evidence only.",
+      "limitations": [
+        "This claim records the pinned SDK implementation only; SDK code and tests are not independent proof of live-game behavior.",
+        "The source code labels the tournament heat model v29, but the corresponding graph assertion provenance records readAgainstVersion v28.3.0. Preserve both contexts without choosing a game version.",
+        "SDK package version 0.14.1 is not a game version; applicableGameVersion remains null."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data tournaments",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-17",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D03-BC-001"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "Do not generalize this SDK implementation fact to live game behavior.",
+    "SDK test results validate the SDK's own model, not game runtime. Preserve the v29 code label and v28.3.0 graph provenance mismatch; do not set applicableGameVersion."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "tournament.heat",
+      "predicate": "rampPercentAtWave1000",
+      "value": 95,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data tournaments",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      }
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000220-assertion-002",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000220",
+      "sourceNodeId": "tournament.heat",
+      "sourceAssertionIndex": 1,
+      "subject": "tournament.heat",
+      "predicate": "rampPercentAtWave1000",
+      "value": 95,
+      "claimPreview": "rampPercentAtWave1000 = 95",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": null,
+      "sourceVerificationPresent": false,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "thetowersdk/data tournaments",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-17",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "tournament.heat",
+        "predicate": "rampPercentAtWave1000",
+        "value": 95,
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data tournaments",
+          "verifiedAt": "2026-08-17",
+          "readAgainstVersion": "v28.3.0"
+        }
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "APPROVE only as a source-scoped fact about the pinned TheTowerSDK implementation. Explicitly preserve the source-code v29 label versus graph assertion readAgainstVersion v28.3.0 mismatch. Do not assert live-game behavior or assign a game version. Verification status remains EXTERNAL-UNVERIFIED.",
+      "claimId": "CLM-D03-SDK-BC-018",
+      "domain": "battle-conditions",
+      "subject": "SDK tournament heat model — ramp at wave 0",
+      "claim": "In TheTowerSDK@0.14.1, the tournament-heat helper returns a 5% heat ramp at wave 0 for a league with heat (the Legend profile). This describes the pinned SDK implementation only; its source comments label the model v29, while the corresponding graph assertion records readAgainstVersion v28.3.0, so game-version applicability remains unresolved.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-11-30",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a: TOURNAMENT_HEAT_WAVE_TABLE begins at wave 0 with t11=95 and t14=95; getHeatRampPercent returns 100 - getHeatEffectivenessPercent; tests/mechanics/tournament-heat-claims.test.ts asserts ramp values are the complement of effectiveness and monotonic. The graph assertion rampPercentAtWave0=5 records readAgainstVersion v28.3.0, while source comments label the model v29. This is SDK implementation evidence only.",
+      "sourceName": "TheTowerSDK 0.14.1 source implementation and knowledge graph",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/battle-conditions",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source-code label v29; graph assertion readAgainstVersion v28.3.0",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records the pinned SDK implementation only; SDK code and tests are not independent proof of live-game behavior.",
+        "The source code labels the tournament heat model v29, but the corresponding graph assertion provenance records readAgainstVersion v28.3.0. Preserve both contexts without choosing a game version.",
+        "SDK package version 0.14.1 is not a game version; applicableGameVersion remains null."
+      ],
+      "limitations": [
+        "Do not generalize this SDK implementation fact to live game behavior.",
+        "SDK test results validate the SDK's own model, not game runtime. Preserve the v29 code label and v28.3.0 graph provenance mismatch; do not set applicableGameVersion."
+      ],
+      "relatedClaims": [
+        "CLM-D03-BC-001"
+      ],
+      "relationships": []
+    }
+  }
+}
