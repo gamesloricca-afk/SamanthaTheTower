@@ -1,0 +1,150 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "combat-mechanics",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000083-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK model assertion. Do not claim that this is independently verified current live-game counter coverage.",
+      "canonical": {
+        "claimId": "CLM-D04-SDK-CM-001",
+        "domain": "combat-mechanics",
+        "subject": "combat.damageAttribution source counter count",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge compartment defines 14 per-source round-damage counters in ROUND_DAMAGE_SOURCE_FIELDS. This records the SDK reference model only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts defines ROUND_DAMAGE_SOURCE_FIELDS as a 14-entry list; the corresponding SDK graph assertion sdk-graph-node-000083-assertion-001 records combat.damageAttribution.sourceCount = 14. The graph assertion provenance identifies the SDK reference model and states that independent validation was not recorded.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L180-L205",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge-compartment/reference-model assertion only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertion's raw origin is code and its source reference says independent validation is not recorded; raw origin is preserved without automatic mapping.",
+          "SDK package version 0.14.1, graph generatedFor 2026-10-15, and readAgainstVersion v28.3.0 are provenance context and are not assigned to applicableGameVersion.",
+          "The parent node's source notes reference test/playerInfo.dat and v28.3 context; that context does not establish parity with a current live build."
+        ],
+        "limitations": [
+          "Do not treat the SDK reference-model list as proof that every counter is present or used identically in every live game build.",
+          "The source assertion is unverified; no current live-game save/runtime validation is established."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000083-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a statement about the SDK's documented model only. Preserve the source's v28.3 context without asserting current runtime parity.",
+      "canonical": {
+        "claimId": "CLM-D04-SDK-CM-002",
+        "domain": "combat-mechanics",
+        "subject": "combat.damageAttribution round counter partition",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge compartment states that its 14 per-source round-damage counters partition damageDealtThisRound. This is an SDK source assertion, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts describes ROUND_DAMAGE_SOURCE_FIELDS as counters that sum to damageDealtThisRound and notes float64 accumulation noise; the corresponding SDK graph assertion sdk-graph-node-000083-assertion-002 records sourcesPartitionTheTotal = true. The graph assertion itself is marked unverified and cites the SDK reference model.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L180-L205",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge-compartment/reference-model assertion only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertion's raw origin is code and its source reference says independent validation is not recorded; raw origin is preserved without automatic mapping.",
+          "SDK package version 0.14.1, graph generatedFor 2026-10-15, and readAgainstVersion v28.3.0 are provenance context and are not assigned to applicableGameVersion.",
+          "The parent node's source notes reference test/playerInfo.dat and v28.3 context; that context does not establish parity with a current live build."
+        ],
+        "limitations": [
+          "The SDK compartment's note references test/playerInfo.dat and v28.3 context, but this review did not independently reproduce the measurement.",
+          "Do not infer that the partition holds for every game version, save, or runtime path."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000083-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as an SDK model assertion; do not generalize it to every damage formula or live-game damage path.",
+      "canonical": {
+        "claimId": "CLM-D04-SDK-CM-003",
+        "domain": "combat-mechanics",
+        "subject": "combat.damageAttribution Rend Armor summand treatment",
+        "claim": "TheTowerSDK@0.14.1's combat damage-attribution model records Rend Armor as not being a separate summand in its per-source round-damage accounting. This is limited to the SDK model.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/knowledge/compartments/combat.ts includes the assertion combat.damageAttribution.rendArmorIsASummand = false under the SDK reference-model provenance; the SDK graph marks this assertion unverified.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L180-L205",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge-compartment/reference-model assertion only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertion's raw origin is code and its source reference says independent validation is not recorded; raw origin is preserved without automatic mapping.",
+          "SDK package version 0.14.1, graph generatedFor 2026-10-15, and readAgainstVersion v28.3.0 are provenance context and are not assigned to applicableGameVersion.",
+          "The parent node's source notes reference test/playerInfo.dat and v28.3 context; that context does not establish parity with a current live build."
+        ],
+        "limitations": [
+          "The assertion does not establish how Rend Armor affects enemy damage taken or how all damage counters are implemented in the live game.",
+          "No independent runtime or native game method validation was performed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000083-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE as a source-scoped field-name assertion. Preserve the exact field identifier and do not infer any other save-field semantics.",
+      "canonical": {
+        "claimId": "CLM-D04-SDK-CM-004",
+        "domain": "combat-mechanics",
+        "subject": "combat.damageAttribution field suffix exception",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge compartment records one round-damage source field without the ThisRound suffix: damageByElectrons. This is an SDK model statement only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the 14-entry ROUND_DAMAGE_SOURCE_FIELDS array in src/knowledge/compartments/combat.ts includes damageByElectrons without the ThisRound suffix; the corresponding SDK graph assertion sdk-graph-node-000083-assertion-004 records roundFieldsWithoutThisRoundSuffix = 1.",
+        "sourceName": "TheTowerSDK 0.14.1 — combat knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts#L180-L205",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "This records the pinned SDK knowledge-compartment/reference-model assertion only; it is not independent proof of current live-game behavior.",
+          "The SDK graph assertion's raw origin is code and its source reference says independent validation is not recorded; raw origin is preserved without automatic mapping.",
+          "SDK package version 0.14.1, graph generatedFor 2026-10-15, and readAgainstVersion v28.3.0 are provenance context and are not assigned to applicableGameVersion.",
+          "The parent node's source notes reference test/playerInfo.dat and v28.3 context; that context does not establish parity with a current live build."
+        ],
+        "limitations": [
+          "This records the SDK's field-name list and not a separately verified native save schema or current runtime field inventory."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
