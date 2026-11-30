@@ -53,12 +53,12 @@ The SDK does not reconcile whether these catalog row counts and the 15-tier stat
 
 ## OPEN conflict — `CNF-D05-UW-GC-001`
 
-The `UW_PLUS_ABILITIES['Golden Tower'].effect` string describes the reward as “X% PER COMBO”, while the separate `goldenComboMultiplier` helper implements `benefitBase^combo - 1`. The SDK source comments say the earlier linear reading was corrected to exponential, but the table string remains. The helper is labeled a reference model with independent validation not recorded; GRE metadata exposes the `HandleGoldenTowerPlusReward` declaration but not its method body. Both source statements are preserved as `CONFLICTING`; no live-game winner is selected.
+The `UW_PLUS_ABILITIES['Golden Tower'].effect` string describes the reward as “X% PER COMBO”, while the separate `goldenComboMultiplier` helper implements `benefitBase^combo - 1`. The SDK source comments say the earlier linear reading was corrected to exponential, but the table string remains. The helper is labeled a reference model with independent validation not recorded; GRE metadata exposes the `HandleGoldenTowerPlusReward` declaration but not its method body. The source statements are preserved in `CLM-D05-UW-113` and `CLM-D05-UW-118` as source-scoped claims. Because those claim IDs had already been persisted, the no-overwrite publisher skipped attempts to alter their status/metadata. A separate conflict-summary claim, `CLM-D05-UW-121`, is queued in batch 06 and links both underlying claims; no live-game winner is selected.
 
 ## Deferrals
 
-- Eight ability-to-weapon mappings are already represented by the per-weapon `plusStat` claims; retain the UW+ table entries as corroborating source occurrences.
-- Eight per-ability maxTier assertions repeat the global declaration.
+- Nine ability-to-weapon mappings are already represented by the per-weapon `plusStat` claims; retain the UW+ table entries as corroborating source occurrences.
+- Nine per-ability maxTier assertions repeat the global declaration.
 - Nine catalog-membership assertions are internal SDK consistency checks.
 - `shorthandKeyedBy=weapon` is ambiguous: `UW_PLUS_SHORTHAND` is keyed by shorthand code and maps to weapon names, while `UW_PLUS_ABILITIES` is keyed by weapon name. Do not promote the ambiguous predicate.
 - Table counts/agreement and zero-based `minTier` are internal metadata.
@@ -66,7 +66,7 @@ The `UW_PLUS_ABILITIES['Golden Tower'].effect` string describes the reward as �
 
 ## Canonical decisions
 
-- SDK assertion approvals: 23 (20 `EXTERNAL-UNVERIFIED`, 3 `CONFLICTING`).
+- SDK assertion approvals: 23 (22 `EXTERNAL-UNVERIFIED`, 1 `CONFLICTING`).
 - Additional levelCount-semantics clarification: 1 `EXTERNAL-UNVERIFIED`.
 - Total canonical additions in this batch: 24, IDs `CLM-D05-UW-097` through `CLM-D05-UW-120`.
 - Deferred SDK assertions: 36.
@@ -83,3 +83,10 @@ The `UW_PLUS_ABILITIES['Golden Tower'].effect` string describes the reward as �
 
 ## Execution correction
 The first publisher attempt (workflow `46444884871`) completed preview and publisher steps but failed canonical integrity validation because Golden Combo helper claims contained a self-reference in `relatedClaims`. No canonical files were committed. The decision packet was corrected: helper claims now relate to the Golden Combo mapping rather than themselves; the conflict group references its actual claim ID; and the four omitted Smite node assertions were added. The corrected batch contains 59 SDK assertions plus one levelCount-semantics clarification, with 24 approvals and 36 deferrals.
+
+
+## Publication and validation
+- Original publish workflow: `46445422916` — **SUCCESS**; publisher summary **24 created, 0 skipped, 0 rejected**. All claims `CLM-D05-UW-097..120` are persisted.
+- Follow-up workflow: `46446076635` — **SUCCESS**; publisher summary **0 created, 24 skipped, 0 rejected**. This confirmed the reviewed packet but did not overwrite existing canonical claim files.
+- The first two validation attempts failed on self-references; a later attempt passed validation but its push was rejected after a concurrent branch update. No canonical writes from those failed attempts persisted.
+- Canonical validation and persisted-file verification passed on the successful publish run.
