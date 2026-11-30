@@ -1,95 +1,111 @@
-# Domain 05 — Ultimate Weapons progress report
+# Domain 05 — Ultimate Weapons: completion report
 
-- Status: **IN PROGRESS** — SDK graph review and canonical publication completed; GRE declaration review completed; GRE canonical ingestion remains blocked by the current D04-specific publisher workflow.
+- Status: **COMPLETE — canonical ingestion and validation completed; evidence gaps and conflicts remain explicitly open.**
 - Report date: 2026-11-30
 - Canonical branch: `GKB`
-- GKB HEAD before this report: `bef62c9b6cfd4c08262912e0872d019fc26e92da`
-- GRE development branch: `TestAccount`
-- TestAccount HEAD inspected: `d1918c66c4a2d88656800515ef648124816680ec`
+- GKB HEAD at report preparation: `7790c08f7d18599d8b3227b9ffbe39f1d82ac1c4`
+- GRE source branch: `TestAccount`
+- GRE source commit used for the final declaration batch: `d1918c66c4a2d88656800515ef648124816680ec`
+- GRE Domain 05 JSON blob SHA: `20b2d026a673e499737b659b1a858fd102bcff6d`
+- GRE metadata format: v39 (not a game release/build version)
 - SDK: `thetowersdk@0.14.1`
 - SDK commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`
 
 ## Canonical result
 
-- Ultimate Weapons claims before this continuation: **69**.
-- Ultimate Weapons claims now persisted: **120**.
-- Net new canonical claims in this continuation: **+51**.
-- Total canonical claim files on GKB at inspection: **4,054**.
-- New claim range: `CLM-D05-UW-070` through `CLM-D05-UW-120` includes previously staged batches published during this continuation; the 51 new files added in this continuation are `CLM-D05-UW-070`–`CLM-D05-UW-120`.
-- All SDK-derived claims retain source provenance and `applicableGameVersion: null`. No SDK declaration was promoted to live-game `VERIFIED`.
+- Ultimate Weapons canonical claims before the final GRE batch: **121**.
+- Ultimate Weapons canonical claims after publication: **125**.
+- Net new persisted canonical claims in the final GRE batch: **+4**.
+- Total canonical claim files before this batch: **4,055**.
+- Total canonical claim files after this batch: **4,059**.
+- New canonical claim IDs:
+  - `CLM-D05-GRE-001` — Main Ultimate Weapon stat getter interface.
+  - `CLM-D05-GRE-002` — SmartMissileType named variants.
+  - `CLM-D05-GRE-003` — UltimateWeaponPlusStats field declarations.
+  - `CLM-D05-GRE-004` — GoldenTower Plus reward method declaration.
 
-### SDK reconciliation
+The four new claims are source-scoped GRE declaration facts. Their `VERIFIED` status applies only to the extracted metadata declarations, not to live-game behavior. All retain `applicableGameVersion: null`, source provenance, and limitations. Decoded numeric candidates were not promoted.
 
-| Scope | Assertions | APPROVE | DEFER | REJECT | Canonical additions |
-|---|---:|---:|---:|---:|---:|
-| Base Ultimate Weapon catalog, nodes 000067–000081 | 99 | 96 | 3 | 0 | 96 |
-| UW+ compartment, nodes 000249–000259 | 59 | 23 | 36 | 0 | 23 |
-| Additional catalog row-count semantics assertion, node 000073 | 1 | 1 | 0 | 0 | 1 |
-| **Total reviewed** | **159** | **120** | **39** | **0** | **120** |
+## SDK reconciliation and existing canonical knowledge
 
-The base UW batches 01–04B were already present as review records; batches 04A and 04B were published during this continuation, bringing the base catalog from 69 to 96 canonical claims. UW+ batch 05 then published 24 additional claims, including the separate `levelCount` clarification, bringing Domain 05 to 120.
+The Domain 05 SDK ingestion already persisted the base UW catalog and UW+ batches through `CLM-D05-UW-120`. The additional existing claim `CLM-D05-UW-121` preserves the Golden Combo SDK table-versus-helper formula disagreement.
 
-### Publication and validation
+The SDK-derived records retain `thetowersdk@0.14.1` and commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` provenance. SDK source/reference-model claims were not promoted to live-game verification merely because SDK tests exercise the helper.
 
-- Batch 04A: 18 claims persisted, `CLM-D05-UW-070`–`087`; workflow run [46443755654](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46443755654).
-- Batch 04B: 9 claims persisted, `CLM-D05-UW-088`–`096`; workflow run [46443919269](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46443919269).
-- Batch 05: 24 claims persisted, `CLM-D05-UW-097`–`120`; publisher report: created 24, skipped 0, rejected 0; workflow run [46445422916](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46445422916).
-- Full canonical validation in the successful batch-05 run: **46/46 checks passed**.
-- Publisher persistence verification: all 24 approved claim files were confirmed on `GKB`.
-- A self-reference in the pre-publish draft of `CLM-D05-UW-111` was corrected before the successful run. The final canonical record has no self-reference.
+## GRE review and controlled ingestion
 
-## Open canonical conflict
+### Source identity and structural inspection
 
-`CNF-D05-UW-001` remains **OPEN**.
-
-The pinned SDK knowledge compartment defines `UW_PLUS_MAX_TIER = 15` and describes 15 upgrade tiers above unlock. The same SDK maps the fourth stat row in each base UW catalog to the corresponding UW+ ability, but the arrays contain 20, 15, 15, 15, 14, 15, 15, 12, and 12 rows, including level 0 (`Unlock`). The SDK tests verify the fourth-stat-to-ability mapping but do not reconcile these row counts with the global max-tier declaration. `CLM-D05-UW-106` remains `CONFLICTING`; no winner is selected and no live-game behavior is inferred.
-
-The separate Golden Combo helper is an SDK reference model. Its exponential formula and float32 behavior are preserved as source-scoped implementation facts; the GRE metadata exposes only the `GoldenTower.HandleGoldenTowerPlusReward` declaration, not its method body. The SDK table's “X% per combo” wording remains a follow-up interpretation question, not a separately published canonical conflict in this batch.
-
-## GRE inspection
-
-### Source identity
-
-- GRE JSON: `GRE/1/05_ultimate_weapons.json`
-- JSON blob SHA: `20b2d026a673e499737b659b1a858fd102bcff6d`
-- Companion Markdown: `GRE/1/05_ultimate_weapons.md`
-- Binary source: `DOC-20261127-WA0002.bin`
-- Binary SHA-256: `8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c`
-- Metadata format: v39 — **not** a verified game release version.
-- GRE evidence label: `DIRECT_METADATA_DECLARATIONS; behavioral meaning unverified`.
-
-### Verified structural inventory
-
-The actual Domain 05 JSON was parsed and cross-checked against the audit:
-
-- 70 type records: 33 named and 37 compiler-generated/helper records.
+- GRE JSON: `GRE/1/05_ultimate_weapons.json`.
+- Companion Markdown: `GRE/1/05_ultimate_weapons.md`.
+- GRE audit: `GRE/AUDIT/06_domain_05_ultimate_weapons.md`.
+- Complete structural inventory: `GRE/AUDIT/44_domain_05_ultimate_weapons_complete_structural_inventory.md`.
+- Cross-system review: `GRE/EVIDENCE/reports/GMV39-RECHECK-2026-11-30/05_ultimate_weapons_interactions.md`.
+- 70 type records: 33 named and 37 generated/helper records.
 - 1,401 fields, 904 methods, 136 properties.
-- 68 decoded default candidates; decoded numeric values remain candidates, not verified gameplay values.
-- `UltimateWeaponID` declares nine named UW identifiers plus `None`; numeric values -1 and 0–8 remain `DECODED_CANDIDATE`.
-- `Main` declares 29 UW getter/index/cost methods. The per-UW benefit getters use `includeInBattleModifiers: bool` and return `double`; this is an interface declaration, not a formula.
-- `SmartMissileType` declares `UltimateWeapon`, `UltimateWeaponPlus`, `Barrage`, and `TacticalBarrage`; numeric values 0–3 remain candidates.
-- `UltimateWeaponPlusStats` declares ten fields, including `SmiteDamage`, `CoverFireCooldown`, `KillWallDamage`, `ChronoLoopBonus`, `ChargedMinesDamage`, `GoldenComboBonus`, `DeathCreepDamage`, `ConsumeDamage`, `LightRangeBonus`, and `GoldenComboCost`. The fields have no decoded defaults in this domain export.
-- `BlackHoleController` declares two group transforms, two black-hole collections, and `usingSecondGroup`; their runtime semantics are not established.
-- `GoldenTower` declares `HandleGoldenTowerPlusReward()`; no method body is present in this GRE evidence.
-- `UltimateWeaponVFXToggleType` contains six VFX-toggle names; this is not the complete UW catalog.
+- Evidence label: `DIRECT_METADATA_DECLARATIONS; behavioral meaning unverified`.
 
-The audit does not establish formulas, cooldowns, durations, target selection, hit counts, damage application, stacking, or live-game behavior. The metadata manifest explicitly lacks native method bodies, runtime type registration, serialized assets, remote configuration, and a call graph.
+### Reconciliation
 
-## GRE ingestion blocker
+The final GRE pass staged four narrow declaration candidates. All four were classified `NEW_CANDIDATE` by the pre-ingestion duplicate guard, with no existing canonical semantic match reported. All four received explicit APPROVE decisions, then were published through the canonical publisher. No unsupported mechanics, numeric defaults, or relationships were added.
 
-The current GRE workflow is not domain-agnostic:
+| Stage | Result |
+|---|---:|
+| GRE declaration candidates staged | 4 |
+| Explicit approvals | 4 |
+| Canonical records created | 4 |
+| Skipped | 0 |
+| Rejected | 0 |
+| Exact semantic duplicates rejected | 0 |
 
-- `.github/workflows/gkb-gre-staging.yml` is staging-only and points to the pinned `TestAccount-b338cc2b` snapshot and D04 decision log.
-- `.github/workflows/gkb-publish-approved-gre-batch.yml` listens only for the D04 publish marker, asserts the 12 D04 claim IDs, and rebuilds the D04 snapshot.
-- No D05 GRE snapshot, D05 decision log, or D05 canonical-publish path is present.
+The new source snapshot is integrity-pinned to TestAccount commit `d1918c66c4a2d88656800515ef648124816680ec`. The existing GRE staging adapter was extended to accept an explicitly supplied expected source commit and snapshot-manifest blob SHA while preserving its original pinned D04 defaults and integrity checks. The existing staging, review, preview, canonical publisher, and validators were reused; no schema change was made.
 
-Therefore no new GRE metadata claims were promoted in this continuation. This is a workflow-configuration blocker, not a branch-permission failure. Do not bypass the canonical publisher by writing GRE-derived claims directly into canonical claim folders.
+## Open conflicts — retained, not silently resolved
 
-## Remaining gaps and next priority
+### `CNF-D05-UW-001` — UW+ maximum-tier versus per-weapon row counts
 
-1. Generalize the existing GRE controlled-publish workflow to accept a pinned D05 source snapshot and explicit D05 decisions while retaining the current D04 safeguards; do not change the canonical schema.
-2. Stage narrow GRE declaration claims only where they add distinct value: the `Main` UW getter interface, the four `SmartMissileType` names, the ten `UltimateWeaponPlusStats` field declarations, and the `GoldenTower.HandleGoldenTowerPlusReward` declaration.
-3. Cross-reference those declaration claims to the SDK catalog/model claims without inferring method behavior or numeric gameplay values.
-4. Keep Domain 05 active until the GRE candidates are either published through the existing canonical publisher or their publication blocker is explicitly accepted and documented.
+Status: **OPEN**.
 
-No Domain 06 work is started in this report.
+`CLM-D05-UW-106` preserves the SDK declaration `UW_PLUS_MAX_TIER = 15`. The same pinned SDK maps each weapon's fourth stone-chart stat to its UW+ ability, while the corresponding arrays contain 20/15/15/15/14/15/15/12/12 rows including level 0 Unlock. The SDK tests confirm the mapping but do not reconcile the row counts with the global tier statement. Both source positions remain preserved; no winner or live-game tier behavior is inferred.
+
+### `CNF-D05-UW-GC-001` — Golden Combo table wording versus helper formula
+
+Status: **OPEN**.
+
+`CLM-D05-UW-121` preserves the SDK's table wording `X% PER COMBO` and the separate helper implementation `benefitBase^combo - 1`. The SDK comments describe an earlier linear interpretation as corrected to exponential, but the table wording remains. The helper is labeled a reference model with independent validation not recorded.
+
+- `CLM-D05-UW-113` remains `EXTERNAL-UNVERIFIED` for the helper implementation.
+- `CLM-D05-UW-118` remains `EXTERNAL-UNVERIFIED` for the SDK table description.
+- `CLM-D05-GRE-004` confirms only that GRE declares `GoldenTower.HandleGoldenTowerPlusReward`; the method body is unavailable and does not resolve the conflict.
+
+No live-game formula winner is selected.
+
+## Publication and validation
+
+- Successful workflow: [46447832710](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46447832710).
+- Canonical publish commit: `0df9e1b3c44f007bd1908d95ac31846bdb0fa448`.
+- Follow-up provenance link commit: `7790c08f7d18599d8b3227b9ffbe39f1d82ac1c4`.
+- Publisher report: `GKB/reports/gre-domain-05-publish-report.json`.
+- Integrity audit: `GKB/reports/gre-domain-05-integrity-audit.json`.
+- Publisher summary: **created 4, skipped 0, rejected 0, exact semantic duplicates rejected 0**.
+- Canonical claim record test: **PASSED**, 4,059 records, unique IDs, registered domains, and schema validation.
+- Canonical search test: **PASSED**; all four new GRE claims were found by domain search.
+- Canonical integrity audit: **PASSED_WITH_WARNINGS**; 0 errors, 6,213 warnings, 3,801 informational findings (10,014 findings total). The warnings are retained as repository-wide findings; none was treated as a clean audit.
+- Publisher verification confirmed all four claim files were created on branch `GKB`.
+
+The first workflow attempt halted at a strict publisher-report assertion because the report includes the `exactSemanticDuplicatesRejected` field. The assertion was corrected to match the actual publisher report schema; the subsequent workflow completed successfully, including canonical validation, retrieval checks, and persistence verification.
+
+## Remaining knowledge gaps
+
+1. UW+ tier discrepancy remains open under `CNF-D05-UW-001`.
+2. Golden Combo table/helper discrepancy remains open under `CNF-D05-UW-GC-001`.
+3. GRE contains declarations but no native method bodies or call graph for the relevant UW mechanics.
+4. Exact live-game formulas, cooldowns, durations, targeting, hit counts, stacking, modifier composition, and runtime conditions remain unverified where source evidence does not include implementation or reproducible tests.
+5. Metadata v39 is not mapped to a verified game release/build.
+6. Decoded enum/default numeric candidates remain candidates, not verified gameplay values.
+
+## Domain decision and next priority
+
+Domain 05 is **complete for the current evidence scope**: existing SDK review batches are published, four distinct GRE declaration claims have been added through the existing controlled ingestion pipeline, canonical validators and retrieval checks passed, and remaining gaps/conflicts are documented without resolution.
+
+Next roadmap domain: **Domain 06 — Workshop**. Do not carry Domain 05 assumptions into Workshop; cross-domain links must be supported by their own evidence.
