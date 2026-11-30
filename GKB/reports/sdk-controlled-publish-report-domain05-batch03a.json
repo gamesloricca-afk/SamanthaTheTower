@@ -1,0 +1,738 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-11-30T14:48:38.751Z",
+  "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 18,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-043",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-043.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-043",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.goldenTower",
+        "claim": "TheTowerSDK@0.14.1's Golden Tower catalog contains 4 stat entries, including its separate UW+ stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "50a810cdc10469b6732c605a5d604e1b298fc4e09224f7e8f6c3fdd4656ea731"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8235,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-016",
+            "subject": "ultimateWeapon.spotlight",
+            "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 42
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-044",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-044.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-044",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.goldenTower",
+        "claim": "TheTowerSDK@0.14.1's Golden Tower catalog contains 3 base upgradeable stat ladders.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "6c44a58477255c50d37e17449acc58d6a3d897e8dc4014f6069cfa1f98ab6895"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-043",
+            "subject": "ultimateWeapon.goldenTower",
+            "claim": "TheTowerSDK@0.14.1's Golden Tower catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 35
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-045",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-045.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-045",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.goldenTower",
+        "claim": "TheTowerSDK@0.14.1's Golden Tower catalog includes a base Cooldown upgrade stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "8bd691dee47c6fcd1db7806a11d23cb2001c51e92c7ac778f9fda9ecd8118a4b"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-043",
+            "subject": "ultimateWeapon.goldenTower",
+            "claim": "TheTowerSDK@0.14.1's Golden Tower catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-044",
+            "subject": "ultimateWeapon.goldenTower",
+            "claim": "TheTowerSDK@0.14.1's Golden Tower catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 38
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-046",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-046.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-046",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.goldenTower",
+        "claim": "TheTowerSDK@0.14.1's Golden Tower catalog records 47,256 Stones to max all cataloged stat ladders.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "0aa263e2bc0ef932b8ab1dabbd285eb12c89fa857a01019a5fd489f651437583"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-043",
+            "subject": "ultimateWeapon.goldenTower",
+            "claim": "TheTowerSDK@0.14.1's Golden Tower catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-044",
+            "subject": "ultimateWeapon.goldenTower",
+            "claim": "TheTowerSDK@0.14.1's Golden Tower catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-045",
+            "subject": "ultimateWeapon.goldenTower",
+            "claim": "TheTowerSDK@0.14.1's Golden Tower catalog includes a base Cooldown upgrade stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 32
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-047",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-047.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-047",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.goldenTower",
+        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Golden Combo\" as Golden Tower's UW+ stat label.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "ba20c1f742d4d83017fc5be408cda7d6fd44d922f006fc1309b6c288583f0519"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-043",
+            "subject": "ultimateWeapon.goldenTower",
+            "claim": "TheTowerSDK@0.14.1's Golden Tower catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-044",
+            "subject": "ultimateWeapon.goldenTower",
+            "claim": "TheTowerSDK@0.14.1's Golden Tower catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-045",
+            "subject": "ultimateWeapon.goldenTower",
+            "claim": "TheTowerSDK@0.14.1's Golden Tower catalog includes a base Cooldown upgrade stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-046",
+            "subject": "ultimateWeapon.goldenTower",
+            "claim": "TheTowerSDK@0.14.1's Golden Tower catalog records 47,256 Stones to max all cataloged stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 46
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-048",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-048.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-048",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.goldenTower.Multiplier",
+        "claim": "TheTowerSDK@0.14.1's Golden Tower catalog records 21 upgrade levels for its Multiplier stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "8bc540203ddbc2239552ebdf9bcf12245f3cb24cdd73b06eec9d090971306ee2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 37
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-049",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-049.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-049",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.goldenTower.Duration",
+        "claim": "TheTowerSDK@0.14.1's Golden Tower catalog records 39 upgrade levels for its Duration stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "6bdfaa4e57f466526ae5de9790fa6c7470bb28d91fb53eac13103e4a3c8fad97"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 38
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-050",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-050.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-050",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.goldenTower.Cooldown",
+        "claim": "TheTowerSDK@0.14.1's Golden Tower catalog records 21 upgrade levels for its Cooldown stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "d1e3a7d09defbdaf29873041c955f7fadcb5bde7f684331148307a2f39026322"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-048",
+            "subject": "ultimateWeapon.goldenTower.Multiplier",
+            "claim": "TheTowerSDK@0.14.1's Golden Tower catalog records 21 upgrade levels for its Multiplier stat ladder.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 39
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-051",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-051.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-051",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.goldenTower.Golden Combo",
+        "claim": "TheTowerSDK@0.14.1's Golden Tower catalog records 15 upgrade levels for its Golden Combo stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "8bc450fb43e4329c390a26f98e82c47d5404b3a4717d4572874419e4bdec26aa"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 40
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-052",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-052.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-052",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chronoField",
+        "claim": "TheTowerSDK@0.14.1's Chrono Field catalog contains 4 stat entries, including its separate UW+ stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "0ea9d9e5ec7a6a6848d2db492312a59d5e3d7f65415c4acffd5c13846870c368"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8235,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-016",
+            "subject": "ultimateWeapon.spotlight",
+            "claim": "TheTowerSDK@0.14.1's Spotlight catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 51
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-053",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-053.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-053",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chronoField",
+        "claim": "TheTowerSDK@0.14.1's Chrono Field catalog contains 3 base upgradeable stat ladders.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "a0c75fd8d9b1dd0e136518fff98051e184131abde21e87bdb39d9fb92677340e"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-052",
+            "subject": "ultimateWeapon.chronoField",
+            "claim": "TheTowerSDK@0.14.1's Chrono Field catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 44
+      }
+    },
+    {
+      "index": 11,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-054",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-054.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-054",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chronoField",
+        "claim": "TheTowerSDK@0.14.1's Chrono Field catalog includes a base Cooldown upgrade stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "01726d080dd86948b5418a3ad8beb690e4df5bb2900daefaa96e187672141589"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-052",
+            "subject": "ultimateWeapon.chronoField",
+            "claim": "TheTowerSDK@0.14.1's Chrono Field catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-053",
+            "subject": "ultimateWeapon.chronoField",
+            "claim": "TheTowerSDK@0.14.1's Chrono Field catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 47
+      }
+    },
+    {
+      "index": 12,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-055",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-055.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-055",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chronoField",
+        "claim": "TheTowerSDK@0.14.1's Chrono Field catalog records 26,296 Stones to max all cataloged stat ladders.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "6445bd21625dfbeeaf732d4270b66426780bfd73f311fca81c7c7aab355407c2"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-052",
+            "subject": "ultimateWeapon.chronoField",
+            "claim": "TheTowerSDK@0.14.1's Chrono Field catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-053",
+            "subject": "ultimateWeapon.chronoField",
+            "claim": "TheTowerSDK@0.14.1's Chrono Field catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-054",
+            "subject": "ultimateWeapon.chronoField",
+            "claim": "TheTowerSDK@0.14.1's Chrono Field catalog includes a base Cooldown upgrade stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 38
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-056",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-056.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-056",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chronoField",
+        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Chrono Loop\" as Chrono Field's UW+ stat label.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "1291fddd644d737c1b7f78e10a6d647e2e5f529a3dc3272f2314c060fcc5abe1"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-052",
+            "subject": "ultimateWeapon.chronoField",
+            "claim": "TheTowerSDK@0.14.1's Chrono Field catalog contains 4 stat entries, including its separate UW+ stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-053",
+            "subject": "ultimateWeapon.chronoField",
+            "claim": "TheTowerSDK@0.14.1's Chrono Field catalog contains 3 base upgradeable stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-054",
+            "subject": "ultimateWeapon.chronoField",
+            "claim": "TheTowerSDK@0.14.1's Chrono Field catalog includes a base Cooldown upgrade stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "ultimate-weapons"
+            ],
+            "claimId": "CLM-D05-UW-055",
+            "subject": "ultimateWeapon.chronoField",
+            "claim": "TheTowerSDK@0.14.1's Chrono Field catalog records 26,296 Stones to max all cataloged stat ladders.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 55
+      }
+    },
+    {
+      "index": 14,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-057",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-057.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-057",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chronoField.Duration",
+        "claim": "TheTowerSDK@0.14.1's Chrono Field catalog records 36 upgrade levels for its Duration stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "f59e7f2b12894e0af05a1dba2996fb3239b8fb363bb89de922991807a8cf67d9"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 44
+      }
+    },
+    {
+      "index": 15,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-058",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-058.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-058",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chronoField.Speed",
+        "claim": "TheTowerSDK@0.14.1's Chrono Field catalog records 12 upgrade levels for its Speed stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "a5aaf31e34286758226e19db5dea72638fc04b03b8587b4eb025919367deae88"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 55
+      }
+    },
+    {
+      "index": 16,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-059",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-059.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-059",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chronoField.Cooldown",
+        "claim": "TheTowerSDK@0.14.1's Chrono Field catalog records 13 upgrade levels for its Cooldown stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "00bd3e963df4ff630a2fed2bb6f597b062cdc5782d7da8e0845e84f85beb1caf"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 46
+      }
+    },
+    {
+      "index": 17,
+      "status": "CREATED",
+      "claimId": "CLM-D05-UW-060",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-060.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D05-UW-060",
+        "domainCandidates": [
+          "ultimate-weapons"
+        ],
+        "subject": "ultimateWeapon.chronoField.Chrono Loop",
+        "claim": "TheTowerSDK@0.14.1's Chrono Field catalog records 14 upgrade levels for its Chrono Loop stat ladder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "ultimate-weapons": "eef4affe21a868ae1e3eb4ce69794c3c6970ba3d60da8405bee94b0d97ed458f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 47
+      }
+    }
+  ]
+}
