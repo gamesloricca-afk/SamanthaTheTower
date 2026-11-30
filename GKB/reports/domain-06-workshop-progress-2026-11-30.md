@@ -179,3 +179,36 @@ Persisted IDs: `CLM-D06-GRE-001` through `CLM-D06-GRE-005`, and `CLM-D06-SDK-001
 ## Next priority
 
 Proceed to **Domain 07 — Workshop Enhancements**. Preserve the Domain 06 boundary: enhancement-specific claims deferred from this batch are not treated as Domain 06 facts.
+
+
+## Additional direct inspection and provenance notes
+
+### GRE JSON cross-check
+
+The raw `GRE/1/06_workshop.json` blob was parsed directly at the pinned `TestAccount` commit, not inferred only from the audit summary. The relevant declarations are:
+
+- `UpgradeType`, type index 589: `value__`, `Attack`, `Defense`, `Utility`, `WorkshopAttack`, `WorkshopDefense`, `WorkshopUtility`, `EnhancementAttack`, `EnhancementDefense`, `EnhancementUtility`.
+- `WorkshopPanelTabs`, type index 1047: `value__`, `Attack`, `Defense`, `Utility`, `UltimateWeapon`.
+- `Main`, type index 618: 946 fields, 487 methods, 62 properties. Directly inspected method names include `AddUpgradeCostMultiplier`, `GetUpgradeCostMultiplier`, `MultBuyCalc`, `MultBuySpecial`, `UpgradeCostCalc`, `UpgradeDefenseCostCalc`, `UpgradeUtilityCostCalc`, `UpgradeWorkshopCostCalc`, `WorkshopUpgradeTier`, `WorkshopRespec`, `Button_WorkshopPresetSelect`, `CanApplyWorkshopPresetForBattle`, and `FreeWorkshopRespec`.
+- `PlayerData`, type index 873: 836 fields, 1,674 methods, 835 properties. Directly inspected examples include `upgradeWorkshopLevel`, `upgradeWorkshopDefenseLevel`, `upgradeWorkshopUtilityLevel`, `upgradeTierUnlocked`, `upgradeAttackTierEverUnlocked`, `totalFreeAttackUpgrades`, `totalWorkshopUpgradesBought`, `totalCoinsSpentWorkshop`, `currentWorkshopPreset`, `presetUpgradeWorkshopLevel`, `workshopOrbDistance`, and `savedWorkshopOrbDistance`.
+
+The source-version parser did not populate the canonical `provenance.sourceVersion` field for the five GRE claims (`null`). The GRE metadata format v39 and exact source commit remain preserved in the source snapshot and claim evidence; this is recorded as a provenance-parser gap, not a missing source pin. No game version was inferred.
+
+### SDK table and mechanics cross-check
+
+The pinned `WORKSHOP_DATA` and `WORKSHOP_IMPORT_CATALOG` were parsed directly:
+
+- 48 base Workshop stat tables and 48 unique import-catalog indices (0–47), distributed across Attack, Defense, and Utility.
+- Decreasing value curves: Shockwave Frequency and Wall Rebuild.
+- Non-monotonic value curve: Knockback Force.
+- `Interest / Wave`: 100 rows (levels 0–99), from 0 at level 0 to approximately 5.94 at level 99.
+- Selected terminal table values: Defense Percent 49.5, Thorns 99, Orbs 4, and Shockwave Frequency 14.0 seconds at level 40.
+
+The SDK also contains two distinct Damage calculation contexts:
+
+1. `src/mechanics/workshop/damage.ts` implements `workshopDamageAtLevel`, with a 0.077 quadratic term and threshold bands. Its SDK test compares the result against all 6,001 rows of the shipped Damage table and reports a worst relative difference of approximately 4.15e-7 (the table's rounding). It also defines the effective Damage level as the bought level minus the nonnegative `damageDecayPenalty`, floored at zero.
+2. `src/mechanics/workshop/attack-stats.ts` implements a separate `workshopDamageCurve` for the out-of-round preview path. It uses a 1e-6 quadratic core and then multiplies by catalog, card, and relic factors; the mechanics test checks the core at level 100. The SDK map labels this file as attack preview stats, distinct from the table-matching Damage implementation.
+
+These functions are not treated as a confirmed conflict because they serve different documented contexts and are not directly comparable without tracing the preview call sites and the meaning of `catalogMult`. No Damage formula claim was added from this code-only comparison. The effective Damage level, overcap path, and preview/formula reconciliation remain appropriate follow-up work for Domain 17 — Formulas and Calculations.
+
+The SDK `overcap.ts` separately defines a normal in-run Workshop cap of 6,000 and scales Health/Health Regen above it using the Damage-curve ratio. This is recorded as an SDK model observation, not promoted as independently verified live-game behavior.
