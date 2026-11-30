@@ -1,0 +1,226 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-11-30T14:26:21.433Z",
+  "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 8,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D04-OR-001",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-OR-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-OR-001",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "Orb total maximum",
+        "claim": "TheTowerSDK@0.14.1's tower reference model records orb.maxTotal = 14. This is an SDK model statement only, not independent live-game verification.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "63fe573efc40126a62077e3739e684ed20546f13b6ca8e465a5bf00c40d1e43c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 45
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D04-OR-002",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-OR-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-OR-002",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "Orb clockwise maximum",
+        "claim": "TheTowerSDK@0.14.1's Orbs knowledge entry records a maximum of 11 clockwise orbs, citing a wiki page titled “Orbs”. This is a source-attributed statement only.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "2c96457259e63fc1a82315eb023d5a3849f408640060f1d5dead49b68a022c72"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 40
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D04-OR-003",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-OR-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-OR-003",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "Orb counter-clockwise maximum",
+        "claim": "TheTowerSDK@0.14.1's Orbs knowledge entry records a maximum of 3 counter-clockwise orbs, citing a wiki page titled “Orbs”. This is a source-attributed statement only.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "4c9bf57b94311379366ea0cb4169dd4444906686f52c9099993980cc3eca9820"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 40
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D04-WL-001",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-WL-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-WL-001",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "Wall rebuild time improves downward",
+        "claim": "TheTowerSDK@0.14.1's Wall knowledge entry records rebuildImprovesDownward = true, citing a wiki page titled “Wall”. This is a source-attributed optimization-direction statement only.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "b5df0dd7e02ff42a98dd1c45ea2af4b37b9b729b90a1866f857b84bc10b37f8e"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 41
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D04-SW-001",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SW-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-SW-001",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "Shockwave frequency improves downward",
+        "claim": "TheTowerSDK@0.14.1's Shockwave knowledge entry records frequencyImprovesDownward = true, citing a wiki page titled “Shockwave”. This is a source-attributed optimization-direction statement only.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "7a65d941285247c52c563ee6e71d9ba1704c7eae8511bd98508cd593fa51e289"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8462,
+            "sharedDomains": [
+              "combat-mechanics"
+            ],
+            "claimId": "CLM-D04-WL-001",
+            "subject": "Wall rebuild time improves downward",
+            "claim": "TheTowerSDK@0.14.1's Wall knowledge entry records rebuildImprovesDownward = true, citing a wiki page titled “Wall”. This is a source-attributed optimization-direction statement only.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 39
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D04-TF-001",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TF-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-TF-001",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "SDK tower firing-loop burst shot cap",
+        "claim": "TheTowerSDK@0.14.1's tower firing-loop reference model records a per-update burstShotCap of 1000 shots. This is a model assertion only; no live-game implementation or dedicated test was found in the inspected SDK source.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "bf829822da3482e08f65a672a8f46301f9f5ee718b6ceade63fa41eb1b13463d"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 28
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D04-TF-002",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TF-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-TF-002",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "SDK tower firing interval is reciprocal to attack speed",
+        "claim": "TheTowerSDK@0.14.1's tower firing-loop reference model records intervalIsReciprocalOfAttackSpeed = true. This is an SDK model assertion only, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "2484b8cbce2c186bb62494b71bb47b45c0c0e8e4dbfbadfce44e84b01f154e47"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 34
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D04-TF-003",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-TF-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-TF-003",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "SDK tower firing accumulator remainder carries between updates",
+        "claim": "TheTowerSDK@0.14.1's tower firing-loop reference model records accumulatorRemainderCarries = true. This is an SDK model assertion only, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "f24b295b79a89e2aa78a7b97dad4fad1bc153d7f29ed5ca90b47e86793a7b6f9"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9231,
+            "sharedDomains": [
+              "combat-mechanics"
+            ],
+            "claimId": "CLM-D04-TF-002",
+            "subject": "SDK tower firing interval is reciprocal to attack speed",
+            "claim": "TheTowerSDK@0.14.1's tower firing-loop reference model records intervalIsReciprocalOfAttackSpeed = true. This is an SDK model assertion only, not independently verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 35
+      }
+    }
+  ]
+}
