@@ -83,7 +83,8 @@
     "match:pre-ingestion": "node ../adapter/pre-ingestion-duplicate-guard.mjs",
     "test:gre-dynamic-snapshot": "node ../tests/gre-dynamic-snapshot.test.mjs",
     "stage:gre-branch-snapshot": "node ../adapter/gre-branch-snapshot.mjs",
-    "stage:gre-evidence-dynamic": "node ../adapter/gre-staging.mjs"
+    "stage:gre-evidence-dynamic": "node ../adapter/gre-staging.mjs",
+    "report:gre-sdk-ingestion": "node ../adapter/gre-sdk-ingestion-report.mjs"
   },
   "dependencies": {
     "ajv": "8.17.1",
