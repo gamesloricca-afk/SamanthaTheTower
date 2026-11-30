@@ -1,22 +1,106 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T13:40:06.030Z",
+  "publishedAt": "2026-11-30T14:07:39.215Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 0,
-    "skipped": 1,
+    "created": 4,
+    "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
   },
   "records": [
     {
       "index": 0,
-      "status": "SKIPPED_DUPLICATE",
-      "claimId": "CLM-D03-SDK-BC-031",
-      "domain": "battle-conditions",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-031.json",
-      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+      "status": "CREATED",
+      "claimId": "CLM-D04-SDK-CM-001",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-SDK-CM-001",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "combat.damageAttribution source counter count",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge compartment defines 14 per-source round-damage counters in ROUND_DAMAGE_SOURCE_FIELDS. This records the SDK reference model only.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "d670d278a62f4d62a4c1251650f410a6ad7c21322eb515d48a7d3a0db81cbd63"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D04-SDK-CM-002",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-SDK-CM-002",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "combat.damageAttribution round counter partition",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge compartment states that its 14 per-source round-damage counters partition damageDealtThisRound. This is an SDK source assertion, not independently verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "6b3a676f9b55be02d1639d0ebc0b3763f9fe320cac21c098de27f483f8e5e575"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D04-SDK-CM-003",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-SDK-CM-003",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "combat.damageAttribution Rend Armor summand treatment",
+        "claim": "TheTowerSDK@0.14.1's combat damage-attribution model records Rend Armor as not being a separate summand in its per-source round-damage accounting. This is limited to the SDK model.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "0c04bb7505e98688b7c1bfd7a563a7fdfd5d6687b346fe47550de456f60412b6"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D04-SDK-CM-004",
+      "domain": "combat-mechanics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/combat-mechanics/claims/CLM-D04-SDK-CM-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D04-SDK-CM-004",
+        "domainCandidates": [
+          "combat-mechanics"
+        ],
+        "subject": "combat.damageAttribution field suffix exception",
+        "claim": "TheTowerSDK@0.14.1's combat knowledge compartment records one round-damage source field without the ThisRound suffix: damageByElectrons. This is an SDK model statement only.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "combat-mechanics": "7088a78ef0cf0b38b37b4ec859a92cfb05052e34ed4b2993f095f96d8b5501ea"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
     }
   ]
 }
