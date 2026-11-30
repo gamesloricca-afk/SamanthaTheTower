@@ -1,0 +1,58 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "battle-conditions",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "batchId": "domain-03-battle-conditions-06",
+  "decisionScope": "One campaign ELS Reduction wave-step assertion from SDK graph node 000221, reviewed as source-scoped implementation evidence only.",
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000221-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK implementation constant/helper fact. This assertion concerns campaign ELS Reduction, not tournament heat. Preserve SDK graph readAgainstVersion v28.3.0 and the source file's v29 tournament-heat comment context; do not assign a game version. Keep EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D03-SDK-BC-031",
+        "domain": "battle-conditions",
+        "subject": "Campaign ELS Reduction wave step in TheTowerSDK 0.14.1",
+        "claim": "TheTowerSDK@0.14.1 defines CAMPAIGN_ELS_REDUCTION_HEAT_WAVES_PER_LEVEL as 366. Its campaign ELS Reduction helper calculates the level as the tier's ELS Reduction cap plus floor((wave - 1) / 366) for waves of at least 1, returning 0 when the tier cap is 0 or lower. This records the pinned SDK implementation only and does not independently verify live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned TheTowerSDK source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, src/mechanics/battle-conditions/tournament-heat-bc.ts exports CAMPAIGN_ELS_REDUCTION_HEAT_WAVES_PER_LEVEL = 366. computeCampaignElsReductionHeatLevel obtains the tier ELS Reduction cap, returns 0 when the cap is non-positive, then adds Math.floor((wave - 1) / CAMPAIGN_ELS_REDUCTION_HEAT_WAVES_PER_LEVEL). The corresponding SDK graph assertion is sdk-graph-node-000221-assertion-004, predicate campaignWavesPerExtraLevel, value 366, with readAgainstVersion v28.3.0. The source file's surrounding tournament-heat implementation comments label tournament heat v29; that context is retained without assigning a game version.",
+        "sourceName": "TheTowerSDK 0.14.1 source implementation and knowledge graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/battle-conditions/tournament-heat-bc.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph assertion readAgainstVersion v28.3.0; source file tournament-heat context labeled v29",
+        "provenanceLimitations": [
+          "This is a statement about the pinned SDK implementation, not independent proof of current live-game behavior.",
+          "The graph assertion records readAgainstVersion v28.3.0; preserve this as SDK provenance and do not map it to applicableGameVersion.",
+          "The source file's v29 comments describe its tournament-heat context; they do not establish a game version for this campaign helper.",
+          "SDK package version 0.14.1 and graph generatedFor date 2026-10-15 are not game versions."
+        ],
+        "limitations": [
+          "Do not treat the SDK constant or helper as independently verified in-game behavior.",
+          "The formula is scoped to the campaign ELS Reduction helper; do not apply it to tournament ELS Reduction heat.",
+          "No relationship to campaign ELS research or other wave-scaled mechanics is asserted beyond the explicit helper implementation."
+        ],
+        "relatedClaims": [
+          "CLM-D03-SDK-BC-001",
+          "CLM-D03-SDK-BC-002"
+        ],
+        "relationships": []
+      }
+    }
+  ]
+}
