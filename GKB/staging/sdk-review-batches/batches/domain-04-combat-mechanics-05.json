@@ -1,0 +1,617 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "combat-mechanics",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-11-30",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphSnapshot": "GKB staging object SHA-256 5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000296-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-001",
+        "domain": "combat-mechanics",
+        "subject": "Rend Armor workshop max chance",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rendArmor.workshopMaxChance = 0.3, citing the wiki page titled “Rend Armor”. This preserves the SDK graph value without independently verifying live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000296-assertion-001, recording Rend Armor workshop max chance.  The graph's source metadata identifies wiki origin and page reference \"Rend Armor\"; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment citing the Rend Armor wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L90-130",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Rend Armor\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The assertion is preserved as TheTowerSDK@0.14.1 source knowledge, not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000296-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-002",
+        "domain": "combat-mechanics",
+        "subject": "Rend Armor multiplier per stack",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rendArmor.multiplierPerStack = 0.3, citing the wiki page titled “Rend Armor”. This is a source-attributed SDK graph value only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000296-assertion-002, recording Rend Armor multiplier per stack.  The graph's source metadata identifies wiki origin and page reference \"Rend Armor\"; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment citing the Rend Armor wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L90-130",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Rend Armor\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The assertion is preserved as TheTowerSDK@0.14.1 source knowledge, not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000296-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-003",
+        "domain": "combat-mechanics",
+        "subject": "Rend Armor maximum stack count",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rendArmor.maxStack = 8, citing the wiki page titled “Rend Armor”. This is a source-attributed SDK graph value only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000296-assertion-003, recording Rend Armor maximum stack count.  The graph's source metadata identifies wiki origin and page reference \"Rend Armor\"; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment citing the Rend Armor wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L90-130",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Rend Armor\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The assertion is preserved as TheTowerSDK@0.14.1 source knowledge, not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000296-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-004",
+        "domain": "combat-mechanics",
+        "subject": "Rend Armor stacks are multiplicative",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rendArmor.stacksAreMultiplicative = true, citing the wiki page titled “Rend Armor”. This is a source-attributed SDK statement only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000296-assertion-004, recording Rend Armor stacks are multiplicative.  The graph's source metadata identifies wiki origin and page reference \"Rend Armor\"; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment citing the Rend Armor wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L90-130",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Rend Armor\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The assertion is preserved as TheTowerSDK@0.14.1 source knowledge, not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000297-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-005",
+        "domain": "combat-mechanics",
+        "subject": "Rapid Fire workshop maximum chance",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rapidFire.workshopMaxChance = 0.34, citing the wiki page titled “Rapid Fire”. This is an SDK graph value, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000297-assertion-001, recording Rapid Fire workshop maximum chance.  The graph's source metadata identifies wiki origin and page reference \"Rapid Fire\"; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment citing the Rapid Fire wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L134-149",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Rapid Fire\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The assertion is preserved as TheTowerSDK@0.14.1 source knowledge, not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000297-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-006",
+        "domain": "combat-mechanics",
+        "subject": "Rapid Fire workshop maximum duration",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rapidFire.workshopMaxDurationSeconds = 5.55, citing the wiki page titled “Rapid Fire”. This is an SDK graph value, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000297-assertion-002, recording Rapid Fire workshop maximum duration.  The graph's source metadata identifies wiki origin and page reference \"Rapid Fire\"; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment citing the Rapid Fire wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L134-149",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Rapid Fire\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The assertion is preserved as TheTowerSDK@0.14.1 source knowledge, not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000297-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-007",
+        "domain": "combat-mechanics",
+        "subject": "Rapid Fire rate multiplier",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records rapidFire.rateMultiplier = 4, citing the wiki page titled “Rapid Fire”. This is a source-attributed SDK statement only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000297-assertion-003, recording Rapid Fire rate multiplier.  The graph's source metadata identifies wiki origin and page reference \"Rapid Fire\"; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment citing the Rapid Fire wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L134-149",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Rapid Fire\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The assertion is preserved as TheTowerSDK@0.14.1 source knowledge, not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000298-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-008",
+        "domain": "combat-mechanics",
+        "subject": "Bounce Shot workshop maximum chance",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records bounceShot.workshopMaxChance = 0.68, citing the wiki page titled “Bounce Shot”. This is an SDK graph value, not independently verified live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000298-assertion-001, recording Bounce Shot workshop maximum chance.  The graph's source metadata identifies wiki origin and page reference \"Bounce Shot\"; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment citing the Bounce Shot wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L153-196",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Bounce Shot\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The assertion is preserved as TheTowerSDK@0.14.1 source knowledge, not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000298-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-009",
+        "domain": "combat-mechanics",
+        "subject": "Bounce Shot workshop maximum target count",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records bounceShot.workshopMaxTargets = 8, citing the wiki page titled “Bounce Shot”. This is a source-attributed SDK graph value only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000298-assertion-002, recording Bounce Shot workshop maximum target count.  The graph's source metadata identifies wiki origin and page reference \"Bounce Shot\"; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment citing the Bounce Shot wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L153-196",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Bounce Shot\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The assertion is preserved as TheTowerSDK@0.14.1 source knowledge, not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000298-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-010",
+        "domain": "combat-mechanics",
+        "subject": "Bounce Shot maximum targets with perk",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records bounceShot.maxTargetsWithPerk = 14, citing the wiki page titled “Bounce Shot”. This is a source-attributed SDK graph value only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000298-assertion-003, recording Bounce Shot maximum targets with perk.  The graph's source metadata identifies wiki origin and page reference \"Bounce Shot\"; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment citing the Bounce Shot wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L153-196",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Bounce Shot\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The assertion is preserved as TheTowerSDK@0.14.1 source knowledge, not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000298-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-011",
+        "domain": "combat-mechanics",
+        "subject": "Bounce Shot range in metres",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records bounceShot.rangeMetres = 8, citing the wiki page titled “Bounce Shot”. This is a source-attributed SDK graph value only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000298-assertion-004, recording Bounce Shot range in metres.  The graph's source metadata identifies wiki origin and page reference \"Bounce Shot\"; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment citing the Bounce Shot wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L153-196",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Bounce Shot\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The assertion is preserved as TheTowerSDK@0.14.1 source knowledge, not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000299-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-012",
+        "domain": "combat-mechanics",
+        "subject": "Damage per Meter scales with distance",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge graph records damagePerMeter.scalesWithDistance = true under its SDK reference-model provenance. This records the SDK model statement only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000299-assertion-001, recording Damage per Meter scales with distance. The parent damagePerMeter node describes the stat as extra damage that grows with distance, but this claim is limited to the boolean scaling assertion. The graph's source metadata identifies SDK reference-model/code origin; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L205-218",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The assertion is attributed to the SDK reference model; independent validation is not recorded.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000300-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-013",
+        "domain": "combat-mechanics",
+        "subject": "Slow Aura reduces enemy attack speed",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records slowAura.reducesEnemyAttackSpeed = true, citing the wiki page titled “Slow Aura”. This is a source-attributed statement only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000300-assertion-001, recording Slow Aura reduces enemy attack speed.  The graph's source metadata identifies wiki origin and page reference \"Slow Aura\"; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment citing the Slow Aura wiki page",
+        "sourceType": "COMMUNITY",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L220-230",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph readAgainstVersion v28.3.0; cited wiki page title \"Slow Aura\", source metadata verifiedAt 2026-08-16",
+        "provenanceLimitations": [
+          "The assertion is preserved as TheTowerSDK@0.14.1 source knowledge, not independent proof of current live-game behavior.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000301-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-014",
+        "domain": "combat-mechanics",
+        "subject": "Multishot workshop maximum chance",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records multishot.workshopMaxChance = 0.495 in its normalized SDK representation. The value is a source-scoped SDK data assertion, not independent proof of live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000301-assertion-001, recording Multishot workshop maximum chance. The attack compartment notes that its oracle uses fractional chances while WORKSHOP_DATA stores percentage values; do not reinterpret 0.495 as 0.495 percent. The graph's source metadata identifies SDK reference-model/code origin; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L62-86",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The assertion is attributed to the SDK reference model; independent validation is not recorded.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000301-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-015",
+        "domain": "combat-mechanics",
+        "subject": "Multishot workshop maximum target count",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records multishot.workshopMaxTargets = 9 in its normalized SDK representation. This is an SDK data assertion only.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000301-assertion-002, recording Multishot workshop maximum target count. The parent multishot node describes the target count range as 2–9; the graph assertion is retained without live-game parity inference. The graph's source metadata identifies SDK reference-model/code origin; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L62-86",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The assertion is attributed to the SDK reference model; independent validation is not recorded.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000301-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "APPROVE only as a source-scoped SDK knowledge assertion. Keep verification status EXTERNAL-UNVERIFIED and do not generalize to current live-game behavior.",
+      "canonical": {
+        "claimId": "CLM-D04-AT-016",
+        "domain": "combat-mechanics",
+        "subject": "Multishot minimum target count",
+        "claim": "TheTowerSDK@0.14.1's attack knowledge entry records multishot.minTargets = 2. This is an SDK data assertion only and does not independently verify live-game behavior.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "At pinned SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, the attack knowledge compartment contains graph assertion sdk-graph-node-000301-assertion-003, recording Multishot minimum target count.  The graph's source metadata identifies SDK reference-model/code origin; this claim records that SDK source assertion only.",
+        "sourceName": "TheTowerSDK 0.14.1 — attack knowledge compartment (SDK reference model)",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/attack.ts#L245-251",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graph assertion readAgainstVersion v28.3.0",
+        "provenanceLimitations": [
+          "The assertion is attributed to the SDK reference model; independent validation is not recorded.",
+          "SDK graph readAgainstVersion v28.3.0 is provenance context only and is not mapped to applicableGameVersion.",
+          "The original wiki page URL is not present in the graph record; preserve the page title and do not invent a URL."
+        ],
+        "limitations": [
+          "This is a source-scoped knowledge assertion, not a controlled in-game test or native game implementation proof.",
+          "Do not assign a game version from the SDK package version, graph generated date, or readAgainstVersion.",
+          "Do not infer additional formulas, conditions, target eligibility, or interactions beyond the exact assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000297-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / CROSS-DOMAIN — rapidFire.separateWorkshopStats = 3 describes Workshop stat structure rather than an attack mechanic; defer to the Workshop domain review."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000298-assertion-005",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "SAME_SUBJECT_REVIEW / DERIVED ASSERTION — perkRaisesTheTargetCeiling = true is a boolean summary of the separately recorded 8-target base ceiling and 14-target perk ceiling. Preserve the assertion but avoid a redundant third claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000301-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE — Repeats bounceShot.workshopMaxChance = 0.68 from node 000298 assertion 001. Retain the WORKSHOP_DATA source occurrence as corroborating provenance; do not create a second claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000301-assertion-005",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE — Repeats bounceShot.workshopMaxTargets = 8 from node 000298 assertion 002. Retain the WORKSHOP_DATA source occurrence as corroborating provenance; do not create a second claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000301-assertion-006",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE — Repeats bounceShot.maxTargetsWithPerk = 14 from node 000298 assertion 003. Retain the repeated source occurrence; do not create a second claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000301-assertion-007",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE — Repeats rapidFire.workshopMaxChance = 0.34 from node 000297 assertion 001. Retain the WORKSHOP_DATA source occurrence as corroborating provenance; do not create a second claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000301-assertion-008",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE — Repeats rapidFire.workshopMaxDurationSeconds = 5.55 from node 000297 assertion 002. Retain the WORKSHOP_DATA source occurrence as corroborating provenance; do not create a second claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000301-assertion-009",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE — Repeats rendArmor.workshopMaxChance = 0.3 from node 000296 assertion 001. Retain the WORKSHOP_DATA source occurrence as corroborating provenance; do not create a second claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000301-assertion-010",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "EXACT_DUPLICATE — Repeats rendArmor.maxStack = 8 from node 000296 assertion 003. Retain the repeated source occurrence; do not create a second claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000301-assertion-011",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "NEW_CANDIDATE / INTERNAL DATA METADATA — The oracle-fraction versus WORKSHOP_DATA-percent convention describes SDK data normalization, not an in-game mechanic. Preserve it for adapter/provenance documentation rather than canonical game knowledge."
+    }
+  ]
+}
