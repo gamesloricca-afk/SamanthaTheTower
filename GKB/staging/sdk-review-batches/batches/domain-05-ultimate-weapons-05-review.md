@@ -75,3 +75,7 @@ The SDK does not reconcile whether these catalog row counts and the 15-tier stat
 - Review the renamed-stat count discrepancy held from batch 01.
 - Defer the UW+ versus base-UW cost ratio to Domain 16.
 - No live-game runtime testing is available in this evidence set.
+
+
+## Execution correction
+The first publisher attempt (workflow `46444884871`) completed preview and publisher steps but failed canonical integrity validation because Golden Combo helper claims contained a self-reference in `relatedClaims`. No canonical files were committed. The decision packet was corrected: helper claims now relate to the Golden Combo mapping rather than themselves; the conflict group references its actual claim ID; and the four omitted Smite node assertions were added. The corrected batch contains 59 SDK assertions plus one levelCount-semantics clarification, with 24 approvals and 36 deferrals.
