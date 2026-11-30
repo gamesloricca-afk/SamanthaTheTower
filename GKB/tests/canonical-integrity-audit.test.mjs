@@ -45,7 +45,7 @@ write('workshop','AUDIT-C.json',{
   conflict:{conflictId:'AUDIT-CONFLICT',status:'UNDER_REVIEW',note:'Different source note',relatedClaimIds:['AUDIT-A']}
 });
 write('enemies','DUPLICATE.json',{...base,subject:'Duplicate ID subject',claimId:'AUDIT-A',classification:'UNSUPPORTED',conflict:undefined});
-write('unregistered','AUDIT-E.json',{...base,domain:'unregistered',subject:'Unregistered subject',domain:'unregistered',claimId:'AUDIT-E',conflict:undefined});
+write('unregistered','AUDIT-E.json',{...base,domain:'unregistered',subject:'Unregistered subject',claimId:'AUDIT-E',conflict:undefined});
 const invalidDir=path.join(domainsRoot,'enemies','claims');
 fs.writeFileSync(path.join(invalidDir,'BROKEN.json'),'{not valid json');
 fs.writeFileSync(path.join(invalidDir,'unexpected.txt'),'not a canonical claim file');
