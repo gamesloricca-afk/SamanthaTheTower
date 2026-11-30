@@ -169,3 +169,11 @@ A domain investigation is not complete merely because all declarations have been
 - Domain 02 live-game behavior remains NOT TESTED. Fleet-cap community reports remain source-separated.
 - Next investigation: Domain 03 — Battle Conditions.
 - Publication workflow: https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46227256291
+
+
+## Metadata binary revalidation — 2026-11-30
+
+- The user-uploaded `global-metadata.dat` was independently SHA-256 hashed and matched the existing GRE manifest value exactly.
+- The revalidation and AI handoff package is indexed at [GMV39-RECHECK-2026-11-30](reports/GMV39-RECHECK-2026-11-30/README.md).
+- The matching hash establishes binary identity with the previously extracted source, not a game release/build or live behavior.
+- No new claims were automatically promoted to GKB.
