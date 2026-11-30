@@ -8,7 +8,7 @@
 - SDK: `thetowersdk@0.14.1`
 - SDK commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`
 - GRE inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`
-- GKB head before this report: `9388a4c7ecae9dc2218edb3b6181fa7bde185d87`
+- GKB head before this report update: `9f56e9f1228243fcf50419bae65bbcb9eb0740e3`
 
 ## Objective
 
@@ -20,8 +20,9 @@ Complete the Domain 06 Workshop review using the current GRE TestAccount export 
 
 - GKB branch before Domain 06 publication: 4,059 canonical claim files; no `workshop` domain claim files.
 - After GRE publication: 4,064 canonical claim files; 5 Workshop claims.
-- After SDK publication: 4,070 canonical claim files; 11 Workshop claims.
-- Net Domain 06 growth: **+11 persisted claims** (5 GRE + 6 SDK).
+- After the initial SDK publication: 4,070 canonical claim files; 11 Workshop claims.
+- After the cross-domain discount correction: 4,071 canonical claim files; 12 Workshop claims.
+- Net Domain 06 growth: **+12 persisted claims** (5 GRE + 7 SDK).
 - No schema changes were made. All canonical writes targeted `GKB`; `main` was not modified.
 
 ### GRE files reviewed
@@ -76,13 +77,13 @@ The SDK knowledge graph is version 3, generated for 2026-10-15. Where present, `
 
 ### SDK Workshop batch
 
-The SDK full graph audit reports 125 assertions in the Workshop compartment. The Domain 06 review selected 21 base-Workshop/Interest/table/ceiling assertions for explicit disposition:
-- 6 approved as new canonical claims.
+The SDK full graph audit reports 125 assertions in the Workshop compartment. The Domain 06 review selected 22 base-Workshop/Interest/table/ceiling assertions for explicit disposition: 21 from the base Workshop nodes plus one cross-domain base-Workshop discount assertion found in the enhancement-system node.
+- 7 approved as new canonical claims (6 in the initial batch and 1 in the cross-domain correction).
 - 4 deferred as duplicate/corroborating SDK assertions.
 - 10 deferred because their evidence was aggregated into the approved atomic claims.
 - 1 deferred to Domain 07 because it concerns Workshop Enhancements.
 - 0 rejected.
-- No SDK source verification label was mapped to Samantha `VERIFIED`; all six SDK claims remain `EXTERNAL-UNVERIFIED`.
+- No SDK source verification label was mapped to Samantha `VERIFIED`; all seven SDK claims remain `EXTERNAL-UNVERIFIED`.
 
 The 18 individual enhancement records and enhancement-specific catalog claims were kept outside Domain 06 for the Domain 07 review.
 
@@ -106,8 +107,9 @@ For these claims, `VERIFIED` applies only to the presence of the declarations in
 - `CLM-D06-SDK-004` — 48 base Workshop stat tables; two decreasing value curves and one non-monotonic curve, identified in the pinned SDK as Shockwave Frequency, Wall Rebuild, and Knockback Force.
 - `CLM-D06-SDK-005` — level-indexed `value`, `cash`, and `coins` table layout; level 0 is a starting row; final-row coin cost is zero for all 48 tables and final-row cash is zero for 17.
 - `CLM-D06-SDK-006` — selected Workshop-only terminal values: Defense Percent 49.5, Thorns 99, Orbs 4, Shockwave Frequency 14.0 seconds.
+- `CLM-D06-SDK-007` — base Workshop section discount ceiling 49.5%, in 0.5 percentage-point steps; explicitly distinct from Enhancement section and Enhancement Vault discounts.
 
-All six remain `EXTERNAL-UNVERIFIED`. These claims describe the pinned SDK source/model and are not independent proof of current live-game behavior. No SDK claim was assigned a game version.
+All seven remain `EXTERNAL-UNVERIFIED`. These claims describe the pinned SDK source/model and are not independent proof of current live-game behavior. No SDK claim was assigned a game version.
 
 ## Conflicts and limitations
 
@@ -119,6 +121,7 @@ All six remain `EXTERNAL-UNVERIFIED`. These claims describe the pinned SDK sourc
 - The Interest formula/application order is Wiki-derived SDK knowledge and remains external-unverified.
 - Workshop terminal values are not global stat hard caps.
 - Enhancement-specific assertions are intentionally deferred to Domain 07.
+- The base Workshop section discount assertion (49.5% in 0.5-point steps) is separate from the Enhancement section discount (30%) and Enhancement Vault discount (25%); no combined/global discount cap was inferred.
 
 ## Implementation and publication
 
@@ -133,8 +136,9 @@ All six remain `EXTERNAL-UNVERIFIED`. These claims describe the pinned SDK sourc
 
 - Existing workflow: `.github/workflows/gkb-d01-sdk-controlled-publish.yml`
 - Workflow run: [46452140823](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46452140823)
-- Canonical publisher: 6 created, 0 skipped, 0 rejected, 0 exact semantic duplicates rejected.
-- Canonical publish commit: `9388a4c7ecae9dc2218edb3b6181fa7bde185d87`
+- Initial canonical publisher: 6 created, 0 skipped, 0 rejected, 0 exact semantic duplicates rejected; commit `9388a4c7ecae9dc2218edb3b6181fa7bde185d87`.
+- Cross-domain correction publisher: 1 created, 0 skipped, 0 rejected, 0 exact semantic duplicates rejected; report `GKB/reports/sdk-domain-06-base-workshop-discount-publish-report.json`; commit `71c23ea41d6f6d14fa162d9414a927ce5eda7608`.
+- Cross-domain correction workflow: [46454006251](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46454006251) — SUCCESS.
 
 ## Validation
 
@@ -149,9 +153,9 @@ All six remain `EXTERNAL-UNVERIFIED`. These claims describe the pinned SDK sourc
 
 - Canonical publisher verified all six approved decisions and all six persisted files.
 - Canonical search and claim-schema checks passed.
-- Full existing GKB validation suite: **46 passed, 0 failed**.
-- Integrity audit: `PASSED_WITH_WARNINGS`; 0 errors, 6,229 warnings, 3,812 informational findings (10,041 total; 4,070 source/claim records).
-- Workflow conclusion: SUCCESS.
+- Initial full GKB validation suite: **46 passed, 0 failed**; integrity audit `PASSED_WITH_WARNINGS`, 0 errors, 6,229 warnings, 3,812 informational findings (10,041 total; 4,070 records).
+- Cross-domain correction full GKB validation suite: **46 passed, 0 failed**; integrity audit `PASSED_WITH_WARNINGS`, 0 errors, 6,230 warnings, 3,813 informational findings (10,043 total; 4,071 records).
+- Both SDK publication workflows concluded SUCCESS.
 
 Integrity warnings are retained and reported; they are not described as a warning-free validation.
 
@@ -159,12 +163,12 @@ Integrity warnings are retained and reported; they are not described as a warnin
 
 | Metric | Before Domain 06 | After Domain 06 | Net |
 |---|---:|---:|---:|
-| Canonical claim files | 4,059 | 4,070 | +11 |
-| Workshop-domain claim files | 0 | 11 | +11 |
+| Canonical claim files | 4,059 | 4,071 | +12 |
+| Workshop-domain claim files | 0 | 12 | +12 |
 | GRE claims | 0 | 5 | +5 |
-| SDK claims | 0 | 6 | +6 |
+| SDK claims | 0 | 7 | +7 |
 
-Persisted IDs: `CLM-D06-GRE-001` through `CLM-D06-GRE-005`, and `CLM-D06-SDK-001` through `CLM-D06-SDK-006`.
+Persisted IDs: `CLM-D06-GRE-001` through `CLM-D06-GRE-005`, and `CLM-D06-SDK-001` through `CLM-D06-SDK-007`.
 
 ## Remaining gaps
 
@@ -212,3 +216,16 @@ The SDK also contains two distinct Damage calculation contexts:
 These functions are not treated as a confirmed conflict because they serve different documented contexts and are not directly comparable without tracing the preview call sites and the meaning of `catalogMult`. No Damage formula claim was added from this code-only comparison. The effective Damage level, overcap path, and preview/formula reconciliation remain appropriate follow-up work for Domain 17 — Formulas and Calculations.
 
 The SDK `overcap.ts` separately defines a normal in-run Workshop cap of 6,000 and scales Health/Health Regen above it using the Damage-curve ratio. This is recorded as an SDK model observation, not promoted as independently verified live-game behavior.
+
+
+## Cross-domain assertion routed back to Domain 06
+
+A direct review of the SDK enhancement-system graph node found one assertion whose actual subject is `workshop`, not `workshopEnhancement`:
+
+- Staging record: `sdk-graph-node-000193-assertion-014`.
+- Assertion: `subject = workshop`, `predicate = sectionDiscountMaxPct`, `value = 49.5`.
+- Source: pinned `src/knowledge/compartments/workshop.ts` at SDK commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+- The source distinguishes the base Workshop section discount (49.5%, 0.5-point steps), Enhancement section discount (30%, 0.3-point steps), and Enhancement Vault discount (25%, 2.5-point steps).
+- The assertion was routed to Domain 06 and persisted as `CLM-D06-SDK-007`, status `EXTERNAL-UNVERIFIED`. It is a section-discount ceiling, not a global combined-discount cap.
+
+The Workshop compartment therefore contains 125 assertions overall: 22 were assigned to Domain 06 (21 base Workshop assertions plus this one cross-domain assertion); 103 enhancement assertions remain in Domain 07 (90 across 18 enhancement records plus 13 enhancement-system assertions). The Domain 07 review separately included the cross-domain assertion in its initial 104-record decision file as deferred, then routed it to this Domain 06 batch.
