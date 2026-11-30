@@ -165,7 +165,7 @@ jobs:
           import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
           import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
           const audit = auditCanonicalIntegrity();
-          fs.writeFileSync('../reports/gre-domain-08-integrity-audit.json', JSON.stringify(audit, null, 2)+'\\n', {flag:'wx'});
+          fs.writeFileSync('../reports/gre-domain-08-integrity-audit.json', JSON.stringify(audit, null, 2)+'\n', {flag:'wx'});
           assert.equal(audit.summary.errors, 0, JSON.stringify(audit.findings.filter(x => x.severity === 'ERROR'), null, 2));
           const domain = searchCanonicalClaims({domain:'research', limit:100});
           const expected = [
