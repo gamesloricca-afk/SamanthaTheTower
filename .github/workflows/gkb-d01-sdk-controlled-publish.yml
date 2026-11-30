@@ -85,8 +85,18 @@ jobs:
 
       - name: Verify published claims exist on GKB
         run: |
-          test -s GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-001.json
-          test -s GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-002.json
-          test -s GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-003.json
-          test -s GKB/domains/game-fundamentals/claims/CLM-D01-SDK-GF-004.json
-          node -e "const r=require('./GKB/reports/sdk-domain-01-publish-report.json'); if(r.summary.created!==4 || r.summary.rejected!==0) throw new Error(JSON.stringify(r.summary)); console.log(JSON.stringify(r.summary))"
+          node <<'NODE'
+          const fs = require('node:fs');
+          const decisions = require('./GKB/staging/sdk-domain-01-review/decisions.json');
+          const report = require('./GKB/reports/sdk-domain-01-publish-report.json');
+          const approved = decisions.decisions.filter(item => item.decision === 'APPROVE');
+          if (report.summary.created + report.summary.skipped !== approved.length || report.summary.rejected !== 0) {
+            throw new Error('Publish totals do not reconcile with approved decisions: ' + JSON.stringify({approved: approved.length, summary: report.summary}));
+          }
+          for (const item of approved) {
+            const id = item.canonical.claimId;
+            const file = 'GKB/domains/' + item.canonical.domain + '/claims/' + id + '.json';
+            if (!fs.existsSync(file)) throw new Error('Approved claim is not persisted: ' + file);
+          }
+          console.log(JSON.stringify({approved: approved.length, summary: report.summary, persistedFilesVerified: approved.length}));
+          NODE
