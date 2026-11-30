@@ -1,355 +1,158 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T14:49:29.257Z",
+  "publishedAt": "2026-11-30T14:51:10.930Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 9,
-    "skipped": 0,
+    "created": 0,
+    "skipped": 18,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
   },
   "records": [
     {
       "index": 0,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-061",
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-043",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-061.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-061",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.innerLandMines",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog contains 4 stat entries, including its separate UW+ stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "2db58baa662a46766a65ada33e5079ba6f03104da5710cd14d815e20afe1d50a"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 60
-      }
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-043.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 1,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-062",
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-044",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-062.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-062",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.innerLandMines",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog contains 3 base upgradeable stat ladders.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "8fab76b9f34c7d469b89182ab7f900571d0b4774b858728383c2b91cdb90fc97"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-061",
-            "subject": "ultimateWeapon.innerLandMines",
-            "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog contains 4 stat entries, including its separate UW+ stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 53
-      }
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-044.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 2,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-063",
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-045",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-063.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-063",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.innerLandMines",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog includes a base Cooldown upgrade stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "732e37cd0b0c712620f6cf08ba8b9558dab8dc4edc8b735b3c82a2379daedb72"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-061",
-            "subject": "ultimateWeapon.innerLandMines",
-            "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog contains 4 stat entries, including its separate UW+ stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-062",
-            "subject": "ultimateWeapon.innerLandMines",
-            "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog contains 3 base upgradeable stat ladders.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 55
-      }
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-045.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 3,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-064",
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-046",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-064.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-064",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.innerLandMines",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog records 41,612 Stones to max all cataloged stat ladders.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "0d2ccc9dec168008d0f050265c33d21122d0aeaf830e9fe1a3fa313aee2955ff"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-061",
-            "subject": "ultimateWeapon.innerLandMines",
-            "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog contains 4 stat entries, including its separate UW+ stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-062",
-            "subject": "ultimateWeapon.innerLandMines",
-            "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog contains 3 base upgradeable stat ladders.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-063",
-            "subject": "ultimateWeapon.innerLandMines",
-            "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog includes a base Cooldown upgrade stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 15
-      }
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-046.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 4,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-065",
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-047",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-065.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-065",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.innerLandMines",
-        "claim": "TheTowerSDK@0.14.1's catalog assigns \"Charged Mines\" as Inner Land Mines's UW+ stat label.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "0d1c1c775677bfa5f42b97b1022daa1db8201947d35f71f0cc7958b26d391733"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-061",
-            "subject": "ultimateWeapon.innerLandMines",
-            "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog contains 4 stat entries, including its separate UW+ stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-062",
-            "subject": "ultimateWeapon.innerLandMines",
-            "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog contains 3 base upgradeable stat ladders.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-063",
-            "subject": "ultimateWeapon.innerLandMines",
-            "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog includes a base Cooldown upgrade stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "ultimate-weapons"
-            ],
-            "claimId": "CLM-D05-UW-064",
-            "subject": "ultimateWeapon.innerLandMines",
-            "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog records 41,612 Stones to max all cataloged stat ladders.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 64
-      }
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-047.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 5,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-066",
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-048",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-066.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-066",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.innerLandMines.Damage",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog records 36 upgrade levels for its Damage stat ladder.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "a904a70e6fd278ae27f160135f3d94edea8b2fbdba4a0aa20a2847329e07f458"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 44
-      }
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-048.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 6,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-067",
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-049",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-067.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-067",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.innerLandMines.Quantity",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog records 4 upgrade levels for its Quantity stat ladder.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "6e908d2fac52c350fc79f22cff822402652019f2d819da7c59e3f54bcc7f8d79"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 41
-      }
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-049.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 7,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-068",
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-050",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-068.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-068",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.innerLandMines.Cooldown",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog records 16 upgrade levels for its Cooldown stat ladder.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "e7f7887abb393ced39371d833067716ada477b957ad8f120c2017878934c5102"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 43
-      }
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-050.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 8,
-      "status": "CREATED",
-      "claimId": "CLM-D05-UW-069",
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-051",
       "domain": "ultimate-weapons",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-069.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D05-UW-069",
-        "domainCandidates": [
-          "ultimate-weapons"
-        ],
-        "subject": "ultimateWeapon.innerLandMines.Charged Mines",
-        "claim": "TheTowerSDK@0.14.1's Inner Land Mines catalog records 15 upgrade levels for its Charged Mines stat ladder.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "ultimate-weapons": "734936fd1daab24969a99077a79c003dcd47188bd6556b1fea1065c73c6a562e"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 43
-      }
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-051.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 9,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-052",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-052.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 10,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-053",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-053.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 11,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-054",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-054.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 12,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-055",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-055.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 13,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-056",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-056.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 14,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-057",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-057.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 15,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-058",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-058.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 16,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-059",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-059.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 17,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D05-UW-060",
+      "domain": "ultimate-weapons",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/ultimate-weapons/claims/CLM-D05-UW-060.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     }
   ]
 }
