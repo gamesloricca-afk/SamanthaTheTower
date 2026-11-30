@@ -1,0 +1,42 @@
+{
+  "claimId": "GKB-GAME-FUNDAMENTALS-2012",
+  "domain": "game-fundamentals",
+  "subject": "currency.free-upgrades.enhancement.level-112",
+  "claim": "For the Free Upgrades enhancement track, level 112 applies a 2.12x multiplier to the free-upgrade chances for Attack, Defense, and Utility; this is derived from Tower Hub's v29.0.5 rule of a 1.00x unlock base plus 0.01x per level.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": "v29.0.5",
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "Tower Hub — The Tower Workshop Enhancements: All 18, Unlocks & Caps",
+      "sourceId": "tower-hub",
+      "sourceReference": "https://www.tower-hub.com/wiki/workshop/workshop-upgrades",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "Tower Hub identifies the enhancement table as v29.0.5 and states that Free Upgrades affects all three free-upgrade chances, starts at x1, gains +0.01x per level, and caps at level 150 for x2.5. The level value is arithmetically derived from that rule.",
+      "limitations": [
+        "Unofficial community source.",
+        "No publication date is stated on the page.",
+        "No independent in-game verification performed."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Formula-derived multiplier; not a separate table-row transcription.",
+    "Retain EXTERNAL-UNVERIFIED until independently verified."
+  ],
+  "sourceRecord": {
+    "intake": "MANUAL_SOURCE_REVIEW",
+    "reviewedAt": "2026-11-30",
+    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewer": "Samantha GKB",
+    "note": "Track-specific multiplier derivation for the Free Upgrades enhancement; explicitly distinguishes it from Coin Bonus and Cash Bonus at numerically matching levels."
+  }
+}
