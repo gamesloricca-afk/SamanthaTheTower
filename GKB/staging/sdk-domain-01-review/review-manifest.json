@@ -131,12 +131,12 @@
   },
   "reviewExecution": {
     "reviewedAt": "2026-11-30",
-    "reviewedDecisionCount": 15,
-    "approvedDecisionCount": 15,
-    "canonicalClaimsCreatedAcrossBatches": 11,
+    "reviewedDecisionCount": 16,
+    "approvedDecisionCount": 16,
+    "canonicalClaimsCreatedAcrossBatches": 12,
     "approvedClaimsAlreadyPresentBeforeCurrentBatches": 4,
     "rejectedDecisionCount": 0,
-    "pendingCandidateCount": 27,
+    "pendingCandidateCount": 26,
     "publishedClaimIds": [
       "CLM-D01-SDK-GF-001",
       "CLM-D01-SDK-GF-002",
@@ -152,17 +152,18 @@
       "CLM-D01-SDK-GF-012",
       "CLM-D01-SDK-GF-013",
       "CLM-D01-SDK-GF-014",
-      "CLM-D01-SDK-GF-015"
+      "CLM-D01-SDK-GF-015",
+      "CLM-D01-SDK-GF-016"
     ],
     "canonicalBeforeClaims": 3728,
-    "canonicalAfterClaims": 3739,
-    "canonicalNetGrowth": 11,
-    "latestCanonicalCommit": "5a31f1c557b5cd27f97d58316ce9d5fdc4da1bc9",
+    "canonicalAfterClaims": 3740,
+    "canonicalNetGrowth": 12,
+    "latestCanonicalCommit": "422927f03d2bd918f1faac50109810471d70a6fb",
     "validation": {
       "status": "PASSED",
       "passed": 46,
       "failed": 0
     },
-    "limitation": "The 42-record atomic review batch is only partially reviewed. 15 records have explicit decisions; 27 remain unreviewed. Candidate classifications are matcher results, not semantic conclusions. All newly published SDK claims remain EXTERNAL-UNVERIFIED."
+    "limitation": "The 42-record atomic review batch is partially reviewed. 16 records have explicit decisions; 26 remain unreviewed. Candidate classifications are matcher results, not semantic conclusions. All newly published SDK claims remain EXTERNAL-UNVERIFIED."
   }
 }
