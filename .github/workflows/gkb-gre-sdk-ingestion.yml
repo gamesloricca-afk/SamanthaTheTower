@@ -1,0 +1,207 @@
+name: Samantha - GRE + TheTowerSDK Dual-Source GKB Ingestion
+
+on:
+  workflow_dispatch:
+    inputs:
+      gre_ref:
+        description: GRE source branch to ingest
+        type: choice
+        required: true
+        default: TestAccount
+        options:
+          - TestAccount
+
+permissions:
+  contents: read
+
+concurrency:
+  group: samantha-gre-sdk-gkb-ingestion
+  cancel-in-progress: false
+
+jobs:
+  stage-dual-source:
+    if: github.ref_name == 'GKB'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      GRE_REF: ${{ inputs.gre_ref }}
+      SDK_COMMIT: 9a95672578fa064d71ddd54fad2ce5027a310b3a
+      RETRIEVED_AT: ${{ github.run_started_at && format('{0:yyyy-MM-dd}', github.run_started_at) || '' }}
+
+    steps:
+      - name: Checkout Samantha GKB integration branch
+        uses: actions/checkout@v5
+        with:
+          ref: GKB
+          path: samantha
+          fetch-depth: 0
+
+      - name: Checkout GRE source branch
+        uses: actions/checkout@v5
+        with:
+          repository: gamesloricca-afk/SamanthaTheTower
+          ref: ${{ inputs.gre_ref }}
+          path: source/gre
+          fetch-depth: 0
+
+      - name: Checkout pinned TheTowerSDK release source
+        uses: actions/checkout@v5
+        with:
+          repository: TmRxJD/TheTowerSDK
+          ref: 9a95672578fa064d71ddd54fad2ce5027a310b3a
+          path: source/sdk
+          fetch-depth: 1
+
+      - name: Verify immutable source identities
+        shell: bash
+        run: |
+          set -euo pipefail
+          GRE_COMMIT="$(git -C source/gre rev-parse HEAD)"
+          SDK_ACTUAL_COMMIT="$(git -C source/sdk rev-parse HEAD)"
+          SDK_PACKAGE_VERSION="$(node -p "require('./source/sdk/package.json').version")"
+          test "$GRE_REF" = "TestAccount"
+          test "$SDK_ACTUAL_COMMIT" = "$SDK_COMMIT"
+          test "$SDK_PACKAGE_VERSION" = "0.14.1"
+          echo "GRE_COMMIT=$GRE_COMMIT" >> "$GITHUB_ENV"
+          echo "SDK_ACTUAL_COMMIT=$SDK_ACTUAL_COMMIT" >> "$GITHUB_ENV"
+          echo "SDK_PACKAGE_VERSION=$SDK_PACKAGE_VERSION" >> "$GITHUB_ENV"
+          echo "GRE source: $GRE_COMMIT"
+          echo "TheTowerSDK: $SDK_PACKAGE_VERSION at $SDK_ACTUAL_COMMIT"
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: |
+            samantha/GKB/runtime/package-lock.json
+            source/sdk/package-lock.json
+
+      - name: Install pinned Samantha GKB runtime
+        working-directory: samantha/GKB/runtime
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Install exact TheTowerSDK source dependencies
+        working-directory: source/sdk
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Verify upstream TheTowerSDK source and tests
+        working-directory: source/sdk
+        run: npm run verify
+
+      - name: Verify Samantha GKB pinned SDK runtime
+        working-directory: samantha/GKB/runtime
+        run: |
+          npm ls thetowersdk ajv --depth=0
+          node -e "const p=require('./node_modules/thetowersdk/package.json'); if(p.version!=='0.14.1') process.exit(1); console.log('GKB SDK runtime:',p.name,p.version)"
+
+      - name: Run GRE and SDK ingestion adapter tests
+        working-directory: samantha/GKB/runtime
+        run: |
+          npm run test:gre-staging
+          npm run test:gre-dynamic-snapshot
+          npm run test:gre-reviewed-claim
+          npm run test:gre-review
+          npm run test:gre-controlled-import-preview
+          npm run test:sdk-claim-staging
+          npm run test:sdk-assertion-staging
+          npm run test:sdk-edge-staging
+          npm run test:sdk-contradiction-staging
+          npm run test:sdk-domain-catalog-staging
+          npm run test:sdk-public-data-staging
+          npm run test:sdk-import-manifest
+          npm run test:sdk-mechanics-inventory
+          npm run test:pre-ingestion-duplicate-guard
+          npm run test:canonical-publisher
+
+      - name: Build integrity-checked GRE evidence snapshot
+        working-directory: samantha/GKB/runtime
+        run: |
+          npm run stage:gre-branch-snapshot --             "$GITHUB_WORKSPACE/source/gre/GRE"             "$GITHUB_WORKSPACE/samantha/GKB/staging/gre-source-snapshot/run-$GITHUB_RUN_ID"             "$GITHUB_WORKSPACE/samantha/GKB/staging/gre-import"             "$GRE_COMMIT" "$GRE_REF" "$RETRIEVED_AT"
+
+      - name: Stage current GRE evidence from TestAccount
+        working-directory: samantha/GKB/runtime
+        run: |
+          npm run stage:gre-evidence-dynamic --             "../staging/gre-source-snapshot/run-$GITHUB_RUN_ID"             "../staging/gre-import" "$RETRIEVED_AT" --allow-dynamic-snapshot
+
+      - name: Index exact TheTowerSDK source implementation
+        working-directory: samantha/GKB/runtime
+        run: |
+          npm run index:sdk-source --             "$GITHUB_WORKSPACE/source/sdk" "$SDK_ACTUAL_COMMIT" "$SDK_ACTUAL_COMMIT" "$RETRIEVED_AT"
+
+      - name: Stage SDK knowledge graph and source records
+        working-directory: samantha/GKB/runtime
+        run: |
+          npm run stage:sdk-claims
+          npm run stage:sdk-assertions
+          npm run stage:sdk-edges
+          npm run stage:sdk-contradictions
+          npm run stage:sdk-domain-catalogs
+          npm run stage:sdk-public-data
+          node ../adapter/sdk-assertion-triage.mjs
+
+      - name: Generate SDK source, catalog, mechanics, and drift reports
+        working-directory: samantha/GKB/runtime
+        run: |
+          npm run report:sdk-import-manifest
+          npm run inventory:sdk-mechanics
+          npm run report:sdk-staging-integrity
+          npm run report:sdk-domain-catalog-audit
+          npm run report:sdk-data-catalog-crosswalk
+          npm run report:sdk-research-workshop-comparison
+          npm run report:sdk-research-cards-masteries-comparison
+
+      - name: Generate GRE and SDK combined ingestion report
+        working-directory: samantha/GKB/runtime
+        run: npm run report:gre-sdk-ingestion
+
+      - name: Upload read-only staging and source artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: samantha-gre-sdk-gkb-ingestion-${{ github.run_id }}
+          path: |
+            samantha/GKB/staging/gre-source-snapshot/run-${{ github.run_id}}/
+            samantha/GKB/staging/gre-import/
+            samantha/GKB/staging/sdk-claims.json
+            samantha/GKB/staging/sdk-assertions.json
+            samantha/GKB/staging/sdk-assertion-triage.json
+            samantha/GKB/staging/sdk-assertion-manual-review-queue.json
+            samantha/GKB/staging/sdk-edges.json
+            samantha/GKB/staging/sdk-contradictions.json
+            samantha/GKB/staging/sdk-domain-catalogs.json
+            samantha/GKB/staging/sdk-public-data-exports.json
+            samantha/GKB/staging/sdk-source-index.json
+            samantha/GKB/staging/sdk-mechanics-function-inventory.json
+            samantha/GKB/staging/sdk-import-manifest.json
+            samantha/GKB/reports/sdk-import-drift-report.json
+            samantha/GKB/reports/sdk-staging-integrity-report.json
+            samantha/GKB/reports/sdk-domain-catalog-audit.json
+            samantha/GKB/reports/sdk-data-catalog-crosswalk.json
+            samantha/GKB/reports/sdk-research-workshop-comparison.json
+            samantha/GKB/reports/sdk-research-cards-masteries-comparison.json
+            samantha/GKB/reports/gre-sdk-ingestion-report.json
+            source/gre/GRE/1/
+            source/gre/GRE/2/
+            source/gre/GRE/3/
+            source/gre/GRE/EVIDENCE/
+            source/sdk/src/
+            source/sdk/facts/
+            source/sdk/tests/
+            source/sdk/README.md
+            source/sdk/NOTICE
+            source/sdk/package.json
+            source/sdk/package-lock.json
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Confirm no canonical writes were performed
+        working-directory: samantha/GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const report=JSON.parse(fs.readFileSync('../reports/gre-sdk-ingestion-report.json','utf8'));
+          if(report.publicationPolicy.canonicalWrites!==0) throw new Error('Unexpected canonical write');
+          if(report.publicationPolicy.automaticApprovals!==0) throw new Error('Unexpected automatic approval');
+          if(report.publicationPolicy.verificationPromotion!==0) throw new Error('Unexpected verification promotion');
+          console.log(JSON.stringify({status:'STAGING_ONLY_CONFIRMED',sourceCommit:report.sources.gre.commit,sdkVersion:report.sources.sdk.version,sdkCommit:report.sources.sdk.sourceCommit,counts:report.stagingCounts},null,2));
+          NODE
