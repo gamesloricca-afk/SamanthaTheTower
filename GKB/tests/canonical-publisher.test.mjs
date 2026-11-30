@@ -93,7 +93,7 @@ assert.equal(JSON.parse(fs.readFileSync(greFile,'utf8')).sourceRecord.reviewDeci
 
 assert.throws(()=>publishCanonicalPreview({preview:{format:'UNKNOWN',formatVersion:1,claims:[]},domainsRoot}),/Unsupported preview format/);
 assert.throws(()=>publishCanonicalPreview({preview:{...sdkPreview,importedCount:99},domainsRoot}),/claim count/);
-assert.throws(()=>publishCanonicalPreview({preview:{...sdkPreview,claims:Array(26).fill(sdkPreview.claims[0]),importedCount:26},domainsRoot}),/limited to 25/);
+assert.throws(()=>publishCanonicalPreview({preview:{...sdkPreview,claims:Array(101).fill(sdkPreview.claims[0]),importedCount:101},domainsRoot}),/limited to 100/);
 
 fs.rmSync(temporary,{recursive:true,force:true});
 console.log(JSON.stringify({
@@ -109,5 +109,5 @@ console.log(JSON.stringify({
   duplicateBatchRejectedTogether:true,
   tamperedPreviewRejected:true,
   unapprovedPreviewRejected:true,
-  batchLimit:25
+  batchLimit:100
 },null,2));
