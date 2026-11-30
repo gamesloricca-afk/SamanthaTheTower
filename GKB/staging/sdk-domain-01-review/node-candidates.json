@@ -1,0 +1,1352 @@
+{
+  "format": "SAMANTHA_GKB_D01_SDK_NODE_CANDIDATE_BATCH",
+  "formatVersion": 1,
+  "source": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "graphGeneratedFor": "2026-10-15"
+  },
+  "domain": "game-fundamentals",
+  "records": [
+    {
+      "claimId": "sdk-graph-node-000095",
+      "domain": "game-fundamentals",
+      "subject": "tower.hardCap",
+      "claim": "Ceilings the stat cannot pass no matter how many sources feed it: Defense % at 98%, a 150s wall rebuild floor, a 7s shockwave frequency floor, and Thorns at 99% (49.5% against bosses). The commonly-listed 14 orbs and 90.75% free upgrade chance are NOT in this category — see the trap below. Game speed reaches 6.25x.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "provenance": [
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 0,
+          "sourceSubject": "defensePercent",
+          "predicate": "hardCap",
+          "value": 0.98,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "defensePercent",
+            "predicate": "hardCap",
+            "value": 0.98,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 1,
+          "sourceSubject": "wall",
+          "predicate": "rebuildFloorSeconds",
+          "value": 150,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "wall",
+            "predicate": "rebuildFloorSeconds",
+            "value": 150,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 2,
+          "sourceSubject": "shockwave",
+          "predicate": "frequencyFloorSeconds",
+          "value": 7,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "shockwave",
+            "predicate": "frequencyFloorSeconds",
+            "value": 7,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 3,
+          "sourceSubject": "thorns",
+          "predicate": "hardCap",
+          "value": 0.99,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Thorn Damage",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "thorns",
+            "predicate": "hardCap",
+            "value": 0.99,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Thorn Damage",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 4,
+          "sourceSubject": "thorns",
+          "predicate": "hardCapVsBoss",
+          "value": 0.495,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Thorn Damage",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "thorns",
+            "predicate": "hardCapVsBoss",
+            "value": 0.495,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Thorn Damage",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 5,
+          "sourceSubject": "orb",
+          "predicate": "maxTotal",
+          "value": 14,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "orb",
+            "predicate": "maxTotal",
+            "value": 14,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 6,
+          "sourceSubject": "freeUpgradeChance",
+          "predicate": "hardCap",
+          "value": 0.9075,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "freeUpgradeChance",
+            "predicate": "hardCap",
+            "value": 0.9075,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 7,
+          "sourceSubject": "orb",
+          "predicate": "maxClockwise",
+          "value": 11,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Orbs",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "orb",
+            "predicate": "maxClockwise",
+            "value": 11,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Orbs",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 8,
+          "sourceSubject": "orb",
+          "predicate": "maxCounterClockwise",
+          "value": 3,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Orbs",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "orb",
+            "predicate": "maxCounterClockwise",
+            "value": 3,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Orbs",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 9,
+          "sourceSubject": "tower",
+          "predicate": "maxGameSpeed",
+          "value": 6.25,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Game Speed",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "tower",
+            "predicate": "maxGameSpeed",
+            "value": 6.25,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Game Speed",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        }
+      ],
+      "limitations": [
+        "Full node summary preserved as an SDK source claim; not independently verified.",
+        "The SDK node is not automatically equivalent to one canonical atomic claim.",
+        "Source assertions and their individual origins/statuses are preserved in provenance.",
+        "No applicable game version inferred from SDK graph generation date or readAgainstVersion."
+      ]
+    },
+    {
+      "claimId": "sdk-graph-node-000096",
+      "domain": "game-fundamentals",
+      "subject": "effectiveHp",
+      "claim": "eHP = (Health + Defense Absolute) / (1 - Defense %). With Chrono Field damage reduction it becomes (Health / (1 - Chrono Field Reduction %) + Defense Absolute) / (1 - Defense %). It is the damage needed to reach zero health in a single hit.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "provenance": [
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 0,
+          "sourceSubject": "effectiveHp",
+          "predicate": "defensePercentCap",
+          "value": 0.98,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "effectiveHp",
+            "predicate": "defensePercentCap",
+            "value": 0.98,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 1,
+          "sourceSubject": "effectiveHp",
+          "predicate": "formulaDividesByOneMinusDefense",
+          "value": true,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Health",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "effectiveHp",
+            "predicate": "formulaDividesByOneMinusDefense",
+            "value": true,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Health",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        }
+      ],
+      "limitations": [
+        "Full node summary preserved as an SDK source claim; not independently verified.",
+        "The SDK node is not automatically equivalent to one canonical atomic claim.",
+        "Source assertions and their individual origins/statuses are preserved in provenance.",
+        "No applicable game version inferred from SDK graph generation date or readAgainstVersion."
+      ]
+    },
+    {
+      "claimId": "sdk-graph-node-000097",
+      "domain": "game-fundamentals",
+      "subject": "orb",
+      "claim": "Rotating projectiles that instantly kill most enemies on contact. Up to 11 clockwise and 3 counter-clockwise (Extra Orbs) — 14 in total across workshop, perk, sub-module, assist and vault sources.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "provenance": [
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 0,
+          "sourceSubject": "orb",
+          "predicate": "maxTotal",
+          "value": 14,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "orb",
+            "predicate": "maxTotal",
+            "value": 14,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 1,
+          "sourceSubject": "orb",
+          "predicate": "maxClockwise",
+          "value": 11,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Orbs",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "orb",
+            "predicate": "maxClockwise",
+            "value": 11,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Orbs",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 2,
+          "sourceSubject": "orb",
+          "predicate": "maxCounterClockwise",
+          "value": 3,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Orbs",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "orb",
+            "predicate": "maxCounterClockwise",
+            "value": 3,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Orbs",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 3,
+          "sourceSubject": "orb",
+          "predicate": "directionsSumToTotal",
+          "value": true,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Orbs",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "orb",
+            "predicate": "directionsSumToTotal",
+            "value": true,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Orbs",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        }
+      ],
+      "limitations": [
+        "Full node summary preserved as an SDK source claim; not independently verified.",
+        "The SDK node is not automatically equivalent to one canonical atomic claim.",
+        "Source assertions and their individual origins/statuses are preserved in provenance.",
+        "No applicable game version inferred from SDK graph generation date or readAgainstVersion."
+      ]
+    },
+    {
+      "claimId": "sdk-graph-node-000098",
+      "domain": "game-fundamentals",
+      "subject": "thorns",
+      "claim": "Deals a percentage of an enemy's max health back when it hits the tower. 99 workshop levels to 99%, halved against bosses at 49.5%.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "provenance": [
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 0,
+          "sourceSubject": "thorns",
+          "predicate": "scalesOffMaxHealth",
+          "value": true,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "thorns",
+            "predicate": "scalesOffMaxHealth",
+            "value": true,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 1,
+          "sourceSubject": "thorns",
+          "predicate": "bossMultiplier",
+          "value": 0.5,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Thorn Damage",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "thorns",
+            "predicate": "bossMultiplier",
+            "value": 0.5,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Thorn Damage",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 2,
+          "sourceSubject": "thorns",
+          "predicate": "breakpointCount",
+          "value": 9,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "thorns",
+            "predicate": "breakpointCount",
+            "value": 9,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 3,
+          "sourceSubject": "thorns",
+          "predicate": "killRequiresExceedingMaxHealth",
+          "value": true,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "thorns",
+            "predicate": "killRequiresExceedingMaxHealth",
+            "value": true,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 4,
+          "sourceSubject": "thorns",
+          "predicate": "resistanceConditionIndex",
+          "value": 2,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "thorns",
+            "predicate": "resistanceConditionIndex",
+            "value": 2,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 5,
+          "sourceSubject": "thorns",
+          "predicate": "protectorPenaltyPercent",
+          "value": 30,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "thorns",
+            "predicate": "protectorPenaltyPercent",
+            "value": 30,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 6,
+          "sourceSubject": "thorns",
+          "predicate": "protectorPenaltyPercent",
+          "value": 60,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Thorn Damage",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "thorns",
+            "predicate": "protectorPenaltyPercent",
+            "value": 60,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Thorn Damage",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 7,
+          "sourceSubject": "thorns",
+          "predicate": "protectorLabResearchIndex",
+          "value": 123,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "thorns",
+            "predicate": "protectorLabResearchIndex",
+            "value": 123,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 8,
+          "sourceSubject": "thorns",
+          "predicate": "bossBreakpointPercent",
+          "value": 67,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "thorns",
+            "predicate": "bossBreakpointPercent",
+            "value": 67,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        }
+      ],
+      "limitations": [
+        "Full node summary preserved as an SDK source claim; not independently verified.",
+        "The SDK node is not automatically equivalent to one canonical atomic claim.",
+        "Source assertions and their individual origins/statuses are preserved in provenance.",
+        "No applicable game version inferred from SDK graph generation date or readAgainstVersion."
+      ]
+    },
+    {
+      "claimId": "sdk-graph-node-000099",
+      "domain": "game-fundamentals",
+      "subject": "freeUpgrades",
+      "claim": "A per-wave chance for an Attack, Defense or Utility upgrade to level for free. Three separate chances of up to 49.5% each from the workshop, capped at 90.75% with card and perk.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "provenance": [
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 0,
+          "sourceSubject": "freeUpgrades",
+          "predicate": "chanceCap",
+          "value": 0.9075,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "freeUpgrades",
+            "predicate": "chanceCap",
+            "value": 0.9075,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 1,
+          "sourceSubject": "freeUpgrades",
+          "predicate": "workshopChancesAreSeparate",
+          "value": true,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Free Upgrades",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "freeUpgrades",
+            "predicate": "workshopChancesAreSeparate",
+            "value": true,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Free Upgrades",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        }
+      ],
+      "limitations": [
+        "Full node summary preserved as an SDK source claim; not independently verified.",
+        "The SDK node is not automatically equivalent to one canonical atomic claim.",
+        "Source assertions and their individual origins/statuses are preserved in provenance.",
+        "No applicable game version inferred from SDK graph generation date or readAgainstVersion."
+      ]
+    },
+    {
+      "claimId": "sdk-graph-node-000100",
+      "domain": "game-fundamentals",
+      "subject": "health",
+      "claim": "Maximum tower health, from 6000 workshop levels plus labs and the Health card, which multiplies with other multipliers. The basis of effective HP.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "provenance": [
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 0,
+          "sourceSubject": "health",
+          "predicate": "workshopMaxLevel",
+          "value": 6000,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "thetowersdk/data WORKSHOP_DATA",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": null,
+          "evidence": {
+            "subject": "health",
+            "predicate": "workshopMaxLevel",
+            "value": 6000,
+            "provenance": {
+              "origin": "code",
+              "ref": "thetowersdk/data WORKSHOP_DATA",
+              "verifiedAt": "2026-08-17",
+              "readAgainstVersion": "v28.3.0"
+            }
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 1,
+          "sourceSubject": "health",
+          "predicate": "workshopRowCount",
+          "value": 6001,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "thetowersdk/data WORKSHOP_DATA",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": null,
+          "evidence": {
+            "subject": "health",
+            "predicate": "workshopRowCount",
+            "value": 6001,
+            "provenance": {
+              "origin": "code",
+              "ref": "thetowersdk/data WORKSHOP_DATA",
+              "verifiedAt": "2026-08-17",
+              "readAgainstVersion": "v28.3.0"
+            }
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 2,
+          "sourceSubject": "health",
+          "predicate": "workshopLevel0Value",
+          "value": 5,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "thetowersdk/data WORKSHOP_DATA",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": null,
+          "evidence": {
+            "subject": "health",
+            "predicate": "workshopLevel0Value",
+            "value": 5,
+            "provenance": {
+              "origin": "code",
+              "ref": "thetowersdk/data WORKSHOP_DATA",
+              "verifiedAt": "2026-08-17",
+              "readAgainstVersion": "v28.3.0"
+            }
+          }
+        }
+      ],
+      "limitations": [
+        "Full node summary preserved as an SDK source claim; not independently verified.",
+        "The SDK node is not automatically equivalent to one canonical atomic claim.",
+        "Source assertions and their individual origins/statuses are preserved in provenance.",
+        "No applicable game version inferred from SDK graph generation date or readAgainstVersion."
+      ]
+    },
+    {
+      "claimId": "sdk-graph-node-000101",
+      "domain": "game-fundamentals",
+      "subject": "attackSpeed",
+      "claim": "Projectiles fired per unit time. (Workshop × Lab × Card + Module Sub Effect) × Enhancement. 99 workshop levels from a base of 1.00, +0.05 each, to 5.95.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "provenance": [
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 0,
+          "sourceSubject": "attackSpeed",
+          "predicate": "workshopBase",
+          "value": 1,
+          "rawOrigin": "game",
+          "sourceReferenceDetail": "WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs",
+          "readAgainstVersion": null,
+          "sdkVerification": "verified_here",
+          "evidence": {
+            "subject": "attackSpeed",
+            "predicate": "workshopBase",
+            "value": 1,
+            "provenance": {
+              "origin": "game",
+              "ref": "WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs",
+              "sourceVersion": "v28.3.0",
+              "verifiedAt": "2026-08-20"
+            },
+            "verification": "verified_here"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 1,
+          "sourceSubject": "attackSpeed",
+          "predicate": "workshopStep",
+          "value": 0.05,
+          "rawOrigin": "game",
+          "sourceReferenceDetail": "WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs",
+          "readAgainstVersion": null,
+          "sdkVerification": "verified_here",
+          "evidence": {
+            "subject": "attackSpeed",
+            "predicate": "workshopStep",
+            "value": 0.05,
+            "provenance": {
+              "origin": "game",
+              "ref": "WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs",
+              "sourceVersion": "v28.3.0",
+              "verifiedAt": "2026-08-20"
+            },
+            "verification": "verified_here"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 2,
+          "sourceSubject": "attackSpeed",
+          "predicate": "workshopMax",
+          "value": 5.95,
+          "rawOrigin": "game",
+          "sourceReferenceDetail": "WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs",
+          "readAgainstVersion": null,
+          "sdkVerification": "verified_here",
+          "evidence": {
+            "subject": "attackSpeed",
+            "predicate": "workshopMax",
+            "value": 5.95,
+            "provenance": {
+              "origin": "game",
+              "ref": "WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs",
+              "sourceVersion": "v28.3.0",
+              "verifiedAt": "2026-08-20"
+            },
+            "verification": "verified_here"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 3,
+          "sourceSubject": "attackSpeed",
+          "predicate": "workshopLevels",
+          "value": 99,
+          "rawOrigin": "game",
+          "sourceReferenceDetail": "WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs",
+          "readAgainstVersion": null,
+          "sdkVerification": "verified_here",
+          "evidence": {
+            "subject": "attackSpeed",
+            "predicate": "workshopLevels",
+            "value": 99,
+            "provenance": {
+              "origin": "game",
+              "ref": "WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs",
+              "sourceVersion": "v28.3.0",
+              "verifiedAt": "2026-08-20"
+            },
+            "verification": "verified_here"
+          }
+        }
+      ],
+      "limitations": [
+        "Full node summary preserved as an SDK source claim; not independently verified.",
+        "The SDK node is not automatically equivalent to one canonical atomic claim.",
+        "Source assertions and their individual origins/statuses are preserved in provenance.",
+        "No applicable game version inferred from SDK graph generation date or readAgainstVersion."
+      ]
+    },
+    {
+      "claimId": "sdk-graph-node-000102",
+      "domain": "game-fundamentals",
+      "subject": "rule.gameSpeed",
+      "claim": "Accelerates everything timer-driven. Reaches ×6.25 with the Game Speed perk and a maxed Standard Perk Bonus lab, displayed as 6.3.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "provenance": [
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 0,
+          "sourceSubject": "rule.gameSpeed",
+          "predicate": "maxMultiplier",
+          "value": 6.25,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Game Speed",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": null,
+          "evidence": {
+            "subject": "rule.gameSpeed",
+            "predicate": "maxMultiplier",
+            "value": 6.25,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Game Speed",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            }
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 1,
+          "sourceSubject": "rule.gameSpeed",
+          "predicate": "displayedValueIsRounded",
+          "value": true,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Game Speed",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": null,
+          "evidence": {
+            "subject": "rule.gameSpeed",
+            "predicate": "displayedValueIsRounded",
+            "value": true,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Game Speed",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            }
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 2,
+          "sourceSubject": "rule.gameSpeed",
+          "predicate": "baseLadderTopMultiplier",
+          "value": 5,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "rule.gameSpeed",
+            "predicate": "baseLadderTopMultiplier",
+            "value": 5,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 3,
+          "sourceSubject": "rule.gameSpeed",
+          "predicate": "scalesViaPerSpeedModifierLookup",
+          "value": true,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "rule.gameSpeed",
+            "predicate": "scalesViaPerSpeedModifierLookup",
+            "value": true,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        }
+      ],
+      "limitations": [
+        "Full node summary preserved as an SDK source claim; not independently verified.",
+        "The SDK node is not automatically equivalent to one canonical atomic claim.",
+        "Source assertions and their individual origins/statuses are preserved in provenance.",
+        "No applicable game version inferred from SDK graph generation date or readAgainstVersion."
+      ]
+    },
+    {
+      "claimId": "sdk-graph-node-000103",
+      "domain": "game-fundamentals",
+      "subject": "wall",
+      "claim": "A destructible barrier whose health is a percentage of tower health — 20% at unlock rising to 200% across 1800 upgrades. Rebuilds over time; the hard cap on rebuild is 150s.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "provenance": [
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 0,
+          "sourceSubject": "wall",
+          "predicate": "rebuildSecondsCap",
+          "value": 150,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "wall",
+            "predicate": "rebuildSecondsCap",
+            "value": 150,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 1,
+          "sourceSubject": "wall",
+          "predicate": "rebuildImprovesDownward",
+          "value": true,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Wall",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": null,
+          "evidence": {
+            "subject": "wall",
+            "predicate": "rebuildImprovesDownward",
+            "value": true,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Wall",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            }
+          }
+        }
+      ],
+      "limitations": [
+        "Full node summary preserved as an SDK source claim; not independently verified.",
+        "The SDK node is not automatically equivalent to one canonical atomic claim.",
+        "Source assertions and their individual origins/statuses are preserved in provenance.",
+        "No applicable game version inferred from SDK graph generation date or readAgainstVersion."
+      ]
+    },
+    {
+      "claimId": "sdk-graph-node-000104",
+      "domain": "game-fundamentals",
+      "subject": "shockwave",
+      "claim": "A periodic wave pushing enemies away from the tower. Workshop reduces frequency from 20s to 14s across 40 levels; the hard cap is 7s.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "provenance": [
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 0,
+          "sourceSubject": "shockwave",
+          "predicate": "frequencySecondsCap",
+          "value": 7,
+          "rawOrigin": "code",
+          "sourceReferenceDetail": "SDK reference model; independent validation not recorded",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": "unverified",
+          "evidence": {
+            "subject": "shockwave",
+            "predicate": "frequencySecondsCap",
+            "value": 7,
+            "provenance": {
+              "origin": "code",
+              "ref": "SDK reference model; independent validation not recorded",
+              "verifiedAt": "2026-10-15",
+              "readAgainstVersion": "v28.3.0"
+            },
+            "verification": "unverified"
+          }
+        },
+        {
+          "sourceId": "sdk-knowledge-graph",
+          "sourceName": "TheTowerSDK Knowledge Graph",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+          "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "sourceAssertionIndex": 1,
+          "sourceSubject": "shockwave",
+          "predicate": "frequencyImprovesDownward",
+          "value": true,
+          "rawOrigin": "wiki",
+          "sourceReferenceDetail": "Shockwave",
+          "readAgainstVersion": "v28.3.0",
+          "sdkVerification": null,
+          "evidence": {
+            "subject": "shockwave",
+            "predicate": "frequencyImprovesDownward",
+            "value": true,
+            "provenance": {
+              "origin": "wiki",
+              "ref": "Shockwave",
+              "verifiedAt": "2026-08-16",
+              "readAgainstVersion": "v28.3.0"
+            }
+          }
+        }
+      ],
+      "limitations": [
+        "Full node summary preserved as an SDK source claim; not independently verified.",
+        "The SDK node is not automatically equivalent to one canonical atomic claim.",
+        "Source assertions and their individual origins/statuses are preserved in provenance.",
+        "No applicable game version inferred from SDK graph generation date or readAgainstVersion."
+      ]
+    }
+  ]
+}
