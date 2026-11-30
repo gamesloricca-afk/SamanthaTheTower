@@ -4,7 +4,7 @@
   "subject": "enemy.fleet",
   "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.fleet.thornsResistance` = 0.85. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
   "classification": "OBJECTIVE",
-  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "verificationStatus": "CONFLICTING",
   "applicableGameVersion": null,
   "lastReviewedAt": "2026-11-30",
   "provenance": [
@@ -17,12 +17,13 @@
       "sdkVersion": "0.14.1",
       "publicationDate": null,
       "retrievedAt": "2026-11-30",
-      "evidence": "Graph node undefined (Fleet enemy; compartment=enemies). Exact assertion: enemy.fleet.thornsResistance = 0.85. Node context: The 3 enemies that arrive as a fleet — Saboteur, Commander, Overcharge — all with 20x basic health, a shared immunity profile, and their own arrival schedule. They are also the richest source of reroll shards in the game, dropping them at 80% and module shards at the other 20%. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
+      "evidence": "SDK graph node sdk-graph-node-000146 (enemy.fleet) (Fleet enemy; compartment=enemies). Exact assertion: enemy.fleet.thornsResistance = 0.85. Node context: The 3 enemies that arrive as a fleet — Saboteur, Commander, Overcharge — all with 20x basic health, a shared immunity profile, and their own arrival schedule. They are also the richest source of reroll shards in the game, dropping them at 80% and module shards at the other 20%. Catalog source reference: thetowersdk/data ENEMY_TYPE_SUMMARIES.",
       "limitations": [
         "This claim records the SDK catalog value and is not independent proof of live in-game behavior.",
         "SDK source verification metadata is not mapped to Samantha VERIFIED.",
         "SDK readAgainstVersion is source context only; applicableGameVersion remains null.",
-        "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved."
+        "Raw source origin 'code' and source reference 'thetowersdk/data ENEMY_TYPE_SUMMARIES' are preserved.",
+        "GRE conflict evidence CNF-D02-EN-001 preserves 85% and 90% source-specific statements side by side; no value is selected as universal."
       ],
       "registryVersion": "1.0.0",
       "sdkGraphReference": "thetowersdk/knowledge-graph.json",
@@ -42,14 +43,20 @@
       "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
     }
   ],
-  "relatedClaims": [],
+  "relatedClaims": [
+    "CLM-D02-FAN-001",
+    "CLM-D02-REDDIT-001",
+    "CLM-D02-TOWERHUB-001",
+    "CLM-D02-DEV-001"
+  ],
   "relationships": [],
   "limitations": [
     "Created only after explicit Samantha review approval.",
     "SDK verification labels remain in sourceRecord and are not automatically mapped.",
     "Game version and source version are only populated from explicit review input.",
     "Per-type catalog values must not be generalized to other enemy types.",
-    "Current live-game parity has not been independently verified."
+    "Current live-game parity has not been independently verified.",
+    "This 85% source statement is part of open conflict CNF-D02-EN-001-THORNS-RESISTANCE; Fandom and Reddit report 90%, while Tower Hub also reports 85%. Do not present 85% as a universal resolved value."
   ],
   "sourceRecord": {
     "sourceAssertion": {
@@ -160,5 +167,15 @@
       "relatedClaims": [],
       "relationships": []
     }
+  },
+  "conflict": {
+    "conflictId": "CNF-D02-EN-001-THORNS-RESISTANCE",
+    "relatedClaimIds": [
+      "CLM-D02-FAN-001",
+      "CLM-D02-REDDIT-001",
+      "CLM-D02-TOWERHUB-001"
+    ],
+    "status": "OPEN",
+    "note": "GRE TestAccount evidence preserves four source-specific statements: TheTowerSDK 0.14.1 and Tower Hub report 85%; Fandom and a 2025-09-17 Reddit comment report 90%. The official V28.3 patch note says Thorns effectiveness changed from 10% to 15% and that damage uses remaining health, but it does not label a resistance percentage. No winner selected; the source-specific records remain in GRE/EVIDENCE/claims and GRE/EVIDENCE/conflicts/CNF-D02-EN-001-fleet-thorns-resistance.md."
   }
 }
