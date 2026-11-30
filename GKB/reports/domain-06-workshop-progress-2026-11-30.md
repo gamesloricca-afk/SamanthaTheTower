@@ -1,0 +1,181 @@
+# Domain 06 — Workshop Progress Report
+
+- Status: **COMPLETE — GRE and SDK candidate ingestion published; runtime/gameplay verification gaps remain open**
+- Report date: 2026-11-30
+- Canonical repository: `gamesloricca-afk/SamanthaTheTower`
+- Canonical branch: `GKB`
+- Source branch: `TestAccount`
+- SDK: `thetowersdk@0.14.1`
+- SDK commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`
+- GRE inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`
+- GKB head before this report: `9388a4c7ecae9dc2218edb3b6181fa7bde185d87`
+
+## Objective
+
+Complete the Domain 06 Workshop review using the current GRE TestAccount export and the pinned TheTowerSDK 0.14.1 source, reconcile candidates, publish eligible claims through the existing GRE and SDK controlled-publish workflows, and validate canonical persistence.
+
+## Inspection
+
+### Repository state and canonical counts
+
+- GKB branch before Domain 06 publication: 4,059 canonical claim files; no `workshop` domain claim files.
+- After GRE publication: 4,064 canonical claim files; 5 Workshop claims.
+- After SDK publication: 4,070 canonical claim files; 11 Workshop claims.
+- Net Domain 06 growth: **+11 persisted claims** (5 GRE + 6 SDK).
+- No schema changes were made. All canonical writes targeted `GKB`; `main` was not modified.
+
+### GRE files reviewed
+
+- `GRE/1/06_workshop.json`
+- `GRE/1/06_workshop.md`
+- `GRE/AUDIT/07_domain_06_workshop.md`
+- `GRE/AUDIT/45_domain_06_workshop_complete_structural_inventory.md`
+
+GRE structural inventory:
+- 35 type records: 9 named and 26 compiler-generated/helper records.
+- 1,904 fields, 2,296 methods, 931 properties.
+- Field type references resolved: 0/1,904.
+- Method return references resolved: 2,105/2,296.
+- Method parameter references resolved: 892/1,143.
+- 42 decoded candidate fields remain candidates; their numeric values were not promoted.
+- GRE audit status: content reviewed; behavioral verification incomplete.
+
+The metadata format label `v39` is not a verified game release/build version.
+
+### SDK files and tests reviewed
+
+Pinned SDK package version and commit were checked against `package.json` and the repository commit:
+- `thetowersdk@0.14.1`
+- `9a95672578fa064d71ddd54fad2ce5027a310b3a`
+
+Workshop-related source and tests reviewed include:
+- `src/knowledge/compartments/workshop.ts`
+- `src/data/workshop/table.json`
+- `src/data/workshop/costs.ts`
+- `src/data/workshop/discounted-costs.ts`
+- `src/data/workshop/progress-definitions.ts`
+- `src/mechanics/workshop/damage.ts`
+- `src/mechanics/workshop/overcap.ts`
+- `tests/data/workshop-cost-bounds.test.ts`
+- `tests/data/workshop-cost-conventions.test.ts`
+- `tests/data/workshop-reference.test.ts`
+- `tests/mechanics/workshop-damage.test.ts`
+- `tests/mechanics/workshop-overcap.test.ts`
+
+The SDK knowledge graph is version 3, generated for 2026-10-15. Where present, `readAgainstVersion: v28.3.0` remains SDK source context and was not mapped to Samantha `applicableGameVersion`.
+
+## Reconciliation
+
+### GRE batch
+
+- 5 claims staged from the pinned GRE snapshot.
+- 5 classified `NEW_CANDIDATE`.
+- 5 explicitly approved.
+- 0 exact duplicates, 0 conflicts, 0 invalid records, 0 unresolved source references.
+- 0 conflicts were parsed for this Domain 06 GRE snapshot.
+
+### SDK Workshop batch
+
+The SDK full graph audit reports 125 assertions in the Workshop compartment. The Domain 06 review selected 21 base-Workshop/Interest/table/ceiling assertions for explicit disposition:
+- 6 approved as new canonical claims.
+- 4 deferred as duplicate/corroborating SDK assertions.
+- 10 deferred because their evidence was aggregated into the approved atomic claims.
+- 1 deferred to Domain 07 because it concerns Workshop Enhancements.
+- 0 rejected.
+- No SDK source verification label was mapped to Samantha `VERIFIED`; all six SDK claims remain `EXTERNAL-UNVERIFIED`.
+
+The 18 individual enhancement records and enhancement-specific catalog claims were kept outside Domain 06 for the Domain 07 review.
+
+## New canonical knowledge persisted
+
+### GRE claims — declaration facts only
+
+- `CLM-D06-GRE-001` — nine named `UpgradeType` category declarations.
+- `CLM-D06-GRE-002` — four `WorkshopPanelTabs` label declarations.
+- `CLM-D06-GRE-003` — Main workshop cost and multi-buy method declarations.
+- `CLM-D06-GRE-004` — Main workshop tier, respec, and preset method declarations.
+- `CLM-D06-GRE-005` — PlayerData workshop progression, tier, multiplier, spending, preset, tutorial, and orb-distance field declarations.
+
+For these claims, `VERIFIED` applies only to the presence of the declarations in the inspected GRE metadata. It does not verify method behavior, purchase formulas, UI behavior, or save semantics. `applicableGameVersion` remains null.
+
+### SDK claims — external source statements
+
+- `CLM-D06-SDK-001` — SDK description of the three base Workshop categories and coin/cash purchase contexts.
+- `CLM-D06-SDK-002` — Interest / Wave table curve: levels 0–99, approximately 0.06 percentage points per purchased level, approximately 5.94% at the final row.
+- `CLM-D06-SDK-003` — SDK Wiki-derived Interest formula and application description.
+- `CLM-D06-SDK-004` — 48 base Workshop stat tables; two decreasing value curves and one non-monotonic curve, identified in the pinned SDK as Shockwave Frequency, Wall Rebuild, and Knockback Force.
+- `CLM-D06-SDK-005` — level-indexed `value`, `cash`, and `coins` table layout; level 0 is a starting row; final-row coin cost is zero for all 48 tables and final-row cash is zero for 17.
+- `CLM-D06-SDK-006` — selected Workshop-only terminal values: Defense Percent 49.5, Thorns 99, Orbs 4, Shockwave Frequency 14.0 seconds.
+
+All six remain `EXTERNAL-UNVERIFIED`. These claims describe the pinned SDK source/model and are not independent proof of current live-game behavior. No SDK claim was assigned a game version.
+
+## Conflicts and limitations
+
+- No new Domain 06 conflict record was identified.
+- GRE does not include native method bodies or a complete runtime call graph.
+- GRE method declarations do not establish purchase-cost formulas, multi-buy rounding, transaction order, tier unlock rules, free-upgrade interactions, respec refund behavior, or preset runtime behavior.
+- PlayerData declarations do not establish serialization details, save migration rules, or actual player account values.
+- SDK table values and helper implementations remain external source evidence; the current live-game client was not independently executed or validated.
+- The Interest formula/application order is Wiki-derived SDK knowledge and remains external-unverified.
+- Workshop terminal values are not global stat hard caps.
+- Enhancement-specific assertions are intentionally deferred to Domain 07.
+
+## Implementation and publication
+
+### GRE publication
+
+- Existing workflow: `.github/workflows/gkb-publish-approved-gre-d06-batch.yml`
+- Workflow run: [46450780140](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46450780140)
+- Canonical publisher: 5 created, 0 skipped, 0 rejected, 0 exact semantic duplicates rejected.
+- Canonical publish commit: `eee046a742af08a1bce71b0e42205b113c9c653a`
+
+### SDK publication
+
+- Existing workflow: `.github/workflows/gkb-d01-sdk-controlled-publish.yml`
+- Workflow run: [46452140823](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46452140823)
+- Canonical publisher: 6 created, 0 skipped, 0 rejected, 0 exact semantic duplicates rejected.
+- Canonical publish commit: `9388a4c7ecae9dc2218edb3b6181fa7bde185d87`
+
+## Validation
+
+### GRE batch
+
+- GRE staging: 5 claims parsed, 1 source parsed, 0 conflicts, 0 invalid, 0 unresolved references.
+- Canonical record/schema and search checks passed.
+- Integrity audit: `PASSED_WITH_WARNINGS`; 0 errors, 6,223 warnings, 3,806 informational findings (10,029 total).
+- All five new GRE claims were found by canonical Workshop-domain retrieval.
+
+### SDK batch
+
+- Canonical publisher verified all six approved decisions and all six persisted files.
+- Canonical search and claim-schema checks passed.
+- Full existing GKB validation suite: **46 passed, 0 failed**.
+- Integrity audit: `PASSED_WITH_WARNINGS`; 0 errors, 6,229 warnings, 3,812 informational findings (10,041 total; 4,070 source/claim records).
+- Workflow conclusion: SUCCESS.
+
+Integrity warnings are retained and reported; they are not described as a warning-free validation.
+
+## Canonical result
+
+| Metric | Before Domain 06 | After Domain 06 | Net |
+|---|---:|---:|---:|
+| Canonical claim files | 4,059 | 4,070 | +11 |
+| Workshop-domain claim files | 0 | 11 | +11 |
+| GRE claims | 0 | 5 | +5 |
+| SDK claims | 0 | 6 | +6 |
+
+Persisted IDs: `CLM-D06-GRE-001` through `CLM-D06-GRE-005`, and `CLM-D06-SDK-001` through `CLM-D06-SDK-006`.
+
+## Remaining gaps
+
+1. No verified game release/build identity is available for the GRE metadata v39 snapshot.
+2. Workshop cost curves, discounts, cost rounding, multi-buy behavior, and purchase transaction order require version-matched runtime/native evidence before promotion beyond SDK-only status.
+3. Tier gates, free-upgrade interactions, respec refunds, preset application, and PlayerData save/migration semantics remain unresolved.
+4. SDK-derived Interest timing/formula statements need independent confirmation.
+5. Workshop-only maxima must remain distinct from global stat caps.
+6. Domain 07 must separately review enhancement count, unlock requirements, per-enhancement caps, cost curves, discounts, and the 18 enhancement records.
+7. Cross-domain candidates must be reviewed in their owning roadmap domains rather than silently duplicated here.
+
+## Next priority
+
+Proceed to **Domain 07 — Workshop Enhancements**. Preserve the Domain 06 boundary: enhancement-specific claims deferred from this batch are not treated as Domain 06 facts.
