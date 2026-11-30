@@ -1,0 +1,168 @@
+{
+  "claimId": "CLM-D07-SDK-022",
+  "domain": "workshop-enhancements",
+  "subject": "Workshop Enhancement cost-curve grouping and level-17 step",
+  "claim": "The pinned TheTowerSDK enhancement cost model represents 18 enhancement keys with six distinct per-level cost sequences. The graph records nine cost-table objects and 14 keys sharing a curve; it also records a sharp common cost step at enhancement level 17. The 18 keys are therefore not 18 independent cost ladders.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-11-30",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Workshop Enhancement knowledge graph and cost model",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/workshop.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; code refs ENHANCEMENT_COST_CURVE_GROUPS, ENHANCEMENT_DISTINCT_COST_CURVES, ENHANCEMENT_COST_STEP_LEVEL; verifiedAt 2026-08-17",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "evidence": "SDK graph node sdk-graph-node-000193, assertions 007–010 (six distinct curves; nine table objects; 14 keys sharing a curve; cost step at level 17). Direct data/test cross-check: src/data/workshop/enhancement-costs.json and tests/knowledge/enhancement-cost-curves.test.ts. The graph traps explain that shared references and duplicate objects exist and that all six sequences step at level 17.",
+      "limitations": [
+        "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+        "The SDK readAgainstVersion v28.3.0 is source context and is not assigned to applicableGameVersion.",
+        "SDK source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+        "No live-game test or version-matched native implementation was independently validated in this review."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data WSP_WORKSHOP_COSTS, ENHANCEMENT_SECTION_DISCOUNT_MAX_PCT, ENHANCEMENT_VAULT_DISCOUNT_MAX_PCT",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-17",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This claim records the pinned SDK model and its source evidence; it is not independent proof of current live-game behavior.",
+    "The SDK readAgainstVersion v28.3.0 is not a Samantha applicableGameVersion.",
+    "No live client or version-matched native implementation was independently executed."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "workshopEnhancement",
+      "predicate": "distinctCostCurves",
+      "value": 6,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data WSP_WORKSHOP_COSTS, ENHANCEMENT_SECTION_DISCOUNT_MAX_PCT, ENHANCEMENT_VAULT_DISCOUNT_MAX_PCT",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "verified_here"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000193-assertion-007",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000193",
+      "sourceNodeId": "workshopEnhancement",
+      "sourceAssertionIndex": 6,
+      "subject": "workshopEnhancement",
+      "predicate": "distinctCostCurves",
+      "value": 6,
+      "claimPreview": "distinctCostCurves = 6",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "verified_here",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-11-30",
+        "sdkSourceReference": "thetowersdk/data WSP_WORKSHOP_COSTS, ENHANCEMENT_SECTION_DISCOUNT_MAX_PCT, ENHANCEMENT_VAULT_DISCOUNT_MAX_PCT",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-17",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "workshopEnhancement",
+        "predicate": "distinctCostCurves",
+        "value": 6,
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data WSP_WORKSHOP_COSTS, ENHANCEMENT_SECTION_DISCOUNT_MAX_PCT, ENHANCEMENT_VAULT_DISCOUNT_MAX_PCT",
+          "verifiedAt": "2026-08-17",
+          "readAgainstVersion": "v28.3.0"
+        },
+        "verification": "verified_here"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — one atomic claim for cost-curve reuse and the common level-17 discontinuity; no individual price rows are promoted here.",
+      "claimId": "CLM-D07-SDK-022",
+      "domain": "workshop-enhancements",
+      "subject": "Workshop Enhancement cost-curve grouping and level-17 step",
+      "claim": "The pinned TheTowerSDK enhancement cost model represents 18 enhancement keys with six distinct per-level cost sequences. The graph records nine cost-table objects and 14 keys sharing a curve; it also records a sharp common cost step at enhancement level 17. The 18 keys are therefore not 18 independent cost ladders.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-11-30",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "SDK graph node sdk-graph-node-000193, assertions 007–010 (six distinct curves; nine table objects; 14 keys sharing a curve; cost step at level 17). Direct data/test cross-check: src/data/workshop/enhancement-costs.json and tests/knowledge/enhancement-cost-curves.test.ts. The graph traps explain that shared references and duplicate objects exist and that all six sequences step at level 17.",
+      "sourceName": "TheTowerSDK 0.14.1 — Workshop Enhancement knowledge graph and cost model",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/workshop.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; code refs ENHANCEMENT_COST_CURVE_GROUPS, ENHANCEMENT_DISTINCT_COST_CURVES, ENHANCEMENT_COST_STEP_LEVEL; verifiedAt 2026-08-17",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This is a statement represented in the pinned TheTowerSDK 0.14.1 source/knowledge model, not independent proof of live-game behavior.",
+        "The SDK readAgainstVersion v28.3.0 is source context and is not assigned to applicableGameVersion.",
+        "SDK source verification labels and verifiedAt dates are not mapped to Samantha VERIFIED status.",
+        "No live-game test or version-matched native implementation was independently validated in this review."
+      ],
+      "limitations": [
+        "This claim records the pinned SDK model and its source evidence; it is not independent proof of current live-game behavior.",
+        "The SDK readAgainstVersion v28.3.0 is not a Samantha applicableGameVersion.",
+        "No live client or version-matched native implementation was independently executed."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
