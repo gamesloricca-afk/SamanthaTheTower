@@ -4,7 +4,7 @@
   "subject": "enemy.saboteur",
   "claim": "TheTowerSDK@0.14.1 enemy catalog records `enemy.saboteur.healthMultipleOfBasic` = 20. This is the SDK's version-pinned catalog statement, not independently verified live-game behavior.",
   "classification": "OBJECTIVE",
-  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "verificationStatus": "SUPERSEDED",
   "applicableGameVersion": null,
   "lastReviewedAt": "2026-11-30",
   "provenance": [
@@ -42,14 +42,17 @@
       "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
     }
   ],
-  "relatedClaims": [],
+  "relatedClaims": [
+    "CLM-D02-SDK-EN-023"
+  ],
   "relationships": [],
   "limitations": [
     "Created only after explicit Samantha review approval.",
     "SDK verification labels remain in sourceRecord and are not automatically mapped.",
     "Game version and source version are only populated from explicit review input.",
     "Per-type catalog values must not be generalized to other enemy types.",
-    "Current live-game parity has not been independently verified."
+    "Current live-game parity has not been independently verified.",
+    "This canonical record duplicated the same SDK graph assertion already represented by CLM-D02-SDK-EN-023 (same stagingRecordId sdk-graph-node-000154-assertion-001). It is retained for audit history and marked SUPERSEDED; use CLM-D02-SDK-EN-023 as the active record."
   ],
   "sourceRecord": {
     "sourceAssertion": {
