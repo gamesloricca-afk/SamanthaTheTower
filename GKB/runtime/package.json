@@ -81,7 +81,9 @@
     "audit:source-provenance": "node ../adapter/source-provenance-audit.mjs",
     "test:pre-ingestion-duplicate-guard": "node ../tests/pre-ingestion-duplicate-guard.test.mjs",
     "match:pre-ingestion": "node ../adapter/pre-ingestion-duplicate-guard.mjs",
-    "test:sdk-catalog-controlled-import": "node ../tests/sdk-catalog-controlled-import.test.mjs"
+    "test:sdk-catalog-controlled-import": "node ../tests/sdk-catalog-controlled-import.test.mjs",
+    "test:reviewed-source-claim": "node ../tests/reviewed-source-claim-normalizer.test.mjs",
+    "test:canonical-provenance-amendment": "node ../tests/canonical-provenance-amendment.test.mjs"
   },
   "dependencies": {
     "ajv": "8.17.1",
