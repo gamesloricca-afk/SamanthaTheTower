@@ -8,6 +8,7 @@ on:
     paths:
       - 'GKB/staging/sdk-review-batches/current/decisions.json'
       - 'GKB/staging/sdk-review-batches/research-catalog/READY.json'
+      - 'GKB/staging/sdk-review-batches/cards-masteries-catalog/READY.json'
 
 permissions:
   contents: write
@@ -18,7 +19,7 @@ concurrency:
 
 jobs:
   publish-reviewed-sdk-batch:
-    if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && !contains(github.event.head_commit.message, 'queue reviewed Research SDK catalog batches')) }}
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && !contains(github.event.head_commit.message, 'queue reviewed Research SDK catalog batches') && !contains(github.event.head_commit.message, 'queue reviewed D10 Cards and Masteries catalog batches')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
@@ -256,6 +257,170 @@ jobs:
               echo "No canonical changes to commit for batch $batch_id"
             else
               git commit -m "data(GKB): publish Research SDK catalog batch $batch_id"
+              git push origin HEAD:GKB
+            fi
+          done < <(jq -c '.batches[]' "$READY")
+          (cd GKB/runtime && npm run validate:gkb)
+
+  publish-cards-masteries-sdk-catalog:
+    if: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, 'queue reviewed D10 Cards and Masteries catalog batches') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Checkout canonical GKB branch
+        uses: actions/checkout@v5
+        with:
+          ref: GKB
+          persist-credentials: true
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: GKB/runtime/package-lock.json
+
+      - name: Install pinned SDK runtime and verify version
+        working-directory: GKB/runtime
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm ls thetowersdk ajv --depth=0
+          node -e "const p=require('./node_modules/thetowersdk/package.json'); if(p.version!=='0.14.1') throw new Error('Expected thetowersdk@0.14.1, got '+p.version); console.log('thetowersdk@'+p.version)"
+
+      - name: Test existing SDK catalog and canonical publishing adapters
+        working-directory: GKB/runtime
+        run: |
+          npm run test:sdk-domain-catalog-staging
+          npm run test:sdk-domain-catalog-audit
+          npm run test:sdk-domain-catalog-nested-audit
+          npm run test:sdk-data-catalog-crosswalk
+          npm run test:sdk-research-cards-masteries-comparison
+          npm run test:sdk-catalog-controlled-import
+          npm run test:reviewed-assertion-normalizer
+          npm run test:canonical-publisher
+
+      - name: Generate pinned SDK catalog staging and Cards/Masteries comparison
+        working-directory: GKB/runtime
+        run: |
+          npm run stage:sdk-domain-catalogs
+          npm run report:sdk-research-cards-masteries-comparison
+
+      - name: Verify CARD_TEMPLATES snapshot and reviewed batches
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import fs from 'node:fs';
+          import * as data from 'thetowersdk/data';
+          const staging = JSON.parse(fs.readFileSync('../staging/sdk-domain-catalogs.json', 'utf8'));
+          assert.equal(staging.source.sdkPackage, 'thetowersdk');
+          assert.equal(staging.source.sdkVersion, '0.14.1');
+          const cards = staging.catalogs.find(item => item.domain === 'Cards and Masteries' && item.exportName === 'CARD_TEMPLATES');
+          assert.ok(cards, 'CARD_TEMPLATES staging record is missing');
+          assert.equal(cards.recordCount, 32);
+          assert.deepEqual(cards.records.map(row => row.rawRecord), data.CARD_TEMPLATES);
+          const ready = JSON.parse(fs.readFileSync('../staging/sdk-review-batches/cards-masteries-catalog/READY.json', 'utf8'));
+          assert.equal(ready.schemaVersion, 1);
+          assert.equal(ready.domain, 'cards-and-masteries');
+          assert.equal(ready.source.sdkPackage, 'thetowersdk');
+          assert.equal(ready.source.sdkVersion, '0.14.1');
+          assert.equal(ready.source.sdkCommit, '9a95672578fa064d71ddd54fad2ce5027a310b3a');
+          assert.equal(ready.batches.length, 2);
+          for (const batch of ready.batches) {
+            const decisions = JSON.parse(fs.readFileSync('../' + batch.decisionsFile, 'utf8'));
+            assert.equal(decisions.domain, 'cards-and-masteries');
+            assert.equal(decisions.sdk.version, '0.14.1');
+            assert.equal(decisions.decisions.filter(item => item.decision === 'APPROVE').length, batch.id === '01' ? 25 : 7);
+            for (const item of decisions.decisions) {
+              assert.equal(item.decision, 'APPROVE');
+              assert.equal(item.canonical.domain, 'cards-and-masteries');
+              assert.equal(item.canonical.verificationStatus, 'EXTERNAL-UNVERIFIED');
+            }
+          }
+          console.log(JSON.stringify({
+            status: 'PASSED',
+            sdkVersion: staging.source.sdkVersion,
+            sdkGameVersionMarker: staging.source.sdkGameVersion,
+            cardTemplates: cards.recordCount,
+            batches: ready.batches.length,
+            approved: 32,
+            verificationStatus: 'EXTERNAL-UNVERIFIED'
+          }, null, 2));
+          NODE
+
+      - name: Publish reviewed Cards and Masteries catalog batches incrementally
+        run: |
+          set -euo pipefail
+          READY="GKB/staging/sdk-review-batches/cards-masteries-catalog/READY.json"
+          node - "$READY" <<'NODE'
+          const fs = require('node:fs');
+          const ready = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+          if (ready.schemaVersion !== 1 || ready.domain !== 'cards-and-masteries' || !Array.isArray(ready.batches) || ready.batches.length !== 2) {
+            throw new Error('Cards and Masteries catalog READY manifest is invalid or incomplete');
+          }
+          console.log(JSON.stringify({domain:ready.domain,batchCount:ready.batches.length,source:ready.source}));
+          NODE
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          while IFS= read -r batch; do
+            batch_id=$(printf '%s' "$batch" | jq -r '.id')
+            staging_file=$(printf '%s' "$batch" | jq -r '.stagingFile')
+            decisions_file=$(printf '%s' "$batch" | jq -r '.decisionsFile')
+            preview_file=$(printf '%s' "$batch" | jq -r '.previewFile')
+            report_file=$(printf '%s' "$batch" | jq -r '.reportFile')
+            [[ "$staging_file" == "staging/sdk-domain-catalogs.json" ]]
+            [[ "$decisions_file" == staging/sdk-review-batches/cards-masteries-catalog/decisions-[0-9][0-9].json ]]
+            [[ "$preview_file" == staging/sdk-review-batches/cards-masteries-catalog/preview-[0-9][0-9].json ]]
+            [[ "$report_file" == reports/sdk-cards-masteries-catalog-publish-[0-9][0-9].json ]]
+
+            if [ -f "GKB/$report_file" ]; then
+              echo "Batch $batch_id already has a committed publisher report; verify and skip."
+              node -e '
+                const fs = require("node:fs");
+                const path = require("node:path");
+                const decisions = JSON.parse(fs.readFileSync(path.join("GKB", process.argv[1]), "utf8"));
+                const report = JSON.parse(fs.readFileSync(path.join("GKB", process.argv[2]), "utf8"));
+                const approved = decisions.decisions.filter(item => item.decision === "APPROVE");
+                if (report.summary.created + report.summary.skipped !== approved.length || report.summary.rejected !== 0) throw new Error("Previously published batch totals do not reconcile");
+                for (const item of approved) {
+                  const file = path.join("GKB/domains", item.canonical.domain, "claims", item.canonical.claimId + ".json");
+                  if (!fs.existsSync(file)) throw new Error("Persisted claim missing: " + file);
+                }
+                console.log(JSON.stringify({approved:approved.length,summary:report.summary,persistedFilesVerified:approved.length}));
+              ' "$decisions_file" "$report_file"
+              (cd GKB/runtime && npm run validate:gkb)
+              continue
+            fi
+
+            echo "Processing Cards and Masteries catalog batch $batch_id"
+            (cd GKB/runtime && node ../adapter/controlled-import.mjs "../$staging_file" "../$decisions_file" "../$preview_file")
+            (cd GKB/runtime && node ../adapter/canonical-publisher.mjs --publish "../$preview_file" --report "../$report_file")
+            (cd GKB/runtime && npm run validate:gkb)
+
+            node -e '
+              const fs = require("node:fs");
+              const path = require("node:path");
+              const decisions = JSON.parse(fs.readFileSync(path.join("GKB", process.argv[1]), "utf8"));
+              const report = JSON.parse(fs.readFileSync(path.join("GKB", process.argv[2]), "utf8"));
+              const approved = decisions.decisions.filter(item => item.decision === "APPROVE");
+              if (report.summary.created + report.summary.skipped !== approved.length || report.summary.rejected !== 0) {
+                throw new Error("Publish totals do not reconcile: " + JSON.stringify({approved:approved.length,summary:report.summary}));
+              }
+              for (const item of approved) {
+                const file = path.join("GKB/domains", item.canonical.domain, "claims", item.canonical.claimId + ".json");
+                if (!fs.existsSync(file)) throw new Error("Persisted claim is missing: " + file);
+              }
+              console.log(JSON.stringify({approved:approved.length,summary:report.summary,persistedFilesVerified:approved.length}));
+            ' "$decisions_file" "$report_file"
+
+            git add GKB/domains/cards-and-masteries/claims "GKB/$preview_file" "GKB/$report_file"
+            if [ "$batch_id" = "01" ]; then
+              git add GKB/reports/sdk-research-cards-masteries-comparison.json
+            fi
+            if git diff --cached --quiet; then
+              echo "No canonical changes to commit for batch $batch_id"
+            else
+              git commit -m "data(GKB): publish Cards and Masteries SDK catalog batch $batch_id"
               git push origin HEAD:GKB
             fi
           done < <(jq -c '.batches[]' "$READY")
