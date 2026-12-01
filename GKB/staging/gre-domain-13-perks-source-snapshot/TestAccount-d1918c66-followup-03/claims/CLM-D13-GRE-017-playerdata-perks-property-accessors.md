@@ -1,7 +1,7 @@
 # Claim — GRE PlayerData #873 Perks-related fields and property accessors
 
 - Claim ID: `CLM-D13-GRE-017`
-- Domain: `13 Perks`
+- Domain: `Perks`
 - Subject: GRE PlayerData #873 Perks-related fields and property accessors
 - Claim type: `OBJECTIVE`
 - Verification status: `VERIFIED (source-scoped metadata declarations only)`
