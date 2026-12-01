@@ -1,0 +1,631 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T07:06:01.041Z",
+  "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 25,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-140",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-140.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-140",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.rerollShards.dropSourceCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rerollShards dropSourceCount = 2.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "9b8fc43b912e5d0dd110446ef2fdae959864db526c202217788e4e7ab0f0cca6"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 146
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-141",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-141.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-141",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.rerollShards.bossDropAmountScalesWithTier",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rerollShards bossDropAmountScalesWithTier = true.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "b72ff358c52b824a07897055ca5190c90dcd5bca75dd5b09f347231ee749ac60"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-SDK-137",
+            "subject": "module.rerollShards.isSharedPool",
+            "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rerollShards isSharedPool = true.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 147
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-142",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-142.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-142",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.rerollShards.costWithNoneLocked",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rerollShards costWithNoneLocked = 40.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "40eb9c6415ee38a88a0a8ad7c115003817eba2bccffb44293d1bbf5a9120157d"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 148
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-143",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-143.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-143",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.rerollShards.costWithSixLocked",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rerollShards costWithSixLocked = 3000.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "0a1caa77c1eb4dba1f5979717676d174ac25beaf3c735d869069049b9f517c29"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 149
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-144",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-144.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-144",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.rerollShards.refundedOnReroll",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rerollShards refundedOnReroll = false.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "25845d08d74e72b0f9c709f4bb1acc3305c7e302143ec15933fc65d445722965"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 150
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-145",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-145.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-145",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.dailyMissionShards.scaledBy",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.dailyMissionShards scaledBy = \"highest tier unlocked\".",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "d3608411f65fda73a8abd219fb215b0d5464b1ed31c1ba24fe372e1fec14fb9c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 151
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-146",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-146.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-146",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.dailyMissionShards.gemsPerMission",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.dailyMissionShards gemsPerMission = 3.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "c64faff89ec93dcf1689f11bdb03b0613b6110ed137a0993b58d9c82c9da41f0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 152
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-147",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-147.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-147",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.dailyMissionShards.shardsAtTier1",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.dailyMissionShards shardsAtTier1 = 0.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "b11128519553533a0c927dfe7b8d19ad4ce7cee9f036e272244d999940593377"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 153
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-148",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-148.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-148",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.dailyMissionShards.shardsAtTier2",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.dailyMissionShards shardsAtTier2 = 3.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "8cf2acd2b1eb516d4b0a6e2f52e95b05815732c48dad3eeeffefcbec2aa0b9f1"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 154
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-149",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-149.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-149",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.dailyMissionShards.shardsAtTier24",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.dailyMissionShards shardsAtTier24 = 105.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "f5e900d7e8b76bd5286adfb47bcc4b2a71b886c4d8e760c52a13c34f97526727"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 155
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-150",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-150.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-150",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.dailyMissionShards.rewardTierRowCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.dailyMissionShards rewardTierRowCount = 24.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "15726548ff457be05a34394ce1738126a087da056c93ee93250172b3010bc40e"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 156
+      }
+    },
+    {
+      "index": 11,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-151",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-151.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-151",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.dailyMissionShards.wikiTableRowCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.dailyMissionShards wikiTableRowCount = 21.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "cbf4c7d7a7af344822600d726239e97a6e1f6e6eea13bdcb81a3c0d7279310cc"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 157
+      }
+    },
+    {
+      "index": 12,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-152",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-152.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-152",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.dailyMissionShards.yieldsOrdinaryModuleShards",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.dailyMissionShards yieldsOrdinaryModuleShards = true.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "c13475a42ba9cb860ce2e5ed591478d7d987bfad5bea0fe09cf5d1e468ebf767"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 158
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-153",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-153.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-153",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.economy.currencyCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.economy currencyCount = 5.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "741784ffc4165f6129f73b934c0f9829f2df3d6fac891fcb61682df0d9015f0a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 159
+      }
+    },
+    {
+      "index": 14,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-154",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-154.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-154",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.economy.progressionAxes",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.economy progressionAxes = 4.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "8b9f232f3626ff32ce5c12aaae20dead806137454615bbdb4c6fdaa91ec52dff"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 160
+      }
+    },
+    {
+      "index": 15,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-155",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-155.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-155",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.economy.assistPurchases",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.economy assistPurchases = 4.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "0f99d3dd05e03be8c2195bc9669425804988e4ec969928253eee7720cbbf46c5"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-SDK-154",
+            "subject": "module.economy.progressionAxes",
+            "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.economy progressionAxes = 4.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 161
+      }
+    },
+    {
+      "index": 16,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-156",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-156.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-156",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.economy.pricedRerollTiers",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.economy pricedRerollTiers = 7.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "d2f6071822af690e68d872ea6f4fb50726e6213702fc2eb0c6bb899c8da77a03"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 162
+      }
+    },
+    {
+      "index": 17,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-157",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-157.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-157",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.economy.rerollCostTableLength",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.economy rerollCostTableLength = 8.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "61818ed851e06b122c26138e6aba6865ddee1ddd1553ed290699e8632e756ce6"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 163
+      }
+    },
+    {
+      "index": 18,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-158",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-158.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-158",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.economy.rarityCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.economy rarityCount = 15.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "31b737f75639ef3279534d4ee2979f0549122dec9afabedc788e6efcb6ff32db"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 164
+      }
+    },
+    {
+      "index": 19,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-159",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-159.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-159",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.economy.maxLevelAtTopRarity",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.economy maxLevelAtTopRarity = 300.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "09cd75356bdcb90c4b3485789fd9f971082fbaa9384718db0b80822477f68389"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 165
+      }
+    },
+    {
+      "index": 20,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-160",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-160.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-160",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.economy.assistStonesPerType",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.economy assistStonesPerType = 20746.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "0c4e0d036d05368dde130e79084248be96c38dc636e1b4a6989c3d4075fbb57a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 166
+      }
+    },
+    {
+      "index": 21,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-161",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-161.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-161",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.economy.assistStonesAllTypes",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.economy assistStonesAllTypes = 82984.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "e4c25a0b20fa10378d4681ef27878c90d8babe1c4139d620560309a2d9bba330"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 167
+      }
+    },
+    {
+      "index": 22,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-162",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-162.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-162",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.typeCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module typeCount = 4.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "eb1ab3ae71ea1e527df0ee3f9fb76735601a41314d1e63a57a5c8a435c9a1c92"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 168
+      }
+    },
+    {
+      "index": 23,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-163",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-163.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-163",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.rarityCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module rarityCount = 15.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "de6322ed6a4c4a4d4357a6789a4647a49f7dc02d4604bce9482a6a1ad93a3f82"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9231,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-SDK-158",
+            "subject": "module.economy.rarityCount",
+            "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.economy rarityCount = 15.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 169
+      }
+    },
+    {
+      "index": 24,
+      "status": "CREATED",
+      "claimId": "CLM-D09-SDK-164",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-SDK-164.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-SDK-164",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.absoluteMaxLevel",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module absoluteMaxLevel = 300.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "0767b415fde0ace41a9c575615b373563947a24e4cd42b5a7e928d1d10f03e1f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 170
+      }
+    }
+  ]
+}
