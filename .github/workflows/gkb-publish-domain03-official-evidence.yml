@@ -1,0 +1,71 @@
+name: Samantha - GKB Domain 03 Official Evidence and Provenance Publish
+on:
+  push:
+    branches: [GKB]
+    paths: ['GKB/staging/domain-03-publication/authorization.json']
+permissions:
+  contents: write
+concurrency:
+  group: samantha-gkb-domain03-evidence-amendments
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: "${{ github.event.head_commit.message == 'authorize(GKB): publish Domain 03 Overheat and provenance amendments' }}"
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: GKB
+          persist-credentials: true
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: GKB/runtime/package-lock.json
+      - name: Verify one-time authorization
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';import assert from 'node:assert/strict';
+          const d='GKB/staging/domain-03-publication/',a=JSON.parse(fs.readFileSync(d+'authorization.json')),p=JSON.parse(fs.readFileSync(d+'official-overheat-preview.json')),m=JSON.parse(fs.readFileSync(d+'provenance-amendment-preview.json'));
+          assert.equal(a.format,'SAMANTHA_GKB_DOMAIN03_PUBLICATION_AUTHORIZATION');assert.equal(a.baseCanonicalHead,process.env.GITHUB_EVENT_BEFORE);
+          assert.deepEqual(p.claims.map(x=>x.claimId),['CLM-D03-BC-003']);assert.equal(p.claims[0].verificationStatus,'VERIFIED');assert.equal(p.claims[0].applicableGameVersion,'v28.0.0');
+          assert.deepEqual(m.amendments.map(x=>x.claimId).sort(),a.amendmentClaimIds.slice().sort());assert.equal(m.amendments.length,7);
+          for(const x of m.amendments){assert.equal(x.patch.sourceType,'OTHER');assert.ok(x.patch.sourceVersion.includes('v29')&&x.patch.sourceVersion.includes('v28.3.0'))}
+          NODE
+        env:
+          GITHUB_EVENT_BEFORE: ${{ github.event.before }}
+      - name: Install runtime
+        working-directory: GKB/runtime
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Test canonical publisher and amendment safeguards
+        working-directory: GKB/runtime
+        run: |
+          npm run test:canonical-publisher
+          npm run test:reviewed-source-claim
+          npm run test:canonical-provenance-amendment
+      - name: Publish official Overheat claim
+        working-directory: GKB/runtime
+        run: npm run publish:canonical -- --publish ../staging/domain-03-publication/official-overheat-preview.json --report ../reports/domain-03-official-overheat-publish-report.json
+      - name: Amend SDK provenance through canonical publisher
+        working-directory: GKB/runtime
+        run: npm run publish:canonical -- --amend ../staging/domain-03-publication/provenance-amendment-preview.json --report ../reports/domain-03-sdk-provenance-amendment-report.json
+      - name: Verify exact results and validate GKB
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';import assert from 'node:assert/strict';
+          const p=JSON.parse(fs.readFileSync('../reports/domain-03-official-overheat-publish-report.json')),a=JSON.parse(fs.readFileSync('../reports/domain-03-sdk-provenance-amendment-report.json'));
+          assert.equal(p.summary.created,1);assert.equal(a.summary.amended,7);assert.equal(a.summary.claimSemanticsChanged,0);assert.equal(a.summary.verificationStatusesChanged,0);
+          const c=JSON.parse(fs.readFileSync('../domains/battle-conditions/claims/CLM-D03-BC-003.json'));assert.equal(c.verificationStatus,'VERIFIED');assert.equal(c.applicableGameVersion,'v28.0.0');
+          for(let n=24;n<=30;n++){const x=JSON.parse(fs.readFileSync('../domains/battle-conditions/claims/CLM-D03-SDK-BC-'+String(n).padStart(3,'0')+'.json'));assert.equal(x.verificationStatus,'EXTERNAL-UNVERIFIED');assert.equal(x.provenance[0].sourceType,'OTHER');assert.equal(x.provenance[0].sdkReadAgainstVersion,'v28.3.0')}
+          NODE
+          npm run validate:gkb
+      - name: Commit canonical updates and consume authorization
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GKB/domains/battle-conditions/claims/CLM-D03-BC-003.json GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-024.json GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-025.json GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-026.json GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-027.json GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-028.json GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-029.json GKB/domains/battle-conditions/claims/CLM-D03-SDK-BC-030.json
+          git add GKB/reports/domain-03-official-overheat-publish-report.json GKB/reports/domain-03-sdk-provenance-amendment-report.json
+          git rm GKB/staging/domain-03-publication/authorization.json
+          git commit -m "data(GKB): publish Domain 03 Overheat and provenance amendments"
+          git push origin HEAD:GKB
