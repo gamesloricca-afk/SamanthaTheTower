@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
   "formatVersion": 1,
-  "domain": "cards-and-masteries",
+  "domain": "game-fundamentals",
   "sdk": {
     "package": "thetowersdk",
     "version": "0.14.1",
@@ -15,424 +15,856 @@
     "graphVersion": 3,
     "graphGeneratedFor": "2026-10-15",
     "sourceFiles": [
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts"
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/workshop/table.json"
     ]
   },
   "reconciliation": {
-    "sourceAssertions": 11,
-    "approvedNew": 11,
-    "correctsMisattributedClaims": 11,
-    "priorClaimIds": "CLM-D10-SDK-033 through CLM-D10-SDK-043",
-    "newClaimIds": "CLM-D10-SDK-044 through CLM-D10-SDK-054",
-    "note": "Correct node indices account for 28 generated unique-module nodes in MODULE_KNOWLEDGE_NODES. The prior batch's 11 staging IDs mapped into Modules and are superseded by this corrected batch. Prior files are preserved; no canonical files are deleted."
+    "sourceAssertions": 42,
+    "approvedNew": 20,
+    "previouslyPublishedOrDuplicate": 16,
+    "deferred": 22,
+    "attackSpeedAssertionsApproved": 4,
+    "note": "The 16 earlier approved records are already persisted and will be skipped safely by the publisher. Four Attack Speed table assertions are newly approved as EXTERNAL-UNVERIFIED; all remaining deferred assertions remain unchanged."
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000060-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-033, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "reviewedAt": "2026-11-30",
+      "note": "Approved for canonical inclusion only as an externally sourced SDK statement. Not promoted to VERIFIED and not asserted as independently validated live-game behavior. Source file inspected at the pinned SDK commit; provenance commit is recorded separately.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-044",
-        "domain": "cards-and-masteries",
-        "subject": "card.value.distinctValueTypes",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.distinctValueTypes = 4.",
+        "claimId": "CLM-D01-SDK-GF-001",
+        "domain": "game-fundamentals",
+        "subject": "Defense % hard cap",
+        "claim": "TheTowerSDK@0.14.1 records a Defense % hard cap of 0.98 (98%) in its tower.hardCap reference model.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Corrected SDK graph mapping: node index 60; assertion 1. Raw assertion: subject=card.value, predicate=distinctValueTypes, value=4. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-033.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "evidence": "The pinned SDK source defines TOWER_HARD_CAPS.defensePercent = 0.98 and includes the corresponding tower.hardCap assertion. SDK package thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; raw source origin is code, whose reference explicitly says independent validation is not recorded.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
-        "publicationDate": null,
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
         "provenanceLimitations": [
-          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
-          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
-          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version."
         ],
         "limitations": [
-          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "The SDK's source node is tower.hardCap; this atomic record is not a claim that every listed tower cap shares one mechanic."
         ],
         "relatedClaims": [],
-        "relationships": [],
-        "supersedesClaimIds": [
-          "CLM-D10-SDK-033"
-        ]
+        "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000060-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-034, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "reviewedAt": "2026-11-30",
+      "note": "Approved for canonical inclusion only as an externally sourced SDK statement. Not promoted to VERIFIED and not asserted as independently validated live-game behavior. Included in the bounded Game Fundamentals batch after duplicate-guard review.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-045",
-        "domain": "cards-and-masteries",
-        "subject": "card.value.everyCardHasLevelValues",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.everyCardHasLevelValues = true.",
+        "claimId": "CLM-D01-SDK-GF-002",
+        "domain": "game-fundamentals",
+        "subject": "Wall rebuild time floor",
+        "claim": "TheTowerSDK@0.14.1 records a Wall rebuild-time floor of 150 seconds in its tower.hardCap reference model.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Corrected SDK graph mapping: node index 60; assertion 2. Raw assertion: subject=card.value, predicate=everyCardHasLevelValues, value=true. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-034.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "evidence": "The pinned SDK source defines TOWER_HARD_CAPS.wallRebuildSeconds = 150 and includes the corresponding tower.hardCap assertion. SDK package thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; raw source origin is code, whose reference explicitly says independent validation is not recorded.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
-        "publicationDate": null,
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
         "provenanceLimitations": [
-          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
-          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
-          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version."
         ],
         "limitations": [
-          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "The SDK's source node is tower.hardCap; this atomic record is not a claim that every listed tower cap shares one mechanic."
         ],
         "relatedClaims": [],
-        "relationships": [],
-        "supersedesClaimIds": [
-          "CLM-D10-SDK-034"
-        ]
+        "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000060-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-035, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "reviewedAt": "2026-11-30",
+      "note": "Approved for canonical inclusion only as an externally sourced SDK statement. Not promoted to VERIFIED and not asserted as independently validated live-game behavior.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-046",
-        "domain": "cards-and-masteries",
-        "subject": "card.value.levelValuesPerCard",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.levelValuesPerCard = 7.",
+        "claimId": "CLM-D01-SDK-GF-003",
+        "domain": "game-fundamentals",
+        "subject": "Shockwave frequency floor",
+        "claim": "TheTowerSDK@0.14.1 records a Shockwave frequency floor of 7 seconds in its tower.hardCap reference model.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Corrected SDK graph mapping: node index 60; assertion 3. Raw assertion: subject=card.value, predicate=levelValuesPerCard, value=7. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-035.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "evidence": "The pinned SDK source defines TOWER_HARD_CAPS.shockwaveFrequencySeconds = 7 and includes the corresponding tower.hardCap assertion. SDK package thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; raw source origin is code, whose reference explicitly says independent validation is not recorded.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
-        "publicationDate": null,
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
         "provenanceLimitations": [
-          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
-          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
-          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version."
         ],
         "limitations": [
-          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "The SDK's source node is tower.hardCap; this atomic record is not a claim that every listed tower cap shares one mechanic."
         ],
         "relatedClaims": [],
-        "relationships": [],
-        "supersedesClaimIds": [
-          "CLM-D10-SDK-035"
-        ]
+        "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000060-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-010",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-036, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "reviewedAt": "2026-11-30",
+      "note": "Approved for canonical inclusion only as an externally sourced SDK statement. Not promoted to VERIFIED and not asserted as independently validated live-game behavior.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-047",
-        "domain": "cards-and-masteries",
-        "subject": "card.value.cardsWithAGameBenefitRow",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.cardsWithAGameBenefitRow = 32.",
+        "claimId": "CLM-D01-SDK-GF-004",
+        "domain": "game-fundamentals",
+        "subject": "Nominal maximum game-speed multiplier",
+        "claim": "TheTowerSDK@0.14.1 records a nominal maximum game-speed multiplier of 6.25x in its tower.hardCap reference model, while warning that measured timer speed is closer to 5x.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Corrected SDK graph mapping: node index 60; assertion 5. Raw assertion: subject=card.value, predicate=cardsWithAGameBenefitRow, value=32. Raw provenance: origin=code, ref=Versioned SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. This claim supersedes misattributed record CLM-D10-SDK-036.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "evidence": "The pinned SDK source defines TOWER_HARD_CAPS.gameSpeed = 6.25 and attributes the assertion to the Game Speed wiki reference. The same source file explicitly warns that nominal 6.25x behaves closer to 5x for timer-based measurements. SDK package thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; raw source origin is wiki, so this remains externally unverified.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref Versioned SDK reference model; independent validation not recorded; raw verifiedAt 2026-10-15.",
-        "publicationDate": null,
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
         "provenanceLimitations": [
-          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
-          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
-          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version."
         ],
         "limitations": [
-          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
+          "This claim records what TheTowerSDK@0.14.1 states; it is not independent proof of live in-game behavior.",
+          "The SDK source labels this assertion unverified and cites no independent validation.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "The SDK's source node is tower.hardCap; this atomic record is not a claim that every listed tower cap shares one mechanic."
         ],
         "relatedClaims": [],
-        "relationships": [],
-        "supersedesClaimIds": [
-          "CLM-D10-SDK-036"
-        ]
+        "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000060-assertion-006",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-037, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "reviewedAt": "2026-11-30",
+      "note": "Manually reviewed against the pinned TheTowerSDK@0.14.1 source and the current canonical Game Fundamentals domain. Published only as an externally sourced SDK statement; not promoted to VERIFIED or asserted as independently validated live-game behavior.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-048",
-        "domain": "cards-and-masteries",
-        "subject": "card.value.superTowerHasNoBenefitRow",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.superTowerHasNoBenefitRow = true.",
+        "claimId": "CLM-D01-SDK-GF-005",
+        "domain": "game-fundamentals",
+        "subject": "Thorns general damage cap",
+        "claim": "TheTowerSDK@0.14.1 records a general Thorns damage cap of 99% of an enemy's maximum health per hit; the separate boss-specific value is not asserted by this claim.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Corrected SDK graph mapping: node index 60; assertion 6. Raw assertion: subject=card.value, predicate=superTowerHasNoBenefitRow, value=true. Raw provenance: origin=code, ref=Versioned SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. This claim supersedes misattributed record CLM-D10-SDK-037.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "evidence": "The pinned SDK knowledge graph includes tower.hardCap assertion subject=thorns, predicate=hardCap, value=0.99, attributed to the Thorn Damage wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref Versioned SDK reference model; independent validation not recorded; raw verifiedAt 2026-10-15.",
-        "publicationDate": null,
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
         "provenanceLimitations": [
-          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
-          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
-          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Thorn Damage."
         ],
         "limitations": [
-          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
+          "The 99% figure is kept separate from the boss-specific 49.5% assertion and from Protector-related modifiers/conflicts.",
+          "This claim describes the source's general Thorns cap only; it does not assert target-specific exceptions."
         ],
         "relatedClaims": [],
-        "relationships": [],
-        "supersedesClaimIds": [
-          "CLM-D10-SDK-037"
-        ]
+        "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000063-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000097-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-038, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "reviewedAt": "2026-11-30",
+      "note": "Manually reviewed against the pinned TheTowerSDK@0.14.1 source and the current canonical Game Fundamentals domain. Published only as an externally sourced SDK statement; not promoted to VERIFIED or asserted as independently validated live-game behavior.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-049",
-        "domain": "cards-and-masteries",
-        "subject": "card.lock.swapsAreConstrainedMidRun",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.lock.swapsAreConstrainedMidRun = true.",
+        "claimId": "CLM-D01-SDK-GF-006",
+        "domain": "game-fundamentals",
+        "subject": "Orb total count ceiling",
+        "claim": "TheTowerSDK@0.14.1 records a maximum total of 14 orbs across the supported orb sources.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Corrected SDK graph mapping: node index 63; assertion 1. Raw assertion: subject=card.lock, predicate=swapsAreConstrainedMidRun, value=true. Raw provenance: origin=wiki, ref=Cards, verifiedAt=2026-08-16. This claim supersedes misattributed record CLM-D10-SDK-038.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "evidence": "The pinned SDK knowledge graph includes the orb node assertion subject=orb, predicate=maxTotal, value=14. The same source file separately records directional maxima of 11 clockwise and 3 counter-clockwise from the Orbs wiki reference; those directional assertions are corroborating context, not additional claims in this record.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Cards; raw verifiedAt 2026-08-16.",
-        "publicationDate": null,
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-10-15",
         "provenanceLimitations": [
-          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
-          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
-          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: code; source reference: SDK reference model; independent validation not recorded."
         ],
         "limitations": [
-          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
+          "The maxTotal=14 assertion is attributed to the SDK reference model and is not independently validated in the SDK source.",
+          "The directional values 11 and 3 are separate wiki-origin assertions and are not being treated as independent proof of the total by simple addition.",
+          "This claim does not define which specific unlock/source combination is required to reach the total."
         ],
         "relatedClaims": [],
-        "relationships": [],
-        "supersedesClaimIds": [
-          "CLM-D10-SDK-038"
-        ]
+        "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000065-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000099-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-039, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "reviewedAt": "2026-11-30",
+      "note": "Manually reviewed against the pinned TheTowerSDK@0.14.1 source and the current canonical Game Fundamentals domain. Published only as an externally sourced SDK statement; not promoted to VERIFIED or asserted as independently validated live-game behavior.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-050",
-        "domain": "cards-and-masteries",
-        "subject": "card.mastery.masteryValuesIndexBase",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.mastery.masteryValuesIndexBase = 0.",
+        "claimId": "CLM-D01-SDK-GF-007",
+        "domain": "game-fundamentals",
+        "subject": "Free upgrade aggregate chance ceiling",
+        "claim": "TheTowerSDK@0.14.1 records an aggregate free-upgrade chance ceiling of 90.75% (0.9075).",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Corrected SDK graph mapping: node index 65; assertion 4. Raw assertion: subject=card.mastery, predicate=masteryValuesIndexBase, value=0. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-039.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "evidence": "The pinned SDK knowledge graph includes the freeUpgrades node assertion subject=freeUpgrades, predicate=chanceCap, value=0.9075, attributed to the SDK reference model; independent validation is not recorded.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
-        "publicationDate": null,
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-10-15",
         "provenanceLimitations": [
-          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
-          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
-          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: code; source reference: SDK reference model; independent validation not recorded."
         ],
         "limitations": [
-          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
+          "This is the aggregate chance ceiling recorded by the SDK, not a claim that each of the three workshop upgrade categories individually has a 90.75% chance.",
+          "The SDK separately records that workshop chances are separate; source semantics and exact stacking behavior remain externally unverified."
         ],
         "relatedClaims": [],
-        "relationships": [],
-        "supersedesClaimIds": [
-          "CLM-D10-SDK-039"
-        ]
+        "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000065-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-040, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-051",
-        "domain": "cards-and-masteries",
-        "subject": "card.level.levelValuesIndexBase",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.level.levelValuesIndexBase = 1.",
+        "claimId": "CLM-D01-SDK-GF-008",
+        "domain": "game-fundamentals",
+        "subject": "Thorns boss-target damage cap",
+        "claim": "TheTowerSDK@0.14.1 records a Thorns damage cap of 49.5% against bosses.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Corrected SDK graph mapping: node index 65; assertion 5. Raw assertion: subject=card.level, predicate=levelValuesIndexBase, value=1. Raw provenance: origin=wiki, ref=Cards, verifiedAt=2026-08-16. This claim supersedes misattributed record CLM-D10-SDK-040.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "evidence": "The pinned SDK knowledge graph includes tower.hardCap assertion subject=thorns, predicate=hardCapVsBoss, value=0.495, attributed to the Thorn Damage wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Cards; raw verifiedAt 2026-08-16.",
-        "publicationDate": null,
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
         "provenanceLimitations": [
-          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
-          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
-          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Thorn Damage."
         ],
         "limitations": [
-          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
+          "This is the boss-target value and is intentionally kept separate from the general 99% Thorns cap.",
+          "No inference is made here about Protector penalties or other enemy classes."
         ],
         "relatedClaims": [],
-        "relationships": [],
-        "supersedesClaimIds": [
-          "CLM-D10-SDK-040"
-        ]
+        "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000066-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-008",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-041, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-052",
-        "domain": "cards-and-masteries",
-        "subject": "card.rarityGrouping.commonCount",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.commonCount = 12.",
+        "claimId": "CLM-D01-SDK-GF-009",
+        "domain": "game-fundamentals",
+        "subject": "Clockwise orb count ceiling",
+        "claim": "TheTowerSDK@0.14.1 records a maximum of 11 clockwise orbs.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Corrected SDK graph mapping: node index 66; assertion 2. Raw assertion: subject=card.rarityGrouping, predicate=commonCount, value=12. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-041.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "evidence": "The pinned SDK knowledge graph includes tower.hardCap assertion subject=orb, predicate=maxClockwise, value=11, attributed to the Orbs wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
-        "publicationDate": null,
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
         "provenanceLimitations": [
-          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
-          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
-          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Orbs."
         ],
         "limitations": [
-          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
+          "This is a directional maximum and is not interchangeable with the total orb ceiling or the counter-clockwise maximum."
         ],
         "relatedClaims": [],
-        "relationships": [],
-        "supersedesClaimIds": [
-          "CLM-D10-SDK-041"
-        ]
+        "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000066-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-009",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-042, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-053",
-        "domain": "cards-and-masteries",
-        "subject": "card.rarityGrouping.rareCount",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.rareCount = 9.",
+        "claimId": "CLM-D01-SDK-GF-010",
+        "domain": "game-fundamentals",
+        "subject": "Counter-clockwise orb count ceiling",
+        "claim": "TheTowerSDK@0.14.1 records a maximum of 3 counter-clockwise orbs.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Corrected SDK graph mapping: node index 66; assertion 3. Raw assertion: subject=card.rarityGrouping, predicate=rareCount, value=9. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-042.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "evidence": "The pinned SDK knowledge graph includes tower.hardCap assertion subject=orb, predicate=maxCounterClockwise, value=3, attributed to the Orbs wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
-        "publicationDate": null,
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
         "provenanceLimitations": [
-          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
-          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
-          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Orbs."
         ],
         "limitations": [
-          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
+          "This is a directional maximum and is not interchangeable with the total orb ceiling or the clockwise maximum."
         ],
         "relatedClaims": [],
-        "relationships": [],
-        "supersedesClaimIds": [
-          "CLM-D10-SDK-042"
-        ]
+        "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000066-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000099-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-043, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-054",
-        "domain": "cards-and-masteries",
-        "subject": "card.rarityGrouping.epicCount",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.epicCount = 11.",
+        "claimId": "CLM-D01-SDK-GF-011",
+        "domain": "game-fundamentals",
+        "subject": "Separate workshop free-upgrade chances",
+        "claim": "TheTowerSDK@0.14.1 records that Workshop free-upgrade chances are separate for the Attack, Defense, and Utility categories.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "Corrected SDK graph mapping: node index 66; assertion 4. Raw assertion: subject=card.rarityGrouping, predicate=epicCount, value=11. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-043.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "evidence": "The pinned SDK knowledge graph includes freeUpgrades assertion subject=freeUpgrades, predicate=workshopChancesAreSeparate, value=true, attributed to the Free Upgrades wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
-        "publicationDate": null,
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
         "provenanceLimitations": [
-          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
-          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
-          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Free Upgrades."
         ],
         "limitations": [
-          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
+          "This claim records separation of the three Workshop chances only; it does not specify their aggregation formula or final probability."
         ],
         "relatedClaims": [],
-        "relationships": [],
-        "supersedesClaimIds": [
-          "CLM-D10-SDK-043"
-        ]
+        "relationships": []
       }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000102-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-012",
+        "domain": "game-fundamentals",
+        "subject": "Displayed game-speed rounding",
+        "claim": "TheTowerSDK@0.14.1 records that the displayed game-speed value is rounded.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes rule.gameSpeed assertion subject=rule.gameSpeed, predicate=displayedValueIsRounded, value=true, attributed to the Game Speed wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Game Speed."
+        ],
+        "limitations": [
+          "This claim states only that the displayed value is rounded; it does not define the rounding precision or imply that displayed and effective timer speeds are equal."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000102-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-013",
+        "domain": "game-fundamentals",
+        "subject": "Base game-speed ladder ceiling",
+        "claim": "TheTowerSDK@0.14.1 records a base game-speed ladder top multiplier of 5 before the additional speed modifier lookup.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes rule.gameSpeed assertion subject=rule.gameSpeed, predicate=baseLadderTopMultiplier, value=5, attributed to the SDK reference model; independent validation is not recorded.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-10-15",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: code; source reference: SDK reference model; independent validation not recorded."
+        ],
+        "limitations": [
+          "This is the base ladder top recorded by the SDK and is kept distinct from the 6.25 nominal maximum multiplier claim.",
+          "The SDK implementation detail is not independently verified against live gameplay."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000103-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-014",
+        "domain": "game-fundamentals",
+        "subject": "Wall rebuild time reduction direction",
+        "claim": "TheTowerSDK@0.14.1 records that Wall rebuild time improves downward as its value is reduced.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes wall assertion subject=wall, predicate=rebuildImprovesDownward, value=true, attributed to the Wall wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Wall."
+        ],
+        "limitations": [
+          "This describes the direction of improvement only; the 150-second floor is stored separately."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000104-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct atomic statement despite same-subject matching. The duplicate matcher flags subject overlap, not semantic identity; exact wording and source context are retained. Published EXTERNAL-UNVERIFIED only.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-015",
+        "domain": "game-fundamentals",
+        "subject": "Shockwave frequency reduction direction",
+        "claim": "TheTowerSDK@0.14.1 records that Shockwave frequency improves downward as its interval is reduced.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes shockwave assertion subject=shockwave, predicate=frequencyImprovesDownward, value=true, attributed to the Shockwave wiki reference dated 2026-08-16.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-08-16",
+        "provenanceLimitations": [
+          "This records a statement in TheTowerSDK@0.14.1 and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; this claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only and is not asserted as the applicable game version.",
+          "SDK assertion origin: wiki; source reference: Shockwave."
+        ],
+        "limitations": [
+          "This describes the direction of improvement only; the 7-second frequency floor is stored separately."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "Reviewed as a distinct Thorns mechanic, not a duplicate of the cap claims. Source code explicitly describes Thorns as a share of enemy maximum health; retained as EXTERNAL-UNVERIFIED because SDK verification is not independent in-game validation.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-016",
+        "domain": "game-fundamentals",
+        "subject": "Thorns damage basis",
+        "claim": "TheTowerSDK@0.14.1 records that Thorns damage scales from an enemy's maximum health rather than its current health.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph includes thorns assertion subject=thorns, predicate=scalesOffMaxHealth, value=true. In the same pinned source file, the THORNS_KILL_BREAKPOINTS documentation explicitly states that Thorns deals a share of an enemy's maximum health, not its current health.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "publicationDate": "2026-10-15",
+        "provenanceLimitations": [
+          "This records the SDK's model/source statement and is not independent proof of live in-game behavior.",
+          "SDK verification is not Samantha verification; the claim remains EXTERNAL-UNVERIFIED.",
+          "SDK readAgainstVersion v28.3.0 is source context only, not the applicable game version.",
+          "Raw assertion origin is code with no independent validation recorded."
+        ],
+        "limitations": [
+          "The claim specifies the health basis only; it does not assert the complete Thorns damage formula or all target-specific modifiers.",
+          "Boss and Protector-specific behavior is retained in separate source-scoped claims and conflicts."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-006",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — EXACT_DUPLICATE / corroborating SDK occurrence. maxTotal=14 is already represented by CLM-D01-SDK-GF-006 from the orb node. Preserve this repeated assertion in staging; do not create a second canonical claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000095-assertion-007",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — EXACT_DUPLICATE / corroborating SDK occurrence. The 0.9075 free-upgrade cap is already represented by CLM-D01-SDK-GF-007."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000096-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SAME_SUBJECT_REVIEW / cross-domain. Defense-percent cap used by the eHP context belongs in Formulas and Calculations or Combat Mechanics review; do not duplicate the Game Fundamentals defense cap claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000096-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — NEW_CANDIDATE / cross-domain. The formula relationship belongs in Formulas and Calculations. Keep the formula source-scoped and review it with the complete eHP expression and Chrono Field variant."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000097-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — EXACT_DUPLICATE / corroborating source. Clockwise maximum 11 is already represented by CLM-D01-SDK-GF-009; retain the duplicate source occurrence without a second claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000097-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — EXACT_DUPLICATE / corroborating source. Counter-clockwise maximum 3 is already represented by CLM-D01-SDK-GF-010."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000097-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SAME_SUBJECT_REVIEW. The statement that directional orb counts sum to the total is arithmetic/context and is not promoted as an independent game mechanic."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SAME_SUBJECT_REVIEW / corroborating source. Boss multiplier 0.5 is numerically consistent with the already published 49.5% boss cap, but is not a separate independent cap claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SAME_SUBJECT_REVIEW / cross-domain. Breakpoint count 9 is a Thorns calculation/model detail; review with Combat Mechanics and its test evidence, not as a general fundamentals fact."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — NEW_CANDIDATE / cross-domain. Thorns kill threshold belongs in Combat Mechanics; retain as SDK model statement pending source-code/test comparison."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-005",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — INSUFFICIENT_EVIDENCE. A raw resistance condition index is an internal identifier, not a player-facing mechanic without the enum/catalog mapping."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-006",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — CONFLICT. Preserve the SDK code/reference-model value 30% for Protector Thorns penalty. Do not choose it over the separate wiki-origin 60% assertion; both require a dedicated Combat Mechanics conflict record."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-007",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — CONFLICT. Preserve the wiki-origin value 60% for Protector Thorns penalty. It conflicts with the SDK code/reference-model value 30%; no winner selected."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-008",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — INSUFFICIENT_EVIDENCE / cross-domain. Research index 123 is an internal index and does not establish a player-facing lab level or research identity by itself."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000098-assertion-009",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SAME_SUBJECT_REVIEW / cross-domain. Boss breakpoint 67 is a Thorns combat threshold; review in Combat Mechanics alongside boss-specific Thorns behavior."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000100-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — NEW_CANDIDATE / cross-domain. Health Workshop maximum level 6000 belongs in Workshop; verify against the SDK workshop table and retain table provenance."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000100-assertion-002",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — SAME_SUBJECT_REVIEW / cross-domain. The 6001 row count is a table-structure observation derived from levels 0 through 6000, not a second Workshop level-cap mechanic."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000100-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — NEW_CANDIDATE / cross-domain. Health Workshop level-zero value 5 belongs in Workshop and must be checked against the exact table row."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "Approved as a source-scoped SDK table statement only. Raw origin 'game' remains preserved and unresolved; canonical sourceType UNKNOWN is a non-mapping compatibility representation. Status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-017",
+        "domain": "game-fundamentals",
+        "subject": "Attack Speed workshop starting value",
+        "claim": "TheTowerSDK@0.14.1 records the Attack Speed workshop starting value as 1.00.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph assertion is subject=attackSpeed, predicate=workshopBase, value=1. Its provenance cites WORKSHOP_DATA (extracted workshop table), sourceVersion v28.3.0, verifiedAt 2026-08-20. The SDK source comments state that the Attack Speed values were confirmed against the extracted workshop table on 2026-08-20.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Attack Speed / WORKSHOP_DATA",
+        "sourceType": "UNKNOWN",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; WORKSHOP_DATA sourceVersion v28.3.0",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion.",
+          "This is a workshop-table value only; it does not describe the complete Attack Speed calculation after Labs, Cards, Modules, or Enhancements."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "Approved as a source-scoped SDK table statement only. Raw origin 'game' remains preserved and unresolved; canonical sourceType UNKNOWN is a non-mapping compatibility representation. Status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-018",
+        "domain": "game-fundamentals",
+        "subject": "Attack Speed workshop increment",
+        "claim": "TheTowerSDK@0.14.1 records the Attack Speed workshop increment as 0.05 per level.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph assertion is subject=attackSpeed, predicate=workshopStep, value=0.05. The SDK source comments note the underlying float32 table value reads 0.049999952 and is represented as 0.05; the assertion provenance cites WORKSHOP_DATA, sourceVersion v28.3.0, verifiedAt 2026-08-20.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Attack Speed / WORKSHOP_DATA",
+        "sourceType": "UNKNOWN",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; WORKSHOP_DATA sourceVersion v28.3.0",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion.",
+          "This is a workshop-table value only; it does not describe the complete Attack Speed calculation after Labs, Cards, Modules, or Enhancements."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "Approved as a source-scoped SDK table statement only. Raw origin 'game' remains preserved and unresolved; canonical sourceType UNKNOWN is a non-mapping compatibility representation. Status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-019",
+        "domain": "game-fundamentals",
+        "subject": "Attack Speed workshop maximum",
+        "claim": "TheTowerSDK@0.14.1 records the Attack Speed workshop maximum as 5.95.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph assertion is subject=attackSpeed, predicate=workshopMax, value=5.95. The SDK source comments note the underlying float32 table value reads 5.950000286 and is represented as 5.95; the assertion provenance cites WORKSHOP_DATA, sourceVersion v28.3.0, verifiedAt 2026-08-20.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Attack Speed / WORKSHOP_DATA",
+        "sourceType": "UNKNOWN",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; WORKSHOP_DATA sourceVersion v28.3.0",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion.",
+          "This is a workshop-table value only; it does not describe the complete Attack Speed calculation after Labs, Cards, Modules, or Enhancements."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "Approved as a source-scoped SDK table statement only. Raw origin 'game' remains preserved and unresolved; canonical sourceType UNKNOWN is a non-mapping compatibility representation. Status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-020",
+        "domain": "game-fundamentals",
+        "subject": "Attack Speed workshop levels",
+        "claim": "TheTowerSDK@0.14.1 records 99 Attack Speed workshop levels.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph assertion is subject=attackSpeed, predicate=workshopLevels, value=99. The SDK source comments distinguish 99 upgrade levels from 100 table rows including level 0 and state the highest level was independently confirmed against the extracted workshop table.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Attack Speed / WORKSHOP_DATA",
+        "sourceType": "UNKNOWN",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; WORKSHOP_DATA sourceVersion v28.3.0",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion.",
+          "This is a workshop-table value only; it does not describe the complete Attack Speed calculation after Labs, Cards, Modules, or Enhancements.",
+          "99 is the maximum upgrade level; the corresponding table has 100 rows when level 0 is included."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000102-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — EXACT_DUPLICATE / corroborating source. Nominal 6.25 multiplier is already represented by CLM-D01-SDK-GF-004."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000102-assertion-004",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — NEW_CANDIDATE. SDK model records a per-speed modifier lookup, but this implementation detail needs direct source/test review before canonical publication."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000103-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — VERSION/TERMINOLOGY REVIEW. SDK uses 'rebuildSecondsCap=150' while another assertion says 'rebuildFloorSeconds=150'. Preserve both source terms; do not silently rewrite cap to floor or create a second claim."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000104-assertion-001",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-11-30",
+      "note": "DEFER — EXACT_DUPLICATE / terminology review. The 7-second Shockwave frequency boundary is already represented by CLM-D01-SDK-GF-003; preserve source wording 'cap' separately in staging."
     }
   ]
 }
