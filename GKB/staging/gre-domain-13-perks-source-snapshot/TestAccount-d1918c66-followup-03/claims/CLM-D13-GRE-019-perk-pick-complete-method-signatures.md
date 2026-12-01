@@ -1,7 +1,7 @@
 # Claim — GRE PerkPick type #779 complete method-signature inventory
 
 - Claim ID: `CLM-D13-GRE-019`
-- Domain: `13 Perks`
+- Domain: `Perks`
 - Subject: GRE PerkPick type #779 complete method-signature inventory
 - Claim type: `OBJECTIVE`
 - Verification status: `VERIFIED (source-scoped metadata declarations only)`
