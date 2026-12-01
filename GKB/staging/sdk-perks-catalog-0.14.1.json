@@ -572,6 +572,31 @@
           }
         }
       ]
+    },
+    {
+      "domain": "Perks",
+      "exportName": "PERK_WAVE_REQUIREMENT_FORMULA",
+      "sourceRef": "thetowersdk/data#PERK_WAVE_REQUIREMENT_FORMULA",
+      "recordCount": 1,
+      "observedRecordKeys": [
+        "name",
+        "formula",
+        "notes"
+      ],
+      "records": [
+        {
+          "sourceIndex": 0,
+          "rawRecord": {
+            "name": "Perk Wave Requirement",
+            "formula": "Waves Required = (Base Waves Required - Waves Required Lab) × (1 - (Perk Wave Requirement Perk × (1 + Standard Perk Bonus / 100)))",
+            "notes": [
+              "Use the formula to find the first perk timing for each base-wave bracket.",
+              "If the result includes a decimal, round it down before multiplying by perk count.",
+              "Example: SPB 8% and 3 Perk Wave Requirement perks gives 64.8%, so (200 - 3) × (1 - 0.648) = 69.344, which floors to 69 waves."
+            ]
+          }
+        }
+      ]
     }
   ],
   "policy": {
