@@ -3,7 +3,7 @@
 **Status:** CLOSED WITH DOCUMENTED OPEN CONFLICTS  
 **Review date:** 2026-12-01  
 **Canonical branch:** `GKB`  
-**Canonical Modules claim files:** 108 before → 263 after (**+155 persisted claims**)
+**Canonical Modules claim files:** 108 before → 264 after (**+156 persisted claims**)
 
 ## Objective
 
@@ -14,18 +14,17 @@ Review GRE Domain 09 against the pinned `thetowersdk@0.14.1` source, reconcile a
 - GRE source: `TestAccount` commit `d1918c66c4a2d88656800515ef648124816680ec`
 - SDK: `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`
 - Canonical target: `GKB`
-- Last SDK publisher commit: `3b0b128350eaa425df4d0b5e7033d09054e0aa84`
-- Latest branch head after restoring the active D01 queue: `c797f9c92fc61a813a3f1cef277afee43c9866ca`
+- Final D09 publication commit: `d23f8e6e1fc429b1e85fa46e34675102a08b2f04`
 
 ## Reconciliation
 
 ### GRE
 
 - 10 claims staged.
-- 8 published: `CLM-D09-GRE-001` through `CLM-D09-GRE-008`.
-- 2 candidates remain deferred:
-  - `CLM-D09-GRE-009`: decoded constants remain a source-scoped `HYPOTHESIS`.
-  - `CLM-D09-GRE-010`: source-level merge-model discrepancy remains open.
+- 9 published: `CLM-D09-GRE-001` through `CLM-D09-GRE-009`.
+- 1 candidate remains deferred: `CLM-D09-GRE-010`, the unresolved source-level merge-model discrepancy.
+
+`CLM-D09-GRE-009` was published as `HYPOTHESIS`, not as a verified mechanic. Its values are recorded in the companion GRE Markdown and structural audit. The corresponding `GRE/1/09_modules.json` blob in the pinned snapshot is empty (0 bytes), so the claim explicitly records that limitation. The SDK's separate `module.banner.epicPityPulls=150` value is only a numeric match; the claim does not assume both fields are identical.
 
 ### SDK graph
 
@@ -47,9 +46,10 @@ The 112 unique-module catalog properties cover all 28 modules, including Gilded 
 
 ## New canonical knowledge
 
-- 155 new SDK claims persisted during this review: `CLM-D09-SDK-099` through `CLM-D09-SDK-253`. The 8 GRE claims were already present in the 108-claim starting count.
+- 156 new claims persisted during this review: 155 SDK claims and one GRE hypothesis.
 - SDK claim IDs: `CLM-D09-SDK-099` through `CLM-D09-SDK-253`.
-- Canonical claim files: 263 total, comprising 253 D09 SDK claims, 8 D09 GRE claims, and 2 legacy records.
+- GRE claim: `CLM-D09-GRE-009` (`HYPOTHESIS`).
+- Canonical claim files: 264 total, comprising 253 D09 SDK claims, 9 D09 GRE claims, and 2 legacy records.
 - All new SDK claims remain `EXTERNAL-UNVERIFIED`; no SDK declaration was promoted to Samantha `VERIFIED`.
 
 ## Conflicts
@@ -71,26 +71,24 @@ Structured register: `GKB/reports/gre-domain-09-conflict-register-2026-12-01.jso
 
 ## Implementation and validation
 
-Seven controlled SDK publisher batches succeeded. Batch 11 published the 17 merge code-model assertions:
+Seven controlled SDK publisher batches succeeded. The final SDK batch 11 published the 17 merge code-model assertions. The GRE follow-up publisher then created the one hypothesis claim and skipped the eight already-canonical GRE claims without overwriting them.
 
-- [Batch 11 publisher run](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46597633828)
-- [Origin and SDK compatibility](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46597633811)
-- [GKB PR Regression](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46597633790)
-- [GRE Structural Metadata Inventory](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46597633972)
+- [SDK merge batch 11](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46597633828)
+- [GRE hypothesis follow-up](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46598752716)
+- [Origin and SDK compatibility](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46598752710)
+- [GKB PR Regression](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46598752739)
 
-Batch 11 passed SDK assertion staging, reviewed-claim normalization, canonical publisher safeguards, full `npm run validate:gkb`, and persisted-file verification. The compatibility and regression workflows also succeeded.
+The GRE follow-up passed staging, reviewed-claim normalization, canonical publisher, record validation, retrieval validation, and the full `npm run validate:gkb` suite. Publisher result: created 1, skipped 8, rejected 0.
 
-The D01 active review queue was restored exactly from its archive: 42 decisions, byte-identical to the preserved file.
+The standalone audit report is now persisted at `GKB/reports/gre-domain-09-followup-01-integrity-audit.json`. It is **PASSED_WITH_WARNINGS** with 12,009 findings: 0 errors, 7,213 warnings, and 4,796 informational findings. The canonical audit test also passed. The full repository validator passed.
 
-The dedicated `GKB/reports/gre-domain-09-integrity-audit.json` remains empty (0 bytes). This is not reported as a successful standalone integrity audit. Full GKB validation did pass.
+The D01 active review queue remains restored exactly from its archive: 42 decisions, byte-identical to the preserved file.
 
 ## Remaining gaps
 
-- `CLM-D09-GRE-009` remains a hypothesis: decoded constants do not establish an active runtime value or applicable game build.
-- The merge-model discrepancy remains open and lacks independent game-side evidence or a third source that reconciles the complete progression costs.
-- `GKB/domains/modules-unique.json` still records `sourceRevision=main`. Its 28 identity fields match the pinned SDK commit, but effect-template and rarity-bonus content was not fully reconciled; provenance was not rewritten.
-- The standalone current-canonical integrity-audit artifact remains to be generated through an authorized existing workflow.
+- `CLM-D09-GRE-010` remains deferred because the merge-model discrepancy lacks independent game-side evidence or a third source that reconciles the complete progression costs.
+- `GKB/domains/modules-unique.json` still records `sourceRevision=main`. Its 28 unique-module identity fields match the pinned SDK commit, but effect-template and rarity-bonus content was not fully reconciled; provenance was not rewritten.
 
 ## Next priority
 
-Review the decoded GRE constants without promoting them to mechanics, seek independent evidence for the merge discrepancy, and generate the standalone canonical integrity-audit artifact. D09 should not be declared fully gap-free until those items are addressed.
+Complete a field-level comparison of `GKB/domains/modules-unique.json` against the pinned SDK templates, effect resolver, and rarity-bonus data. Update provenance only if the entire dataset matches the pinned commit. Preserve the unresolved merge conflict, then proceed to Domain 10 Cards and Masteries.
