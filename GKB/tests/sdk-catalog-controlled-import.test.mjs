@@ -41,7 +41,7 @@ assert.equal(claim.sourceRecord.reviewDecision.decision,'APPROVE');
 assert.equal(claim.applicableGameVersion,null);
 assert.throws(()=>buildCanonicalClaimFromReviewedAssertion({...claim.sourceRecord.catalogEnvelope,recordKind:'SDK_DATA_CATALOG_RECORD_ENVELOPE'},null,{...decision.canonical,decision:'DEFER'}),/APPROVE is required/);
 assert.throws(()=>importReviewedBatch({stagingRecords:staging,decisions:[{...decision,canonical:{...decision.canonical,claimId:''}}]}),/canonical.claimId is required/);
-assert.throws(()=>importReviewedBatch({stagingRecords:staging,decisions:[{...decision,canonical:{...decision.canonical,verificationStatus:'VERIFIED'}}]}),/VERIFIED requires explicit review evidence/);
+assert.throws(()=>importReviewedBatch({stagingRecords:staging,decisions:[{...decision,canonical:{...decision.canonical,verificationStatus:'VERIFIED',evidence:null}}]}),/VERIFIED requires explicit review evidence/);
 
 console.log(JSON.stringify({
  test:'Samantha GKB reviewed SDK catalog ingestion',
