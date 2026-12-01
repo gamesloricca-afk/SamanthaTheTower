@@ -1,0 +1,144 @@
+{
+  "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-12-01"
+  },
+  "counts": {
+    "claimsParsed": 4,
+    "sourcesParsed": 1,
+    "conflictsParsed": 0,
+    "recordsStaged": 4,
+    "invalid": 0,
+    "unmappedDomain": 0,
+    "missingSource": 0,
+    "unresolvedConflictReference": 0,
+    "unresolvedClaimConflictReference": 0,
+    "unknownFields": 0,
+    "rawSourceRecordsPreserved": 5,
+    "pending": 4,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "preIngestionMatchCounts": {
+      "NEW_CANDIDATE": 4,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "preIngestionMatchComparisons": 46
+  },
+  "duplicateIds": [],
+  "unmappedDomainRecords": [],
+  "unresolvedSourceReferences": [],
+  "unresolvedConflictReferences": [],
+  "unresolvedClaimConflictReferences": [],
+  "unknownFieldRecords": [],
+  "unknownFieldDetection": "TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records",
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 4,
+      "comparableCount": 4,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 4619,
+      "batchIndexing": true,
+      "candidateComparisons": 46,
+      "naiveComparisonCount": 18482,
+      "indexBucketCounts": {
+        "exact": 4578,
+        "subject": 4425,
+        "tokens": 7289
+      },
+      "counts": {
+        "NEW_CANDIDATE": 4,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D13-GRE-007",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks type #778 property accessor declarations",
+        "claim": "The GRE metadata export declares four properties on Perks type #778: `PerkOptionQuantity`, `LastWaveToPick`, `NextWaveToPick`, and `AllPerksMaxed`. Their property records contain getter method indices 6821, 6822, 6823, and 6824 respectively; all four setter method indices are null.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "d04c9d08d9f091ee0077ec88cc1e357214ba900db89065043fcb2abb32976d54"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 20
+      },
+      {
+        "incomingId": "CLM-D13-GRE-008",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE PerkPick type #779 field and property declarations",
+        "claim": "The GRE metadata export declares two fields on PerkPick type #779, named `wave` and `perk`, and two properties, named `Wave` and `Perk`. The `Wave` property has getter/setter methods `get_Wave` and `set_Wave`; the `Perk` property has `get_Perk` and `set_Perk`. The export also lists a parameterless constructor and a constructor with parameters `wave:System.Int32` and `perk:System.Int32`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "4d63c43fc9c676ce145178d7a39c2e5a779c269b508d92cd1e5aba18ad0f0f55"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      },
+      {
+        "incomingId": "CLM-D13-GRE-009",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks type #778 selected UI and state field-name inventory",
+        "claim": "The GRE export lists the following selected UI and state field names on Perks type #778: `main`, `lab`, `perksPanel`, `newPerksContainer`, `autoPickPerkContainer`, `choicesPanel`, `autoPickOrder`, `perkLevel`, `perkMaxLevel`, `perkBenefitUpBase`, `perkBenefitUpIncrease`, `perkBenefitDown`, `perkDescription`, `perkActiveDescription`, `perkIcon`, and `optionIndex`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "6bdc8e7353aec4d21fe291a98a51cb54a8a5e6ff6235b9fe4b5a67c34db5549d"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 13
+      },
+      {
+        "incomingId": "CLM-D13-GRE-010",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks type #778 declared method-name inventory",
+        "claim": "The GRE export lists 39 method declarations for Perks type #778. The declared names, grouped by their names in the metadata, are:\n\n- Accessors: `get_PerkOptionQuantity`, `get_LastWaveToPick`, `get_NextWaveToPick`, `get_AllPerksMaxed`.\n- Setup and panel methods: `Initialize`, `LanguageUpdate`, `LabUpdate`, `ResetPerks`, `UpdatePerksDescription`, `PerksPanelOpen`, `PerksPanelClose`, `PerksPanelUpdate`.\n- Choice-panel methods: `FirstPerkChoicePanelOpen`, `TradeOffChoicePanelOpen`, `BanPerksPanelOpen`, `AutoPickPerksPanelOpen`, `ChoicesPerkPanelOpen`, `ChoicesPerkPanelClose`, `SetBannedPerksInAutoPickList`, `ChoicesPanelUpdate`, `MainButtonUpdate`.\n- Benefit, wave, and selection names: `PerkBenefitUp`, `PerkBenefitDown`, `ApplyWaveBenefit`, `GetTotalWavesUntil`, `GetNewRandomPerks`, `ApplyStartTradeOff`, `SelectOption`, `SelectPerkInChoices`, `RemovePerkInSlot`.\n- Auto-pick and Ultimate Weapon selection names: `ToggleAutoPickPerk`, `AutoPickPerk`, `AllUltimateWeaponsUnlocked`, `GetSeededRandomUWIndex`, `AssignRandomUWByIndex`, `AutoPickOrderUp`, `AutoPickOrderDown`.\n- Resume and constructor: `CheckForPerksOnResumeRound`, `.ctor`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "29cc06a86b4df4f4a5ae8ba1bbe22ab2d9db25e0f37058b636bf838303aa8e15"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    ]
+  },
+  "limitations": [
+    "GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.",
+    "All source types remain UNKNOWN until attribution is explicitly reviewed.",
+    "Game version, SDK version, metadata version, publication date, and retrieval date remain separate.",
+    "Conflicting source statements remain separate; no source is ranked or selected.",
+    "This report validates staged Markdown records, not live-game mechanics."
+  ],
+  "status": "STAGED"
+}

@@ -1,0 +1,106 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T01:26:13.307Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 4,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-007",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-007.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-007",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks type #778 property accessor declarations",
+        "claim": "The GRE metadata export declares four properties on Perks type #778: PerkOptionQuantity, LastWaveToPick, NextWaveToPick, and AllPerksMaxed. Their property records contain getter method indices 6821, 6822, 6823, and 6824 respectively; all four setter method indices are null.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "d04c9d08d9f091ee0077ec88cc1e357214ba900db89065043fcb2abb32976d54"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 12
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-008",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-008.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-008",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE PerkPick type #779 field and property declarations",
+        "claim": "The GRE metadata export declares two fields on PerkPick type #779, named wave and perk, and two properties, named Wave and Perk. The Wave property has getter/setter methods get_Wave and set_Wave; the Perk property has get_Perk and set_Perk. The export also lists a parameterless constructor and a constructor with parameters wave:System.Int32 and perk:System.Int32.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "4d63c43fc9c676ce145178d7a39c2e5a779c269b508d92cd1e5aba18ad0f0f55"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-009",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-009.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-009",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks type #778 selected UI and state field-name inventory",
+        "claim": "The GRE export lists the following selected UI and state field names on Perks type #778: main, lab, perksPanel, newPerksContainer, autoPickPerkContainer, choicesPanel, autoPickOrder, perkLevel, perkMaxLevel, perkBenefitUpBase, perkBenefitUpIncrease, perkBenefitDown, perkDescription, perkActiveDescription, perkIcon, and optionIndex.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "6bdc8e7353aec4d21fe291a98a51cb54a8a5e6ff6235b9fe4b5a67c34db5549d"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 9
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-010",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-010.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-010",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks type #778 declared method-name inventory",
+        "claim": "The GRE export lists 39 method declarations for Perks type #778: get_PerkOptionQuantity, get_LastWaveToPick, get_NextWaveToPick, get_AllPerksMaxed, Initialize, LanguageUpdate, LabUpdate, ResetPerks, UpdatePerksDescription, PerkBenefitUp, PerkBenefitDown, PerksPanelOpen, PerksPanelClose, PerksPanelUpdate, FirstPerkChoicePanelOpen, TradeOffChoicePanelOpen, BanPerksPanelOpen, AutoPickPerksPanelOpen, ChoicesPerkPanelOpen, ChoicesPerkPanelClose, SetBannedPerksInAutoPickList, ChoicesPanelUpdate, MainButtonUpdate, ApplyWaveBenefit, GetTotalWavesUntil, ToggleAutoPickPerk, AutoPickPerk, AllUltimateWeaponsUnlocked, GetSeededRandomUWIndex, AssignRandomUWByIndex, GetNewRandomPerks, ApplyStartTradeOff, SelectOption, SelectPerkInChoices, RemovePerkInSlot, AutoPickOrderUp, AutoPickOrderDown, CheckForPerksOnResumeRound, and .ctor.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "a71cdd537a2851b462c15f1dae9b0225ef92e235f7e0cf46392db28e58ec9a53"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      }
+    }
+  ]
+}
