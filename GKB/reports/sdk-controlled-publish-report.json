@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-12-01T00:40:04.301Z",
+  "publishedAt": "2026-12-01T00:41:56.751Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 20,
+    "created": 18,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,341 +13,19 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D20-SDK-001",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-001.json",
+      "claimId": "CLM-D14-SDK-015",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-015.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-001",
+        "incomingId": "CLM-D14-SDK-015",
         "domainCandidates": [
-          "experimental-and-community-knowledge"
+          "relics"
         ],
-        "subject": "dissonance.typeCount",
-        "claim": "The pinned SDK Dissonance model represents four selectable dissonance types: Attack, Defense, Utility, and Ultimate Weapon.",
+        "subject": "relic.publishedTotals.percentStatsCompared",
+        "claim": "The pinned SDK relic reconciliation compares 25 stat fields between published totals and the SDK template catalog.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "bd0aa192541ab71650e94ac83c4ecc0b201982e2fd5ebdded00f9fc770ca1612"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 0
-      }
-    },
-    {
-      "index": 1,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-002",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-002.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-002",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.noneEnumValue",
-        "claim": "The pinned SDK Dissonance enum assigns value 0 to `None`, before the four selectable types.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "e42d5c0213efd858cac015c0eb59e66be2963cfeb182b7cf2182728961151066"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 1
-      }
-    },
-    {
-      "index": 2,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-003",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-003.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-003",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.echoLabCount",
-        "claim": "The pinned SDK lab catalog contains four Dissonant Echo lab entries.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "aa71ca7327821bb6dd2e8d6a5b61c1df01764202e81b678e88a4c64c06829f92"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 2
-      }
-    },
-    {
-      "index": 3,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-004",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-004.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-004",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.unlockTier",
-        "claim": "The pinned SDK's community-guide source records Dissonance unlocking at Tier 4.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "b0cb33d83c51a52824c25f0cd588c74b9c43c4edd7b52eb122b28889120b6bdb"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 3
-      }
-    },
-    {
-      "index": 4,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-005",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-005.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-005",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.unlockWave",
-        "claim": "The pinned SDK's community-guide source records Dissonance unlocking at Wave 90.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "77245060ab61761783deaf9454f58bb571d2671695ab45670d241752261685db"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 4
-      }
-    },
-    {
-      "index": 5,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-006",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-006.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-006",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.boost.exponent",
-        "claim": "The pinned SDK Dissonance boost curve uses an exponent of 1.75.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "6216d0feca9fbe7eb489e2a62797419c00f0332e370e61b9ad184bf1eda88e73"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 5
-      }
-    },
-    {
-      "index": 6,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-007",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-007.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-007",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.boost.maxTierIndex",
-        "claim": "The pinned SDK Dissonance boost model uses 25 as its maximum accepted tier index boundary.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "0805e5520aecc0873ef36046bb42886dc973297916183da62da948b210370a4f"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 6
-      }
-    },
-    {
-      "index": 7,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-008",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-008.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-008",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.boost.capWave",
-        "claim": "The pinned SDK Dissonance boost model caps wave progress at Wave 5,000.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "f5b362d307eb1f0e3a37b1ed0c6cedc95a4ecd6ea568420077da2883553843b1"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 7
-      }
-    },
-    {
-      "index": 8,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-009",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-009.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-009",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.Attack.boostsStat",
-        "claim": "The pinned SDK maps the Attack Dissonance type to a damage boost.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "66da4b502a32fd34d70688a7f7458f2e0c554d2c49d37b8d699855cfcc090fc5"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 8
-      }
-    },
-    {
-      "index": 9,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-010",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-010.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-010",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.Defense.boostsStat",
-        "claim": "The pinned SDK maps the Defense Dissonance type to a health boost.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "085049f5ea1481995f2a7d36de37a95cfe812b78effd4706b1c51e88955c2f7f"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 9
-      }
-    },
-    {
-      "index": 10,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-011",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-011.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-011",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.Utility.boostsStat",
-        "claim": "The pinned SDK maps the Utility Dissonance type to a coin boost.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "6194655bd8812ca0dbe163244bd8427f3e0bcc57214609cfedfe87e4e5e3996f"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 10
-      }
-    },
-    {
-      "index": 11,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-012",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-012.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-012",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.UltimateWeapon.boostsStat",
-        "claim": "The pinned SDK maps the Ultimate Weapon Dissonance type to an Ultimate Weapon damage boost.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "953aa5dcba16e333eba2b0a2158c0cdfadff83de4690c713bdb24448da82db21"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 11
-      }
-    },
-    {
-      "index": 12,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-013",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-013.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-013",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.Attack.echoResearchIndex",
-        "claim": "The pinned SDK maps the Attack Dissonant Echo lab to research index 239.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "d3cff132a16d8b7b92040b812fc153a584d3c62c18c97a263ecea1a9b6c80b04"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 12
-      }
-    },
-    {
-      "index": 13,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-014",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-014.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-014",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.Defense.echoResearchIndex",
-        "claim": "The pinned SDK maps the Defense Dissonant Echo lab to research index 240.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "bbf753ca1e060dc137ff76247095aff13bf651bc16795d2ea2d58af5559a541b"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 13
-      }
-    },
-    {
-      "index": 14,
-      "status": "CREATED",
-      "claimId": "CLM-D20-SDK-015",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-015.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-015",
-        "domainCandidates": [
-          "experimental-and-community-knowledge"
-        ],
-        "subject": "dissonance.Utility.echoResearchIndex",
-        "claim": "The pinned SDK maps the Utility Dissonant Echo lab to research index 238.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "8254ee2c585bce75f4f0979d7005426880ef216f06209c4c9e72cd8342720e4b"
+          "relics": "14784189c234557180bc91699257cc93d8e1852a366b1b24b8b838026051cff3"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -356,67 +34,67 @@
       }
     },
     {
-      "index": 15,
+      "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D20-SDK-016",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-016.json",
+      "claimId": "CLM-D14-SDK-016",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-016.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-016",
+        "incomingId": "CLM-D14-SDK-016",
         "domainCandidates": [
-          "experimental-and-community-knowledge"
+          "relics"
         ],
-        "subject": "dissonance.UltimateWeapon.echoResearchIndex",
-        "claim": "The pinned SDK maps the Ultimate Weapon Dissonant Echo lab to research index 241.",
+        "subject": "relic.publishedTotals.statsInDisagreement",
+        "claim": "The pinned SDK relic reconciliation records 13 stat fields in disagreement before resolved-name joining.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "a0688d57ed88c5e36e746616b60248d3e5a9ee4bd43e3cd66abed33f4e0fc17e"
+          "relics": "b3a1ce38fda72635f9e3d7bd3f9df915c277200ea1b54787892b0f391636a2bc"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 10
+        "candidateComparisons": 15
       }
     },
     {
-      "index": 16,
+      "index": 2,
       "status": "CREATED",
-      "claimId": "CLM-D20-SDK-017",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-017.json",
+      "claimId": "CLM-D14-SDK-017",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-017.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-017",
+        "incomingId": "CLM-D14-SDK-017",
         "domainCandidates": [
-          "experimental-and-community-knowledge"
+          "relics"
         ],
-        "subject": "dissonance.echo.benefitPerLevel",
-        "claim": "The pinned SDK Dissonant Echo model adds 0.005 (0.5%) benefit per lab level.",
+        "subject": "relic.publishedTotals.statsAgreeing",
+        "claim": "The pinned SDK relic reconciliation records nine stat fields agreeing before resolved-name joining.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "194f86c38532466fc58253096e8c627492cda8df2df0167ff7bf13a6d509c39d"
+          "relics": "d0656ecd8277b77a2632c3706544cb5030a53067b60d2ee0114470fa2af3f338"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 16
+        "candidateComparisons": 7
       }
     },
     {
-      "index": 17,
+      "index": 3,
       "status": "CREATED",
-      "claimId": "CLM-D20-SDK-018",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-018.json",
+      "claimId": "CLM-D14-SDK-018",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-018.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-018",
+        "incomingId": "CLM-D14-SDK-018",
         "domainCandidates": [
-          "experimental-and-community-knowledge"
+          "relics"
         ],
-        "subject": "dissonance.echo.maxBenefit",
-        "claim": "The pinned SDK Dissonant Echo model caps the lab benefit at 0.105 (10.5%).",
+        "subject": "relic.publishedTotals.nameMismatchCount",
+        "claim": "The pinned SDK relic reconciliation records three name mismatches in the initial comparison.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "f97ba3196e6af8a899fc7f29e967b6dc1830afd40c982cfd3be0658082f5f5fd"
+          "relics": "1b51deb3aa64b7bfe7688c90fb6087099dd93f3076fee2365e4b11aee8806e83"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -425,21 +103,21 @@
       }
     },
     {
-      "index": 18,
+      "index": 4,
       "status": "CREATED",
-      "claimId": "CLM-D20-SDK-019",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-019.json",
+      "claimId": "CLM-D14-SDK-019",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-019.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-019",
+        "incomingId": "CLM-D14-SDK-019",
         "domainCandidates": [
-          "experimental-and-community-knowledge"
+          "relics"
         ],
-        "subject": "dissonance.echoTierRange.includesTiersAbove",
-        "claim": "The pinned SDK Dissonant Echo model includes progress from tiers above the tier currently being evaluated.",
+        "subject": "relic.publishedTotals.publishedTotalsReadOn",
+        "claim": "The pinned SDK records that the published relic totals were read on 2026-08-20.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "8552414d713ec47696f4363aafd26640e1733a24e3124ff2f660e8103b969576"
+          "relics": "40d2b0853bd6a57a6f765030a00c55fba87e3030bd43ddec059467b09e373d67"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
@@ -448,26 +126,302 @@
       }
     },
     {
-      "index": 19,
+      "index": 5,
       "status": "CREATED",
-      "claimId": "CLM-D20-SDK-020",
-      "domain": "experimental-and-community-knowledge",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-SDK-020.json",
+      "claimId": "CLM-D14-SDK-020",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-020.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D20-SDK-020",
+        "incomingId": "CLM-D14-SDK-020",
         "domainCandidates": [
-          "experimental-and-community-knowledge"
+          "relics"
         ],
-        "subject": "dissonance.echoTierRange.includesCurrentTier",
-        "claim": "The pinned SDK Dissonant Echo model excludes the current tier from its own Echo calculation.",
+        "subject": "relic.publishedTotals.templateSumEverBelowPublished",
+        "claim": "The pinned SDK reconciliation records that the summed relic template values were below the published total for at least one compared stat.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "experimental-and-community-knowledge": "8b7847ba6bceba55e7c1a042e229a687e3f519992ee12375d2528afa2ccaccfd"
+          "relics": "d533f8e5b599b91d620652e7ecc8b1dee4526bf28e96262ee6992f62e524521a"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
         "candidateComparisons": 19
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-021",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-021.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-021",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.publishedTotals.statsWherePublishedIsHigher",
+        "claim": "The pinned SDK reconciliation records one stat where the published total is higher than the SDK template sum.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "fb4088212f198b80dd6292a7ee2af9f1a517558d0275d012f907e804fc132649"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 20
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-022",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-022.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-022",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.publishedTotals.templatesMatchGameCatalogOnEveryStat",
+        "claim": "The pinned SDK contains a game-origin assertion that relic templates match the game catalog on every stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "ab65127b2fd62e4c115b32c83da90be6d46844a0438ff502cc920609f6f82f43"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 21
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-023",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-023.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-023",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.labSpeed.publishedTotalPercent",
+        "claim": "The pinned SDK's community-published relic totals record Lab Speed at 79%.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "afac167b55eff75362a49420b6ca3032419b889d7efcde0145bcf72c2a78f321"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 22
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-024",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-024.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-024",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.labSpeed.publishedTotalPercentPreviously",
+        "claim": "The pinned SDK reconciliation records a previous published Lab Speed total of 71%.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "19e0a8cf02e75d935df7904d38ff677072bc8092124991189f6d9e78184b6317"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 23
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-025",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-025.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-025",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.labSpeed.templateSumPercent",
+        "claim": "The pinned SDK relic template catalog sums Lab Speed relic values to 92%.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "13ba644d8dee7d8565d9276ea48be56a923898a72563cbf400c004ba45fc2e59"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 24
+      }
+    },
+    {
+      "index": 11,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-026",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-026.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-026",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.publishedTotals.statsInDisagreementResolvedJoin",
+        "claim": "After resolving relic names across the compared sources, the pinned SDK reconciliation records 15 stat fields in disagreement.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "4f32bdaf35eb3e29047ab8918e9446c152147ccdb39b8ca0d0bf4639299bee4b"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 25
+      }
+    },
+    {
+      "index": 12,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-027",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-027.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-027",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.publishedTotals.statsAgreeingResolvedJoin",
+        "claim": "After resolving relic names across the compared sources, the pinned SDK reconciliation records ten stat fields agreeing.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "94ef39dbcff1cfceb5d879218d09f0b46e9d54dabc424fb3ac4bcb6154eed783"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-028",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-028.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-028",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.publishedTotals.explainedByRarityFilter",
+        "claim": "The pinned SDK reconciliation records that the observed published-total discrepancies are not explained by a rarity filter.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "e5cee9dca9814234601ecc8113d5a0f01285b2e4f9229414cf9cfd337b4a700f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 27
+      }
+    },
+    {
+      "index": 14,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-029",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-029.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-029",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.publishedTotals.sheetRelicCount",
+        "claim": "The pinned SDK's community-sheet comparison records 299 relic entries in the sheet.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "b357a9958e07ca606d8296faab12f5e50157142ee974892559188ab28f584c7f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 28
+      }
+    },
+    {
+      "index": 15,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-030",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-030.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-030",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.publishedTotals.sheetDisagreementsBelowCutoff",
+        "claim": "The pinned SDK sheet comparison records zero disagreements below its comparison cutoff.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "3474bb4298a2259573f74f90218f168be6ffd4420ffb675a62b2d93e5d34609f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 29
+      }
+    },
+    {
+      "index": 16,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-031",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-031.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-031",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.publishedTotals.sheetDisagreementsAtOrAboveCutoff",
+        "claim": "The pinned SDK sheet comparison records 25 disagreements at or above its comparison cutoff.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "c919772914f14c1144a9883bf92c61a9554ed5eb43f6482ced474d1e26c3472a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 30
+      }
+    },
+    {
+      "index": 17,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-032",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-032.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-032",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.publishedTotals.templateSumIncludesUnreleased",
+        "claim": "The pinned SDK reconciliation records that its relic template sum includes unreleased relic entries.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "f0630cf2c227a6a32ec2d0918ef4b4c60447c0fcf82419a5b9288acc64eeff5f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 31
       }
     }
   ]

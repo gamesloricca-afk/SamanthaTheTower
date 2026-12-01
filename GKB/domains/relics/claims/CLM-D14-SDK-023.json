@@ -1,0 +1,184 @@
+{
+  "claimId": "CLM-D14-SDK-023",
+  "domain": "relics",
+  "subject": "relic.labSpeed.publishedTotalPercent",
+  "claim": "The pinned SDK's community-published relic totals record Lab Speed at 79%.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "CONFLICTING",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "SDK assertion sdk-graph-node-000215-assertion-009 records relic.labSpeed.publishedTotalPercent=79. Raw source origin=wiki; raw source reference=Relics published totals, Lab Speed row; verifiedAt=2026-08-20; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+        "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+        "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "Relics",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-18",
+      "rawOrigin": "wiki",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "wiki"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D14-SDK-025"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "The SDK's code-origin template sum for Lab Speed is 92%; retain both source values without selecting a winner."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "relic.labSpeed",
+      "predicate": "publishedTotalPercent",
+      "value": 79,
+      "provenance": {
+        "origin": "wiki",
+        "ref": "Relics",
+        "section": "Using Relics",
+        "verifiedAt": "2026-08-18",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "verified_here"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000215-assertion-009",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000215",
+      "sourceNodeId": "relic.publishedTotals",
+      "sourceAssertionIndex": 8,
+      "subject": "relic.labSpeed",
+      "predicate": "publishedTotalPercent",
+      "value": 79,
+      "claimPreview": "publishedTotalPercent = 79",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "verified_here",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "contradicted",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-12-01",
+        "sdkSourceReference": "Relics",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-18",
+        "rawOrigin": "wiki",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "wiki"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "relic.labSpeed",
+        "predicate": "publishedTotalPercent",
+        "value": 79,
+        "provenance": {
+          "origin": "wiki",
+          "ref": "Relics",
+          "section": "Using Relics",
+          "verifiedAt": "2026-08-18",
+          "readAgainstVersion": "v28.3.0"
+        },
+        "verification": "verified_here"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "PRESERVE CONFLICT — publish only with explicit conflict metadata and both source values retained.",
+      "claimId": "CLM-D14-SDK-023",
+      "domain": "relics",
+      "subject": "relic.labSpeed.publishedTotalPercent",
+      "claim": "The pinned SDK's community-published relic totals record Lab Speed at 79%.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "CONFLICTING",
+      "applicableGameVersion": null,
+      "evidence": "SDK assertion sdk-graph-node-000215-assertion-009 records relic.labSpeed.publishedTotalPercent=79. Raw source origin=wiki; raw source reference=Relics published totals, Lab Speed row; verifiedAt=2026-08-20; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+      "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+        "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+        "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+      ],
+      "limitations": [
+        "The SDK's code-origin template sum for Lab Speed is 92%; retain both source values without selecting a winner."
+      ],
+      "relatedClaims": [
+        "CLM-D14-SDK-025"
+      ],
+      "relationships": [],
+      "conflict": {
+        "conflictId": "GKB-CONFLICT-D14-RELIC-LABSPEED-TOTAL-001",
+        "relatedClaimIds": [
+          "CLM-D14-SDK-025"
+        ],
+        "status": "OPEN",
+        "note": "The SDK preserves a community-published Lab Speed total of 79% and a code-origin template sum of 92%. Both values remain open; no source is selected as the winner."
+      }
+    }
+  },
+  "conflict": {
+    "conflictId": "GKB-CONFLICT-D14-RELIC-LABSPEED-TOTAL-001",
+    "relatedClaimIds": [
+      "CLM-D14-SDK-025"
+    ],
+    "status": "OPEN",
+    "note": "The SDK preserves a community-published Lab Speed total of 79% and a code-origin template sum of 92%. Both values remain open; no source is selected as the winner."
+  }
+}
