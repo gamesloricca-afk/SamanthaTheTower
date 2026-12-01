@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   publish-reviewed-sdk-batch:
-    if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && !contains(github.event.head_commit.added, 'GKB/staging/sdk-review-batches/research-catalog/READY.json') && !contains(github.event.head_commit.modified, 'GKB/staging/sdk-review-batches/research-catalog/READY.json')) }}
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && !contains(github.event.head_commit.message, 'queue reviewed Research SDK catalog batches')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
@@ -105,7 +105,7 @@ jobs:
           NODE
 
   publish-research-sdk-catalog:
-    if: ${{ github.event_name == 'push' && (contains(github.event.head_commit.added, 'GKB/staging/sdk-review-batches/research-catalog/READY.json') || contains(github.event.head_commit.modified, 'GKB/staging/sdk-review-batches/research-catalog/READY.json')) }}
+    if: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, 'queue reviewed Research SDK catalog batches') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     steps:
