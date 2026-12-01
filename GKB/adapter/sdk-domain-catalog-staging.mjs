@@ -92,7 +92,10 @@ async function main() {
     { domain: 'Workshop', exportName: 'getWorkshopStatDefinitions()', sourceRef: 'thetowersdk/data#getWorkshopStatDefinitions', records: workshop },
     { domain: 'Cards and Masteries', exportName: 'CARD_TEMPLATES', sourceRef: 'thetowersdk/data#CARD_TEMPLATES', records: data.CARD_TEMPLATES },
     { domain: 'Perks', exportName: 'ALL_PERKS', sourceRef: 'thetowersdk/data#ALL_PERKS', records: data.ALL_PERKS },
-    { domain: 'Perks', exportName: 'PERK_LABS', sourceRef: 'thetowersdk/data#PERK_LABS', records: data.PERK_LABS }
+    { domain: 'Perks', exportName: 'PERK_LABS', sourceRef: 'thetowersdk/data#PERK_LABS', records: data.PERK_LABS },
+    { domain: 'Perks', exportName: 'PERK_CHOICE_FACTS', sourceRef: 'thetowersdk/data#PERK_CHOICE_FACTS', records: data.PERK_CHOICE_FACTS },
+    { domain: 'Perks', exportName: 'STANDARD_PERK_MATH_FACTS', sourceRef: 'thetowersdk/data#STANDARD_PERK_MATH_FACTS', records: data.STANDARD_PERK_MATH_FACTS },
+    { domain: 'Perks', exportName: 'RANDOM_UW_PERK_STATS', sourceRef: 'thetowersdk/data#RANDOM_UW_PERK_STATS', records: data.RANDOM_UW_PERK_STATS }
   ];
   const report = buildSdkDomainCatalogStaging({
     catalogs: catalogSpecs,
