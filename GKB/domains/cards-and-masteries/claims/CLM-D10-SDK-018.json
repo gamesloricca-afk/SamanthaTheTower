@@ -1,0 +1,209 @@
+{
+  "claimId": "CLM-D10-SDK-018",
+  "domain": "cards-and-masteries",
+  "subject": "card.is",
+  "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Intro Sprint (id is) lists rarity rare; card levelType flat with levelValues [20, 30, 40, 50, 60, 80, 100]; and masteryName \"Warp Speed\", masteryType multi, with masteryValues [1.8, 3.6, 5.4, 7.2, 9, 10.8, 12.6, 14.4, 16.2, 18].",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 17, raw record id=is, name=Intro Sprint, rarity=rare, levelType=flat, levelValues=[20,30,40,50,60,80,100], masteryName=\"Warp Speed\", masteryType=multi, masteryValues=[1.8,3.6,5.4,7.2,9,10.8,12.6,14.4,16.2,18]. The complete raw record is preserved in sourceRecord.",
+      "limitations": [
+        "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+        "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+        "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+        "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Cards and Masteries",
+      "sdkCatalogExport": "CARD_TEMPLATES",
+      "sdkCatalogSourceRef": "thetowersdk/data#CARD_TEMPLATES",
+      "sdkCatalogSourceIndex": 17
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+    "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "id": "is",
+      "name": "Intro Sprint",
+      "description": "Waves increment by 10 for the first x waves or up to your highest wave, and no coins are earned during Intro Sprint",
+      "rarity": "rare",
+      "levelType": "flat",
+      "levelValues": [
+        20,
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "masteryName": "Warp Speed",
+      "masteryDescription": "Dramatically increase how many waves Intro Sprint stays active",
+      "masteryType": "multi",
+      "masteryValues": [
+        1.8,
+        3.6,
+        5.4,
+        7.2,
+        9,
+        10.8,
+        12.6,
+        14.4,
+        16.2,
+        18
+      ]
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0018",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Cards and Masteries",
+        "exportName": "CARD_TEMPLATES",
+        "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+        "sourceIndex": 17,
+        "rawRecord": {
+          "id": "is",
+          "name": "Intro Sprint",
+          "description": "Waves increment by 10 for the first x waves or up to your highest wave, and no coins are earned during Intro Sprint",
+          "rarity": "rare",
+          "levelType": "flat",
+          "levelValues": [
+            20,
+            30,
+            40,
+            50,
+            60,
+            80,
+            100
+          ],
+          "masteryName": "Warp Speed",
+          "masteryDescription": "Dramatically increase how many waves Intro Sprint stays active",
+          "masteryType": "multi",
+          "masteryValues": [
+            1.8,
+            3.6,
+            5.4,
+            7.2,
+            9,
+            10.8,
+            12.6,
+            14.4,
+            16.2,
+            18
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0018",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Cards and Masteries",
+        "exportName": "CARD_TEMPLATES",
+        "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+        "sourceIndex": 17,
+        "rawRecord": {
+          "id": "is",
+          "name": "Intro Sprint",
+          "description": "Waves increment by 10 for the first x waves or up to your highest wave, and no coins are earned during Intro Sprint",
+          "rarity": "rare",
+          "levelType": "flat",
+          "levelValues": [
+            20,
+            30,
+            40,
+            50,
+            60,
+            80,
+            100
+          ],
+          "masteryName": "Warp Speed",
+          "masteryDescription": "Dramatically increase how many waves Intro Sprint stays active",
+          "masteryType": "multi",
+          "masteryValues": [
+            1.8,
+            3.6,
+            5.4,
+            7.2,
+            9,
+            10.8,
+            12.6,
+            14.4,
+            16.2,
+            18
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — approve the exact raw CARD_TEMPLATES record as an EXTERNAL-UNVERIFIED SDK catalog fact. Preserve all values and unknown fields in sourceRecord; do not infer live-game behavior or normalize units.",
+      "claimId": "CLM-D10-SDK-018",
+      "domain": "cards-and-masteries",
+      "subject": "card.is",
+      "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Intro Sprint (id is) lists rarity rare; card levelType flat with levelValues [20, 30, 40, 50, 60, 80, 100]; and masteryName \"Warp Speed\", masteryType multi, with masteryValues [1.8, 3.6, 5.4, 7.2, 9, 10.8, 12.6, 14.4, 16.2, 18].",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 17, raw record id=is, name=Intro Sprint, rarity=rare, levelType=flat, levelValues=[20,30,40,50,60,80,100], masteryName=\"Warp Speed\", masteryType=multi, masteryValues=[1.8,3.6,5.4,7.2,9,10.8,12.6,14.4,16.2,18]. The complete raw record is preserved in sourceRecord.",
+      "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+        "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+        "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+        "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+      ],
+      "limitations": [
+        "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+        "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

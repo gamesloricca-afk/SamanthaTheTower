@@ -1,0 +1,209 @@
+{
+  "claimId": "CLM-D10-SDK-006",
+  "domain": "cards-and-masteries",
+  "subject": "card.cash",
+  "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Cash (id cash) lists rarity common; card levelType multi with levelValues [1.2, 1.4, 1.6, 1.8, 2, 2.2, 2.4]; and masteryName \"Elite Farming\", masteryType percent, with masteryValues [0.4, 0.8, 1.2, 1.6, 2, 2.24, 2.8, 3.2, 3.6, 4].",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 5, raw record id=cash, name=Cash, rarity=common, levelType=multi, levelValues=[1.2,1.4,1.6,1.8,2,2.2,2.4], masteryName=\"Elite Farming\", masteryType=percent, masteryValues=[0.4,0.8,1.2,1.6,2,2.24,2.8,3.2,3.6,4]. The complete raw record is preserved in sourceRecord.",
+      "limitations": [
+        "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+        "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+        "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+        "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Cards and Masteries",
+      "sdkCatalogExport": "CARD_TEMPLATES",
+      "sdkCatalogSourceRef": "thetowersdk/data#CARD_TEMPLATES",
+      "sdkCatalogSourceIndex": 5
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+    "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "id": "cash",
+      "name": "Cash",
+      "description": "Increase all cash earned by x",
+      "rarity": "common",
+      "levelType": "multi",
+      "levelValues": [
+        1.2,
+        1.4,
+        1.6,
+        1.8,
+        2,
+        2.2,
+        2.4
+      ],
+      "masteryName": "Elite Farming",
+      "masteryDescription": "Adds a chance for Elites to drop Reroll Dice",
+      "masteryType": "percent",
+      "masteryValues": [
+        0.4,
+        0.8,
+        1.2,
+        1.6,
+        2,
+        2.24,
+        2.8,
+        3.2,
+        3.6,
+        4
+      ]
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0006",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Cards and Masteries",
+        "exportName": "CARD_TEMPLATES",
+        "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+        "sourceIndex": 5,
+        "rawRecord": {
+          "id": "cash",
+          "name": "Cash",
+          "description": "Increase all cash earned by x",
+          "rarity": "common",
+          "levelType": "multi",
+          "levelValues": [
+            1.2,
+            1.4,
+            1.6,
+            1.8,
+            2,
+            2.2,
+            2.4
+          ],
+          "masteryName": "Elite Farming",
+          "masteryDescription": "Adds a chance for Elites to drop Reroll Dice",
+          "masteryType": "percent",
+          "masteryValues": [
+            0.4,
+            0.8,
+            1.2,
+            1.6,
+            2,
+            2.24,
+            2.8,
+            3.2,
+            3.6,
+            4
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0006",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Cards and Masteries",
+        "exportName": "CARD_TEMPLATES",
+        "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+        "sourceIndex": 5,
+        "rawRecord": {
+          "id": "cash",
+          "name": "Cash",
+          "description": "Increase all cash earned by x",
+          "rarity": "common",
+          "levelType": "multi",
+          "levelValues": [
+            1.2,
+            1.4,
+            1.6,
+            1.8,
+            2,
+            2.2,
+            2.4
+          ],
+          "masteryName": "Elite Farming",
+          "masteryDescription": "Adds a chance for Elites to drop Reroll Dice",
+          "masteryType": "percent",
+          "masteryValues": [
+            0.4,
+            0.8,
+            1.2,
+            1.6,
+            2,
+            2.24,
+            2.8,
+            3.2,
+            3.6,
+            4
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — approve the exact raw CARD_TEMPLATES record as an EXTERNAL-UNVERIFIED SDK catalog fact. Preserve all values and unknown fields in sourceRecord; do not infer live-game behavior or normalize units.",
+      "claimId": "CLM-D10-SDK-006",
+      "domain": "cards-and-masteries",
+      "subject": "card.cash",
+      "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Cash (id cash) lists rarity common; card levelType multi with levelValues [1.2, 1.4, 1.6, 1.8, 2, 2.2, 2.4]; and masteryName \"Elite Farming\", masteryType percent, with masteryValues [0.4, 0.8, 1.2, 1.6, 2, 2.24, 2.8, 3.2, 3.6, 4].",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 5, raw record id=cash, name=Cash, rarity=common, levelType=multi, levelValues=[1.2,1.4,1.6,1.8,2,2.2,2.4], masteryName=\"Elite Farming\", masteryType=percent, masteryValues=[0.4,0.8,1.2,1.6,2,2.24,2.8,3.2,3.6,4]. The complete raw record is preserved in sourceRecord.",
+      "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+        "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+        "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+        "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+      ],
+      "limitations": [
+        "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+        "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
