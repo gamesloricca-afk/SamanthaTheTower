@@ -1,0 +1,1919 @@
+{
+  "format": "SAMANTHA_GKB_GRE_STAGING",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-11-30",
+    "manifestFormat": "SAMANTHA_GKB_GRE_SOURCE_SNAPSHOT",
+    "manifestVersion": 1
+  },
+  "sources": [
+    {
+      "sourceId": "SRC-GRE-METADATA-V39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+      "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+      "unknownMetadataFields": [],
+      "sourceType": "UNKNOWN",
+      "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "metadataFormatVersion": "v39",
+      "branchRef": "`TestAccount`",
+      "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "gameVersion": "UNKNOWN",
+      "license": null,
+      "limitations": [],
+      "sourceRecord": {
+        "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+        "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+      }
+    },
+    {
+      "sourceId": "SRC-SDK-THETOWERSDK-0141",
+      "sourceName": "TheTowerSDK 0.14.1 — module data and mechanics model",
+      "sourceTypeLabel": "SDK source code and model data",
+      "unknownMetadataFields": [
+        "Source files inspected"
+      ],
+      "sourceType": "UNKNOWN",
+      "authorOrMaintainer": "TheTowerSDK repository maintainers",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sourceVersion": "0.14.1",
+      "metadataFormatVersion": null,
+      "branchRef": null,
+      "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-30",
+      "gameVersion": "Not established globally; retain per-file comments such as `v28.3+` only as source context.",
+      "license": "MIT (SDK code only; does not grant rights to upstream game data)",
+      "limitations": [],
+      "sourceRecord": {
+        "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+        "rawMarkdown": "# Source — TheTowerSDK 0.14.1, pinned source model\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK 0.14.1 — module data and mechanics model\n- Author/maintainer: TheTowerSDK repository maintainers\n- Source type: SDK source code and model data\n- Repository: https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a\n- Version: `0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Package license: MIT (SDK code only; does not grant rights to upstream game data)\n- Game version/build: Not established globally; retain per-file comments such as `v28.3+` only as source context.\n- Source files inspected:\n  - `src/data/modules/levels.ts`\n  - `src/data/modules/enums.data.ts`\n  - `src/data/modules/merge.ts`\n  - `src/mechanics/modules/assist-module-efficiency.ts`\n  - `tests/mechanics/assist-module-efficiency.test.ts`\n  - `tests/data/module-merge.test.ts`\n  - `src/knowledge/compartments/modules.ts`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what SDK 0.14.1 implements and models; not automatic proof of current live-game behavior.\n- Recency assessment: Exact package version and commit pinned; do not mix with other SDK versions.\n\n## What this source supports\n\n- The SDK's 15 display rarity labels and rarity-level-cap table.\n- The SDK's 100% Assist Module slot-efficiency cap and 130% combined multiplier-efficiency cap, including test behavior.\n- The SDK's substat pool and its separately tracked missing-from-chart/label discrepancies.\n- The SDK's separate merge code model and community-guide table, including the unresolved discrepancy noted in source.\n\n## What this source does not support\n\n- Automatic verification of live-game behavior.\n- Applying a model value to game versions not established by the source.\n- Selecting a winner between the SDK merge recipe model and the separate community-guide table.\n- Treating SDK version 0.14.1 as a game release version.\n"
+      }
+    }
+  ],
+  "records": [
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-001",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "Module type and rarity enum declarations",
+      "claimText": "The inspected GRE metadata declares `ModuleType` (type #708) with `Cannon`, `Armor`, `Generator`, and `Core`; `EffectRarity` (type #709) with `Common`, `Rare`, `Epic`, `Legendary`, `Mythic`, and `Ancestral`; and `ModuleRarity` (type #710) with `None`, `Common`, `Rare`, `RarePlus`, `Epic`, `EpicPlus`, `Legendary`, `LegendaryPlus`, `Mythic`, `MythicPlus`, `Ancestral`, and `Ancestral1` through `Ancestral5`. The pinned TheTowerSDK 0.14.1 model represents 15 non-empty module rarity display labels and a 16-entry save enum including `None`; its display strings normalize plus-tier spellings.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": "0.14.1",
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39",
+        "SRC-SDK-THETOWERSDK-0141"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/09_modules.md`, `ModuleType` (#708), `EffectRarity` (#709), and `ModuleRarity` (#710) sections; current JSON blob SHA `016cc346` as recorded in structural audit 39.",
+        "GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, `Module identifiers and enum catalogs` section.",
+        "SDK source: `src/data/modules/levels.ts`, `MODULE_RARITIES` and `MODULE_RARITY_LEVEL_CAPS`, pinned at TheTowerSDK commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.",
+        "SDK graph source: `src/knowledge/compartments/modules.ts`, `module.rarity` source-level representation; SDK version `0.14.1`."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This verifies source declarations and SDK representation only; it does not prove current live-game runtime behavior.",
+        "GRE decoded numeric enum assignments remain `DECODED_CANDIDATE` and are not promoted here.",
+        "The SDK's 15 display labels and 16-entry save enum including `None` are different representations, not a conflict.",
+        "No game release/build is established by GRE metadata format v39 or SDK package version 0.14.1."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-001-module-enum-declarations.md",
+        "rawMarkdown": "# Claim — Module enum declarations and SDK rarity representation\n\n- Claim ID: `CLM-D09-GRE-001`\n- Domain: 09 — Modules\n- Subject: Module type and rarity enum declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`; `SRC-SDK-THETOWERSDK-0141`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- SDK version: `0.14.1`\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `ModuleType` (type #708) with `Cannon`, `Armor`, `Generator`, and `Core`; `EffectRarity` (type #709) with `Common`, `Rare`, `Epic`, `Legendary`, `Mythic`, and `Ancestral`; and `ModuleRarity` (type #710) with `None`, `Common`, `Rare`, `RarePlus`, `Epic`, `EpicPlus`, `Legendary`, `LegendaryPlus`, `Mythic`, `MythicPlus`, `Ancestral`, and `Ancestral1` through `Ancestral5`. The pinned TheTowerSDK 0.14.1 model represents 15 non-empty module rarity display labels and a 16-entry save enum including `None`; its display strings normalize plus-tier spellings.\n\n## Evidence\n\n- GRE source: `GRE/1/09_modules.md`, `ModuleType` (#708), `EffectRarity` (#709), and `ModuleRarity` (#710) sections; current JSON blob SHA `016cc346` as recorded in structural audit 39.\n- GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, `Module identifiers and enum catalogs` section.\n- SDK source: `src/data/modules/levels.ts`, `MODULE_RARITIES` and `MODULE_RARITY_LEVEL_CAPS`, pinned at TheTowerSDK commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.\n- SDK graph source: `src/knowledge/compartments/modules.ts`, `module.rarity` source-level representation; SDK version `0.14.1`.\n\n## Limitations\n\n- This verifies source declarations and SDK representation only; it does not prove current live-game runtime behavior.\n- GRE decoded numeric enum assignments remain `DECODED_CANDIDATE` and are not promoted here.\n- The SDK's 15 display labels and 16-entry save enum including `None` are different representations, not a conflict.\n- No game release/build is established by GRE metadata format v39 or SDK package version 0.14.1.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-001",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": "0.14.1",
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        },
+        {
+          "sourceId": "SRC-SDK-THETOWERSDK-0141",
+          "sourceName": "TheTowerSDK 0.14.1 — module data and mechanics model",
+          "sourceTypeLabel": "SDK source code and model data",
+          "unknownMetadataFields": [
+            "Source files inspected"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "TheTowerSDK repository maintainers",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sourceVersion": "0.14.1",
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "Not established globally; retain per-file comments such as `v28.3+` only as source context.",
+          "license": "MIT (SDK code only; does not grant rights to upstream game data)",
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+            "rawMarkdown": "# Source — TheTowerSDK 0.14.1, pinned source model\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK 0.14.1 — module data and mechanics model\n- Author/maintainer: TheTowerSDK repository maintainers\n- Source type: SDK source code and model data\n- Repository: https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a\n- Version: `0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Package license: MIT (SDK code only; does not grant rights to upstream game data)\n- Game version/build: Not established globally; retain per-file comments such as `v28.3+` only as source context.\n- Source files inspected:\n  - `src/data/modules/levels.ts`\n  - `src/data/modules/enums.data.ts`\n  - `src/data/modules/merge.ts`\n  - `src/mechanics/modules/assist-module-efficiency.ts`\n  - `tests/mechanics/assist-module-efficiency.test.ts`\n  - `tests/data/module-merge.test.ts`\n  - `src/knowledge/compartments/modules.ts`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what SDK 0.14.1 implements and models; not automatic proof of current live-game behavior.\n- Recency assessment: Exact package version and commit pinned; do not mix with other SDK versions.\n\n## What this source supports\n\n- The SDK's 15 display rarity labels and rarity-level-cap table.\n- The SDK's 100% Assist Module slot-efficiency cap and 130% combined multiplier-efficiency cap, including test behavior.\n- The SDK's substat pool and its separately tracked missing-from-chart/label discrepancies.\n- The SDK's separate merge code model and community-guide table, including the unresolved discrepancy noted in source.\n\n## What this source does not support\n\n- Automatic verification of live-game behavior.\n- Applying a model value to game versions not established by the source.\n- Selecting a winner between the SDK merge recipe model and the separate community-guide table.\n- Treating SDK version 0.14.1 as a game release version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-001-module-enum-declarations.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-776d0e7abd1243c60db9a92f",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-001",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "Module type and rarity enum declarations",
+        "claim": "The inspected GRE metadata declares `ModuleType` (type #708) with `Cannon`, `Armor`, `Generator`, and `Core`; `EffectRarity` (type #709) with `Common`, `Rare`, `Epic`, `Legendary`, `Mythic`, and `Ancestral`; and `ModuleRarity` (type #710) with `None`, `Common`, `Rare`, `RarePlus`, `Epic`, `EpicPlus`, `Legendary`, `LegendaryPlus`, `Mythic`, `MythicPlus`, `Ancestral`, and `Ancestral1` through `Ancestral5`. The pinned TheTowerSDK 0.14.1 model represents 15 non-empty module rarity display labels and a 16-entry save enum including `None`; its display strings normalize plus-tier spellings.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "f78c0a05ae34f6be947618f46336b8dba82098a82efcff46d29e0761ba053c56"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-001",
+            "subject": "Module type and rarity enum declarations",
+            "claim": "The inspected GRE metadata declares `ModuleType` (type #708) with `Cannon`, `Armor`, `Generator`, and `Core`; `EffectRarity` (type #709) with `Common`, `Rare`, `Epic`, `Legendary`, `Mythic`, and `Ancestral`; and `ModuleRarity` (type #710) with `None`, `Common`, `Rare`, `RarePlus`, `Epic`, `EpicPlus`, `Legendary`, `LegendaryPlus`, `Mythic`, `MythicPlus`, `Ancestral`, and `Ancestral1` through `Ancestral5`. The pinned TheTowerSDK 0.14.1 model represents 15 non-empty module rarity display labels and a 16-entry save enum including `None`; its display strings normalize plus-tier spellings.",
+            "gameVersion": null,
+            "verificationStatus": "VERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-001",
+            "subject": "Module type and rarity enum declarations",
+            "claim": "The inspected GRE metadata declares `ModuleType` (type #708) with `Cannon`, `Armor`, `Generator`, and `Core`; `EffectRarity` (type #709) with `Common`, `Rare`, `Epic`, `Legendary`, `Mythic`, and `Ancestral`; and `ModuleRarity` (type #710) with `None`, `Common`, `Rare`, `RarePlus`, `Epic`, `EpicPlus`, `Legendary`, `LegendaryPlus`, `Mythic`, `MythicPlus`, `Ancestral`, and `Ancestral1` through `Ancestral5`. The pinned TheTowerSDK 0.14.1 model represents 15 non-empty module rarity display labels and a 16-entry save enum including `None`; its display strings normalize plus-tier spellings.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-002",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations",
+      "claimText": "The inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/09_modules.md`, `ModuleItem` (#704), `ModuleInfo` (#705), `ModuleEffect` (#706), and `ModuleRegistry` (#714) sections.",
+        "GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, module data-model inventory."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The counts and selected method name are metadata inventory facts; the claim does not infer field meanings or runtime behavior.",
+        "The inspected export does not provide native method bodies or a complete call graph.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-002-module-item-data-model.md",
+        "rawMarkdown": "# Claim — Module item and registry data-model declarations\n\n- Claim ID: `CLM-D09-GRE-002`\n- Domain: 09 — Modules\n- Subject: ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.\n\n## Evidence\n\n- GRE source: `GRE/1/09_modules.md`, `ModuleItem` (#704), `ModuleInfo` (#705), `ModuleEffect` (#706), and `ModuleRegistry` (#714) sections.\n- GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, module data-model inventory.\n\n## Limitations\n\n- The counts and selected method name are metadata inventory facts; the claim does not infer field meanings or runtime behavior.\n- The inspected export does not provide native method bodies or a complete call graph.\n- GRE metadata format v39 is not a game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-002",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-002-module-item-data-model.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-de4291c542194c0ad15a91e8",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-002",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations",
+        "claim": "The inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "a4d4ab6af0350e3b3bc8461bf2a0e53e57b347c503b5366fc2a5c6256b0d6655"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-002",
+            "subject": "ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations",
+            "claim": "The inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.",
+            "gameVersion": null,
+            "verificationStatus": "VERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-002",
+            "subject": "ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations",
+            "claim": "The inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-003",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "ModuleManager inventory, merge, drop, reroll, and preset interfaces",
+      "claimText": "The inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/09_modules.md`, `ModuleManager` type #703 method inventory.",
+        "GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, `ModuleManager (#703)` section."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "Method names and counts do not establish algorithms, merge recipes, drop rates, reroll probabilities, costs, or purchase behavior.",
+        "Assist Module-specific claims remain separately represented by existing canonical claims `GKB-MODULES-0001` and `GKB-MODULES-0002`.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-003-module-manager-interface-surface.md",
+        "rawMarkdown": "# Claim — ModuleManager interface surface declarations\n\n- Claim ID: `CLM-D09-GRE-003`\n- Domain: 09 — Modules\n- Subject: ModuleManager inventory, merge, drop, reroll, and preset interfaces\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).\n\n## Evidence\n\n- GRE source: `GRE/1/09_modules.md`, `ModuleManager` type #703 method inventory.\n- GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, `ModuleManager (#703)` section.\n\n## Limitations\n\n- Method names and counts do not establish algorithms, merge recipes, drop rates, reroll probabilities, costs, or purchase behavior.\n- Assist Module-specific claims remain separately represented by existing canonical claims `GKB-MODULES-0001` and `GKB-MODULES-0002`.\n- GRE metadata format v39 is not a game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-003",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-003-module-manager-interface-surface.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-2ceb267372b3067f01dd2075",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-003",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "ModuleManager inventory, merge, drop, reroll, and preset interfaces",
+        "claim": "The inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "cb88a348d112aa0bd9e8b5a37b1b1a0d84ecae8750305bfa7c63a19ada3e5ed3"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-003",
+            "subject": "ModuleManager inventory, merge, drop, reroll, and preset interfaces",
+            "claim": "The inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).",
+            "gameVersion": null,
+            "verificationStatus": "VERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-003",
+            "subject": "ModuleManager inventory, merge, drop, reroll, and preset interfaces",
+            "claim": "The inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-004",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "Module banner and preset data-model declarations",
+      "claimText": "The inspected GRE metadata declares `ModuleBannerData` (type #672) with 10 fields, 21 methods, and 10 properties; `BannerModuleData` (type #674) with 2 fields, 5 methods, and 2 properties; `ModuleBanner` (type #715) with 13 fields and 1 method; `ModuleBannerModule` (type #716) with 4 fields and 1 method; and `ModulePresetData` (type #717) with 3 fields, 8 methods, and 3 properties, including the selected method `CreateDefault`.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/09_modules.md`, `ModuleBannerData` (#672), `BannerModuleData` (#674), `ModuleBanner` (#715), `ModuleBannerModule` (#716), and `ModulePresetData` (#717) sections.",
+        "GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, module banner and preset structure inventory."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "These are type inventory declarations only; they do not establish banner odds, pity behavior, purchase costs, preset switching rules, or persistence semantics.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-004-module-banner-and-preset-structures.md",
+        "rawMarkdown": "# Claim — Module banner and preset data structures\n\n- Claim ID: `CLM-D09-GRE-004`\n- Domain: 09 — Modules\n- Subject: Module banner and preset data-model declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `ModuleBannerData` (type #672) with 10 fields, 21 methods, and 10 properties; `BannerModuleData` (type #674) with 2 fields, 5 methods, and 2 properties; `ModuleBanner` (type #715) with 13 fields and 1 method; `ModuleBannerModule` (type #716) with 4 fields and 1 method; and `ModulePresetData` (type #717) with 3 fields, 8 methods, and 3 properties, including the selected method `CreateDefault`.\n\n## Evidence\n\n- GRE source: `GRE/1/09_modules.md`, `ModuleBannerData` (#672), `BannerModuleData` (#674), `ModuleBanner` (#715), `ModuleBannerModule` (#716), and `ModulePresetData` (#717) sections.\n- GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, module banner and preset structure inventory.\n\n## Limitations\n\n- These are type inventory declarations only; they do not establish banner odds, pity behavior, purchase costs, preset switching rules, or persistence semantics.\n- GRE metadata format v39 is not a game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-004",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-004-module-banner-and-preset-structures.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-e3dd692ee9cb1fcf00f47fe4",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-004",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "Module banner and preset data-model declarations",
+        "claim": "The inspected GRE metadata declares `ModuleBannerData` (type #672) with 10 fields, 21 methods, and 10 properties; `BannerModuleData` (type #674) with 2 fields, 5 methods, and 2 properties; `ModuleBanner` (type #715) with 13 fields and 1 method; `ModuleBannerModule` (type #716) with 4 fields and 1 method; and `ModulePresetData` (type #717) with 3 fields, 8 methods, and 3 properties, including the selected method `CreateDefault`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "4eba20de9c55cdd2edd2b24cd08369f201b3392827263406520cae1d18e4b743"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-004",
+            "subject": "Module banner and preset data-model declarations",
+            "claim": "The inspected GRE metadata declares `ModuleBannerData` (type #672) with 10 fields, 21 methods, and 10 properties; `BannerModuleData` (type #674) with 2 fields, 5 methods, and 2 properties; `ModuleBanner` (type #715) with 13 fields and 1 method; `ModuleBannerModule` (type #716) with 4 fields and 1 method; and `ModulePresetData` (type #717) with 3 fields, 8 methods, and 3 properties, including the selected method `CreateDefault`.",
+            "gameVersion": null,
+            "verificationStatus": "VERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-004",
+            "subject": "Module banner and preset data-model declarations",
+            "claim": "The inspected GRE metadata declares `ModuleBannerData` (type #672) with 10 fields, 21 methods, and 10 properties; `BannerModuleData` (type #674) with 2 fields, 5 methods, and 2 properties; `ModuleBanner` (type #715) with 13 fields and 1 method; `ModuleBannerModule` (type #716) with 4 fields and 1 method; and `ModulePresetData` (type #717) with 3 fields, 8 methods, and 3 properties, including the selected method `CreateDefault`.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-005",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "BetaModuleConfig and BetaModule declarations",
+      "claimText": "The inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/09_modules.md`, `BetaModuleConfig` (#874) and `BetaModule` (#875) sections.",
+        "GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, Beta Module configuration inventory."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The declarations do not establish whether Beta Modules are enabled, available, or active in a live build.",
+        "No remote-config values, rollout rules, or gameplay effects are inferred.",
+        "GRE metadata format v39 is not a game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-005-beta-module-config-structures.md",
+        "rawMarkdown": "# Claim — Beta module configuration declarations\n\n- Claim ID: `CLM-D09-GRE-005`\n- Domain: 09 — Modules\n- Subject: BetaModuleConfig and BetaModule declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.\n\n## Evidence\n\n- GRE source: `GRE/1/09_modules.md`, `BetaModuleConfig` (#874) and `BetaModule` (#875) sections.\n- GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, Beta Module configuration inventory.\n\n## Limitations\n\n- The declarations do not establish whether Beta Modules are enabled, available, or active in a live build.\n- No remote-config values, rollout rules, or gameplay effects are inferred.\n- GRE metadata format v39 is not a game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-005",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-005-beta-module-config-structures.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-add089f5fc68b8a352e9a957",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-005",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "BetaModuleConfig and BetaModule declarations",
+        "claim": "The inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "4d58c9fb5ce09353aeaad2239832fe1aa5be3945488ea694b6613d64ca1d47cd"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-005",
+            "subject": "BetaModuleConfig and BetaModule declarations",
+            "claim": "The inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.",
+            "gameVersion": null,
+            "verificationStatus": "VERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-005",
+            "subject": "BetaModuleConfig and BetaModule declarations",
+            "claim": "The inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 19
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-006",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "SubstatsCluster declarations versus SDK substat catalog",
+      "claimText": "The inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": "0.14.1",
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39",
+        "SRC-SDK-THETOWERSDK-0141"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/09_modules.md`, `SubstatsClusterType` (#712) and `SubstatsCluster` (#713) sections; the companion export lists 75 identifiers.",
+        "GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, SubstatsCluster inventory.",
+        "SDK source: `src/data/modules/enums.data.ts`, `MODULE_SUBSTATS_CLUSTER` and related missing-from-chart records, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.",
+        "SDK graph source: `src/knowledge/compartments/modules.ts`, `module.subEffect` node and source-level discrepancy notes."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This claim records a source-level count and label comparison, not proof that a live-game substat is missing.",
+        "The 75 GRE identifiers and the SDK's 74-row pool plus one missing-from-chart record are not assumed to be identical sets without a full mapping.",
+        "The Poison Swamp label discrepancy is preserved; no winner is selected.",
+        "SDK data is a supporting model, not automatic proof of live-game behavior."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-006-substat-catalog-source-comparison.md",
+        "rawMarkdown": "# Claim — Substat enum and SDK catalog source comparison\n\n- Claim ID: `CLM-D09-GRE-006`\n- Domain: 09 — Modules\n- Subject: SubstatsCluster declarations versus SDK substat catalog\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`; `SRC-SDK-THETOWERSDK-0141`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- SDK version: `0.14.1`\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.\n\n## Evidence\n\n- GRE source: `GRE/1/09_modules.md`, `SubstatsClusterType` (#712) and `SubstatsCluster` (#713) sections; the companion export lists 75 identifiers.\n- GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, SubstatsCluster inventory.\n- SDK source: `src/data/modules/enums.data.ts`, `MODULE_SUBSTATS_CLUSTER` and related missing-from-chart records, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.\n- SDK graph source: `src/knowledge/compartments/modules.ts`, `module.subEffect` node and source-level discrepancy notes.\n\n## Limitations\n\n- This claim records a source-level count and label comparison, not proof that a live-game substat is missing.\n- The 75 GRE identifiers and the SDK's 74-row pool plus one missing-from-chart record are not assumed to be identical sets without a full mapping.\n- The Poison Swamp label discrepancy is preserved; no winner is selected.\n- SDK data is a supporting model, not automatic proof of live-game behavior.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-006",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": "0.14.1",
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        },
+        {
+          "sourceId": "SRC-SDK-THETOWERSDK-0141",
+          "sourceName": "TheTowerSDK 0.14.1 — module data and mechanics model",
+          "sourceTypeLabel": "SDK source code and model data",
+          "unknownMetadataFields": [
+            "Source files inspected"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "TheTowerSDK repository maintainers",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sourceVersion": "0.14.1",
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "Not established globally; retain per-file comments such as `v28.3+` only as source context.",
+          "license": "MIT (SDK code only; does not grant rights to upstream game data)",
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+            "rawMarkdown": "# Source — TheTowerSDK 0.14.1, pinned source model\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK 0.14.1 — module data and mechanics model\n- Author/maintainer: TheTowerSDK repository maintainers\n- Source type: SDK source code and model data\n- Repository: https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a\n- Version: `0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Package license: MIT (SDK code only; does not grant rights to upstream game data)\n- Game version/build: Not established globally; retain per-file comments such as `v28.3+` only as source context.\n- Source files inspected:\n  - `src/data/modules/levels.ts`\n  - `src/data/modules/enums.data.ts`\n  - `src/data/modules/merge.ts`\n  - `src/mechanics/modules/assist-module-efficiency.ts`\n  - `tests/mechanics/assist-module-efficiency.test.ts`\n  - `tests/data/module-merge.test.ts`\n  - `src/knowledge/compartments/modules.ts`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what SDK 0.14.1 implements and models; not automatic proof of current live-game behavior.\n- Recency assessment: Exact package version and commit pinned; do not mix with other SDK versions.\n\n## What this source supports\n\n- The SDK's 15 display rarity labels and rarity-level-cap table.\n- The SDK's 100% Assist Module slot-efficiency cap and 130% combined multiplier-efficiency cap, including test behavior.\n- The SDK's substat pool and its separately tracked missing-from-chart/label discrepancies.\n- The SDK's separate merge code model and community-guide table, including the unresolved discrepancy noted in source.\n\n## What this source does not support\n\n- Automatic verification of live-game behavior.\n- Applying a model value to game versions not established by the source.\n- Selecting a winner between the SDK merge recipe model and the separate community-guide table.\n- Treating SDK version 0.14.1 as a game release version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-006-substat-catalog-source-comparison.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-d4f99cc2ebbb4489b1d60502",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-006",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "SubstatsCluster declarations versus SDK substat catalog",
+        "claim": "The inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "e1ee22c3dab5fa927606aca890941b797b209caf11936fb39a01277c337efe2c"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-006",
+            "subject": "SubstatsCluster declarations versus SDK substat catalog",
+            "claim": "The inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.",
+            "gameVersion": null,
+            "verificationStatus": "VERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-006",
+            "subject": "SubstatsCluster declarations versus SDK substat catalog",
+            "claim": "The inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-007",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "TheTowerSDK module rarity level-cap model",
+      "claimText": "The pinned TheTowerSDK 0.14.1 model maps its 15 module rarity display labels to level caps: Common 20, Rare 30, Rare + 40, Epic 60, Epic + 80, Legendary 100, Legendary + 120, Mythic 140, Mythic + 160, Ancestral 200, Ancestral 1 220, Ancestral 2 240, Ancestral 3 260, Ancestral 4 280, and Ancestral 5 300. The GRE metadata separately declares the corresponding ModuleRarity label family, but this SDK table remains a version-pinned model rather than verified live-game behavior.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": "0.14.1",
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39",
+        "SRC-SDK-THETOWERSDK-0141"
+      ],
+      "evidence": [
+        "SDK source: `src/data/modules/levels.ts`, `MODULE_RARITIES`, `MODULE_RARITY_LEVEL_CAPS`, and `ABSOLUTE_MAX_MODULE_LEVEL`, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.",
+        "SDK knowledge graph: `src/knowledge/compartments/modules.ts`, `module.rarity` assertions, source-level reference to `MODULE_RARITY_LEVEL_CAPS`.",
+        "SDK package identity: `thetowersdk@0.14.1`, `package.json` at the pinned commit.",
+        "GRE source: `GRE/1/09_modules.md`, `ModuleRarity` type #710."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This is a TheTowerSDK model claim, not verified live-game behavior.",
+        "No game release/build is assigned from SDK package version 0.14.1.",
+        "The GRE decoded numeric rarity assignments remain candidates; this claim does not promote them.",
+        "The table may reflect SDK source scope and must not be silently applied to every game version."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-007-sdk-module-rarity-level-cap-model.md",
+        "rawMarkdown": "# Claim — SDK module rarity level-cap model\n\n- Claim ID: `CLM-D09-GRE-007`\n- Domain: 09 — Modules\n- Subject: TheTowerSDK module rarity level-cap model\n- Claim type: `OBJECTIVE`\n- Verification status: `EXTERNAL-UNVERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`; `SRC-SDK-THETOWERSDK-0141`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- SDK version: `0.14.1`\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe pinned TheTowerSDK 0.14.1 model maps its 15 module rarity display labels to level caps: Common 20, Rare 30, Rare + 40, Epic 60, Epic + 80, Legendary 100, Legendary + 120, Mythic 140, Mythic + 160, Ancestral 200, Ancestral 1 220, Ancestral 2 240, Ancestral 3 260, Ancestral 4 280, and Ancestral 5 300. The GRE metadata separately declares the corresponding ModuleRarity label family, but this SDK table remains a version-pinned model rather than verified live-game behavior.\n\n## Evidence\n\n- SDK source: `src/data/modules/levels.ts`, `MODULE_RARITIES`, `MODULE_RARITY_LEVEL_CAPS`, and `ABSOLUTE_MAX_MODULE_LEVEL`, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.\n- SDK knowledge graph: `src/knowledge/compartments/modules.ts`, `module.rarity` assertions, source-level reference to `MODULE_RARITY_LEVEL_CAPS`.\n- SDK package identity: `thetowersdk@0.14.1`, `package.json` at the pinned commit.\n- GRE source: `GRE/1/09_modules.md`, `ModuleRarity` type #710.\n\n## Limitations\n\n- This is a TheTowerSDK model claim, not verified live-game behavior.\n- No game release/build is assigned from SDK package version 0.14.1.\n- The GRE decoded numeric rarity assignments remain candidates; this claim does not promote them.\n- The table may reflect SDK source scope and must not be silently applied to every game version.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-007",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": "0.14.1",
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        },
+        {
+          "sourceId": "SRC-SDK-THETOWERSDK-0141",
+          "sourceName": "TheTowerSDK 0.14.1 — module data and mechanics model",
+          "sourceTypeLabel": "SDK source code and model data",
+          "unknownMetadataFields": [
+            "Source files inspected"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "TheTowerSDK repository maintainers",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sourceVersion": "0.14.1",
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "Not established globally; retain per-file comments such as `v28.3+` only as source context.",
+          "license": "MIT (SDK code only; does not grant rights to upstream game data)",
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+            "rawMarkdown": "# Source — TheTowerSDK 0.14.1, pinned source model\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK 0.14.1 — module data and mechanics model\n- Author/maintainer: TheTowerSDK repository maintainers\n- Source type: SDK source code and model data\n- Repository: https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a\n- Version: `0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Package license: MIT (SDK code only; does not grant rights to upstream game data)\n- Game version/build: Not established globally; retain per-file comments such as `v28.3+` only as source context.\n- Source files inspected:\n  - `src/data/modules/levels.ts`\n  - `src/data/modules/enums.data.ts`\n  - `src/data/modules/merge.ts`\n  - `src/mechanics/modules/assist-module-efficiency.ts`\n  - `tests/mechanics/assist-module-efficiency.test.ts`\n  - `tests/data/module-merge.test.ts`\n  - `src/knowledge/compartments/modules.ts`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what SDK 0.14.1 implements and models; not automatic proof of current live-game behavior.\n- Recency assessment: Exact package version and commit pinned; do not mix with other SDK versions.\n\n## What this source supports\n\n- The SDK's 15 display rarity labels and rarity-level-cap table.\n- The SDK's 100% Assist Module slot-efficiency cap and 130% combined multiplier-efficiency cap, including test behavior.\n- The SDK's substat pool and its separately tracked missing-from-chart/label discrepancies.\n- The SDK's separate merge code model and community-guide table, including the unresolved discrepancy noted in source.\n\n## What this source does not support\n\n- Automatic verification of live-game behavior.\n- Applying a model value to game versions not established by the source.\n- Selecting a winner between the SDK merge recipe model and the separate community-guide table.\n- Treating SDK version 0.14.1 as a game release version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-007-sdk-module-rarity-level-cap-model.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-b8809d674354d8d94bdda935",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-007",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "TheTowerSDK module rarity level-cap model",
+        "claim": "The pinned TheTowerSDK 0.14.1 model maps its 15 module rarity display labels to level caps: Common 20, Rare 30, Rare + 40, Epic 60, Epic + 80, Legendary 100, Legendary + 120, Mythic 140, Mythic + 160, Ancestral 200, Ancestral 1 220, Ancestral 2 240, Ancestral 3 260, Ancestral 4 280, and Ancestral 5 300. The GRE metadata separately declares the corresponding ModuleRarity label family, but this SDK table remains a version-pinned model rather than verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "285cece91864543add1f6a622600b03f2f81baa3e962b7da979842795449326b"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-007",
+            "subject": "TheTowerSDK module rarity level-cap model",
+            "claim": "The pinned TheTowerSDK 0.14.1 model maps its 15 module rarity display labels to level caps: Common 20, Rare 30, Rare + 40, Epic 60, Epic + 80, Legendary 100, Legendary + 120, Mythic 140, Mythic + 160, Ancestral 200, Ancestral 1 220, Ancestral 2 240, Ancestral 3 260, Ancestral 4 280, and Ancestral 5 300. The GRE metadata separately declares the corresponding ModuleRarity label family, but this SDK table remains a version-pinned model rather than verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-007",
+            "subject": "TheTowerSDK module rarity level-cap model",
+            "claim": "The pinned TheTowerSDK 0.14.1 model maps its 15 module rarity display labels to level caps: Common 20, Rare 30, Rare + 40, Epic 60, Epic + 80, Legendary 100, Legendary + 120, Mythic 140, Mythic + 160, Ancestral 200, Ancestral 1 220, Ancestral 2 240, Ancestral 3 260, Ancestral 4 280, and Ancestral 5 300. The GRE metadata separately declares the corresponding ModuleRarity label family, but this SDK table remains a version-pinned model rather than verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-008",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "TheTowerSDK Assist Module efficiency cap model",
+      "claimText": "The pinned TheTowerSDK 0.14.1 model defines an Assist Module slot-efficiency cap of 100% and a combined multiplier-efficiency cap of 130%; its factor function returns the capped combined percentage divided by 100, up to 1.3. The SDK source comment labels this model `v28.3+` and states that the combined cap was 100% pre-v28.3. This remains an SDK model claim, not a verified live-game rule.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": "0.14.1",
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39",
+        "SRC-SDK-THETOWERSDK-0141"
+      ],
+      "evidence": [
+        "SDK source: `src/mechanics/modules/assist-module-efficiency.ts`, `MAX_ASSIST_MODULE_SLOT_EFFICIENCY_PCT = 100`, `MAX_ASSIST_MULTIPLIER_EFFICIENCY_PCT = 130`, and `assistMultiplierEfficiencyFactor`, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.",
+        "SDK test: `tests/mechanics/assist-module-efficiency.test.ts` asserts the 100% slot cap, 130% combined cap, and factor up to 1.3.",
+        "SDK graph source: `src/knowledge/compartments/modules.ts`, `assistModule.efficiency` node.",
+        "GRE source: `GRE/1/09_modules.md`, AssistModuleSlot and ModuleManager assist declarations."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The values are verified as code and test behavior in SDK 0.14.1 only; they are not independently verified against a live game build.",
+        "The `v28.3+` wording is an SDK source comment, not an independently confirmed game-version boundary.",
+        "This does not establish how every assist module effect consumes the efficiency factor.",
+        "Existing canonical Assist Module declaration claims remain distinct from this numeric SDK model claim."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-008-sdk-assist-efficiency-cap-model.md",
+        "rawMarkdown": "# Claim — SDK Assist Module efficiency cap model\n\n- Claim ID: `CLM-D09-GRE-008`\n- Domain: 09 — Modules\n- Subject: TheTowerSDK Assist Module efficiency cap model\n- Claim type: `OBJECTIVE`\n- Verification status: `EXTERNAL-UNVERIFIED` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`; `SRC-SDK-THETOWERSDK-0141`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- SDK version: `0.14.1`\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe pinned TheTowerSDK 0.14.1 model defines an Assist Module slot-efficiency cap of 100% and a combined multiplier-efficiency cap of 130%; its factor function returns the capped combined percentage divided by 100, up to 1.3. The SDK source comment labels this model `v28.3+` and states that the combined cap was 100% pre-v28.3. This remains an SDK model claim, not a verified live-game rule.\n\n## Evidence\n\n- SDK source: `src/mechanics/modules/assist-module-efficiency.ts`, `MAX_ASSIST_MODULE_SLOT_EFFICIENCY_PCT = 100`, `MAX_ASSIST_MULTIPLIER_EFFICIENCY_PCT = 130`, and `assistMultiplierEfficiencyFactor`, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.\n- SDK test: `tests/mechanics/assist-module-efficiency.test.ts` asserts the 100% slot cap, 130% combined cap, and factor up to 1.3.\n- SDK graph source: `src/knowledge/compartments/modules.ts`, `assistModule.efficiency` node.\n- GRE source: `GRE/1/09_modules.md`, AssistModuleSlot and ModuleManager assist declarations.\n\n## Limitations\n\n- The values are verified as code and test behavior in SDK 0.14.1 only; they are not independently verified against a live game build.\n- The `v28.3+` wording is an SDK source comment, not an independently confirmed game-version boundary.\n- This does not establish how every assist module effect consumes the efficiency factor.\n- Existing canonical Assist Module declaration claims remain distinct from this numeric SDK model claim.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-008",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`EXTERNAL-UNVERIFIED` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": "0.14.1",
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        },
+        {
+          "sourceId": "SRC-SDK-THETOWERSDK-0141",
+          "sourceName": "TheTowerSDK 0.14.1 — module data and mechanics model",
+          "sourceTypeLabel": "SDK source code and model data",
+          "unknownMetadataFields": [
+            "Source files inspected"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "TheTowerSDK repository maintainers",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sourceVersion": "0.14.1",
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "Not established globally; retain per-file comments such as `v28.3+` only as source context.",
+          "license": "MIT (SDK code only; does not grant rights to upstream game data)",
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+            "rawMarkdown": "# Source — TheTowerSDK 0.14.1, pinned source model\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK 0.14.1 — module data and mechanics model\n- Author/maintainer: TheTowerSDK repository maintainers\n- Source type: SDK source code and model data\n- Repository: https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a\n- Version: `0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Package license: MIT (SDK code only; does not grant rights to upstream game data)\n- Game version/build: Not established globally; retain per-file comments such as `v28.3+` only as source context.\n- Source files inspected:\n  - `src/data/modules/levels.ts`\n  - `src/data/modules/enums.data.ts`\n  - `src/data/modules/merge.ts`\n  - `src/mechanics/modules/assist-module-efficiency.ts`\n  - `tests/mechanics/assist-module-efficiency.test.ts`\n  - `tests/data/module-merge.test.ts`\n  - `src/knowledge/compartments/modules.ts`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what SDK 0.14.1 implements and models; not automatic proof of current live-game behavior.\n- Recency assessment: Exact package version and commit pinned; do not mix with other SDK versions.\n\n## What this source supports\n\n- The SDK's 15 display rarity labels and rarity-level-cap table.\n- The SDK's 100% Assist Module slot-efficiency cap and 130% combined multiplier-efficiency cap, including test behavior.\n- The SDK's substat pool and its separately tracked missing-from-chart/label discrepancies.\n- The SDK's separate merge code model and community-guide table, including the unresolved discrepancy noted in source.\n\n## What this source does not support\n\n- Automatic verification of live-game behavior.\n- Applying a model value to game versions not established by the source.\n- Selecting a winner between the SDK merge recipe model and the separate community-guide table.\n- Treating SDK version 0.14.1 as a game release version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-008-sdk-assist-efficiency-cap-model.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-7d8d542bf572bccd3fddbce0",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-008",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "TheTowerSDK Assist Module efficiency cap model",
+        "claim": "The pinned TheTowerSDK 0.14.1 model defines an Assist Module slot-efficiency cap of 100% and a combined multiplier-efficiency cap of 130%; its factor function returns the capped combined percentage divided by 100, up to 1.3. The SDK source comment labels this model `v28.3+` and states that the combined cap was 100% pre-v28.3. This remains an SDK model claim, not a verified live-game rule.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "30ac57c45534f1bf56c64ec3dba0cddbe50090a36aaf6a3e58b3c7b3305bcf7d"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-008",
+            "subject": "TheTowerSDK Assist Module efficiency cap model",
+            "claim": "The pinned TheTowerSDK 0.14.1 model defines an Assist Module slot-efficiency cap of 100% and a combined multiplier-efficiency cap of 130%; its factor function returns the capped combined percentage divided by 100, up to 1.3. The SDK source comment labels this model `v28.3+` and states that the combined cap was 100% pre-v28.3. This remains an SDK model claim, not a verified live-game rule.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-008",
+            "subject": "TheTowerSDK Assist Module efficiency cap model",
+            "claim": "The pinned TheTowerSDK 0.14.1 model defines an Assist Module slot-efficiency cap of 100% and a combined multiplier-efficiency cap of 130%; its factor function returns the capped combined percentage divided by 100, up to 1.3. The SDK source comment labels this model `v28.3+` and states that the combined cap was 100% pre-v28.3. This remains an SDK model claim, not a verified live-game rule.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-009",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "Decoded ModuleManager constant candidates",
+      "claimText": "The inspected GRE export records decoded candidates on `ModuleManager`, including `INVENTORY_LIMIT = 350`, `PITY = 150`, `RARE_PITY = 10`, `MODULE_DROP_COOLDOWN = 5`, `ASSIST_MODULE_SLOT_UNLOCK_COST = 1000`, `MODULE_BASE_PRESETS = 2`, and `NUM_DEFINED_MODULES = 53`.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`HYPOTHESIS` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/09_modules.md`, `ModuleManager` candidate decoded constants section.",
+        "GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, decoded-candidate inventory; these values are not promoted to verified mechanics."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "All listed values are decoded candidates, not verified live-game constants.",
+        "The names do not establish whether the values are active limits, UI defaults, historical values, or current runtime settings.",
+        "No game release/build is established by GRE metadata format v39."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-009-decoded-module-constant-candidates.md",
+        "rawMarkdown": "# Claim — Decoded ModuleManager constant candidates\n\n- Claim ID: `CLM-D09-GRE-009`\n- Domain: 09 — Modules\n- Subject: Decoded ModuleManager constant candidates\n- Claim type: `OBJECTIVE`\n- Verification status: `HYPOTHESIS` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE export records decoded candidates on `ModuleManager`, including `INVENTORY_LIMIT = 350`, `PITY = 150`, `RARE_PITY = 10`, `MODULE_DROP_COOLDOWN = 5`, `ASSIST_MODULE_SLOT_UNLOCK_COST = 1000`, `MODULE_BASE_PRESETS = 2`, and `NUM_DEFINED_MODULES = 53`.\n\n## Evidence\n\n- GRE source: `GRE/1/09_modules.md`, `ModuleManager` candidate decoded constants section.\n- GRE audit: `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`, decoded-candidate inventory; these values are not promoted to verified mechanics.\n\n## Limitations\n\n- All listed values are decoded candidates, not verified live-game constants.\n- The names do not establish whether the values are active limits, UI defaults, historical values, or current runtime settings.\n- No game release/build is established by GRE metadata format v39.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-009",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`HYPOTHESIS` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-009-decoded-module-constant-candidates.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-0244cd8d7f3f724a423bd00b",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-009",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "Decoded ModuleManager constant candidates",
+        "claim": "The inspected GRE export records decoded candidates on `ModuleManager`, including `INVENTORY_LIMIT = 350`, `PITY = 150`, `RARE_PITY = 10`, `MODULE_DROP_COOLDOWN = 5`, `ASSIST_MODULE_SLOT_UNLOCK_COST = 1000`, `MODULE_BASE_PRESETS = 2`, and `NUM_DEFINED_MODULES = 53`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "823f12e8afd4ff23ca29bcb5a75d56fc71eb0f30ae277bdb28105087b7a6ddd2"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-009",
+            "subject": "Decoded ModuleManager constant candidates",
+            "claim": "The inspected GRE export records decoded candidates on `ModuleManager`, including `INVENTORY_LIMIT = 350`, `PITY = 150`, `RARE_PITY = 10`, `MODULE_DROP_COOLDOWN = 5`, `ASSIST_MODULE_SLOT_UNLOCK_COST = 1000`, `MODULE_BASE_PRESETS = 2`, and `NUM_DEFINED_MODULES = 53`.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 1
+      }
+    },
+    {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D09-GRE-010",
+      "domainSourceLabel": "09 — Modules",
+      "domainCandidate": "modules",
+      "domainCandidates": [
+        "modules"
+      ],
+      "domainLabel": "09 Modules",
+      "subject": "SDK module merge model versus community-guide table",
+      "claimText": "The GRE metadata declares ModuleManager merge and unmerge interfaces. The pinned TheTowerSDK 0.14.1 source preserves both a `MODULE_MERGE_RECIPES` code model and a separate `MODULE_MERGE_COST_PER_COMMUNITY_GUIDE` table; the SDK source explicitly notes that the community-guide table does not reconcile with the code model. The two representations must remain side by side until their source scope is resolved; no in-game winner is selected.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`CONFLICTING` (source-scoped; see limitations)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": "0.14.1",
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-11-30",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39",
+        "SRC-SDK-THETOWERSDK-0141"
+      ],
+      "evidence": [
+        "GRE source: `GRE/1/09_modules.md`, ModuleManager #703 declarations `IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, and `CalculateAutoMerge`.",
+        "SDK source: `src/data/modules/merge.ts`, `MODULE_MERGE_RECIPES` and `MODULE_MERGE_COST_PER_COMMUNITY_GUIDE`, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.",
+        "SDK test: `tests/data/module-merge.test.ts`, which tests selected constraints of the SDK code model; it does not reconcile the community-guide table."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "This is an unresolved source-model discrepancy, not a verified in-game merge rule conflict.",
+        "No merge recipe or community-guide value is selected as the winner.",
+        "A canonical conflict record and a complete side-by-side reconciliation are still required before publication.",
+        "SDK version 0.14.1 is distinct from game version."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D09-GRE-010-sdk-merge-model-source-conflict.md",
+        "rawMarkdown": "# Claim — SDK module merge model and unresolved guide discrepancy\n\n- Claim ID: `CLM-D09-GRE-010`\n- Domain: 09 — Modules\n- Subject: SDK module merge model versus community-guide table\n- Claim type: `OBJECTIVE`\n- Verification status: `CONFLICTING` (source-scoped; see limitations)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`; `SRC-SDK-THETOWERSDK-0141`\n- Source version/ref: `TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)\n- SDK version: `0.14.1`\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe GRE metadata declares ModuleManager merge and unmerge interfaces. The pinned TheTowerSDK 0.14.1 source preserves both a `MODULE_MERGE_RECIPES` code model and a separate `MODULE_MERGE_COST_PER_COMMUNITY_GUIDE` table; the SDK source explicitly notes that the community-guide table does not reconcile with the code model. The two representations must remain side by side until their source scope is resolved; no in-game winner is selected.\n\n## Evidence\n\n- GRE source: `GRE/1/09_modules.md`, ModuleManager #703 declarations `IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, and `CalculateAutoMerge`.\n- SDK source: `src/data/modules/merge.ts`, `MODULE_MERGE_RECIPES` and `MODULE_MERGE_COST_PER_COMMUNITY_GUIDE`, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.\n- SDK test: `tests/data/module-merge.test.ts`, which tests selected constraints of the SDK code model; it does not reconcile the community-guide table.\n\n## Limitations\n\n- This is an unresolved source-model discrepancy, not a verified in-game merge rule conflict.\n- No merge recipe or community-guide value is selected as the winner.\n- A canonical conflict record and a complete side-by-side reconciliation are still required before publication.\n- SDK version 0.14.1 is distinct from game version.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none published; unresolved conflict is deferred where noted.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D09-GRE-010",
+          "sourceDomain": "09 — Modules",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`CONFLICTING` (source-scoped; see limitations)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": "0.14.1",
+          "sourceVersionRef": "`TestAccount`; Assembly-CSharp.dll metadata v39 (metadata format, not game version)",
+          "metadataVersion": null,
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-11-30"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 09 Modules",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 09 Modules\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 09 Modules\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/09_modules.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/09_modules.json`\n  - `GRE/1/09_modules.md`\n  - `GRE/AUDIT/39_domain_09_modules_complete_structural_audit.md`\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30. The older `GRE/AUDIT/09_modules-audit.md` references a different source upload hash and is not used as the current source identity; current claims use structural audit 39 and JSON blob SHA `016cc346`.\n\n## What this source supports\n\n- Exact type indices and declaration counts for module classes, enums, UI, banner, preset, and beta-module types.\n- Selected method declarations and decoded-candidate labels recorded in the companion export.\n- The structural inventory and limitations described in audit 39.\n\n## What this source does not support\n\n- Native method-body logic, complete call graph, or current live-game behavior.\n- Verified values for decoded candidates.\n- Current module drop rates, banner odds, merge recipes, reroll probabilities, costs, or module-effect calculations from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n"
+          }
+        },
+        {
+          "sourceId": "SRC-SDK-THETOWERSDK-0141",
+          "sourceName": "TheTowerSDK 0.14.1 — module data and mechanics model",
+          "sourceTypeLabel": "SDK source code and model data",
+          "unknownMetadataFields": [
+            "Source files inspected"
+          ],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "TheTowerSDK repository maintainers",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sourceVersion": "0.14.1",
+          "metadataFormatVersion": null,
+          "branchRef": null,
+          "inspectedCommit": "`9a95672578fa064d71ddd54fad2ce5027a310b3a`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "Not established globally; retain per-file comments such as `v28.3+` only as source context.",
+          "license": "MIT (SDK code only; does not grant rights to upstream game data)",
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-SDK-THETOWERSDK-0141.md",
+            "rawMarkdown": "# Source — TheTowerSDK 0.14.1, pinned source model\n\n- Source ID: `SRC-SDK-THETOWERSDK-0141`\n- Title/name: TheTowerSDK 0.14.1 — module data and mechanics model\n- Author/maintainer: TheTowerSDK repository maintainers\n- Source type: SDK source code and model data\n- Repository: https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a\n- Version: `0.14.1`\n- Inspected commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n- Package license: MIT (SDK code only; does not grant rights to upstream game data)\n- Game version/build: Not established globally; retain per-file comments such as `v28.3+` only as source context.\n- Source files inspected:\n  - `src/data/modules/levels.ts`\n  - `src/data/modules/enums.data.ts`\n  - `src/data/modules/merge.ts`\n  - `src/mechanics/modules/assist-module-efficiency.ts`\n  - `tests/mechanics/assist-module-efficiency.test.ts`\n  - `tests/data/module-merge.test.ts`\n  - `src/knowledge/compartments/modules.ts`\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what SDK 0.14.1 implements and models; not automatic proof of current live-game behavior.\n- Recency assessment: Exact package version and commit pinned; do not mix with other SDK versions.\n\n## What this source supports\n\n- The SDK's 15 display rarity labels and rarity-level-cap table.\n- The SDK's 100% Assist Module slot-efficiency cap and 130% combined multiplier-efficiency cap, including test behavior.\n- The SDK's substat pool and its separately tracked missing-from-chart/label discrepancies.\n- The SDK's separate merge code model and community-guide table, including the unresolved discrepancy noted in source.\n\n## What this source does not support\n\n- Automatic verification of live-game behavior.\n- Applying a model value to game versions not established by the source.\n- Selecting a winner between the SDK merge recipe model and the separate community-guide table.\n- Treating SDK version 0.14.1 as a game release version.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D09-GRE-010-sdk-merge-model-source-conflict.md",
+        "retrievedAt": "2026-11-30"
+      },
+      "stagingId": "GRE-05f665b35973d5055aeee926",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-010",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "SDK module merge model versus community-guide table",
+        "claim": "The GRE metadata declares ModuleManager merge and unmerge interfaces. The pinned TheTowerSDK 0.14.1 source preserves both a `MODULE_MERGE_RECIPES` code model and a separate `MODULE_MERGE_COST_PER_COMMUNITY_GUIDE` table; the SDK source explicitly notes that the community-guide table does not reconcile with the code model. The two representations must remain side by side until their source scope is resolved; no in-game winner is selected.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "dd480fb9c70d075484041ce94e66f1974bf7e778f06a246e735e65085262bcc4"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-010",
+            "subject": "SDK module merge model versus community-guide table",
+            "claim": "The GRE metadata declares ModuleManager merge and unmerge interfaces. The pinned TheTowerSDK 0.14.1 source preserves both a `MODULE_MERGE_RECIPES` code model and a separate `MODULE_MERGE_COST_PER_COMMUNITY_GUIDE` table; the SDK source explicitly notes that the community-guide table does not reconcile with the code model. The two representations must remain side by side until their source scope is resolved; no in-game winner is selected.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 1
+      }
+    }
+  ],
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 10,
+      "comparableCount": 10,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 5129,
+      "batchIndexing": true,
+      "candidateComparisons": 35,
+      "naiveComparisonCount": 51335,
+      "indexBucketCounts": {
+        "exact": 5066,
+        "subject": 4912,
+        "tokens": 8317
+      },
+      "counts": {
+        "NEW_CANDIDATE": 0,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 10,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D09-GRE-001",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "Module type and rarity enum declarations",
+        "claim": "The inspected GRE metadata declares `ModuleType` (type #708) with `Cannon`, `Armor`, `Generator`, and `Core`; `EffectRarity` (type #709) with `Common`, `Rare`, `Epic`, `Legendary`, `Mythic`, and `Ancestral`; and `ModuleRarity` (type #710) with `None`, `Common`, `Rare`, `RarePlus`, `Epic`, `EpicPlus`, `Legendary`, `LegendaryPlus`, `Mythic`, `MythicPlus`, `Ancestral`, and `Ancestral1` through `Ancestral5`. The pinned TheTowerSDK 0.14.1 model represents 15 non-empty module rarity display labels and a 16-entry save enum including `None`; its display strings normalize plus-tier spellings.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "f78c0a05ae34f6be947618f46336b8dba82098a82efcff46d29e0761ba053c56"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-001",
+            "subject": "Module type and rarity enum declarations",
+            "claim": "The inspected GRE metadata declares `ModuleType` (type #708) with `Cannon`, `Armor`, `Generator`, and `Core`; `EffectRarity` (type #709) with `Common`, `Rare`, `Epic`, `Legendary`, `Mythic`, and `Ancestral`; and `ModuleRarity` (type #710) with `None`, `Common`, `Rare`, `RarePlus`, `Epic`, `EpicPlus`, `Legendary`, `LegendaryPlus`, `Mythic`, `MythicPlus`, `Ancestral`, and `Ancestral1` through `Ancestral5`. The pinned TheTowerSDK 0.14.1 model represents 15 non-empty module rarity display labels and a 16-entry save enum including `None`; its display strings normalize plus-tier spellings.",
+            "gameVersion": null,
+            "verificationStatus": "VERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-001",
+            "subject": "Module type and rarity enum declarations",
+            "claim": "The inspected GRE metadata declares `ModuleType` (type #708) with `Cannon`, `Armor`, `Generator`, and `Core`; `EffectRarity` (type #709) with `Common`, `Rare`, `Epic`, `Legendary`, `Mythic`, and `Ancestral`; and `ModuleRarity` (type #710) with `None`, `Common`, `Rare`, `RarePlus`, `Epic`, `EpicPlus`, `Legendary`, `LegendaryPlus`, `Mythic`, `MythicPlus`, `Ancestral`, and `Ancestral1` through `Ancestral5`. The pinned TheTowerSDK 0.14.1 model represents 15 non-empty module rarity display labels and a 16-entry save enum including `None`; its display strings normalize plus-tier spellings.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      },
+      {
+        "incomingId": "CLM-D09-GRE-002",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations",
+        "claim": "The inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "a4d4ab6af0350e3b3bc8461bf2a0e53e57b347c503b5366fc2a5c6256b0d6655"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-002",
+            "subject": "ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations",
+            "claim": "The inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.",
+            "gameVersion": null,
+            "verificationStatus": "VERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-002",
+            "subject": "ModuleItem, ModuleInfo, ModuleEffect, and ModuleRegistry declarations",
+            "claim": "The inspected GRE metadata declares `ModuleItem` (type #704) with 12 fields, 26 methods, and 12 properties; `ModuleInfo` (type #705) with 4 fields; `ModuleEffect` (type #706) with 5 fields; and `ModuleRegistry` (type #714) with 3 fields, 7 methods, and 3 properties. The selected `ModuleItem` method list includes `GetInfo`.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      },
+      {
+        "incomingId": "CLM-D09-GRE-003",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "ModuleManager inventory, merge, drop, reroll, and preset interfaces",
+        "claim": "The inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "cb88a348d112aa0bd9e8b5a37b1b1a0d84ecae8750305bfa7c63a19ada3e5ed3"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-003",
+            "subject": "ModuleManager inventory, merge, drop, reroll, and preset interfaces",
+            "claim": "The inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).",
+            "gameVersion": null,
+            "verificationStatus": "VERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-003",
+            "subject": "ModuleManager inventory, merge, drop, reroll, and preset interfaces",
+            "claim": "The inspected GRE metadata declares `ModuleManager` (type #703) with 110 fields, 294 methods, and 89 properties. Its selected method declarations include inventory retrieval (`GetAllModuleItems`), equipment (`EquipModule`, `UnequipModule`), merge and unmerge (`IsMergeValid`, `CanBeMerged`, `Unmerge`, `Merge`, `CalculateAutoMerge`), drops and rewards (`TryBossDrop`, `TryCarePackageDrop`, `GetCommonModuleDropChance`, `GetRareModuleDropChance`, `TryRerollShardsDrop`, `GetShardsReward`), module creation (`CreateModule`), banner purchases (`TryBuyModuleFromBanner`, `TryBuyModuleBulkFromBanner`), presets (`ApplyModulePreset`, `ApplyPreset`), and level migration (`MigrateModuleLevelsToSlots`).",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      },
+      {
+        "incomingId": "CLM-D09-GRE-004",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "Module banner and preset data-model declarations",
+        "claim": "The inspected GRE metadata declares `ModuleBannerData` (type #672) with 10 fields, 21 methods, and 10 properties; `BannerModuleData` (type #674) with 2 fields, 5 methods, and 2 properties; `ModuleBanner` (type #715) with 13 fields and 1 method; `ModuleBannerModule` (type #716) with 4 fields and 1 method; and `ModulePresetData` (type #717) with 3 fields, 8 methods, and 3 properties, including the selected method `CreateDefault`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "4eba20de9c55cdd2edd2b24cd08369f201b3392827263406520cae1d18e4b743"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-004",
+            "subject": "Module banner and preset data-model declarations",
+            "claim": "The inspected GRE metadata declares `ModuleBannerData` (type #672) with 10 fields, 21 methods, and 10 properties; `BannerModuleData` (type #674) with 2 fields, 5 methods, and 2 properties; `ModuleBanner` (type #715) with 13 fields and 1 method; `ModuleBannerModule` (type #716) with 4 fields and 1 method; and `ModulePresetData` (type #717) with 3 fields, 8 methods, and 3 properties, including the selected method `CreateDefault`.",
+            "gameVersion": null,
+            "verificationStatus": "VERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-004",
+            "subject": "Module banner and preset data-model declarations",
+            "claim": "The inspected GRE metadata declares `ModuleBannerData` (type #672) with 10 fields, 21 methods, and 10 properties; `BannerModuleData` (type #674) with 2 fields, 5 methods, and 2 properties; `ModuleBanner` (type #715) with 13 fields and 1 method; `ModuleBannerModule` (type #716) with 4 fields and 1 method; and `ModulePresetData` (type #717) with 3 fields, 8 methods, and 3 properties, including the selected method `CreateDefault`.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      },
+      {
+        "incomingId": "CLM-D09-GRE-005",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "BetaModuleConfig and BetaModule declarations",
+        "claim": "The inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "4d58c9fb5ce09353aeaad2239832fe1aa5be3945488ea694b6613d64ca1d47cd"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-005",
+            "subject": "BetaModuleConfig and BetaModule declarations",
+            "claim": "The inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.",
+            "gameVersion": null,
+            "verificationStatus": "VERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-005",
+            "subject": "BetaModuleConfig and BetaModule declarations",
+            "claim": "The inspected GRE metadata declares `BetaModuleConfig` (type #874) with 3 fields, 7 methods, and 3 properties, and `BetaModule` (type #875) with 4 fields, 11 methods, and 6 properties.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 19
+      },
+      {
+        "incomingId": "CLM-D09-GRE-006",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "SubstatsCluster declarations versus SDK substat catalog",
+        "claim": "The inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "e1ee22c3dab5fa927606aca890941b797b209caf11936fb39a01277c337efe2c"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-006",
+            "subject": "SubstatsCluster declarations versus SDK substat catalog",
+            "claim": "The inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.",
+            "gameVersion": null,
+            "verificationStatus": "VERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-006",
+            "subject": "SubstatsCluster declarations versus SDK substat catalog",
+            "claim": "The inspected GRE metadata declares `SubstatsClusterType` (type #712) with the labels `Attack`, `Defense`, `Utility`, and `Ultimate`, and `SubstatsCluster` (type #713) with 75 named identifiers. The pinned TheTowerSDK 0.14.1 model contains 74 `MODULE_SUBSTATS_CLUSTER` rows and separately records one item missing from the published chart, as well as a `Poison Swamp - Chance` versus save-registry `Poison Swamp - Cooldown` label discrepancy. These are source-level representations whose exact enum-to-catalog mapping remains unresolved.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      },
+      {
+        "incomingId": "CLM-D09-GRE-007",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "TheTowerSDK module rarity level-cap model",
+        "claim": "The pinned TheTowerSDK 0.14.1 model maps its 15 module rarity display labels to level caps: Common 20, Rare 30, Rare + 40, Epic 60, Epic + 80, Legendary 100, Legendary + 120, Mythic 140, Mythic + 160, Ancestral 200, Ancestral 1 220, Ancestral 2 240, Ancestral 3 260, Ancestral 4 280, and Ancestral 5 300. The GRE metadata separately declares the corresponding ModuleRarity label family, but this SDK table remains a version-pinned model rather than verified live-game behavior.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "285cece91864543add1f6a622600b03f2f81baa3e962b7da979842795449326b"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-007",
+            "subject": "TheTowerSDK module rarity level-cap model",
+            "claim": "The pinned TheTowerSDK 0.14.1 model maps its 15 module rarity display labels to level caps: Common 20, Rare 30, Rare + 40, Epic 60, Epic + 80, Legendary 100, Legendary + 120, Mythic 140, Mythic + 160, Ancestral 200, Ancestral 1 220, Ancestral 2 240, Ancestral 3 260, Ancestral 4 280, and Ancestral 5 300. The GRE metadata separately declares the corresponding ModuleRarity label family, but this SDK table remains a version-pinned model rather than verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-007",
+            "subject": "TheTowerSDK module rarity level-cap model",
+            "claim": "The pinned TheTowerSDK 0.14.1 model maps its 15 module rarity display labels to level caps: Common 20, Rare 30, Rare + 40, Epic 60, Epic + 80, Legendary 100, Legendary + 120, Mythic 140, Mythic + 160, Ancestral 200, Ancestral 1 220, Ancestral 2 240, Ancestral 3 260, Ancestral 4 280, and Ancestral 5 300. The GRE metadata separately declares the corresponding ModuleRarity label family, but this SDK table remains a version-pinned model rather than verified live-game behavior.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      },
+      {
+        "incomingId": "CLM-D09-GRE-008",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "TheTowerSDK Assist Module efficiency cap model",
+        "claim": "The pinned TheTowerSDK 0.14.1 model defines an Assist Module slot-efficiency cap of 100% and a combined multiplier-efficiency cap of 130%; its factor function returns the capped combined percentage divided by 100, up to 1.3. The SDK source comment labels this model `v28.3+` and states that the combined cap was 100% pre-v28.3. This remains an SDK model claim, not a verified live-game rule.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "30ac57c45534f1bf56c64ec3dba0cddbe50090a36aaf6a3e58b3c7b3305bcf7d"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-008",
+            "subject": "TheTowerSDK Assist Module efficiency cap model",
+            "claim": "The pinned TheTowerSDK 0.14.1 model defines an Assist Module slot-efficiency cap of 100% and a combined multiplier-efficiency cap of 130%; its factor function returns the capped combined percentage divided by 100, up to 1.3. The SDK source comment labels this model `v28.3+` and states that the combined cap was 100% pre-v28.3. This remains an SDK model claim, not a verified live-game rule.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-008",
+            "subject": "TheTowerSDK Assist Module efficiency cap model",
+            "claim": "The pinned TheTowerSDK 0.14.1 model defines an Assist Module slot-efficiency cap of 100% and a combined multiplier-efficiency cap of 130%; its factor function returns the capped combined percentage divided by 100, up to 1.3. The SDK source comment labels this model `v28.3+` and states that the combined cap was 100% pre-v28.3. This remains an SDK model claim, not a verified live-game rule.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 2
+      },
+      {
+        "incomingId": "CLM-D09-GRE-009",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "Decoded ModuleManager constant candidates",
+        "claim": "The inspected GRE export records decoded candidates on `ModuleManager`, including `INVENTORY_LIMIT = 350`, `PITY = 150`, `RARE_PITY = 10`, `MODULE_DROP_COOLDOWN = 5`, `ASSIST_MODULE_SLOT_UNLOCK_COST = 1000`, `MODULE_BASE_PRESETS = 2`, and `NUM_DEFINED_MODULES = 53`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "823f12e8afd4ff23ca29bcb5a75d56fc71eb0f30ae277bdb28105087b7a6ddd2"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-009",
+            "subject": "Decoded ModuleManager constant candidates",
+            "claim": "The inspected GRE export records decoded candidates on `ModuleManager`, including `INVENTORY_LIMIT = 350`, `PITY = 150`, `RARE_PITY = 10`, `MODULE_DROP_COOLDOWN = 5`, `ASSIST_MODULE_SLOT_UNLOCK_COST = 1000`, `MODULE_BASE_PRESETS = 2`, and `NUM_DEFINED_MODULES = 53`.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 1
+      },
+      {
+        "incomingId": "CLM-D09-GRE-010",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "SDK module merge model versus community-guide table",
+        "claim": "The GRE metadata declares ModuleManager merge and unmerge interfaces. The pinned TheTowerSDK 0.14.1 source preserves both a `MODULE_MERGE_RECIPES` code model and a separate `MODULE_MERGE_COST_PER_COMMUNITY_GUIDE` table; the SDK source explicitly notes that the community-guide table does not reconcile with the code model. The two representations must remain side by side until their source scope is resolved; no in-game winner is selected.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "dd480fb9c70d075484041ce94e66f1974bf7e778f06a246e735e65085262bcc4"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "modules"
+            ],
+            "claimId": "CLM-D09-GRE-010",
+            "subject": "SDK module merge model versus community-guide table",
+            "claim": "The GRE metadata declares ModuleManager merge and unmerge interfaces. The pinned TheTowerSDK 0.14.1 source preserves both a `MODULE_MERGE_RECIPES` code model and a separate `MODULE_MERGE_COST_PER_COMMUNITY_GUIDE` table; the SDK source explicitly notes that the community-guide table does not reconcile with the code model. The two representations must remain side by side until their source scope is resolved; no in-game winner is selected.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "STAGING"
+          }
+        ],
+        "candidateComparisons": 1
+      }
+    ]
+  }
+}
