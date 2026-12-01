@@ -120,14 +120,15 @@ jobs:
           import assert from 'node:assert/strict';
           const report=JSON.parse(fs.readFileSync('../reports/gre-domain-02-followup-publish-report-2026-12-01.json','utf8'));
           assert.equal(report.records.length,6);
-          assert.equal(report.summary.skipped,3);
+          assert.equal(report.summary.skipped,5);
           assert.equal(report.summary.rejected,report.summary.exactSemanticDuplicatesRejected);
-          assert.equal(report.summary.created+report.summary.exactSemanticDuplicatesRejected,3);
-          assert.ok([2,3].includes(report.records.filter(x=>x.status==='CREATED').length));
-          assert.equal(report.records.filter(x=>x.status==='SKIPPED_DUPLICATE').length,3);
+          assert.equal(report.summary.created+report.summary.exactSemanticDuplicatesRejected,1);
+          assert.equal(report.records.filter(x=>x.status==='CREATED').length,1);
+          assert.equal(report.records.filter(x=>x.status==='SKIPPED_DUPLICATE').length,5);
           assert.equal(report.records.filter(x=>x.status==='REJECTED_EXACT_SEMANTIC_DUPLICATE').length,report.summary.exactSemanticDuplicatesRejected);
           assert.ok(report.records.every(x=>['CREATED','SKIPPED_DUPLICATE','REJECTED_EXACT_SEMANTIC_DUPLICATE'].includes(x.status)));
-          assert.ok(['CLM-D02-EN-004','CLM-D02-EN-005'].every(id=>report.records.some(x=>x.status==='CREATED'&&x.claimId===id)));
+          assert.ok(report.records.some(x=>x.status==='CREATED'&&x.claimId==='CLM-D02-EN-006'));
+          assert.ok(['CLM-D02-EN-001','CLM-D02-EN-002','CLM-D02-EN-003','CLM-D02-EN-004','CLM-D02-EN-005'].every(id=>report.records.some(x=>x.status==='SKIPPED_DUPLICATE'&&x.claimId===id)));
           console.log(JSON.stringify({status:'PUBLISHER_VERIFIED',summary:report.summary},null,2));
           NODE
 
@@ -147,13 +148,13 @@ jobs:
           assert.equal(audit.summary.errors,0,JSON.stringify(audit.findings.filter(x=>x.severity==='ERROR'),null,2));
           const result=searchCanonicalClaims({domain:'enemies',limit:200});
           const publish=JSON.parse(fs.readFileSync('../reports/gre-domain-02-followup-publish-report-2026-12-01.json','utf8'));
-          assert.ok([1393,1394].includes(result.totalMatches));
+          assert.equal(result.totalMatches,1394);
           const expectedGreIds=['CLM-D02-EN-001','CLM-D02-EN-002','CLM-D02-EN-003','CLM-D02-EN-004','CLM-D02-EN-005'];
           if(publish.records.some(x=>x.status==='CREATED'&&x.claimId==='CLM-D02-EN-006'))expectedGreIds.push('CLM-D02-EN-006');
           for(const id of expectedGreIds)assert.ok(result.results.some(x=>x.claimId===id));
           for(const id of ['GKB-ENEMIES-0001','GKB-ENEMIES-0002','GKB-ENEMIES-0003','GKB-ENEMIES-0004','GKB-ENEMIES-0005'])assert.ok(result.results.some(x=>x.claimId===id));
           const greClaims=result.results.filter(x=>/^CLM-D02-EN-00[1-5]$/.test(x.claimId));
-          assert.equal(greClaims.length,publish.records.filter(x=>x.status==='CREATED').length+3);
+          assert.equal(greClaims.length,publish.records.filter(x=>x.status==='CREATED').length+5);
           assert.ok(greClaims.every(x=>x.verificationStatus==='VERIFIED'&&x.provenance.every(p=>p.sourceType==='OTHER')));
           const sdkClaims=result.results.filter(x=>/^CLM-D02-SDK-EN-\d{3}$/.test(x.claimId));
           assert.equal(sdkClaims.length,101);
