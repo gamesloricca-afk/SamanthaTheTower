@@ -1,0 +1,109 @@
+[
+  {
+    "stagingRecordId": "sdk-catalog-perks-perk-wave-requirement-brackets-0001",
+    "decision": "REJECT",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "EXACT_DUPLICATE — same 0-perks / 200-wave endpoint already exists as CLM-D13-SDK-013; do not create a second canonical claim."
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-perk-wave-requirement-brackets-0002",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "SAME_SUBJECT_REVIEW — the existing endpoint and monotonicity claims do not separately state the 20-perks to 250-waves mapping. GRE CLM-D13-GRE-005 preserves 250 as a decoded candidate only. Retain this distinct SDK catalog mapping as EXTERNAL-UNVERIFIED.",
+    "canonical": {
+      "claimId": "CLM-D13-SDK-WAVE-061",
+      "domain": "perks",
+      "subject": "perk.wavesRequired.bracket.minimumPerksSelected.20",
+      "claim": "The pinned SDK PERK_WAVE_REQUIREMENT_BRACKETS export records minimumPerksSelected=20 with baseWavesRequired=250.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw record at sourceIndex 1 in PERK_WAVE_REQUIREMENT_BRACKETS records minimumPerksSelected=20 and baseWavesRequired=250. Cross-reference: GRE claim CLM-D13-GRE-005 records WAVES_TO_PERK_20=250 with raw bytes 81f4 and explicitly retains the decoded value as a hypothesis; the GRE audit states that metadata v39 does not establish runtime rule behavior.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export PERK_WAVE_REQUIREMENT_BRACKETS (cross-referenced with GRE metadata v39)",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#PERK_WAVE_REQUIREMENT_BRACKETS#record[1]; GRE/2/13_perks.md; GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK catalog mapping, not independent live-game verification.",
+        "The GRE value is a decoded metadata candidate with raw bytes preserved; the audit does not establish runtime behavior.",
+        "The SDK package game-version marker is not treated as applicable game version for this individual record."
+      ],
+      "limitations": [
+        "This claim is limited to the SDK catalog record and does not independently establish live-game behavior.",
+        "GRE CLM-D13-GRE-005 records the matching 250-wave value as HYPOTHESIS, not VERIFIED behavior.",
+        "The SDK source and GRE metadata are not treated as proof that the live game currently applies this threshold."
+      ],
+      "relatedClaims": [
+        "CLM-D13-GRE-005",
+        "CLM-D13-SDK-015"
+      ],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-perk-wave-requirement-brackets-0003",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "SAME_SUBJECT_REVIEW — the existing endpoint and monotonicity claims do not separately state the 30-perks to 300-waves mapping. GRE CLM-D13-GRE-005 preserves 300 as a decoded candidate only. Retain this distinct SDK catalog mapping as EXTERNAL-UNVERIFIED.",
+    "canonical": {
+      "claimId": "CLM-D13-SDK-WAVE-062",
+      "domain": "perks",
+      "subject": "perk.wavesRequired.bracket.minimumPerksSelected.30",
+      "claim": "The pinned SDK PERK_WAVE_REQUIREMENT_BRACKETS export records minimumPerksSelected=30 with baseWavesRequired=300.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw record at sourceIndex 2 in PERK_WAVE_REQUIREMENT_BRACKETS records minimumPerksSelected=30 and baseWavesRequired=300. Cross-reference: GRE claim CLM-D13-GRE-005 records WAVES_TO_PERK_30=300 with raw bytes 8258 and explicitly retains the decoded value as a hypothesis; the GRE audit states that metadata v39 does not establish runtime rule behavior.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export PERK_WAVE_REQUIREMENT_BRACKETS (cross-referenced with GRE metadata v39)",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#PERK_WAVE_REQUIREMENT_BRACKETS#record[2]; GRE/2/13_perks.md; GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK catalog mapping, not independent live-game verification.",
+        "The GRE value is a decoded metadata candidate with raw bytes preserved; the audit does not establish runtime behavior.",
+        "The SDK package game-version marker is not treated as applicable game version for this individual record."
+      ],
+      "limitations": [
+        "This claim is limited to the SDK catalog record and does not independently establish live-game behavior.",
+        "GRE CLM-D13-GRE-005 records the matching 300-wave value as HYPOTHESIS, not VERIFIED behavior.",
+        "The SDK source and GRE metadata are not treated as proof that the live game currently applies this threshold."
+      ],
+      "relatedClaims": [
+        "CLM-D13-GRE-005",
+        "CLM-D13-SDK-015"
+      ],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-perk-wave-requirement-brackets-0004",
+    "decision": "REJECT",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "EXACT_DUPLICATE — same highest 350-wave bracket already exists as CLM-D13-SDK-014; do not create a second canonical claim."
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-perk-pool-rates-0001",
+    "decision": "REJECT",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "EXACT_DUPLICATE — Standard pool 65% draw share already exists as CLM-D13-SDK-016; retain the raw catalog export in staging without creating a second canonical claim."
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-perk-pool-rates-0002",
+    "decision": "REJECT",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "EXACT_DUPLICATE — Ultimate Weapon pool 20% draw share already exists as CLM-D13-SDK-017; retain the raw catalog export in staging without creating a second canonical claim."
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-perk-pool-rates-0003",
+    "decision": "REJECT",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "EXACT_DUPLICATE — Trade-off pool 15% draw share already exists as CLM-D13-SDK-018; retain the raw catalog export in staging without creating a second canonical claim."
+  }
+]
