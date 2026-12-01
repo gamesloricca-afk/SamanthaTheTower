@@ -1,0 +1,1953 @@
+{
+  "claimId": "CLM-D08-SDK-LAB-enhancement_attack_coin_discount",
+  "domain": "research",
+  "subject": "lab.catalog.enhancement_attack_coin_discount",
+  "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Enhancement Attack - Coin Discount\" (slug \"enhancement_attack_coin_discount\", category \"Main\") with 100 level rows through level 100. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 90; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Research",
+      "sdkCatalogExport": "LAB_CATALOG",
+      "sdkCatalogSourceRef": "thetowersdk/data#LAB_CATALOG",
+      "sdkCatalogSourceIndex": 90
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+    "No game-version applicability or runtime effect is inferred from the catalog record.",
+    "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "slug": "enhancement_attack_coin_discount",
+      "name": "Enhancement Attack - Coin Discount",
+      "category": "Main",
+      "description": "Reduces coin cost for Attack enhancements.",
+      "unit": "percent",
+      "value": {
+        "1": 0.003,
+        "2": 0.006,
+        "3": 0.009000000000000001,
+        "4": 0.012,
+        "5": 0.015,
+        "6": 0.018000000000000002,
+        "7": 0.021,
+        "8": 0.024,
+        "9": 0.027,
+        "10": 0.03,
+        "11": 0.033,
+        "12": 0.036000000000000004,
+        "13": 0.039,
+        "14": 0.042,
+        "15": 0.045,
+        "16": 0.048,
+        "17": 0.051000000000000004,
+        "18": 0.054,
+        "19": 0.057,
+        "20": 0.06,
+        "21": 0.063,
+        "22": 0.066,
+        "23": 0.069,
+        "24": 0.07200000000000001,
+        "25": 0.075,
+        "26": 0.078,
+        "27": 0.081,
+        "28": 0.084,
+        "29": 0.08700000000000001,
+        "30": 0.09,
+        "31": 0.093,
+        "32": 0.096,
+        "33": 0.099,
+        "34": 0.10200000000000001,
+        "35": 0.105,
+        "36": 0.108,
+        "37": 0.111,
+        "38": 0.114,
+        "39": 0.117,
+        "40": 0.12,
+        "41": 0.123,
+        "42": 0.126,
+        "43": 0.129,
+        "44": 0.132,
+        "45": 0.135,
+        "46": 0.138,
+        "47": 0.14100000000000001,
+        "48": 0.14400000000000002,
+        "49": 0.147,
+        "50": 0.15,
+        "51": 0.153,
+        "52": 0.156,
+        "53": 0.159,
+        "54": 0.162,
+        "55": 0.165,
+        "56": 0.168,
+        "57": 0.171,
+        "58": 0.17400000000000002,
+        "59": 0.177,
+        "60": 0.18,
+        "61": 0.183,
+        "62": 0.186,
+        "63": 0.189,
+        "64": 0.192,
+        "65": 0.195,
+        "66": 0.198,
+        "67": 0.201,
+        "68": 0.20400000000000001,
+        "69": 0.20700000000000002,
+        "70": 0.21,
+        "71": 0.213,
+        "72": 0.216,
+        "73": 0.219,
+        "74": 0.222,
+        "75": 0.225,
+        "76": 0.228,
+        "77": 0.231,
+        "78": 0.234,
+        "79": 0.23700000000000002,
+        "80": 0.24,
+        "81": 0.243,
+        "82": 0.246,
+        "83": 0.249,
+        "84": 0.252,
+        "85": 0.255,
+        "86": 0.258,
+        "87": 0.261,
+        "88": 0.264,
+        "89": 0.267,
+        "90": 0.27,
+        "91": 0.273,
+        "92": 0.276,
+        "93": 0.279,
+        "94": 0.28200000000000003,
+        "95": 0.28500000000000003,
+        "96": 0.28800000000000003,
+        "97": 0.291,
+        "98": 0.294,
+        "99": 0.297,
+        "100": 0.3
+      },
+      "levels": [
+        {
+          "level": 1,
+          "duration": "1d 1h 55m",
+          "cost": 1000000000
+        },
+        {
+          "level": 2,
+          "duration": "2d 3h 50m",
+          "cost": 1300000000
+        },
+        {
+          "level": 3,
+          "duration": "3d 5h 45m",
+          "cost": 1690000000
+        },
+        {
+          "level": 4,
+          "duration": "4d 7h 40m",
+          "cost": 2197000000
+        },
+        {
+          "level": 5,
+          "duration": "5d 9h 35m",
+          "cost": 2856100000
+        },
+        {
+          "level": 6,
+          "duration": "6d 11h 30m",
+          "cost": 3712930000
+        },
+        {
+          "level": 7,
+          "duration": "7d 13h 25m",
+          "cost": 4826809000
+        },
+        {
+          "level": 8,
+          "duration": "8d 15h 21m",
+          "cost": 6274851700
+        },
+        {
+          "level": 9,
+          "duration": "9d 17h 16m",
+          "cost": 8157307210
+        },
+        {
+          "level": 10,
+          "duration": "10d 19h 11m",
+          "cost": 10604499370
+        },
+        {
+          "level": 11,
+          "duration": "11d 21h 6m",
+          "cost": 13785849180
+        },
+        {
+          "level": 12,
+          "duration": "12d 23h 1m",
+          "cost": 17921603940
+        },
+        {
+          "level": 13,
+          "duration": "14d 0h 56m",
+          "cost": 23298085120
+        },
+        {
+          "level": 14,
+          "duration": "15d 2h 51m",
+          "cost": 30287510660
+        },
+        {
+          "level": 15,
+          "duration": "16d 4h 46m",
+          "cost": 39373763860
+        },
+        {
+          "level": 16,
+          "duration": "17d 6h 42m",
+          "cost": 51185893010
+        },
+        {
+          "level": 17,
+          "duration": "18d 8h 37m",
+          "cost": 66541660920
+        },
+        {
+          "level": 18,
+          "duration": "19d 10h 32m",
+          "cost": 86504159190
+        },
+        {
+          "level": 19,
+          "duration": "20d 12h 27m",
+          "cost": 112455407000
+        },
+        {
+          "level": 20,
+          "duration": "21d 14h 22m",
+          "cost": 146192029000
+        },
+        {
+          "level": 21,
+          "duration": "22d 16h 17m",
+          "cost": 190049637700
+        },
+        {
+          "level": 22,
+          "duration": "23d 18h 12m",
+          "cost": 247064529100
+        },
+        {
+          "level": 23,
+          "duration": "24d 20h 8m",
+          "cost": 321183887800
+        },
+        {
+          "level": 24,
+          "duration": "25d 22h 3m",
+          "cost": 417539054100
+        },
+        {
+          "level": 25,
+          "duration": "26d 23h 58m",
+          "cost": 542800770400
+        },
+        {
+          "level": 26,
+          "duration": "28d 1h 53m",
+          "cost": 705641001500
+        },
+        {
+          "level": 27,
+          "duration": "29d 3h 48m",
+          "cost": 917333301900
+        },
+        {
+          "level": 28,
+          "duration": "30d 5h 43m",
+          "cost": 1192533293000
+        },
+        {
+          "level": 29,
+          "duration": "31d 7h 38m",
+          "cost": 1550293280000
+        },
+        {
+          "level": 30,
+          "duration": "32d 9h 33m",
+          "cost": 2015381264000
+        },
+        {
+          "level": 31,
+          "duration": "33d 11h 29m",
+          "cost": 2619995644000
+        },
+        {
+          "level": 32,
+          "duration": "34d 13h 24m",
+          "cost": 3405994337000
+        },
+        {
+          "level": 33,
+          "duration": "35d 15h 19m",
+          "cost": 4427792638000
+        },
+        {
+          "level": 34,
+          "duration": "36d 17h 14m",
+          "cost": 5756130429000
+        },
+        {
+          "level": 35,
+          "duration": "37d 19h 9m",
+          "cost": 7482969558000
+        },
+        {
+          "level": 36,
+          "duration": "38d 21h 4m",
+          "cost": 9727860425000
+        },
+        {
+          "level": 37,
+          "duration": "39d 22h 59m",
+          "cost": 12646218550000
+        },
+        {
+          "level": 38,
+          "duration": "41d 0h 54m",
+          "cost": 16440084120000
+        },
+        {
+          "level": 39,
+          "duration": "42d 2h 50m",
+          "cost": 21372109350000
+        },
+        {
+          "level": 40,
+          "duration": "43d 4h 45m",
+          "cost": 27783742160000
+        },
+        {
+          "level": 41,
+          "duration": "44d 6h 40m",
+          "cost": 36118864810000
+        },
+        {
+          "level": 42,
+          "duration": "45d 8h 35m",
+          "cost": 46954524250000
+        },
+        {
+          "level": 43,
+          "duration": "46d 10h 30m",
+          "cost": 61040881530000
+        },
+        {
+          "level": 44,
+          "duration": "47d 12h 25m",
+          "cost": 79353145980000
+        },
+        {
+          "level": 45,
+          "duration": "48d 14h 20m",
+          "cost": 103159089800000
+        },
+        {
+          "level": 46,
+          "duration": "49d 16h 16m",
+          "cost": 134106816700000
+        },
+        {
+          "level": 47,
+          "duration": "50d 18h 11m",
+          "cost": 174338861700000
+        },
+        {
+          "level": 48,
+          "duration": "51d 20h 6m",
+          "cost": 226640520200000
+        },
+        {
+          "level": 49,
+          "duration": "52d 22h 1m",
+          "cost": 294632676300000
+        },
+        {
+          "level": 50,
+          "duration": "53d 23h 56m",
+          "cost": 383022479200000
+        },
+        {
+          "level": 51,
+          "duration": "55d 1h 51m",
+          "cost": 497929223000000
+        },
+        {
+          "level": 52,
+          "duration": "56d 3h 46m",
+          "cost": 647307989900000
+        },
+        {
+          "level": 53,
+          "duration": "57d 5h 41m",
+          "cost": 841500386800000
+        },
+        {
+          "level": 54,
+          "duration": "58d 7h 37m",
+          "cost": 1093950503000000
+        },
+        {
+          "level": 55,
+          "duration": "59d 9h 32m",
+          "cost": 1422135654000000
+        },
+        {
+          "level": 56,
+          "duration": "60d 11h 27m",
+          "cost": 1848776350000000
+        },
+        {
+          "level": 57,
+          "duration": "61d 13h 22m",
+          "cost": 2403409255000000
+        },
+        {
+          "level": 58,
+          "duration": "62d 15h 17m",
+          "cost": 3124432031000000
+        },
+        {
+          "level": 59,
+          "duration": "63d 17h 12m",
+          "cost": 4061761641000000
+        },
+        {
+          "level": 60,
+          "duration": "64d 19h 7m",
+          "cost": 5280290133000000
+        },
+        {
+          "level": 61,
+          "duration": "65d 21h 2m",
+          "cost": 6864377173000000
+        },
+        {
+          "level": 62,
+          "duration": "66d 22h 58m",
+          "cost": 8923690324999999
+        },
+        {
+          "level": 63,
+          "duration": "68d 0h 53m",
+          "cost": 11600797420000000
+        },
+        {
+          "level": 64,
+          "duration": "69d 2h 48m",
+          "cost": 15081036650000000
+        },
+        {
+          "level": 65,
+          "duration": "70d 4h 43m",
+          "cost": 19605347640000000
+        },
+        {
+          "level": 66,
+          "duration": "71d 6h 38m",
+          "cost": 25486951940000000
+        },
+        {
+          "level": 67,
+          "duration": "72d 8h 33m",
+          "cost": 33133037520000000
+        },
+        {
+          "level": 68,
+          "duration": "73d 10h 28m",
+          "cost": 43072948770000000
+        },
+        {
+          "level": 69,
+          "duration": "74d 12h 24m",
+          "cost": 55994833400000000
+        },
+        {
+          "level": 70,
+          "duration": "75d 14h 19m",
+          "cost": 72793283420000000
+        },
+        {
+          "level": 71,
+          "duration": "76d 16h 14m",
+          "cost": 94631268450000000
+        },
+        {
+          "level": 72,
+          "duration": "77d 18h 9m",
+          "cost": 123020649000000000
+        },
+        {
+          "level": 73,
+          "duration": "78d 20h 4m",
+          "cost": 159926843700000000
+        },
+        {
+          "level": 74,
+          "duration": "79d 21h 59m",
+          "cost": 207904896800000000
+        },
+        {
+          "level": 75,
+          "duration": "80d 23h 54m",
+          "cost": 270276365800000000
+        },
+        {
+          "level": 76,
+          "duration": "82d 1h 49m",
+          "cost": 351359275600000000
+        },
+        {
+          "level": 77,
+          "duration": "83d 3h 45m",
+          "cost": 456767058200000000
+        },
+        {
+          "level": 78,
+          "duration": "84d 5h 40m",
+          "cost": 593797175700000000
+        },
+        {
+          "level": 79,
+          "duration": "85d 7h 35m",
+          "cost": 771936328400000000
+        },
+        {
+          "level": 80,
+          "duration": "86d 9h 30m",
+          "cost": 1003517227000000000
+        },
+        {
+          "level": 81,
+          "duration": "87d 11h 25m",
+          "cost": 1304572395000000000
+        },
+        {
+          "level": 82,
+          "duration": "88d 13h 20m",
+          "cost": 1695944114000000000
+        },
+        {
+          "level": 83,
+          "duration": "89d 15h 15m",
+          "cost": 2204727348000000000
+        },
+        {
+          "level": 84,
+          "duration": "90d 17h 10m",
+          "cost": 2866145552000000000
+        },
+        {
+          "level": 85,
+          "duration": "91d 19h 6m",
+          "cost": 3725989218000000000
+        },
+        {
+          "level": 86,
+          "duration": "92d 21h 1m",
+          "cost": 4843785983000000000
+        },
+        {
+          "level": 87,
+          "duration": "93d 22h 56m",
+          "cost": 6296921778000000000
+        },
+        {
+          "level": 88,
+          "duration": "95d 0h 51m",
+          "cost": 8185998311000000000
+        },
+        {
+          "level": 89,
+          "duration": "96d 2h 46m",
+          "cost": 10641797804000000000
+        },
+        {
+          "level": 90,
+          "duration": "97d 4h 41m",
+          "cost": 13834337145000000000
+        },
+        {
+          "level": 91,
+          "duration": "98d 6h 36m",
+          "cost": 17984638289000000000
+        },
+        {
+          "level": 92,
+          "duration": "99d 8h 32m",
+          "cost": 23380029776000000000
+        },
+        {
+          "level": 93,
+          "duration": "100d 10h 27m",
+          "cost": 30394038708000000000
+        },
+        {
+          "level": 94,
+          "duration": "101d 12h 22m",
+          "cost": 39512250321000000000
+        },
+        {
+          "level": 95,
+          "duration": "102d 14h 17m",
+          "cost": 51365925417000000000
+        },
+        {
+          "level": 96,
+          "duration": "103d 16h 12m",
+          "cost": 66775703042000000000
+        },
+        {
+          "level": 97,
+          "duration": "104d 18h 7m",
+          "cost": 86808413955000000000
+        },
+        {
+          "level": 98,
+          "duration": "105d 20h 2m",
+          "cost": 112850938141000000000
+        },
+        {
+          "level": 99,
+          "duration": "106d 21h 57m",
+          "cost": 146706219584000000000
+        },
+        {
+          "level": 100,
+          "duration": "107d 23h 53m",
+          "cost": 190718085459000000000
+        }
+      ]
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0091",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 90,
+        "rawRecord": {
+          "slug": "enhancement_attack_coin_discount",
+          "name": "Enhancement Attack - Coin Discount",
+          "category": "Main",
+          "description": "Reduces coin cost for Attack enhancements.",
+          "unit": "percent",
+          "value": {
+            "1": 0.003,
+            "2": 0.006,
+            "3": 0.009000000000000001,
+            "4": 0.012,
+            "5": 0.015,
+            "6": 0.018000000000000002,
+            "7": 0.021,
+            "8": 0.024,
+            "9": 0.027,
+            "10": 0.03,
+            "11": 0.033,
+            "12": 0.036000000000000004,
+            "13": 0.039,
+            "14": 0.042,
+            "15": 0.045,
+            "16": 0.048,
+            "17": 0.051000000000000004,
+            "18": 0.054,
+            "19": 0.057,
+            "20": 0.06,
+            "21": 0.063,
+            "22": 0.066,
+            "23": 0.069,
+            "24": 0.07200000000000001,
+            "25": 0.075,
+            "26": 0.078,
+            "27": 0.081,
+            "28": 0.084,
+            "29": 0.08700000000000001,
+            "30": 0.09,
+            "31": 0.093,
+            "32": 0.096,
+            "33": 0.099,
+            "34": 0.10200000000000001,
+            "35": 0.105,
+            "36": 0.108,
+            "37": 0.111,
+            "38": 0.114,
+            "39": 0.117,
+            "40": 0.12,
+            "41": 0.123,
+            "42": 0.126,
+            "43": 0.129,
+            "44": 0.132,
+            "45": 0.135,
+            "46": 0.138,
+            "47": 0.14100000000000001,
+            "48": 0.14400000000000002,
+            "49": 0.147,
+            "50": 0.15,
+            "51": 0.153,
+            "52": 0.156,
+            "53": 0.159,
+            "54": 0.162,
+            "55": 0.165,
+            "56": 0.168,
+            "57": 0.171,
+            "58": 0.17400000000000002,
+            "59": 0.177,
+            "60": 0.18,
+            "61": 0.183,
+            "62": 0.186,
+            "63": 0.189,
+            "64": 0.192,
+            "65": 0.195,
+            "66": 0.198,
+            "67": 0.201,
+            "68": 0.20400000000000001,
+            "69": 0.20700000000000002,
+            "70": 0.21,
+            "71": 0.213,
+            "72": 0.216,
+            "73": 0.219,
+            "74": 0.222,
+            "75": 0.225,
+            "76": 0.228,
+            "77": 0.231,
+            "78": 0.234,
+            "79": 0.23700000000000002,
+            "80": 0.24,
+            "81": 0.243,
+            "82": 0.246,
+            "83": 0.249,
+            "84": 0.252,
+            "85": 0.255,
+            "86": 0.258,
+            "87": 0.261,
+            "88": 0.264,
+            "89": 0.267,
+            "90": 0.27,
+            "91": 0.273,
+            "92": 0.276,
+            "93": 0.279,
+            "94": 0.28200000000000003,
+            "95": 0.28500000000000003,
+            "96": 0.28800000000000003,
+            "97": 0.291,
+            "98": 0.294,
+            "99": 0.297,
+            "100": 0.3
+          },
+          "levels": [
+            {
+              "level": 1,
+              "duration": "1d 1h 55m",
+              "cost": 1000000000
+            },
+            {
+              "level": 2,
+              "duration": "2d 3h 50m",
+              "cost": 1300000000
+            },
+            {
+              "level": 3,
+              "duration": "3d 5h 45m",
+              "cost": 1690000000
+            },
+            {
+              "level": 4,
+              "duration": "4d 7h 40m",
+              "cost": 2197000000
+            },
+            {
+              "level": 5,
+              "duration": "5d 9h 35m",
+              "cost": 2856100000
+            },
+            {
+              "level": 6,
+              "duration": "6d 11h 30m",
+              "cost": 3712930000
+            },
+            {
+              "level": 7,
+              "duration": "7d 13h 25m",
+              "cost": 4826809000
+            },
+            {
+              "level": 8,
+              "duration": "8d 15h 21m",
+              "cost": 6274851700
+            },
+            {
+              "level": 9,
+              "duration": "9d 17h 16m",
+              "cost": 8157307210
+            },
+            {
+              "level": 10,
+              "duration": "10d 19h 11m",
+              "cost": 10604499370
+            },
+            {
+              "level": 11,
+              "duration": "11d 21h 6m",
+              "cost": 13785849180
+            },
+            {
+              "level": 12,
+              "duration": "12d 23h 1m",
+              "cost": 17921603940
+            },
+            {
+              "level": 13,
+              "duration": "14d 0h 56m",
+              "cost": 23298085120
+            },
+            {
+              "level": 14,
+              "duration": "15d 2h 51m",
+              "cost": 30287510660
+            },
+            {
+              "level": 15,
+              "duration": "16d 4h 46m",
+              "cost": 39373763860
+            },
+            {
+              "level": 16,
+              "duration": "17d 6h 42m",
+              "cost": 51185893010
+            },
+            {
+              "level": 17,
+              "duration": "18d 8h 37m",
+              "cost": 66541660920
+            },
+            {
+              "level": 18,
+              "duration": "19d 10h 32m",
+              "cost": 86504159190
+            },
+            {
+              "level": 19,
+              "duration": "20d 12h 27m",
+              "cost": 112455407000
+            },
+            {
+              "level": 20,
+              "duration": "21d 14h 22m",
+              "cost": 146192029000
+            },
+            {
+              "level": 21,
+              "duration": "22d 16h 17m",
+              "cost": 190049637700
+            },
+            {
+              "level": 22,
+              "duration": "23d 18h 12m",
+              "cost": 247064529100
+            },
+            {
+              "level": 23,
+              "duration": "24d 20h 8m",
+              "cost": 321183887800
+            },
+            {
+              "level": 24,
+              "duration": "25d 22h 3m",
+              "cost": 417539054100
+            },
+            {
+              "level": 25,
+              "duration": "26d 23h 58m",
+              "cost": 542800770400
+            },
+            {
+              "level": 26,
+              "duration": "28d 1h 53m",
+              "cost": 705641001500
+            },
+            {
+              "level": 27,
+              "duration": "29d 3h 48m",
+              "cost": 917333301900
+            },
+            {
+              "level": 28,
+              "duration": "30d 5h 43m",
+              "cost": 1192533293000
+            },
+            {
+              "level": 29,
+              "duration": "31d 7h 38m",
+              "cost": 1550293280000
+            },
+            {
+              "level": 30,
+              "duration": "32d 9h 33m",
+              "cost": 2015381264000
+            },
+            {
+              "level": 31,
+              "duration": "33d 11h 29m",
+              "cost": 2619995644000
+            },
+            {
+              "level": 32,
+              "duration": "34d 13h 24m",
+              "cost": 3405994337000
+            },
+            {
+              "level": 33,
+              "duration": "35d 15h 19m",
+              "cost": 4427792638000
+            },
+            {
+              "level": 34,
+              "duration": "36d 17h 14m",
+              "cost": 5756130429000
+            },
+            {
+              "level": 35,
+              "duration": "37d 19h 9m",
+              "cost": 7482969558000
+            },
+            {
+              "level": 36,
+              "duration": "38d 21h 4m",
+              "cost": 9727860425000
+            },
+            {
+              "level": 37,
+              "duration": "39d 22h 59m",
+              "cost": 12646218550000
+            },
+            {
+              "level": 38,
+              "duration": "41d 0h 54m",
+              "cost": 16440084120000
+            },
+            {
+              "level": 39,
+              "duration": "42d 2h 50m",
+              "cost": 21372109350000
+            },
+            {
+              "level": 40,
+              "duration": "43d 4h 45m",
+              "cost": 27783742160000
+            },
+            {
+              "level": 41,
+              "duration": "44d 6h 40m",
+              "cost": 36118864810000
+            },
+            {
+              "level": 42,
+              "duration": "45d 8h 35m",
+              "cost": 46954524250000
+            },
+            {
+              "level": 43,
+              "duration": "46d 10h 30m",
+              "cost": 61040881530000
+            },
+            {
+              "level": 44,
+              "duration": "47d 12h 25m",
+              "cost": 79353145980000
+            },
+            {
+              "level": 45,
+              "duration": "48d 14h 20m",
+              "cost": 103159089800000
+            },
+            {
+              "level": 46,
+              "duration": "49d 16h 16m",
+              "cost": 134106816700000
+            },
+            {
+              "level": 47,
+              "duration": "50d 18h 11m",
+              "cost": 174338861700000
+            },
+            {
+              "level": 48,
+              "duration": "51d 20h 6m",
+              "cost": 226640520200000
+            },
+            {
+              "level": 49,
+              "duration": "52d 22h 1m",
+              "cost": 294632676300000
+            },
+            {
+              "level": 50,
+              "duration": "53d 23h 56m",
+              "cost": 383022479200000
+            },
+            {
+              "level": 51,
+              "duration": "55d 1h 51m",
+              "cost": 497929223000000
+            },
+            {
+              "level": 52,
+              "duration": "56d 3h 46m",
+              "cost": 647307989900000
+            },
+            {
+              "level": 53,
+              "duration": "57d 5h 41m",
+              "cost": 841500386800000
+            },
+            {
+              "level": 54,
+              "duration": "58d 7h 37m",
+              "cost": 1093950503000000
+            },
+            {
+              "level": 55,
+              "duration": "59d 9h 32m",
+              "cost": 1422135654000000
+            },
+            {
+              "level": 56,
+              "duration": "60d 11h 27m",
+              "cost": 1848776350000000
+            },
+            {
+              "level": 57,
+              "duration": "61d 13h 22m",
+              "cost": 2403409255000000
+            },
+            {
+              "level": 58,
+              "duration": "62d 15h 17m",
+              "cost": 3124432031000000
+            },
+            {
+              "level": 59,
+              "duration": "63d 17h 12m",
+              "cost": 4061761641000000
+            },
+            {
+              "level": 60,
+              "duration": "64d 19h 7m",
+              "cost": 5280290133000000
+            },
+            {
+              "level": 61,
+              "duration": "65d 21h 2m",
+              "cost": 6864377173000000
+            },
+            {
+              "level": 62,
+              "duration": "66d 22h 58m",
+              "cost": 8923690324999999
+            },
+            {
+              "level": 63,
+              "duration": "68d 0h 53m",
+              "cost": 11600797420000000
+            },
+            {
+              "level": 64,
+              "duration": "69d 2h 48m",
+              "cost": 15081036650000000
+            },
+            {
+              "level": 65,
+              "duration": "70d 4h 43m",
+              "cost": 19605347640000000
+            },
+            {
+              "level": 66,
+              "duration": "71d 6h 38m",
+              "cost": 25486951940000000
+            },
+            {
+              "level": 67,
+              "duration": "72d 8h 33m",
+              "cost": 33133037520000000
+            },
+            {
+              "level": 68,
+              "duration": "73d 10h 28m",
+              "cost": 43072948770000000
+            },
+            {
+              "level": 69,
+              "duration": "74d 12h 24m",
+              "cost": 55994833400000000
+            },
+            {
+              "level": 70,
+              "duration": "75d 14h 19m",
+              "cost": 72793283420000000
+            },
+            {
+              "level": 71,
+              "duration": "76d 16h 14m",
+              "cost": 94631268450000000
+            },
+            {
+              "level": 72,
+              "duration": "77d 18h 9m",
+              "cost": 123020649000000000
+            },
+            {
+              "level": 73,
+              "duration": "78d 20h 4m",
+              "cost": 159926843700000000
+            },
+            {
+              "level": 74,
+              "duration": "79d 21h 59m",
+              "cost": 207904896800000000
+            },
+            {
+              "level": 75,
+              "duration": "80d 23h 54m",
+              "cost": 270276365800000000
+            },
+            {
+              "level": 76,
+              "duration": "82d 1h 49m",
+              "cost": 351359275600000000
+            },
+            {
+              "level": 77,
+              "duration": "83d 3h 45m",
+              "cost": 456767058200000000
+            },
+            {
+              "level": 78,
+              "duration": "84d 5h 40m",
+              "cost": 593797175700000000
+            },
+            {
+              "level": 79,
+              "duration": "85d 7h 35m",
+              "cost": 771936328400000000
+            },
+            {
+              "level": 80,
+              "duration": "86d 9h 30m",
+              "cost": 1003517227000000000
+            },
+            {
+              "level": 81,
+              "duration": "87d 11h 25m",
+              "cost": 1304572395000000000
+            },
+            {
+              "level": 82,
+              "duration": "88d 13h 20m",
+              "cost": 1695944114000000000
+            },
+            {
+              "level": 83,
+              "duration": "89d 15h 15m",
+              "cost": 2204727348000000000
+            },
+            {
+              "level": 84,
+              "duration": "90d 17h 10m",
+              "cost": 2866145552000000000
+            },
+            {
+              "level": 85,
+              "duration": "91d 19h 6m",
+              "cost": 3725989218000000000
+            },
+            {
+              "level": 86,
+              "duration": "92d 21h 1m",
+              "cost": 4843785983000000000
+            },
+            {
+              "level": 87,
+              "duration": "93d 22h 56m",
+              "cost": 6296921778000000000
+            },
+            {
+              "level": 88,
+              "duration": "95d 0h 51m",
+              "cost": 8185998311000000000
+            },
+            {
+              "level": 89,
+              "duration": "96d 2h 46m",
+              "cost": 10641797804000000000
+            },
+            {
+              "level": 90,
+              "duration": "97d 4h 41m",
+              "cost": 13834337145000000000
+            },
+            {
+              "level": 91,
+              "duration": "98d 6h 36m",
+              "cost": 17984638289000000000
+            },
+            {
+              "level": 92,
+              "duration": "99d 8h 32m",
+              "cost": 23380029776000000000
+            },
+            {
+              "level": 93,
+              "duration": "100d 10h 27m",
+              "cost": 30394038708000000000
+            },
+            {
+              "level": 94,
+              "duration": "101d 12h 22m",
+              "cost": 39512250321000000000
+            },
+            {
+              "level": 95,
+              "duration": "102d 14h 17m",
+              "cost": 51365925417000000000
+            },
+            {
+              "level": 96,
+              "duration": "103d 16h 12m",
+              "cost": 66775703042000000000
+            },
+            {
+              "level": 97,
+              "duration": "104d 18h 7m",
+              "cost": 86808413955000000000
+            },
+            {
+              "level": 98,
+              "duration": "105d 20h 2m",
+              "cost": 112850938141000000000
+            },
+            {
+              "level": 99,
+              "duration": "106d 21h 57m",
+              "cost": 146706219584000000000
+            },
+            {
+              "level": 100,
+              "duration": "107d 23h 53m",
+              "cost": 190718085459000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0091",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 90,
+        "rawRecord": {
+          "slug": "enhancement_attack_coin_discount",
+          "name": "Enhancement Attack - Coin Discount",
+          "category": "Main",
+          "description": "Reduces coin cost for Attack enhancements.",
+          "unit": "percent",
+          "value": {
+            "1": 0.003,
+            "2": 0.006,
+            "3": 0.009000000000000001,
+            "4": 0.012,
+            "5": 0.015,
+            "6": 0.018000000000000002,
+            "7": 0.021,
+            "8": 0.024,
+            "9": 0.027,
+            "10": 0.03,
+            "11": 0.033,
+            "12": 0.036000000000000004,
+            "13": 0.039,
+            "14": 0.042,
+            "15": 0.045,
+            "16": 0.048,
+            "17": 0.051000000000000004,
+            "18": 0.054,
+            "19": 0.057,
+            "20": 0.06,
+            "21": 0.063,
+            "22": 0.066,
+            "23": 0.069,
+            "24": 0.07200000000000001,
+            "25": 0.075,
+            "26": 0.078,
+            "27": 0.081,
+            "28": 0.084,
+            "29": 0.08700000000000001,
+            "30": 0.09,
+            "31": 0.093,
+            "32": 0.096,
+            "33": 0.099,
+            "34": 0.10200000000000001,
+            "35": 0.105,
+            "36": 0.108,
+            "37": 0.111,
+            "38": 0.114,
+            "39": 0.117,
+            "40": 0.12,
+            "41": 0.123,
+            "42": 0.126,
+            "43": 0.129,
+            "44": 0.132,
+            "45": 0.135,
+            "46": 0.138,
+            "47": 0.14100000000000001,
+            "48": 0.14400000000000002,
+            "49": 0.147,
+            "50": 0.15,
+            "51": 0.153,
+            "52": 0.156,
+            "53": 0.159,
+            "54": 0.162,
+            "55": 0.165,
+            "56": 0.168,
+            "57": 0.171,
+            "58": 0.17400000000000002,
+            "59": 0.177,
+            "60": 0.18,
+            "61": 0.183,
+            "62": 0.186,
+            "63": 0.189,
+            "64": 0.192,
+            "65": 0.195,
+            "66": 0.198,
+            "67": 0.201,
+            "68": 0.20400000000000001,
+            "69": 0.20700000000000002,
+            "70": 0.21,
+            "71": 0.213,
+            "72": 0.216,
+            "73": 0.219,
+            "74": 0.222,
+            "75": 0.225,
+            "76": 0.228,
+            "77": 0.231,
+            "78": 0.234,
+            "79": 0.23700000000000002,
+            "80": 0.24,
+            "81": 0.243,
+            "82": 0.246,
+            "83": 0.249,
+            "84": 0.252,
+            "85": 0.255,
+            "86": 0.258,
+            "87": 0.261,
+            "88": 0.264,
+            "89": 0.267,
+            "90": 0.27,
+            "91": 0.273,
+            "92": 0.276,
+            "93": 0.279,
+            "94": 0.28200000000000003,
+            "95": 0.28500000000000003,
+            "96": 0.28800000000000003,
+            "97": 0.291,
+            "98": 0.294,
+            "99": 0.297,
+            "100": 0.3
+          },
+          "levels": [
+            {
+              "level": 1,
+              "duration": "1d 1h 55m",
+              "cost": 1000000000
+            },
+            {
+              "level": 2,
+              "duration": "2d 3h 50m",
+              "cost": 1300000000
+            },
+            {
+              "level": 3,
+              "duration": "3d 5h 45m",
+              "cost": 1690000000
+            },
+            {
+              "level": 4,
+              "duration": "4d 7h 40m",
+              "cost": 2197000000
+            },
+            {
+              "level": 5,
+              "duration": "5d 9h 35m",
+              "cost": 2856100000
+            },
+            {
+              "level": 6,
+              "duration": "6d 11h 30m",
+              "cost": 3712930000
+            },
+            {
+              "level": 7,
+              "duration": "7d 13h 25m",
+              "cost": 4826809000
+            },
+            {
+              "level": 8,
+              "duration": "8d 15h 21m",
+              "cost": 6274851700
+            },
+            {
+              "level": 9,
+              "duration": "9d 17h 16m",
+              "cost": 8157307210
+            },
+            {
+              "level": 10,
+              "duration": "10d 19h 11m",
+              "cost": 10604499370
+            },
+            {
+              "level": 11,
+              "duration": "11d 21h 6m",
+              "cost": 13785849180
+            },
+            {
+              "level": 12,
+              "duration": "12d 23h 1m",
+              "cost": 17921603940
+            },
+            {
+              "level": 13,
+              "duration": "14d 0h 56m",
+              "cost": 23298085120
+            },
+            {
+              "level": 14,
+              "duration": "15d 2h 51m",
+              "cost": 30287510660
+            },
+            {
+              "level": 15,
+              "duration": "16d 4h 46m",
+              "cost": 39373763860
+            },
+            {
+              "level": 16,
+              "duration": "17d 6h 42m",
+              "cost": 51185893010
+            },
+            {
+              "level": 17,
+              "duration": "18d 8h 37m",
+              "cost": 66541660920
+            },
+            {
+              "level": 18,
+              "duration": "19d 10h 32m",
+              "cost": 86504159190
+            },
+            {
+              "level": 19,
+              "duration": "20d 12h 27m",
+              "cost": 112455407000
+            },
+            {
+              "level": 20,
+              "duration": "21d 14h 22m",
+              "cost": 146192029000
+            },
+            {
+              "level": 21,
+              "duration": "22d 16h 17m",
+              "cost": 190049637700
+            },
+            {
+              "level": 22,
+              "duration": "23d 18h 12m",
+              "cost": 247064529100
+            },
+            {
+              "level": 23,
+              "duration": "24d 20h 8m",
+              "cost": 321183887800
+            },
+            {
+              "level": 24,
+              "duration": "25d 22h 3m",
+              "cost": 417539054100
+            },
+            {
+              "level": 25,
+              "duration": "26d 23h 58m",
+              "cost": 542800770400
+            },
+            {
+              "level": 26,
+              "duration": "28d 1h 53m",
+              "cost": 705641001500
+            },
+            {
+              "level": 27,
+              "duration": "29d 3h 48m",
+              "cost": 917333301900
+            },
+            {
+              "level": 28,
+              "duration": "30d 5h 43m",
+              "cost": 1192533293000
+            },
+            {
+              "level": 29,
+              "duration": "31d 7h 38m",
+              "cost": 1550293280000
+            },
+            {
+              "level": 30,
+              "duration": "32d 9h 33m",
+              "cost": 2015381264000
+            },
+            {
+              "level": 31,
+              "duration": "33d 11h 29m",
+              "cost": 2619995644000
+            },
+            {
+              "level": 32,
+              "duration": "34d 13h 24m",
+              "cost": 3405994337000
+            },
+            {
+              "level": 33,
+              "duration": "35d 15h 19m",
+              "cost": 4427792638000
+            },
+            {
+              "level": 34,
+              "duration": "36d 17h 14m",
+              "cost": 5756130429000
+            },
+            {
+              "level": 35,
+              "duration": "37d 19h 9m",
+              "cost": 7482969558000
+            },
+            {
+              "level": 36,
+              "duration": "38d 21h 4m",
+              "cost": 9727860425000
+            },
+            {
+              "level": 37,
+              "duration": "39d 22h 59m",
+              "cost": 12646218550000
+            },
+            {
+              "level": 38,
+              "duration": "41d 0h 54m",
+              "cost": 16440084120000
+            },
+            {
+              "level": 39,
+              "duration": "42d 2h 50m",
+              "cost": 21372109350000
+            },
+            {
+              "level": 40,
+              "duration": "43d 4h 45m",
+              "cost": 27783742160000
+            },
+            {
+              "level": 41,
+              "duration": "44d 6h 40m",
+              "cost": 36118864810000
+            },
+            {
+              "level": 42,
+              "duration": "45d 8h 35m",
+              "cost": 46954524250000
+            },
+            {
+              "level": 43,
+              "duration": "46d 10h 30m",
+              "cost": 61040881530000
+            },
+            {
+              "level": 44,
+              "duration": "47d 12h 25m",
+              "cost": 79353145980000
+            },
+            {
+              "level": 45,
+              "duration": "48d 14h 20m",
+              "cost": 103159089800000
+            },
+            {
+              "level": 46,
+              "duration": "49d 16h 16m",
+              "cost": 134106816700000
+            },
+            {
+              "level": 47,
+              "duration": "50d 18h 11m",
+              "cost": 174338861700000
+            },
+            {
+              "level": 48,
+              "duration": "51d 20h 6m",
+              "cost": 226640520200000
+            },
+            {
+              "level": 49,
+              "duration": "52d 22h 1m",
+              "cost": 294632676300000
+            },
+            {
+              "level": 50,
+              "duration": "53d 23h 56m",
+              "cost": 383022479200000
+            },
+            {
+              "level": 51,
+              "duration": "55d 1h 51m",
+              "cost": 497929223000000
+            },
+            {
+              "level": 52,
+              "duration": "56d 3h 46m",
+              "cost": 647307989900000
+            },
+            {
+              "level": 53,
+              "duration": "57d 5h 41m",
+              "cost": 841500386800000
+            },
+            {
+              "level": 54,
+              "duration": "58d 7h 37m",
+              "cost": 1093950503000000
+            },
+            {
+              "level": 55,
+              "duration": "59d 9h 32m",
+              "cost": 1422135654000000
+            },
+            {
+              "level": 56,
+              "duration": "60d 11h 27m",
+              "cost": 1848776350000000
+            },
+            {
+              "level": 57,
+              "duration": "61d 13h 22m",
+              "cost": 2403409255000000
+            },
+            {
+              "level": 58,
+              "duration": "62d 15h 17m",
+              "cost": 3124432031000000
+            },
+            {
+              "level": 59,
+              "duration": "63d 17h 12m",
+              "cost": 4061761641000000
+            },
+            {
+              "level": 60,
+              "duration": "64d 19h 7m",
+              "cost": 5280290133000000
+            },
+            {
+              "level": 61,
+              "duration": "65d 21h 2m",
+              "cost": 6864377173000000
+            },
+            {
+              "level": 62,
+              "duration": "66d 22h 58m",
+              "cost": 8923690324999999
+            },
+            {
+              "level": 63,
+              "duration": "68d 0h 53m",
+              "cost": 11600797420000000
+            },
+            {
+              "level": 64,
+              "duration": "69d 2h 48m",
+              "cost": 15081036650000000
+            },
+            {
+              "level": 65,
+              "duration": "70d 4h 43m",
+              "cost": 19605347640000000
+            },
+            {
+              "level": 66,
+              "duration": "71d 6h 38m",
+              "cost": 25486951940000000
+            },
+            {
+              "level": 67,
+              "duration": "72d 8h 33m",
+              "cost": 33133037520000000
+            },
+            {
+              "level": 68,
+              "duration": "73d 10h 28m",
+              "cost": 43072948770000000
+            },
+            {
+              "level": 69,
+              "duration": "74d 12h 24m",
+              "cost": 55994833400000000
+            },
+            {
+              "level": 70,
+              "duration": "75d 14h 19m",
+              "cost": 72793283420000000
+            },
+            {
+              "level": 71,
+              "duration": "76d 16h 14m",
+              "cost": 94631268450000000
+            },
+            {
+              "level": 72,
+              "duration": "77d 18h 9m",
+              "cost": 123020649000000000
+            },
+            {
+              "level": 73,
+              "duration": "78d 20h 4m",
+              "cost": 159926843700000000
+            },
+            {
+              "level": 74,
+              "duration": "79d 21h 59m",
+              "cost": 207904896800000000
+            },
+            {
+              "level": 75,
+              "duration": "80d 23h 54m",
+              "cost": 270276365800000000
+            },
+            {
+              "level": 76,
+              "duration": "82d 1h 49m",
+              "cost": 351359275600000000
+            },
+            {
+              "level": 77,
+              "duration": "83d 3h 45m",
+              "cost": 456767058200000000
+            },
+            {
+              "level": 78,
+              "duration": "84d 5h 40m",
+              "cost": 593797175700000000
+            },
+            {
+              "level": 79,
+              "duration": "85d 7h 35m",
+              "cost": 771936328400000000
+            },
+            {
+              "level": 80,
+              "duration": "86d 9h 30m",
+              "cost": 1003517227000000000
+            },
+            {
+              "level": 81,
+              "duration": "87d 11h 25m",
+              "cost": 1304572395000000000
+            },
+            {
+              "level": 82,
+              "duration": "88d 13h 20m",
+              "cost": 1695944114000000000
+            },
+            {
+              "level": 83,
+              "duration": "89d 15h 15m",
+              "cost": 2204727348000000000
+            },
+            {
+              "level": 84,
+              "duration": "90d 17h 10m",
+              "cost": 2866145552000000000
+            },
+            {
+              "level": 85,
+              "duration": "91d 19h 6m",
+              "cost": 3725989218000000000
+            },
+            {
+              "level": 86,
+              "duration": "92d 21h 1m",
+              "cost": 4843785983000000000
+            },
+            {
+              "level": 87,
+              "duration": "93d 22h 56m",
+              "cost": 6296921778000000000
+            },
+            {
+              "level": 88,
+              "duration": "95d 0h 51m",
+              "cost": 8185998311000000000
+            },
+            {
+              "level": 89,
+              "duration": "96d 2h 46m",
+              "cost": 10641797804000000000
+            },
+            {
+              "level": 90,
+              "duration": "97d 4h 41m",
+              "cost": 13834337145000000000
+            },
+            {
+              "level": 91,
+              "duration": "98d 6h 36m",
+              "cost": 17984638289000000000
+            },
+            {
+              "level": 92,
+              "duration": "99d 8h 32m",
+              "cost": 23380029776000000000
+            },
+            {
+              "level": 93,
+              "duration": "100d 10h 27m",
+              "cost": 30394038708000000000
+            },
+            {
+              "level": 94,
+              "duration": "101d 12h 22m",
+              "cost": 39512250321000000000
+            },
+            {
+              "level": 95,
+              "duration": "102d 14h 17m",
+              "cost": 51365925417000000000
+            },
+            {
+              "level": 96,
+              "duration": "103d 16h 12m",
+              "cost": 66775703042000000000
+            },
+            {
+              "level": 97,
+              "duration": "104d 18h 7m",
+              "cost": 86808413955000000000
+            },
+            {
+              "level": 98,
+              "duration": "105d 20h 2m",
+              "cost": 112850938141000000000
+            },
+            {
+              "level": 99,
+              "duration": "106d 21h 57m",
+              "cost": 146706219584000000000
+            },
+            {
+              "level": 100,
+              "duration": "107d 23h 53m",
+              "cost": 190718085459000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Reviewed as a source-catalog record only. Approval does not verify live-game mechanics, current applicability, or community-sheet values.",
+      "claimId": "CLM-D08-SDK-LAB-enhancement_attack_coin_discount",
+      "domain": "research",
+      "subject": "lab.catalog.enhancement_attack_coin_discount",
+      "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Enhancement Attack - Coin Discount\" (slug \"enhancement_attack_coin_discount\", category \"Main\") with 100 level rows through level 100. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 90; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
