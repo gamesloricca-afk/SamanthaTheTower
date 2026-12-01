@@ -1,0 +1,910 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "modules",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-12-01",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphVersion": 3,
+    "graphGeneratedFor": "2026-10-15",
+    "sourceFiles": [
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts"
+    ]
+  },
+  "reconciliation": {
+    "sourceAssertions": 25,
+    "approvedNew": 25,
+    "exactDuplicate": 0,
+    "versionVariant": 0,
+    "sameSubjectReview": 0,
+    "potentialTextMatch": 0,
+    "conflict": 0,
+    "insufficientEvidence": 0,
+    "rejectedInternalCrossChecks": 0,
+    "note": "Continuation of the reviewed 122 distinct module assertions; all claims remain EXTERNAL-UNVERIFIED and retain pinned SDK provenance."
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000048-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-190",
+        "domain": "modules",
+        "subject": "module.unique.uniqueModuleCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.unique uniqueModuleCount = 28.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000048; assertion index 1. Raw assertion: subject=module.unique, predicate=uniqueModuleCount, value=28. Raw provenance: origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data UNIQUE_MODULE_TEMPLATES; verifiedAt 2026-08-18; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000048-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-191",
+        "domain": "modules",
+        "subject": "module.unique.perTypeCounts",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.unique perTypeCounts = \"Cannon:7 Armor:7 Generator:7 Core:7\".",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000048; assertion index 2. Raw assertion: subject=module.unique, predicate=perTypeCounts, value=\"Cannon:7 Armor:7 Generator:7 Core:7\". Raw provenance: origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data UNIQUE_MODULE_TEMPLATES; verifiedAt 2026-08-18; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000048-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-192",
+        "domain": "modules",
+        "subject": "module.unique.requiresNaturalEpic",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.unique requiresNaturalEpic = true.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000048; assertion index 3. Raw assertion: subject=module.unique, predicate=requiresNaturalEpic, value=true. Raw provenance: origin=wiki, ref=Modules, verifiedAt=2026-08-16, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin wiki; raw ref Modules; verifiedAt 2026-08-16; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000049-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-193",
+        "domain": "modules",
+        "subject": "module.rarity.displayRarityCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rarity displayRarityCount = 15.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000049; assertion index 1. Raw assertion: subject=module.rarity, predicate=displayRarityCount, value=15. Raw provenance: origin=code, ref=thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000049-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-194",
+        "domain": "modules",
+        "subject": "module.rarity.saveEnumEntryCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rarity saveEnumEntryCount = 16.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000049; assertion index 2. Raw assertion: subject=module.rarity, predicate=saveEnumEntryCount, value=16. Raw provenance: origin=code, ref=thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000049-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-195",
+        "domain": "modules",
+        "subject": "module.rarity.saveEnumIncludesNone",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rarity saveEnumIncludesNone = true.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000049; assertion index 3. Raw assertion: subject=module.rarity, predicate=saveEnumIncludesNone, value=true. Raw provenance: origin=code, ref=thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000049-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-196",
+        "domain": "modules",
+        "subject": "module.rarity.saveEnumValueOfCommon",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rarity saveEnumValueOfCommon = 1.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000049; assertion index 4. Raw assertion: subject=module.rarity, predicate=saveEnumValueOfCommon, value=1. Raw provenance: origin=code, ref=thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000049-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-197",
+        "domain": "modules",
+        "subject": "module.rarity.vocabularyCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rarity vocabularyCount = 3.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000049; assertion index 5. Raw assertion: subject=module.rarity, predicate=vocabularyCount, value=3. Raw provenance: origin=code, ref=thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000049-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-198",
+        "domain": "modules",
+        "subject": "module.rarity.Common.maxLevel",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rarity.Common maxLevel = 20.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000049; assertion index 6. Raw assertion: subject=module.rarity.Common, predicate=maxLevel, value=20. Raw provenance: origin=code, ref=thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000049-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-199",
+        "domain": "modules",
+        "subject": "module.rarity.Legendary +.maxLevel",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rarity.Legendary + maxLevel = 120.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000049; assertion index 7. Raw assertion: subject=module.rarity.Legendary +, predicate=maxLevel, value=120. Raw provenance: origin=code, ref=thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000049-assertion-008",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-200",
+        "domain": "modules",
+        "subject": "module.rarity.allSpellingsResolveAlike",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rarity allSpellingsResolveAlike = true.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000049; assertion index 8. Raw assertion: subject=module.rarity, predicate=allSpellingsResolveAlike, value=true. Raw provenance: origin=code, ref=thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000049-assertion-009",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-201",
+        "domain": "modules",
+        "subject": "module.rarity.canonicalNormaliser",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rarity canonicalNormaliser = \"findRarityLabel\".",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000049; assertion index 9. Raw assertion: subject=module.rarity, predicate=canonicalNormaliser, value=\"findRarityLabel\". Raw provenance: origin=code, ref=thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000049-assertion-010",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-202",
+        "domain": "modules",
+        "subject": "module.rarity.unknownLabelReturnsBonus",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rarity unknownLabelReturnsBonus = 1.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000049; assertion index 10. Raw assertion: subject=module.rarity, predicate=unknownLabelReturnsBonus, value=1. Raw provenance: origin=code, ref=thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000049-assertion-011",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-203",
+        "domain": "modules",
+        "subject": "module.rarity.unknownLabelLevelCapFallback",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rarity unknownLabelLevelCapFallback = 300.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000049; assertion index 11. Raw assertion: subject=module.rarity, predicate=unknownLabelLevelCapFallback, value=300. Raw provenance: origin=code, ref=thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data MODULE_RARITY_LEVEL_CAPS, TOWER_MODULE_RARITY_ENUM, getLevelCapForRarity, computeModuleStat; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000050-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-204",
+        "domain": "modules",
+        "subject": "module.rarity.Ancestral.maxLevel",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rarity.Ancestral maxLevel = 200.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000050; assertion index 1. Raw assertion: subject=module.rarity.Ancestral, predicate=maxLevel, value=200. Raw provenance: origin=wiki, ref=Modules, verifiedAt=2026-08-16, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin wiki; raw ref Modules; verifiedAt 2026-08-16; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000050-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-205",
+        "domain": "modules",
+        "subject": "module.rarity.Ancestral 5.maxLevel",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.rarity.Ancestral 5 maxLevel = 300.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000050; assertion index 2. Raw assertion: subject=module.rarity.Ancestral 5, predicate=maxLevel, value=300. Raw provenance: origin=wiki, ref=Modules, verifiedAt=2026-08-16, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin wiki; raw ref Modules; verifiedAt 2026-08-16; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000051-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-206",
+        "domain": "modules",
+        "subject": "module.upgradeCost.currencyCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.upgradeCost currencyCount = 2.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000051; assertion index 1. Raw assertion: subject=module.upgradeCost, predicate=currencyCount, value=2. Raw provenance: origin=code, ref=thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000051-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-207",
+        "domain": "modules",
+        "subject": "module.upgradeCost.costTableEntryCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.upgradeCost costTableEntryCount = 299.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000051; assertion index 2. Raw assertion: subject=module.upgradeCost, predicate=costTableEntryCount, value=299. Raw provenance: origin=code, ref=thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000051-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-208",
+        "domain": "modules",
+        "subject": "module.upgradeCost.tableIndexToLevelOffset",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.upgradeCost tableIndexToLevelOffset = 2.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000051; assertion index 3. Raw assertion: subject=module.upgradeCost, predicate=tableIndexToLevelOffset, value=2. Raw provenance: origin=code, ref=thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000051-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-209",
+        "domain": "modules",
+        "subject": "module.upgradeCost.isPiecewiseFormula",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.upgradeCost isPiecewiseFormula = true.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000051; assertion index 4. Raw assertion: subject=module.upgradeCost, predicate=isPiecewiseFormula, value=true. Raw provenance: origin=code, ref=thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000051-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-210",
+        "domain": "modules",
+        "subject": "module.upgradeCost.clampsAboveMaxLevel",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.upgradeCost clampsAboveMaxLevel = false.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000051; assertion index 5. Raw assertion: subject=module.upgradeCost, predicate=clampsAboveMaxLevel, value=false. Raw provenance: origin=code, ref=thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000051-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-211",
+        "domain": "modules",
+        "subject": "module.upgradeCost.coinsToMaxOneModule",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.upgradeCost coinsToMaxOneModule = 1.8068464410808296e+22.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000051; assertion index 6. Raw assertion: subject=module.upgradeCost, predicate=coinsToMaxOneModule, value=1.8068464410808296e+22. Raw provenance: origin=code, ref=thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000051-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-212",
+        "domain": "modules",
+        "subject": "module.upgradeCost.shardsToMaxOneModule",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.upgradeCost shardsToMaxOneModule = 3136088.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000051; assertion index 7. Raw assertion: subject=module.upgradeCost, predicate=shardsToMaxOneModule, value=3136088. Raw provenance: origin=code, ref=thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000051-assertion-008",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-213",
+        "domain": "modules",
+        "subject": "module.upgradeCost.dependsOnRarity",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.upgradeCost dependsOnRarity = false.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000051; assertion index 8. Raw assertion: subject=module.upgradeCost, predicate=dependsOnRarity, value=false. Raw provenance: origin=code, ref=thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000052-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-214",
+        "domain": "modules",
+        "subject": "assistModule.slotStoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records assistModule slotStoneCost = 1000.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK graph node sdk-graph-node-000052; assertion index 1. Raw assertion: subject=assistModule, predicate=slotStoneCost, value=1000. Raw provenance: origin=code, ref=Versioned SDK reference model; independent validation not recorded, verifiedAt=2026-10-15, readAgainstVersion=v28.3.0.",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref Versioned SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; readAgainstVersion v28.3.0; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+          "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+          "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+          "The SDK graph generatedFor date is not a game version."
+        ],
+        "limitations": [
+          "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+          "It does not independently establish current live-game behavior.",
+          "No applicable game version is established by this assertion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
