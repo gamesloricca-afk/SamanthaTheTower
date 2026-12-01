@@ -112,3 +112,14 @@ Closure requires, at minimum:
 5. A final Domain 03 review manifest/report that records these decisions, followed by a fresh canonical validation and persisted commit verification.
 
 Until those conditions are met, the correct status is **published and validated in part, review still open — not complete**.
+
+
+## 8. Post-commit validation of this recheck report
+
+The recheck report was persisted on branch `GKB` in commit `e0333515dfebefd13d654282b918dc3063163ff8`. That commit triggered a fresh validation set; all three workflows completed successfully:
+
+- GKB PR Regression: run `46579975880`, success; consolidated validation ran 47 test scripts. Canonical integrity audit: 0 errors, 6,829 warnings, 4,399 informational findings; canonical record count remained 4,655.
+- GRE Structural Metadata Inventory: run `46579975729`, success.
+- GKB Origin and SDK Compatibility Tests: run `46579975802`, workflow success; the SDK graph result still reports `COMPLETED_WITH_CONFLICTS`, `schemaValidationStatus: FAILED`, and 70 unresolved raw-origin `game` mismatches.
+
+At this post-commit check, the GKB branch HEAD was `e0333515dfebefd13d654282b918dc3063163ff8`; all 33 Domain 03 canonical claim files remained present. This report commit changed no canonical claim files and added no canonical claim.
