@@ -45,6 +45,7 @@ jobs:
         run: |
           npm run test:sdk-assertion-staging
           npm run test:reviewed-assertion-normalizer
+          npm run test:sdk-catalog-controlled-import
           npm run test:canonical-publisher
 
       - name: Generate full SDK assertion envelopes from pinned graph
