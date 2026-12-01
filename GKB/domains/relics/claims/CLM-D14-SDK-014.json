@@ -1,0 +1,164 @@
+{
+  "claimId": "CLM-D14-SDK-014",
+  "domain": "relics",
+  "subject": "relic.bonusSummation.bonusesAreAdditive",
+  "claim": "The pinned SDK Relics knowledge node records relic bonuses as additive with one another.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "SDK assertion sdk-graph-node-000217-assertion-007 records bonusesAreAdditive=true. Its source provenance is the wiki page `Relics`, section `Using Relics`, verifiedAt 2026-08-18.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
+        "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+        "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "Relics",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-18",
+      "rawOrigin": "wiki",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "wiki"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This is a wiki-derived statement preserved by the SDK; it remains EXTERNAL-UNVERIFIED in Samantha GKB."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "relic.bonusSummation",
+      "predicate": "bonusesAreAdditive",
+      "value": true,
+      "provenance": {
+        "origin": "wiki",
+        "ref": "Relics",
+        "section": "Using Relics",
+        "verifiedAt": "2026-08-18",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "verified_here"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000217-assertion-007",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000217",
+      "sourceNodeId": "relic.bonusSummation",
+      "sourceAssertionIndex": 6,
+      "subject": "relic.bonusSummation",
+      "predicate": "bonusesAreAdditive",
+      "value": true,
+      "claimPreview": "bonusesAreAdditive = true",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "verified_here",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-12-01",
+        "sdkSourceReference": "Relics",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-18",
+        "rawOrigin": "wiki",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "wiki"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "relic.bonusSummation",
+        "predicate": "bonusesAreAdditive",
+        "value": true,
+        "provenance": {
+          "origin": "wiki",
+          "ref": "Relics",
+          "section": "Using Relics",
+          "verifiedAt": "2026-08-18",
+          "readAgainstVersion": "v28.3.0"
+        },
+        "verification": "verified_here"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "claimId": "CLM-D14-SDK-014",
+      "domain": "relics",
+      "subject": "relic.bonusSummation.bonusesAreAdditive",
+      "claim": "The pinned SDK Relics knowledge node records relic bonuses as additive with one another.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "SDK assertion sdk-graph-node-000217-assertion-007 records bonusesAreAdditive=true. Its source provenance is the wiki page `Relics`, section `Using Relics`, verifiedAt 2026-08-18.",
+      "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
+        "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+        "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
+      ],
+      "limitations": [
+        "This is a wiki-derived statement preserved by the SDK; it remains EXTERNAL-UNVERIFIED in Samantha GKB."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

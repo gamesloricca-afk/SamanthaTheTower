@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-12-01T00:03:24.684Z",
+  "publishedAt": "2026-12-01T00:16:47.203Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 1,
+    "created": 14,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,24 +13,323 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D13-SDK-039",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-039.json",
+      "claimId": "CLM-D14-SDK-001",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-001.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-039",
+        "incomingId": "CLM-D14-SDK-001",
         "domainCandidates": [
-          "perks"
+          "relics"
         ],
-        "subject": "perk.stacking.standardPerkBonusMultipliesWholeResult",
-        "claim": "The pinned SDK's Perk Stacking model states that Standard Perk Bonus multiplies the whole perk result in both additive and multiplicative formula forms.",
+        "subject": "relic.rarityLabel.gameRarityCount",
+        "claim": "The pinned SDK knowledge graph represents the relic rarity taxonomy with three rarity labels.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "perks": "1e185dd97b6d4cd97dad1ddb1c6311ac02762a6f0d5b8169d5b28547cc4f5aea"
+          "relics": "40562bebf0411c8e4d109dc67ecc663cc8fc2f58b960b0e09007bb6b5d214687"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 34
+        "candidateComparisons": 0
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-002",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-002",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.rarityLabel.malformedRarityValue",
+        "claim": "The pinned SDK relic templates use the literal rarity label `3-Legendary` for the Legendary category.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "0c8c3aabfe92fd88e98c76361c05034b3a6aa1ef9dbff7b241e8451c30fd236c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-003",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-003",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.unlockMethod.documentedMethodCount",
+        "claim": "The pinned SDK documents six relic unlock-method definitions.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "61bb3c0fc3a43e49f3cbf762d2f36f2dc529772b08a7655a5f22ee8f55dc56e0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-004",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-004",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.unlockMethod.templateTypeCount",
+        "claim": "The pinned SDK relic templates use five distinct template type labels.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "25f565e7ec5185d4ce9cb65660c244de715c90d163657df6e9e302ac7b728f5f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-005",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-005.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-005",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.unlockMethod.relicsCarryingAMethodKey",
+        "claim": "The pinned SDK relic templates contain zero records carrying a structured unlock-method key.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "c299680da1b247e95d765e0ee6a6cc9971c2774c0898850d7a6d7663a1e8c2a5"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-006",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-006.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-006",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.unlockMethod.methodKeysSharingAWordWithAType",
+        "claim": "The pinned SDK analysis finds two documented unlock-method keys sharing a word with a relic template type.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "1c8712b2ac6232b1d768a58062e30678ccecbc38cf611ec25d3814b419196c68"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-007",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-007.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-007",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.unlockMethod.distinctRequirementStrings",
+        "claim": "The pinned SDK relic templates contain 126 distinct free-text requirement strings.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "ee98adcd68e1d2213e6d96ec9e9c706bac10b5a467593259d898784bca3c851d"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-008",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-008.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-008",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.bonusSummation.equippingAffectsStats",
+        "claim": "The pinned SDK relic-bonus model records that equipping status does not affect whether a relic contributes to the modeled stat bonuses.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "d2aa14a6bdd41e4608bb95cac9fd460cda1afdf5dcad35fe6e17e230a1810d73"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-009",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-009.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-009",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.bonusSummation.countedRelicState",
+        "claim": "The pinned SDK relic-bonus model records relic state enum value 2 as the counted state.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "878d5274bdc6cc62df744ea99b3ae05f1d116a4f2507785320a4228b94859b07"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 8
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-010",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-010.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-010",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.bonusSummation.countedRelicStateName",
+        "claim": "The pinned SDK relic-bonus model names the counted relic state `Unlocked`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "c8321c1a7ece3c40a4b4cb149eae74f7b7cf2787cfb0287baf215f199714a151"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 9
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-011",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-011.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-011",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.bonusSummation.percentAccumulatorSeed",
+        "claim": "The pinned SDK relic-bonus model initializes percent-valued relic bonus accumulators with a seed value of 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "b18f2e69601a680325a058f8a0e155a9f58dcb2bc171df50f0e8d70f9fd09280"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 10
+      }
+    },
+    {
+      "index": 11,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-012",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-012.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-012",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.bonusSummation.botRangeAccumulatorSeed",
+        "claim": "The pinned SDK relic-bonus model initializes the Bot Range accumulator with a seed value of 0.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "d031c0f7a12aef527599f2b81739ac570d7403fe84bec8e78f4c67c648663126"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 11
+      }
+    },
+    {
+      "index": 12,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-013",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-013.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-013",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.bonusSummation.statEnumSize",
+        "claim": "The pinned SDK relic-bonus model represents 27 distinct relic stat enum entries.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "19eda71499650c0feb333666d8374f75c25569a2ce12dd031ed60144438bbdb0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 12
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D14-SDK-014",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-SDK-014.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-SDK-014",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.bonusSummation.bonusesAreAdditive",
+        "claim": "The pinned SDK Relics knowledge node records relic bonuses as additive with one another.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "cdf5757b1058be263945d8aea9a4730c037669e81b1741afb603b62148ade0fe"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 13
       }
     }
   ]
