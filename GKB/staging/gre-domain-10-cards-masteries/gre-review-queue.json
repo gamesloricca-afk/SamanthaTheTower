@@ -114,10 +114,37 @@
           "fingerprintByDomain": {
             "cards-and-masteries": "c0e26ba8bc082ced45616518d2639d39213448195779295742cfb2e99e22c71d"
           },
-          "classification": "NEW_CANDIDATE",
-          "action": "STAGE_AS_NEW",
-          "matches": [],
-          "candidateComparisons": 0
+          "classification": "SAME_SUBJECT_REVIEW",
+          "action": "REVIEW_SCOPE_OR_CONFLICT",
+          "matches": [
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-001",
+              "subject": "Cards class card and mastery interface declarations",
+              "claim": "The inspected GRE metadata declares `Cards` (type #181) with 185 fields, 63 methods, and 8 properties. Selected fields include `cardLevel`, `cardCount`, `cardRarity`, `cardUnlocked`, `cardActive`, `cardMasteryLabInts`, `cardMasteryUnlockCost`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `slotsUnlocked`, `currentPreset`, and `cardsBoughtTotal`. Selected methods include `IsCardMasteryEnabled`, `UnlockCardMastery(int cardIndex)`, `ResetAllCardMasteries`, `CalculateAllCardDropRates`, `BuyCard`, `BuyCard10`, `SlotUnlock`, `CalculateNewSlotCost`, and `CalculateBenefits`.",
+              "gameVersion": null,
+              "verificationStatus": "VERIFIED",
+              "origin": "CANONICAL"
+            },
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-001",
+              "subject": "Cards class card and mastery interface declarations",
+              "claim": "The inspected GRE metadata declares `Cards` (type #181) with 185 fields, 63 methods, and 8 properties. Selected fields include `cardLevel`, `cardCount`, `cardRarity`, `cardUnlocked`, `cardActive`, `cardMasteryLabInts`, `cardMasteryUnlockCost`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `slotsUnlocked`, `currentPreset`, and `cardsBoughtTotal`. Selected methods include `IsCardMasteryEnabled`, `UnlockCardMastery(int cardIndex)`, `ResetAllCardMasteries`, `CalculateAllCardDropRates`, `BuyCard`, `BuyCard10`, `SlotUnlock`, `CalculateNewSlotCost`, and `CalculateBenefits`.",
+              "gameVersion": null,
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "origin": "STAGING"
+            }
+          ],
+          "candidateComparisons": 2
         }
       }
     },
@@ -232,10 +259,37 @@
           "fingerprintByDomain": {
             "cards-and-masteries": "368ecccb63cda3a25a3d3407af19f099a47f3d68b572a2a4cc52d9b67aa61271"
           },
-          "classification": "NEW_CANDIDATE",
-          "action": "STAGE_AS_NEW",
-          "matches": [],
-          "candidateComparisons": 1
+          "classification": "SAME_SUBJECT_REVIEW",
+          "action": "REVIEW_SCOPE_OR_CONFLICT",
+          "matches": [
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-002",
+              "subject": "PlayerData card and mastery save-state declarations",
+              "claim": "The inspected GRE metadata declares `PlayerData` (type #873) with 836 fields, 1,674 methods, and 835 properties. Its card-related field declarations include `cardRegistries`, `cardLevel`, `cardCount`, `cardUnlocked`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `cardActive`, `slotPresetCardAssignedBool`, `slotPresetCardInt`, `battleStartSlotCardAssignedBool`, `battleStartSlotCardInt`, `battleStartCardsSaved`, `cardsBoughtTotal`, `currentPreset`, `presetName`, and `refundedBastionCard`.",
+              "gameVersion": null,
+              "verificationStatus": "VERIFIED",
+              "origin": "CANONICAL"
+            },
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-002",
+              "subject": "PlayerData card and mastery save-state declarations",
+              "claim": "The inspected GRE metadata declares `PlayerData` (type #873) with 836 fields, 1,674 methods, and 835 properties. Its card-related field declarations include `cardRegistries`, `cardLevel`, `cardCount`, `cardUnlocked`, `cardMasteryUnlocked`, `cardMasteryHasSeenNotification`, `cardActive`, `slotPresetCardAssignedBool`, `slotPresetCardInt`, `battleStartSlotCardAssignedBool`, `battleStartSlotCardInt`, `battleStartCardsSaved`, `cardsBoughtTotal`, `currentPreset`, `presetName`, and `refundedBastionCard`.",
+              "gameVersion": null,
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "origin": "STAGING"
+            }
+          ],
+          "candidateComparisons": 2
         }
       }
     },
@@ -350,9 +404,36 @@
           "fingerprintByDomain": {
             "cards-and-masteries": "eb277d380a8e3b850ca30283621555f8c7814ba42df8e15e4f1827b22e49797c"
           },
-          "classification": "NEW_CANDIDATE",
-          "action": "STAGE_AS_NEW",
-          "matches": [],
+          "classification": "SAME_SUBJECT_REVIEW",
+          "action": "REVIEW_SCOPE_OR_CONFLICT",
+          "matches": [
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-003",
+              "subject": "CardRarity, CardDropRateData, and CardDropRateEntry declarations",
+              "claim": "The inspected GRE metadata declares `CardRarity` (type #175) with the labels `Common`, `Rare`, and `Epic`; `CardDropRateData` (type #183) with fields `Rarity`, `DropChance`, `CardName`, and `CardIcon`; and `CardDropRateEntry` (type #1038) with fields `cardIconImage`, `cardName`, and `dropChance`, plus methods `SetEntryInfo`, `HasStringInName`, and `.ctor`. `CardDropRatesMenu` is also present as type #1039 with 14 fields and 12 methods.",
+              "gameVersion": null,
+              "verificationStatus": "VERIFIED",
+              "origin": "CANONICAL"
+            },
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-003",
+              "subject": "CardRarity, CardDropRateData, and CardDropRateEntry declarations",
+              "claim": "The inspected GRE metadata declares `CardRarity` (type #175) with the labels `Common`, `Rare`, and `Epic`; `CardDropRateData` (type #183) with fields `Rarity`, `DropChance`, `CardName`, and `CardIcon`; and `CardDropRateEntry` (type #1038) with fields `cardIconImage`, `cardName`, and `dropChance`, plus methods `SetEntryInfo`, `HasStringInName`, and `.ctor`. `CardDropRatesMenu` is also present as type #1039 with 14 fields and 12 methods.",
+              "gameVersion": null,
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "origin": "STAGING"
+            }
+          ],
           "candidateComparisons": 2
         }
       }
@@ -496,10 +577,37 @@
           "fingerprintByDomain": {
             "cards-and-masteries": "ea1804bae8046f22bc2bb5759ac857378627b2c9cb6ebe9ad43701bb2aba0fda"
           },
-          "classification": "NEW_CANDIDATE",
-          "action": "STAGE_AS_NEW",
-          "matches": [],
-          "candidateComparisons": 5
+          "classification": "SAME_SUBJECT_REVIEW",
+          "action": "REVIEW_SCOPE_OR_CONFLICT",
+          "matches": [
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-004",
+              "subject": "CardID and DevPanelCards enum contexts versus SDK card catalog",
+              "claim": "The inspected GRE metadata declares `CardID` (type #513) with 35 fields including the underlying `value__` and `None` (33 named card labels), and `DevPanelCards` (type #272) with 33 fields including `value__` (32 named labels). Their member sets are not identical: `CardID` includes `InnerOrb` and `Cells`, while `DevPanelCards` includes `ExtraOrb` and `Bastion` but not `Cells` or `None`. The pinned TheTowerSDK 0.14.1 catalog contains 32 card templates, including `Extra Orb` and `Cells`. These are separate source catalogs and are not treated as one interchangeable enum.",
+              "gameVersion": null,
+              "verificationStatus": "VERIFIED",
+              "origin": "CANONICAL"
+            },
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-004",
+              "subject": "CardID and DevPanelCards enum contexts versus SDK card catalog",
+              "claim": "The inspected GRE metadata declares `CardID` (type #513) with 35 fields including the underlying `value__` and `None` (33 named card labels), and `DevPanelCards` (type #272) with 33 fields including `value__` (32 named labels). Their member sets are not identical: `CardID` includes `InnerOrb` and `Cells`, while `DevPanelCards` includes `ExtraOrb` and `Bastion` but not `Cells` or `None`. The pinned TheTowerSDK 0.14.1 catalog contains 32 card templates, including `Extra Orb` and `Cells`. These are separate source catalogs and are not treated as one interchangeable enum.",
+              "gameVersion": null,
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "origin": "STAGING"
+            }
+          ],
+          "candidateComparisons": 2
         }
       }
     },
@@ -641,10 +749,37 @@
           "fingerprintByDomain": {
             "cards-and-masteries": "bff4ec01ad561f358a077538deafe2b7a3fc1bee23a6a7c74140a319973e74ec"
           },
-          "classification": "NEW_CANDIDATE",
-          "action": "STAGE_AS_NEW",
-          "matches": [],
-          "candidateComparisons": 4
+          "classification": "SAME_SUBJECT_REVIEW",
+          "action": "REVIEW_SCOPE_OR_CONFLICT",
+          "matches": [
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-005",
+              "subject": "TheTowerSDK card copy and gem-cost progression model",
+              "claim": "The pinned TheTowerSDK 0.14.1 model defines card levels 1–7 and a cumulative copy requirement of 80 copies to max a card. It models 20 gems per copy, or 1,600 gems from level 0 to level 7. Its acquired-copy ladder is 1, 2, 5, 8, 12, 20, 32 (80 total); a separate presentation ladder is 1, 3, 5, 8, 12, 20, 32 (81 total) because the unlock copy is counted in the three-copy 2-star presentation requirement. The SDK code and test explicitly preserve this one-copy distinction.",
+              "gameVersion": null,
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "origin": "CANONICAL"
+            },
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-005",
+              "subject": "TheTowerSDK card copy and gem-cost progression model",
+              "claim": "The pinned TheTowerSDK 0.14.1 model defines card levels 1–7 and a cumulative copy requirement of 80 copies to max a card. It models 20 gems per copy, or 1,600 gems from level 0 to level 7. Its acquired-copy ladder is 1, 2, 5, 8, 12, 20, 32 (80 total); a separate presentation ladder is 1, 3, 5, 8, 12, 20, 32 (81 total) because the unlock copy is counted in the three-copy 2-star presentation requirement. The SDK code and test explicitly preserve this one-copy distinction.",
+              "gameVersion": null,
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "origin": "STAGING"
+            }
+          ],
+          "candidateComparisons": 2
         }
       }
     },
@@ -786,10 +921,37 @@
           "fingerprintByDomain": {
             "cards-and-masteries": "08dc78914f9b2fd94635cb35432c65af631f807873af58ef82bd747a6ae12bb7"
           },
-          "classification": "NEW_CANDIDATE",
-          "action": "STAGE_AS_NEW",
-          "matches": [],
-          "candidateComparisons": 3
+          "classification": "SAME_SUBJECT_REVIEW",
+          "action": "REVIEW_SCOPE_OR_CONFLICT",
+          "matches": [
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-006",
+              "subject": "TheTowerSDK card mastery effect levels versus lab levels",
+              "claim": "The pinned TheTowerSDK 0.14.1 model distinguishes ten mastery effect levels (0–9) from nine mastery lab upgrade levels (1–9). Unlocking a mastery grants the level-0 effect before any lab upgrade. The SDK models 32 card masteries, one per catalog card, and a sequential lab time of 562.5 days to take one mastery from level 1 through level 9. The code tests verify the effect/lab level counts, level-0 indexing, one-to-one card/mastery mapping, and the lab-day total.",
+              "gameVersion": null,
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "origin": "CANONICAL"
+            },
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-006",
+              "subject": "TheTowerSDK card mastery effect levels versus lab levels",
+              "claim": "The pinned TheTowerSDK 0.14.1 model distinguishes ten mastery effect levels (0–9) from nine mastery lab upgrade levels (1–9). Unlocking a mastery grants the level-0 effect before any lab upgrade. The SDK models 32 card masteries, one per catalog card, and a sequential lab time of 562.5 days to take one mastery from level 1 through level 9. The code tests verify the effect/lab level counts, level-0 indexing, one-to-one card/mastery mapping, and the lab-day total.",
+              "gameVersion": null,
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "origin": "STAGING"
+            }
+          ],
+          "candidateComparisons": 2
         }
       }
     },
@@ -931,10 +1093,37 @@
           "fingerprintByDomain": {
             "cards-and-masteries": "a9b79f8e475ce5431a6a5b85aea4c33e4c55ef0b7f343e14a0249ea668f1c9ba"
           },
-          "classification": "NEW_CANDIDATE",
-          "action": "STAGE_AS_NEW",
-          "matches": [],
-          "candidateComparisons": 5
+          "classification": "SAME_SUBJECT_REVIEW",
+          "action": "REVIEW_SCOPE_OR_CONFLICT",
+          "matches": [
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-007",
+              "subject": "TheTowerSDK card slot ceiling and mastery unlock threshold model",
+              "claim": "The pinned TheTowerSDK 0.14.1 model sets the maximum active card-slot count to 28, of which 22 are purchasable with gems; its model treats the remaining six as earned through key upgrades. The SDK mastery model also uses 30 maxed cards as the card-count threshold for mastery unlock. The GRE `Cards` metadata contains decoded candidates with the same values (28, 22, and 30), but those GRE values remain candidates rather than independent proof.",
+              "gameVersion": null,
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "origin": "CANONICAL"
+            },
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-007",
+              "subject": "TheTowerSDK card slot ceiling and mastery unlock threshold model",
+              "claim": "The pinned TheTowerSDK 0.14.1 model sets the maximum active card-slot count to 28, of which 22 are purchasable with gems; its model treats the remaining six as earned through key upgrades. The SDK mastery model also uses 30 maxed cards as the card-count threshold for mastery unlock. The GRE `Cards` metadata contains decoded candidates with the same values (28, 22, and 30), but those GRE values remain candidates rather than independent proof.",
+              "gameVersion": null,
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "origin": "STAGING"
+            }
+          ],
+          "candidateComparisons": 2
         }
       }
     },
@@ -1076,10 +1265,37 @@
           "fingerprintByDomain": {
             "cards-and-masteries": "bb6ab1af461f8466b6701cb18a462970e919939bdb03ed2353b00c9f8ad7b8a8"
           },
-          "classification": "NEW_CANDIDATE",
-          "action": "STAGE_AS_NEW",
-          "matches": [],
-          "candidateComparisons": 3
+          "classification": "SAME_SUBJECT_REVIEW",
+          "action": "REVIEW_SCOPE_OR_CONFLICT",
+          "matches": [
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-008",
+              "subject": "TheTowerSDK card catalog and draw model",
+              "claim": "The pinned TheTowerSDK 0.14.1 model contains 32 card templates and three rarity buckets. Its base draw-rate table is Common 80%, Rare 17%, and Epic 3% before rarity exhaustion. It separately lists five milestone-gated cards: Recovery Package Chance (Tier 2 Wave 750), Land Mine Stun (Tier 7 Wave 250), Nuke (Tier 11 Wave 10), Ultimate Crit (Tier 14 Wave 50), and Area of Effect (Tier 20 Wave 80). The SDK graph derives catalog counts from the shipped templates and records the rarity rates as source-model data.",
+              "gameVersion": null,
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "origin": "CANONICAL"
+            },
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-008",
+              "subject": "TheTowerSDK card catalog and draw model",
+              "claim": "The pinned TheTowerSDK 0.14.1 model contains 32 card templates and three rarity buckets. Its base draw-rate table is Common 80%, Rare 17%, and Epic 3% before rarity exhaustion. It separately lists five milestone-gated cards: Recovery Package Chance (Tier 2 Wave 750), Land Mine Stun (Tier 7 Wave 250), Nuke (Tier 11 Wave 10), Ultimate Crit (Tier 14 Wave 50), and Area of Effect (Tier 20 Wave 80). The SDK graph derives catalog counts from the shipped templates and records the rarity rates as source-model data.",
+              "gameVersion": null,
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "origin": "STAGING"
+            }
+          ],
+          "candidateComparisons": 2
         }
       }
     },
@@ -1194,10 +1410,24 @@
           "fingerprintByDomain": {
             "cards-and-masteries": "315dce264606d097bc6fcd0942fa0cb64e66c9b35f2b984a478afcec24a086b0"
           },
-          "classification": "NEW_CANDIDATE",
-          "action": "STAGE_AS_NEW",
-          "matches": [],
-          "candidateComparisons": 3
+          "classification": "SAME_SUBJECT_REVIEW",
+          "action": "REVIEW_SCOPE_OR_CONFLICT",
+          "matches": [
+            {
+              "matchType": "SAME_SUBJECT_REVIEW",
+              "score": 1,
+              "sharedDomains": [
+                "cards-and-masteries"
+              ],
+              "claimId": "CLM-D10-GRE-009",
+              "subject": "Decoded card and mastery constant candidates",
+              "claim": "The inspected GRE metadata records decoded candidate values on `Cards` and related enums, including `MAX_ACTIVE_CARDS = 28`, `MAX_ACTIVE_PAID_WITH_GEM_CARDS = 22`, `CARDS_MAXED_FOR_MASTERY = 30`, `MAX_REGISTRY_COUNT = 300`, and `CardRarity` candidate assignments `Common = 0`, `Rare = 1`, `Epic = 2`. The `CardID` and `DevPanelCards` numeric member assignments are also marked `DECODED_CANDIDATE`.",
+              "gameVersion": null,
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "origin": "STAGING"
+            }
+          ],
+          "candidateComparisons": 1
         }
       }
     }

@@ -1,0 +1,37 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T08:30:41.114Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 1,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D10-GRE-009",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-GRE-009.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-GRE-009",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "Decoded card and mastery constant candidates",
+        "claim": "The inspected GRE metadata records decoded candidate values on `Cards` and related enums, including `MAX_ACTIVE_CARDS = 28`, `MAX_ACTIVE_PAID_WITH_GEM_CARDS = 22`, `CARDS_MAXED_FOR_MASTERY = 30`, `MAX_REGISTRY_COUNT = 300`, and `CardRarity` candidate assignments `Common = 0`, `Rare = 1`, `Epic = 2`. The `CardID` and `DevPanelCards` numeric member assignments are also marked `DECODED_CANDIDATE`. These are source-scoped hypotheses, not verified live-game rules.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "437ff0e1a0af1d4a4ac4d40950daa472f55e11bc9f462a1f15007bb399c4600f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    }
+  ]
+}
