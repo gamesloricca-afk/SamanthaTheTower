@@ -221,6 +221,7 @@ export function buildCanonicalClaimFromReviewedCatalogRecord(stagingRecord, revi
     sourceRecord: {
       sourceCatalogRecord: clone(catalog.rawRecord),
       catalogEnvelope: clone(stagingRecord),
+      stagingEnvelope: clone(stagingRecord),
       reviewDecision: clone(review)
     }
   };
