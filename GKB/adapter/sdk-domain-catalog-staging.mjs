@@ -91,7 +91,8 @@ async function main() {
     { domain: 'Research', exportName: 'LAB_CATALOG', sourceRef: 'thetowersdk/data#LAB_CATALOG', records: data.LAB_CATALOG },
     { domain: 'Workshop', exportName: 'getWorkshopStatDefinitions()', sourceRef: 'thetowersdk/data#getWorkshopStatDefinitions', records: workshop },
     { domain: 'Cards and Masteries', exportName: 'CARD_TEMPLATES', sourceRef: 'thetowersdk/data#CARD_TEMPLATES', records: data.CARD_TEMPLATES },
-    { domain: 'Perks', exportName: 'ALL_PERKS', sourceRef: 'thetowersdk/data#ALL_PERKS', records: data.ALL_PERKS }
+    { domain: 'Perks', exportName: 'ALL_PERKS', sourceRef: 'thetowersdk/data#ALL_PERKS', records: data.ALL_PERKS },
+    { domain: 'Perks', exportName: 'PERK_LABS', sourceRef: 'thetowersdk/data#PERK_LABS', records: data.PERK_LABS }
   ];
   const report = buildSdkDomainCatalogStaging({
     catalogs: catalogSpecs,
