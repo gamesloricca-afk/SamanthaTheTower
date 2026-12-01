@@ -113,7 +113,7 @@ jobs:
           const preview = JSON.parse(fs.readFileSync('../staging/gre-domain-08-research/gre-controlled-import-preview.json', 'utf8'));
           const expected = [
             'CLM-D08-GRE-001','CLM-D08-GRE-002','CLM-D08-GRE-003',
-            'CLM-D08-GRE-004','CLM-D08-GRE-005'
+            'CLM-D08-GRE-004','CLM-D08-GRE-005','CLM-D08-GRE-006'
           ].sort();
           assert.equal(preview.format, 'SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW');
           assert.equal(preview.approvedCount, 6);
