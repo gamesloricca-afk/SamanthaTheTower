@@ -153,7 +153,7 @@ jobs:
           if(publish.records.some(x=>x.status==='CREATED'&&x.claimId==='CLM-D02-EN-006'))expectedGreIds.push('CLM-D02-EN-006');
           for(const id of expectedGreIds)assert.ok(result.results.some(x=>x.claimId===id));
           for(const id of ['GKB-ENEMIES-0001','GKB-ENEMIES-0002','GKB-ENEMIES-0003','GKB-ENEMIES-0004','GKB-ENEMIES-0005'])assert.ok(result.results.some(x=>x.claimId===id));
-          const greClaims=result.results.filter(x=>/^CLM-D02-EN-00[1-5]$/.test(x.claimId));
+          const greClaims=result.results.filter(x=>/^CLM-D02-EN-00[1-6]$/.test(x.claimId));
           assert.equal(greClaims.length,publish.records.filter(x=>x.status==='CREATED').length+5);
           assert.ok(greClaims.every(x=>x.verificationStatus==='VERIFIED'&&x.provenance.every(p=>p.sourceType==='OTHER')));
           const sdkClaims=result.results.filter(x=>/^CLM-D02-SDK-EN-\d{3}$/.test(x.claimId));
