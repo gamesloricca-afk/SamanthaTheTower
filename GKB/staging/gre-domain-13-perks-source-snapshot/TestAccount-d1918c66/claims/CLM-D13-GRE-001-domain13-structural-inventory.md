@@ -5,7 +5,7 @@
 - Subject: GRE Domain 13 Perks export structural inventory
 - Claim type: `OBJECTIVE`
 - Verification status: `VERIFIED (source-scoped structural inventory only)`
-- Game version/build: `UNKNOWN`
+- Game version/build: UNKNOWN
 - Source ID(s): `SRC-GRE-METADATA-V39`
 - Source version/ref: `TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39
 - Publication/update date: `UNKNOWN`
