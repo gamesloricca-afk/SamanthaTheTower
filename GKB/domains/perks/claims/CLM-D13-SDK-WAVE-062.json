@@ -1,0 +1,134 @@
+{
+  "claimId": "CLM-D13-SDK-WAVE-062",
+  "domain": "perks",
+  "subject": "perk.wavesRequired.bracket.minimumPerksSelected.30",
+  "claim": "The pinned SDK PERK_WAVE_REQUIREMENT_BRACKETS export records minimumPerksSelected=30 with baseWavesRequired=300.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export PERK_WAVE_REQUIREMENT_BRACKETS (cross-referenced with GRE metadata v39)",
+      "sourceReference": "thetowersdk/data#PERK_WAVE_REQUIREMENT_BRACKETS#record[2]; GRE/2/13_perks.md; GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "The raw record at sourceIndex 2 in PERK_WAVE_REQUIREMENT_BRACKETS records minimumPerksSelected=30 and baseWavesRequired=300. Cross-reference: GRE claim CLM-D13-GRE-005 records WAVES_TO_PERK_30=300 with raw bytes 8258 and explicitly retains the decoded value as a hypothesis; the GRE audit states that metadata v39 does not establish runtime rule behavior.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK catalog mapping, not independent live-game verification.",
+        "The GRE value is a decoded metadata candidate with raw bytes preserved; the audit does not establish runtime behavior.",
+        "The SDK package game-version marker is not treated as applicable game version for this individual record."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Perks",
+      "sdkCatalogExport": "PERK_WAVE_REQUIREMENT_BRACKETS",
+      "sdkCatalogSourceRef": "thetowersdk/data#PERK_WAVE_REQUIREMENT_BRACKETS",
+      "sdkCatalogSourceIndex": 2
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D13-GRE-005",
+    "CLM-D13-SDK-015"
+  ],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim is limited to the SDK catalog record and does not independently establish live-game behavior.",
+    "GRE CLM-D13-GRE-005 records the matching 300-wave value as HYPOTHESIS, not VERIFIED behavior.",
+    "The SDK source and GRE metadata are not treated as proof that the live game currently applies this threshold."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "minimumPerksSelected": 30,
+      "baseWavesRequired": 300
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-perks-perk-wave-requirement-brackets-0003",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Perks",
+        "exportName": "PERK_WAVE_REQUIREMENT_BRACKETS",
+        "sourceRef": "thetowersdk/data#PERK_WAVE_REQUIREMENT_BRACKETS",
+        "sourceIndex": 2,
+        "rawRecord": {
+          "minimumPerksSelected": 30,
+          "baseWavesRequired": 300
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-perks-perk-wave-requirement-brackets-0003",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Perks",
+        "exportName": "PERK_WAVE_REQUIREMENT_BRACKETS",
+        "sourceRef": "thetowersdk/data#PERK_WAVE_REQUIREMENT_BRACKETS",
+        "sourceIndex": 2,
+        "rawRecord": {
+          "minimumPerksSelected": 30,
+          "baseWavesRequired": 300
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "SAME_SUBJECT_REVIEW — the existing endpoint and monotonicity claims do not separately state the 30-perks to 300-waves mapping. GRE CLM-D13-GRE-005 preserves 300 as a decoded candidate only. Retain this distinct SDK catalog mapping as EXTERNAL-UNVERIFIED.",
+      "claimId": "CLM-D13-SDK-WAVE-062",
+      "domain": "perks",
+      "subject": "perk.wavesRequired.bracket.minimumPerksSelected.30",
+      "claim": "The pinned SDK PERK_WAVE_REQUIREMENT_BRACKETS export records minimumPerksSelected=30 with baseWavesRequired=300.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw record at sourceIndex 2 in PERK_WAVE_REQUIREMENT_BRACKETS records minimumPerksSelected=30 and baseWavesRequired=300. Cross-reference: GRE claim CLM-D13-GRE-005 records WAVES_TO_PERK_30=300 with raw bytes 8258 and explicitly retains the decoded value as a hypothesis; the GRE audit states that metadata v39 does not establish runtime rule behavior.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export PERK_WAVE_REQUIREMENT_BRACKETS (cross-referenced with GRE metadata v39)",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#PERK_WAVE_REQUIREMENT_BRACKETS#record[2]; GRE/2/13_perks.md; GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK catalog mapping, not independent live-game verification.",
+        "The GRE value is a decoded metadata candidate with raw bytes preserved; the audit does not establish runtime behavior.",
+        "The SDK package game-version marker is not treated as applicable game version for this individual record."
+      ],
+      "limitations": [
+        "This claim is limited to the SDK catalog record and does not independently establish live-game behavior.",
+        "GRE CLM-D13-GRE-005 records the matching 300-wave value as HYPOTHESIS, not VERIFIED behavior.",
+        "The SDK source and GRE metadata are not treated as proof that the live game currently applies this threshold."
+      ],
+      "relatedClaims": [
+        "CLM-D13-GRE-005",
+        "CLM-D13-SDK-015"
+      ],
+      "relationships": []
+    }
+  }
+}

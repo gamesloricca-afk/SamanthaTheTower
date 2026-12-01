@@ -1,0 +1,60 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T03:00:03.746Z",
+  "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 2,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-WAVE-061",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-WAVE-061.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-WAVE-061",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.wavesRequired.bracket.minimumPerksSelected.20",
+        "claim": "The pinned SDK PERK_WAVE_REQUIREMENT_BRACKETS export records minimumPerksSelected=20 with baseWavesRequired=250.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "00cf2897f3fa376e9943d20c6970dfba046f18c32e1d8ba4c09403af74492fb2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 112
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-WAVE-062",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-WAVE-062.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-WAVE-062",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.wavesRequired.bracket.minimumPerksSelected.30",
+        "claim": "The pinned SDK PERK_WAVE_REQUIREMENT_BRACKETS export records minimumPerksSelected=30 with baseWavesRequired=300.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "90552cc091ca880e26c41dd00c96e8da5f7703478ac3238047498636a466e1d8"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 55
+      }
+    }
+  ]
+}
