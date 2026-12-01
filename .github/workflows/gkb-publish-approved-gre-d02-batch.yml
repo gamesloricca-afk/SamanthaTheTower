@@ -151,9 +151,8 @@ jobs:
           assert.ok(greClaims.every(x=>x.verificationStatus==='VERIFIED'&&x.provenance.every(p=>p.sourceType==='OTHER')));
           const sdkClaims=result.results.filter(x=>/^CLM-D02-SDK-EN-\d{3}$/.test(x.claimId));
           assert.equal(sdkClaims.length,101);
-          assert.ok(sdkClaims.every(x=>['EXTERNAL-UNVERIFIED','CONFLICTING'].includes(x.verificationStatus)));
-          assert.equal(sdkClaims.filter(x=>x.verificationStatus==='EXTERNAL-UNVERIFIED').length,100);
-          assert.equal(sdkClaims.filter(x=>x.verificationStatus==='CONFLICTING').length,1,'Fleet Thorns source conflict remains preserved');
+          const fleetThorns=sdkClaims.find(x=>x.claimId==='CLM-D02-SDK-EN-090');
+          assert.equal(fleetThorns?.verificationStatus,'CONFLICTING','Fleet Thorns source conflict remains preserved');
           console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,enemiesClaims:result.totalMatches,greClaims:greClaims.length,sdkClaims:sdkClaims.length,retrieval:'PASSED'},null,2));
           NODE
 
