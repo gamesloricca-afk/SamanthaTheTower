@@ -1,0 +1,921 @@
+{
+  "format": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "formatVersion": 1,
+  "importedAt": "2026-12-01T05:27:55.569Z",
+  "importedCount": 6,
+  "rejectedOrDeferredCount": 0,
+  "claims": [
+    {
+      "claimId": "CLM-D08-SDK-INDEX-first_trade_off_choice",
+      "domain": "research",
+      "subject": "lab.research.index.86.first_trade_off_choice",
+      "claim": "TheTowerSDK@0.14.1 generated LAB_RESEARCH_BY_INDEX record at save index 86 names \"First Trade-off Choice\" (slug \"first_trade_off_choice\"), with levelMax 1, baseCoinCost 140000, baseTime 60000, tierUnlock 2, and milestoneUnlock 13. The same pinned SDK has no exact LAB_CATALOG slug/name match for this entry, so no per-level cost/time schedule is supplied by that catalog.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK@0.14.1 generated Research index",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/labs-research.generated.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "Pinned generated source src/data/generated/labs-research.generated.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; original save index 86 is preserved in sourceRecord.sourceCatalogRecord.",
+          "limitations": [
+            "The module is generated from packages/platform/src/tools/tower-asset-tables.json; the exact game build represented by every row is not independently established.",
+            "The package-level game-version marker v28.3.0 is not asserted as the applicable game version for this record.",
+            "SDK generated data is supporting evidence only, not independent proof of current live-game behavior."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Research",
+          "sdkCatalogExport": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+          "sdkCatalogSourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+          "sdkCatalogSourceIndex": 86
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "This record is generated index metadata only; it does not include a per-level cost/time schedule.",
+        "baseCoinCost and baseTime are preserved exactly as SDK fields and are not interpreted as every-level costs or durations.",
+        "No live-game behavior or game-version applicability is independently verified."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "index": 86,
+          "displayName": "First Trade-off Choice",
+          "description": "Select one trade-off perk that will activate at the beginning of a round",
+          "category": null,
+          "slug": "first_trade_off_choice",
+          "levelMax": 1,
+          "baseCoinCost": 140000,
+          "baseTime": 60000,
+          "tierUnlock": 2,
+          "milestoneUnlock": 13
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-research-lab-research-by-index-unmatched-0087",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Research",
+            "exportName": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+            "sourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+            "sourceIndex": 86,
+            "rawRecord": {
+              "index": 86,
+              "displayName": "First Trade-off Choice",
+              "description": "Select one trade-off perk that will activate at the beginning of a round",
+              "category": null,
+              "slug": "first_trade_off_choice",
+              "levelMax": 1,
+              "baseCoinCost": 140000,
+              "baseTime": 60000,
+              "tierUnlock": 2,
+              "milestoneUnlock": 13
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-research-lab-research-by-index-unmatched-0087",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Research",
+            "exportName": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+            "sourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+            "sourceIndex": 86,
+            "rawRecord": {
+              "index": 86,
+              "displayName": "First Trade-off Choice",
+              "description": "Select one trade-off perk that will activate at the beginning of a round",
+              "category": null,
+              "slug": "first_trade_off_choice",
+              "levelMax": 1,
+              "baseCoinCost": 140000,
+              "baseTime": 60000,
+              "tierUnlock": 2,
+              "milestoneUnlock": 13
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "Reviewed as a generated SDK asset-table index entry only. It is not a per-level cost/time table and is not independently verified live-game behavior.",
+          "claimId": "CLM-D08-SDK-INDEX-first_trade_off_choice",
+          "domain": "research",
+          "subject": "lab.research.index.86.first_trade_off_choice",
+          "claim": "TheTowerSDK@0.14.1 generated LAB_RESEARCH_BY_INDEX record at save index 86 names \"First Trade-off Choice\" (slug \"first_trade_off_choice\"), with levelMax 1, baseCoinCost 140000, baseTime 60000, tierUnlock 2, and milestoneUnlock 13. The same pinned SDK has no exact LAB_CATALOG slug/name match for this entry, so no per-level cost/time schedule is supplied by that catalog.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "Pinned generated source src/data/generated/labs-research.generated.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; original save index 86 is preserved in sourceRecord.sourceCatalogRecord.",
+          "sourceName": "TheTowerSDK@0.14.1 generated Research index",
+          "sourceType": "OTHER",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/labs-research.generated.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "The module is generated from packages/platform/src/tools/tower-asset-tables.json; the exact game build represented by every row is not independently established.",
+            "The package-level game-version marker v28.3.0 is not asserted as the applicable game version for this record.",
+            "SDK generated data is supporting evidence only, not independent proof of current live-game behavior."
+          ],
+          "limitations": [
+            "This record is generated index metadata only; it does not include a per-level cost/time schedule.",
+            "baseCoinCost and baseTime are preserved exactly as SDK fields and are not interpreted as every-level costs or durations.",
+            "No live-game behavior or game-version applicability is independently verified."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D08-SDK-INDEX-black_hole_ignore_protector",
+      "domain": "research",
+      "subject": "lab.research.index.99.black_hole_ignore_protector",
+      "claim": "TheTowerSDK@0.14.1 generated LAB_RESEARCH_BY_INDEX record at save index 99 names \"Black Hole ignore Protector\" (slug \"black_hole_ignore_protector\"), with levelMax 1, baseCoinCost 500000000, baseTime 576000, tierUnlock 5, and milestoneUnlock 13. The same pinned SDK has no exact LAB_CATALOG slug/name match for this entry, so no per-level cost/time schedule is supplied by that catalog.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK@0.14.1 generated Research index",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/labs-research.generated.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "Pinned generated source src/data/generated/labs-research.generated.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; original save index 99 is preserved in sourceRecord.sourceCatalogRecord.",
+          "limitations": [
+            "The module is generated from packages/platform/src/tools/tower-asset-tables.json; the exact game build represented by every row is not independently established.",
+            "The package-level game-version marker v28.3.0 is not asserted as the applicable game version for this record.",
+            "SDK generated data is supporting evidence only, not independent proof of current live-game behavior."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Research",
+          "sdkCatalogExport": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+          "sdkCatalogSourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+          "sdkCatalogSourceIndex": 99
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "This record is generated index metadata only; it does not include a per-level cost/time schedule.",
+        "baseCoinCost and baseTime are preserved exactly as SDK fields and are not interpreted as every-level costs or durations.",
+        "No live-game behavior or game-version applicability is independently verified."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "index": 99,
+          "displayName": "Black Hole ignore Protector",
+          "description": "Black Holes will not pull Protectors anymore",
+          "category": null,
+          "slug": "black_hole_ignore_protector",
+          "levelMax": 1,
+          "baseCoinCost": 500000000,
+          "baseTime": 576000,
+          "tierUnlock": 5,
+          "milestoneUnlock": 13
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-research-lab-research-by-index-unmatched-0100",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Research",
+            "exportName": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+            "sourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+            "sourceIndex": 99,
+            "rawRecord": {
+              "index": 99,
+              "displayName": "Black Hole ignore Protector",
+              "description": "Black Holes will not pull Protectors anymore",
+              "category": null,
+              "slug": "black_hole_ignore_protector",
+              "levelMax": 1,
+              "baseCoinCost": 500000000,
+              "baseTime": 576000,
+              "tierUnlock": 5,
+              "milestoneUnlock": 13
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-research-lab-research-by-index-unmatched-0100",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Research",
+            "exportName": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+            "sourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+            "sourceIndex": 99,
+            "rawRecord": {
+              "index": 99,
+              "displayName": "Black Hole ignore Protector",
+              "description": "Black Holes will not pull Protectors anymore",
+              "category": null,
+              "slug": "black_hole_ignore_protector",
+              "levelMax": 1,
+              "baseCoinCost": 500000000,
+              "baseTime": 576000,
+              "tierUnlock": 5,
+              "milestoneUnlock": 13
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "Reviewed as a generated SDK asset-table index entry only. It is not a per-level cost/time table and is not independently verified live-game behavior.",
+          "claimId": "CLM-D08-SDK-INDEX-black_hole_ignore_protector",
+          "domain": "research",
+          "subject": "lab.research.index.99.black_hole_ignore_protector",
+          "claim": "TheTowerSDK@0.14.1 generated LAB_RESEARCH_BY_INDEX record at save index 99 names \"Black Hole ignore Protector\" (slug \"black_hole_ignore_protector\"), with levelMax 1, baseCoinCost 500000000, baseTime 576000, tierUnlock 5, and milestoneUnlock 13. The same pinned SDK has no exact LAB_CATALOG slug/name match for this entry, so no per-level cost/time schedule is supplied by that catalog.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "Pinned generated source src/data/generated/labs-research.generated.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; original save index 99 is preserved in sourceRecord.sourceCatalogRecord.",
+          "sourceName": "TheTowerSDK@0.14.1 generated Research index",
+          "sourceType": "OTHER",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/labs-research.generated.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "The module is generated from packages/platform/src/tools/tower-asset-tables.json; the exact game build represented by every row is not independently established.",
+            "The package-level game-version marker v28.3.0 is not asserted as the applicable game version for this record.",
+            "SDK generated data is supporting evidence only, not independent proof of current live-game behavior."
+          ],
+          "limitations": [
+            "This record is generated index metadata only; it does not include a per-level cost/time schedule.",
+            "baseCoinCost and baseTime are preserved exactly as SDK fields and are not interpreted as every-level costs or durations.",
+            "No live-game behavior or game-version applicability is independently verified."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D08-SDK-INDEX-cannon_stats",
+      "domain": "research",
+      "subject": "lab.research.index.135.cannon_stats",
+      "claim": "TheTowerSDK@0.14.1 generated LAB_RESEARCH_BY_INDEX record at save index 135 names \"Cannon Stats\" (slug \"cannon_stats\"), with levelMax 50, baseCoinCost 500000, baseTime 3600, tierUnlock 0, and milestoneUnlock 0. The same pinned SDK has no exact LAB_CATALOG slug/name match for this entry, so no per-level cost/time schedule is supplied by that catalog.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK@0.14.1 generated Research index",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/labs-research.generated.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "Pinned generated source src/data/generated/labs-research.generated.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; original save index 135 is preserved in sourceRecord.sourceCatalogRecord.",
+          "limitations": [
+            "The module is generated from packages/platform/src/tools/tower-asset-tables.json; the exact game build represented by every row is not independently established.",
+            "The package-level game-version marker v28.3.0 is not asserted as the applicable game version for this record.",
+            "SDK generated data is supporting evidence only, not independent proof of current live-game behavior."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Research",
+          "sdkCatalogExport": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+          "sdkCatalogSourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+          "sdkCatalogSourceIndex": 135
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "This record is generated index metadata only; it does not include a per-level cost/time schedule.",
+        "baseCoinCost and baseTime are preserved exactly as SDK fields and are not interpreted as every-level costs or durations.",
+        "No live-game behavior or game-version applicability is independently verified."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "index": 135,
+          "displayName": "Cannon Stats",
+          "description": "Base stats of cannons",
+          "category": null,
+          "slug": "cannon_stats",
+          "levelMax": 50,
+          "baseCoinCost": 500000,
+          "baseTime": 3600,
+          "tierUnlock": 0,
+          "milestoneUnlock": 0
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-research-lab-research-by-index-unmatched-0136",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Research",
+            "exportName": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+            "sourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+            "sourceIndex": 135,
+            "rawRecord": {
+              "index": 135,
+              "displayName": "Cannon Stats",
+              "description": "Base stats of cannons",
+              "category": null,
+              "slug": "cannon_stats",
+              "levelMax": 50,
+              "baseCoinCost": 500000,
+              "baseTime": 3600,
+              "tierUnlock": 0,
+              "milestoneUnlock": 0
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-research-lab-research-by-index-unmatched-0136",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Research",
+            "exportName": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+            "sourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+            "sourceIndex": 135,
+            "rawRecord": {
+              "index": 135,
+              "displayName": "Cannon Stats",
+              "description": "Base stats of cannons",
+              "category": null,
+              "slug": "cannon_stats",
+              "levelMax": 50,
+              "baseCoinCost": 500000,
+              "baseTime": 3600,
+              "tierUnlock": 0,
+              "milestoneUnlock": 0
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "Reviewed as a generated SDK asset-table index entry only. It is not a per-level cost/time table and is not independently verified live-game behavior.",
+          "claimId": "CLM-D08-SDK-INDEX-cannon_stats",
+          "domain": "research",
+          "subject": "lab.research.index.135.cannon_stats",
+          "claim": "TheTowerSDK@0.14.1 generated LAB_RESEARCH_BY_INDEX record at save index 135 names \"Cannon Stats\" (slug \"cannon_stats\"), with levelMax 50, baseCoinCost 500000, baseTime 3600, tierUnlock 0, and milestoneUnlock 0. The same pinned SDK has no exact LAB_CATALOG slug/name match for this entry, so no per-level cost/time schedule is supplied by that catalog.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "Pinned generated source src/data/generated/labs-research.generated.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; original save index 135 is preserved in sourceRecord.sourceCatalogRecord.",
+          "sourceName": "TheTowerSDK@0.14.1 generated Research index",
+          "sourceType": "OTHER",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/labs-research.generated.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "The module is generated from packages/platform/src/tools/tower-asset-tables.json; the exact game build represented by every row is not independently established.",
+            "The package-level game-version marker v28.3.0 is not asserted as the applicable game version for this record.",
+            "SDK generated data is supporting evidence only, not independent proof of current live-game behavior."
+          ],
+          "limitations": [
+            "This record is generated index metadata only; it does not include a per-level cost/time schedule.",
+            "baseCoinCost and baseTime are preserved exactly as SDK fields and are not interpreted as every-level costs or durations.",
+            "No live-game behavior or game-version applicability is independently verified."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D08-SDK-INDEX-armor_stats",
+      "domain": "research",
+      "subject": "lab.research.index.136.armor_stats",
+      "claim": "TheTowerSDK@0.14.1 generated LAB_RESEARCH_BY_INDEX record at save index 136 names \"Armor Stats\" (slug \"armor_stats\"), with levelMax 50, baseCoinCost 500000, baseTime 3600, tierUnlock 0, and milestoneUnlock 0. The same pinned SDK has no exact LAB_CATALOG slug/name match for this entry, so no per-level cost/time schedule is supplied by that catalog.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK@0.14.1 generated Research index",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/labs-research.generated.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "Pinned generated source src/data/generated/labs-research.generated.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; original save index 136 is preserved in sourceRecord.sourceCatalogRecord.",
+          "limitations": [
+            "The module is generated from packages/platform/src/tools/tower-asset-tables.json; the exact game build represented by every row is not independently established.",
+            "The package-level game-version marker v28.3.0 is not asserted as the applicable game version for this record.",
+            "SDK generated data is supporting evidence only, not independent proof of current live-game behavior."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Research",
+          "sdkCatalogExport": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+          "sdkCatalogSourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+          "sdkCatalogSourceIndex": 136
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "This record is generated index metadata only; it does not include a per-level cost/time schedule.",
+        "baseCoinCost and baseTime are preserved exactly as SDK fields and are not interpreted as every-level costs or durations.",
+        "No live-game behavior or game-version applicability is independently verified."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "index": 136,
+          "displayName": "Armor Stats",
+          "description": "Base stats of armor",
+          "category": null,
+          "slug": "armor_stats",
+          "levelMax": 50,
+          "baseCoinCost": 500000,
+          "baseTime": 3600,
+          "tierUnlock": 0,
+          "milestoneUnlock": 0
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-research-lab-research-by-index-unmatched-0137",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Research",
+            "exportName": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+            "sourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+            "sourceIndex": 136,
+            "rawRecord": {
+              "index": 136,
+              "displayName": "Armor Stats",
+              "description": "Base stats of armor",
+              "category": null,
+              "slug": "armor_stats",
+              "levelMax": 50,
+              "baseCoinCost": 500000,
+              "baseTime": 3600,
+              "tierUnlock": 0,
+              "milestoneUnlock": 0
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-research-lab-research-by-index-unmatched-0137",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Research",
+            "exportName": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+            "sourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+            "sourceIndex": 136,
+            "rawRecord": {
+              "index": 136,
+              "displayName": "Armor Stats",
+              "description": "Base stats of armor",
+              "category": null,
+              "slug": "armor_stats",
+              "levelMax": 50,
+              "baseCoinCost": 500000,
+              "baseTime": 3600,
+              "tierUnlock": 0,
+              "milestoneUnlock": 0
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "Reviewed as a generated SDK asset-table index entry only. It is not a per-level cost/time table and is not independently verified live-game behavior.",
+          "claimId": "CLM-D08-SDK-INDEX-armor_stats",
+          "domain": "research",
+          "subject": "lab.research.index.136.armor_stats",
+          "claim": "TheTowerSDK@0.14.1 generated LAB_RESEARCH_BY_INDEX record at save index 136 names \"Armor Stats\" (slug \"armor_stats\"), with levelMax 50, baseCoinCost 500000, baseTime 3600, tierUnlock 0, and milestoneUnlock 0. The same pinned SDK has no exact LAB_CATALOG slug/name match for this entry, so no per-level cost/time schedule is supplied by that catalog.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "Pinned generated source src/data/generated/labs-research.generated.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; original save index 136 is preserved in sourceRecord.sourceCatalogRecord.",
+          "sourceName": "TheTowerSDK@0.14.1 generated Research index",
+          "sourceType": "OTHER",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/labs-research.generated.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "The module is generated from packages/platform/src/tools/tower-asset-tables.json; the exact game build represented by every row is not independently established.",
+            "The package-level game-version marker v28.3.0 is not asserted as the applicable game version for this record.",
+            "SDK generated data is supporting evidence only, not independent proof of current live-game behavior."
+          ],
+          "limitations": [
+            "This record is generated index metadata only; it does not include a per-level cost/time schedule.",
+            "baseCoinCost and baseTime are preserved exactly as SDK fields and are not interpreted as every-level costs or durations.",
+            "No live-game behavior or game-version applicability is independently verified."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D08-SDK-INDEX-generator_stats",
+      "domain": "research",
+      "subject": "lab.research.index.137.generator_stats",
+      "claim": "TheTowerSDK@0.14.1 generated LAB_RESEARCH_BY_INDEX record at save index 137 names \"Generator Stats\" (slug \"generator_stats\"), with levelMax 50, baseCoinCost 500000, baseTime 3600, tierUnlock 0, and milestoneUnlock 0. The same pinned SDK has no exact LAB_CATALOG slug/name match for this entry, so no per-level cost/time schedule is supplied by that catalog.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK@0.14.1 generated Research index",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/labs-research.generated.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "Pinned generated source src/data/generated/labs-research.generated.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; original save index 137 is preserved in sourceRecord.sourceCatalogRecord.",
+          "limitations": [
+            "The module is generated from packages/platform/src/tools/tower-asset-tables.json; the exact game build represented by every row is not independently established.",
+            "The package-level game-version marker v28.3.0 is not asserted as the applicable game version for this record.",
+            "SDK generated data is supporting evidence only, not independent proof of current live-game behavior."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Research",
+          "sdkCatalogExport": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+          "sdkCatalogSourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+          "sdkCatalogSourceIndex": 137
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "This record is generated index metadata only; it does not include a per-level cost/time schedule.",
+        "baseCoinCost and baseTime are preserved exactly as SDK fields and are not interpreted as every-level costs or durations.",
+        "No live-game behavior or game-version applicability is independently verified."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "index": 137,
+          "displayName": "Generator Stats",
+          "description": "Base stats of generators",
+          "category": null,
+          "slug": "generator_stats",
+          "levelMax": 50,
+          "baseCoinCost": 500000,
+          "baseTime": 3600,
+          "tierUnlock": 0,
+          "milestoneUnlock": 0
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-research-lab-research-by-index-unmatched-0138",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Research",
+            "exportName": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+            "sourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+            "sourceIndex": 137,
+            "rawRecord": {
+              "index": 137,
+              "displayName": "Generator Stats",
+              "description": "Base stats of generators",
+              "category": null,
+              "slug": "generator_stats",
+              "levelMax": 50,
+              "baseCoinCost": 500000,
+              "baseTime": 3600,
+              "tierUnlock": 0,
+              "milestoneUnlock": 0
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-research-lab-research-by-index-unmatched-0138",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Research",
+            "exportName": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+            "sourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+            "sourceIndex": 137,
+            "rawRecord": {
+              "index": 137,
+              "displayName": "Generator Stats",
+              "description": "Base stats of generators",
+              "category": null,
+              "slug": "generator_stats",
+              "levelMax": 50,
+              "baseCoinCost": 500000,
+              "baseTime": 3600,
+              "tierUnlock": 0,
+              "milestoneUnlock": 0
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "Reviewed as a generated SDK asset-table index entry only. It is not a per-level cost/time table and is not independently verified live-game behavior.",
+          "claimId": "CLM-D08-SDK-INDEX-generator_stats",
+          "domain": "research",
+          "subject": "lab.research.index.137.generator_stats",
+          "claim": "TheTowerSDK@0.14.1 generated LAB_RESEARCH_BY_INDEX record at save index 137 names \"Generator Stats\" (slug \"generator_stats\"), with levelMax 50, baseCoinCost 500000, baseTime 3600, tierUnlock 0, and milestoneUnlock 0. The same pinned SDK has no exact LAB_CATALOG slug/name match for this entry, so no per-level cost/time schedule is supplied by that catalog.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "Pinned generated source src/data/generated/labs-research.generated.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; original save index 137 is preserved in sourceRecord.sourceCatalogRecord.",
+          "sourceName": "TheTowerSDK@0.14.1 generated Research index",
+          "sourceType": "OTHER",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/labs-research.generated.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "The module is generated from packages/platform/src/tools/tower-asset-tables.json; the exact game build represented by every row is not independently established.",
+            "The package-level game-version marker v28.3.0 is not asserted as the applicable game version for this record.",
+            "SDK generated data is supporting evidence only, not independent proof of current live-game behavior."
+          ],
+          "limitations": [
+            "This record is generated index metadata only; it does not include a per-level cost/time schedule.",
+            "baseCoinCost and baseTime are preserved exactly as SDK fields and are not interpreted as every-level costs or durations.",
+            "No live-game behavior or game-version applicability is independently verified."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D08-SDK-INDEX-core_stats",
+      "domain": "research",
+      "subject": "lab.research.index.138.core_stats",
+      "claim": "TheTowerSDK@0.14.1 generated LAB_RESEARCH_BY_INDEX record at save index 138 names \"Core Stats\" (slug \"core_stats\"), with levelMax 50, baseCoinCost 500000, baseTime 3600, tierUnlock 0, and milestoneUnlock 0. The same pinned SDK has no exact LAB_CATALOG slug/name match for this entry, so no per-level cost/time schedule is supplied by that catalog.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK@0.14.1 generated Research index",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/labs-research.generated.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "Pinned generated source src/data/generated/labs-research.generated.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; original save index 138 is preserved in sourceRecord.sourceCatalogRecord.",
+          "limitations": [
+            "The module is generated from packages/platform/src/tools/tower-asset-tables.json; the exact game build represented by every row is not independently established.",
+            "The package-level game-version marker v28.3.0 is not asserted as the applicable game version for this record.",
+            "SDK generated data is supporting evidence only, not independent proof of current live-game behavior."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Research",
+          "sdkCatalogExport": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+          "sdkCatalogSourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+          "sdkCatalogSourceIndex": 138
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "This record is generated index metadata only; it does not include a per-level cost/time schedule.",
+        "baseCoinCost and baseTime are preserved exactly as SDK fields and are not interpreted as every-level costs or durations.",
+        "No live-game behavior or game-version applicability is independently verified."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "index": 138,
+          "displayName": "Core Stats",
+          "description": "Base stats of cores",
+          "category": null,
+          "slug": "core_stats",
+          "levelMax": 50,
+          "baseCoinCost": 500000,
+          "baseTime": 3600,
+          "tierUnlock": 0,
+          "milestoneUnlock": 0
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-research-lab-research-by-index-unmatched-0139",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Research",
+            "exportName": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+            "sourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+            "sourceIndex": 138,
+            "rawRecord": {
+              "index": 138,
+              "displayName": "Core Stats",
+              "description": "Base stats of cores",
+              "category": null,
+              "slug": "core_stats",
+              "levelMax": 50,
+              "baseCoinCost": 500000,
+              "baseTime": 3600,
+              "tierUnlock": 0,
+              "milestoneUnlock": 0
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-research-lab-research-by-index-unmatched-0139",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Research",
+            "exportName": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+            "sourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+            "sourceIndex": 138,
+            "rawRecord": {
+              "index": 138,
+              "displayName": "Core Stats",
+              "description": "Base stats of cores",
+              "category": null,
+              "slug": "core_stats",
+              "levelMax": 50,
+              "baseCoinCost": 500000,
+              "baseTime": 3600,
+              "tierUnlock": 0,
+              "milestoneUnlock": 0
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "Reviewed as a generated SDK asset-table index entry only. It is not a per-level cost/time table and is not independently verified live-game behavior.",
+          "claimId": "CLM-D08-SDK-INDEX-core_stats",
+          "domain": "research",
+          "subject": "lab.research.index.138.core_stats",
+          "claim": "TheTowerSDK@0.14.1 generated LAB_RESEARCH_BY_INDEX record at save index 138 names \"Core Stats\" (slug \"core_stats\"), with levelMax 50, baseCoinCost 500000, baseTime 3600, tierUnlock 0, and milestoneUnlock 0. The same pinned SDK has no exact LAB_CATALOG slug/name match for this entry, so no per-level cost/time schedule is supplied by that catalog.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "Pinned generated source src/data/generated/labs-research.generated.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; original save index 138 is preserved in sourceRecord.sourceCatalogRecord.",
+          "sourceName": "TheTowerSDK@0.14.1 generated Research index",
+          "sourceType": "OTHER",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/labs-research.generated.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "The module is generated from packages/platform/src/tools/tower-asset-tables.json; the exact game build represented by every row is not independently established.",
+            "The package-level game-version marker v28.3.0 is not asserted as the applicable game version for this record.",
+            "SDK generated data is supporting evidence only, not independent proof of current live-game behavior."
+          ],
+          "limitations": [
+            "This record is generated index metadata only; it does not include a per-level cost/time schedule.",
+            "baseCoinCost and baseTime are preserved exactly as SDK fields and are not interpreted as every-level costs or durations.",
+            "No live-game behavior or game-version applicability is independently verified."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    }
+  ]
+}
