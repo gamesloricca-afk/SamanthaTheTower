@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-01T00:00:00.000Z",
+  "source": {
+    "name": "TheTowerSDK",
+    "sdkPackage": "thetowersdk",
+    "sdkVersion": "0.14.1",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "sdkGameVersion": "v28.3.0",
+    "retrievedAt": "2026-12-01",
+    "classification": "OBJECTIVE",
+    "verificationStatus": "EXTERNAL-UNVERIFIED",
+    "note": "Six Research index rows without an exact LAB_CATALOG slug/name match, extracted from the pinned generated asset-table index."
+  },
+  "catalogs": [
+    {
+      "domain": "Research",
+      "exportName": "LAB_RESEARCH_BY_INDEX_UNMATCHED",
+      "sourceRef": "thetowersdk/src/data/generated/labs-research.generated.ts",
+      "recordCount": 6,
+      "observedRecordKeys": [
+        "baseCoinCost",
+        "baseTime",
+        "category",
+        "description",
+        "displayName",
+        "index",
+        "levelMax",
+        "milestoneUnlock",
+        "slug",
+        "tierUnlock"
+      ],
+      "records": [
+        {
+          "sourceIndex": 86,
+          "rawRecord": {
+            "index": 86,
+            "displayName": "First Trade-off Choice",
+            "description": "Select one trade-off perk that will activate at the beginning of a round",
+            "category": null,
+            "slug": "first_trade_off_choice",
+            "levelMax": 1,
+            "baseCoinCost": 140000,
+            "baseTime": 60000,
+            "tierUnlock": 2,
+            "milestoneUnlock": 13
+          }
+        },
+        {
+          "sourceIndex": 99,
+          "rawRecord": {
+            "index": 99,
+            "displayName": "Black Hole ignore Protector",
+            "description": "Black Holes will not pull Protectors anymore",
+            "category": null,
+            "slug": "black_hole_ignore_protector",
+            "levelMax": 1,
+            "baseCoinCost": 500000000,
+            "baseTime": 576000,
+            "tierUnlock": 5,
+            "milestoneUnlock": 13
+          }
+        },
+        {
+          "sourceIndex": 135,
+          "rawRecord": {
+            "index": 135,
+            "displayName": "Cannon Stats",
+            "description": "Base stats of cannons",
+            "category": null,
+            "slug": "cannon_stats",
+            "levelMax": 50,
+            "baseCoinCost": 500000,
+            "baseTime": 3600,
+            "tierUnlock": 0,
+            "milestoneUnlock": 0
+          }
+        },
+        {
+          "sourceIndex": 136,
+          "rawRecord": {
+            "index": 136,
+            "displayName": "Armor Stats",
+            "description": "Base stats of armor",
+            "category": null,
+            "slug": "armor_stats",
+            "levelMax": 50,
+            "baseCoinCost": 500000,
+            "baseTime": 3600,
+            "tierUnlock": 0,
+            "milestoneUnlock": 0
+          }
+        },
+        {
+          "sourceIndex": 137,
+          "rawRecord": {
+            "index": 137,
+            "displayName": "Generator Stats",
+            "description": "Base stats of generators",
+            "category": null,
+            "slug": "generator_stats",
+            "levelMax": 50,
+            "baseCoinCost": 500000,
+            "baseTime": 3600,
+            "tierUnlock": 0,
+            "milestoneUnlock": 0
+          }
+        },
+        {
+          "sourceIndex": 138,
+          "rawRecord": {
+            "index": 138,
+            "displayName": "Core Stats",
+            "description": "Base stats of cores",
+            "category": null,
+            "slug": "core_stats",
+            "levelMax": 50,
+            "baseCoinCost": 500000,
+            "baseTime": 3600,
+            "tierUnlock": 0,
+            "milestoneUnlock": 0
+          }
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "rawRecordsPreserved": true,
+    "sourceOrderPreserved": true,
+    "unknownFieldsPreserved": true,
+    "recordDeduplication": false,
+    "identifierGeneration": false,
+    "normalizationPerformed": false,
+    "canonicalClaimsCreated": false,
+    "canonicalImportPerformed": false
+  },
+  "limitations": [
+    "This is a six-record subset selected by exact absence of both slug and displayName in LAB_CATALOG; original save indices are preserved and are not renumbered.",
+    "The source module is generated from packages/platform/src/tools/tower-asset-tables.json; the exact game build represented by each row is not independently established.",
+    "This subset records index metadata only; it does not supply per-level cost/time tables for these six entries."
+  ]
+}
