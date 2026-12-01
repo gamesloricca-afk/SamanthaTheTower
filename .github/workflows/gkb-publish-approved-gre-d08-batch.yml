@@ -135,7 +135,7 @@ jobs:
       - name: Publish through the canonical publisher
         working-directory: GKB/runtime
         run: |
-          npm run publish:canonical -- --publish ../staging/gre-domain-08-research/gre-controlled-import-preview.json --report ../reports/gre-domain-08-publish-report.json
+          npm run publish:canonical -- --publish ../staging/gre-domain-08-research/gre-controlled-import-preview.json --report ../reports/gre-domain-08-followup-01-publish-report.json
 
       - name: Verify publisher report
         working-directory: GKB/runtime
@@ -143,7 +143,7 @@ jobs:
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
           import assert from 'node:assert/strict';
-          const report = JSON.parse(fs.readFileSync('../reports/gre-domain-08-publish-report.json', 'utf8'));
+          const report = JSON.parse(fs.readFileSync('../reports/gre-domain-08-followup-01-publish-report.json', 'utf8'));
           assert.equal(report.summary.created, 6);
           assert.equal(report.summary.skipped, 0);
           assert.equal(report.summary.rejected, 0);
@@ -165,7 +165,7 @@ jobs:
           import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
           import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
           const audit = auditCanonicalIntegrity();
-          fs.writeFileSync('../reports/gre-domain-08-integrity-audit.json', JSON.stringify(audit, null, 2)+'\n');
+          fs.writeFileSync('../reports/gre-domain-08-followup-01-integrity-audit.json', JSON.stringify(audit, null, 2)+'\n');
           assert.equal(audit.summary.errors, 0, JSON.stringify(audit.findings.filter(x => x.severity === 'ERROR'), null, 2));
           const domain = searchCanonicalClaims({domain:'research', limit:100});
           const expected = [
@@ -184,7 +184,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add GKB/domains/research/claims/CLM-D08-GRE-00*.json GKB/staging/gre-domain-08-research GKB/staging/gre-import/decisions-d08-d1918c66.jsonl GKB/reports/gre-domain-08-publish-report.json GKB/reports/gre-domain-08-integrity-audit.json
+          git add GKB/domains/research/claims/CLM-D08-GRE-00*.json GKB/staging/gre-domain-08-research GKB/staging/gre-import/decisions-d08-d1918c66.jsonl GKB/reports/gre-domain-08-followup-01-publish-report.json GKB/reports/gre-domain-08-followup-01-integrity-audit.json
           git rm GKB/staging/gre-import/publish-d08-d1918c66.json
           git commit -m "data(GKB): publish GRE Domain 08 reviewed claims"
           git push origin HEAD:GKB
