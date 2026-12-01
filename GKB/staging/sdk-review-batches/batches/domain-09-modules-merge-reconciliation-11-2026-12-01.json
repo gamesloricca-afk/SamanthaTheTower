@@ -1,0 +1,627 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "modules",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-12-01",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphVersion": 3,
+    "graphGeneratedFor": "2026-10-15",
+    "sourceFiles": [
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/merge.ts"
+    ]
+  },
+  "reconciliation": {
+    "sourceAssertions": 17,
+    "approvedCodeModelAssertions": 17,
+    "deferred": 0,
+    "rejected": 0,
+    "classification": "NEW_CANDIDATE",
+    "note": "The earlier 17 DEFER decisions were revisited after a structured side-by-side source conflict register was persisted. All 17 are atomic code-model assertions, not the guide table's numeric cost rows. They are now published only as EXTERNAL-UNVERIFIED SDK model statements with explicit limitations pointing to the still-open conflict. This does not resolve the discrepancy."
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-237",
+        "domain": "modules",
+        "subject": "module.merge.retainsFrom",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge retainsFrom = \"first module selected\".",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 1. Raw assertion: subject=module.merge, predicate=retainsFrom, value=\"first module selected\". Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge retainsFrom = \"first module selected\".",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-238",
+        "domain": "modules",
+        "subject": "module.merge.raisesCurrentLevel",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge raisesCurrentLevel = false.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 2. Raw assertion: subject=module.merge, predicate=raisesCurrentLevel, value=false. Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge raisesCurrentLevel = false.",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-239",
+        "domain": "modules",
+        "subject": "module.merge.fromCommon.maxRarity",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge.fromCommon maxRarity = \"Common\".",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 3. Raw assertion: subject=module.merge.fromCommon, predicate=maxRarity, value=\"Common\". Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge.fromCommon maxRarity = \"Common\".",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-240",
+        "domain": "modules",
+        "subject": "module.merge.fromRare.maxRarity",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge.fromRare maxRarity = \"Legendary +\".",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 4. Raw assertion: subject=module.merge.fromRare, predicate=maxRarity, value=\"Legendary +\". Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge.fromRare maxRarity = \"Legendary +\".",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-241",
+        "domain": "modules",
+        "subject": "module.merge.fromEpic.maxRarity",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge.fromEpic maxRarity = \"Ancestral 5\".",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 5. Raw assertion: subject=module.merge.fromEpic, predicate=maxRarity, value=\"Ancestral 5\". Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge.fromEpic maxRarity = \"Ancestral 5\".",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-242",
+        "domain": "modules",
+        "subject": "module.merge.starCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge starCount = 5.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 6. Raw assertion: subject=module.merge, predicate=starCount, value=5. Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge starCount = 5.",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-243",
+        "domain": "modules",
+        "subject": "module.merge.starMergesFromAncestral",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge starMergesFromAncestral = 5.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 7. Raw assertion: subject=module.merge, predicate=starMergesFromAncestral, value=5. Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge starMergesFromAncestral = 5.",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-008",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-244",
+        "domain": "modules",
+        "subject": "module.merge.fromMythicPlus.fodderMatchMode",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge.fromMythicPlus fodderMatchMode = \"template\".",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 8. Raw assertion: subject=module.merge.fromMythicPlus, predicate=fodderMatchMode, value=\"template\". Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge.fromMythicPlus fodderMatchMode = \"template\".",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-009",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-245",
+        "domain": "modules",
+        "subject": "module.merge.sameModuleCopiesToAncestral5",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge sameModuleCopiesToAncestral5 = 18.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 9. Raw assertion: subject=module.merge, predicate=sameModuleCopiesToAncestral5, value=18. Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge sameModuleCopiesToAncestral5 = 18.",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-010",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-246",
+        "domain": "modules",
+        "subject": "module.merge.sameTypeEpicsToAncestral5",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge sameTypeEpicsToAncestral5 = 20.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 10. Raw assertion: subject=module.merge, predicate=sameTypeEpicsToAncestral5, value=20. Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge sameTypeEpicsToAncestral5 = 20.",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-011",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-247",
+        "domain": "modules",
+        "subject": "module.merge.starFodderRarity",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge starFodderRarity = \"Epic +\".",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 11. Raw assertion: subject=module.merge, predicate=starFodderRarity, value=\"Epic +\". Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge starFodderRarity = \"Epic +\".",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-012",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-248",
+        "domain": "modules",
+        "subject": "module.merge.starFodderMatchMode",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge starFodderMatchMode = \"template\".",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 12. Raw assertion: subject=module.merge, predicate=starFodderMatchMode, value=\"template\". Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge starFodderMatchMode = \"template\".",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-013",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-249",
+        "domain": "modules",
+        "subject": "module.merge.recipeCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge recipeCount = 9.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 13. Raw assertion: subject=module.merge, predicate=recipeCount, value=9. Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge recipeCount = 9.",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-014",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-250",
+        "domain": "modules",
+        "subject": "module.merge.fodderIsWholeModules",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge fodderIsWholeModules = true.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 14. Raw assertion: subject=module.merge, predicate=fodderIsWholeModules, value=true. Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge fodderIsWholeModules = true.",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-015",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-251",
+        "domain": "modules",
+        "subject": "module.merge.matchModeCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge matchModeCount = 2.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 15. Raw assertion: subject=module.merge, predicate=matchModeCount, value=2. Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge matchModeCount = 2.",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-016",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-252",
+        "domain": "modules",
+        "subject": "module.merge.uniqueLineageRequiredFrom",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge uniqueLineageRequiredFrom = \"Legendary +\".",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 16. Raw assertion: subject=module.merge, predicate=uniqueLineageRequiredFrom, value=\"Legendary +\". Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge uniqueLineageRequiredFrom = \"Legendary +\".",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000011-assertion-017",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-253",
+        "domain": "modules",
+        "subject": "module.merge.rareGainsUniqueEffect",
+        "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge rareGainsUniqueEffect = false.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 17. Raw assertion: subject=module.merge, predicate=rareGainsUniqueEffect, value=false. Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+        "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+          "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+          "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+          "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+        ],
+        "limitations": [
+          "This claim is limited to the single SDK knowledge-graph assertion module.merge rareGainsUniqueEffect = false.",
+          "It does not independently establish the game's current merge behavior, costs, or progression.",
+          "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
