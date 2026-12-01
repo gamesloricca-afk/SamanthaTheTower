@@ -20,6 +20,9 @@ function isValidDate(value) {
 }
 
 export function buildCanonicalClaimFromReviewedAssertion(stagingRecord, sourceNodeRecord, review) {
+  if (stagingRecord?.recordKind === 'SDK_DATA_CATALOG_RECORD_ENVELOPE') {
+    return buildCanonicalClaimFromReviewedCatalogRecord(stagingRecord, review);
+  }
   if (!stagingRecord || stagingRecord.recordKind !== 'SDK_GRAPH_ASSERTION_ENVELOPE') {
     throw new TypeError('A valid SDK assertion staging record is required');
   }
