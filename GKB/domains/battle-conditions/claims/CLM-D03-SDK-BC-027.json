@@ -6,19 +6,22 @@
   "classification": "OBJECTIVE",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "applicableGameVersion": null,
-  "lastReviewedAt": "2026-11-30",
+  "lastReviewedAt": "2026-12-01",
   "provenance": [
     {
-      "sourceType": "UNKNOWN",
-      "sourceName": "TheTowerSDK",
-      "sourceReference": "thetowersdk/data tournaments",
-      "sourceVersion": null,
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK@0.14.1 — tournament heat implementation",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/battle-conditions/tournament-heat-bc.ts",
+      "sourceVersion": "thetowersdk@0.14.1; git commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source comments label v29; graph readAgainstVersion v28.3.0",
       "sdkPackage": "thetowersdk",
       "sdkVersion": "0.14.1",
       "publicationDate": null,
       "retrievedAt": "2026-11-30",
-      "evidence": null,
-      "limitations": [],
+      "evidence": "Pinned SDK source sets GUARANTEED_ELS_REDUCTION_MAX to 0 for all seven leagues (lines 35–43); surrounding comments label the implementation v29 and explain missing condition-index 22 (lines 23–33). This supports only the SDK implementation statement; the associated graph assertion retains readAgainstVersion v28.3.0.",
+      "limitations": [
+        "Third-party SDK implementation evidence only; not independent proof of live-game behavior.",
+        "The source comments label this implementation v29 while the associated graph assertion records readAgainstVersion v28.3.0; neither is mapped to applicableGameVersion."
+      ],
       "registryVersion": "1.0.0",
       "sdkGraphReference": "thetowersdk/knowledge-graph.json",
       "sdkGraphVersion": 3,
@@ -155,6 +158,59 @@
       ],
       "relatedClaims": [],
       "relationships": []
-    }
+    },
+    "provenanceAmendments": [
+      {
+        "amendmentId": "AMD-D03-SDK-PROVENANCE-027",
+        "reviewer": "Samantha GKB ingestion assistant",
+        "amendedAt": "2026-12-01",
+        "note": "Complete missing source provenance only. Preserve claim content, EXTERNAL-UNVERIFIED status, null applicableGameVersion and raw readAgainstVersion.",
+        "previousProvenance": {
+          "sourceType": "UNKNOWN",
+          "sourceName": "TheTowerSDK",
+          "sourceReference": "thetowersdk/data tournaments",
+          "sourceVersion": null,
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "evidence": null,
+          "limitations": [],
+          "registryVersion": "1.0.0",
+          "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+          "sdkGraphVersion": 3,
+          "sdkSchemaVersion": 1,
+          "sdkGraphGeneratedFor": "2026-10-15",
+          "sdkSourceReference": "thetowersdk/data tournaments",
+          "sdkReadAgainstVersion": "v28.3.0",
+          "sdkVerifiedAt": "2026-08-17",
+          "rawOrigin": "code",
+          "rawOrigins": [
+            {
+              "path": "$.origin",
+              "value": "code"
+            }
+          ],
+          "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+        },
+        "appliedPatch": {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK@0.14.1 — tournament heat implementation",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/battle-conditions/tournament-heat-bc.ts",
+          "sourceVersion": "thetowersdk@0.14.1; git commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; source comments label v29; graph readAgainstVersion v28.3.0",
+          "evidence": "Pinned SDK source sets GUARANTEED_ELS_REDUCTION_MAX to 0 for all seven leagues (lines 35–43); surrounding comments label the implementation v29 and explain missing condition-index 22 (lines 23–33). This supports only the SDK implementation statement; the associated graph assertion retains readAgainstVersion v28.3.0.",
+          "limitations": [
+            "Third-party SDK implementation evidence only; not independent proof of live-game behavior.",
+            "The source comments label this implementation v29 while the associated graph assertion records readAgainstVersion v28.3.0; neither is mapped to applicableGameVersion."
+          ]
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewedAt": "2026-12-01",
+          "note": "Complete missing source provenance only. Preserve claim content, EXTERNAL-UNVERIFIED status, null applicableGameVersion and raw readAgainstVersion."
+        }
+      }
+    ]
   }
 }
