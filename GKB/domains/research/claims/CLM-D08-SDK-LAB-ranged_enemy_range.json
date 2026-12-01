@@ -1,0 +1,693 @@
+{
+  "claimId": "CLM-D08-SDK-LAB-ranged_enemy_range",
+  "domain": "research",
+  "subject": "lab.catalog.ranged_enemy_range",
+  "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Ranged Enemy Range\" (slug \"ranged_enemy_range\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 164; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Research",
+      "sdkCatalogExport": "LAB_CATALOG",
+      "sdkCatalogSourceRef": "thetowersdk/data#LAB_CATALOG",
+      "sdkCatalogSourceIndex": 164
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+    "No game-version applicability or runtime effect is inferred from the catalog record.",
+    "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "slug": "ranged_enemy_range",
+      "name": "Ranged Enemy Range",
+      "category": "Enemies",
+      "description": "Reduces range of Ranged enemies.",
+      "unit": "percent",
+      "value": {
+        "1": -0.005,
+        "2": -0.01,
+        "3": -0.015,
+        "4": -0.02,
+        "5": -0.025,
+        "6": -0.03,
+        "7": -0.035,
+        "8": -0.04,
+        "9": -0.045,
+        "10": -0.05,
+        "11": -0.055,
+        "12": -0.06,
+        "13": -0.065,
+        "14": -0.07,
+        "15": -0.075,
+        "16": -0.08,
+        "17": -0.085,
+        "18": -0.09,
+        "19": -0.095,
+        "20": -0.1,
+        "21": -0.105,
+        "22": -0.11,
+        "23": -0.115,
+        "24": -0.12,
+        "25": -0.125,
+        "26": -0.13,
+        "27": -0.135,
+        "28": -0.14,
+        "29": -0.145,
+        "30": -0.15
+      },
+      "levels": [
+        {
+          "level": 1,
+          "duration": "2d 16h 47m",
+          "cost": 1000000000000
+        },
+        {
+          "level": 2,
+          "duration": "5d 9h 35m",
+          "cost": 1400000000000
+        },
+        {
+          "level": 3,
+          "duration": "8d 2h 23m",
+          "cost": 1960000000000
+        },
+        {
+          "level": 4,
+          "duration": "10d 19h 11m",
+          "cost": 2744000000000
+        },
+        {
+          "level": 5,
+          "duration": "13d 11h 59m",
+          "cost": 3841600000000
+        },
+        {
+          "level": 6,
+          "duration": "16d 4h 46m",
+          "cost": 5378240000000
+        },
+        {
+          "level": 7,
+          "duration": "18d 21h 34m",
+          "cost": 7529536000000
+        },
+        {
+          "level": 8,
+          "duration": "21d 14h 22m",
+          "cost": 10541350400000
+        },
+        {
+          "level": 9,
+          "duration": "24d 7h 10m",
+          "cost": 14757890560000
+        },
+        {
+          "level": 10,
+          "duration": "26d 23h 58m",
+          "cost": 20661046780000
+        },
+        {
+          "level": 11,
+          "duration": "29d 16h 46m",
+          "cost": 28925465500000
+        },
+        {
+          "level": 12,
+          "duration": "32d 9h 33m",
+          "cost": 40495651700000
+        },
+        {
+          "level": 13,
+          "duration": "35d 2h 21m",
+          "cost": 56693912380000
+        },
+        {
+          "level": 14,
+          "duration": "37d 19h 9m",
+          "cost": 79371477330000
+        },
+        {
+          "level": 15,
+          "duration": "40d 11h 57m",
+          "cost": 111120068300000
+        },
+        {
+          "level": 16,
+          "duration": "43d 4h 45m",
+          "cost": 155568095600000
+        },
+        {
+          "level": 17,
+          "duration": "45d 21h 33m",
+          "cost": 217795333800000
+        },
+        {
+          "level": 18,
+          "duration": "48d 14h 20m",
+          "cost": 304913467300000
+        },
+        {
+          "level": 19,
+          "duration": "51d 7h 8m",
+          "cost": 426878854200000
+        },
+        {
+          "level": 20,
+          "duration": "53d 23h 56m",
+          "cost": 597630395900000
+        },
+        {
+          "level": 21,
+          "duration": "56d 16h 44m",
+          "cost": 836682554300000
+        },
+        {
+          "level": 22,
+          "duration": "59d 9h 32m",
+          "cost": 1171355576000000
+        },
+        {
+          "level": 23,
+          "duration": "62d 2h 20m",
+          "cost": 1639897806000000
+        },
+        {
+          "level": 24,
+          "duration": "64d 19h 7m",
+          "cost": 2295856929000000
+        },
+        {
+          "level": 25,
+          "duration": "67d 11h 55m",
+          "cost": 3214199700000000
+        },
+        {
+          "level": 26,
+          "duration": "70d 4h 43m",
+          "cost": 4499879581000000
+        },
+        {
+          "level": 27,
+          "duration": "72d 21h 31m",
+          "cost": 6299831413000000
+        },
+        {
+          "level": 28,
+          "duration": "75d 14h 19m",
+          "cost": 8819763978000001
+        },
+        {
+          "level": 29,
+          "duration": "78d 7h 6m",
+          "cost": 12347669570000000
+        },
+        {
+          "level": 30,
+          "duration": "80d 23h 54m",
+          "cost": 17286737400000002
+        }
+      ]
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0165",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 164,
+        "rawRecord": {
+          "slug": "ranged_enemy_range",
+          "name": "Ranged Enemy Range",
+          "category": "Enemies",
+          "description": "Reduces range of Ranged enemies.",
+          "unit": "percent",
+          "value": {
+            "1": -0.005,
+            "2": -0.01,
+            "3": -0.015,
+            "4": -0.02,
+            "5": -0.025,
+            "6": -0.03,
+            "7": -0.035,
+            "8": -0.04,
+            "9": -0.045,
+            "10": -0.05,
+            "11": -0.055,
+            "12": -0.06,
+            "13": -0.065,
+            "14": -0.07,
+            "15": -0.075,
+            "16": -0.08,
+            "17": -0.085,
+            "18": -0.09,
+            "19": -0.095,
+            "20": -0.1,
+            "21": -0.105,
+            "22": -0.11,
+            "23": -0.115,
+            "24": -0.12,
+            "25": -0.125,
+            "26": -0.13,
+            "27": -0.135,
+            "28": -0.14,
+            "29": -0.145,
+            "30": -0.15
+          },
+          "levels": [
+            {
+              "level": 1,
+              "duration": "2d 16h 47m",
+              "cost": 1000000000000
+            },
+            {
+              "level": 2,
+              "duration": "5d 9h 35m",
+              "cost": 1400000000000
+            },
+            {
+              "level": 3,
+              "duration": "8d 2h 23m",
+              "cost": 1960000000000
+            },
+            {
+              "level": 4,
+              "duration": "10d 19h 11m",
+              "cost": 2744000000000
+            },
+            {
+              "level": 5,
+              "duration": "13d 11h 59m",
+              "cost": 3841600000000
+            },
+            {
+              "level": 6,
+              "duration": "16d 4h 46m",
+              "cost": 5378240000000
+            },
+            {
+              "level": 7,
+              "duration": "18d 21h 34m",
+              "cost": 7529536000000
+            },
+            {
+              "level": 8,
+              "duration": "21d 14h 22m",
+              "cost": 10541350400000
+            },
+            {
+              "level": 9,
+              "duration": "24d 7h 10m",
+              "cost": 14757890560000
+            },
+            {
+              "level": 10,
+              "duration": "26d 23h 58m",
+              "cost": 20661046780000
+            },
+            {
+              "level": 11,
+              "duration": "29d 16h 46m",
+              "cost": 28925465500000
+            },
+            {
+              "level": 12,
+              "duration": "32d 9h 33m",
+              "cost": 40495651700000
+            },
+            {
+              "level": 13,
+              "duration": "35d 2h 21m",
+              "cost": 56693912380000
+            },
+            {
+              "level": 14,
+              "duration": "37d 19h 9m",
+              "cost": 79371477330000
+            },
+            {
+              "level": 15,
+              "duration": "40d 11h 57m",
+              "cost": 111120068300000
+            },
+            {
+              "level": 16,
+              "duration": "43d 4h 45m",
+              "cost": 155568095600000
+            },
+            {
+              "level": 17,
+              "duration": "45d 21h 33m",
+              "cost": 217795333800000
+            },
+            {
+              "level": 18,
+              "duration": "48d 14h 20m",
+              "cost": 304913467300000
+            },
+            {
+              "level": 19,
+              "duration": "51d 7h 8m",
+              "cost": 426878854200000
+            },
+            {
+              "level": 20,
+              "duration": "53d 23h 56m",
+              "cost": 597630395900000
+            },
+            {
+              "level": 21,
+              "duration": "56d 16h 44m",
+              "cost": 836682554300000
+            },
+            {
+              "level": 22,
+              "duration": "59d 9h 32m",
+              "cost": 1171355576000000
+            },
+            {
+              "level": 23,
+              "duration": "62d 2h 20m",
+              "cost": 1639897806000000
+            },
+            {
+              "level": 24,
+              "duration": "64d 19h 7m",
+              "cost": 2295856929000000
+            },
+            {
+              "level": 25,
+              "duration": "67d 11h 55m",
+              "cost": 3214199700000000
+            },
+            {
+              "level": 26,
+              "duration": "70d 4h 43m",
+              "cost": 4499879581000000
+            },
+            {
+              "level": 27,
+              "duration": "72d 21h 31m",
+              "cost": 6299831413000000
+            },
+            {
+              "level": 28,
+              "duration": "75d 14h 19m",
+              "cost": 8819763978000001
+            },
+            {
+              "level": 29,
+              "duration": "78d 7h 6m",
+              "cost": 12347669570000000
+            },
+            {
+              "level": 30,
+              "duration": "80d 23h 54m",
+              "cost": 17286737400000002
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0165",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 164,
+        "rawRecord": {
+          "slug": "ranged_enemy_range",
+          "name": "Ranged Enemy Range",
+          "category": "Enemies",
+          "description": "Reduces range of Ranged enemies.",
+          "unit": "percent",
+          "value": {
+            "1": -0.005,
+            "2": -0.01,
+            "3": -0.015,
+            "4": -0.02,
+            "5": -0.025,
+            "6": -0.03,
+            "7": -0.035,
+            "8": -0.04,
+            "9": -0.045,
+            "10": -0.05,
+            "11": -0.055,
+            "12": -0.06,
+            "13": -0.065,
+            "14": -0.07,
+            "15": -0.075,
+            "16": -0.08,
+            "17": -0.085,
+            "18": -0.09,
+            "19": -0.095,
+            "20": -0.1,
+            "21": -0.105,
+            "22": -0.11,
+            "23": -0.115,
+            "24": -0.12,
+            "25": -0.125,
+            "26": -0.13,
+            "27": -0.135,
+            "28": -0.14,
+            "29": -0.145,
+            "30": -0.15
+          },
+          "levels": [
+            {
+              "level": 1,
+              "duration": "2d 16h 47m",
+              "cost": 1000000000000
+            },
+            {
+              "level": 2,
+              "duration": "5d 9h 35m",
+              "cost": 1400000000000
+            },
+            {
+              "level": 3,
+              "duration": "8d 2h 23m",
+              "cost": 1960000000000
+            },
+            {
+              "level": 4,
+              "duration": "10d 19h 11m",
+              "cost": 2744000000000
+            },
+            {
+              "level": 5,
+              "duration": "13d 11h 59m",
+              "cost": 3841600000000
+            },
+            {
+              "level": 6,
+              "duration": "16d 4h 46m",
+              "cost": 5378240000000
+            },
+            {
+              "level": 7,
+              "duration": "18d 21h 34m",
+              "cost": 7529536000000
+            },
+            {
+              "level": 8,
+              "duration": "21d 14h 22m",
+              "cost": 10541350400000
+            },
+            {
+              "level": 9,
+              "duration": "24d 7h 10m",
+              "cost": 14757890560000
+            },
+            {
+              "level": 10,
+              "duration": "26d 23h 58m",
+              "cost": 20661046780000
+            },
+            {
+              "level": 11,
+              "duration": "29d 16h 46m",
+              "cost": 28925465500000
+            },
+            {
+              "level": 12,
+              "duration": "32d 9h 33m",
+              "cost": 40495651700000
+            },
+            {
+              "level": 13,
+              "duration": "35d 2h 21m",
+              "cost": 56693912380000
+            },
+            {
+              "level": 14,
+              "duration": "37d 19h 9m",
+              "cost": 79371477330000
+            },
+            {
+              "level": 15,
+              "duration": "40d 11h 57m",
+              "cost": 111120068300000
+            },
+            {
+              "level": 16,
+              "duration": "43d 4h 45m",
+              "cost": 155568095600000
+            },
+            {
+              "level": 17,
+              "duration": "45d 21h 33m",
+              "cost": 217795333800000
+            },
+            {
+              "level": 18,
+              "duration": "48d 14h 20m",
+              "cost": 304913467300000
+            },
+            {
+              "level": 19,
+              "duration": "51d 7h 8m",
+              "cost": 426878854200000
+            },
+            {
+              "level": 20,
+              "duration": "53d 23h 56m",
+              "cost": 597630395900000
+            },
+            {
+              "level": 21,
+              "duration": "56d 16h 44m",
+              "cost": 836682554300000
+            },
+            {
+              "level": 22,
+              "duration": "59d 9h 32m",
+              "cost": 1171355576000000
+            },
+            {
+              "level": 23,
+              "duration": "62d 2h 20m",
+              "cost": 1639897806000000
+            },
+            {
+              "level": 24,
+              "duration": "64d 19h 7m",
+              "cost": 2295856929000000
+            },
+            {
+              "level": 25,
+              "duration": "67d 11h 55m",
+              "cost": 3214199700000000
+            },
+            {
+              "level": 26,
+              "duration": "70d 4h 43m",
+              "cost": 4499879581000000
+            },
+            {
+              "level": 27,
+              "duration": "72d 21h 31m",
+              "cost": 6299831413000000
+            },
+            {
+              "level": 28,
+              "duration": "75d 14h 19m",
+              "cost": 8819763978000001
+            },
+            {
+              "level": 29,
+              "duration": "78d 7h 6m",
+              "cost": 12347669570000000
+            },
+            {
+              "level": 30,
+              "duration": "80d 23h 54m",
+              "cost": 17286737400000002
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Reviewed as a source-catalog record only. Approval does not verify live-game mechanics, current applicability, or community-sheet values.",
+      "claimId": "CLM-D08-SDK-LAB-ranged_enemy_range",
+      "domain": "research",
+      "subject": "lab.catalog.ranged_enemy_range",
+      "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Ranged Enemy Range\" (slug \"ranged_enemy_range\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 164; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

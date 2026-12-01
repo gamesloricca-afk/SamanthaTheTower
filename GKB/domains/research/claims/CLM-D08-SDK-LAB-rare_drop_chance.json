@@ -1,0 +1,297 @@
+{
+  "claimId": "CLM-D08-SDK-LAB-rare_drop_chance",
+  "domain": "research",
+  "subject": "lab.catalog.rare_drop_chance",
+  "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Rare Drop Chance\" (slug \"rare_drop_chance\", category \"Modules\") with 10 level rows through level 10. Its raw record preserves base, unit, value (number), and per-level coin-cost and duration fields.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 168; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Research",
+      "sdkCatalogExport": "LAB_CATALOG",
+      "sdkCatalogSourceRef": "thetowersdk/data#LAB_CATALOG",
+      "sdkCatalogSourceIndex": 168
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+    "No game-version applicability or runtime effect is inferred from the catalog record.",
+    "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "slug": "rare_drop_chance",
+      "name": "Rare Drop Chance",
+      "category": "Modules",
+      "base": 0,
+      "value": 0.1,
+      "levels": [
+        {
+          "level": 1,
+          "duration": "208:19:59",
+          "cost": 70000000000
+        },
+        {
+          "level": 2,
+          "duration": "219:27:49",
+          "cost": 76000000000
+        },
+        {
+          "level": 3,
+          "duration": "230:44:03",
+          "cost": 128570000000
+        },
+        {
+          "level": 4,
+          "duration": "242:19:14",
+          "cost": 306830000000
+        },
+        {
+          "level": 5,
+          "duration": "254:25:11",
+          "cost": 714000000000
+        },
+        {
+          "level": 6,
+          "duration": "267:14:32",
+          "cost": 1470000000000
+        },
+        {
+          "level": 7,
+          "duration": "281:00:36",
+          "cost": 2720000000000
+        },
+        {
+          "level": 8,
+          "duration": "295:57:13",
+          "cost": 4610000000000
+        },
+        {
+          "level": 9,
+          "duration": "312:18:43",
+          "cost": 7320000000000
+        },
+        {
+          "level": 10,
+          "duration": "330:19:50",
+          "cost": 11010000000000
+        }
+      ]
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0169",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 168,
+        "rawRecord": {
+          "slug": "rare_drop_chance",
+          "name": "Rare Drop Chance",
+          "category": "Modules",
+          "base": 0,
+          "value": 0.1,
+          "levels": [
+            {
+              "level": 1,
+              "duration": "208:19:59",
+              "cost": 70000000000
+            },
+            {
+              "level": 2,
+              "duration": "219:27:49",
+              "cost": 76000000000
+            },
+            {
+              "level": 3,
+              "duration": "230:44:03",
+              "cost": 128570000000
+            },
+            {
+              "level": 4,
+              "duration": "242:19:14",
+              "cost": 306830000000
+            },
+            {
+              "level": 5,
+              "duration": "254:25:11",
+              "cost": 714000000000
+            },
+            {
+              "level": 6,
+              "duration": "267:14:32",
+              "cost": 1470000000000
+            },
+            {
+              "level": 7,
+              "duration": "281:00:36",
+              "cost": 2720000000000
+            },
+            {
+              "level": 8,
+              "duration": "295:57:13",
+              "cost": 4610000000000
+            },
+            {
+              "level": 9,
+              "duration": "312:18:43",
+              "cost": 7320000000000
+            },
+            {
+              "level": 10,
+              "duration": "330:19:50",
+              "cost": 11010000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0169",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 168,
+        "rawRecord": {
+          "slug": "rare_drop_chance",
+          "name": "Rare Drop Chance",
+          "category": "Modules",
+          "base": 0,
+          "value": 0.1,
+          "levels": [
+            {
+              "level": 1,
+              "duration": "208:19:59",
+              "cost": 70000000000
+            },
+            {
+              "level": 2,
+              "duration": "219:27:49",
+              "cost": 76000000000
+            },
+            {
+              "level": 3,
+              "duration": "230:44:03",
+              "cost": 128570000000
+            },
+            {
+              "level": 4,
+              "duration": "242:19:14",
+              "cost": 306830000000
+            },
+            {
+              "level": 5,
+              "duration": "254:25:11",
+              "cost": 714000000000
+            },
+            {
+              "level": 6,
+              "duration": "267:14:32",
+              "cost": 1470000000000
+            },
+            {
+              "level": 7,
+              "duration": "281:00:36",
+              "cost": 2720000000000
+            },
+            {
+              "level": 8,
+              "duration": "295:57:13",
+              "cost": 4610000000000
+            },
+            {
+              "level": 9,
+              "duration": "312:18:43",
+              "cost": 7320000000000
+            },
+            {
+              "level": 10,
+              "duration": "330:19:50",
+              "cost": 11010000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Reviewed as a source-catalog record only. Approval does not verify live-game mechanics, current applicability, or community-sheet values.",
+      "claimId": "CLM-D08-SDK-LAB-rare_drop_chance",
+      "domain": "research",
+      "subject": "lab.catalog.rare_drop_chance",
+      "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Rare Drop Chance\" (slug \"rare_drop_chance\", category \"Modules\") with 10 level rows through level 10. Its raw record preserves base, unit, value (number), and per-level coin-cost and duration fields.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 168; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
