@@ -1,0 +1,172 @@
+{
+  "claimId": "CLM-D01-SDK-GF-017",
+  "domain": "game-fundamentals",
+  "subject": "Attack Speed workshop starting value",
+  "claim": "TheTowerSDK@0.14.1 records the Attack Speed workshop starting value as 1.00.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "UNKNOWN",
+      "sourceName": "TheTowerSDK Knowledge Graph — Attack Speed / WORKSHOP_DATA",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+      "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; WORKSHOP_DATA sourceVersion v28.3.0",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "The pinned SDK knowledge graph assertion is subject=attackSpeed, predicate=workshopBase, value=1. Its provenance cites WORKSHOP_DATA (extracted workshop table), sourceVersion v28.3.0, verifiedAt 2026-08-20. The SDK source comments state that the Attack Speed values were confirmed against the extracted workshop table on 2026-08-20.",
+      "limitations": [
+        "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+        "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+        "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+        "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs",
+      "sdkReadAgainstVersion": null,
+      "sdkVerifiedAt": "2026-08-20",
+      "rawOrigin": "game",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "game"
+        }
+      ],
+      "originMappingStatus": "UNRESOLVED"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+    "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+    "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+    "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion.",
+    "This is a workshop-table value only; it does not describe the complete Attack Speed calculation after Labs, Cards, Modules, or Enhancements."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "attackSpeed",
+      "predicate": "workshopBase",
+      "value": 1,
+      "provenance": {
+        "origin": "game",
+        "ref": "WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs",
+        "sourceVersion": "v28.3.0",
+        "verifiedAt": "2026-08-20"
+      },
+      "verification": "verified_here"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000101-assertion-001",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000101",
+      "sourceNodeId": "attackSpeed",
+      "sourceAssertionIndex": 0,
+      "subject": "attackSpeed",
+      "predicate": "workshopBase",
+      "value": 1,
+      "claimPreview": "workshopBase = 1",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "verified_here",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-12-01",
+        "sdkSourceReference": "WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs",
+        "sdkReadAgainstVersion": null,
+        "sdkVerifiedAt": "2026-08-20",
+        "rawOrigin": "game",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "game"
+          }
+        ],
+        "originMappingStatus": "UNRESOLVED"
+      },
+      "sourceRecord": {
+        "subject": "attackSpeed",
+        "predicate": "workshopBase",
+        "value": 1,
+        "provenance": {
+          "origin": "game",
+          "ref": "WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs",
+          "sourceVersion": "v28.3.0",
+          "verifiedAt": "2026-08-20"
+        },
+        "verification": "verified_here"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Approved as a source-scoped SDK table statement only. Raw origin 'game' remains preserved and unresolved; canonical sourceType UNKNOWN is a non-mapping compatibility representation. Status remains EXTERNAL-UNVERIFIED.",
+      "claimId": "CLM-D01-SDK-GF-017",
+      "domain": "game-fundamentals",
+      "subject": "Attack Speed workshop starting value",
+      "claim": "TheTowerSDK@0.14.1 records the Attack Speed workshop starting value as 1.00.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The pinned SDK knowledge graph assertion is subject=attackSpeed, predicate=workshopBase, value=1. Its provenance cites WORKSHOP_DATA (extracted workshop table), sourceVersion v28.3.0, verifiedAt 2026-08-20. The SDK source comments state that the Attack Speed values were confirmed against the extracted workshop table on 2026-08-20.",
+      "sourceName": "TheTowerSDK Knowledge Graph — Attack Speed / WORKSHOP_DATA",
+      "sourceType": "UNKNOWN",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+      "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; WORKSHOP_DATA sourceVersion v28.3.0",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+        "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+        "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+        "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion."
+      ],
+      "limitations": [
+        "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+        "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+        "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+        "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion.",
+        "This is a workshop-table value only; it does not describe the complete Attack Speed calculation after Labs, Cards, Modules, or Enhancements."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
