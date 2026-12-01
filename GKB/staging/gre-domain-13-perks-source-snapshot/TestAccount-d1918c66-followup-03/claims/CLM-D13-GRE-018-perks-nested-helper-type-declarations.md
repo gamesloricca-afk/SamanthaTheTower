@@ -1,7 +1,7 @@
 # Claim — GRE Perks nested compiler-generated helper type declarations
 
 - Claim ID: `CLM-D13-GRE-018`
-- Domain: `13 Perks`
+- Domain: `Perks`
 - Subject: GRE Perks nested compiler-generated helper type declarations
 - Claim type: `OBJECTIVE`
 - Verification status: `VERIFIED (source-scoped metadata declarations only)`
