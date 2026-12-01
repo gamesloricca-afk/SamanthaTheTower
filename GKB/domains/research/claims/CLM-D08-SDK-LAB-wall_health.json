@@ -1,0 +1,897 @@
+{
+  "claimId": "CLM-D08-SDK-LAB-wall_health",
+  "domain": "research",
+  "subject": "lab.catalog.wall_health",
+  "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Wall Health\" (slug \"wall_health\", category \"Defense\") with 50 level rows through level 50. Its raw record preserves base, unit, value (number), and per-level coin-cost and duration fields.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 221; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Research",
+      "sdkCatalogExport": "LAB_CATALOG",
+      "sdkCatalogSourceRef": "thetowersdk/data#LAB_CATALOG",
+      "sdkCatalogSourceIndex": 221
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+    "No game-version applicability or runtime effect is inferred from the catalog record.",
+    "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "slug": "wall_health",
+      "name": "Wall Health",
+      "category": "Defense",
+      "base": 0,
+      "value": 2,
+      "levels": [
+        {
+          "level": 1,
+          "duration": "05:33:00",
+          "cost": 1000000000
+        },
+        {
+          "level": 2,
+          "duration": "05:37:00",
+          "cost": 1200000000
+        },
+        {
+          "level": 3,
+          "duration": "05:46:00",
+          "cost": 1400000000
+        },
+        {
+          "level": 4,
+          "duration": "05:59:00",
+          "cost": 1600000000
+        },
+        {
+          "level": 5,
+          "duration": "06:19:00",
+          "cost": 1810000000
+        },
+        {
+          "level": 6,
+          "duration": "06:45:00",
+          "cost": 2020000000
+        },
+        {
+          "level": 7,
+          "duration": "07:19:00",
+          "cost": 2240000000
+        },
+        {
+          "level": 8,
+          "duration": "08:01:00",
+          "cost": 2460000000
+        },
+        {
+          "level": 9,
+          "duration": "08:51:00",
+          "cost": 2700000000
+        },
+        {
+          "level": 10,
+          "duration": "09:50:00",
+          "cost": 2940000000
+        },
+        {
+          "level": 11,
+          "duration": "10:59:00",
+          "cost": 3200000000
+        },
+        {
+          "level": 12,
+          "duration": "12:18:00",
+          "cost": 3470000000
+        },
+        {
+          "level": 13,
+          "duration": "13:47:00",
+          "cost": 3760000000
+        },
+        {
+          "level": 14,
+          "duration": "15:26:00",
+          "cost": 4070000000
+        },
+        {
+          "level": 15,
+          "duration": "17:17:00",
+          "cost": 4410000000
+        },
+        {
+          "level": 16,
+          "duration": "19:18:00",
+          "cost": 4760000000
+        },
+        {
+          "level": 17,
+          "duration": "21:32:00",
+          "cost": 5140000000
+        },
+        {
+          "level": 18,
+          "duration": "23:57:00",
+          "cost": 5550000000
+        },
+        {
+          "level": 19,
+          "duration": "26:34:00",
+          "cost": 5990000000
+        },
+        {
+          "level": 20,
+          "duration": "29:24:00",
+          "cost": 6460000000
+        },
+        {
+          "level": 21,
+          "duration": "32:26:00",
+          "cost": 6970000000
+        },
+        {
+          "level": 22,
+          "duration": "35:42:00",
+          "cost": 7510000000
+        },
+        {
+          "level": 23,
+          "duration": "39:10:00",
+          "cost": 8090000000
+        },
+        {
+          "level": 24,
+          "duration": "42:53:00",
+          "cost": 8720000000
+        },
+        {
+          "level": 25,
+          "duration": "46:49:00",
+          "cost": 9390000000
+        },
+        {
+          "level": 26,
+          "duration": "50:59:00",
+          "cost": 10100000000
+        },
+        {
+          "level": 27,
+          "duration": "55:23:00",
+          "cost": 10870000000
+        },
+        {
+          "level": 28,
+          "duration": "60:01:00",
+          "cost": 11690000000
+        },
+        {
+          "level": 29,
+          "duration": "64:55:00",
+          "cost": 12570000000
+        },
+        {
+          "level": 30,
+          "duration": "70:03:00",
+          "cost": 13500000000
+        },
+        {
+          "level": 31,
+          "duration": "75:26:00",
+          "cost": 14490000000
+        },
+        {
+          "level": 32,
+          "duration": "81:04:00",
+          "cost": 15550000000
+        },
+        {
+          "level": 33,
+          "duration": "86:58:00",
+          "cost": 16670000000
+        },
+        {
+          "level": 34,
+          "duration": "93:08:00",
+          "cost": 17860000000
+        },
+        {
+          "level": 35,
+          "duration": "99:33:00",
+          "cost": 19120000000
+        },
+        {
+          "level": 36,
+          "duration": "106:15:00",
+          "cost": 20460000000
+        },
+        {
+          "level": 37,
+          "duration": "113:13:00",
+          "cost": 21870000000
+        },
+        {
+          "level": 38,
+          "duration": "120:27:00",
+          "cost": 23360000000
+        },
+        {
+          "level": 39,
+          "duration": "127:58:00",
+          "cost": 24940000000
+        },
+        {
+          "level": 40,
+          "duration": "135:45:00",
+          "cost": 26600000000
+        },
+        {
+          "level": 41,
+          "duration": "143:50:00",
+          "cost": 28360000000
+        },
+        {
+          "level": 42,
+          "duration": "152:12:00",
+          "cost": 30200000000
+        },
+        {
+          "level": 43,
+          "duration": "160:51:00",
+          "cost": 32140000000
+        },
+        {
+          "level": 44,
+          "duration": "169:47:00",
+          "cost": 34170000000
+        },
+        {
+          "level": 45,
+          "duration": "179:02:00",
+          "cost": 36310000000
+        },
+        {
+          "level": 46,
+          "duration": "188:34:00",
+          "cost": 38550000000
+        },
+        {
+          "level": 47,
+          "duration": "198:24:00",
+          "cost": 40900000000
+        },
+        {
+          "level": 48,
+          "duration": "208:32:00",
+          "cost": 43360000000
+        },
+        {
+          "level": 49,
+          "duration": "218:58:00",
+          "cost": 45930000000
+        },
+        {
+          "level": 50,
+          "duration": "229:43:00",
+          "cost": 48610000000
+        }
+      ]
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0222",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 221,
+        "rawRecord": {
+          "slug": "wall_health",
+          "name": "Wall Health",
+          "category": "Defense",
+          "base": 0,
+          "value": 2,
+          "levels": [
+            {
+              "level": 1,
+              "duration": "05:33:00",
+              "cost": 1000000000
+            },
+            {
+              "level": 2,
+              "duration": "05:37:00",
+              "cost": 1200000000
+            },
+            {
+              "level": 3,
+              "duration": "05:46:00",
+              "cost": 1400000000
+            },
+            {
+              "level": 4,
+              "duration": "05:59:00",
+              "cost": 1600000000
+            },
+            {
+              "level": 5,
+              "duration": "06:19:00",
+              "cost": 1810000000
+            },
+            {
+              "level": 6,
+              "duration": "06:45:00",
+              "cost": 2020000000
+            },
+            {
+              "level": 7,
+              "duration": "07:19:00",
+              "cost": 2240000000
+            },
+            {
+              "level": 8,
+              "duration": "08:01:00",
+              "cost": 2460000000
+            },
+            {
+              "level": 9,
+              "duration": "08:51:00",
+              "cost": 2700000000
+            },
+            {
+              "level": 10,
+              "duration": "09:50:00",
+              "cost": 2940000000
+            },
+            {
+              "level": 11,
+              "duration": "10:59:00",
+              "cost": 3200000000
+            },
+            {
+              "level": 12,
+              "duration": "12:18:00",
+              "cost": 3470000000
+            },
+            {
+              "level": 13,
+              "duration": "13:47:00",
+              "cost": 3760000000
+            },
+            {
+              "level": 14,
+              "duration": "15:26:00",
+              "cost": 4070000000
+            },
+            {
+              "level": 15,
+              "duration": "17:17:00",
+              "cost": 4410000000
+            },
+            {
+              "level": 16,
+              "duration": "19:18:00",
+              "cost": 4760000000
+            },
+            {
+              "level": 17,
+              "duration": "21:32:00",
+              "cost": 5140000000
+            },
+            {
+              "level": 18,
+              "duration": "23:57:00",
+              "cost": 5550000000
+            },
+            {
+              "level": 19,
+              "duration": "26:34:00",
+              "cost": 5990000000
+            },
+            {
+              "level": 20,
+              "duration": "29:24:00",
+              "cost": 6460000000
+            },
+            {
+              "level": 21,
+              "duration": "32:26:00",
+              "cost": 6970000000
+            },
+            {
+              "level": 22,
+              "duration": "35:42:00",
+              "cost": 7510000000
+            },
+            {
+              "level": 23,
+              "duration": "39:10:00",
+              "cost": 8090000000
+            },
+            {
+              "level": 24,
+              "duration": "42:53:00",
+              "cost": 8720000000
+            },
+            {
+              "level": 25,
+              "duration": "46:49:00",
+              "cost": 9390000000
+            },
+            {
+              "level": 26,
+              "duration": "50:59:00",
+              "cost": 10100000000
+            },
+            {
+              "level": 27,
+              "duration": "55:23:00",
+              "cost": 10870000000
+            },
+            {
+              "level": 28,
+              "duration": "60:01:00",
+              "cost": 11690000000
+            },
+            {
+              "level": 29,
+              "duration": "64:55:00",
+              "cost": 12570000000
+            },
+            {
+              "level": 30,
+              "duration": "70:03:00",
+              "cost": 13500000000
+            },
+            {
+              "level": 31,
+              "duration": "75:26:00",
+              "cost": 14490000000
+            },
+            {
+              "level": 32,
+              "duration": "81:04:00",
+              "cost": 15550000000
+            },
+            {
+              "level": 33,
+              "duration": "86:58:00",
+              "cost": 16670000000
+            },
+            {
+              "level": 34,
+              "duration": "93:08:00",
+              "cost": 17860000000
+            },
+            {
+              "level": 35,
+              "duration": "99:33:00",
+              "cost": 19120000000
+            },
+            {
+              "level": 36,
+              "duration": "106:15:00",
+              "cost": 20460000000
+            },
+            {
+              "level": 37,
+              "duration": "113:13:00",
+              "cost": 21870000000
+            },
+            {
+              "level": 38,
+              "duration": "120:27:00",
+              "cost": 23360000000
+            },
+            {
+              "level": 39,
+              "duration": "127:58:00",
+              "cost": 24940000000
+            },
+            {
+              "level": 40,
+              "duration": "135:45:00",
+              "cost": 26600000000
+            },
+            {
+              "level": 41,
+              "duration": "143:50:00",
+              "cost": 28360000000
+            },
+            {
+              "level": 42,
+              "duration": "152:12:00",
+              "cost": 30200000000
+            },
+            {
+              "level": 43,
+              "duration": "160:51:00",
+              "cost": 32140000000
+            },
+            {
+              "level": 44,
+              "duration": "169:47:00",
+              "cost": 34170000000
+            },
+            {
+              "level": 45,
+              "duration": "179:02:00",
+              "cost": 36310000000
+            },
+            {
+              "level": 46,
+              "duration": "188:34:00",
+              "cost": 38550000000
+            },
+            {
+              "level": 47,
+              "duration": "198:24:00",
+              "cost": 40900000000
+            },
+            {
+              "level": 48,
+              "duration": "208:32:00",
+              "cost": 43360000000
+            },
+            {
+              "level": 49,
+              "duration": "218:58:00",
+              "cost": 45930000000
+            },
+            {
+              "level": 50,
+              "duration": "229:43:00",
+              "cost": 48610000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0222",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 221,
+        "rawRecord": {
+          "slug": "wall_health",
+          "name": "Wall Health",
+          "category": "Defense",
+          "base": 0,
+          "value": 2,
+          "levels": [
+            {
+              "level": 1,
+              "duration": "05:33:00",
+              "cost": 1000000000
+            },
+            {
+              "level": 2,
+              "duration": "05:37:00",
+              "cost": 1200000000
+            },
+            {
+              "level": 3,
+              "duration": "05:46:00",
+              "cost": 1400000000
+            },
+            {
+              "level": 4,
+              "duration": "05:59:00",
+              "cost": 1600000000
+            },
+            {
+              "level": 5,
+              "duration": "06:19:00",
+              "cost": 1810000000
+            },
+            {
+              "level": 6,
+              "duration": "06:45:00",
+              "cost": 2020000000
+            },
+            {
+              "level": 7,
+              "duration": "07:19:00",
+              "cost": 2240000000
+            },
+            {
+              "level": 8,
+              "duration": "08:01:00",
+              "cost": 2460000000
+            },
+            {
+              "level": 9,
+              "duration": "08:51:00",
+              "cost": 2700000000
+            },
+            {
+              "level": 10,
+              "duration": "09:50:00",
+              "cost": 2940000000
+            },
+            {
+              "level": 11,
+              "duration": "10:59:00",
+              "cost": 3200000000
+            },
+            {
+              "level": 12,
+              "duration": "12:18:00",
+              "cost": 3470000000
+            },
+            {
+              "level": 13,
+              "duration": "13:47:00",
+              "cost": 3760000000
+            },
+            {
+              "level": 14,
+              "duration": "15:26:00",
+              "cost": 4070000000
+            },
+            {
+              "level": 15,
+              "duration": "17:17:00",
+              "cost": 4410000000
+            },
+            {
+              "level": 16,
+              "duration": "19:18:00",
+              "cost": 4760000000
+            },
+            {
+              "level": 17,
+              "duration": "21:32:00",
+              "cost": 5140000000
+            },
+            {
+              "level": 18,
+              "duration": "23:57:00",
+              "cost": 5550000000
+            },
+            {
+              "level": 19,
+              "duration": "26:34:00",
+              "cost": 5990000000
+            },
+            {
+              "level": 20,
+              "duration": "29:24:00",
+              "cost": 6460000000
+            },
+            {
+              "level": 21,
+              "duration": "32:26:00",
+              "cost": 6970000000
+            },
+            {
+              "level": 22,
+              "duration": "35:42:00",
+              "cost": 7510000000
+            },
+            {
+              "level": 23,
+              "duration": "39:10:00",
+              "cost": 8090000000
+            },
+            {
+              "level": 24,
+              "duration": "42:53:00",
+              "cost": 8720000000
+            },
+            {
+              "level": 25,
+              "duration": "46:49:00",
+              "cost": 9390000000
+            },
+            {
+              "level": 26,
+              "duration": "50:59:00",
+              "cost": 10100000000
+            },
+            {
+              "level": 27,
+              "duration": "55:23:00",
+              "cost": 10870000000
+            },
+            {
+              "level": 28,
+              "duration": "60:01:00",
+              "cost": 11690000000
+            },
+            {
+              "level": 29,
+              "duration": "64:55:00",
+              "cost": 12570000000
+            },
+            {
+              "level": 30,
+              "duration": "70:03:00",
+              "cost": 13500000000
+            },
+            {
+              "level": 31,
+              "duration": "75:26:00",
+              "cost": 14490000000
+            },
+            {
+              "level": 32,
+              "duration": "81:04:00",
+              "cost": 15550000000
+            },
+            {
+              "level": 33,
+              "duration": "86:58:00",
+              "cost": 16670000000
+            },
+            {
+              "level": 34,
+              "duration": "93:08:00",
+              "cost": 17860000000
+            },
+            {
+              "level": 35,
+              "duration": "99:33:00",
+              "cost": 19120000000
+            },
+            {
+              "level": 36,
+              "duration": "106:15:00",
+              "cost": 20460000000
+            },
+            {
+              "level": 37,
+              "duration": "113:13:00",
+              "cost": 21870000000
+            },
+            {
+              "level": 38,
+              "duration": "120:27:00",
+              "cost": 23360000000
+            },
+            {
+              "level": 39,
+              "duration": "127:58:00",
+              "cost": 24940000000
+            },
+            {
+              "level": 40,
+              "duration": "135:45:00",
+              "cost": 26600000000
+            },
+            {
+              "level": 41,
+              "duration": "143:50:00",
+              "cost": 28360000000
+            },
+            {
+              "level": 42,
+              "duration": "152:12:00",
+              "cost": 30200000000
+            },
+            {
+              "level": 43,
+              "duration": "160:51:00",
+              "cost": 32140000000
+            },
+            {
+              "level": 44,
+              "duration": "169:47:00",
+              "cost": 34170000000
+            },
+            {
+              "level": 45,
+              "duration": "179:02:00",
+              "cost": 36310000000
+            },
+            {
+              "level": 46,
+              "duration": "188:34:00",
+              "cost": 38550000000
+            },
+            {
+              "level": 47,
+              "duration": "198:24:00",
+              "cost": 40900000000
+            },
+            {
+              "level": 48,
+              "duration": "208:32:00",
+              "cost": 43360000000
+            },
+            {
+              "level": 49,
+              "duration": "218:58:00",
+              "cost": 45930000000
+            },
+            {
+              "level": 50,
+              "duration": "229:43:00",
+              "cost": 48610000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Reviewed as a source-catalog record only. Approval does not verify live-game mechanics, current applicability, or community-sheet values.",
+      "claimId": "CLM-D08-SDK-LAB-wall_health",
+      "domain": "research",
+      "subject": "lab.catalog.wall_health",
+      "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Wall Health\" (slug \"wall_health\", category \"Defense\") with 50 level rows through level 50. Its raw record preserves base, unit, value (number), and per-level coin-cost and duration fields.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 221; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
