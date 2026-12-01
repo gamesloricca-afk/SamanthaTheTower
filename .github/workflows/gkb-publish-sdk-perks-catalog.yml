@@ -47,7 +47,7 @@ jobs:
           import fs from 'node:fs';
           import * as data from 'thetowersdk/data';
           const staged = JSON.parse(fs.readFileSync('../staging/sdk-perks-catalog-0.14.1.json', 'utf8'));
-          const expected = ['ALL_PERKS','PERK_LABS','PERK_CHOICE_FACTS','STANDARD_PERK_MATH_FACTS','RANDOM_UW_PERK_STATS','PERK_WAVE_REQUIREMENT_FORMULA','PERK_WAVE_REQUIREMENT_BRACKETS','PERK_POOL_RATES'];
+          const expected = ['ALL_PERKS','PERK_LABS','PERK_CHOICE_FACTS','STANDARD_PERK_MATH_FACTS','RANDOM_UW_PERK_STATS','PERK_WAVE_REQUIREMENT_FORMULA','PERK_WAVE_REQUIREMENT_BRACKETS','PERK_POOL_RATES','PERK_OVERVIEW_FACTS','STANDARD_PERK_NOTES','UW_PERK_NOTES','TRADE_OFF_PERK_NOTES','RANDOM_UW_PERK_NOTES'];
           assert.equal(staged.source.sdkPackage, 'thetowersdk');
           assert.equal(staged.source.sdkVersion, '0.14.1');
           assert.equal(staged.source.sdkGameVersion, 'v28.3.0');
@@ -57,14 +57,14 @@ jobs:
             const expectedRecords = Array.isArray(data[name]) ? data[name] : [data[name]];
             assert.deepEqual(catalog.records.map(item => item.rawRecord), expectedRecords, 'Raw export mismatch: '+name);
           }
-          assert.equal(staged.catalogs.reduce((n,item)=>n+item.recordCount,0),67);
-          console.log(JSON.stringify({status:'PASSED',sdkVersion:'0.14.1',verifiedExports:expected,rawRecords:60},null,2));
+          assert.equal(staged.catalogs.reduce((n,item)=>n+item.recordCount,0),82);
+          console.log(JSON.stringify({status:'PASSED',sdkVersion:'0.14.1',verifiedExports:expected,rawRecords:82},null,2));
           NODE
-      - name: Import, publish and validate batch 05
+      - name: Import, publish and validate batch 06
         working-directory: GKB/runtime
         run: |
-          node ../adapter/controlled-import.mjs ../staging/sdk-perks-catalog-0.14.1.json ../staging/sdk-review-batches/perks-catalog/decisions-05.json ../staging/sdk-review-batches/perks-catalog/preview-05.json
-          node ../adapter/canonical-publisher.mjs --publish ../staging/sdk-review-batches/perks-catalog/preview-05.json --report ../reports/sdk-perks-catalog-publish-05.json
+          node ../adapter/controlled-import.mjs ../staging/sdk-perks-catalog-0.14.1.json ../staging/sdk-review-batches/perks-catalog/decisions-06.json ../staging/sdk-review-batches/perks-catalog/preview-06.json
+          node ../adapter/canonical-publisher.mjs --publish ../staging/sdk-review-batches/perks-catalog/preview-06.json --report ../reports/sdk-perks-catalog-publish-06.json
           npm run validate:gkb
 
       - name: Verify all approved claims are persisted
@@ -73,7 +73,7 @@ jobs:
           const fs = require('node:fs');
           const path = require('node:path');
           let approved = 0, created = 0, skipped = 0, rejected = 0;
-          const batches = ['01','02','03','04','05'];
+          const batches = ['01','02','03','04','05','06'];
           for (const batch of batches) {
             const decisions = JSON.parse(fs.readFileSync('GKB/staging/sdk-review-batches/perks-catalog/decisions-'+batch+'.json','utf8'));
             const report = JSON.parse(fs.readFileSync('GKB/reports/sdk-perks-catalog-publish-'+batch+'.json','utf8'));
