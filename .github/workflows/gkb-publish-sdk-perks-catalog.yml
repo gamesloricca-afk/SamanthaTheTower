@@ -60,24 +60,6 @@ jobs:
           assert.equal(staged.catalogs.reduce((n,item)=>n+item.recordCount,0),60);
           console.log(JSON.stringify({status:'PASSED',sdkVersion:'0.14.1',verifiedExports:expected,rawRecords:60},null,2));
           NODE
-      - name: Import, publish and validate batch 01
-        working-directory: GKB/runtime
-        run: |
-          node ../adapter/controlled-import.mjs ../staging/sdk-perks-catalog-0.14.1.json ../staging/sdk-review-batches/perks-catalog/decisions-01.json ../staging/sdk-review-batches/perks-catalog/preview-01.json
-          node ../adapter/canonical-publisher.mjs --publish ../staging/sdk-review-batches/perks-catalog/preview-01.json --report ../reports/sdk-perks-catalog-publish-01.json
-          npm run validate:gkb
-      - name: Import, publish and validate batch 02
-        working-directory: GKB/runtime
-        run: |
-          node ../adapter/controlled-import.mjs ../staging/sdk-perks-catalog-0.14.1.json ../staging/sdk-review-batches/perks-catalog/decisions-02.json ../staging/sdk-review-batches/perks-catalog/preview-02.json
-          node ../adapter/canonical-publisher.mjs --publish ../staging/sdk-review-batches/perks-catalog/preview-02.json --report ../reports/sdk-perks-catalog-publish-02.json
-          npm run validate:gkb
-      - name: Import, publish and validate batch 03
-        working-directory: GKB/runtime
-        run: |
-          node ../adapter/controlled-import.mjs ../staging/sdk-perks-catalog-0.14.1.json ../staging/sdk-review-batches/perks-catalog/decisions-03.json ../staging/sdk-review-batches/perks-catalog/preview-03.json
-          node ../adapter/canonical-publisher.mjs --publish ../staging/sdk-review-batches/perks-catalog/preview-03.json --report ../reports/sdk-perks-catalog-publish-03.json
-          npm run validate:gkb
       - name: Import, publish and validate batch 04
         working-directory: GKB/runtime
         run: |
