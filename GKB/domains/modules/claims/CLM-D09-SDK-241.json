@@ -1,0 +1,168 @@
+{
+  "claimId": "CLM-D09-SDK-241",
+  "domain": "modules",
+  "subject": "module.merge.fromEpic.maxRarity",
+  "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge.fromEpic maxRarity = \"Ancestral 5\".",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 5. Raw assertion: subject=module.merge.fromEpic, predicate=maxRarity, value=\"Ancestral 5\". Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+      "limitations": [
+        "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+        "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+        "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+        "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "SDK reference model; independent validation not recorded",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-10-15",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This claim is limited to the single SDK knowledge-graph assertion module.merge.fromEpic maxRarity = \"Ancestral 5\".",
+    "It does not independently establish the game's current merge behavior, costs, or progression.",
+    "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "module.merge.fromEpic",
+      "predicate": "maxRarity",
+      "value": "Ancestral 5",
+      "provenance": {
+        "origin": "code",
+        "ref": "SDK reference model; independent validation not recorded",
+        "verifiedAt": "2026-10-15",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "unverified"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000011-assertion-005",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000011",
+      "sourceNodeId": "module.merge",
+      "sourceAssertionIndex": 4,
+      "subject": "module.merge.fromEpic",
+      "predicate": "maxRarity",
+      "value": "Ancestral 5",
+      "claimPreview": "maxRarity = \"Ancestral 5\"",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "unverified",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "unverified",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-12-01",
+        "sdkSourceReference": "SDK reference model; independent validation not recorded",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-10-15",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "module.merge.fromEpic",
+        "predicate": "maxRarity",
+        "value": "Ancestral 5",
+        "provenance": {
+          "origin": "code",
+          "ref": "SDK reference model; independent validation not recorded",
+          "verifiedAt": "2026-10-15",
+          "readAgainstVersion": "v28.3.0"
+        },
+        "verification": "unverified"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "REVIEWED_AFTER_CONFLICT_REGISTER — approve this atomic SDK code-model assertion as EXTERNAL-UNVERIFIED. The separately preserved community-guide table remains an unresolved source discrepancy; this approval does not resolve it or promote the SDK model to live-game truth.",
+      "claimId": "CLM-D09-SDK-241",
+      "domain": "modules",
+      "subject": "module.merge.fromEpic.maxRarity",
+      "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.merge.fromEpic maxRarity = \"Ancestral 5\".",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned SDK knowledge graph node module.merge (staging node sdk-graph-node-000011), assertion index 5. Raw assertion: subject=module.merge.fromEpic, predicate=maxRarity, value=\"Ancestral 5\". Source file: src/knowledge/compartments/modules.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Raw provenance: origin=code, ref=SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. The separate community-guide table is preserved in src/data/modules/merge.ts and is not merged into this assertion.",
+      "sourceName": "TheTowerSDK 0.14.1 — module merge code-model assertions",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref SDK reference model; independent validation not recorded; verifiedAt 2026-10-15; no applicable game version assigned.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records an assertion in the pinned third-party TheTowerSDK 0.14.1 knowledge graph; it is not independent proof of current live-game behavior.",
+        "The source assertion labels its origin as code and explicitly says independent validation is not recorded.",
+        "The SDK graph generatedFor date is not a game version; no applicable game version is assigned.",
+        "The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table in src/data/modules/merge.ts does not reconcile with the SDK code-model recipe table. This claim records only the named code-model assertion; see GKB/reports/gre-domain-09-conflict-register-2026-12-01.json. No source winner is selected."
+      ],
+      "limitations": [
+        "This claim is limited to the single SDK knowledge-graph assertion module.merge.fromEpic maxRarity = \"Ancestral 5\".",
+        "It does not independently establish the game's current merge behavior, costs, or progression.",
+        "The separate community-guide table remains unreconciled; no source is selected as the live-game winner."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
