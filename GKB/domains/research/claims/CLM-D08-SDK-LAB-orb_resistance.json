@@ -1,0 +1,513 @@
+{
+  "claimId": "CLM-D08-SDK-LAB-orb_resistance",
+  "domain": "research",
+  "subject": "lab.catalog.orb_resistance",
+  "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Orb Resistance\" (slug \"orb_resistance\", category \"Battle Condition (Resistances)\") with 20 level rows through level 20. Its raw record preserves base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 145; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Research",
+      "sdkCatalogExport": "LAB_CATALOG",
+      "sdkCatalogSourceRef": "thetowersdk/data#LAB_CATALOG",
+      "sdkCatalogSourceIndex": 145
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+    "No game-version applicability or runtime effect is inferred from the catalog record.",
+    "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "slug": "orb_resistance",
+      "name": "Orb Resistance",
+      "category": "Battle Condition (Resistances)",
+      "description": "Increases resistance to orb damage.",
+      "unit": "percent",
+      "value": {
+        "1": 0.01,
+        "2": 0.02,
+        "3": 0.03,
+        "4": 0.04,
+        "5": 0.05,
+        "6": 0.06,
+        "7": 0.07,
+        "8": 0.08,
+        "9": 0.09,
+        "10": 0.1,
+        "11": 0.11,
+        "12": 0.12,
+        "13": 0.13,
+        "14": 0.14,
+        "15": 0.15,
+        "16": 0.16,
+        "17": 0.17,
+        "18": 0.18,
+        "19": 0.19,
+        "20": 0.2
+      },
+      "levels": [
+        {
+          "level": 1,
+          "duration": "13d 11h 59m",
+          "cost": 200000000000000000
+        },
+        {
+          "level": 2,
+          "duration": "26d 23h 58m",
+          "cost": 400000000000000000
+        },
+        {
+          "level": 3,
+          "duration": "40d 11h 57m",
+          "cost": 600000000000000100
+        },
+        {
+          "level": 4,
+          "duration": "53d 23h 56m",
+          "cost": 800000000000000000
+        },
+        {
+          "level": 5,
+          "duration": "67d 11h 55m",
+          "cost": 1000000000000000000
+        },
+        {
+          "level": 6,
+          "duration": "80d 23h 54m",
+          "cost": 1200000000000000300
+        },
+        {
+          "level": 7,
+          "duration": "94d 11h 53m",
+          "cost": 1400000000000000300
+        },
+        {
+          "level": 8,
+          "duration": "107d 23h 53m",
+          "cost": 1600000000000000000
+        },
+        {
+          "level": 9,
+          "duration": "121d 11h 52m",
+          "cost": 1800000000000000000
+        },
+        {
+          "level": 10,
+          "duration": "134d 23h 51m",
+          "cost": 2000000000000000000
+        },
+        {
+          "level": 11,
+          "duration": "148d 11h 50m",
+          "cost": 2200000000000000300
+        },
+        {
+          "level": 12,
+          "duration": "161d 23h 49m",
+          "cost": 2400000000000000500
+        },
+        {
+          "level": 13,
+          "duration": "175d 11h 48m",
+          "cost": 2600000000000000000
+        },
+        {
+          "level": 14,
+          "duration": "188d 23h 47m",
+          "cost": 2800000000000000500
+        },
+        {
+          "level": 15,
+          "duration": "202d 11h 47m",
+          "cost": 3000000000000000000
+        },
+        {
+          "level": 16,
+          "duration": "215d 23h 46m",
+          "cost": 3200000000000000000
+        },
+        {
+          "level": 17,
+          "duration": "229d 11h 45m",
+          "cost": 3400000000000000500
+        },
+        {
+          "level": 18,
+          "duration": "242d 23h 44m",
+          "cost": 3600000000000000000
+        },
+        {
+          "level": 19,
+          "duration": "256d 11h 43m",
+          "cost": 3800000000000000500
+        },
+        {
+          "level": 20,
+          "duration": "269d 23h 42m",
+          "cost": 4000000000000000000
+        }
+      ]
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0146",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 145,
+        "rawRecord": {
+          "slug": "orb_resistance",
+          "name": "Orb Resistance",
+          "category": "Battle Condition (Resistances)",
+          "description": "Increases resistance to orb damage.",
+          "unit": "percent",
+          "value": {
+            "1": 0.01,
+            "2": 0.02,
+            "3": 0.03,
+            "4": 0.04,
+            "5": 0.05,
+            "6": 0.06,
+            "7": 0.07,
+            "8": 0.08,
+            "9": 0.09,
+            "10": 0.1,
+            "11": 0.11,
+            "12": 0.12,
+            "13": 0.13,
+            "14": 0.14,
+            "15": 0.15,
+            "16": 0.16,
+            "17": 0.17,
+            "18": 0.18,
+            "19": 0.19,
+            "20": 0.2
+          },
+          "levels": [
+            {
+              "level": 1,
+              "duration": "13d 11h 59m",
+              "cost": 200000000000000000
+            },
+            {
+              "level": 2,
+              "duration": "26d 23h 58m",
+              "cost": 400000000000000000
+            },
+            {
+              "level": 3,
+              "duration": "40d 11h 57m",
+              "cost": 600000000000000100
+            },
+            {
+              "level": 4,
+              "duration": "53d 23h 56m",
+              "cost": 800000000000000000
+            },
+            {
+              "level": 5,
+              "duration": "67d 11h 55m",
+              "cost": 1000000000000000000
+            },
+            {
+              "level": 6,
+              "duration": "80d 23h 54m",
+              "cost": 1200000000000000300
+            },
+            {
+              "level": 7,
+              "duration": "94d 11h 53m",
+              "cost": 1400000000000000300
+            },
+            {
+              "level": 8,
+              "duration": "107d 23h 53m",
+              "cost": 1600000000000000000
+            },
+            {
+              "level": 9,
+              "duration": "121d 11h 52m",
+              "cost": 1800000000000000000
+            },
+            {
+              "level": 10,
+              "duration": "134d 23h 51m",
+              "cost": 2000000000000000000
+            },
+            {
+              "level": 11,
+              "duration": "148d 11h 50m",
+              "cost": 2200000000000000300
+            },
+            {
+              "level": 12,
+              "duration": "161d 23h 49m",
+              "cost": 2400000000000000500
+            },
+            {
+              "level": 13,
+              "duration": "175d 11h 48m",
+              "cost": 2600000000000000000
+            },
+            {
+              "level": 14,
+              "duration": "188d 23h 47m",
+              "cost": 2800000000000000500
+            },
+            {
+              "level": 15,
+              "duration": "202d 11h 47m",
+              "cost": 3000000000000000000
+            },
+            {
+              "level": 16,
+              "duration": "215d 23h 46m",
+              "cost": 3200000000000000000
+            },
+            {
+              "level": 17,
+              "duration": "229d 11h 45m",
+              "cost": 3400000000000000500
+            },
+            {
+              "level": 18,
+              "duration": "242d 23h 44m",
+              "cost": 3600000000000000000
+            },
+            {
+              "level": 19,
+              "duration": "256d 11h 43m",
+              "cost": 3800000000000000500
+            },
+            {
+              "level": 20,
+              "duration": "269d 23h 42m",
+              "cost": 4000000000000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0146",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 145,
+        "rawRecord": {
+          "slug": "orb_resistance",
+          "name": "Orb Resistance",
+          "category": "Battle Condition (Resistances)",
+          "description": "Increases resistance to orb damage.",
+          "unit": "percent",
+          "value": {
+            "1": 0.01,
+            "2": 0.02,
+            "3": 0.03,
+            "4": 0.04,
+            "5": 0.05,
+            "6": 0.06,
+            "7": 0.07,
+            "8": 0.08,
+            "9": 0.09,
+            "10": 0.1,
+            "11": 0.11,
+            "12": 0.12,
+            "13": 0.13,
+            "14": 0.14,
+            "15": 0.15,
+            "16": 0.16,
+            "17": 0.17,
+            "18": 0.18,
+            "19": 0.19,
+            "20": 0.2
+          },
+          "levels": [
+            {
+              "level": 1,
+              "duration": "13d 11h 59m",
+              "cost": 200000000000000000
+            },
+            {
+              "level": 2,
+              "duration": "26d 23h 58m",
+              "cost": 400000000000000000
+            },
+            {
+              "level": 3,
+              "duration": "40d 11h 57m",
+              "cost": 600000000000000100
+            },
+            {
+              "level": 4,
+              "duration": "53d 23h 56m",
+              "cost": 800000000000000000
+            },
+            {
+              "level": 5,
+              "duration": "67d 11h 55m",
+              "cost": 1000000000000000000
+            },
+            {
+              "level": 6,
+              "duration": "80d 23h 54m",
+              "cost": 1200000000000000300
+            },
+            {
+              "level": 7,
+              "duration": "94d 11h 53m",
+              "cost": 1400000000000000300
+            },
+            {
+              "level": 8,
+              "duration": "107d 23h 53m",
+              "cost": 1600000000000000000
+            },
+            {
+              "level": 9,
+              "duration": "121d 11h 52m",
+              "cost": 1800000000000000000
+            },
+            {
+              "level": 10,
+              "duration": "134d 23h 51m",
+              "cost": 2000000000000000000
+            },
+            {
+              "level": 11,
+              "duration": "148d 11h 50m",
+              "cost": 2200000000000000300
+            },
+            {
+              "level": 12,
+              "duration": "161d 23h 49m",
+              "cost": 2400000000000000500
+            },
+            {
+              "level": 13,
+              "duration": "175d 11h 48m",
+              "cost": 2600000000000000000
+            },
+            {
+              "level": 14,
+              "duration": "188d 23h 47m",
+              "cost": 2800000000000000500
+            },
+            {
+              "level": 15,
+              "duration": "202d 11h 47m",
+              "cost": 3000000000000000000
+            },
+            {
+              "level": 16,
+              "duration": "215d 23h 46m",
+              "cost": 3200000000000000000
+            },
+            {
+              "level": 17,
+              "duration": "229d 11h 45m",
+              "cost": 3400000000000000500
+            },
+            {
+              "level": 18,
+              "duration": "242d 23h 44m",
+              "cost": 3600000000000000000
+            },
+            {
+              "level": 19,
+              "duration": "256d 11h 43m",
+              "cost": 3800000000000000500
+            },
+            {
+              "level": 20,
+              "duration": "269d 23h 42m",
+              "cost": 4000000000000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Reviewed as a source-catalog record only. Approval does not verify live-game mechanics, current applicability, or community-sheet values.",
+      "claimId": "CLM-D08-SDK-LAB-orb_resistance",
+      "domain": "research",
+      "subject": "lab.catalog.orb_resistance",
+      "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Orb Resistance\" (slug \"orb_resistance\", category \"Battle Condition (Resistances)\") with 20 level rows through level 20. Its raw record preserves base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 145; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
