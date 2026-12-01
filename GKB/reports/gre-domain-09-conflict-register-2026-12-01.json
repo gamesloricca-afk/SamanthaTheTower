@@ -1,0 +1,63 @@
+{
+  "format": "SAMANTHA_GKB_DOMAIN_CONFLICT_REGISTER",
+  "formatVersion": 1,
+  "domain": "modules",
+  "reviewedAt": "2026-12-01",
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec"
+  },
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "conflicts": [
+    {
+      "conflictId": "CNF-D09-MODULE-SUBEFFECT-SLOT8-LEVEL",
+      "status": "OPEN",
+      "canonicalClaims": [
+        "CLM-D09-SDK-001",
+        "CLM-D09-SDK-002"
+      ],
+      "subject": "Module sub-effect slot 8 unlock level",
+      "positions": [
+        {
+          "claimId": "CLM-D09-SDK-001",
+          "source": "TheTowerSDK 0.14.1 code/reference-model position",
+          "value": 241
+        },
+        {
+          "claimId": "CLM-D09-SDK-002",
+          "source": "TheTowerSDK 0.14.1 community-guide position",
+          "value": 242
+        }
+      ],
+      "resolution": "No winner selected. Preserve both canonical claims and their original provenance."
+    },
+    {
+      "conflictId": "CNF-D09-MODULE-MERGE-MODEL",
+      "status": "OPEN",
+      "canonicalClaims": [],
+      "stagedClaim": "CLM-D09-GRE-010",
+      "subject": "SDK module merge recipes versus community-guide merge cost table",
+      "positions": [
+        {
+          "source": "SDK code model MODULE_MERGE_RECIPES in src/data/modules/merge.ts",
+          "detail": "Nine recipe rows, derived merge-cost helper, and unique-lineage requirements from Legendary+ upward."
+        },
+        {
+          "source": "MODULE_MERGE_COST_PER_COMMUNITY_GUIDE in the same pinned SDK source",
+          "detail": "Six community-guide progression rows, preserved verbatim as duplicates and rares."
+        }
+      ],
+      "evidence": [
+        "The Legendary -> Legendary+ row agrees with the code model.",
+        "The next Legendary+ -> Mythic row does not reconcile: the code model requires one Legendary+ module, while the guide row records four duplicates plus 36 rares.",
+        "The SDK source explicitly says not to reconcile by adjusting either side; no third source resolves the discrepancy."
+      ],
+      "resolution": "Deferred. No source winner selected. Seventeen module.merge graph assertions remain DEFER pending a canonical conflict record and side-by-side reconciliation."
+    }
+  ]
+}
