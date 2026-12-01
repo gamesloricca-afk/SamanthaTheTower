@@ -37,7 +37,7 @@ jobs:
           assert.equal(marker.repository, 'gamesloricca-afk/SamanthaTheTower');
           assert.equal(marker.branch, 'GKB');
           assert.equal(marker.sourceSnapshotCommit, 'd1918c66c4a2d88656800515ef648124816680ec');
-          assert.equal(marker.snapshotManifestBlobSha, 'b11e763956f99e4141d6615c4190ca711c06f6f7');
+          assert.equal(marker.snapshotManifestBlobSha, '9c12c20180c211676dfb1992810ebc665e2c839a');
           assert.equal(marker.decisionsBlobSha, '5d15e46059ce71e83b5efe81496f7723b1a84569');
           assert.equal(marker.previewExpectedCount, 6);
           assert.deepEqual([...marker.claimIds].sort(), [
@@ -70,7 +70,7 @@ jobs:
       - name: Rebuild Domain 13 GRE staging from integrity-pinned snapshot
         working-directory: GKB/runtime
         run: |
-          npm run stage:gre-evidence -- ../staging/gre-domain-13-perks-source-snapshot/TestAccount-d1918c66 ../staging/gre-domain-13-perks 2026-12-01 d1918c66c4a2d88656800515ef648124816680ec b11e763956f99e4141d6615c4190ca711c06f6f7
+          npm run stage:gre-evidence -- ../staging/gre-domain-13-perks-source-snapshot/TestAccount-d1918c66 ../staging/gre-domain-13-perks 2026-12-01 d1918c66c4a2d88656800515ef648124816680ec 9c12c20180c211676dfb1992810ebc665e2c839a
 
       - name: Verify Domain 13 staging and source reconciliation
         working-directory: GKB/runtime
