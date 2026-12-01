@@ -1,0 +1,84 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T04:14:57.058Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 2,
+    "skipped": 3,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D02-EN-001",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-EN-001.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 1,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D02-EN-002",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-EN-002.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 2,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D02-EN-003",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-EN-003.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D02-EN-004",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-EN-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-EN-004",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "Enemy damage source identifiers",
+        "claim": "The inspected GRE metadata export declares a DamageSource enum with the members Projectile, Cannon, Orb, DeathRay, BlackHole, FlameBot, Swamp, LandMine, InnerLandMine, SmartMissile, ChainLightning, ChainLightningPlus, DeathWave, Thorn, SecondWindBlast, Nuke, EnergyNet, GuardianAttack, Impact, Ally, and Electron.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "7c3df52c4b52d3b322b82ed737bd331b1309dd001143d83225ecb22a7553d4fc"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D02-EN-005",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-EN-005.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-EN-005",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "Enemy stun method signature",
+        "claim": "The inspected GRE metadata export declares an Enemy.ApplyStun(float stunDuration) -> void method signature.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "f30e80792765dc5657c00b7aeb9eff8bb162285b4c3dd80352bccb9a7f005c74"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 286
+      }
+    }
+  ]
+}

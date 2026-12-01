@@ -1,0 +1,195 @@
+{
+  "claimId": "CLM-D02-EN-005",
+  "domain": "enemies",
+  "subject": "Enemy stun method signature",
+  "claim": "The inspected GRE metadata export declares an Enemy.ApplyStun(float stunDuration) -> void method signature.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "GRE Domain 02 Enemies metadata export",
+      "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/1/02_enemies.md",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "GRE Audit 03, section 3: Enemy class method signatures. Type #314; method ApplyStun, method index 2368, token 0x06000941, recorded offset 3153124; parameter stunDuration resolves to System.Single.",
+      "limitations": [
+        "Metadata format v39 is not a verified game release version.",
+        "The source notes that names are not proof of runtime behavior.",
+        "The source is a repository metadata export; source type remains UNKNOWN pending attribution review.",
+        "The declaration proves only that the method signature is present in the inspected metadata artifact.",
+        "It does not establish how stun is applied, duration units, eligible enemy types, diminishing returns, immunities, source attribution, or whether the method is called in live gameplay.",
+        "This candidate establishes a declaration or signature in the inspected GRE metadata artifact only; it does not establish live runtime behavior or current game-version applicability.",
+        "Metadata format v39 is not a verified game release version; applicable game version remains unknown.",
+        "No native method body or call graph is present in the checked-in GRE artifacts."
+      ]
+    },
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "GRE Audit 03 — Domain 02: Enemies",
+      "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/AUDIT/03_domain_02_enemies.md",
+      "sourceVersion": "Audit of Assembly-CSharp.dll metadata v39",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "evidence": "GRE Audit 03, section 3: Enemy class method signatures. Type #314; method ApplyStun, method index 2368, token 0x06000941, recorded offset 3153124; parameter stunDuration resolves to System.Single.",
+      "limitations": [
+        "The declaration proves only that the method signature is present in the inspected metadata artifact.",
+        "It does not establish how stun is applied, duration units, eligible enemy types, diminishing returns, immunities, source attribution, or whether the method is called in live gameplay.",
+        "This candidate establishes a declaration or signature in the inspected GRE metadata artifact only; it does not establish live runtime behavior or current game-version applicability.",
+        "Metadata format v39 is not a verified game release version; applicable game version remains unknown.",
+        "No native method body or call graph is present in the checked-in GRE artifacts."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "The declaration proves only that the method signature is present in the inspected metadata artifact.",
+    "It does not establish how stun is applied, duration units, eligible enemy types, diminishing returns, immunities, source attribution, or whether the method is called in live gameplay.",
+    "This candidate establishes a declaration or signature in the inspected GRE metadata artifact only; it does not establish live runtime behavior or current game-version applicability.",
+    "Metadata format v39 is not a verified game release version; applicable game version remains unknown.",
+    "No native method body or call graph is present in the checked-in GRE artifacts."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D02-EN-005",
+      "stagingId": "GRE-D02-CAND-GRE-D02-EN-APPLYSTUN-METHOD-DECLARATION-01",
+      "domainSourceLabel": "02 Enemies",
+      "domainCandidate": "enemies",
+      "domainCandidates": [
+        "enemies"
+      ],
+      "domainLabel": "02 Enemies",
+      "subject": "Enemy stun method signature",
+      "claimText": "The inspected GRE metadata export declares an Enemy.ApplyStun(float stunDuration) -> void method signature.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED as metadata method signature only; not verified as live-game behavior.",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": null,
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "Assembly-CSharp.dll metadata v39; TestAccount commit 8991fb9bcfbe309b4d41ec17b021886cec825e58",
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "2026-11-29",
+      "sourceReferences": [
+        "SRC-GRE-D02-TESTACCOUNT-8991FB9B",
+        "SRC-GRE-AUDIT-D02-TESTACCOUNT-8991FB9B"
+      ],
+      "evidence": [
+        "GRE Audit 03, section 3: Enemy class method signatures. Type #314; ApplyStun(float stunDuration) -> void. The parameter type resolves to System.Single."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "The declaration proves only that the method signature is present in the inspected metadata artifact.",
+        "It does not establish how stun is applied, duration units, eligible enemy types, diminishing returns, immunities, source attribution, or whether the method is called in live gameplay.",
+        "This candidate establishes a declaration or signature in the inspected GRE metadata artifact only; it does not establish live runtime behavior or current game-version applicability.",
+        "Metadata format v39 is not a verified game release version; applicable game version remains unknown.",
+        "No native method body or call graph is present in the checked-in GRE artifacts."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "metadataSourcePath": "source/02_enemies.md",
+        "auditSourcePath": "audit/03_domain_02_enemies.md",
+        "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+        "metadataFormatVersion": "v39",
+        "typeIndex": 314
+      },
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-D02-TESTACCOUNT-8991FB9B",
+          "sourceName": "GRE Domain 02 Enemies metadata export",
+          "sourceType": "UNKNOWN",
+          "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/1/02_enemies.md",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39",
+          "metadataFormatVersion": "v39",
+          "branchRef": "TestAccount",
+          "inspectedCommit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+          "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-29",
+          "gameVersion": null,
+          "sourceRecord": {
+            "relativePath": "source/02_enemies.md",
+            "rawMarkdown": "# Enemies\nSource: Assembly-CSharp.dll metadata v39. Types may appear in more than one domain. Names are not proof of runtime behavior.\n\n31 type records. Full field, method and property records in `02_enemies.json`.\n\n## BossNet\nType #132, offset `0x86b23c`. Fields: 6; methods: 3; properties: 0.\nMethods: `FixedUpdate`, `OnTriggerEnter2D`\nCandidate decoded constants: `BASE_PROJECTILE_SPEED = 0.400000006`, `MAX_TICKS = 1500`\n\n## BossNetHit\nType #133, offset `0x86b288`. Fields: 2; methods: 3; properties: 0.\nMethods: `Play`\n\n## BossProjectile\nType #135, offset `0x86b320`. Fields: 7; methods: 6; properties: 0.\nMethods: `OnEnable`, `FixedUpdate`, `OnTriggerEnter2D`, `RequestSafeDeactivate`, `CoSafeDeactivate`\n\n## DevPanelBattle1EnemyCounts\nType #278, offset `0x86dd94`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `One = 0`, `Five = 1`, `Ten = 2`\n\n## DamageReductionResult\nType #309, offset `0x86e6c8`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\n\n## Enemy\nType #314, offset `0x86e844`. Fields: 215; methods: 117; properties: 16.\nMethods: `Awake`, `EnemyMovement`, `UpdateUltimateFastLinkedEnemies`, `CheckSpotlight`, `EnemyUpdate`, `GetEstimatedFuturePosition`, `GetCurrentOverchargeAttackInterval`, `GetCurrentCommanderBuffInterval`, `GetCurrentSaboteurAttackInterval`, `ApplyTitanShock`, `GetTitanShockReduction`, `AddKnockback`, `Attack`, `CalculateDamageReductionResult`, `ApplyDamageReductionStats`, `RangedAttack`, `VampireAttack`, `ApplyRayShotHit`, `SaboteurAttack`, `CommanderBuffArea`, `OverchargeAttack`, `ProjectileDamage`, `ApplyProjectileDamage`, `TotalLightshotDamage`, `GetDiminishedNumberOfLevelReductions`, `ThornDamage`, `ElectronDamage`, `OrbDamage`, `EnergyNetDamage`, `DeathRayDamage`, `SmartMissilesDamage`, `ApplySmartMissilesDamage`, `DropLandMineDamage`, `InnerLandMineDamage`, `ApplyILMDamage`, `DeathwaveFinalDamage`, `BlackHoleDamage`, `BlackHolePlusDamage`, `FlameBotDamage`, `SwampDamage`, `LightningDamage`, `LightningPlusDamage`, `GuardianAttackDamage`, `AttackWall`, `MarkForDeath`, `HitMultiplier`, `RenderArmorMultiplier`, `Kill`, `GoldenTowerBonus`, `CoinBotBonus`, `EnemyBalanceBonus`, `BlackHoleCoinBonus`, `OrbCoinBonus`, `BountyCoinBonus`, `SpotlightCoinBonus`, `DeathWaveCoinBonus`, `DeathWaveCellBonus`, `LivedWavesCoins`, `HandleScatterBossDeath`, `KillExplosionPrefab`, `PrewarmKillExplosionPools`, `KillParticleExplosion`, `KillExplosionPoolSize`, `PlayKillExplosion`, `HitTextAnimation`, `StopAlphaPulse`, `HitTextAnimation`, `KillTextAnimation`, `TextAnimationRenderMultiplier`, `TrySpawnLandMine`, `Spawn`, `Activate`, `RequestSafeDeactivate`, `CoSafeDeactivate`, `Deactivate`, `GetEnemyBaseDamage`, `GetEnemyBaseHealth`, `GetEnemyBaseSpeed`, `GetEnemyBaseMass`, `TurnIntoAlly`, `GoldenTowerCheck`, `MatchesTargetPriority`, `OnEachWave`, `OnCollisionEnter2D`, `OnTriggerEnter2D`, `CountCrowdControl`, `ApplyStun`, `OnTriggerExit2D`, `GetFlameBotDamageReduction`, `GetThunderBotLinger`, `GetGoldenBotBonus`, `GetAmplifyBotBonus`, `GetWildfireAmplification`, `GetTitanShockAttackSpeedSlow`, `GetBonusCellsBonus`, `GetEchoingShotBonus`, `GetEchoingShotUltimateHitCount`, `RegisterSmartMissileStackHits`, `OrbHit`\nCandidate decoded constants: `RAY_SHOT_COOLDOWN = 30`, `MELEE_ATTACK_RANGE = 0.300000012`, `SCATTER_SPLITS = 4`, `SCATTER_SPLITS_ULTIMATE = 5`, `NEAR_WALL_SPEED_LIMIT = 4.5`, `BASIC_SIZE = 0.222000003`, `FAST_SIZE = 0.222000003`, `TANK_SIZE = 0.400000006`, `BOSS_SIZE = 0.75999999`, `RANGED_SIZE = 0.222000003`, `PROTECTOR_SIZE = 0.222000003`, `VAMPIRE_SIZE = 0.550000012`, `SCATTER_SIZE = 0.550000012`, `RAY_SIZE = 0.550000012`, `SABOTEUR_SIZE = 0.550000012`, `COMMANDER_SIZE = 0.550000012`, `OVERCHARGE_SIZE = 0.550000012`, `SABOTEUR_BASE_ATTACK_INTERVAL = 5`, `SABOTEUR_MAX_ATTACK_INTERVAL = 1`, `SABOTEUR_MAX_ATTACK_SPEED_AT_WAVE = 4000`, `COMMANDER_HEALTH_BUFF = 1.14999998`, `COMMANDER_MASS_BUFF = 1.14999998`, `COMMANDER_SPEED_BUFF = 1.14999998`, `COMMANDER_BUFF_DURATION = 0.5`, `COMMANDER_BUFF_PULSE_SCALE = 4`, `COMMANDER_BUFF_SPEED_MASS_MAX = 8`, `COMMANDER_BUFF_BASE_INTERVAL = 10`, `COMMANDER_BUFF_MAX_INTERVAL = 2`, `COMMANDER_BUFF_MAX_INTERVAL_AT_WAVE = 4000`, `COMMANDER_BUFF_RADIUS_BASE_SCALE = 0.959999979`, `OVERCHARGE_CHARGE_DURATION = 3`, `OVERCHARGE_BASE_ATTACK_INTERVAL = 15`, `OVERCHARGE_MAX_ATTACK_INTERVAL = 1`, `OVERCHARGE_MAX_ATTACK_SPEED_AT_WAVE = 4000`, `OVERCHARGE_ATTACK_EXPONENT_BASE = 1.39999998`, `SPEED_ADJUSTER = 0.409999996`, `MISS_DECAY = 0.875`, `STUN_DECAY = 0.995000005`, `DEATH_DEFY_DECAY = 0.899999976`, `PULSAR_HARVESTER_DIMINISHED_RETURNS_MIN = 100`, `PULSAR_HARVESTER_DIMINISHED_RETURNS_MAX = 400`, `PULSAR_HARVESTER_DIMINISHED_RETURNS_CONSTANT = 1500`, `PULSAR_HARVESTER_MAX_PROCS = 399`\n\n## DamageSource\nType #315, offset `0x86e890`. Fields: 22; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Projectile = 0`, `Cannon = 1`, `Orb = 2`, `DeathRay = 3`, `BlackHole = 4`, `FlameBot = 5`, `Swamp = 6`, `LandMine = 7`, `InnerLandMine = 8`, `SmartMissile = 9`, `ChainLightning = 10`, `ChainLightningPlus = 11`, `DeathWave = 12`, `Thorn = 13`, `SecondWindBlast = 14`, `Nuke = 15`, `EnergyNet = 16`, `GuardianAttack = 17`, `Impact = 18`, `Ally = 19`, `Electron = 20`\n\n## PoolType\nType #316, offset `0x86e8dc`. Fields: 11; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Normal = 0`, `ScatterChild = 1`, `Ray = 2`, `Vampire = 3`, `Scatter = 4`, `Saboteur = 5`, `Commander = 6`, `Overcharge = 7`, `Boss = 8`, `FleetSupport = 9`\n\n## EnemyType\nType #317, offset `0x86e928`. Fields: 15; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = -1`, `Basic = 0`, `Fast = 1`, `Tank = 2`, `Boss = 3`, `Ranged = 4`, `Protector = 5`, `Vampire = 6`, `ScatterMain = 7`, `ScatterChild = 8`, `Ray = 9`, `Saboteur = 10`, `Commander = 11`, `Overcharge = 12`\n\n## FleetType\nType #318, offset `0x86e974`. Fields: 4; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `Saboteur = 0`, `Commander = 1`, `Overcharge = 2`\n\n## EnemyProjectile\nType #321, offset `0x86ea58`. Fields: 7; methods: 6; properties: 0.\nMethods: `OnEnable`, `FixedUpdate`, `OnTriggerEnter2D`, `RequestSafeDeactivate`, `CoSafeDeactivate`\nCandidate decoded constants: `BASE_SPEED = 1.89999998`\n\n## ClosestEnemyEntry\nType #591, offset `0x873a80`. Fields: 2; methods: 1; properties: 0.\nMethods: none selected\n\n## MiniBossController\nType #634, offset `0x874744`. Fields: 6; methods: 10; properties: 0.\nMethods: `Awake`, `OnDestroy`, `InitializeMiniBossSpawns`, `TryAddMiniBoss`, `GetMiniBossChance`, `GetRandomMiniBoss`, `TryParseConfigArray`, `UpdateChancesFromRemoteConfig`, `UpdateDropsFromRemoteConfig`\n\n## MiniBossSetup\nType #635, offset `0x874790`. Fields: 3; methods: 1; properties: 0.\nMethods: none selected\n\n## MiniBossSpawnEntry\nType #636, offset `0x8747dc`. Fields: 2; methods: 1; properties: 0.\nMethods: none selected\n\n## MiniBossType\nType #637, offset `0x874828`. Fields: 5; methods: 0; properties: 0.\nMethods: none selected\nCandidate decoded constants: `None = 0`, `Vampire = 1`, `Scatter = 2`, `Ray = 3`\n\n## RayMinibossController\nType #832, offset `0x87820c`. Fields: 4; methods: 6; properties: 0.\nMethods: `UpdateRayCharging`, `HandleEnemyDeath`, `RayShot`, `RayShotDestroyCoroutine`, `ClearAllParticles`\n\n## SummonPortal\nType #939, offset `0x87a1d0`. Fields: 10; methods: 11; properties: 0.\nMethods: `Initialize`, `StartPortal`, `PortalSpawnRoutine`, `SpawnRandomEnemy`, `Cleanup`, `GetRandomEnemyType`, `StopPortal`, `StartSelfDisposeTimer`, `SelfDisposeRoutine`, `FadeOutAndDestroy`\n\n## SummonPortalManager\nType #940, offset `0x87a21c`. Fields: 4; methods: 9; properties: 2.\nMethods: `Awake`, `CreatePortal`, `RemovePortal`, `StopAllPortals`, `OnDestroy`\n\n## VampireController\nType #1091, offset `0x87cef0`. Fields: 8; methods: 10; properties: 1.\nMethods: `Awake`, `RegisterVampire`, `UnregisterVampire`, `Clear`, `HandleVampireAttack`, `IsVampireDebuffActive`, `UpdateVampireParticles`\nCandidate decoded constants: `ATTACK_FREQUENCY = 0.100000001`, `DEBUFF_DURATION = 0.200000003`\n\n## VaultEnemyTile\nType #1092, offset `0x87cf3c`. Fields: 5; methods: 3; properties: 0.\nMethods: `Set`, `GetEnemyIcon`\n",
+            "binaryIdentitySha256": "8266355fab717d91b51482122b66551afc62502b0b62fd8527930962cbefe81c",
+            "metadataFormatVersion": "v39"
+          },
+          "limitations": [
+            "Metadata format v39 is not a verified game release version.",
+            "The source notes that names are not proof of runtime behavior.",
+            "The source is a repository metadata export; source type remains UNKNOWN pending attribution review."
+          ]
+        },
+        {
+          "sourceId": "SRC-GRE-AUDIT-D02-TESTACCOUNT-8991FB9B",
+          "sourceName": "GRE Audit 03 — Domain 02: Enemies",
+          "sourceType": "UNKNOWN",
+          "sourceReference": "gamesloricca-afk/SamanthaTheTower — TestAccount:GRE/AUDIT/03_domain_02_enemies.md",
+          "sourceVersion": "Audit of Assembly-CSharp.dll metadata v39",
+          "metadataFormatVersion": "v39",
+          "branchRef": "TestAccount",
+          "inspectedCommit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-29",
+          "gameVersion": null,
+          "sourceRecord": {
+            "relativePath": "audit/03_domain_02_enemies.md",
+            "rawMarkdown": "# GRE Audit 03 — Domain 02: Enemies\n\n- Audit ID: `GRE-AUDIT-D02`\n- Source: `GRE/1/02_enemies.json` and `GRE/1/02_enemies.md`\n- Source branch: `TestAccount`\n- Source binary identity: manifest SHA-256 `8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c`\n- Metadata format: v39\n- Status: **CONTENT REVIEWED; behavioral verification incomplete**\n- Changes to source files: none\n\n## 1. Domain structure\n\nThe domain contains 31 type records:\n- 21 named types;\n- 10 compiler-generated/helper records.\n\nNamed types:\n\n| Type | Fields | Methods | Properties |\n|---|---:|---:|---:|\n| BossNet | 6 | 3 | 0 |\n| BossNetHit | 2 | 3 | 0 |\n| BossProjectile | 7 | 6 | 0 |\n| DevPanelBattle1EnemyCounts | 4 | 0 | 0 |\n| DamageReductionResult | 11 | 0 | 0 |\n| Enemy | 215 | 117 | 16 |\n| DamageSource | 22 | 0 | 0 |\n| PoolType | 11 | 0 | 0 |\n| EnemyType | 15 | 0 | 0 |\n| FleetType | 4 | 0 | 0 |\n| EnemyProjectile | 7 | 6 | 0 |\n| ClosestEnemyEntry | 2 | 1 | 0 |\n| MiniBossController | 6 | 10 | 0 |\n| MiniBossSetup | 3 | 1 | 0 |\n| MiniBossSpawnEntry | 2 | 1 | 0 |\n| MiniBossType | 5 | 0 | 0 |\n| RayMinibossController | 4 | 6 | 0 |\n| SummonPortal | 10 | 11 | 0 |\n| SummonPortalManager | 4 | 9 | 2 |\n| VampireController | 8 | 10 | 1 |\n| VaultEnemyTile | 5 | 3 | 0 |\n\n## 2. Enemy identity and classification enums\n\nThe metadata directly declares these enum member names:\n\n### EnemyType\n`None`, `Basic`, `Fast`, `Tank`, `Boss`, `Ranged`, `Protector`, `Vampire`, `ScatterMain`, `ScatterChild`, `Ray`, `Saboteur`, `Commander`, `Overcharge`.\n\nCandidate decoded numeric values:\n- `None = -1`\n- `Basic = 0` through `Overcharge = 12` in the listed order.\n\n### FleetType\n`Saboteur`, `Commander`, `Overcharge`; candidate decoded values 0, 1, 2.\n\n### MiniBossType\n`None`, `Vampire`, `Scatter`, `Ray`; candidate decoded values 0, 1, 2, 3.\n\n### PoolType\n`Normal`, `ScatterChild`, `Ray`, `Vampire`, `Scatter`, `Saboteur`, `Commander`, `Overcharge`, `Boss`, `FleetSupport`; candidate decoded values 0–9.\n\n### DamageSource\nThe declared source labels are:\n`Projectile`, `Cannon`, `Orb`, `DeathRay`, `BlackHole`, `FlameBot`, `Swamp`, `LandMine`, `InnerLandMine`, `SmartMissile`, `ChainLightning`, `ChainLightningPlus`, `DeathWave`, `Thorn`, `SecondWindBlast`, `Nuke`, `EnergyNet`, `GuardianAttack`, `Impact`, `Ally`, `Electron`.\n\nCandidate decoded values are 0–20 in the listed order.\n\n**VERIFIED:** these names are declared in the metadata.\n**DECODED_CANDIDATE:** numeric assignments above are produced by the extractor's inferred primitive decoding. They are not yet independently validated.\n**NOT ESTABLISHED:** whether every enum value is used in the current live build, exact serialization compatibility, and the runtime mapping from enum values to behavior.\n\nThe coexistence of `EnemyType` and `FleetType` is evidence of two distinct classification declarations. It does not by itself prove spawn eligibility, exclusivity, or wave rules.\n\n## 3. Enemy class — central state and behavior declarations\n\n`Enemy` is the largest type in this domain: 215 fields, 117 methods, and 16 properties.\n\n### 3.1 State-field groups\n\nThe field names expose several groups of state:\n\n- **Base/current enemy state:** `enemyType`, `enemyHealth`, `enemyHealthMax`, `enemyDamage`, `enemySpeed`, `enemyArmor`, `enemyArmorMax`, `enemyMassOnActivate`, `enemyKillCash`, `enemyKillCoins`.\n- **Wave and spawn tracking:** `waveEnemySpawned`, `numWavesAlive`, spawn/activation methods, and wave callback `OnEachWave(wavesPassed)`.\n- **Enemy/fleet/boss classification and range:** flags and fields for boss, fleet, ranged, commander, overcharge, protector, melee range, wall range, and targetability.\n- **Crowd control/status:** `stunTime`, `knockbackEndTime`, `knockbackBool`, `fearedTime`, `shockStack`, `burnStack`, `burnTime`, `poisoned`, `poisonTime`, `poisonCount`, `flashbangMissChance`.\n- **UW and other system interactions:** Black Hole state, Death Wave marking/amplifier, Spotlight tracking, Chain Lightning hits, Smart Missile stack hits, Orb marks, and Ultimate Fast link state.\n- **Bot/Guardian-related state:** Flame Bot damage-reduction fields, Thunder Bot reduction/linger fields, Golden Bot/Amplify Bot-related methods, Guardian attack damage method.\n- **Hit bookkeeping:** multiple `alreadyHitBy...` flags for orbs, projectiles, thorns, Death Ray, Chain Lightning, Smart Missiles, mines, Poison Swamp, Black Hole, Chrono Field, bots, and other attacks.\n- **Lifecycle/visual state:** dying/dead flags, safe-deactivation queue/coroutine, pulse animation state, and render multipliers.\n\nThese are groupings by field names only. They do not establish which flags are mutually exclusive, how they are reset, or the order in which effects are processed.\n\n### 3.2 Method signatures that are directly recorded\n\nSelected signatures include:\n\n| Method | Recorded signature |\n|---|---|\n| `EnemyMovement` | `(float deltaTime) -> void` |\n| `EnemyUpdate` | `(float deltaTime) -> void` |\n| `GetEstimatedFuturePosition` | `(float timeInFuture) -> UnityEngine.Vector2` |\n| `CalculateDamageReductionResult` | `(double incomingDamage) -> DamageReductionResult` |\n| `ApplyDamageReductionStats` | `(DamageReductionResult result) -> void` |\n| `ApplyStun` | `(float stunDuration) -> void` |\n| `GetDiminishedNumberOfLevelReductions` | `(int totalProcs) -> int` |\n| `GetEnemyBaseDamage` | `() -> double` |\n| `GetEnemyBaseHealth` | `() -> double` |\n| `GetEnemyBaseSpeed` | `() -> float` |\n| `GetEnemyBaseMass` | `() -> float` |\n| `OnEachWave` | `(int wavesPassed) -> void` |\n| `Spawn` | `(EnemyType type, Vector3 spawnPosition, unresolved isSummon, unresolved isBossToTrackStats, unresolved isFleetSupport) -> void` |\n| `Activate` | `(EnemyType type, Vector3 spawnPosition, unresolved isSummon, unresolved isBossToTrackStats) -> void` |\n| `Kill` | `(DamageSource source, unresolved crit, unresolved superCrit) -> void` |\n\nThe unresolved parameter types must remain unresolved. Do not guess that they are booleans or another specific type based on the parameter names.\n\n### 3.3 Damage-source and bonus handlers\n\nThe metadata declares separate methods for damage/effect handling, including:\n- Cannon/projectile and ranged attacks;\n- Vampire, Saboteur, Commander, and Overcharge attacks;\n- Thorn, Orb, Death Ray, Energy Net, Smart Missile, Death Wave, Black Hole, Poison Swamp, Land Mine, Inner Land Mine, Flame Bot, Lightning, and Guardian attack damage;\n- kill and enemy death handling;\n- Golden Tower, Coin Bot, Black Hole, Orb, Bounty, Spotlight, Death Wave coin, and Death Wave cell bonus methods.\n\n**INFERRED:** the Enemy class is a shared integration point for combat damage, enemy status, and enemy-linked economy effects.\n**NOT ESTABLISHED:** exact damage formulas, order of handlers, whether named bonuses stack additively or multiplicatively, kill attribution rules, or conditions for each handler.\n\n## 4. DamageReductionResult\n\nThe struct declares 11 fields:\n- `finalDamage`\n- `chainThunderBlocked`\n- `chronoFieldBlocked`\n- `flameBotBlocked`\n- `magicOrbBlocked`\n- `primordialCollapseBlocked`\n- `defensePercentBlocked`\n- `defenseAbsoluteBlocked`\n- `bastionBlocked`\n- `bastionPoolUsed`\n- `incomingDamage`\n\n**VERIFIED:** the result record contains separate named fields for incoming/final damage and several named blocked-damage contributions.\n**INFERRED:** the result type is intended to carry a breakdown of damage reduction/absorption contributors.\n**NOT ESTABLISHED:** whether each field is always populated, the order of operations, whether values overlap, the units, caps, or the final damage equation. The metadata does not provide the implementation of `CalculateDamageReductionResult`.\n\n## 5. Mini-boss subsystem\n\n`MiniBossController` declares fields:\n- `ignoreRemoteConfig`\n- `miniBossSetups`\n- `tournamentMiniBossSetups`\n- `maxWave`\n- `miniBossDrops`\n- `miniBossSpawns`\n\nSelected method signatures:\n- `InitializeMiniBossSpawns(int seed, bool forTournament)`\n- `TryAddMiniBoss(int chance, int doubleChance, int wave)`\n- `GetMiniBossChance(int tier, int wave) -> float`\n- `GetRandomMiniBoss() -> MiniBossType`\n- `TryParseConfigArray(string key) -> Newtonsoft.Json.Linq.JArray`\n- `UpdateChancesFromRemoteConfig()`\n- `UpdateDropsFromRemoteConfig()`\n\n`MiniBossSetup` declares `scalingWaves`, `spawnChances`, and `doubleSpawnChances`.\n`MiniBossSpawnEntry` declares `miniBossType` and `secondMiniBossType`.\n\n**VERIFIED:** mini-boss setup, chance, drop, spawn, and remote-config method/field declarations exist.\n**INFERRED:** mini-boss spawning can be configured separately for tournament and non-tournament contexts, based on the field and method signatures.\n**NOT ESTABLISHED:** chance curves, randomization algorithm, wave/tier scaling, drop values, remote-config contents, or whether local defaults are used when remote configuration is absent.\n\n## 6. Other enemy-related subsystems\n\n### BossNet and projectiles\n- `BossNet` fields include `BASE_PROJECTILE_SPEED`, `MAX_TICKS`, `enemyIndex`, `projectileTarget`, and `ticksCount`; methods include `FixedUpdate` and `OnTriggerEnter2D`.\n- `BossProjectile` and `EnemyProjectile` expose enable/update/collision and safe-deactivation methods.\n- Candidate decoded values include BossNet base projectile speed 0.4 and max ticks 1500; EnemyProjectile base speed 1.9.\n\nThese names support projectile/collision subsystems, not exact projectile behavior or timing.\n\n### Ray mini-boss\n`RayMinibossController` declares `UpdateRayCharging`, `HandleEnemyDeath`, `RayShot`, and particle cleanup methods. No charge duration, targeting rule, or damage formula is established here.\n\n### Vampire controller\n`VampireController` declares attack timer/state fields, registration/unregistration methods, `HandleVampireAttack`, and `IsVampireDebuffActive`. Candidate constants are `ATTACK_FREQUENCY = 0.1` and `DEBUFF_DURATION = 0.2`.\n\nThese are decoded candidates; units and gameplay meaning are not confirmed.\n\n### Summon portals\n`SummonPortal` exposes `duration`, `spawnInterval`, active/cleanup state, and portal spawn/self-dispose routines. `SummonPortalManager` exposes active portal tracking and create/remove/stop methods.\n\n**INFERRED:** the code declares a timed portal lifecycle and enemy spawning routines.\n**NOT ESTABLISHED:** which game feature triggers a portal, spawn distribution, actual duration, or whether this system is active in normal player gameplay.\n\n### VaultEnemyTile\nThis UI-oriented type declares enemy icon/name fields, upgrade tiles, Vault IDs, and an enemy type. Its presence is a link between enemy identifiers and Vault presentation; it does not establish the Vault's effects.\n\n## 7. Candidate decoded constants\n\nAll values below are **DECODED_CANDIDATE**. The extraction script infers primitive encodings and retains raw bytes, but the manifest explicitly says units and use sites are not inferred.\n\n| Group | Candidate names and values |\n|---|---|\n| General | `RAY_SHOT_COOLDOWN = 30`; `MELEE_ATTACK_RANGE ≈ 0.3`; `NEAR_WALL_SPEED_LIMIT = 4.5` |\n| Scatter | `SCATTER_SPLITS = 4`; `SCATTER_SPLITS_ULTIMATE = 5` |\n| Size values | Basic/Fast/Ranged/Protector ≈ 0.222; Tank ≈ 0.4; Boss ≈ 0.76; Vampire/Scatter/Ray/Saboteur/Commander/Overcharge ≈ 0.55 |\n| Saboteur | `SABOTEUR_BASE_ATTACK_INTERVAL = 5`; `SABOTEUR_MAX_ATTACK_INTERVAL = 1`; `SABOTEUR_MAX_ATTACK_SPEED_AT_WAVE = 4000` |\n| Commander | Health/Mass/Speed buff ≈ 1.15; duration 0.5; pulse scale 4; speed/mass max 8; base interval 10; max interval 2; max-interval wave 4000; radius base scale ≈ 0.96 |\n| Overcharge | Charge duration 3; base attack interval 15; max interval 1; max attack-speed wave 4000; attack exponent base ≈ 1.4 |\n| Effect decay | `SPEED_ADJUSTER ≈ 0.41`; `MISS_DECAY = 0.875`; `STUN_DECAY ≈ 0.995`; `DEATH_DEFY_DECAY ≈ 0.9` |\n| Pulsar Harvester | Diminished-return min 100, max 400, constant 1500; max procs 399 |\n| Projectile | BossNet base projectile speed 0.4, max ticks 1500; EnemyProjectile base speed ≈ 1.9 |\n| Vampire | Attack frequency ≈ 0.1; debuff duration ≈ 0.2 |\n\nDo not attach units (seconds, waves, meters, multipliers, percentages) unless a separate source confirms them. Names such as `ATTACK_INTERVAL` suggest an interval but do not establish the unit or the precise timer semantics.\n\n## 8. Cross-domain relationships to investigate later\n\nThese are navigation leads, not established causal relationships:\n\n- Enemy damage handlers ↔ Combat Mechanics damage sources and reduction pipeline.\n- Enemy status fields ↔ crowd-control mechanics, Bots, Ultimate Weapons, and Guardian effects.\n- MiniBossController ↔ Battle Conditions/Tournaments and remote configuration.\n- Enemy coin/cell handlers ↔ Economy and Progression.\n- `DamageReductionResult` ↔ Main tower damage/life-saving pipeline.\n- VaultEnemyTile ↔ Vault and enemy unlock/progression UI.\n\n## 9. Audit conclusions\n\n| Claim / conclusion | Classification | Status |\n|---|---|---|\n| Domain JSON contains 31 records: 21 named and 10 generated | OBJECTIVE | VERIFIED against parsed JSON |\n| EnemyType/FleetType/MiniBossType/PoolType/DamageSource labels exist | OBJECTIVE | VERIFIED as declarations |\n| Numeric enum assignments | OBJECTIVE | DECODED_CANDIDATE |\n| Enemy declares combat, status, spawn, damage, and economy-related members | OBJECTIVE | VERIFIED as declarations |\n| DamageReductionResult records separate named damage/block fields | OBJECTIVE | VERIFIED as declarations |\n| MiniBossController exposes wave/tier chance and remote-config interfaces | OBJECTIVE | VERIFIED as declarations |\n| Candidate constants are live game values with known units | OBJECTIVE | NOT ESTABLISHED |\n| Exact damage reduction formula and effect order | OBJECTIVE | NOT ESTABLISHED |\n| Mini-boss chance/drop formulas and live config | OBJECTIVE | NOT ESTABLISHED |\n\n## 10. GKB promotion decision\n\nDo not bulk-promote this domain. It is a high-value map of enemy-related declarations, but almost all behavior and numeric interpretations require further evidence.\n\nPotential GKB-ready claims later:\n- declaration-level enemy type and damage-source catalog, preserving enum numeric values as candidates until verified;\n- existence of the `DamageReductionResult` breakdown fields;\n- existence of mini-boss chance/config interfaces;\n- existence of enemy status/effect state fields, without asserting their activation rules.\n\nAll such claims must preserve the binary hash, metadata version, type index, member name, offset/token where available, and the distinction between declaration and behavioral interpretation.\n\n## 11. Next\n\nProceed to Domain 03 — Battle Conditions. Cross-reference enemy/mini-boss details only where the domain's actual records support the connection.\n"
+          }
+        }
+      ],
+      "resolvedConflicts": [],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "8991fb9bcfbe309b4d41ec17b021886cec825e58",
+        "retrievedAt": "2026-11-29"
+      },
+      "stagingStatus": "PENDING_REVIEW"
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-D02-CAND-GRE-D02-EN-APPLYSTUN-METHOD-DECLARATION-01",
+      "decision": "APPROVE",
+      "reviewer": "gamesloricca-afk",
+      "reviewedAt": "2026-12-01",
+      "note": "APPROVE terbatas pada signature Enemy.ApplyStun(System.Single) -> System.Void. Tidak menyimpulkan unit durasi, target eligibility, diminishing returns, immunity, atau runtime invocation.",
+      "canonical": {
+        "claimId": "CLM-D02-EN-005",
+        "domain": "enemies",
+        "subject": "Enemy stun method signature",
+        "claim": "The inspected GRE metadata export declares an Enemy.ApplyStun(float stunDuration) -> void method signature.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "GRE Audit 03, section 3: Enemy class method signatures. Type #314; method ApplyStun, method index 2368, token 0x06000941, recorded offset 3153124; parameter stunDuration resolves to System.Single.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-D02-TESTACCOUNT-8991FB9B": "OTHER",
+          "SRC-GRE-AUDIT-D02-TESTACCOUNT-8991FB9B": "OTHER"
+        },
+        "limitations": [
+          "The declaration proves only that the method signature is present in the inspected metadata artifact.",
+          "It does not establish how stun is applied, duration units, eligible enemy types, diminishing returns, immunities, source attribution, or whether the method is called in live gameplay.",
+          "This candidate establishes a declaration or signature in the inspected GRE metadata artifact only; it does not establish live runtime behavior or current game-version applicability.",
+          "Metadata format v39 is not a verified game release version; applicable game version remains unknown.",
+          "No native method body or call graph is present in the checked-in GRE artifacts."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  }
+}
