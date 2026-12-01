@@ -1,0 +1,162 @@
+{
+  "claimId": "CLM-D10-SDK-091",
+  "domain": "cards-and-masteries",
+  "subject": "cardMastery.SlowAura.shorthand",
+  "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records sa# as the shorthand for SlowAura mastery.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "SDK graph node cardMastery.SlowAura; staging node index 000268; assertion 4. Raw assertion: subject=cardMastery.SlowAura, predicate=shorthand, value=\"sa#\". Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
+      "limitations": [
+        "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
+        "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
+        "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "Card Masteries",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-16",
+      "rawOrigin": "wiki",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "wiki"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This claim is limited to the named SDK Masteries assertion and its source context.",
+    "No current game build, runtime applicability, or independent gameplay verification is established."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "cardMastery.SlowAura",
+      "predicate": "shorthand",
+      "value": "sa#",
+      "provenance": {
+        "origin": "wiki",
+        "ref": "Card Masteries",
+        "verifiedAt": "2026-08-16",
+        "readAgainstVersion": "v28.3.0"
+      }
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000268-assertion-004",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000268",
+      "sourceNodeId": "cardMastery.SlowAura",
+      "sourceAssertionIndex": 3,
+      "subject": "cardMastery.SlowAura",
+      "predicate": "shorthand",
+      "value": "sa#",
+      "claimPreview": "shorthand = \"sa#\"",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": null,
+      "sourceVerificationPresent": false,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-12-01",
+        "sdkSourceReference": "Card Masteries",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-16",
+        "rawOrigin": "wiki",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "wiki"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "cardMastery.SlowAura",
+        "predicate": "shorthand",
+        "value": "sa#",
+        "provenance": {
+          "origin": "wiki",
+          "ref": "Card Masteries",
+          "verifiedAt": "2026-08-16",
+          "readAgainstVersion": "v28.3.0"
+        }
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
+      "claimId": "CLM-D10-SDK-091",
+      "domain": "cards-and-masteries",
+      "subject": "cardMastery.SlowAura.shorthand",
+      "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records sa# as the shorthand for SlowAura mastery.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "SDK graph node cardMastery.SlowAura; staging node index 000268; assertion 4. Raw assertion: subject=cardMastery.SlowAura, predicate=shorthand, value=\"sa#\". Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
+      "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
+        "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
+        "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
+      ],
+      "limitations": [
+        "This claim is limited to the named SDK Masteries assertion and its source context.",
+        "No current game build, runtime applicability, or independent gameplay verification is established."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
