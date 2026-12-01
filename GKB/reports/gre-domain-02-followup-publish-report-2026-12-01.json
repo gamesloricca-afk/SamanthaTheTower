@@ -1,0 +1,77 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T06:11:18.671Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 1,
+    "skipped": 5,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D02-EN-001",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-EN-001.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 1,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D02-EN-002",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-EN-002.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 2,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D02-EN-003",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-EN-003.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 3,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D02-EN-004",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-EN-004.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 4,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D02-EN-005",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-EN-005.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D02-EN-006",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-EN-006.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-EN-006",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "Enemy status and crowd-control field declarations",
+        "claim": "The inspected GRE metadata export declares the following fields on Enemy (type #314): shocked, shockStack, burnStack, burnTime, knockbackEndTime, knockbackBool, poisoned, poisonTime, poisonCount, flashbangMissChance, stunTime, fearedTime, shockwaveTime, stunEffectiveness, countedKnockback, countedStun, and countedSlow.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "0e6ee0771c25d2c25c0828f87d6e45208ce495d896cdfd44de5cdf8860bc7da1"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 315
+      }
+    }
+  ]
+}
