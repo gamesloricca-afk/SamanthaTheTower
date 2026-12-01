@@ -1,0 +1,76 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW",
+  "formatVersion": 1,
+  "sourceApprovedCount": 1,
+  "claims": [
+    {
+      "claimId": "CLM-D03-BC-003",
+      "domain": "battle-conditions",
+      "subject": "Official v28.0.0 Overheat unlock and tournament conditions",
+      "claim": "In v28.0.0, clearing Wave 4500 on any Tier reveals the Overheat button. Normal-tier Enemy Skip Decay Overheat activates at a later defined wave. Tournament Overheat is shown in the Heat panel and includes Damage Decay (Tower Damage reduced every 10 waves), Health Decay (Tower Health reduced every 10 waves), More Fleets (one additional Fleet every 100 waves), and More Elites (one additional Elite every 5 waves).",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "VERIFIED",
+      "applicableGameVersion": "v28.0.0",
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OFFICIAL",
+          "sourceName": "Tech Tree Games — v28.0.0 Patch Notes",
+          "sourceReference": "https://techtreegames.zendesk.com/hc/en-us/articles/50090926690715-v28-0-0-Patch-Notes-2026-04-07",
+          "sourceVersion": "v28.0.0",
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": "2026-04-07",
+          "retrievedAt": "2026-12-01",
+          "evidence": "Official notes describe Wave 4500 Overheat panel reveal, later normal-tier Enemy Skip Decay activation, and four tournament-only conditions: Damage Decay every 10 waves, Health Decay every 10 waves, an additional Fleet every 100 waves, and an additional Elite every 5 waves.",
+          "limitations": [
+            "Historical release-note evidence only; later versions are not inferred."
+          ]
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "Created from an explicitly reviewed external source evidence envelope.",
+        "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+        "Version-scoped to v28.0.0; does not assert later-version behavior or the current live condition catalogue."
+      ],
+      "sourceRecord": {
+        "sourceEvidenceEnvelope": {
+          "formatVersion": 1,
+          "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+          "source": {
+            "sourceType": "OFFICIAL",
+            "sourceName": "Tech Tree Games — v28.0.0 Patch Notes",
+            "sourceReference": "https://techtreegames.zendesk.com/hc/en-us/articles/50090926690715-v28-0-0-Patch-Notes-2026-04-07",
+            "sourceVersion": "v28.0.0",
+            "publicationDate": "2026-04-07",
+            "retrievedAt": "2026-12-01",
+            "evidence": "Official notes describe Wave 4500 Overheat panel reveal, later normal-tier Enemy Skip Decay activation, and four tournament-only conditions: Damage Decay every 10 waves, Health Decay every 10 waves, an additional Fleet every 100 waves, and an additional Elite every 5 waves.",
+            "limitations": [
+              "Historical release-note evidence only; later versions are not inferred."
+            ]
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewedAt": "2026-12-01",
+          "canonical": {
+            "claimId": "CLM-D03-BC-003",
+            "domain": "battle-conditions",
+            "subject": "Official v28.0.0 Overheat unlock and tournament conditions",
+            "claim": "In v28.0.0, clearing Wave 4500 on any Tier reveals the Overheat button. Normal-tier Enemy Skip Decay Overheat activates at a later defined wave. Tournament Overheat is shown in the Heat panel and includes Damage Decay (Tower Damage reduced every 10 waves), Health Decay (Tower Health reduced every 10 waves), More Fleets (one additional Fleet every 100 waves), and More Elites (one additional Elite every 5 waves).",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "VERIFIED",
+            "applicableGameVersion": "v28.0.0",
+            "evidence": "Official Tech Tree Games v28.0.0 release notes, Overheat section.",
+            "limitations": [
+              "Version-scoped to v28.0.0; does not assert later-version behavior or the current live condition catalogue."
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
