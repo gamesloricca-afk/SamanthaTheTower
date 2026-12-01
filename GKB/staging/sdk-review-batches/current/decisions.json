@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
   "formatVersion": 1,
-  "domain": "vault",
+  "domain": "economy-and-progression",
   "sdk": {
     "package": "thetowersdk",
     "version": "0.14.1",
@@ -12,169 +12,1739 @@
     "repository": "TmRxJD/TheTowerSDK",
     "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
     "packageVersion": "0.14.1",
-    "graphSnapshot": "SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0"
+    "graphArtifactRun": 46086705620,
+    "graphSnapshot": "SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0",
+    "sourceFiles": [
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/resource-drops-coin-generator-modules.test.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/coins-per-hour.test.ts"
+    ]
   },
   "reconciliation": {
-    "sourceAssertions": 22,
-    "semanticallyReviewedCandidateApprovalsBlockedByRepositoryContract": 17,
-    "duplicateOrSubjectReview": 3,
-    "unresolvedGameOrigin": 2,
-    "canonicalWritesAuthorizedByCurrentValidator": 0
+    "sourceAssertions": 55,
+    "approvedNew": 53,
+    "deferred": 2,
+    "exactDuplicate": 2,
+    "conflict": 0,
+    "unresolvedGameOrigin": 0
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000230-assertion-001",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000106-assertion-001",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-001",
+        "domain": "economy-and-progression",
+        "subject": "roundKillVolume.namedInputCount",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `roundKillVolume.namedInputCount` = `8`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000106-assertion-001 records roundKillVolume.namedInputCount=8. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000230-assertion-002",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000106-assertion-002",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-002",
+        "domain": "economy-and-progression",
+        "subject": "roundKillVolume.shippedModelUndercountsKills",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `roundKillVolume.shippedModelUndercountsKills` = `false`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000106-assertion-002 records roundKillVolume.shippedModelUndercountsKills=false. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000230-assertion-003",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000106-assertion-003",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-003",
+        "domain": "economy-and-progression",
+        "subject": "roundKillVolume.perEnemyCoinWeightIsMeasured",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `roundKillVolume.perEnemyCoinWeightIsMeasured` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000106-assertion-003 records roundKillVolume.perEnemyCoinWeightIsMeasured=true. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000230-assertion-004",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000106-assertion-004",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-004",
+        "domain": "economy-and-progression",
+        "subject": "roundKillVolume.enemiesPerSpawnTickIsCalibratedNotDerived",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `roundKillVolume.enemiesPerSpawnTickIsCalibratedNotDerived` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000106-assertion-004 records roundKillVolume.enemiesPerSpawnTickIsCalibratedNotDerived=true. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000230-assertion-005",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000106-assertion-005",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-005",
+        "domain": "economy-and-progression",
+        "subject": "roundKillVolume.skippedWavesSpawnEnemies",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `roundKillVolume.skippedWavesSpawnEnemies` = `false`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000106-assertion-005 records roundKillVolume.skippedWavesSpawnEnemies=false. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000231-assertion-001",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000107-assertion-001",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-006",
+        "domain": "economy-and-progression",
+        "subject": "economy.cashPerKill.resumeWaveMultiplier",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `economy.cashPerKill.resumeWaveMultiplier` = `0`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000107-assertion-001 records economy.cashPerKill.resumeWaveMultiplier=0. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000231-assertion-002",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000107-assertion-002",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SAME_SUBJECT_REVIEW — aggregate tierKeyMultiples=1/2/4 repeats the three separately represented per-tier multiples; preserve the wiki aggregate as supporting context, not a separate canonical claim."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-007",
+        "domain": "economy-and-progression",
+        "subject": "economy.cashPerKill.enemyBalanceMultipliesCashOnly",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `economy.cashPerKill.enemyBalanceMultipliesCashOnly` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000107-assertion-002 records economy.cashPerKill.enemyBalanceMultipliesCashOnly=true. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000232-assertion-001",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000107-assertion-003",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-008",
+        "domain": "economy-and-progression",
+        "subject": "economy.cashPerKill.termsSharedWithCoinChain",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `economy.cashPerKill.termsSharedWithCoinChain` = `1`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000107-assertion-003 records economy.cashPerKill.termsSharedWithCoinChain=1. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000232-assertion-002",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000107-assertion-004",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SAME_SUBJECT_REVIEW — this assertion is attached to vault.harmonyTree but derives from VAULT_SINGLE_LEVEL_POWER_NODES (Power tree); the subject assignment needs correction before canonical promotion."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-009",
+        "domain": "economy-and-progression",
+        "subject": "economy.cashPerKill.cashChipBenefitIndex",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `economy.cashPerKill.cashChipBenefitIndex` = `23`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000107-assertion-004 records economy.cashPerKill.cashChipBenefitIndex=23. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000233-assertion-001",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000107-assertion-005",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-010",
+        "domain": "economy-and-progression",
+        "subject": "economy.cashPerKill.bountyChipBenefitIndex",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `economy.cashPerKill.bountyChipBenefitIndex` = `0`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000107-assertion-005 records economy.cashPerKill.bountyChipBenefitIndex=0. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000233-assertion-002",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000108-assertion-001",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "INSUFFICIENT_EVIDENCE — source origin `game` remains unresolved by the Samantha SDK origin registry; do not map or promote the game-constant comparison."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-011",
+        "domain": "economy-and-progression",
+        "subject": "economy.waveSkipRoll.cardIndex",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `economy.waveSkipRoll.cardIndex` = `20`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000108-assertion-001 records economy.waveSkipRoll.cardIndex=20. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000233-assertion-003",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000108-assertion-002",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-012",
+        "domain": "economy-and-progression",
+        "subject": "economy.waveSkipRoll.isSeeded",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `economy.waveSkipRoll.isSeeded` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000108-assertion-002 records economy.waveSkipRoll.isSeeded=true. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000233-assertion-004",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000108-assertion-003",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-013",
+        "domain": "economy-and-progression",
+        "subject": "economy.waveSkipRoll.doubleIsSeparateRoll",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `economy.waveSkipRoll.doubleIsSeparateRoll` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000108-assertion-003 records economy.waveSkipRoll.doubleIsSeparateRoll=true. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000233-assertion-005",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000109-assertion-001",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-014",
+        "domain": "economy-and-progression",
+        "subject": "economy.killAward.allCoinTermsMultiplicative",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `economy.killAward.allCoinTermsMultiplicative` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000109-assertion-001 records economy.killAward.allCoinTermsMultiplicative=true. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000233-assertion-006",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000109-assertion-002",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "EXACT_DUPLICATE — allTiersKeyCost=4560 repeats the existing vault.keysForEveryPowerTier=4560 source fact; preserve the second assertion without creating a duplicate canonical claim."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-015",
+        "domain": "economy-and-progression",
+        "subject": "economy.killAward.cashIsAdditive",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `economy.killAward.cashIsAdditive` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000109-assertion-002 records economy.killAward.cashIsAdditive=true. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000233-assertion-007",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000109-assertion-003",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-016",
+        "domain": "economy-and-progression",
+        "subject": "economy.killAward.ultimateWeaponFactors",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `economy.killAward.ultimateWeaponFactors` = `4`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000109-assertion-003 records economy.killAward.ultimateWeaponFactors=4. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000233-assertion-008",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000110-assertion-001",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-017",
+        "domain": "economy-and-progression",
+        "subject": "economy.moduleContribution.contributionIsAdditive",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `economy.moduleContribution.contributionIsAdditive` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000110-assertion-001 records economy.moduleContribution.contributionIsAdditive=true. Raw source origin=code; raw source reference=SDK module economy model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000233-assertion-009",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000110-assertion-002",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "INSUFFICIENT_EVIDENCE — source origin `game` remains unresolved by the Samantha SDK origin registry; do not map or promote the game-constant comparison."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-018",
+        "domain": "economy-and-progression",
+        "subject": "economy.moduleContribution.economyClusterIdCount",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `economy.moduleContribution.economyClusterIdCount` = `10`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000110-assertion-002 records economy.moduleContribution.economyClusterIdCount=10. Raw source origin=code; raw source reference=SDK module economy model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000233-assertion-010",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000111-assertion-001",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-019",
+        "domain": "economy-and-progression",
+        "subject": "coinsBonusTotal.allFactorsMultiplicative",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsBonusTotal.allFactorsMultiplicative` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000111-assertion-001 records coinsBonusTotal.allFactorsMultiplicative=true. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000233-assertion-011",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000111-assertion-002",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-020",
+        "domain": "economy-and-progression",
+        "subject": "coinsBonusTotal.adBonusMultiplier",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsBonusTotal.adBonusMultiplier` = `1.5`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000111-assertion-002 records coinsBonusTotal.adBonusMultiplier=1.5. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000233-assertion-012",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000111-assertion-003",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-021",
+        "domain": "economy-and-progression",
+        "subject": "coinsBonusTotal.starterPackMultiplier",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsBonusTotal.starterPackMultiplier` = `2`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000111-assertion-003 records coinsBonusTotal.starterPackMultiplier=2. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000233-assertion-013",
+      "stagingRecordId": "sdk-graph-node-000111-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-022",
+        "domain": "economy-and-progression",
+        "subject": "coinsBonusTotal.epicPackMultiplier",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsBonusTotal.epicPackMultiplier` = `3`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000111-assertion-004 records coinsBonusTotal.epicPackMultiplier=3. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000111-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-023",
+        "domain": "economy-and-progression",
+        "subject": "coinsBonusTotal.bothPacksMultiplier",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsBonusTotal.bothPacksMultiplier` = `6`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000111-assertion-005 records coinsBonusTotal.bothPacksMultiplier=6. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000111-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-024",
+        "domain": "economy-and-progression",
+        "subject": "coinsBonusTotal.coinsCardIndex",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsBonusTotal.coinsCardIndex` = `6`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000111-assertion-006 records coinsBonusTotal.coinsCardIndex=6. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000111-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-025",
+        "domain": "economy-and-progression",
+        "subject": "coinsBonusTotal.coinsMasteryResearchIndex",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsBonusTotal.coinsMasteryResearchIndex` = `166`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000111-assertion-007 records coinsBonusTotal.coinsMasteryResearchIndex=166. Raw source origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000112-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-026",
+        "domain": "economy-and-progression",
+        "subject": "coinsPerKill.workshopBase",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsPerKill.workshopBase` = `1`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000112-assertion-001 records coinsPerKill.workshopBase=1. Raw source origin=wiki; raw source reference=Coins Per Kill Bonus; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000112-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-027",
+        "domain": "economy-and-progression",
+        "subject": "coinsPerKill.workshopStep",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsPerKill.workshopStep` = `0.01`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000112-assertion-002 records coinsPerKill.workshopStep=0.01. Raw source origin=wiki; raw source reference=Coins Per Kill Bonus; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000112-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-028",
+        "domain": "economy-and-progression",
+        "subject": "coinsPerKill.workshopMax",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsPerKill.workshopMax` = `2.49`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000112-assertion-003 records coinsPerKill.workshopMax=2.49. Raw source origin=wiki; raw source reference=Coins Per Kill Bonus; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000112-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-029",
+        "domain": "economy-and-progression",
+        "subject": "coinsPerKill.workshopLevels",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsPerKill.workshopLevels` = `149`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000112-assertion-004 records coinsPerKill.workshopLevels=149. Raw source origin=wiki; raw source reference=Coins Per Kill Bonus; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000113-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-030",
+        "domain": "economy-and-progression",
+        "subject": "roundCoinAttribution.overlappingCounterCount",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `roundCoinAttribution.overlappingCounterCount` = `10`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000113-assertion-001 records roundCoinAttribution.overlappingCounterCount=10. Raw source origin=save; raw source reference=test/playerInfo.dat, round counters; verifiedAt=2026-08-18; readAgainstVersion v28.3.0. Assertion-level sourceVerification=verified_here; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/coins-per-hour.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is an assertion derived from the SDK's sample save fixture (test/playerInfo.dat), not a user-provided live save; the sample context must not be generalized to every account."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000113-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-031",
+        "domain": "economy-and-progression",
+        "subject": "roundCoinAttribution.countersSumToTotal",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `roundCoinAttribution.countersSumToTotal` = `false`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000113-assertion-002 records roundCoinAttribution.countersSumToTotal=false. Raw source origin=save; raw source reference=test/playerInfo.dat, round counters; verifiedAt=2026-08-18; readAgainstVersion v28.3.0. Assertion-level sourceVerification=verified_here; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/coins-per-hour.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is an assertion derived from the SDK's sample save fixture (test/playerInfo.dat), not a user-provided live save; the sample context must not be generalized to every account."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000113-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-032",
+        "domain": "economy-and-progression",
+        "subject": "roundCoinAttribution.adBonusCoinMultiplier",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `roundCoinAttribution.adBonusCoinMultiplier` = `1.5`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000113-assertion-003 records roundCoinAttribution.adBonusCoinMultiplier=1.5. Raw source origin=save; raw source reference=test/playerInfo.dat, round counters; verifiedAt=2026-08-18; readAgainstVersion v28.3.0. Assertion-level sourceVerification=verified_here; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/coins-per-hour.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is an assertion derived from the SDK's sample save fixture (test/playerInfo.dat), not a user-provided live save; the sample context must not be generalized to every account."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000113-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-033",
+        "domain": "economy-and-progression",
+        "subject": "roundCoinAttribution.adBonusCounterShareOfTotal",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `roundCoinAttribution.adBonusCounterShareOfTotal` = `0.33333333333333337`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000113-assertion-004 records roundCoinAttribution.adBonusCounterShareOfTotal=0.33333333333333337. Raw source origin=save; raw source reference=test/playerInfo.dat, round counters; verifiedAt=2026-08-18; readAgainstVersion v28.3.0. Assertion-level sourceVerification=verified_here; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/coins-per-hour.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is an assertion derived from the SDK's sample save fixture (test/playerInfo.dat), not a user-provided live save; the sample context must not be generalized to every account."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000113-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-034",
+        "domain": "economy-and-progression",
+        "subject": "roundCoinAttribution.adBonusAppliesToFetchedCoins",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `roundCoinAttribution.adBonusAppliesToFetchedCoins` = `false`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000113-assertion-005 records roundCoinAttribution.adBonusAppliesToFetchedCoins=false. Raw source origin=save; raw source reference=test/playerInfo.dat, round counters; verifiedAt=2026-08-18; readAgainstVersion v28.3.0. Assertion-level sourceVerification=verified_here; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/coins-per-hour.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is an assertion derived from the SDK's sample save fixture (test/playerInfo.dat), not a user-provided live save; the sample context must not be generalized to every account."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000113-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-035",
+        "domain": "economy-and-progression",
+        "subject": "roundCoinAttribution.fetchedCoinsIncludedInRoundTotal",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `roundCoinAttribution.fetchedCoinsIncludedInRoundTotal` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000113-assertion-006 records roundCoinAttribution.fetchedCoinsIncludedInRoundTotal=true. Raw source origin=save; raw source reference=test/playerInfo.dat, round counters; verifiedAt=2026-08-18; readAgainstVersion v28.3.0. Assertion-level sourceVerification=verified_here; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/coins-per-hour.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is an assertion derived from the SDK's sample save fixture (test/playerInfo.dat), not a user-provided live save; the sample context must not be generalized to every account."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000115-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-036",
+        "domain": "economy-and-progression",
+        "subject": "coinsPerWave.paidPerWaveRegardlessOfKills",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsPerWave.paidPerWaveRegardlessOfKills` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000115-assertion-001 records coinsPerWave.paidPerWaveRegardlessOfKills=true. Raw source origin=wiki; raw source reference=Coins Per Wave; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000115-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-037",
+        "domain": "economy-and-progression",
+        "subject": "coinsPerWave.independentOfCoinsPerKill",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsPerWave.independentOfCoinsPerKill` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000115-assertion-002 records coinsPerWave.independentOfCoinsPerKill=true. Raw source origin=wiki; raw source reference=Coins Per Wave; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000116-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-038",
+        "domain": "economy-and-progression",
+        "subject": "cashBonus.multipliesCashNotCoins",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `cashBonus.multipliesCashNotCoins` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000116-assertion-001 records cashBonus.multipliesCashNotCoins=true. Raw source origin=wiki; raw source reference=Cash Bonus; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000116-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-039",
+        "domain": "economy-and-progression",
+        "subject": "cashBonus.raisesInterestRate",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `cashBonus.raisesInterestRate` = `false`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000116-assertion-002 records cashBonus.raisesInterestRate=false. Raw source origin=wiki; raw source reference=Cash Bonus; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000117-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-040",
+        "domain": "economy-and-progression",
+        "subject": "enemyBalance.spawnMultiplier",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `enemyBalance.spawnMultiplier` = `1.8`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000117-assertion-001 records enemyBalance.spawnMultiplier=1.8. Raw source origin=wiki; raw source reference=Enemy Balance; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000117-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-041",
+        "domain": "economy-and-progression",
+        "subject": "enemyBalance.raisesIncomeAndThreatTogether",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `enemyBalance.raisesIncomeAndThreatTogether` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000117-assertion-002 records enemyBalance.raisesIncomeAndThreatTogether=true. Raw source origin=wiki; raw source reference=Enemy Balance; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000118-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-042",
+        "domain": "economy-and-progression",
+        "subject": "waveSkip.incomeMultiplier",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `waveSkip.incomeMultiplier` = `1.1`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000118-assertion-001 records waveSkip.incomeMultiplier=1.1. Raw source origin=wiki; raw source reference=Wave Skip; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000118-assertion-002",
       "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "SEMANTIC REVIEW COMPLETE, PUBLICATION BLOCKED — the candidate was reviewed as a distinct SDK-source assertion, but GKB/tests/canonical-domain-claims.test.mjs explicitly requires the 22 existing GKB-VAULT-0001..0022 source records to remain decision=PENDING and canonical=null. Publishing any of these as new Vault claims makes canonical-records.test count 39 instead of 22 and fail. Do not modify the validator or overwrite the pending source records; retain the approved-candidate review in archived batch 01 until the repository's Vault publication contract is authorized and reconciled."
+      "note": "EXACT_DUPLICATE — cardIndex=20 and isSeeded=true are already represented by economy.waveSkipRoll assertions sdk-graph-node-000108-assertion-001 and -002. Preserve the second node context without duplicate canonical claims."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000118-assertion-003",
+      "decision": "DEFER",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "EXACT_DUPLICATE — cardIndex=20 and isSeeded=true are already represented by economy.waveSkipRoll assertions sdk-graph-node-000108-assertion-001 and -002. Preserve the second node context without duplicate canonical claims."
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000119-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-043",
+        "domain": "economy-and-progression",
+        "subject": "currency.gem.freeGemsPerAdvert",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `currency.gem.freeGemsPerAdvert` = `2`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000119-assertion-001 records currency.gem.freeGemsPerAdvert=2. Raw source origin=wiki; raw source reference=Currency/Gems; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000119-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-044",
+        "domain": "economy-and-progression",
+        "subject": "currency.gem.advertCooldownMinutes",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `currency.gem.advertCooldownMinutes` = `15`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000119-assertion-002 records currency.gem.advertCooldownMinutes=15. Raw source origin=wiki; raw source reference=Currency/Gems; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000119-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-045",
+        "domain": "economy-and-progression",
+        "subject": "currency.gem.incomeBoundedByRealTime",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `currency.gem.incomeBoundedByRealTime` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000119-assertion-003 records currency.gem.incomeBoundedByRealTime=true. Raw source origin=wiki; raw source reference=Currency/Gems; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000120-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-046",
+        "domain": "economy-and-progression",
+        "subject": "currency.key.spentOnTheVault",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `currency.key.spentOnTheVault` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000120-assertion-001 records currency.key.spentOnTheVault=true. Raw source origin=wiki; raw source reference=Currency/Keys; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [
+          "GKB-ECONOMY-PROGRESSION-0004"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000120-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-047",
+        "domain": "economy-and-progression",
+        "subject": "currency.key.earnedFromTournaments",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `currency.key.earnedFromTournaments` = `true`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000120-assertion-002 records currency.key.earnedFromTournaments=true. Raw source origin=wiki; raw source reference=Currency/Keys; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+        ],
+        "relatedClaims": [
+          "GKB-ECONOMY-PROGRESSION-0004"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000121-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-048",
+        "domain": "economy-and-progression",
+        "subject": "currency.definitionCount",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `currency.definitionCount` = `10`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000121-assertion-001 records currency.definitionCount=10. Raw source origin=code; raw source reference=thetowersdk/data CURRENCY_DEFINITIONS; verifiedAt=2026-08-17; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000121-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-049",
+        "domain": "economy-and-progression",
+        "subject": "currency.runOnlyCount",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `currency.runOnlyCount` = `1`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000121-assertion-002 records currency.runOnlyCount=1. Raw source origin=code; raw source reference=thetowersdk/data CURRENCY_DEFINITIONS; verifiedAt=2026-08-17; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000121-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-050",
+        "domain": "economy-and-progression",
+        "subject": "currency.accountCount",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `currency.accountCount` = `9`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000121-assertion-003 records currency.accountCount=9. Raw source origin=code; raw source reference=thetowersdk/data CURRENCY_DEFINITIONS; verifiedAt=2026-08-17; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000121-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-051",
+        "domain": "economy-and-progression",
+        "subject": "currency.cash.persistence",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `currency.cash.persistence` = `\"run-only\"`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000121-assertion-004 records currency.cash.persistence=\"run-only\". Raw source origin=code; raw source reference=thetowersdk/data CURRENCY_DEFINITIONS; verifiedAt=2026-08-17; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000121-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-052",
+        "domain": "economy-and-progression",
+        "subject": "currency.coins.persistence",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `currency.coins.persistence` = `\"account\"`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000121-assertion-005 records currency.coins.persistence=\"account\". Raw source origin=code; raw source reference=thetowersdk/data CURRENCY_DEFINITIONS; verifiedAt=2026-08-17; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000121-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D16-SDK-053",
+        "domain": "economy-and-progression",
+        "subject": "currency.moduleCurrency.coversDistinctCurrencies",
+        "claim": "TheTowerSDK 0.14.1 knowledge graph records `currency.moduleCurrency.coversDistinctCurrencies` = `2`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000121-assertion-006 records currency.moduleCurrency.coversDistinctCurrencies=2. Raw source origin=code; raw source reference=thetowersdk/data CURRENCY_DEFINITIONS; verifiedAt=2026-08-17; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+        "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is a third-party SDK model/catalog assertion; no independent live-game verification is claimed."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     }
   ]
 }
