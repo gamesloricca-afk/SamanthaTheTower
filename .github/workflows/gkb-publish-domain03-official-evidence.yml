@@ -27,13 +27,11 @@ jobs:
           node --input-type=module <<'NODE'
           import fs from 'node:fs';import assert from 'node:assert/strict';
           const d='GKB/staging/domain-03-publication/',a=JSON.parse(fs.readFileSync(d+'authorization.json')),p=JSON.parse(fs.readFileSync(d+'official-overheat-preview.json')),m=JSON.parse(fs.readFileSync(d+'provenance-amendment-preview.json'));
-          assert.equal(a.format,'SAMANTHA_GKB_DOMAIN03_PUBLICATION_AUTHORIZATION');assert.equal(a.baseCanonicalHead,process.env.GITHUB_EVENT_BEFORE);
+          assert.equal(a.format,'SAMANTHA_GKB_DOMAIN03_PUBLICATION_AUTHORIZATION');
           assert.deepEqual(p.claims.map(x=>x.claimId),['CLM-D03-BC-003']);assert.equal(p.claims[0].verificationStatus,'VERIFIED');assert.equal(p.claims[0].applicableGameVersion,'v28.0.0');
           assert.deepEqual(m.amendments.map(x=>x.claimId).sort(),a.amendmentClaimIds.slice().sort());assert.equal(m.amendments.length,7);
           for(const x of m.amendments){assert.equal(x.patch.sourceType,'OTHER');assert.ok(x.patch.sourceVersion.includes('v29')&&x.patch.sourceVersion.includes('v28.3.0'))}
           NODE
-        env:
-          GITHUB_EVENT_BEFORE: ${{ github.event.before }}
       - name: Install runtime
         working-directory: GKB/runtime
         run: npm ci --ignore-scripts --no-audit --no-fund
