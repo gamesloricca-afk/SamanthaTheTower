@@ -1,0 +1,160 @@
+{
+  "claimId": "CLM-D19-SDK-001",
+  "domain": "game-version-history",
+  "subject": "patchNotes.archive.noteCount",
+  "claim": "The pinned SDK's generated patch-note dataset contains 246 announcement records.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Official-channel patch-note archive and parser",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/patch-notes.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/generated/patch-notes.generated.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/scripts/build-patch-notes.mjs; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/scripts/ingest-patch-notes.mjs; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/patch-notes.test.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; archive range 2021-07-15 to 2026-10-15; no applicableGameVersion inferred.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "SDK assertion sdk-graph-node-000001-assertion-001 records noteCount=246. The generated PATCH_NOTES array also declares 246 notes spanning 2021-07-15 through 2026-10-15. The companion knowledge-compartment comment still says 232 notes; preserve this documentation/data mismatch.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation; these claims describe its extracted patch-note archive and parsing model, not independent verification of every underlying Discord message.",
+        "The archive's source is described by the SDK as the developers' official announcement channel; the SDK package and commit are recorded as the inspected source artifact.",
+        "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is inferred from archive dates."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/knowledge PATCH_NOTES, ingested from the official announcement channel",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-25",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "The generated dataset and assertion state 246, while the source-compartment prose comment says 232. The claim records the generated dataset count and preserves the stale-comment limitation."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "patchNotes.archive",
+      "predicate": "noteCount",
+      "value": 246,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/knowledge PATCH_NOTES, ingested from the official announcement channel",
+        "verifiedAt": "2026-08-25",
+        "readAgainstVersion": "v28.3.0"
+      }
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000001-assertion-001",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000001",
+      "sourceNodeId": "patchNotes.archive",
+      "sourceAssertionIndex": 0,
+      "subject": "patchNotes.archive",
+      "predicate": "noteCount",
+      "value": 246,
+      "claimPreview": "noteCount = 246",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": null,
+      "sourceVerificationPresent": false,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-12-01",
+        "sdkSourceReference": "thetowersdk/knowledge PATCH_NOTES, ingested from the official announcement channel",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-25",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "patchNotes.archive",
+        "predicate": "noteCount",
+        "value": 246,
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/knowledge PATCH_NOTES, ingested from the official announcement channel",
+          "verifiedAt": "2026-08-25",
+          "readAgainstVersion": "v28.3.0"
+        }
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — distinct patch-note archive/parser assertion; preserve archive-versus-game-version distinction and EXTERNAL-UNVERIFIED status.",
+      "claimId": "CLM-D19-SDK-001",
+      "domain": "game-version-history",
+      "subject": "patchNotes.archive.noteCount",
+      "claim": "The pinned SDK's generated patch-note dataset contains 246 announcement records.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "SDK assertion sdk-graph-node-000001-assertion-001 records noteCount=246. The generated PATCH_NOTES array also declares 246 notes spanning 2021-07-15 through 2026-10-15. The companion knowledge-compartment comment still says 232 notes; preserve this documentation/data mismatch.",
+      "sourceName": "TheTowerSDK 0.14.1 — Official-channel patch-note archive and parser",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/patch-notes.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/generated/patch-notes.generated.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/scripts/build-patch-notes.mjs; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/scripts/ingest-patch-notes.mjs; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/patch-notes.test.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; archive range 2021-07-15 to 2026-10-15; no applicableGameVersion inferred.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; these claims describe its extracted patch-note archive and parsing model, not independent verification of every underlying Discord message.",
+        "The archive's source is described by the SDK as the developers' official announcement channel; the SDK package and commit are recorded as the inspected source artifact.",
+        "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is inferred from archive dates."
+      ],
+      "limitations": [
+        "The generated dataset and assertion state 246, while the source-compartment prose comment says 232. The claim records the generated dataset count and preserves the stale-comment limitation."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
