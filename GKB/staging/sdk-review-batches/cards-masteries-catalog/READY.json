@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "domain": "cards-and-masteries",
+  "source": {
+    "sdkPackage": "thetowersdk",
+    "sdkVersion": "0.14.1",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "exportName": "CARD_TEMPLATES",
+    "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts"
+  },
+  "batches": [
+    {
+      "id": "01",
+      "stagingFile": "staging/sdk-domain-catalogs.json",
+      "decisionsFile": "staging/sdk-review-batches/cards-masteries-catalog/decisions-01.json",
+      "previewFile": "staging/sdk-review-batches/cards-masteries-catalog/preview-01.json",
+      "reportFile": "reports/sdk-cards-masteries-catalog-publish-01.json"
+    },
+    {
+      "id": "02",
+      "stagingFile": "staging/sdk-domain-catalogs.json",
+      "decisionsFile": "staging/sdk-review-batches/cards-masteries-catalog/decisions-02.json",
+      "previewFile": "staging/sdk-review-batches/cards-masteries-catalog/preview-02.json",
+      "reportFile": "reports/sdk-cards-masteries-catalog-publish-02.json"
+    }
+  ]
+}
