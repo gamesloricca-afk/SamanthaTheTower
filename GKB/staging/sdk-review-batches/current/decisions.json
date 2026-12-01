@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
   "formatVersion": 1,
-  "domain": "formulas-and-calculations",
+  "domain": "modules",
   "sdk": {
     "package": "thetowersdk",
     "version": "0.14.1",
@@ -12,752 +12,813 @@
     "repository": "TmRxJD/TheTowerSDK",
     "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
     "packageVersion": "0.14.1",
-    "graphArtifactRun": 46086705620,
-    "graphSnapshot": "SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0",
+    "graphVersion": 3,
+    "graphGeneratedFor": "2026-10-15",
     "sourceFiles": [
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts"
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts"
     ]
   },
   "reconciliation": {
-    "sourceAssertions": 23,
-    "approvedNew": 23,
-    "deferred": 0,
+    "sourceAssertions": 24,
+    "approvedNew": 24,
     "exactDuplicate": 0,
-    "conflict": 0
+    "versionVariant": 0,
+    "sameSubjectReview": 0,
+    "potentialTextMatch": 0,
+    "conflict": 0,
+    "insufficientEvidence": 0,
+    "note": "Six module entities; four distinct catalog properties per entity. The two SDK join-integrity predicates resolvesToCatalogTemplate and typeAgreesWithCatalog are deliberately excluded as internal cross-checks, not independent game mechanics."
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000082-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000013-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-057",
-        "domain": "formulas-and-calculations",
-        "subject": "combat.chainLightningAndSmite.sharedCounterCount",
-        "claim": "The pinned TheTowerSDK model records `combat.chainLightningAndSmite.sharedCounterCount` = `4`.",
+        "claimId": "CLM-D09-SDK-003",
+        "domain": "modules",
+        "subject": "module.unique.AstralDeliverance.moduleType",
+        "claim": "The pinned SDK knowledge graph lists Astral Deliverance as a Cannon unique module.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000082-assertion-001 records combat.chainLightningAndSmite.sharedCounterCount=4. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.AstralDeliverance, predicate=moduleType, value=Cannon; raw provenance origin=wiki, ref=Modules, section=Unique Effects, verifiedAt=2026-08-16.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "The SDK model identifies four shared Chain Lightning/Smite counter fields; this does not make their contributions separable."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000082-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000013-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-058",
-        "domain": "formulas-and-calculations",
-        "subject": "combat.chainLightningAndSmite.smiteWritesTheChainLightningDamageCounter",
-        "claim": "The pinned TheTowerSDK model records `combat.chainLightningAndSmite.smiteWritesTheChainLightningDamageCounter` = `true`.",
+        "claimId": "CLM-D09-SDK-004",
+        "domain": "modules",
+        "subject": "module.unique.AstralDeliverance.initials",
+        "claim": "The pinned SDK catalog records AD as the initials for Astral Deliverance.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000082-assertion-002 records combat.chainLightningAndSmite.smiteWritesTheChainLightningDamageCounter=true. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.AstralDeliverance, predicate=initials, value=AD; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "The SDK node states the largest Chain Lightning damage counter blends Chain Lightning and Smite contributions."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000082-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000013-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-059",
-        "domain": "formulas-and-calculations",
-        "subject": "combat.chainLightningAndSmite.chainLightningOnlyCounterCount",
-        "claim": "The pinned TheTowerSDK model records `combat.chainLightningAndSmite.chainLightningOnlyCounterCount` = `2`.",
+        "claimId": "CLM-D09-SDK-005",
+        "domain": "modules",
+        "subject": "module.unique.AstralDeliverance.minRarity",
+        "claim": "The pinned SDK unique-module template for Astral Deliverance records minRarity=Epic.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000082-assertion-003 records combat.chainLightningAndSmite.chainLightningOnlyCounterCount=2. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.AstralDeliverance, predicate=minRarity, value=Epic; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is a count of counters the SDK classifies as Chain Lightning-only."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000082-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000013-assertion-006",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-060",
-        "domain": "formulas-and-calculations",
-        "subject": "combat.chainLightningAndSmite.smiteWritesTheChainLightningHitCounter",
-        "claim": "The pinned TheTowerSDK model records `combat.chainLightningAndSmite.smiteWritesTheChainLightningHitCounter` = `false`.",
+        "claimId": "CLM-D09-SDK-006",
+        "domain": "modules",
+        "subject": "module.unique.AstralDeliverance.maxRarity",
+        "claim": "The pinned SDK unique-module template for Astral Deliverance records maxRarity=Ancestral 5.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000082-assertion-004 records combat.chainLightningAndSmite.smiteWritesTheChainLightningHitCounter=false. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.AstralDeliverance, predicate=maxRarity, value=Ancestral 5; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "The SDK model distinguishes the shared damage counter from the Chain Lightning hit counter."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000082-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000014-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-061",
-        "domain": "formulas-and-calculations",
-        "subject": "combat.chainLightningAndSmite.smiteDamageScalesWithWaveHealth",
-        "claim": "The pinned TheTowerSDK model records `combat.chainLightningAndSmite.smiteDamageScalesWithWaveHealth` = `true`.",
+        "claimId": "CLM-D09-SDK-007",
+        "domain": "modules",
+        "subject": "module.unique.BeingAnnihilator.moduleType",
+        "claim": "The pinned SDK knowledge graph lists Being Annihilator as a Cannon unique module.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000082-assertion-005 records combat.chainLightningAndSmite.smiteDamageScalesWithWaveHealth=true. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.BeingAnnihilator, predicate=moduleType, value=Cannon; raw provenance origin=wiki, ref=Modules, section=Unique Effects, verifiedAt=2026-08-16.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is an SDK model assertion about Smite scaling; no independent live-game verification is claimed."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000082-assertion-006",
+      "stagingRecordId": "sdk-graph-node-000014-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-062",
-        "domain": "formulas-and-calculations",
-        "subject": "combat.chainLightningAndSmite.saveCanSeparateTheTwo",
-        "claim": "The pinned SDK save model records that the shared Chain Lightning damage counter cannot separate Chain Lightning and Smite contributions.",
+        "claimId": "CLM-D09-SDK-008",
+        "domain": "modules",
+        "subject": "module.unique.BeingAnnihilator.initials",
+        "claim": "The pinned SDK catalog records BA as the initials for Being Annihilator.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000082-assertion-006 records combat.chainLightningAndSmite.saveCanSeparateTheTwo=false. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.BeingAnnihilator, predicate=initials, value=BA; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "The SDK model says the blended save counter cannot be used to separate Chain Lightning and Smite damage."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000083-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000014-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-063",
-        "domain": "formulas-and-calculations",
-        "subject": "combat.damageAttribution.sourceCount",
-        "claim": "The pinned TheTowerSDK model records `combat.damageAttribution.sourceCount` = `14`.",
+        "claimId": "CLM-D09-SDK-009",
+        "domain": "modules",
+        "subject": "module.unique.BeingAnnihilator.minRarity",
+        "claim": "The pinned SDK unique-module template for Being Annihilator records minRarity=Epic.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000083-assertion-001 records combat.damageAttribution.sourceCount=14. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.BeingAnnihilator, predicate=minRarity, value=Epic; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is the count of per-source damage counters in the SDK's round-attribution model."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000083-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000014-assertion-006",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-064",
-        "domain": "formulas-and-calculations",
-        "subject": "combat.damageAttribution.sourcesPartitionTheTotal",
-        "claim": "The pinned TheTowerSDK model records `combat.damageAttribution.sourcesPartitionTheTotal` = `true`.",
+        "claimId": "CLM-D09-SDK-010",
+        "domain": "modules",
+        "subject": "module.unique.BeingAnnihilator.maxRarity",
+        "claim": "The pinned SDK unique-module template for Being Annihilator records maxRarity=Ancestral 5.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000083-assertion-002 records combat.damageAttribution.sourcesPartitionTheTotal=true. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.BeingAnnihilator, predicate=maxRarity, value=Ancestral 5; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "The partition statement is scoped to the SDK's damageDealtThisRound source counters, not coin counters."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000083-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000015-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-065",
-        "domain": "formulas-and-calculations",
-        "subject": "combat.damageAttribution.rendArmorIsASummand",
-        "claim": "The pinned TheTowerSDK model records `combat.damageAttribution.rendArmorIsASummand` = `false`.",
+        "claimId": "CLM-D09-SDK-011",
+        "domain": "modules",
+        "subject": "module.unique.DeathPenalty.moduleType",
+        "claim": "The pinned SDK knowledge graph lists Death Penalty as a Cannon unique module.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000083-assertion-003 records combat.damageAttribution.rendArmorIsASummand=false. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.DeathPenalty, predicate=moduleType, value=Cannon; raw provenance origin=wiki, ref=Modules, section=Unique Effects, verifiedAt=2026-08-16.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "The SDK model does not treat Rend Armor as a separate additive damage-source counter."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000083-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000015-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-066",
-        "domain": "formulas-and-calculations",
-        "subject": "combat.damageAttribution.roundFieldsWithoutThisRoundSuffix",
-        "claim": "The pinned TheTowerSDK model records `combat.damageAttribution.roundFieldsWithoutThisRoundSuffix` = `1`.",
+        "claimId": "CLM-D09-SDK-012",
+        "domain": "modules",
+        "subject": "module.unique.DeathPenalty.initials",
+        "claim": "The pinned SDK catalog records DP as the initials for Death Penalty.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000083-assertion-004 records combat.damageAttribution.roundFieldsWithoutThisRoundSuffix=1. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.DeathPenalty, predicate=initials, value=DP; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is a save-field naming detail in the SDK's round damage attribution model."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000086-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000015-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-067",
-        "domain": "formulas-and-calculations",
-        "subject": "damage.berserker.maxBonusMultiple",
-        "claim": "The pinned SDK Berserker model records a maximum bonus multiple of 7, corresponding to a +700% bonus before the separate base contribution.",
+        "claimId": "CLM-D09-SDK-013",
+        "domain": "modules",
+        "subject": "module.unique.DeathPenalty.minRarity",
+        "claim": "The pinned SDK unique-module template for Death Penalty records minRarity=Epic.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000086-assertion-001 records damage.berserker.maxBonusMultiple=7. Raw origin=wiki; raw source reference=Berserker; source-node verification=2026-08-16; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.DeathPenalty, predicate=minRarity, value=Epic; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "The node distinguishes the +700% bonus from the 8x total multiple at cap."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000086-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000015-assertion-006",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-068",
-        "domain": "formulas-and-calculations",
-        "subject": "damage.berserker.catalogDescriptionStatesTotalCap",
-        "claim": "The pinned TheTowerSDK model records `damage.berserker.catalogDescriptionStatesTotalCap` = `true`.",
+        "claimId": "CLM-D09-SDK-014",
+        "domain": "modules",
+        "subject": "module.unique.DeathPenalty.maxRarity",
+        "claim": "The pinned SDK unique-module template for Death Penalty records maxRarity=Ancestral 5.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000086-assertion-002 records damage.berserker.catalogDescriptionStatesTotalCap=true. Raw origin=code; raw source reference=SDK card catalog; independent validation not recorded; source-node verification=verified_here; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.DeathPenalty, predicate=maxRarity, value=Ancestral 5; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is a statement about the SDK card catalog description, not proof of the live card effect."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000086-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000016-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-069",
-        "domain": "formulas-and-calculations",
-        "subject": "damage.berserker.masteryRaisesCapTo",
-        "claim": "The pinned TheTowerSDK model records `damage.berserker.masteryRaisesCapTo` = `500`.",
+        "claimId": "CLM-D09-SDK-015",
+        "domain": "modules",
+        "subject": "module.unique.HavocBringer.moduleType",
+        "claim": "The pinned SDK knowledge graph lists Havoc Bringer as a Cannon unique module.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000086-assertion-003 records damage.berserker.masteryRaisesCapTo=500. Raw origin=code; raw source reference=SDK card mastery model; independent validation not recorded; source-node verification=verified_here; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.HavocBringer, predicate=moduleType, value=Cannon; raw provenance origin=wiki, ref=Modules, section=Unique Effects, verifiedAt=2026-08-16.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "The value is preserved in the SDK mastery model; do not infer a unit or game-version scope beyond the source assertion."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000086-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000016-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-070",
-        "domain": "formulas-and-calculations",
-        "subject": "damage.berserker.masteryIsGatedOnDeathDefy",
-        "claim": "The pinned TheTowerSDK model records `damage.berserker.masteryIsGatedOnDeathDefy` = `true`.",
+        "claimId": "CLM-D09-SDK-016",
+        "domain": "modules",
+        "subject": "module.unique.HavocBringer.initials",
+        "claim": "The pinned SDK catalog records HB as the initials for Havoc Bringer.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000086-assertion-004 records damage.berserker.masteryIsGatedOnDeathDefy=true. Raw origin=code; raw source reference=SDK card mastery model; independent validation not recorded; source-node verification=verified_here; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.HavocBringer, predicate=initials, value=HB; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is a model assertion about the Berserker mastery gate."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000086-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000016-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-071",
-        "domain": "formulas-and-calculations",
-        "subject": "damage.berserker.addedOutsideTheDamageProduct",
-        "claim": "The pinned SDK Berserker model records its bonus as added outside the main damage product rather than multiplied into that product.",
+        "claimId": "CLM-D09-SDK-017",
+        "domain": "modules",
+        "subject": "module.unique.HavocBringer.minRarity",
+        "claim": "The pinned SDK unique-module template for Havoc Bringer records minRarity=Epic.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000086-assertion-005 records damage.berserker.addedOutsideTheDamageProduct=true. Raw origin=wiki; raw source reference=Berserker; source-node verification=2026-08-16; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.HavocBringer, predicate=minRarity, value=Epic; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "The SDK's node warns Berserker is additive outside the damage product, not another multiplicative factor."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000086-assertion-006",
+      "stagingRecordId": "sdk-graph-node-000016-assertion-006",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-072",
-        "domain": "formulas-and-calculations",
-        "subject": "damage.berserker.totalMultipleAtCap",
-        "claim": "The pinned SDK Berserker model records an 8x total multiple at the stated cap.",
+        "claimId": "CLM-D09-SDK-018",
+        "domain": "modules",
+        "subject": "module.unique.HavocBringer.maxRarity",
+        "claim": "The pinned SDK unique-module template for Havoc Bringer records maxRarity=Ancestral 5.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000086-assertion-006 records damage.berserker.totalMultipleAtCap=8. Raw origin=wiki; raw source reference=Berserker; source-node verification=2026-08-16; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.HavocBringer, predicate=maxRarity, value=Ancestral 5; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "The SDK node relates +700% bonus to 8x total at cap; both values are retained separately."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000087-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000017-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-073",
-        "domain": "formulas-and-calculations",
-        "subject": "damage.superTower.appliesToUltimateWeapons",
-        "claim": "The pinned SDK model records that the base Super Tower card does not apply its effect to Ultimate Weapons.",
+        "claimId": "CLM-D09-SDK-019",
+        "domain": "modules",
+        "subject": "module.unique.ShrinkRay.moduleType",
+        "claim": "The pinned SDK knowledge graph lists Shrink Ray as a Cannon unique module.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000087-assertion-001 records damage.superTower.appliesToUltimateWeapons=false. Raw origin=wiki; raw source reference=Super Tower; source-node verification=2026-08-16; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.ShrinkRay, predicate=moduleType, value=Cannon; raw provenance origin=wiki, ref=Modules, section=Unique Effects, verifiedAt=2026-08-16.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "This describes the base Super Tower card effect; mastery is represented separately."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000087-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000017-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-074",
-        "domain": "formulas-and-calculations",
-        "subject": "damage.superTower.masteryLetsItReachUltimateWeapons",
-        "claim": "The pinned SDK model records that Super Tower Mastery extends the effect to Ultimate Weapons.",
+        "claimId": "CLM-D09-SDK-020",
+        "domain": "modules",
+        "subject": "module.unique.ShrinkRay.initials",
+        "claim": "The pinned SDK catalog records SR as the initials for Shrink Ray.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000087-assertion-002 records damage.superTower.masteryLetsItReachUltimateWeapons=true. Raw origin=wiki; raw source reference=Super Tower Mastery; source-node verification=2026-08-16; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.ShrinkRay, predicate=initials, value=SR; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "This describes the mastery extension and must not be generalized to the base card effect."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000087-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000017-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-075",
-        "domain": "formulas-and-calculations",
-        "subject": "damage.superTower.ultimateWeaponBonusFactorPerCardValue",
-        "claim": "The pinned TheTowerSDK model records `damage.superTower.ultimateWeaponBonusFactorPerCardValue` = `0.35`.",
+        "claimId": "CLM-D09-SDK-021",
+        "domain": "modules",
+        "subject": "module.unique.ShrinkRay.minRarity",
+        "claim": "The pinned SDK unique-module template for Shrink Ray records minRarity=Epic.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000087-assertion-003 records damage.superTower.ultimateWeaponBonusFactorPerCardValue=0.35. Raw origin=code; raw source reference=SUPER_TOWER_UW_BONUS_FACTOR; source-node verification=2026-10-15; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.ShrinkRay, predicate=minRarity, value=Epic; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is the SDK's factor per card value in its mastery route."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000128-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000017-assertion-006",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-076",
-        "domain": "formulas-and-calculations",
-        "subject": "enemy.damageOrder.levelReductionPrecedesHealthSubtraction",
-        "claim": "The pinned SDK enemy-damage model records `levelReductionPrecedesHealthSubtraction` = `true`, while explicitly warning that it does not certify a universal execution order for every hit.",
+        "claimId": "CLM-D09-SDK-022",
+        "domain": "modules",
+        "subject": "module.unique.ShrinkRay.maxRarity",
+        "claim": "The pinned SDK unique-module template for Shrink Ray records maxRarity=Ancestral 5.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-00128-assertion-001 records enemy.damageOrder.levelReductionPrecedesHealthSubtraction=true. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.ShrinkRay, predicate=maxRarity, value=Ancestral 5; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "The parent node explicitly warns that the SDK does not certify one universal execution order for every hit."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000128-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000018-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-077",
-        "domain": "formulas-and-calculations",
-        "subject": "enemy.damageOrder.secondaryEffectsFollowKill",
-        "claim": "The pinned SDK enemy-damage model records `secondaryEffectsFollowKill` = `true`, while explicitly warning that it does not certify a universal execution order for every hit.",
+        "claimId": "CLM-D09-SDK-023",
+        "domain": "modules",
+        "subject": "module.unique.AmplifyingStrike.moduleType",
+        "claim": "The pinned SDK knowledge graph lists Amplifying Strike as a Cannon unique module.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-00128-assertion-002 records enemy.damageOrder.secondaryEffectsFollowKill=true. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.AmplifyingStrike, predicate=moduleType, value=Cannon; raw provenance origin=wiki, ref=Modules, section=Unique Effects, verifiedAt=2026-08-16.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "The assertion is scoped to the SDK's modeled path; conditional effects may be absent on a particular hit."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000129-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000018-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-078",
-        "domain": "formulas-and-calculations",
-        "subject": "enemy.damageAndKill.damageCanReduceWaveLevel",
-        "claim": "The pinned TheTowerSDK model records `enemy.damageAndKill.damageCanReduceWaveLevel` = `true`.",
+        "claimId": "CLM-D09-SDK-024",
+        "domain": "modules",
+        "subject": "module.unique.AmplifyingStrike.initials",
+        "claim": "The pinned SDK catalog records AS as the initials for Amplifying Strike.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-00129-assertion-001 records enemy.damageAndKill.damageCanReduceWaveLevel=true. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.AmplifyingStrike, predicate=initials, value=AS; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "The SDK separates enemy damage, level reductions, and kill rewards; damage does not itself prove a kill."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000129-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000018-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — formula, damage attribution, or modeled enemy-damage assertion; retain source context and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-079",
-        "domain": "formulas-and-calculations",
-        "subject": "enemy.damageAndKill.levelReductionsDiminish",
-        "claim": "The pinned TheTowerSDK model records `enemy.damageAndKill.levelReductionsDiminish` = `true`.",
+        "claimId": "CLM-D09-SDK-025",
+        "domain": "modules",
+        "subject": "module.unique.AmplifyingStrike.minRarity",
+        "claim": "The pinned SDK unique-module template for Amplifying Strike records minRarity=Epic.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-00129-assertion-002 records enemy.damageAndKill.levelReductionsDiminish=true. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; source-node verification=unverified; readAgainstVersion v28.3.0. The claim preserves the SDK model and does not independently verify live-game behavior.",
-        "sourceName": "TheTowerSDK 0.14.1 — Damage formulas, combat attribution and enemy damage model",
+        "evidence": "The graph assertion records subject=module.unique.AmplifyingStrike, predicate=minRarity, value=Epic; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/enemies.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its pinned damage, enemy-order, and save-attribution models.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned.",
-          "All SDK code/wiki assertions remain EXTERNAL-UNVERIFIED and are not promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is an SDK model assertion about diminishing level reductions, not independent live-game verification."
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000018-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D09-SDK-026",
+        "domain": "modules",
+        "subject": "module.unique.AmplifyingStrike.maxRarity",
+        "claim": "The pinned SDK unique-module template for Amplifying Strike records maxRarity=Ancestral 5.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The graph assertion records subject=module.unique.AmplifyingStrike, predicate=maxRarity, value=Ancestral 5; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+          "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+          "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+          "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
         ],
         "relatedClaims": [],
         "relationships": []
