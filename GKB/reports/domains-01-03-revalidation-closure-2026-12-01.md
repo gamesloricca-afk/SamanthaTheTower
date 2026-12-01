@@ -3,7 +3,7 @@
 - **Review date:** 2026-12-01
 - **Repository:** `gamesloricca-afk/SamanthaTheTower`
 - **Canonical branch:** `GKB`
-- **GKB HEAD inspected before this report:** `4251834d36770aa76a611f2a69cd13535a2302fc`
+- **GKB HEAD at the prior revalidation snapshot:** `4251834d36770aa76a611f2a69cd13535a2302fc`
 - **GRE source branch / HEAD:** `TestAccount` / `d1918c66c4a2d88656800515ef648124816680ec`
 - **Supporting SDK:** `thetowersdk@0.14.1`
 - **SDK commit:** `9a95672578fa064d71ddd54fad2ce5027a310b3a`
@@ -13,7 +13,7 @@
 | Domain | Canonical claims | Review result | Decision |
 |---|---:|---|---|
 | D01 — Game Fundamentals | 2,362 | 42 atomic SDK assertions disposed; 20 APPROVE, 22 DEFER; 2 GRE declarations published | **CLOSED WITH DOCUMENTED EVIDENCE GAPS** |
-| D02 — Enemies | 1,393 | 121 SDK assertions disposed; 101 APPROVE, 20 DEFER; 5 GRE declarations published and 1 GRE candidate deferred | **CLOSED WITH DOCUMENTED EVIDENCE GAPS** |
+| D02 — Enemies | 1,394 | 121 SDK assertions disposed; 101 APPROVE, 20 DEFER; 5 GRE declarations published and 1 GRE candidate deferred | **CLOSED WITH DOCUMENTED EVIDENCE GAPS** |
 | D03 — Battle Conditions | 34 | 46 SDK assertions disposed; 31 APPROVE, 15 DEFER; 2 GRE declarations published, 2 GRE candidates deferred, 1 official v28.0.0 claim published | **CLOSED WITH DOCUMENTED EVIDENCE GAPS** |
 
 This register supersedes earlier staging summaries and review notes that still show a pending or open state. Those files remain as historical records of their original review checkpoints; their earlier status is not the current domain disposition.
@@ -50,22 +50,25 @@ Canonical directory: `GKB/domains/game-fundamentals/claims/`
 
 Canonical directory: `GKB/domains/enemies/claims/`
 
-- Persisted claims: **1,393**
-  - 5 GRE claims: `CLM-D02-EN-001`–`CLM-D02-EN-005`
+- Persisted claims: **1,394**
+  - 6 GRE claims: `CLM-D02-EN-001`–`CLM-D02-EN-006`
   - 101 SDK claims: `CLM-D02-SDK-EN-001`–`CLM-D02-SDK-EN-101`
   - 1,287 pre-existing canonical claims.
-- GRE review log: 6 decisions — **5 APPROVE, 1 DEFER**. The deferred DamageReductionResult declaration is already represented by `CLM-D04-DR-006`; it was not duplicated.
+- GRE review log: 7 decisions — **6 APPROVE, 1 DEFER**. The additional approved declaration is `CLM-D02-EN-006`. The deferred DamageReductionResult declaration is already represented by `CLM-D04-DR-006`; it was not duplicated.
 - GRE publication reports:
   - `GKB/reports/gre-domain-02-publish-report.json`: 3 created.
   - `GKB/reports/gre-domain-02-publish-report-2026-12-01.json`: 2 created, 3 skipped, 0 rejected.
+  - `GKB/reports/gre-domain-02-followup-publish-report-2026-12-01.json`: 1 created (`CLM-D02-EN-006`), 5 skipped, 0 rejected.
 - SDK review batches 01–04 plus final-review contain 121 unique decisions: **101 APPROVE, 20 DEFER, 0 REJECT, 0 PENDING**.
-- The 101 approved SDK claims are present in the canonical directory. The 20 deferred assertions have explicit reasons in `GKB/staging/sdk-review-batches/batches/domain-02-enemies-final-review.json`.
+- The 101 approved SDK claims are present in the canonical directory.
+- `CLM-D02-EN-006` records 17 Enemy status/crowd-control field declarations (`shocked`, `shockStack`, `burnStack`, `burnTime`, `knockbackEndTime`, `knockbackBool`, `poisoned`, `poisonTime`, `poisonCount`, `flashbangMissChance`, `stunTime`, `fearedTime`, `shockwaveTime`, `stunEffectiveness`, `countedKnockback`, `countedStun`, `countedSlow`). The claim is VERIFIED only as a GRE metadata declaration; field types are unresolved and no runtime behavior, units, effect eligibility, stacking, or order is asserted. The 20 deferred assertions have explicit reasons in `GKB/staging/sdk-review-batches/batches/domain-02-enemies-final-review.json`.
 - GRE structural inventory: 31 type records (21 named, 10 generated/helper), 387 fields, 244 methods, 37 properties. The inventory is complete for the inspected JSON artifact.
 
 ### Remaining gaps and conflicts retained
 
 - The metadata export establishes declarations and signatures, not runtime execution. Enemy growth curves, attack cadence, stun eligibility/duration/decay/immunity, damage formulas/order, mini-boss chance/drop curves, remote-config values, and spawn distributions remain unestablished without method-body, configuration, or reproducible runtime evidence.
 - The structural inventory records 103 decoded constant candidates. These values and units are not promoted to verified mechanics.
+- The four GKB-ready declaration categories identified in the GRE audit have now been dispositioned: enemy type and damage-source labels, MiniBossController declarations, and Enemy status/effect fields are persisted; DamageReductionResult fields remain deferred because the same subject is already represented by `CLM-D04-DR-006`.
 - GRE field type references are unresolved in the export (0/387 resolved); unresolved method parameter references remain unresolved rather than guessed.
 - Fleet Thorns resistance disagreement remains preserved. The canonical SDK claim `CLM-D02-SDK-EN-090` remains `CONFLICTING`; no source is selected as the winner.
 - Cross-domain identifiers and catalog-only flags remain deferred rather than being forced into Enemies.
@@ -76,7 +79,7 @@ Canonical directory: `GKB/domains/enemies/claims/`
 - Its workflow verifies five GRE claims, 101 SDK claims, the Enemies domain search result count of 1,393, and the Fleet Thorns conflicting status.
 - The older GRE evidence README and staging manifest retain their original checkpoint content. Their statements that only three GRE claims were published or that later candidates were unpublished are historical and superseded by the reports and canonical tree above.
 
-**Decision:** D02 is closed for the inspected source snapshots. No further claim is promoted from the reviewed candidate set: the remaining metadata-only observations either duplicate existing claims, belong to another domain, are catalog/internal bookkeeping, or lack evidence to support a gameplay claim. New implementation evidence, independent measurements, or a later pinned SDK/game snapshot may reopen the domain.
+**Decision:** D02 is closed for the inspected source snapshots. All declaration-level candidates identified as GKB-ready in GRE Audit 03 have now been either published or explicitly deferred as a cross-domain duplicate. No additional distinct declaration candidate remains eligible from this reviewed source set. The remaining gameplay questions require method bodies, live configuration, independent measurements, or runtime evidence. New implementation evidence, independent measurements, or a later pinned SDK/game snapshot may reopen the domain.
 
 ## 4. D03 — Battle Conditions
 
@@ -124,4 +127,4 @@ At the pre-report GKB HEAD `4251834d36770aa76a611f2a69cd13535a2302fc`:
 
 No additional claim from the reviewed and approved candidate sets is awaiting publication. Deferred, conflicting, cross-domain, duplicate, and insufficient-evidence items remain preserved with their original provenance and context. Reopen a domain only when new independent evidence, a new GRE source snapshot, or a separately pinned SDK/game version materially changes the evidence base.
 
-Net new canonical claims from this revalidation register: **0**. This report records review/closure state; it does not fabricate additional game knowledge.
+Net new canonical claims from this revalidation cycle: **+1** (`CLM-D02-EN-006`). The report records the final reviewed state; no unsupported gameplay behavior is added.
