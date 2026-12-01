@@ -25,7 +25,7 @@ jobs:
       - name: Checkout extension branch
         uses: actions/checkout@v5
         with:
-          ref: sdk-catalog-ingestion-extension
+          ref: ${{ github.ref_name }}
       - name: Setup Node.js
         uses: actions/setup-node@v5
         with:
