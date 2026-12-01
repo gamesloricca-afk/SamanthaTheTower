@@ -1,0 +1,106 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T01:34:12.838Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 4,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-011",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-011.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-011",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE ChoicesType #775 decoded numeric enum candidates",
+        "claim": "The GRE export records the following decoded numeric candidates for ChoicesType (#775): FirstPerk=0 (raw bytes 00), TradeOff=1 (raw bytes 02), BanPerks=2 (raw bytes 04), and AutoPick=3 (raw bytes 06). Each field record labels its value DECODED_CANDIDATE and uses the candidate compressed signed int32 decoder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "a4060878a3c5d7455532e9877498f25ca6f8fb22f259136f70ef5835b555954a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-012",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-012.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-012",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks type #778 property getter return signatures",
+        "claim": "The GRE metadata records the following getter signatures for properties on Perks type #778: get_PerkOptionQuantity():System.Int32 (method index 6821), get_LastWaveToPick():System.Int32 (6822), get_NextWaveToPick():System.Int32 (6823), and get_AllPerksMaxed():System.Boolean (6824).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "8a47c776ff7a59cfd10d8cca3dc67e90be78973ef1149b4e2844b0b79518df37"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-013",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-013.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-013",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE PerkPick type #779 property accessor signatures",
+        "claim": "The GRE metadata records get_Wave():System.Int32 (method index 6868) and set_Wave(value:System.Int32):System.Void (6869) for the Wave property on PerkPick type #779. It records get_Perk():System.Int32 (6870) and set_Perk(value:System.Int32):System.Void (6871) for the Perk property.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "11e1592e6e2d9eeb9878fe0176b261b85c393f746d0bde59d8dad4a5e7f48447"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 9
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-014",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-014.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-014",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks type #778 selected choice and auto-pick method signatures",
+        "claim": "The GRE metadata records these selected method signatures on Perks type #778: UpdatePerksDescription(forNewPerk:System.Boolean):System.Void; ChoicesPanelUpdate(type:ChoicesType):System.Void; AssignRandomUWByIndex(unlockedUWIndex:System.Int32):System.Void; SelectOption(option:System.Int32):System.Void; SelectPerkInChoices(index:System.Int32):System.Void; RemovePerkInSlot(slotIndex:System.Int32):System.Void; AutoPickOrderUp(index:System.Int32):System.Void; and AutoPickOrderDown(index:System.Int32):System.Void.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "44934fa55eaf4a788304fbe8e6033a618de728122fd70e4ebf7812e6e0081558"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "format": "SAMANTHA_GKB_REVIEW_QUEUE",
+  "formatVersion": 1,
+  "records": [
+    {
+      "stagingRecordId": "GRE-2b27d818e7f02bbe214cda84",
+      "recordKind": "GRE_CLAIM",
+      "sourceSubject": "GRE ChoicesType #775 decoded numeric enum candidates",
+      "sourcePredicate": null,
+      "sourceValue": "The GRE export records the following decoded numeric candidates for ChoicesType (#775): `FirstPerk=0` (raw bytes `00`), `TradeOff=1` (raw bytes `02`), `BanPerks=2` (raw bytes `04`), and `AutoPick=3` (raw bytes `06`). Each field record labels its value `DECODED_CANDIDATE` and uses the candidate compressed signed int32 decoder.",
+      "sourceVerification": "`HYPOTHESIS (decoded metadata candidates only)`",
+      "decision": "PENDING",
+      "canonical": null,
+      "sourceContext": {
+        "recordKind": "GRE_CLAIM",
+        "sourceClaimId": "CLM-D13-GRE-011",
+        "domainSourceLabel": "`Perks`",
+        "domainCandidate": "perks",
+        "domainCandidates": [
+          "perks"
+        ],
+        "domainLabel": "13 Perks",
+        "subject": "GRE ChoicesType #775 decoded numeric enum candidates",
+        "claimText": "The GRE export records the following decoded numeric candidates for ChoicesType (#775): `FirstPerk=0` (raw bytes `00`), `TradeOff=1` (raw bytes `02`), `BanPerks=2` (raw bytes `04`), and `AutoPick=3` (raw bytes `06`). Each field record labels its value `DECODED_CANDIDATE` and uses the candidate compressed signed int32 decoder.",
+        "classificationCandidate": null,
+        "sourceVerificationLabel": "`HYPOTHESIS (decoded metadata candidates only)`",
+        "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+        "reviewStatus": "PENDING_REVIEW",
+        "sourceGameVersion": "UNKNOWN",
+        "sourceSdkVersion": null,
+        "sourceMetadataVersion": null,
+        "sourceVersionRef": "`TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39",
+        "sourcePublicationDate": "`UNKNOWN`",
+        "sourceAccessDate": "`2026-12-01`",
+        "sourceReferences": [
+          "SRC-GRE-METADATA-V39"
+        ],
+        "evidence": [
+          "`GRE/2/13_perks.json`, type record #775, fields array and each field's `default` metadata.",
+          "`GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md`, section “ChoicesType and decoded enum candidates”."
+        ],
+        "relatedSourceClaimIds": [],
+        "sourceConflictIds": [],
+        "limitations": [
+          "The numeric values remain decoded candidates, not independently confirmed runtime enum values.",
+          "The source export does not establish UI ordering, selection behavior, or released-game availability from these values.",
+          "The decoder labels and raw bytes are preserved as reported by GRE; no native binary re-decoding was performed in this ingestion.",
+          "Metadata format v39 is not a game release/build version."
+        ],
+        "unknownMetadataFields": [],
+        "sourceRecord": {
+          "relativePath": "claims/CLM-D13-GRE-011-choices-type-decoded-enum-candidates.md",
+          "rawMarkdown": "# Claim — GRE ChoicesType decoded enum candidates\n\n- Claim ID: `CLM-D13-GRE-011`\n- Domain: `Perks`\n- Subject: GRE ChoicesType #775 decoded numeric enum candidates\n- Claim type: `OBJECTIVE`\n- Verification status: `HYPOTHESIS (decoded metadata candidates only)`\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39\n- Publication/update date: `UNKNOWN`\n- Access date: `2026-12-01`\n\n## Claim content\n\nThe GRE export records the following decoded numeric candidates for ChoicesType (#775): `FirstPerk=0` (raw bytes `00`), `TradeOff=1` (raw bytes `02`), `BanPerks=2` (raw bytes `04`), and `AutoPick=3` (raw bytes `06`). Each field record labels its value `DECODED_CANDIDATE` and uses the candidate compressed signed int32 decoder.\n\n## Evidence\n\n- `GRE/2/13_perks.json`, type record #775, fields array and each field's `default` metadata.\n- `GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md`, section “ChoicesType and decoded enum candidates”.\n\n## Limitations\n\n- The numeric values remain decoded candidates, not independently confirmed runtime enum values.\n- The source export does not establish UI ordering, selection behavior, or released-game availability from these values.\n- The decoder labels and raw bytes are preserved as reported by GRE; no native binary re-decoding was performed in this ingestion.\n- Metadata format v39 is not a game release/build version.\n",
+          "parsedFields": {
+            "claimId": "CLM-D13-GRE-011",
+            "sourceDomain": "`Perks`",
+            "claimType": "`OBJECTIVE`",
+            "sourceVerificationLabel": "`HYPOTHESIS (decoded metadata candidates only)`",
+            "gameVersion": "UNKNOWN",
+            "sdkVersion": null,
+            "sourceVersionRef": "`TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39",
+            "metadataVersion": null,
+            "publicationDate": "`UNKNOWN`",
+            "accessDate": "`2026-12-01`"
+          }
+        },
+        "unresolvedSourceReferences": [],
+        "resolvedSources": [
+          {
+            "sourceId": "SRC-GRE-METADATA-V39",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 13 Perks",
+            "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+            "unknownMetadataFields": [],
+            "sourceType": "UNKNOWN",
+            "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/13_perks.json",
+            "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+            "metadataFormatVersion": "v39",
+            "branchRef": "`TestAccount`",
+            "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+            "publicationDate": null,
+            "retrievedAt": "2026-12-01",
+            "gameVersion": "UNKNOWN",
+            "license": null,
+            "limitations": [],
+            "sourceRecord": {
+              "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+              "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 13 Perks\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 13 Perks\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/13_perks.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/13_perks.json` (blob SHA `0dfbc592dec429c7ef46371d9c9a5e451a4fe5bc`)\n  - `GRE/2/13_perks.md` (blob SHA `45e6e7731c436015bfe7236637732654e89da8f9`)\n  - `GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md` (blob SHA `4d21176b864f4c448c77d3de2fdfbf0ef6302b69`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-12-01\n- Authority assessment: Direct evidence of declarations and decoded candidate records in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned. The Domain 13 structural audit records the inventory and explicitly limits decoded constants to candidate status.\n\n## What this source supports\n\n- Presence of 39 type records and their field, method, and property metadata in the Domain 13 export.\n- Exact declared type and member names, metadata indices, and the selected method signatures transcribed in the audit.\n- The exact decoded candidate values, raw bytes, and decoder labels recorded in the audit.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- Runtime execution order, numeric formulas, caps, unlock conditions, or behavior from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate defaults as verified gameplay values.\n- Treating shared Main and PlayerData declarations as Perks-exclusive or independent corroboration.\n"
+            }
+          }
+        ],
+        "sourceSnapshot": {
+          "repository": "gamesloricca-afk/SamanthaTheTower",
+          "branch": "TestAccount",
+          "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "relativePath": "claims/CLM-D13-GRE-011-choices-type-decoded-enum-candidates.md",
+          "retrievedAt": "2026-12-01"
+        },
+        "stagingId": "GRE-2b27d818e7f02bbe214cda84",
+        "stagingStatus": "PENDING_REVIEW",
+        "resolvedConflicts": [],
+        "preIngestionMatch": {
+          "incomingId": "CLM-D13-GRE-011",
+          "domainCandidates": [
+            "perks"
+          ],
+          "subject": "GRE ChoicesType #775 decoded numeric enum candidates",
+          "claim": "The GRE export records the following decoded numeric candidates for ChoicesType (#775): `FirstPerk=0` (raw bytes `00`), `TradeOff=1` (raw bytes `02`), `BanPerks=2` (raw bytes `04`), and `AutoPick=3` (raw bytes `06`). Each field record labels its value `DECODED_CANDIDATE` and uses the candidate compressed signed int32 decoder.",
+          "applicableGameVersion": null,
+          "fingerprintByDomain": {
+            "perks": "a4060878a3c5d7455532e9877498f25ca6f8fb22f259136f70ef5835b555954a"
+          },
+          "classification": "NEW_CANDIDATE",
+          "action": "STAGE_AS_NEW",
+          "matches": [],
+          "candidateComparisons": 5
+        }
+      }
+    },
+    {
+      "stagingRecordId": "GRE-79d3cb7d60a9634453e56ebd",
+      "recordKind": "GRE_CLAIM",
+      "sourceSubject": "GRE Perks type #778 property getter return signatures",
+      "sourcePredicate": null,
+      "sourceValue": "The GRE metadata records the following getter signatures for properties on Perks type #778: `get_PerkOptionQuantity():System.Int32` (method index 6821), `get_LastWaveToPick():System.Int32` (6822), `get_NextWaveToPick():System.Int32` (6823), and `get_AllPerksMaxed():System.Boolean` (6824).",
+      "sourceVerification": "`VERIFIED (source-scoped metadata signatures only)`",
+      "decision": "PENDING",
+      "canonical": null,
+      "sourceContext": {
+        "recordKind": "GRE_CLAIM",
+        "sourceClaimId": "CLM-D13-GRE-012",
+        "domainSourceLabel": "`Perks`",
+        "domainCandidate": "perks",
+        "domainCandidates": [
+          "perks"
+        ],
+        "domainLabel": "13 Perks",
+        "subject": "GRE Perks type #778 property getter return signatures",
+        "claimText": "The GRE metadata records the following getter signatures for properties on Perks type #778: `get_PerkOptionQuantity():System.Int32` (method index 6821), `get_LastWaveToPick():System.Int32` (6822), `get_NextWaveToPick():System.Int32` (6823), and `get_AllPerksMaxed():System.Boolean` (6824).",
+        "classificationCandidate": null,
+        "sourceVerificationLabel": "`VERIFIED (source-scoped metadata signatures only)`",
+        "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+        "reviewStatus": "PENDING_REVIEW",
+        "sourceGameVersion": "UNKNOWN",
+        "sourceSdkVersion": null,
+        "sourceMetadataVersion": null,
+        "sourceVersionRef": "`TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39",
+        "sourcePublicationDate": "`UNKNOWN`",
+        "sourceAccessDate": "`2026-12-01`",
+        "sourceReferences": [
+          "SRC-GRE-METADATA-V39"
+        ],
+        "evidence": [
+          "`GRE/2/13_perks.json`, type record #778 methods array, method indices 6821–6824, and properties array linking each property to its getter method index.",
+          "`GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md`, Perks class declaration section."
+        ],
+        "relatedSourceClaimIds": [],
+        "sourceConflictIds": [],
+        "limitations": [
+          "These are metadata signatures and getter references; method bodies are not present in the export.",
+          "Return types do not establish the calculations, thresholds, or runtime conditions used by the getters.",
+          "Metadata format v39 is not a game release/build version."
+        ],
+        "unknownMetadataFields": [],
+        "sourceRecord": {
+          "relativePath": "claims/CLM-D13-GRE-012-perks-property-getter-signatures.md",
+          "rawMarkdown": "# Claim — GRE Perks property getter signatures\n\n- Claim ID: `CLM-D13-GRE-012`\n- Domain: `Perks`\n- Subject: GRE Perks type #778 property getter return signatures\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED (source-scoped metadata signatures only)`\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39\n- Publication/update date: `UNKNOWN`\n- Access date: `2026-12-01`\n\n## Claim content\n\nThe GRE metadata records the following getter signatures for properties on Perks type #778: `get_PerkOptionQuantity():System.Int32` (method index 6821), `get_LastWaveToPick():System.Int32` (6822), `get_NextWaveToPick():System.Int32` (6823), and `get_AllPerksMaxed():System.Boolean` (6824).\n\n## Evidence\n\n- `GRE/2/13_perks.json`, type record #778 methods array, method indices 6821–6824, and properties array linking each property to its getter method index.\n- `GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md`, Perks class declaration section.\n\n## Limitations\n\n- These are metadata signatures and getter references; method bodies are not present in the export.\n- Return types do not establish the calculations, thresholds, or runtime conditions used by the getters.\n- Metadata format v39 is not a game release/build version.\n",
+          "parsedFields": {
+            "claimId": "CLM-D13-GRE-012",
+            "sourceDomain": "`Perks`",
+            "claimType": "`OBJECTIVE`",
+            "sourceVerificationLabel": "`VERIFIED (source-scoped metadata signatures only)`",
+            "gameVersion": "UNKNOWN",
+            "sdkVersion": null,
+            "sourceVersionRef": "`TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39",
+            "metadataVersion": null,
+            "publicationDate": "`UNKNOWN`",
+            "accessDate": "`2026-12-01`"
+          }
+        },
+        "unresolvedSourceReferences": [],
+        "resolvedSources": [
+          {
+            "sourceId": "SRC-GRE-METADATA-V39",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 13 Perks",
+            "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+            "unknownMetadataFields": [],
+            "sourceType": "UNKNOWN",
+            "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/13_perks.json",
+            "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+            "metadataFormatVersion": "v39",
+            "branchRef": "`TestAccount`",
+            "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+            "publicationDate": null,
+            "retrievedAt": "2026-12-01",
+            "gameVersion": "UNKNOWN",
+            "license": null,
+            "limitations": [],
+            "sourceRecord": {
+              "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+              "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 13 Perks\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 13 Perks\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/13_perks.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/13_perks.json` (blob SHA `0dfbc592dec429c7ef46371d9c9a5e451a4fe5bc`)\n  - `GRE/2/13_perks.md` (blob SHA `45e6e7731c436015bfe7236637732654e89da8f9`)\n  - `GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md` (blob SHA `4d21176b864f4c448c77d3de2fdfbf0ef6302b69`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-12-01\n- Authority assessment: Direct evidence of declarations and decoded candidate records in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned. The Domain 13 structural audit records the inventory and explicitly limits decoded constants to candidate status.\n\n## What this source supports\n\n- Presence of 39 type records and their field, method, and property metadata in the Domain 13 export.\n- Exact declared type and member names, metadata indices, and the selected method signatures transcribed in the audit.\n- The exact decoded candidate values, raw bytes, and decoder labels recorded in the audit.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- Runtime execution order, numeric formulas, caps, unlock conditions, or behavior from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate defaults as verified gameplay values.\n- Treating shared Main and PlayerData declarations as Perks-exclusive or independent corroboration.\n"
+            }
+          }
+        ],
+        "sourceSnapshot": {
+          "repository": "gamesloricca-afk/SamanthaTheTower",
+          "branch": "TestAccount",
+          "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "relativePath": "claims/CLM-D13-GRE-012-perks-property-getter-signatures.md",
+          "retrievedAt": "2026-12-01"
+        },
+        "stagingId": "GRE-79d3cb7d60a9634453e56ebd",
+        "stagingStatus": "PENDING_REVIEW",
+        "resolvedConflicts": [],
+        "preIngestionMatch": {
+          "incomingId": "CLM-D13-GRE-012",
+          "domainCandidates": [
+            "perks"
+          ],
+          "subject": "GRE Perks type #778 property getter return signatures",
+          "claim": "The GRE metadata records the following getter signatures for properties on Perks type #778: `get_PerkOptionQuantity():System.Int32` (method index 6821), `get_LastWaveToPick():System.Int32` (6822), `get_NextWaveToPick():System.Int32` (6823), and `get_AllPerksMaxed():System.Boolean` (6824).",
+          "applicableGameVersion": null,
+          "fingerprintByDomain": {
+            "perks": "8a47c776ff7a59cfd10d8cca3dc67e90be78973ef1149b4e2844b0b79518df37"
+          },
+          "classification": "NEW_CANDIDATE",
+          "action": "STAGE_AS_NEW",
+          "matches": [],
+          "candidateComparisons": 11
+        }
+      }
+    },
+    {
+      "stagingRecordId": "GRE-085442cf1e790d14365997a4",
+      "recordKind": "GRE_CLAIM",
+      "sourceSubject": "GRE PerkPick type #779 property accessor signatures",
+      "sourcePredicate": null,
+      "sourceValue": "The GRE metadata records `get_Wave():System.Int32` (method index 6868) and `set_Wave(value:System.Int32):System.Void` (6869) for the `Wave` property on PerkPick type #779. It records `get_Perk():System.Int32` (6870) and `set_Perk(value:System.Int32):System.Void` (6871) for the `Perk` property.",
+      "sourceVerification": "`VERIFIED (source-scoped metadata signatures only)`",
+      "decision": "PENDING",
+      "canonical": null,
+      "sourceContext": {
+        "recordKind": "GRE_CLAIM",
+        "sourceClaimId": "CLM-D13-GRE-013",
+        "domainSourceLabel": "`Perks`",
+        "domainCandidate": "perks",
+        "domainCandidates": [
+          "perks"
+        ],
+        "domainLabel": "13 Perks",
+        "subject": "GRE PerkPick type #779 property accessor signatures",
+        "claimText": "The GRE metadata records `get_Wave():System.Int32` (method index 6868) and `set_Wave(value:System.Int32):System.Void` (6869) for the `Wave` property on PerkPick type #779. It records `get_Perk():System.Int32` (6870) and `set_Perk(value:System.Int32):System.Void` (6871) for the `Perk` property.",
+        "classificationCandidate": null,
+        "sourceVerificationLabel": "`VERIFIED (source-scoped metadata signatures only)`",
+        "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+        "reviewStatus": "PENDING_REVIEW",
+        "sourceGameVersion": "UNKNOWN",
+        "sourceSdkVersion": null,
+        "sourceMetadataVersion": null,
+        "sourceVersionRef": "`TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39",
+        "sourcePublicationDate": "`UNKNOWN`",
+        "sourceAccessDate": "`2026-12-01`",
+        "sourceReferences": [
+          "SRC-GRE-METADATA-V39"
+        ],
+        "evidence": [
+          "`GRE/2/13_perks.json`, type record #779 methods and properties arrays.",
+          "`GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md`, structural inventory and PerkPick type row."
+        ],
+        "relatedSourceClaimIds": [],
+        "sourceConflictIds": [],
+        "limitations": [
+          "The signatures describe metadata accessors only; they do not establish when or why either property is read or written.",
+          "The field type references remain unresolved in the export; this claim is limited to the accessor signatures.",
+          "Metadata format v39 is not a game release/build version."
+        ],
+        "unknownMetadataFields": [],
+        "sourceRecord": {
+          "relativePath": "claims/CLM-D13-GRE-013-perk-pick-property-accessor-signatures.md",
+          "rawMarkdown": "# Claim — GRE PerkPick property accessor signatures\n\n- Claim ID: `CLM-D13-GRE-013`\n- Domain: `Perks`\n- Subject: GRE PerkPick type #779 property accessor signatures\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED (source-scoped metadata signatures only)`\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39\n- Publication/update date: `UNKNOWN`\n- Access date: `2026-12-01`\n\n## Claim content\n\nThe GRE metadata records `get_Wave():System.Int32` (method index 6868) and `set_Wave(value:System.Int32):System.Void` (6869) for the `Wave` property on PerkPick type #779. It records `get_Perk():System.Int32` (6870) and `set_Perk(value:System.Int32):System.Void` (6871) for the `Perk` property.\n\n## Evidence\n\n- `GRE/2/13_perks.json`, type record #779 methods and properties arrays.\n- `GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md`, structural inventory and PerkPick type row.\n\n## Limitations\n\n- The signatures describe metadata accessors only; they do not establish when or why either property is read or written.\n- The field type references remain unresolved in the export; this claim is limited to the accessor signatures.\n- Metadata format v39 is not a game release/build version.\n",
+          "parsedFields": {
+            "claimId": "CLM-D13-GRE-013",
+            "sourceDomain": "`Perks`",
+            "claimType": "`OBJECTIVE`",
+            "sourceVerificationLabel": "`VERIFIED (source-scoped metadata signatures only)`",
+            "gameVersion": "UNKNOWN",
+            "sdkVersion": null,
+            "sourceVersionRef": "`TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39",
+            "metadataVersion": null,
+            "publicationDate": "`UNKNOWN`",
+            "accessDate": "`2026-12-01`"
+          }
+        },
+        "unresolvedSourceReferences": [],
+        "resolvedSources": [
+          {
+            "sourceId": "SRC-GRE-METADATA-V39",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 13 Perks",
+            "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+            "unknownMetadataFields": [],
+            "sourceType": "UNKNOWN",
+            "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/13_perks.json",
+            "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+            "metadataFormatVersion": "v39",
+            "branchRef": "`TestAccount`",
+            "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+            "publicationDate": null,
+            "retrievedAt": "2026-12-01",
+            "gameVersion": "UNKNOWN",
+            "license": null,
+            "limitations": [],
+            "sourceRecord": {
+              "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+              "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 13 Perks\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 13 Perks\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/13_perks.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/13_perks.json` (blob SHA `0dfbc592dec429c7ef46371d9c9a5e451a4fe5bc`)\n  - `GRE/2/13_perks.md` (blob SHA `45e6e7731c436015bfe7236637732654e89da8f9`)\n  - `GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md` (blob SHA `4d21176b864f4c448c77d3de2fdfbf0ef6302b69`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-12-01\n- Authority assessment: Direct evidence of declarations and decoded candidate records in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned. The Domain 13 structural audit records the inventory and explicitly limits decoded constants to candidate status.\n\n## What this source supports\n\n- Presence of 39 type records and their field, method, and property metadata in the Domain 13 export.\n- Exact declared type and member names, metadata indices, and the selected method signatures transcribed in the audit.\n- The exact decoded candidate values, raw bytes, and decoder labels recorded in the audit.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- Runtime execution order, numeric formulas, caps, unlock conditions, or behavior from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate defaults as verified gameplay values.\n- Treating shared Main and PlayerData declarations as Perks-exclusive or independent corroboration.\n"
+            }
+          }
+        ],
+        "sourceSnapshot": {
+          "repository": "gamesloricca-afk/SamanthaTheTower",
+          "branch": "TestAccount",
+          "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "relativePath": "claims/CLM-D13-GRE-013-perk-pick-property-accessor-signatures.md",
+          "retrievedAt": "2026-12-01"
+        },
+        "stagingId": "GRE-085442cf1e790d14365997a4",
+        "stagingStatus": "PENDING_REVIEW",
+        "resolvedConflicts": [],
+        "preIngestionMatch": {
+          "incomingId": "CLM-D13-GRE-013",
+          "domainCandidates": [
+            "perks"
+          ],
+          "subject": "GRE PerkPick type #779 property accessor signatures",
+          "claim": "The GRE metadata records `get_Wave():System.Int32` (method index 6868) and `set_Wave(value:System.Int32):System.Void` (6869) for the `Wave` property on PerkPick type #779. It records `get_Perk():System.Int32` (6870) and `set_Perk(value:System.Int32):System.Void` (6871) for the `Perk` property.",
+          "applicableGameVersion": null,
+          "fingerprintByDomain": {
+            "perks": "11e1592e6e2d9eeb9878fe0176b261b85c393f746d0bde59d8dad4a5e7f48447"
+          },
+          "classification": "NEW_CANDIDATE",
+          "action": "STAGE_AS_NEW",
+          "matches": [],
+          "candidateComparisons": 14
+        }
+      }
+    },
+    {
+      "stagingRecordId": "GRE-d95b5856f28e3f8dc0b27212",
+      "recordKind": "GRE_CLAIM",
+      "sourceSubject": "GRE Perks type #778 selected choice and auto-pick method signatures",
+      "sourcePredicate": null,
+      "sourceValue": "The GRE metadata records these selected method signatures on Perks type #778: `UpdatePerksDescription(forNewPerk:System.Boolean):System.Void`; `ChoicesPanelUpdate(type:ChoicesType):System.Void`; `AssignRandomUWByIndex(unlockedUWIndex:System.Int32):System.Void`; `SelectOption(option:System.Int32):System.Void`; `SelectPerkInChoices(index:System.Int32):System.Void`; `RemovePerkInSlot(slotIndex:System.Int32):System.Void`; `AutoPickOrderUp(index:System.Int32):System.Void`; and `AutoPickOrderDown(index:System.Int32):System.Void`.",
+      "sourceVerification": "`VERIFIED (source-scoped metadata signatures only)`",
+      "decision": "PENDING",
+      "canonical": null,
+      "sourceContext": {
+        "recordKind": "GRE_CLAIM",
+        "sourceClaimId": "CLM-D13-GRE-014",
+        "domainSourceLabel": "`Perks`",
+        "domainCandidate": "perks",
+        "domainCandidates": [
+          "perks"
+        ],
+        "domainLabel": "13 Perks",
+        "subject": "GRE Perks type #778 selected choice and auto-pick method signatures",
+        "claimText": "The GRE metadata records these selected method signatures on Perks type #778: `UpdatePerksDescription(forNewPerk:System.Boolean):System.Void`; `ChoicesPanelUpdate(type:ChoicesType):System.Void`; `AssignRandomUWByIndex(unlockedUWIndex:System.Int32):System.Void`; `SelectOption(option:System.Int32):System.Void`; `SelectPerkInChoices(index:System.Int32):System.Void`; `RemovePerkInSlot(slotIndex:System.Int32):System.Void`; `AutoPickOrderUp(index:System.Int32):System.Void`; and `AutoPickOrderDown(index:System.Int32):System.Void`.",
+        "classificationCandidate": null,
+        "sourceVerificationLabel": "`VERIFIED (source-scoped metadata signatures only)`",
+        "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+        "reviewStatus": "PENDING_REVIEW",
+        "sourceGameVersion": "UNKNOWN",
+        "sourceSdkVersion": null,
+        "sourceMetadataVersion": null,
+        "sourceVersionRef": "`TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39",
+        "sourcePublicationDate": "`UNKNOWN`",
+        "sourceAccessDate": "`2026-12-01`",
+        "sourceReferences": [
+          "SRC-GRE-METADATA-V39"
+        ],
+        "evidence": [
+          "`GRE/2/13_perks.json`, type record #778 methods array and parameter records.",
+          "`GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md`, Perks class declaration and declared methods sections."
+        ],
+        "relatedSourceClaimIds": [],
+        "sourceConflictIds": [],
+        "limitations": [
+          "Method signatures and names do not reveal method bodies, side effects, call order, or runtime behavior.",
+          "These are selected signatures, not a complete signature inventory for all 39 methods.",
+          "Metadata format v39 is not a game release/build version."
+        ],
+        "unknownMetadataFields": [],
+        "sourceRecord": {
+          "relativePath": "claims/CLM-D13-GRE-014-perks-selected-method-signatures.md",
+          "rawMarkdown": "# Claim — GRE Perks selected choice and auto-pick method signatures\n\n- Claim ID: `CLM-D13-GRE-014`\n- Domain: `Perks`\n- Subject: GRE Perks type #778 selected choice and auto-pick method signatures\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED (source-scoped metadata signatures only)`\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39\n- Publication/update date: `UNKNOWN`\n- Access date: `2026-12-01`\n\n## Claim content\n\nThe GRE metadata records these selected method signatures on Perks type #778: `UpdatePerksDescription(forNewPerk:System.Boolean):System.Void`; `ChoicesPanelUpdate(type:ChoicesType):System.Void`; `AssignRandomUWByIndex(unlockedUWIndex:System.Int32):System.Void`; `SelectOption(option:System.Int32):System.Void`; `SelectPerkInChoices(index:System.Int32):System.Void`; `RemovePerkInSlot(slotIndex:System.Int32):System.Void`; `AutoPickOrderUp(index:System.Int32):System.Void`; and `AutoPickOrderDown(index:System.Int32):System.Void`.\n\n## Evidence\n\n- `GRE/2/13_perks.json`, type record #778 methods array and parameter records.\n- `GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md`, Perks class declaration and declared methods sections.\n\n## Limitations\n\n- Method signatures and names do not reveal method bodies, side effects, call order, or runtime behavior.\n- These are selected signatures, not a complete signature inventory for all 39 methods.\n- Metadata format v39 is not a game release/build version.\n",
+          "parsedFields": {
+            "claimId": "CLM-D13-GRE-014",
+            "sourceDomain": "`Perks`",
+            "claimType": "`OBJECTIVE`",
+            "sourceVerificationLabel": "`VERIFIED (source-scoped metadata signatures only)`",
+            "gameVersion": "UNKNOWN",
+            "sdkVersion": null,
+            "sourceVersionRef": "`TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39",
+            "metadataVersion": null,
+            "publicationDate": "`UNKNOWN`",
+            "accessDate": "`2026-12-01`"
+          }
+        },
+        "unresolvedSourceReferences": [],
+        "resolvedSources": [
+          {
+            "sourceId": "SRC-GRE-METADATA-V39",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 13 Perks",
+            "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+            "unknownMetadataFields": [],
+            "sourceType": "UNKNOWN",
+            "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/13_perks.json",
+            "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+            "metadataFormatVersion": "v39",
+            "branchRef": "`TestAccount`",
+            "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+            "publicationDate": null,
+            "retrievedAt": "2026-12-01",
+            "gameVersion": "UNKNOWN",
+            "license": null,
+            "limitations": [],
+            "sourceRecord": {
+              "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+              "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 13 Perks\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 13 Perks\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/13_perks.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/13_perks.json` (blob SHA `0dfbc592dec429c7ef46371d9c9a5e451a4fe5bc`)\n  - `GRE/2/13_perks.md` (blob SHA `45e6e7731c436015bfe7236637732654e89da8f9`)\n  - `GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md` (blob SHA `4d21176b864f4c448c77d3de2fdfbf0ef6302b69`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-12-01\n- Authority assessment: Direct evidence of declarations and decoded candidate records in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned. The Domain 13 structural audit records the inventory and explicitly limits decoded constants to candidate status.\n\n## What this source supports\n\n- Presence of 39 type records and their field, method, and property metadata in the Domain 13 export.\n- Exact declared type and member names, metadata indices, and the selected method signatures transcribed in the audit.\n- The exact decoded candidate values, raw bytes, and decoder labels recorded in the audit.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- Runtime execution order, numeric formulas, caps, unlock conditions, or behavior from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate defaults as verified gameplay values.\n- Treating shared Main and PlayerData declarations as Perks-exclusive or independent corroboration.\n"
+            }
+          }
+        ],
+        "sourceSnapshot": {
+          "repository": "gamesloricca-afk/SamanthaTheTower",
+          "branch": "TestAccount",
+          "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "relativePath": "claims/CLM-D13-GRE-014-perks-selected-method-signatures.md",
+          "retrievedAt": "2026-12-01"
+        },
+        "stagingId": "GRE-d95b5856f28e3f8dc0b27212",
+        "stagingStatus": "PENDING_REVIEW",
+        "resolvedConflicts": [],
+        "preIngestionMatch": {
+          "incomingId": "CLM-D13-GRE-014",
+          "domainCandidates": [
+            "perks"
+          ],
+          "subject": "GRE Perks type #778 selected choice and auto-pick method signatures",
+          "claim": "The GRE metadata records these selected method signatures on Perks type #778: `UpdatePerksDescription(forNewPerk:System.Boolean):System.Void`; `ChoicesPanelUpdate(type:ChoicesType):System.Void`; `AssignRandomUWByIndex(unlockedUWIndex:System.Int32):System.Void`; `SelectOption(option:System.Int32):System.Void`; `SelectPerkInChoices(index:System.Int32):System.Void`; `RemovePerkInSlot(slotIndex:System.Int32):System.Void`; `AutoPickOrderUp(index:System.Int32):System.Void`; and `AutoPickOrderDown(index:System.Int32):System.Void`.",
+          "applicableGameVersion": null,
+          "fingerprintByDomain": {
+            "perks": "44934fa55eaf4a788304fbe8e6033a618de728122fd70e4ebf7812e6e0081558"
+          },
+          "classification": "NEW_CANDIDATE",
+          "action": "STAGE_AS_NEW",
+          "matches": [],
+          "candidateComparisons": 4
+        }
+      }
+    }
+  ]
+}

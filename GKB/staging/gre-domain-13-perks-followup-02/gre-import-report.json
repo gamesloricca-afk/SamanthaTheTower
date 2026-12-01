@@ -1,0 +1,144 @@
+{
+  "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-12-01"
+  },
+  "counts": {
+    "claimsParsed": 4,
+    "sourcesParsed": 1,
+    "conflictsParsed": 0,
+    "recordsStaged": 4,
+    "invalid": 0,
+    "unmappedDomain": 0,
+    "missingSource": 0,
+    "unresolvedConflictReference": 0,
+    "unresolvedClaimConflictReference": 0,
+    "unknownFields": 0,
+    "rawSourceRecordsPreserved": 5,
+    "pending": 4,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "preIngestionMatchCounts": {
+      "NEW_CANDIDATE": 4,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "preIngestionMatchComparisons": 34
+  },
+  "duplicateIds": [],
+  "unmappedDomainRecords": [],
+  "unresolvedSourceReferences": [],
+  "unresolvedConflictReferences": [],
+  "unresolvedClaimConflictReferences": [],
+  "unknownFieldRecords": [],
+  "unknownFieldDetection": "TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records",
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 4,
+      "comparableCount": 4,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 4627,
+      "batchIndexing": true,
+      "candidateComparisons": 34,
+      "naiveComparisonCount": 18514,
+      "indexBucketCounts": {
+        "exact": 4583,
+        "subject": 4429,
+        "tokens": 7303
+      },
+      "counts": {
+        "NEW_CANDIDATE": 4,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D13-GRE-011",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE ChoicesType #775 decoded numeric enum candidates",
+        "claim": "The GRE export records the following decoded numeric candidates for ChoicesType (#775): `FirstPerk=0` (raw bytes `00`), `TradeOff=1` (raw bytes `02`), `BanPerks=2` (raw bytes `04`), and `AutoPick=3` (raw bytes `06`). Each field record labels its value `DECODED_CANDIDATE` and uses the candidate compressed signed int32 decoder.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "a4060878a3c5d7455532e9877498f25ca6f8fb22f259136f70ef5835b555954a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      },
+      {
+        "incomingId": "CLM-D13-GRE-012",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks type #778 property getter return signatures",
+        "claim": "The GRE metadata records the following getter signatures for properties on Perks type #778: `get_PerkOptionQuantity():System.Int32` (method index 6821), `get_LastWaveToPick():System.Int32` (6822), `get_NextWaveToPick():System.Int32` (6823), and `get_AllPerksMaxed():System.Boolean` (6824).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "8a47c776ff7a59cfd10d8cca3dc67e90be78973ef1149b4e2844b0b79518df37"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 11
+      },
+      {
+        "incomingId": "CLM-D13-GRE-013",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE PerkPick type #779 property accessor signatures",
+        "claim": "The GRE metadata records `get_Wave():System.Int32` (method index 6868) and `set_Wave(value:System.Int32):System.Void` (6869) for the `Wave` property on PerkPick type #779. It records `get_Perk():System.Int32` (6870) and `set_Perk(value:System.Int32):System.Void` (6871) for the `Perk` property.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "11e1592e6e2d9eeb9878fe0176b261b85c393f746d0bde59d8dad4a5e7f48447"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 14
+      },
+      {
+        "incomingId": "CLM-D13-GRE-014",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks type #778 selected choice and auto-pick method signatures",
+        "claim": "The GRE metadata records these selected method signatures on Perks type #778: `UpdatePerksDescription(forNewPerk:System.Boolean):System.Void`; `ChoicesPanelUpdate(type:ChoicesType):System.Void`; `AssignRandomUWByIndex(unlockedUWIndex:System.Int32):System.Void`; `SelectOption(option:System.Int32):System.Void`; `SelectPerkInChoices(index:System.Int32):System.Void`; `RemovePerkInSlot(slotIndex:System.Int32):System.Void`; `AutoPickOrderUp(index:System.Int32):System.Void`; and `AutoPickOrderDown(index:System.Int32):System.Void`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "44934fa55eaf4a788304fbe8e6033a618de728122fd70e4ebf7812e6e0081558"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      }
+    ]
+  },
+  "limitations": [
+    "GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.",
+    "All source types remain UNKNOWN until attribution is explicitly reviewed.",
+    "Game version, SDK version, metadata version, publication date, and retrieval date remain separate.",
+    "Conflicting source statements remain separate; no source is ranked or selected.",
+    "This report validates staged Markdown records, not live-game mechanics."
+  ],
+  "status": "STAGED"
+}
