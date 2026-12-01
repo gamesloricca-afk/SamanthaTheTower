@@ -1,0 +1,403 @@
+[
+  {
+    "stagingRecordId": "sdk-catalog-perks-perk-overview-facts-0001",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "NEW_CANDIDATE — source-indexed SDK note reviewed against the current 117-claim canonical Perks domain and the GRE Domain 13 structural audit; no exact semantic duplicate identified. Retain EXTERNAL-UNVERIFIED.",
+    "canonical": {
+      "claimId": "CLM-D13-SDK-NOTE-001",
+      "domain": "perks",
+      "subject": "perk.overview.runBasedAdvantage",
+      "claim": "The pinned TheTowerSDK PERK_OVERVIEW_FACTS export describes perks as run-based advantages earned during a round.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw string at sourceIndex 0 in PERK_OVERVIEW_FACTS, from the pinned thetowersdk/data#PERK_OVERVIEW_FACTS export, is preserved in the approved staging envelope. GRE metadata v39 provides structural context only and does not establish the runtime behavior described by this SDK note.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export PERK_OVERVIEW_FACTS",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#PERK_OVERVIEW_FACTS#record[0]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim preserves the pinned SDK export statement and does not independently establish live-game behavior.",
+        "GRE metadata v39 contains declarations and decoded candidates but does not provide method bodies or IL to independently verify this runtime behavior."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-perk-overview-facts-0002",
+    "decision": "REJECT",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "EXACT_DUPLICATE — the Unlock Perks lab unlock milestone at Tier 2 Wave 150 is already preserved in the PERK_LABS canonical catalog claim. Do not create a second canonical claim; retain the raw source record in staging."
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-perk-overview-facts-0003",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "NEW_CANDIDATE — source-indexed SDK note reviewed against the current 117-claim canonical Perks domain and the GRE Domain 13 structural audit; no exact semantic duplicate identified. Retain EXTERNAL-UNVERIFIED.",
+    "canonical": {
+      "claimId": "CLM-D13-SDK-NOTE-002",
+      "domain": "perks",
+      "subject": "perk.availability.initialOfferWave",
+      "claim": "The pinned TheTowerSDK PERK_OVERVIEW_FACTS export states that perks start appearing at wave 200 once the perk unlock path is complete.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw string at sourceIndex 2 in PERK_OVERVIEW_FACTS, from the pinned thetowersdk/data#PERK_OVERVIEW_FACTS export, is preserved in the approved staging envelope. GRE metadata v39 provides structural context only and does not establish the runtime behavior described by this SDK note.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export PERK_OVERVIEW_FACTS",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#PERK_OVERVIEW_FACTS#record[2]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim preserves the pinned SDK export statement and does not independently establish live-game behavior.",
+        "GRE metadata v39 contains declarations and decoded candidates but does not provide method bodies or IL to independently verify this runtime behavior."
+      ],
+      "relatedClaims": [
+        "CLM-D13-SDK-013",
+        "CLM-D13-SDK-CAT-035"
+      ],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-standard-perk-notes-0001",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "NEW_CANDIDATE — source-indexed SDK note reviewed against the current 117-claim canonical Perks domain and the GRE Domain 13 structural audit; no exact semantic duplicate identified. Retain EXTERNAL-UNVERIFIED.",
+    "canonical": {
+      "claimId": "CLM-D13-SDK-NOTE-003",
+      "domain": "perks",
+      "subject": "perk.standard.bounceShotUnlockGate",
+      "claim": "The pinned TheTowerSDK STANDARD_PERK_NOTES export states that Bounce Shot +2 is unavailable when Bounce Shot has not been unlocked.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw string at sourceIndex 0 in STANDARD_PERK_NOTES, from the pinned thetowersdk/data#STANDARD_PERK_NOTES export, is preserved in the approved staging envelope. GRE metadata v39 provides structural context only and does not establish the runtime behavior described by this SDK note.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export STANDARD_PERK_NOTES",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#STANDARD_PERK_NOTES#record[0]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim preserves the pinned SDK export statement and does not independently establish live-game behavior.",
+        "GRE metadata v39 contains declarations and decoded candidates but does not provide method bodies or IL to independently verify this runtime behavior."
+      ],
+      "relatedClaims": [
+        "CLM-D13-SDK-CAT-011"
+      ],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-standard-perk-notes-0002",
+    "decision": "REJECT",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "EXACT_DUPLICATE — Standard Perk Bonus lab scaling of standard perks is already preserved in the PERK_LABS canonical catalog claim. Do not create a second canonical claim; retain the raw source record in staging."
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-standard-perk-notes-0003",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "NEW_CANDIDATE — source-indexed SDK note reviewed against the current 117-claim canonical Perks domain and the GRE Domain 13 structural audit; no exact semantic duplicate identified. Retain EXTERNAL-UNVERIFIED.",
+    "canonical": {
+      "claimId": "CLM-D13-SDK-NOTE-004",
+      "domain": "perks",
+      "subject": "perk.standard.maxGameSpeedDisplayedAndActualCap",
+      "claim": "The pinned TheTowerSDK STANDARD_PERK_NOTES export states that at maximum Standard Perk Bonus, Increase Max Game Speed by +1.00 becomes +1.25, with a displayed cap of 6.3 and an actual cap of 6.25.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw string at sourceIndex 2 in STANDARD_PERK_NOTES, from the pinned thetowersdk/data#STANDARD_PERK_NOTES export, is preserved in the approved staging envelope. GRE metadata v39 provides structural context only and does not establish the runtime behavior described by this SDK note.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export STANDARD_PERK_NOTES",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#STANDARD_PERK_NOTES#record[2]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim preserves the pinned SDK export statement and does not independently establish live-game behavior.",
+        "GRE metadata v39 contains declarations and decoded candidates but does not provide method bodies or IL to independently verify this runtime behavior."
+      ],
+      "relatedClaims": [
+        "CLM-D13-SDK-CAT-037"
+      ],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-uw-perk-notes-0001",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "NEW_CANDIDATE — source-indexed SDK note reviewed against the current 117-claim canonical Perks domain and the GRE Domain 13 structural audit; no exact semantic duplicate identified. Retain EXTERNAL-UNVERIFIED.",
+    "canonical": {
+      "claimId": "CLM-D13-SDK-NOTE-005",
+      "domain": "perks",
+      "subject": "perk.ultimateWeapon.availabilityRequiresUnlockedWeapon",
+      "claim": "The pinned TheTowerSDK UW_PERK_NOTES export states that an Ultimate Weapon perk appears only when the affected Ultimate Weapon is unlocked.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw string at sourceIndex 0 in UW_PERK_NOTES, from the pinned thetowersdk/data#UW_PERK_NOTES export, is preserved in the approved staging envelope. GRE metadata v39 provides structural context only and does not establish the runtime behavior described by this SDK note.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export UW_PERK_NOTES",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#UW_PERK_NOTES#record[0]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim preserves the pinned SDK export statement and does not independently establish live-game behavior.",
+        "GRE metadata v39 contains declarations and decoded candidates but does not provide method bodies or IL to independently verify this runtime behavior."
+      ],
+      "relatedClaims": [
+        "CLM-D13-SDK-006"
+      ],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-uw-perk-notes-0002",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "NEW_CANDIDATE — source-indexed SDK note reviewed against the current 117-claim canonical Perks domain and the GRE Domain 13 structural audit; no exact semantic duplicate identified. Retain EXTERNAL-UNVERIFIED.",
+    "canonical": {
+      "claimId": "CLM-D13-SDK-NOTE-006",
+      "domain": "perks",
+      "subject": "perk.ultimateWeapon.randomUnlockEnablesSameRunPerk",
+      "claim": "The pinned TheTowerSDK UW_PERK_NOTES export states that when a weapon is unlocked through the random Ultimate Weapon perk, its weapon-specific perk can then appear during the same run.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw string at sourceIndex 1 in UW_PERK_NOTES, from the pinned thetowersdk/data#UW_PERK_NOTES export, is preserved in the approved staging envelope. GRE metadata v39 provides structural context only and does not establish the runtime behavior described by this SDK note.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export UW_PERK_NOTES",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#UW_PERK_NOTES#record[1]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim preserves the pinned SDK export statement and does not independently establish live-game behavior.",
+        "GRE metadata v39 contains declarations and decoded candidates but does not provide method bodies or IL to independently verify this runtime behavior."
+      ],
+      "relatedClaims": [
+        "CLM-D13-SDK-CAT-051"
+      ],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-uw-perk-notes-0003",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "NEW_CANDIDATE — source-indexed SDK note reviewed against the current 117-claim canonical Perks domain and the GRE Domain 13 structural audit; no exact semantic duplicate identified. Retain EXTERNAL-UNVERIFIED.",
+    "canonical": {
+      "claimId": "CLM-D13-SDK-NOTE-007",
+      "domain": "perks",
+      "subject": "perk.goldenTowerBonusPerk.excludesBonusSubmoduleEffect",
+      "claim": "The pinned TheTowerSDK UW_PERK_NOTES export states that Golden Tower Bonus x1.5 does not apply to the Golden Tower bonus submodule effect.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw string at sourceIndex 2 in UW_PERK_NOTES, from the pinned thetowersdk/data#UW_PERK_NOTES export, is preserved in the approved staging envelope. GRE metadata v39 provides structural context only and does not establish the runtime behavior described by this SDK note.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export UW_PERK_NOTES",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#UW_PERK_NOTES#record[2]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim preserves the pinned SDK export statement and does not independently establish live-game behavior.",
+        "GRE metadata v39 contains declarations and decoded candidates but does not provide method bodies or IL to independently verify this runtime behavior."
+      ],
+      "relatedClaims": [
+        "CLM-D13-SDK-CAT-020"
+      ],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-trade-off-perk-notes-0001",
+    "decision": "REJECT",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "EXACT_DUPLICATE — Improve Trade-Off Perks increasing the benefit side is already preserved in the PERK_LABS canonical catalog claim. Do not create a second canonical claim; retain the raw source record in staging."
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-trade-off-perk-notes-0002",
+    "decision": "REJECT",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "EXACT_DUPLICATE — the ranged-enemy-distance trade-off exception is already preserved in the PERK_LABS canonical catalog claim. Do not create a second canonical claim; retain the raw source record in staging."
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-random-uw-perk-notes-0001",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "NEW_CANDIDATE — source-indexed SDK note reviewed against the current 117-claim canonical Perks domain and the GRE Domain 13 structural audit; no exact semantic duplicate identified. Retain EXTERNAL-UNVERIFIED.",
+    "canonical": {
+      "claimId": "CLM-D13-SDK-NOTE-008",
+      "domain": "perks",
+      "subject": "perk.randomUltimateWeapon.selectionAndGrantedState",
+      "claim": "The pinned TheTowerSDK RANDOM_UW_PERK_NOTES export states that the random Ultimate Weapon perk selects a weapon the player does not already own and grants a semi-upgraded version for that run.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw string at sourceIndex 0 in RANDOM_UW_PERK_NOTES, from the pinned thetowersdk/data#RANDOM_UW_PERK_NOTES export, is preserved in the approved staging envelope. GRE metadata v39 provides structural context only and does not establish the runtime behavior described by this SDK note.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export RANDOM_UW_PERK_NOTES",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#RANDOM_UW_PERK_NOTES#record[0]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim preserves the pinned SDK export statement and does not independently establish live-game behavior.",
+        "GRE metadata v39 contains declarations and decoded candidates but does not provide method bodies or IL to independently verify this runtime behavior."
+      ],
+      "relatedClaims": [
+        "CLM-D13-SDK-CAT-051"
+      ],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-random-uw-perk-notes-0002",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "NEW_CANDIDATE — source-indexed SDK note reviewed against the current 117-claim canonical Perks domain and the GRE Domain 13 structural audit; no exact semantic duplicate identified. Retain EXTERNAL-UNVERIFIED.",
+    "canonical": {
+      "claimId": "CLM-D13-SDK-NOTE-009",
+      "domain": "perks",
+      "subject": "perk.randomUltimateWeapon.doesNotUnlockLabs",
+      "claim": "The pinned TheTowerSDK RANDOM_UW_PERK_NOTES export states that unlocking a weapon through the random Ultimate Weapon perk does not unlock the related labs for that run.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw string at sourceIndex 1 in RANDOM_UW_PERK_NOTES, from the pinned thetowersdk/data#RANDOM_UW_PERK_NOTES export, is preserved in the approved staging envelope. GRE metadata v39 provides structural context only and does not establish the runtime behavior described by this SDK note.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export RANDOM_UW_PERK_NOTES",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#RANDOM_UW_PERK_NOTES#record[1]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim preserves the pinned SDK export statement and does not independently establish live-game behavior.",
+        "GRE metadata v39 contains declarations and decoded candidates but does not provide method bodies or IL to independently verify this runtime behavior."
+      ],
+      "relatedClaims": [
+        "CLM-D13-SDK-NOTE-008"
+      ],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-random-uw-perk-notes-0003",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "NEW_CANDIDATE — source-indexed SDK note reviewed against the current 117-claim canonical Perks domain and the GRE Domain 13 structural audit; no exact semantic duplicate identified. Retain EXTERNAL-UNVERIFIED.",
+    "canonical": {
+      "claimId": "CLM-D13-SDK-NOTE-010",
+      "domain": "perks",
+      "subject": "perk.randomUltimateWeapon.moduleSubstatsApply",
+      "claim": "The pinned TheTowerSDK RANDOM_UW_PERK_NOTES export states that relevant module substats still affect the Ultimate Weapon granted by the random Ultimate Weapon perk during the run.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw string at sourceIndex 2 in RANDOM_UW_PERK_NOTES, from the pinned thetowersdk/data#RANDOM_UW_PERK_NOTES export, is preserved in the approved staging envelope. GRE metadata v39 provides structural context only and does not establish the runtime behavior described by this SDK note.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export RANDOM_UW_PERK_NOTES",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#RANDOM_UW_PERK_NOTES#record[2]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim preserves the pinned SDK export statement and does not independently establish live-game behavior.",
+        "GRE metadata v39 contains declarations and decoded candidates but does not provide method bodies or IL to independently verify this runtime behavior."
+      ],
+      "relatedClaims": [
+        "CLM-D13-SDK-NOTE-008"
+      ],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-perks-random-uw-perk-notes-0004",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-01",
+    "note": "NEW_CANDIDATE — source-indexed SDK note reviewed against the current 117-claim canonical Perks domain and the GRE Domain 13 structural audit; no exact semantic duplicate identified. Retain EXTERNAL-UNVERIFIED.",
+    "canonical": {
+      "claimId": "CLM-D13-SDK-NOTE-011",
+      "domain": "perks",
+      "subject": "perk.randomUltimateWeapon.removedWhenAllOwned",
+      "claim": "The pinned TheTowerSDK RANDOM_UW_PERK_NOTES export states that the random Ultimate Weapon perk is removed from the pool when all Ultimate Weapons are already owned.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw string at sourceIndex 3 in RANDOM_UW_PERK_NOTES, from the pinned thetowersdk/data#RANDOM_UW_PERK_NOTES export, is preserved in the approved staging envelope. GRE metadata v39 provides structural context only and does not establish the runtime behavior described by this SDK note.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export RANDOM_UW_PERK_NOTES",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#RANDOM_UW_PERK_NOTES#record[3]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim preserves the pinned SDK export statement and does not independently establish live-game behavior.",
+        "GRE metadata v39 contains declarations and decoded candidates but does not provide method bodies or IL to independently verify this runtime behavior."
+      ],
+      "relatedClaims": [
+        "CLM-D13-SDK-NOTE-008"
+      ],
+      "relationships": []
+    }
+  }
+]
