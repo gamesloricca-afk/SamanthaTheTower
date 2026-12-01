@@ -16,7 +16,10 @@ const inputCatalogs = [
   { domain: 'Workshop', exportName: 'getWorkshopStatDefinitions()', sourceRef: 'thetowersdk/data#getWorkshopStatDefinitions', records: [{ key: 'damage', label: 'Damage', maxLevel: 999 }] },
   { domain: 'Cards and Masteries', exportName: 'CARD_TEMPLATES', sourceRef: 'thetowersdk/data#CARD_TEMPLATES', records: [{ id: 'damage', masteryName: 'Damage Mastery', masteryValues: [1, 2] }] },
   { domain: 'Perks', exportName: 'ALL_PERKS', sourceRef: 'thetowersdk/data#ALL_PERKS', records: [{ perk: 'x', pool: 'standard', quantity: 1 }] },
-  { domain: 'Perks', exportName: 'PERK_LABS', sourceRef: 'thetowersdk/data#PERK_LABS', records: [{ id: 'perk.lab.synthetic', name: 'Synthetic Perk Lab' }] }
+  { domain: 'Perks', exportName: 'PERK_LABS', sourceRef: 'thetowersdk/data#PERK_LABS', records: [{ id: 'perk.lab.synthetic', name: 'Synthetic Perk Lab' }] },
+  { domain: 'Perks', exportName: 'PERK_CHOICE_FACTS', sourceRef: 'thetowersdk/data#PERK_CHOICE_FACTS', records: ['Synthetic choice fact'] },
+  { domain: 'Perks', exportName: 'STANDARD_PERK_MATH_FACTS', sourceRef: 'thetowersdk/data#STANDARD_PERK_MATH_FACTS', records: ['Synthetic formula fact'] },
+  { domain: 'Perks', exportName: 'RANDOM_UW_PERK_STATS', sourceRef: 'thetowersdk/data#RANDOM_UW_PERK_STATS', records: [{ weapon: 'Synthetic UW', stoneValue: 1 }] }
 ];
 
 const result = buildSdkDomainCatalogStaging({
@@ -33,8 +36,8 @@ assert.equal(result.schemaVersion, '1.0.0');
 assert.equal(result.source.sdkVersion, '0.14.1');
 assert.equal(result.source.sdkGameVersion, 'v28.3.0');
 assert.equal(result.source.verificationStatus, 'EXTERNAL-UNVERIFIED');
-assert.equal(result.catalogs.length, 5);
-assert.deepEqual(result.catalogs.map(item => item.recordCount), [2, 1, 1, 1, 1]);
+assert.equal(result.catalogs.length, 8);
+assert.deepEqual(result.catalogs.map(item => item.recordCount), [2, 1, 1, 1, 1, 1, 1, 1]);
 assert.deepEqual(result.catalogs[0].records[0].rawRecord, source);
 assert.deepEqual(result.catalogs[0].records[0].rawRecord.unknownField, ['keep', 7]);
 assert.equal(result.catalogs[0].records[0].rawRecord.levels[0].extra.preserve, true);
@@ -44,6 +47,9 @@ assert.equal(result.catalogs[2].records[0].rawRecord.masteryName, 'Damage Master
 assert.equal(result.catalogs[3].records[0].rawRecord.pool, 'standard');
 assert.equal(result.catalogs[4].exportName, 'PERK_LABS');
 assert.equal(result.catalogs[4].records[0].rawRecord.name, 'Synthetic Perk Lab');
+assert.equal(result.catalogs[5].records[0].rawRecord, 'Synthetic choice fact');
+assert.equal(result.catalogs[6].records[0].rawRecord, 'Synthetic formula fact');
+assert.equal(result.catalogs[7].records[0].rawRecord.weapon, 'Synthetic UW');
 assert.equal(result.policy.rawRecordsPreserved, true);
 assert.equal(result.policy.sourceOrderPreserved, true);
 assert.equal(result.policy.unknownFieldsPreserved, true);
