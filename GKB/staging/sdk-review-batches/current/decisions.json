@@ -23,25 +23,25 @@
     "approvedNew": 106,
     "deferred": 36,
     "rejected": 41,
-    "batchApproved": 25,
+    "batchApproved": 6,
     "note": "Only non-duplicate per-card stone costs, scale-own-stat classifications, shorthands, and selected mastery system aggregates are approved. Repeated max-level facts are deferred; catalog-join checks and redundant aggregates are rejected. Full ledger: cards-masteries-graph/masteries-review-dispositions-2026-12-01.json."
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000281-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000290-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
       "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-130",
+        "claimId": "CLM-D10-SDK-155",
         "domain": "cards-and-masteries",
-        "subject": "cardMastery.DeathRay.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records dr# as the shorthand for DeathRay mastery.",
+        "subject": "cardMastery.Nuke.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Nuke mastery unlock cost of 750 stones.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.DeathRay; staging node index 000281; assertion 4. Raw assertion: subject=cardMastery.DeathRay, predicate=shorthand, value=\"dr#\". Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
+        "evidence": "SDK graph node cardMastery.Nuke; staging node index 000290; assertion 1. Raw assertion: subject=cardMastery.Nuke, predicate=stoneCost, value=750. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
         "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
@@ -61,20 +61,20 @@
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000282-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000290-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
       "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-131",
+        "claimId": "CLM-D10-SDK-156",
         "domain": "cards-and-masteries",
-        "subject": "cardMastery.EnergyNet.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a EnergyNet mastery unlock cost of 750 stones.",
+        "subject": "cardMastery.Nuke.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Nuke mastery as not scaling its card's own stat.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.EnergyNet; staging node index 000282; assertion 1. Raw assertion: subject=cardMastery.EnergyNet, predicate=stoneCost, value=750. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
+        "evidence": "SDK graph node cardMastery.Nuke; staging node index 000290; assertion 2. Raw assertion: subject=cardMastery.Nuke, predicate=scalesOwnCardStat, value=false. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
         "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
@@ -94,20 +94,20 @@
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000282-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000290-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
       "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-132",
+        "claimId": "CLM-D10-SDK-157",
         "domain": "cards-and-masteries",
-        "subject": "cardMastery.EnergyNet.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies EnergyNet mastery as not scaling its card's own stat.",
+        "subject": "cardMastery.Nuke.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records nuke# as the shorthand for Nuke mastery.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.EnergyNet; staging node index 000282; assertion 2. Raw assertion: subject=cardMastery.EnergyNet, predicate=scalesOwnCardStat, value=false. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
+        "evidence": "SDK graph node cardMastery.Nuke; staging node index 000290; assertion 4. Raw assertion: subject=cardMastery.Nuke, predicate=shorthand, value=\"nuke#\". Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
         "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
@@ -127,20 +127,20 @@
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000282-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000291-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
       "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-133",
+        "claimId": "CLM-D10-SDK-158",
         "domain": "cards-and-masteries",
-        "subject": "cardMastery.EnergyNet.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records en# as the shorthand for EnergyNet mastery.",
+        "subject": "cardMastery.AreaofEffect.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a AreaofEffect mastery unlock cost of 1000 stones.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.EnergyNet; staging node index 000282; assertion 4. Raw assertion: subject=cardMastery.EnergyNet, predicate=shorthand, value=\"en#\". Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
+        "evidence": "SDK graph node cardMastery.AreaofEffect; staging node index 000291; assertion 1. Raw assertion: subject=cardMastery.AreaofEffect, predicate=stoneCost, value=1000. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
         "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
@@ -160,20 +160,20 @@
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000283-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000291-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
       "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-134",
+        "claimId": "CLM-D10-SDK-159",
         "domain": "cards-and-masteries",
-        "subject": "cardMastery.SuperTower.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a SuperTower mastery unlock cost of 1000 stones.",
+        "subject": "cardMastery.AreaofEffect.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AreaofEffect mastery as not scaling its card's own stat.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.SuperTower; staging node index 000283; assertion 1. Raw assertion: subject=cardMastery.SuperTower, predicate=stoneCost, value=1000. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
+        "evidence": "SDK graph node cardMastery.AreaofEffect; staging node index 000291; assertion 2. Raw assertion: subject=cardMastery.AreaofEffect, predicate=scalesOwnCardStat, value=false. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
         "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
@@ -193,647 +193,20 @@
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000283-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000291-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
       "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
       "canonical": {
-        "claimId": "CLM-D10-SDK-135",
+        "claimId": "CLM-D10-SDK-160",
         "domain": "cards-and-masteries",
-        "subject": "cardMastery.SuperTower.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SuperTower mastery as not scaling its card's own stat.",
+        "subject": "cardMastery.AreaofEffect.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records aoe# as the shorthand for AreaofEffect mastery.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.SuperTower; staging node index 000283; assertion 2. Raw assertion: subject=cardMastery.SuperTower, predicate=scalesOwnCardStat, value=false. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000283-assertion-004",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-136",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.SuperTower.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records st# as the shorthand for SuperTower mastery.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.SuperTower; staging node index 000283; assertion 4. Raw assertion: subject=cardMastery.SuperTower, predicate=shorthand, value=\"st#\". Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000284-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-137",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.SecondWind.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a SecondWind mastery unlock cost of 1000 stones.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.SecondWind; staging node index 000284; assertion 1. Raw assertion: subject=cardMastery.SecondWind, predicate=stoneCost, value=1000. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000284-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-138",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.SecondWind.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SecondWind mastery as not scaling its card's own stat.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.SecondWind; staging node index 000284; assertion 2. Raw assertion: subject=cardMastery.SecondWind, predicate=scalesOwnCardStat, value=false. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000284-assertion-004",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-139",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.SecondWind.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records sw# as the shorthand for SecondWind mastery.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.SecondWind; staging node index 000284; assertion 4. Raw assertion: subject=cardMastery.SecondWind, predicate=shorthand, value=\"sw#\". Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000285-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-140",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.DemonMode.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a DemonMode mastery unlock cost of 1000 stones.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.DemonMode; staging node index 000285; assertion 1. Raw assertion: subject=cardMastery.DemonMode, predicate=stoneCost, value=1000. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000285-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-141",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.DemonMode.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies DemonMode mastery as not scaling its card's own stat.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.DemonMode; staging node index 000285; assertion 2. Raw assertion: subject=cardMastery.DemonMode, predicate=scalesOwnCardStat, value=false. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000285-assertion-004",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-142",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.DemonMode.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records dm# as the shorthand for DemonMode mastery.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.DemonMode; staging node index 000285; assertion 4. Raw assertion: subject=cardMastery.DemonMode, predicate=shorthand, value=\"dm#\". Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000286-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-143",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.EnergyShield.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a EnergyShield mastery unlock cost of 1000 stones.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.EnergyShield; staging node index 000286; assertion 1. Raw assertion: subject=cardMastery.EnergyShield, predicate=stoneCost, value=1000. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000286-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-144",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.EnergyShield.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies EnergyShield mastery as not scaling its card's own stat.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.EnergyShield; staging node index 000286; assertion 2. Raw assertion: subject=cardMastery.EnergyShield, predicate=scalesOwnCardStat, value=false. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000286-assertion-004",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-145",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.EnergyShield.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records es# as the shorthand for EnergyShield mastery.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.EnergyShield; staging node index 000286; assertion 4. Raw assertion: subject=cardMastery.EnergyShield, predicate=shorthand, value=\"es#\". Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000287-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-146",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.WaveAccelerator.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a WaveAccelerator mastery unlock cost of 1000 stones.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.WaveAccelerator; staging node index 000287; assertion 1. Raw assertion: subject=cardMastery.WaveAccelerator, predicate=stoneCost, value=1000. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000287-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-147",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.WaveAccelerator.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies WaveAccelerator mastery as not scaling its card's own stat.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.WaveAccelerator; staging node index 000287; assertion 2. Raw assertion: subject=cardMastery.WaveAccelerator, predicate=scalesOwnCardStat, value=false. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000287-assertion-004",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-148",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.WaveAccelerator.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records wa# as the shorthand for WaveAccelerator mastery.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.WaveAccelerator; staging node index 000287; assertion 4. Raw assertion: subject=cardMastery.WaveAccelerator, predicate=shorthand, value=\"wa#\". Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000288-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-149",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.Berserker.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Berserker mastery unlock cost of 750 stones.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.Berserker; staging node index 000288; assertion 1. Raw assertion: subject=cardMastery.Berserker, predicate=stoneCost, value=750. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000288-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-150",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.Berserker.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Berserker mastery as not scaling its card's own stat.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.Berserker; staging node index 000288; assertion 2. Raw assertion: subject=cardMastery.Berserker, predicate=scalesOwnCardStat, value=false. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000288-assertion-004",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-151",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.Berserker.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records bz# as the shorthand for Berserker mastery.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.Berserker; staging node index 000288; assertion 4. Raw assertion: subject=cardMastery.Berserker, predicate=shorthand, value=\"bz#\". Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000289-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-152",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.UltimateCrit.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a UltimateCrit mastery unlock cost of 750 stones.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.UltimateCrit; staging node index 000289; assertion 1. Raw assertion: subject=cardMastery.UltimateCrit, predicate=stoneCost, value=750. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000289-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-153",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.UltimateCrit.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies UltimateCrit mastery as not scaling its card's own stat.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.UltimateCrit; staging node index 000289; assertion 2. Raw assertion: subject=cardMastery.UltimateCrit, predicate=scalesOwnCardStat, value=false. Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
-        "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Card Masteries; raw verifiedAt 2026-08-16; SDK readAgainstVersion v28.3.0 (not assigned as applicable game version).",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "This claim records the pinned third-party SDK knowledge-graph assertion, not independent proof of current live-game behavior.",
-          "Raw SDK origin and verification labels remain source metadata and are not mapped to Samantha VERIFIED.",
-          "SDK graph generatedFor and readAgainstVersion are provenance context, not an applicable game release version."
-        ],
-        "limitations": [
-          "This claim is limited to the named SDK Masteries assertion and its source context.",
-          "No current game build, runtime applicability, or independent gameplay verification is established."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000289-assertion-004",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — reviewed as an atomic, source-scoped Cards/Masteries SDK graph assertion. Raw source origin and verification date are preserved; no SDK label is promoted to Samantha VERIFIED.",
-      "canonical": {
-        "claimId": "CLM-D10-SDK-154",
-        "domain": "cards-and-masteries",
-        "subject": "cardMastery.UltimateCrit.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records uc# as the shorthand for UltimateCrit mastery.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK graph node cardMastery.UltimateCrit; staging node index 000289; assertion 4. Raw assertion: subject=cardMastery.UltimateCrit, predicate=shorthand, value=\"uc#\". Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
+        "evidence": "SDK graph node cardMastery.AreaofEffect; staging node index 000291; assertion 4. Raw assertion: subject=cardMastery.AreaofEffect, predicate=shorthand, value=\"aoe#\". Raw provenance: origin=wiki, ref=Card Masteries, verifiedAt=2026-08-16.",
         "sourceName": "TheTowerSDK Knowledge Graph — Masteries compartment",
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/masteries.ts",
