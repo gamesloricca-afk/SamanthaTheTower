@@ -1,0 +1,37 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T02:30:48.803Z",
+  "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 1,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-WAVE-060",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-WAVE-060.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-WAVE-060",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.waveRequirement.formula",
+        "claim": "The pinned TheTowerSDK PERK_WAVE_REQUIREMENT_FORMULA export gives the interval formula as (Base Waves Required - Waves Required Lab) × (1 - (Perk Wave Requirement Perk × (1 + Standard Perk Bonus / 100))); its worked example uses 3 Perk Wave Requirement picks and floors 69.344 to 69 waves.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "562bb3420539fb47ff9bf6b233778286ebb38ebcf7fe91e0789edfea7695430b"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 14
+      }
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "format": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "formatVersion": 1,
+  "importedAt": "2026-12-01T02:30:48.414Z",
+  "importedCount": 1,
+  "rejectedOrDeferredCount": 0,
+  "claims": [
+    {
+      "claimId": "CLM-D13-SDK-WAVE-060",
+      "domain": "perks",
+      "subject": "perk.waveRequirement.formula",
+      "claim": "The pinned TheTowerSDK PERK_WAVE_REQUIREMENT_FORMULA export gives the interval formula as (Base Waves Required - Waves Required Lab) × (1 - (Perk Wave Requirement Perk × (1 + Standard Perk Bonus / 100))); its worked example uses 3 Perk Wave Requirement picks and floors 69.344 to 69 waves.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "CONFLICTING",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export PERK_WAVE_REQUIREMENT_FORMULA",
+          "sourceReference": "thetowersdk/data#PERK_WAVE_REQUIREMENT_FORMULA#record[0]; corroborating SDK source: src/knowledge/compartments/perks.ts and tests/mechanics/perk-benefit-vs-save.test.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw PERK_WAVE_REQUIREMENT_FORMULA export is preserved at sourceIndex 0. The same pinned SDK commit's src/knowledge/compartments/perks.ts documents subtract-lab → multiply by (1 - benefit) → truncate toward zero; tests/mechanics/perk-benefit-vs-save.test.ts checks the calculation against steady-state 140-wave intervals in a real save fixture. The independent status of the SDK's reverse-engineering and fixture is not established by this ingestion.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records its pinned formula export and supporting SDK implementation/test, not independent live-game verification by Samantha.",
+            "The SDK package game-version marker is not treated as applicable game version for this individual record.",
+            "The save fixture is a single historical run; the SDK test itself excludes the earliest picks because current lab levels differ from historical lab levels."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "PERK_WAVE_REQUIREMENT_FORMULA",
+          "sdkCatalogSourceRef": "thetowersdk/data#PERK_WAVE_REQUIREMENT_FORMULA",
+          "sdkCatalogSourceIndex": 0
+        }
+      ],
+      "relatedClaims": [
+        "GKB-PERKS-0001",
+        "GKB-PERKS-0002",
+        "CLM-D13-SDK-CAT-049"
+      ],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The SDK's STANDARD_PERK_MATH_FACTS export separately labels Perk Wave Requirement as additive; this conflict is intentionally retained.",
+        "The SDK knowledge graph records a code-origin multiply claim and a wiki-origin add claim; this publication does not close that source conflict.",
+        "The worked example's wording about rounding before multiplying by perk count is preserved as supplied; the knowledge-compartment implementation separately documents truncation after the wave interval multiplication."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "name": "Perk Wave Requirement",
+          "formula": "Waves Required = (Base Waves Required - Waves Required Lab) × (1 - (Perk Wave Requirement Perk × (1 + Standard Perk Bonus / 100)))",
+          "notes": [
+            "Use the formula to find the first perk timing for each base-wave bracket.",
+            "If the result includes a decimal, round it down before multiplying by perk count.",
+            "Example: SPB 8% and 3 Perk Wave Requirement perks gives 64.8%, so (200 - 3) × (1 - 0.648) = 69.344, which floors to 69 waves."
+          ]
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-perk-wave-requirement-formula-0001",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "PERK_WAVE_REQUIREMENT_FORMULA",
+            "sourceRef": "thetowersdk/data#PERK_WAVE_REQUIREMENT_FORMULA",
+            "sourceIndex": 0,
+            "rawRecord": {
+              "name": "Perk Wave Requirement",
+              "formula": "Waves Required = (Base Waves Required - Waves Required Lab) × (1 - (Perk Wave Requirement Perk × (1 + Standard Perk Bonus / 100)))",
+              "notes": [
+                "Use the formula to find the first perk timing for each base-wave bracket.",
+                "If the result includes a decimal, round it down before multiplying by perk count.",
+                "Example: SPB 8% and 3 Perk Wave Requirement perks gives 64.8%, so (200 - 3) × (1 - 0.648) = 69.344, which floors to 69 waves."
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-perk-wave-requirement-formula-0001",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "PERK_WAVE_REQUIREMENT_FORMULA",
+            "sourceRef": "thetowersdk/data#PERK_WAVE_REQUIREMENT_FORMULA",
+            "sourceIndex": 0,
+            "rawRecord": {
+              "name": "Perk Wave Requirement",
+              "formula": "Waves Required = (Base Waves Required - Waves Required Lab) × (1 - (Perk Wave Requirement Perk × (1 + Standard Perk Bonus / 100)))",
+              "notes": [
+                "Use the formula to find the first perk timing for each base-wave bracket.",
+                "If the result includes a decimal, round it down before multiplying by perk count.",
+                "Example: SPB 8% and 3 Perk Wave Requirement perks gives 64.8%, so (200 - 3) × (1 - 0.648) = 69.344, which floors to 69 waves."
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "SAME_SUBJECT_REVIEW / CONFLICT — this distinct SDK formula export expresses the wave interval with (1 - benefit) after subtracting the Waves Required lab; retain alongside the contradictory STANDARD_PERK_MATH_FACTS record and existing code-vs-wiki conflict. Do not select a winner; status remains CONFLICTING.",
+          "claimId": "CLM-D13-SDK-WAVE-060",
+          "domain": "perks",
+          "subject": "perk.waveRequirement.formula",
+          "claim": "The pinned TheTowerSDK PERK_WAVE_REQUIREMENT_FORMULA export gives the interval formula as (Base Waves Required - Waves Required Lab) × (1 - (Perk Wave Requirement Perk × (1 + Standard Perk Bonus / 100))); its worked example uses 3 Perk Wave Requirement picks and floors 69.344 to 69 waves.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "CONFLICTING",
+          "applicableGameVersion": null,
+          "evidence": "The raw PERK_WAVE_REQUIREMENT_FORMULA export is preserved at sourceIndex 0. The same pinned SDK commit's src/knowledge/compartments/perks.ts documents subtract-lab → multiply by (1 - benefit) → truncate toward zero; tests/mechanics/perk-benefit-vs-save.test.ts checks the calculation against steady-state 140-wave intervals in a real save fixture. The independent status of the SDK's reverse-engineering and fixture is not established by this ingestion.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export PERK_WAVE_REQUIREMENT_FORMULA",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#PERK_WAVE_REQUIREMENT_FORMULA#record[0]; corroborating SDK source: src/knowledge/compartments/perks.ts and tests/mechanics/perk-benefit-vs-save.test.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records its pinned formula export and supporting SDK implementation/test, not independent live-game verification by Samantha.",
+            "The SDK package game-version marker is not treated as applicable game version for this individual record.",
+            "The save fixture is a single historical run; the SDK test itself excludes the earliest picks because current lab levels differ from historical lab levels."
+          ],
+          "limitations": [
+            "The SDK's STANDARD_PERK_MATH_FACTS export separately labels Perk Wave Requirement as additive; this conflict is intentionally retained.",
+            "The SDK knowledge graph records a code-origin multiply claim and a wiki-origin add claim; this publication does not close that source conflict.",
+            "The worked example's wording about rounding before multiplying by perk count is preserved as supplied; the knowledge-compartment implementation separately documents truncation after the wave interval multiplication."
+          ],
+          "relatedClaims": [
+            "GKB-PERKS-0001",
+            "GKB-PERKS-0002",
+            "CLM-D13-SDK-CAT-049"
+          ],
+          "relationships": [],
+          "conflict": {
+            "conflictId": "GKB-CONFLICT-PERKS-WAVE-REQUIREMENT-001",
+            "relatedClaimIds": [
+              "GKB-PERKS-0001",
+              "GKB-PERKS-0002",
+              "CLM-D13-SDK-CAT-049"
+            ],
+            "status": "OPEN",
+            "note": "SDK PERK_WAVE_REQUIREMENT_FORMULA and mechanics/test material support a (1 - benefit) interval calculation, while SDK STANDARD_PERK_MATH_FACTS and the wiki-origin graph claim describe an additive form. Retain all source reports; no winner selected pending independent verification."
+          }
+        }
+      },
+      "conflict": {
+        "conflictId": "GKB-CONFLICT-PERKS-WAVE-REQUIREMENT-001",
+        "relatedClaimIds": [
+          "GKB-PERKS-0001",
+          "GKB-PERKS-0002",
+          "CLM-D13-SDK-CAT-049"
+        ],
+        "status": "OPEN",
+        "note": "SDK PERK_WAVE_REQUIREMENT_FORMULA and mechanics/test material support a (1 - benefit) interval calculation, while SDK STANDARD_PERK_MATH_FACTS and the wiki-origin graph claim describe an additive form. Retain all source reports; no winner selected pending independent verification."
+      }
+    }
+  ]
+}
