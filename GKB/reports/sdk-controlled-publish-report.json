@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-12-01T00:33:52.195Z",
+  "publishedAt": "2026-12-01T00:35:18.470Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 6,
+    "created": 10,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,139 +13,231 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D17-SDK-051",
-      "domain": "formulas-and-calculations",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/formulas-and-calculations/claims/CLM-D17-SDK-051.json",
+      "claimId": "CLM-D18-SDK-001",
+      "domain": "strategies-and-build-interactions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/strategies-and-build-interactions/claims/CLM-D18-SDK-001.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D17-SDK-051",
+        "incomingId": "CLM-D18-SDK-001",
         "domainCandidates": [
-          "formulas-and-calculations"
+          "strategies-and-build-interactions"
         ],
-        "subject": "attackSpeed.workshopMax",
-        "claim": "The pinned TheTowerSDK model records `attackSpeed.workshopMax` = `5.95`.",
+        "subject": "buildTarget.weaponInitialCount",
+        "claim": "The pinned SDK community-vocabulary model recognizes nine weapon initials for build-target shorthand.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "formulas-and-calculations": "1531b536be25bdc75a73eb1fc94ce148e73e19e641c2561e3ffdf8e368c7e567"
+          "strategies-and-build-interactions": "0dd83c92593ef6ac8007680c68102f43fc13e2301b3b0e2dd96d053f704bf19c"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 49
+        "candidateComparisons": 0
       }
     },
     {
       "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D17-SDK-052",
-      "domain": "formulas-and-calculations",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/formulas-and-calculations/claims/CLM-D17-SDK-052.json",
+      "claimId": "CLM-D18-SDK-002",
+      "domain": "strategies-and-build-interactions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/strategies-and-build-interactions/claims/CLM-D18-SDK-002.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D17-SDK-052",
+        "incomingId": "CLM-D18-SDK-002",
         "domainCandidates": [
-          "formulas-and-calculations"
+          "strategies-and-build-interactions"
         ],
-        "subject": "attackSpeed.workshopLevels",
-        "claim": "The pinned TheTowerSDK model records `attackSpeed.workshopLevels` = `99`.",
+        "subject": "buildTarget.weaponInitialsAllResolve",
+        "claim": "Every weapon initial in the pinned SDK build-target grammar resolves to a weapon name in its Ultimate Weapon stat catalog.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "formulas-and-calculations": "88c52e4b26b417ebcb836874573fa005ff926952ef887f346ae2253341a2146e"
+          "strategies-and-build-interactions": "d70ec60ac9ded4672c0af518146202fef4f813dd1e9438e3754ff655e53ddf06"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 50
+        "candidateComparisons": 1
       }
     },
     {
       "index": 2,
       "status": "CREATED",
-      "claimId": "CLM-D17-SDK-053",
-      "domain": "formulas-and-calculations",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/formulas-and-calculations/claims/CLM-D17-SDK-053.json",
+      "claimId": "CLM-D18-SDK-003",
+      "domain": "strategies-and-build-interactions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/strategies-and-build-interactions/claims/CLM-D18-SDK-003.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D17-SDK-053",
+        "incomingId": "CLM-D18-SDK-003",
         "domainCandidates": [
-          "formulas-and-calculations"
+          "strategies-and-build-interactions"
         ],
-        "subject": "tower.firingLoop.burstShotCap",
-        "claim": "The pinned TheTowerSDK model records `tower.firingLoop.burstShotCap` = `1000`.",
+        "subject": "buildTarget.permaAndQuantityAreDisjoint",
+        "claim": "The pinned SDK Ultimate Weapon stat catalog makes perma targets and quantity targets disjoint: no weapon appears in both sets, and together the sets cover all nine weapons.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "formulas-and-calculations": "d5b8f39b5732139a2b110ad54302e2e1a60a0f82c6e4dcb7edb77298fc5abe79"
+          "strategies-and-build-interactions": "480f1df0d2e60c2f892e362d1a07e20fd5df3af0cff68a2206e18b3ba2b3a4f8"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 51
+        "candidateComparisons": 2
       }
     },
     {
       "index": 3,
       "status": "CREATED",
-      "claimId": "CLM-D17-SDK-054",
-      "domain": "formulas-and-calculations",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/formulas-and-calculations/claims/CLM-D17-SDK-054.json",
+      "claimId": "CLM-D18-SDK-004",
+      "domain": "strategies-and-build-interactions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/strategies-and-build-interactions/claims/CLM-D18-SDK-004.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D17-SDK-054",
+        "incomingId": "CLM-D18-SDK-004",
         "domainCandidates": [
-          "formulas-and-calculations"
+          "strategies-and-build-interactions"
         ],
-        "subject": "tower.firingLoop.intervalIsReciprocalOfAttackSpeed",
-        "claim": "The pinned TheTowerSDK model records `tower.firingLoop.intervalIsReciprocalOfAttackSpeed` = `true`.",
+        "subject": "buildTarget.perma.weaponCount",
+        "claim": "The pinned SDK Ultimate Weapon stat catalog identifies four weapons with both Duration and Cooldown stats, so only those four can satisfy its perma-target condition.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "formulas-and-calculations": "190c97549a080947a6c25093aa9439610c323053377b241f7e38eaf1e946f6d9"
+          "strategies-and-build-interactions": "4681356273b6487f0e40bd1e620b46bbd772047843c9154eb24232cf5f1736f9"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 52
+        "candidateComparisons": 3
       }
     },
     {
       "index": 4,
       "status": "CREATED",
-      "claimId": "CLM-D17-SDK-055",
-      "domain": "formulas-and-calculations",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/formulas-and-calculations/claims/CLM-D17-SDK-055.json",
+      "claimId": "CLM-D18-SDK-005",
+      "domain": "strategies-and-build-interactions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/strategies-and-build-interactions/claims/CLM-D18-SDK-005.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D17-SDK-055",
+        "incomingId": "CLM-D18-SDK-005",
         "domainCandidates": [
-          "formulas-and-calculations"
+          "strategies-and-build-interactions"
         ],
-        "subject": "tower.firingLoop.accumulatorRemainderCarries",
-        "claim": "The pinned TheTowerSDK model records `tower.firingLoop.accumulatorRemainderCarries` = `true`.",
+        "subject": "buildTarget.perma.requiresDurationAndCooldown",
+        "claim": "The pinned SDK perma-target condition requires both Duration and Cooldown; a weapon missing either stat has no defined perma target.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "formulas-and-calculations": "46c3f793c4ae363c12ae0d23ba8db4a0eaff789d5118a2566ed04f4ffb670ba0"
+          "strategies-and-build-interactions": "6939f9d68ada8b82ada3518b0f48af8deb67f4817b5b5da75f333b34daa3902a"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 53
+        "candidateComparisons": 4
       }
     },
     {
       "index": 5,
       "status": "CREATED",
-      "claimId": "CLM-D17-SDK-056",
-      "domain": "formulas-and-calculations",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/formulas-and-calculations/claims/CLM-D17-SDK-056.json",
+      "claimId": "CLM-D18-SDK-006",
+      "domain": "strategies-and-build-interactions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/strategies-and-build-interactions/claims/CLM-D18-SDK-006.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D17-SDK-056",
+        "incomingId": "CLM-D18-SDK-006",
         "domainCandidates": [
-          "formulas-and-calculations"
+          "strategies-and-build-interactions"
         ],
-        "subject": "damagePerMeter.scalesWithDistance",
-        "claim": "The pinned TheTowerSDK model records `damagePerMeter.scalesWithDistance` = `true`.",
+        "subject": "buildTarget.quantity.weaponCount",
+        "claim": "The pinned SDK Ultimate Weapon stat catalog identifies five weapons with a Quantity stat.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "formulas-and-calculations": "c0ab354e4c5db2f6a7d1752dfdc779423e26491f21d528e52c06eb841fff94b9"
+          "strategies-and-build-interactions": "a41012b1928e3601b441698861bb0eaec2dffce0091885ae56cb20502a88662c"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 54
+        "candidateComparisons": 5
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D18-SDK-007",
+      "domain": "strategies-and-build-interactions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/strategies-and-build-interactions/claims/CLM-D18-SDK-007.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D18-SDK-007",
+        "domainCandidates": [
+          "strategies-and-build-interactions"
+        ],
+        "subject": "buildTarget.quantity.subStatContributionFloors",
+        "claim": "The pinned SDK community-derived build-target model records that module Quantity sub-stat contributions floor rather than round.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "strategies-and-build-interactions": "04bbf009cadf9c2dfa545315f82b48e7b021c0fd792a9af4deca29e06431edcf"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D18-SDK-008",
+      "domain": "strategies-and-build-interactions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/strategies-and-build-interactions/claims/CLM-D18-SDK-008.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D18-SDK-008",
+        "domainCandidates": [
+          "strategies-and-build-interactions"
+        ],
+        "subject": "buildTarget.slowThreshold.chronoFieldOwnStatMaxPercent",
+        "claim": "The pinned SDK community-derived slow-threshold model records Chrono Field's own Speed Reduction stat maximum as 75%.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "strategies-and-build-interactions": "8bd95223e087c96c7abcdb288b7d8398741d4c1e3de6228b43747eef42971029"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D18-SDK-009",
+      "domain": "strategies-and-build-interactions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/strategies-and-build-interactions/claims/CLM-D18-SDK-009.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D18-SDK-009",
+        "domainCandidates": [
+          "strategies-and-build-interactions"
+        ],
+        "subject": "buildTarget.slowThreshold.slowHardCapPercent",
+        "claim": "The pinned SDK community-derived slow-threshold model records an overall slow hard cap of 90% across sources.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "strategies-and-build-interactions": "a6c5bc405e6092adc1d77e48c3b46357fdc011951847e43379af48f8cf982023"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 8
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D18-SDK-010",
+      "domain": "strategies-and-build-interactions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/strategies-and-build-interactions/claims/CLM-D18-SDK-010.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D18-SDK-010",
+        "domainCandidates": [
+          "strategies-and-build-interactions"
+        ],
+        "subject": "buildTarget.slowThreshold.slowSourcesMultiply",
+        "claim": "The pinned SDK community-derived slow-threshold model records slow sources as multiplying rather than adding.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "strategies-and-build-interactions": "5956a51aef0c0d1737ae57820f360370d0ebb26f8e5cb0e914ef4c18a30b3028"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
       }
     }
   ]
