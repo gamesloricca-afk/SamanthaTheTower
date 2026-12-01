@@ -9,8 +9,8 @@ const input=path.resolve(here,'../staging/gre-domain-02-enemies/TestAccount-8991
 const envelope=JSON.parse(fs.readFileSync(input,'utf8'));
 const report=checkGreEvidenceLinks(envelope);
 assert.equal(report.counts.claims,7);
-assert.equal(report.counts.evidence,7);
-assert.equal(report.counts.linked,7,JSON.stringify(report.records,null,2));
+assert.equal(report.counts.evidence,8);
+assert.equal(report.counts.linked,8,JSON.stringify(report.records,null,2));
 assert.equal(report.counts.partial,0);
 assert.equal(report.counts.unresolved,0);
 assert.ok(report.records.every(record=>record.status==='TRACEABLE_WITH_MANUAL_SEMANTIC_REVIEW'));
