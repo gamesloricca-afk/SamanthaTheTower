@@ -47,7 +47,7 @@ The 112 unique-module catalog properties cover all 28 modules, including Gilded 
 
 ## New canonical knowledge
 
-- 155 new claims persisted in total: 8 GRE claims and 147 SDK claims.
+- 155 new SDK claims persisted during this review: `CLM-D09-SDK-099` through `CLM-D09-SDK-253`. The 8 GRE claims were already present in the 108-claim starting count.
 - SDK claim IDs: `CLM-D09-SDK-099` through `CLM-D09-SDK-253`.
 - Canonical claim files: 263 total, comprising 253 D09 SDK claims, 8 D09 GRE claims, and 2 legacy records.
 - All new SDK claims remain `EXTERNAL-UNVERIFIED`; no SDK declaration was promoted to Samantha `VERIFIED`.
