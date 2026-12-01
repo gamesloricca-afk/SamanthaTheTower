@@ -1,7 +1,7 @@
 # Claim — GRE Perks type #778 complete 72-field declaration inventory
 
 - Claim ID: `CLM-D13-GRE-015`
-- Domain: `13 Perks`
+- Domain: `Perks`
 - Subject: GRE Perks type #778 complete 72-field declaration inventory
 - Claim type: `OBJECTIVE`
 - Verification status: `VERIFIED (source-scoped metadata declarations only)`
