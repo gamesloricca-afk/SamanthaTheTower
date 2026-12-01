@@ -1,0 +1,906 @@
+{
+  "format": "SAMANTHA_GKB_SDK_ASSERTION_REVIEW_DISPOSITIONS",
+  "formatVersion": 1,
+  "domain": "cards-and-masteries",
+  "compartment": "cards",
+  "reviewedAt": "2026-12-01",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "graphVersion": 3,
+    "graphGeneratedFor": "2026-10-15"
+  },
+  "graphNodeIndexing": {
+    "firstCardsNode": 58,
+    "sourceOrder": [
+      "card",
+      "card.level",
+      "card.value",
+      "card.slot",
+      "card.rarity",
+      "card.lock",
+      "card.milestoneUnlock",
+      "card.mastery",
+      "card.rarityGrouping"
+    ],
+    "note": "The index includes 28 expanded unique-module nodes in MODULE_KNOWLEDGE_NODES; Cards therefore begins at graph node 58, not 31."
+  },
+  "summary": {
+    "sourceAssertions": 37,
+    "approved": 11,
+    "deferred": 19,
+    "rejected": 7,
+    "approvedClaimIds": "CLM-D10-SDK-044 through CLM-D10-SDK-054"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000058-assertion-001",
+      "graphNodeIndex": 58,
+      "sourceNodeId": "card",
+      "assertionIndex": 1,
+      "subject": "'card'",
+      "predicate": "cardCount",
+      "value": "CARD_TEMPLATES.length",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — card count, maximum stars, copies-to-max, and gems-to-max are already covered by CLM-D10-GRE-005 and CLM-D10-GRE-008.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000058-assertion-002",
+      "graphNodeIndex": 58,
+      "sourceNodeId": "card",
+      "assertionIndex": 2,
+      "subject": "'card'",
+      "predicate": "maxStars",
+      "value": "CARD_MAX_LEVEL",
+      "rawProvenance": {
+        "origin": "wiki",
+        "ref": "Cards",
+        "verifiedAt": "2026-08-16"
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — card count, maximum stars, copies-to-max, and gems-to-max are already covered by CLM-D10-GRE-005 and CLM-D10-GRE-008.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000058-assertion-003",
+      "graphNodeIndex": 58,
+      "sourceNodeId": "card",
+      "assertionIndex": 3,
+      "subject": "'card'",
+      "predicate": "copiesToMax",
+      "value": "Object.values(CARD_COPIES_ACQUIRED_PER_STAR).reduce((sum",
+      "rawProvenance": {
+        "origin": "wiki",
+        "ref": "Cards",
+        "verifiedAt": "2026-08-16"
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — card count, maximum stars, copies-to-max, and gems-to-max are already covered by CLM-D10-GRE-005 and CLM-D10-GRE-008.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000058-assertion-004",
+      "graphNodeIndex": 58,
+      "sourceNodeId": "card",
+      "assertionIndex": 4,
+      "subject": "'card'",
+      "predicate": "gemsToMax",
+      "value": "Object.values(CARD_GEM_COST_PER_STAR).reduce((sum",
+      "rawProvenance": {
+        "origin": "wiki",
+        "ref": "Cards",
+        "verifiedAt": "2026-08-16"
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — card count, maximum stars, copies-to-max, and gems-to-max are already covered by CLM-D10-GRE-005 and CLM-D10-GRE-008.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000059-assertion-001",
+      "graphNodeIndex": 59,
+      "sourceNodeId": "card.level",
+      "assertionIndex": 1,
+      "subject": "'card.level'",
+      "predicate": "maxStars",
+      "value": "CARD_MAX_LEVEL",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — star cap, acquired copies, presented copies, and the 80/81 difference are already covered by CLM-D10-GRE-005.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000059-assertion-002",
+      "graphNodeIndex": 59,
+      "sourceNodeId": "card.level",
+      "assertionIndex": 2,
+      "subject": "'card.level'",
+      "predicate": "maxStarsMatchesCatalogLevels",
+      "value": "CARD_MAX_LEVEL === CARD_LEVELS.length",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "REJECT",
+      "note": "INTERNAL_CROSS_CHECK — maxStarsMatchesCatalogLevels validates SDK table alignment, not a separate player-facing mechanic.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000059-assertion-003",
+      "graphNodeIndex": 59,
+      "sourceNodeId": "card.level",
+      "assertionIndex": 3,
+      "subject": "'card.level'",
+      "predicate": "copiesAcquiredToMax",
+      "value": "Object.values(CARD_COPIES_ACQUIRED_PER_STAR).reduce((sum",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — star cap, acquired copies, presented copies, and the 80/81 difference are already covered by CLM-D10-GRE-005.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000059-assertion-004",
+      "graphNodeIndex": 59,
+      "sourceNodeId": "card.level",
+      "assertionIndex": 4,
+      "subject": "'card.level'",
+      "predicate": "copiesAcquiredMatchesCatalogMax",
+      "value": "Object.values(CARD_COPIES_ACQUIRED_PER_STAR).reduce((sum",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "REJECT",
+      "note": "INTERNAL_CROSS_CHECK — copiesAcquiredMatchesCatalogMax validates SDK table alignment, not a separate player-facing mechanic.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000059-assertion-005",
+      "graphNodeIndex": 59,
+      "sourceNodeId": "card.level",
+      "assertionIndex": 5,
+      "subject": "'card.level'",
+      "predicate": "copiesPresentedToMax",
+      "value": "Object.values(CARD_COPIES_PER_STAR).reduce((sum",
+      "rawProvenance": {
+        "origin": "wiki",
+        "ref": "Cards",
+        "verifiedAt": "2026-08-16"
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — star cap, acquired copies, presented copies, and the 80/81 difference are already covered by CLM-D10-GRE-005.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000059-assertion-006",
+      "graphNodeIndex": 59,
+      "sourceNodeId": "card.level",
+      "assertionIndex": 6,
+      "subject": "'card.level'",
+      "predicate": "presentationExceedsAcquiredBy",
+      "value": "Object.values(CARD_COPIES_PER_STAR).reduce((sum",
+      "rawProvenance": {
+        "origin": "wiki",
+        "ref": "Cards",
+        "verifiedAt": "2026-08-16"
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — star cap, acquired copies, presented copies, and the 80/81 difference are already covered by CLM-D10-GRE-005.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000060-assertion-001",
+      "graphNodeIndex": 60,
+      "sourceNodeId": "card.value",
+      "assertionIndex": 1,
+      "subject": "'card.value'",
+      "predicate": "distinctValueTypes",
+      "value": "new Set(CARD_TEMPLATES.map(template => template.levelType)).size",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "APPROVE",
+      "note": "NEW_CANDIDATE — published as CLM-D10-SDK-044; source mapping verified against the pinned Cards compartment node order.",
+      "correctedClaimId": "CLM-D10-SDK-044"
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000060-assertion-002",
+      "graphNodeIndex": 60,
+      "sourceNodeId": "card.value",
+      "assertionIndex": 2,
+      "subject": "'card.value'",
+      "predicate": "everyCardHasLevelValues",
+      "value": "CARD_TEMPLATES.every(template => (template.levelValues?.length ?? 0) > 0)",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "APPROVE",
+      "note": "NEW_CANDIDATE — published as CLM-D10-SDK-045; source mapping verified against the pinned Cards compartment node order.",
+      "correctedClaimId": "CLM-D10-SDK-045"
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000060-assertion-003",
+      "graphNodeIndex": 60,
+      "sourceNodeId": "card.value",
+      "assertionIndex": 3,
+      "subject": "'card.value'",
+      "predicate": "levelValuesPerCard",
+      "value": "CARD_MAX_LEVEL",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "APPROVE",
+      "note": "NEW_CANDIDATE — published as CLM-D10-SDK-046; source mapping verified against the pinned Cards compartment node order.",
+      "correctedClaimId": "CLM-D10-SDK-046"
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000060-assertion-004",
+      "graphNodeIndex": 60,
+      "sourceNodeId": "card.value",
+      "assertionIndex": 4,
+      "subject": "'card.value'",
+      "predicate": "checkedAgainstGameTable",
+      "value": "true",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "REJECT",
+      "note": "INTERNAL_CROSS_CHECK — checkedAgainstGameTable is a source-validation flag; it is not independent game evidence.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000060-assertion-005",
+      "graphNodeIndex": 60,
+      "sourceNodeId": "card.value",
+      "assertionIndex": 5,
+      "subject": "'card.value'",
+      "predicate": "cardsWithAGameBenefitRow",
+      "value": "32",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "APPROVE",
+      "note": "NEW_CANDIDATE — published as CLM-D10-SDK-047; source mapping verified against the pinned Cards compartment node order.",
+      "correctedClaimId": "CLM-D10-SDK-047"
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000060-assertion-006",
+      "graphNodeIndex": 60,
+      "sourceNodeId": "card.value",
+      "assertionIndex": 6,
+      "subject": "'card.value'",
+      "predicate": "superTowerHasNoBenefitRow",
+      "value": "true",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "APPROVE",
+      "note": "NEW_CANDIDATE — published as CLM-D10-SDK-048; source mapping verified against the pinned Cards compartment node order.",
+      "correctedClaimId": "CLM-D10-SDK-048"
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000061-assertion-001",
+      "graphNodeIndex": 61,
+      "sourceNodeId": "card.slot",
+      "assertionIndex": 1,
+      "subject": "'card.slot'",
+      "predicate": "maxSlots",
+      "value": "28",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — slot ceiling, gem slots, earned slots, and cards-versus-slots are already covered by CLM-D10-GRE-007.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000061-assertion-002",
+      "graphNodeIndex": 61,
+      "sourceNodeId": "card.slot",
+      "assertionIndex": 2,
+      "subject": "'card.slot'",
+      "predicate": "maxSlotsPaidWithGems",
+      "value": "22",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — slot ceiling, gem slots, earned slots, and cards-versus-slots are already covered by CLM-D10-GRE-007.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000061-assertion-003",
+      "graphNodeIndex": 61,
+      "sourceNodeId": "card.slot",
+      "assertionIndex": 3,
+      "subject": "'card.slot'",
+      "predicate": "slotsAreEarnedNotBought",
+      "value": "true",
+      "rawProvenance": {
+        "origin": "wiki",
+        "ref": "Cards",
+        "verifiedAt": "2026-08-16"
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — slot ceiling, gem slots, earned slots, and cards-versus-slots are already covered by CLM-D10-GRE-007.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000061-assertion-004",
+      "graphNodeIndex": 61,
+      "sourceNodeId": "card.slot",
+      "assertionIndex": 4,
+      "subject": "'card.slot'",
+      "predicate": "cardsExceedSlots",
+      "value": "CARD_TEMPLATES.length > 28",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — slot ceiling, gem slots, earned slots, and cards-versus-slots are already covered by CLM-D10-GRE-007.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000062-assertion-001",
+      "graphNodeIndex": 62,
+      "sourceNodeId": "card.rarity",
+      "assertionIndex": 1,
+      "subject": "'card.rarity'",
+      "predicate": "rarityCount",
+      "value": "Object.keys(CARD_DRAW_RATE).length",
+      "rawProvenance": {
+        "origin": "wiki",
+        "ref": "Cards",
+        "verifiedAt": "2026-08-16"
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — three rarity buckets are already covered by CLM-D10-GRE-008.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000062-assertion-002",
+      "graphNodeIndex": 62,
+      "sourceNodeId": "card.rarity",
+      "assertionIndex": 2,
+      "subject": "'card.rarity'",
+      "predicate": "drawRatesSumToOne",
+      "value": "Math.abs(Object.values(CARD_DRAW_RATE).reduce((sum",
+      "rawProvenance": {
+        "origin": "wiki",
+        "ref": "Cards",
+        "verifiedAt": "2026-08-16"
+      },
+      "decision": "REJECT",
+      "note": "INTERNAL_CROSS_CHECK — drawRatesSumToOne is a mathematical consistency check, not a separate game mechanic.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000062-assertion-003",
+      "graphNodeIndex": 62,
+      "sourceNodeId": "card.rarity",
+      "assertionIndex": 3,
+      "subject": "'card.rarity'",
+      "predicate": "cardsPerRarity",
+      "value": "[...new Set(CARD_TEMPLATES.map(template => template.rarity))].sort().map(rarity => `${rarity}:${CARD_TEMPLATES.filter(template => template.rarity === rarity).length}`).join(' ')",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "REJECT",
+      "note": "REDUNDANT_ASSERTION — the aggregate cardsPerRarity distribution is represented by the three separately approved common/rare/epic counts.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000063-assertion-001",
+      "graphNodeIndex": 63,
+      "sourceNodeId": "card.lock",
+      "assertionIndex": 1,
+      "subject": "'card.lock'",
+      "predicate": "swapsAreConstrainedMidRun",
+      "value": "true",
+      "rawProvenance": {
+        "origin": "wiki",
+        "ref": "Cards",
+        "verifiedAt": "2026-08-16"
+      },
+      "decision": "APPROVE",
+      "note": "NEW_CANDIDATE — published as CLM-D10-SDK-049; source mapping verified against the pinned Cards compartment node order.",
+      "correctedClaimId": "CLM-D10-SDK-049"
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000064-assertion-001",
+      "graphNodeIndex": 64,
+      "sourceNodeId": "card.milestoneUnlock",
+      "assertionIndex": 1,
+      "subject": "'card.milestoneUnlock'",
+      "predicate": "lockedCardCount",
+      "value": "Object.keys(CARD_MILESTONE_UNLOCKS).length",
+      "rawProvenance": {
+        "origin": "wiki",
+        "ref": "Cards",
+        "verifiedAt": "2026-08-16"
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — five milestone-gated cards are already covered by CLM-D10-GRE-008.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000064-assertion-002",
+      "graphNodeIndex": 64,
+      "sourceNodeId": "card.milestoneUnlock",
+      "assertionIndex": 2,
+      "subject": "'card.milestoneUnlock'",
+      "predicate": "allGatedCardsAreInTheCatalog",
+      "value": "Object.keys(CARD_MILESTONE_UNLOCKS).every(name => CARD_TEMPLATES.some(template => template.name === name))",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "REJECT",
+      "note": "INTERNAL_CROSS_CHECK — allGatedCardsAreInCatalog is a catalog join validation.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000065-assertion-001",
+      "graphNodeIndex": 65,
+      "sourceNodeId": "card.mastery",
+      "assertionIndex": 1,
+      "subject": "'card.mastery'",
+      "predicate": "effectLevelCount",
+      "value": "CARD_MASTERY_EFFECT_LEVELS.length",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — effect/lab level counts, level zero, and the 30-maxed-card unlock threshold are already covered by CLM-D10-GRE-006/007.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000065-assertion-002",
+      "graphNodeIndex": 65,
+      "sourceNodeId": "card.mastery",
+      "assertionIndex": 2,
+      "subject": "'card.mastery'",
+      "predicate": "labLevelCount",
+      "value": "CARD_MASTERY_LEVELS.length",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — effect/lab level counts, level zero, and the 30-maxed-card unlock threshold are already covered by CLM-D10-GRE-006/007.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000065-assertion-003",
+      "graphNodeIndex": 65,
+      "sourceNodeId": "card.mastery",
+      "assertionIndex": 3,
+      "subject": "'card.mastery'",
+      "predicate": "lowestEffectLevel",
+      "value": "0",
+      "rawProvenance": {
+        "origin": "wiki",
+        "ref": "Cards",
+        "verifiedAt": "2026-08-16"
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — effect/lab level counts, level zero, and the 30-maxed-card unlock threshold are already covered by CLM-D10-GRE-006/007.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000065-assertion-004",
+      "graphNodeIndex": 65,
+      "sourceNodeId": "card.mastery",
+      "assertionIndex": 4,
+      "subject": "'card.mastery'",
+      "predicate": "masteryValuesIndexBase",
+      "value": "0",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "APPROVE",
+      "note": "NEW_CANDIDATE — published as CLM-D10-SDK-050; source mapping verified against the pinned Cards compartment node order.",
+      "correctedClaimId": "CLM-D10-SDK-050"
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000065-assertion-005",
+      "graphNodeIndex": 65,
+      "sourceNodeId": "card.mastery",
+      "assertionIndex": 5,
+      "subject": "'card.level'",
+      "predicate": "levelValuesIndexBase",
+      "value": "1",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "APPROVE",
+      "note": "NEW_CANDIDATE — published as CLM-D10-SDK-051; source mapping verified against the pinned Cards compartment node order.",
+      "correctedClaimId": "CLM-D10-SDK-051"
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000065-assertion-006",
+      "graphNodeIndex": 65,
+      "sourceNodeId": "card.mastery",
+      "assertionIndex": 6,
+      "subject": "'card.mastery'",
+      "predicate": "unlockRequiresMaxedCards",
+      "value": "30",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — effect/lab level counts, level zero, and the 30-maxed-card unlock threshold are already covered by CLM-D10-GRE-006/007.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000066-assertion-001",
+      "graphNodeIndex": 66,
+      "sourceNodeId": "card.rarityGrouping",
+      "assertionIndex": 1,
+      "subject": "'card.rarityGrouping'",
+      "predicate": "templateCount",
+      "value": "CARD_TEMPLATES.length",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "DEFER",
+      "note": "SAME_SUBJECT_REVIEW — 32 catalog templates are already covered by CLM-D10-GRE-008.",
+      "correctedClaimId": null
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000066-assertion-002",
+      "graphNodeIndex": 66,
+      "sourceNodeId": "card.rarityGrouping",
+      "assertionIndex": 2,
+      "subject": "'card.rarityGrouping'",
+      "predicate": "commonCount",
+      "value": "CARDS_BY_RARITY.common.length",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "APPROVE",
+      "note": "NEW_CANDIDATE — published as CLM-D10-SDK-052; source mapping verified against the pinned Cards compartment node order.",
+      "correctedClaimId": "CLM-D10-SDK-052"
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000066-assertion-003",
+      "graphNodeIndex": 66,
+      "sourceNodeId": "card.rarityGrouping",
+      "assertionIndex": 3,
+      "subject": "'card.rarityGrouping'",
+      "predicate": "rareCount",
+      "value": "CARDS_BY_RARITY.rare.length",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "APPROVE",
+      "note": "NEW_CANDIDATE — published as CLM-D10-SDK-053; source mapping verified against the pinned Cards compartment node order.",
+      "correctedClaimId": "CLM-D10-SDK-053"
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000066-assertion-004",
+      "graphNodeIndex": 66,
+      "sourceNodeId": "card.rarityGrouping",
+      "assertionIndex": 4,
+      "subject": "'card.rarityGrouping'",
+      "predicate": "epicCount",
+      "value": "CARDS_BY_RARITY.epic.length",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "APPROVE",
+      "note": "NEW_CANDIDATE — published as CLM-D10-SDK-054; source mapping verified against the pinned Cards compartment node order.",
+      "correctedClaimId": "CLM-D10-SDK-054"
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000066-assertion-005",
+      "graphNodeIndex": 66,
+      "sourceNodeId": "card.rarityGrouping",
+      "assertionIndex": 5,
+      "subject": "'card.rarityGrouping'",
+      "predicate": "bucketsCoverEveryTemplate",
+      "value": "Object.values(CARDS_BY_RARITY).flat().length === CARD_TEMPLATES.length",
+      "rawProvenance": {
+        "origin": null,
+        "ref": null,
+        "verifiedAt": null
+      },
+      "decision": "REJECT",
+      "note": "INTERNAL_CROSS_CHECK — bucketsCoverEveryTemplate is a catalog grouping integrity check.",
+      "correctedClaimId": null
+    }
+  ],
+  "priorMisattributedBatch": {
+    "claimIds": "CLM-D10-SDK-033 through CLM-D10-SDK-043",
+    "cause": "The earlier review omitted 28 expanded unique-module graph nodes when calculating staging node indices; the selected staging IDs therefore pointed into Modules.",
+    "corrections": [
+      {
+        "claimId": "CLM-D10-SDK-033",
+        "subject": "card.value.distinctValueTypes",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.distinctValueTypes = 4.",
+        "sourceNodeStagingId": "sdk-graph-node-000033",
+        "sourceNodeId": "module.unique.InfinityThreshold",
+        "sourceAssertion": {
+          "subject": "module.unique.InfinityThreshold",
+          "predicate": "moduleType",
+          "value": "Generator",
+          "provenance": {
+            "origin": "wiki",
+            "ref": "Modules",
+            "verifiedAt": "2026-08-16",
+            "section": "Unique Effects",
+            "readAgainstVersion": "v28.3.0"
+          }
+        },
+        "supersededBy": "CLM-D10-SDK-044",
+        "currentStatus": "EXTERNAL-UNVERIFIED"
+      },
+      {
+        "claimId": "CLM-D10-SDK-034",
+        "subject": "card.value.everyCardHasLevelValues",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.everyCardHasLevelValues = true.",
+        "sourceNodeStagingId": "sdk-graph-node-000033",
+        "sourceNodeId": "module.unique.InfinityThreshold",
+        "sourceAssertion": {
+          "subject": "module.unique.InfinityThreshold",
+          "predicate": "resolvesToCatalogTemplate",
+          "value": true,
+          "provenance": {
+            "origin": "code",
+            "ref": "thetowersdk/data UNIQUE_MODULE_TEMPLATES",
+            "verifiedAt": "2026-08-18",
+            "readAgainstVersion": "v28.3.0"
+          },
+          "verification": "verified_here"
+        },
+        "supersededBy": "CLM-D10-SDK-045",
+        "currentStatus": "EXTERNAL-UNVERIFIED"
+      },
+      {
+        "claimId": "CLM-D10-SDK-035",
+        "subject": "card.value.levelValuesPerCard",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.levelValuesPerCard = 7.",
+        "sourceNodeStagingId": "sdk-graph-node-000033",
+        "sourceNodeId": "module.unique.InfinityThreshold",
+        "sourceAssertion": {
+          "subject": "module.unique.InfinityThreshold",
+          "predicate": "typeAgreesWithCatalog",
+          "value": true,
+          "provenance": {
+            "origin": "code",
+            "ref": "thetowersdk/data UNIQUE_MODULE_TEMPLATES",
+            "verifiedAt": "2026-08-18",
+            "readAgainstVersion": "v28.3.0"
+          },
+          "verification": "verified_here"
+        },
+        "supersededBy": "CLM-D10-SDK-046",
+        "currentStatus": "EXTERNAL-UNVERIFIED"
+      },
+      {
+        "claimId": "CLM-D10-SDK-036",
+        "subject": "card.value.cardsWithAGameBenefitRow",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.cardsWithAGameBenefitRow = 32.",
+        "sourceNodeStagingId": "sdk-graph-node-000033",
+        "sourceNodeId": "module.unique.InfinityThreshold",
+        "sourceAssertion": {
+          "subject": "module.unique.InfinityThreshold",
+          "predicate": "minRarity",
+          "value": "Epic",
+          "provenance": {
+            "origin": "code",
+            "ref": "thetowersdk/data UNIQUE_MODULE_TEMPLATES",
+            "verifiedAt": "2026-08-18",
+            "readAgainstVersion": "v28.3.0"
+          },
+          "verification": "verified_here"
+        },
+        "supersededBy": "CLM-D10-SDK-047",
+        "currentStatus": "EXTERNAL-UNVERIFIED"
+      },
+      {
+        "claimId": "CLM-D10-SDK-037",
+        "subject": "card.value.superTowerHasNoBenefitRow",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.superTowerHasNoBenefitRow = true.",
+        "sourceNodeStagingId": "sdk-graph-node-000033",
+        "sourceNodeId": "module.unique.InfinityThreshold",
+        "sourceAssertion": {
+          "subject": "module.unique.InfinityThreshold",
+          "predicate": "maxRarity",
+          "value": "Ancestral 5",
+          "provenance": {
+            "origin": "code",
+            "ref": "thetowersdk/data UNIQUE_MODULE_TEMPLATES",
+            "verifiedAt": "2026-08-18",
+            "readAgainstVersion": "v28.3.0"
+          },
+          "verification": "verified_here"
+        },
+        "supersededBy": "CLM-D10-SDK-048",
+        "currentStatus": "EXTERNAL-UNVERIFIED"
+      },
+      {
+        "claimId": "CLM-D10-SDK-038",
+        "subject": "card.lock.swapsAreConstrainedMidRun",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.lock.swapsAreConstrainedMidRun = true.",
+        "sourceNodeStagingId": "sdk-graph-node-000036",
+        "sourceNodeId": "module.unique.DimensionCore",
+        "sourceAssertion": {
+          "subject": "module.unique.DimensionCore",
+          "predicate": "moduleType",
+          "value": "Core",
+          "provenance": {
+            "origin": "wiki",
+            "ref": "Modules",
+            "verifiedAt": "2026-08-16",
+            "section": "Unique Effects",
+            "readAgainstVersion": "v28.3.0"
+          }
+        },
+        "supersededBy": "CLM-D10-SDK-049",
+        "currentStatus": "EXTERNAL-UNVERIFIED"
+      },
+      {
+        "claimId": "CLM-D10-SDK-039",
+        "subject": "card.mastery.masteryValuesIndexBase",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.mastery.masteryValuesIndexBase = 0.",
+        "sourceNodeStagingId": "sdk-graph-node-000038",
+        "sourceNodeId": "module.unique.MagneticHook",
+        "sourceAssertion": {
+          "subject": "module.unique.MagneticHook",
+          "predicate": "initials",
+          "value": "MH",
+          "provenance": {
+            "origin": "code",
+            "ref": "thetowersdk/data UNIQUE_MODULE_TEMPLATES",
+            "verifiedAt": "2026-08-18",
+            "readAgainstVersion": "v28.3.0"
+          },
+          "verification": "verified_here"
+        },
+        "supersededBy": "CLM-D10-SDK-050",
+        "currentStatus": "EXTERNAL-UNVERIFIED"
+      },
+      {
+        "claimId": "CLM-D10-SDK-040",
+        "subject": "card.level.levelValuesIndexBase",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.level.levelValuesIndexBase = 1.",
+        "sourceNodeStagingId": "sdk-graph-node-000038",
+        "sourceNodeId": "module.unique.MagneticHook",
+        "sourceAssertion": {
+          "subject": "module.unique.MagneticHook",
+          "predicate": "minRarity",
+          "value": "Epic",
+          "provenance": {
+            "origin": "code",
+            "ref": "thetowersdk/data UNIQUE_MODULE_TEMPLATES",
+            "verifiedAt": "2026-08-18",
+            "readAgainstVersion": "v28.3.0"
+          },
+          "verification": "verified_here"
+        },
+        "supersededBy": "CLM-D10-SDK-051",
+        "currentStatus": "EXTERNAL-UNVERIFIED"
+      },
+      {
+        "claimId": "CLM-D10-SDK-041",
+        "subject": "card.rarityGrouping.commonCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.commonCount = 12.",
+        "sourceNodeStagingId": "sdk-graph-node-000039",
+        "sourceNodeId": "module.unique.PrimordialCollapse",
+        "sourceAssertion": {
+          "subject": "module.unique.PrimordialCollapse",
+          "predicate": "resolvesToCatalogTemplate",
+          "value": true,
+          "provenance": {
+            "origin": "code",
+            "ref": "thetowersdk/data UNIQUE_MODULE_TEMPLATES",
+            "verifiedAt": "2026-08-18",
+            "readAgainstVersion": "v28.3.0"
+          },
+          "verification": "verified_here"
+        },
+        "supersededBy": "CLM-D10-SDK-052",
+        "currentStatus": "EXTERNAL-UNVERIFIED"
+      },
+      {
+        "claimId": "CLM-D10-SDK-042",
+        "subject": "card.rarityGrouping.rareCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.rareCount = 9.",
+        "sourceNodeStagingId": "sdk-graph-node-000039",
+        "sourceNodeId": "module.unique.PrimordialCollapse",
+        "sourceAssertion": {
+          "subject": "module.unique.PrimordialCollapse",
+          "predicate": "typeAgreesWithCatalog",
+          "value": true,
+          "provenance": {
+            "origin": "code",
+            "ref": "thetowersdk/data UNIQUE_MODULE_TEMPLATES",
+            "verifiedAt": "2026-08-18",
+            "readAgainstVersion": "v28.3.0"
+          },
+          "verification": "verified_here"
+        },
+        "supersededBy": "CLM-D10-SDK-053",
+        "currentStatus": "EXTERNAL-UNVERIFIED"
+      },
+      {
+        "claimId": "CLM-D10-SDK-043",
+        "subject": "card.rarityGrouping.epicCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.epicCount = 11.",
+        "sourceNodeStagingId": "sdk-graph-node-000039",
+        "sourceNodeId": "module.unique.PrimordialCollapse",
+        "sourceAssertion": {
+          "subject": "module.unique.PrimordialCollapse",
+          "predicate": "initials",
+          "value": "PC",
+          "provenance": {
+            "origin": "code",
+            "ref": "thetowersdk/data UNIQUE_MODULE_TEMPLATES",
+            "verifiedAt": "2026-08-18",
+            "readAgainstVersion": "v28.3.0"
+          },
+          "verification": "verified_here"
+        },
+        "supersededBy": "CLM-D10-SDK-054",
+        "currentStatus": "EXTERNAL-UNVERIFIED"
+      }
+    ],
+    "correctionClaimIds": "CLM-D10-SDK-044 through CLM-D10-SDK-054",
+    "statusHandling": "Each corrected claim contains supersedesClaimIds pointing to its corresponding earlier record. The earlier files remain in history and retain EXTERNAL-UNVERIFIED because the repository has no general canonical status-amendment adapter; they are not counted as valid new Cards knowledge."
+  }
+}
