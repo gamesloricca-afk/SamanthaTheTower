@@ -1,0 +1,166 @@
+{
+  "claimId": "CLM-D09-SDK-208",
+  "domain": "modules",
+  "subject": "module.upgradeCost.tableIndexToLevelOffset",
+  "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.upgradeCost tableIndexToLevelOffset = 2.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK Knowledge Graph",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "Pinned SDK graph node sdk-graph-node-000051; assertion index 3. Raw assertion: subject=module.upgradeCost, predicate=tableIndexToLevelOffset, value=2. Raw provenance: origin=code, ref=thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+        "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+        "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+        "The SDK graph generatedFor date is not a game version."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-17",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+    "It does not independently establish current live-game behavior.",
+    "No applicable game version is established by this assertion."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "module.upgradeCost",
+      "predicate": "tableIndexToLevelOffset",
+      "value": 2,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      }
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000051-assertion-003",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000051",
+      "sourceNodeId": "module.upgradeCost",
+      "sourceAssertionIndex": 2,
+      "subject": "module.upgradeCost",
+      "predicate": "tableIndexToLevelOffset",
+      "value": 2,
+      "claimPreview": "tableIndexToLevelOffset = 2",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": null,
+      "sourceVerificationPresent": false,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-12-01",
+        "sdkSourceReference": "thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-17",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "module.upgradeCost",
+        "predicate": "tableIndexToLevelOffset",
+        "value": 2,
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS",
+          "verifiedAt": "2026-08-17",
+          "readAgainstVersion": "v28.3.0"
+        }
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — reviewed as an atomic, source-scoped SDK assertion. Preserve the raw SDK origin and verification label; do not promote SDK metadata to Samantha VERIFIED or infer a game version.",
+      "claimId": "CLM-D09-SDK-208",
+      "domain": "modules",
+      "subject": "module.upgradeCost.tableIndexToLevelOffset",
+      "claim": "The pinned TheTowerSDK 0.14.1 knowledge graph records module.upgradeCost tableIndexToLevelOffset = 2.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned SDK graph node sdk-graph-node-000051; assertion index 3. Raw assertion: subject=module.upgradeCost, predicate=tableIndexToLevelOffset, value=2. Raw provenance: origin=code, ref=thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS, verifiedAt=2026-08-17, readAgainstVersion=v28.3.0.",
+      "sourceName": "TheTowerSDK Knowledge Graph",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data module-costs — getModuleCoinUpgradeCost, MODULE_COIN_COSTS, MODULE_SHARD_COSTS; verifiedAt 2026-08-17; readAgainstVersion v28.3.0; no applicable game version assigned.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK assertion, not independent live-game verification.",
+        "Raw SDK source origin and source verification labels are preserved in sourceRecord and are not automatically mapped to Samantha verification statuses.",
+        "SDK readAgainstVersion is source context only and is not assigned as applicableGameVersion.",
+        "The SDK graph generatedFor date is not a game version."
+      ],
+      "limitations": [
+        "This claim is limited to what the pinned SDK knowledge graph records for the named subject and predicate.",
+        "It does not independently establish current live-game behavior.",
+        "No applicable game version is established by this assertion."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
