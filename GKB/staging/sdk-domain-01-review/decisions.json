@@ -831,14 +831,14 @@
       "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "DEFER — NEW_CANDIDATE. SDK model records a per-speed modifier lookup, but this implementation detail needs direct source/test review before canonical publication."
+      "note": "DEFER — INSUFFICIENT_EVIDENCE. The pinned SDK source records scalesViaPerSpeedModifierLookup=true but explicitly attributes it to 'SDK reference model; independent validation not recorded'. The SDK source comment names Main$$GameSpeedModifier but provides no implementation body, lookup table, or test. GRE Domain 01 is metadata-only (v39); it lists Main/GameSpeedValidationLogFunction declarations but does not expose method bodies or establish the per-speed lookup behavior. Keep the assertion and raw provenance in staging; do not publish this implementation detail as established behavior."
     },
     {
       "stagingRecordId": "sdk-graph-node-000103-assertion-001",
       "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-11-30",
-      "note": "DEFER — VERSION/TERMINOLOGY REVIEW. SDK uses 'rebuildSecondsCap=150' while another assertion says 'rebuildFloorSeconds=150'. Preserve both source terms; do not silently rewrite cap to floor or create a second claim."
+      "note": "DEFER — SAME_SUBJECT_REVIEW / corroborating SDK assertion. In the pinned SDK source, TOWER_HARD_CAPS.wallRebuildSeconds is one shared constant (150) used by both tower.hardCap predicate rebuildFloorSeconds and wall predicate rebuildSecondsCap. These describe the same lower time boundary from two node contexts; this is a terminology/context variant, not conflicting values or a second mechanic. Preserve the exact source predicates in staging; CLM-D01-SDK-GF-002 already stores the 150-second floor, so do not create a duplicate canonical claim."
     },
     {
       "stagingRecordId": "sdk-graph-node-000104-assertion-001",
