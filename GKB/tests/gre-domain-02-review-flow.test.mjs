@@ -15,6 +15,9 @@ assert.ok(staging.records.some(item=>item.sourceClaimId==='CLM-D02-EN-004'));
 assert.ok(staging.records.some(item=>item.sourceClaimId==='CLM-D02-EN-005'));
 assert.ok(staging.records.some(item=>item.sourceClaimId==='GRE-D02-EN-STATUS-FIELDS-DECLARATION-01'));
 assert.equal(staging.records.find(item=>item.sourceClaimId==='GRE-D02-EN-STATUS-FIELDS-DECLARATION-01').sourceRecord.fields.length,17);
+const statusCandidate=staging.records.find(item=>item.sourceClaimId==='GRE-D02-EN-STATUS-FIELDS-DECLARATION-01');
+assert.equal(statusCandidate.evidence.length,1);
+assert.match(statusCandidate.evidence[0],/GRE Audit 03, section 3:.*type #314/i);
 
 const dir=fs.mkdtempSync(path.join(os.tmpdir(),'samantha-domain02-review-flow-'));
 const logPath=path.join(dir,'decisions.jsonl');
