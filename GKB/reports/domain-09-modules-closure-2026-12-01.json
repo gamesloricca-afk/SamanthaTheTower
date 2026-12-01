@@ -1,0 +1,165 @@
+{
+  "format": "SAMANTHA_GKB_DOMAIN_CLOSURE_REPORT",
+  "formatVersion": 1,
+  "domain": "modules",
+  "domainLabel": "09 — Modules",
+  "reviewedAt": "2026-12-01",
+  "status": "CLOSED_WITH_DOCUMENTED_OPEN_CONFLICTS",
+  "inspection": {
+    "canonicalBranch": "GKB",
+    "canonicalCommitBeforeClosureReport": "bec16d66acc3c6e04d61097238ab9e2572b2ed2b",
+    "greBranch": "TestAccount",
+    "greSnapshotCommit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "sdkPackage": "thetowersdk",
+    "sdkVersion": "0.14.1",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "canonicalModuleClaimFilesBefore": 108,
+    "canonicalModuleClaimFilesAfter": 246
+  },
+  "sources": [
+    "GRE Domain 09 source snapshot and audit evidence at TestAccount d1918c66c4a2d88656800515ef648124816680ec",
+    "TheTowerSDK 0.14.1 knowledge graph and module source files at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "Pinned SDK module templates at src/data/modules/templates.ts",
+    "Pinned SDK merge model at src/data/modules/merge.ts and tests/data/module-merge.test.ts"
+  ],
+  "reconciliation": {
+    "gre": {
+      "staged": 10,
+      "published": 8,
+      "deferred": 2,
+      "rejected": 0,
+      "claimIdsPublished": [
+        "CLM-D09-GRE-001",
+        "CLM-D09-GRE-002",
+        "CLM-D09-GRE-003",
+        "CLM-D09-GRE-004",
+        "CLM-D09-GRE-005",
+        "CLM-D09-GRE-006",
+        "CLM-D09-GRE-007",
+        "CLM-D09-GRE-008"
+      ],
+      "deferredClaimIds": [
+        "CLM-D09-GRE-009",
+        "CLM-D09-GRE-010"
+      ]
+    },
+    "sdkGraph": {
+      "totalAssertions": 310,
+      "uniqueModuleCatalogPropertiesPersisted": 112,
+      "otherDistinctAssertionsPersisted": 122,
+      "existingSlot8ConflictAssertionsPreserved": 2,
+      "internalJoinChecksRejected": 56,
+      "mergeModelAssertionsDeferred": 17,
+      "exactRepeatedAssertionRejected": 1
+    },
+    "dispositionsTotal": 310
+  },
+  "newKnowledge": {
+    "newCanonicalClaims": 138,
+    "sdkClaimIds": [
+      "CLM-D09-SDK-099 through CLM-D09-SDK-236"
+    ],
+    "uniqueModuleCoverage": [
+      "Gilded Sniper",
+      "Sentry Protocol",
+      "Infinity Threshold",
+      "Tactical Barrage"
+    ],
+    "moduleCatalogEntries": 28,
+    "catalogIdentityCrossCheck": {
+      "matched": 28,
+      "expected": 28,
+      "fields": [
+        "id",
+        "name",
+        "initials",
+        "category/type",
+        "minRarity",
+        "maxRarity"
+      ],
+      "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+    }
+  },
+  "conflicts": [
+    {
+      "id": "CNF-D09-MODULE-SUBEFFECT-SLOT8-LEVEL",
+      "status": "OPEN",
+      "claimIds": [
+        "CLM-D09-SDK-001",
+        "CLM-D09-SDK-002"
+      ],
+      "values": [
+        241,
+        242
+      ]
+    },
+    {
+      "id": "CNF-D09-MODULE-MERGE-MODEL",
+      "status": "OPEN",
+      "stagingClaimId": "CLM-D09-GRE-010",
+      "canonicalConflictRecord": false
+    }
+  ],
+  "implementation": {
+    "branch": "GKB",
+    "canonicalCommitAtLastPublisherWrite": "bec16d66acc3c6e04d61097238ab9e2572b2ed2b",
+    "publisherBatches": [
+      {
+        "batch": "unique-catalog-05",
+        "created": 16,
+        "run": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46594642538"
+      },
+      {
+        "batch": "assertions-06",
+        "created": 25,
+        "run": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46595465945"
+      },
+      {
+        "batch": "assertions-07",
+        "created": 25,
+        "run": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46595591004"
+      },
+      {
+        "batch": "assertions-08",
+        "created": 25,
+        "run": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46595696595"
+      },
+      {
+        "batch": "assertions-09",
+        "created": 25,
+        "run": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46595808630"
+      },
+      {
+        "batch": "assertions-10",
+        "created": 22,
+        "run": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46595970067"
+      }
+    ],
+    "reportArchives": [
+      "GKB/reports/sdk-controlled-publish-report-d09-unique-catalog-05.json",
+      "GKB/reports/sdk-controlled-publish-report-d09-assertions-06.json",
+      "GKB/reports/sdk-controlled-publish-report-d09-assertions-07.json",
+      "GKB/reports/sdk-controlled-publish-report-d09-assertions-08.json",
+      "GKB/reports/sdk-controlled-publish-report-d09-assertions-09.json",
+      "GKB/reports/sdk-controlled-publish-report-d09-assertions-10.json"
+    ]
+  },
+  "validation": {
+    "sdkPublisherBatches": "All six workflows succeeded; each ran SDK assertion staging tests, reviewed-claim normalizer tests, canonical publisher tests, full npm run validate:gkb, and persisted-file verification.",
+    "gkbOriginCompatibility": "Passed; includes pinned SDK compatibility checks, compare:sdk-unique-modules, test:unique-modules, schema and origin validation.",
+    "greIntegrityAuditArtifact": {
+      "path": "GKB/reports/gre-domain-09-integrity-audit.json",
+      "status": "EMPTY_FILE",
+      "bytes": 0,
+      "note": "Do not interpret this empty artifact as a successful standalone canonical integrity audit."
+    }
+  },
+  "remainingGaps": [
+    "CLM-D09-GRE-009 remains HYPOTHESIS: decoded constants include INVENTORY_LIMIT=350, PITY=150, RARE_PITY=10, MODULE_DROP_COOLDOWN=5, ASSIST_MODULE_SLOT_UNLOCK_COST=1000, MODULE_BASE_PRESETS=2 and NUM_DEFINED_MODULES=53; metadata v39 does not establish a game build or active runtime semantics.",
+    "CLM-D09-GRE-010 remains deferred; the module merge code model and community-guide cost table need a canonical conflict record and additional source review before any source position is selected.",
+    "Seventeen module.merge SDK assertions remain DEFER for the same unresolved merge-model discrepancy.",
+    "GKB/domains/modules-unique.json still records sourceRevision=main. Its 28 unique-module identity fields match the pinned SDK 0.14.1 commit, but effect-template and rarity-bonus content was not fully reconciled, so its mutable source provenance was not rewritten.",
+    "The dedicated D09 integrity-audit report is still empty. Full validate:gkb and origin-compatibility workflows passed, but a standalone current-canonical audit artifact remains to be generated through an authorized existing workflow."
+  ],
+  "nextPriority": "Create the canonical merge-model conflict record through an existing compatible source-evidence publishing path, reassess the 17 deferred merge assertions, then close the remaining GRE decoded-constant and standalone audit gaps."
+}
