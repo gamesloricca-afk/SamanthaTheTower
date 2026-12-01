@@ -54,7 +54,8 @@ jobs:
           for (const name of expected) {
             const catalog = staged.catalogs.find(item => item.exportName === name);
             assert.ok(catalog, 'Missing staged export '+name);
-            assert.deepEqual(catalog.records.map(item => item.rawRecord), data[name], 'Raw export mismatch: '+name);
+            const expectedRecords = Array.isArray(data[name]) ? data[name] : [data[name]];
+            assert.deepEqual(catalog.records.map(item => item.rawRecord), expectedRecords, 'Raw export mismatch: '+name);
           }
           assert.equal(staged.catalogs.reduce((n,item)=>n+item.recordCount,0),60);
           console.log(JSON.stringify({status:'PASSED',sdkVersion:'0.14.1',verifiedExports:expected,rawRecords:60},null,2));
