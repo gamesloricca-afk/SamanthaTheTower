@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-11-30T23:58:05.662Z",
+  "publishedAt": "2026-12-01T00:03:24.684Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 3,
+    "created": 1,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,70 +13,24 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D13-SDK-036",
+      "claimId": "CLM-D13-SDK-039",
       "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-036.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-039.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-036",
+        "incomingId": "CLM-D13-SDK-039",
         "domainCandidates": [
           "perks"
         ],
-        "subject": "perk.benefitFormula.perkWithHalfLab",
-        "claim": "The pinned SDK applies only half of the Improve Trade-off Perks lab effect to trade-off perk index 48.",
+        "subject": "perk.stacking.standardPerkBonusMultipliesWholeResult",
+        "claim": "The pinned SDK's Perk Stacking model states that Standard Perk Bonus multiplies the whole perk result in both additive and multiplicative formula forms.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "perks": "1daef234a2a50a414e330a09368612b337227fe3ccc3424a7bda0244a227bfba"
+          "perks": "1e185dd97b6d4cd97dad1ddb1c6311ac02762a6f0d5b8169d5b28547cc4f5aea"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 35
-      }
-    },
-    {
-      "index": 1,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-037",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-037.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-037",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.index.namesCorrectedFromGame",
-        "claim": "The pinned SDK records 13 perk indices in its list of names corrected against game-derived mappings.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "9dbe0c253506979ad84cfb0b8a2cb0cfddf6eacbcc086122eee9553890833bfe"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 36
-      }
-    },
-    {
-      "index": 2,
-      "status": "CREATED",
-      "claimId": "CLM-D13-SDK-038",
-      "domain": "perks",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-038.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D13-SDK-038",
-        "domainCandidates": [
-          "perks"
-        ],
-        "subject": "perk.index.flagOnlyPerk",
-        "claim": "The pinned SDK identifies perk index 44 as a flag-only perk rather than a scalar benefit.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "perks": "1b641f55d7ddcf560db482030eae51922040048168c3aa80e8c0a97aeae14932"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 37
+        "candidateComparisons": 34
       }
     }
   ]
