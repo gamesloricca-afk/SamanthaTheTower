@@ -12,7 +12,7 @@ export function amendCanonicalProvenancePreview({preview,domainsRoot=path.join(R
   const t=existing.get(x.claimId);if(!t||t.claim.domain!=='battle-conditions')throw Error('Missing target '+x.claimId);
   if(sha(t.raw)!==x.expectedBlobSha)throw Error('Stale canonical blob SHA '+x.claimId);
   const old=t.claim.provenance[x.provenanceIndex],p=x.patch,r=x.reviewDecision;
-  if(!old||old.sourceType!=='UNKNOWN'||old.sourceVersion!=null||old.evidence!=null)throw Error('Target no longer has incomplete provenance '+x.claimId);
+  if(!old||old.sourceType!=='UNKNOWN'||old.sourceVersion!=null||old.evidence!=null)throw Error('Target no longer has incomplete provenance '+x.claimId+' '+JSON.stringify({sourceType:old?.sourceType,sourceVersion:old?.sourceVersion,evidence:old?.evidence,index:x.provenanceIndex}));
   if(r?.decision!=='APPROVE'||!r.reviewer?.trim?.()||!date(r.reviewedAt))throw Error('Explicit APPROVE/reviewer/date required');
   if(!p||Object.keys(p).some(k=>!patchKeys.has(k))||!['OFFICIAL','COMMUNITY','PLAYER_TESTING','OTHER'].includes(p.sourceType))throw Error('Invalid provenance patch');
   for(const k of ['sourceName','sourceReference','sourceVersion','evidence'])if(typeof p[k]!=='string'||!p[k].trim())throw Error('Missing patch '+k);
