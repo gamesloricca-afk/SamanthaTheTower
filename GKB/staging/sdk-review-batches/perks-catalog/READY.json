@@ -4,10 +4,10 @@
   "sdkVersion": "0.14.1",
   "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
   "stagingFile": "GKB/staging/sdk-perks-catalog-0.14.1.json",
-  "decisionBatches": 5,
-  "approvedDecisionCount": 62,
+  "decisionBatches": 6,
+  "approvedDecisionCount": 73,
   "reviewDate": "2026-12-01",
   "canonicalSchemaChanged": false,
   "mainModified": false,
-  "note": "Batches 01-04 have existing canonical publisher reports and persisted approved claims; run only the newly approved batch 05 (two middle PERK_WAVE_REQUIREMENT_BRACKETS mappings). Endpoint and pool-rate records remain classified as duplicates. This workflow is rerun-safe and does not republish prior batches."
+  "note": "Batches 01-05 have existing canonical publisher reports and persisted approved claims. Batch 06 reviews the five remaining SDK note exports (PERK_OVERVIEW_FACTS, STANDARD_PERK_NOTES, UW_PERK_NOTES, TRADE_OFF_PERK_NOTES, RANDOM_UW_PERK_NOTES): 11 distinct claims approved as EXTERNAL-UNVERIFIED and 4 exact duplicates rejected. Workflow verifies all 13 staged exports (82 raw records) against pinned thetowersdk@0.14.1 and publishes only the new batch 06."
 }
