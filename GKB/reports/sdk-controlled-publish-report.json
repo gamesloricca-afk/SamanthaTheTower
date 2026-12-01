@@ -1,10 +1,10 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-12-01T08:03:04.911Z",
+  "publishedAt": "2026-12-01T08:19:59.181Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 11,
+    "created": 25,
     "skipped": 0,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
@@ -13,243 +13,157 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D10-SDK-044",
+      "claimId": "CLM-D10-SDK-055",
       "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-044.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-055.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-044",
+        "incomingId": "CLM-D10-SDK-055",
         "domainCandidates": [
           "cards-and-masteries"
         ],
-        "subject": "card.value.distinctValueTypes",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.distinctValueTypes = 4.",
+        "subject": "cardMastery.vocabulary.masteryTermsNamingTheCard",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cardMastery.vocabulary.masteryTermsNamingTheCard = 30.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "cards-and-masteries": "8958afdcd49eaef71a8bd8623f3392a28f7c8d91f50ef967f57fa9b87d05354b"
+          "cards-and-masteries": "2daa8bbcc4d71cd867198910fcadb503adc5811017638c05aafdc834eb9a7a72"
         },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-033",
-            "subject": "card.value.distinctValueTypes",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.distinctValueTypes = 4.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          }
-        ],
-        "candidateComparisons": 20
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 61
       }
     },
     {
       "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D10-SDK-045",
+      "claimId": "CLM-D10-SDK-056",
       "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-045.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-056.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-045",
+        "incomingId": "CLM-D10-SDK-056",
         "domainCandidates": [
           "cards-and-masteries"
         ],
-        "subject": "card.value.everyCardHasLevelValues",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.everyCardHasLevelValues = true.",
+        "subject": "cardMastery.vocabulary.masteryTermsNamingTheMastery",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cardMastery.vocabulary.masteryTermsNamingTheMastery = 1.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "cards-and-masteries": "4975dcce14e8ea176724af1d226c7faf28b5a60b1dce91db0315f450dba61ad1"
+          "cards-and-masteries": "3825658eee8d893e4535ae48f9eb9e7caa57b76d3a7b167d270584762adbc9a4"
         },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-034",
-            "subject": "card.value.everyCardHasLevelValues",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.everyCardHasLevelValues = true.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8667,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-037",
-            "subject": "card.value.superTowerHasNoBenefitRow",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.superTowerHasNoBenefitRow = true.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          }
-        ],
-        "candidateComparisons": 20
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 62
       }
     },
     {
       "index": 2,
       "status": "CREATED",
-      "claimId": "CLM-D10-SDK-046",
+      "claimId": "CLM-D10-SDK-057",
       "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-046.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-057.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-046",
+        "incomingId": "CLM-D10-SDK-057",
         "domainCandidates": [
           "cards-and-masteries"
         ],
-        "subject": "card.value.levelValuesPerCard",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.levelValuesPerCard = 7.",
+        "subject": "cardMastery.scalesOwnStatCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cardMastery.scalesOwnStatCount = 6.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "cards-and-masteries": "cbbaa6b6a52a6a5d107e21b80599118f138e3e9a661d96369157293bf9727134"
+          "cards-and-masteries": "3aa52cf80fdc6a4ea0b94030e856fa807c9b1bb6387a36e9169435e28b839e31"
         },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-035",
-            "subject": "card.value.levelValuesPerCard",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.levelValuesPerCard = 7.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          }
-        ],
-        "candidateComparisons": 22
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 63
       }
     },
     {
       "index": 3,
       "status": "CREATED",
-      "claimId": "CLM-D10-SDK-047",
+      "claimId": "CLM-D10-SDK-058",
       "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-047.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-058.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-047",
+        "incomingId": "CLM-D10-SDK-058",
         "domainCandidates": [
           "cards-and-masteries"
         ],
-        "subject": "card.value.cardsWithAGameBenefitRow",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.cardsWithAGameBenefitRow = 32.",
+        "subject": "cardMastery.totalUnlockStoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cardMastery.totalUnlockStoneCost = 28500.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "cards-and-masteries": "9cd4617778860c4af770e53db3e0e9482b6b61dab6cf35da046960cf5065ffde"
+          "cards-and-masteries": "75eebf360172619f28b282d932d5b528b8a8b0600b16e99ba55d6eaed4657462"
         },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-036",
-            "subject": "card.value.cardsWithAGameBenefitRow",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.cardsWithAGameBenefitRow = 32.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          }
-        ],
-        "candidateComparisons": 23
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 64
       }
     },
     {
       "index": 4,
       "status": "CREATED",
-      "claimId": "CLM-D10-SDK-048",
+      "claimId": "CLM-D10-SDK-059",
       "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-048.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-059.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-048",
+        "incomingId": "CLM-D10-SDK-059",
         "domainCandidates": [
           "cards-and-masteries"
         ],
-        "subject": "card.value.superTowerHasNoBenefitRow",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.superTowerHasNoBenefitRow = true.",
+        "subject": "cardMastery.minUnlockStoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cardMastery.minUnlockStoneCost = 500.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "cards-and-masteries": "6d8fa368574932068116532f84b9eb474828d965a70dfd2bcfd9560e37967762"
+          "cards-and-masteries": "c2d8e70d577463c35ca0d663d065e775ec628bc082ac1d197ce18cab4ef9eee6"
         },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-037",
-            "subject": "card.value.superTowerHasNoBenefitRow",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.superTowerHasNoBenefitRow = true.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8667,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-034",
-            "subject": "card.value.everyCardHasLevelValues",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.everyCardHasLevelValues = true.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8667,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-045",
-            "subject": "card.value.everyCardHasLevelValues",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.everyCardHasLevelValues = true.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 23
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 65
       }
     },
     {
       "index": 5,
       "status": "CREATED",
-      "claimId": "CLM-D10-SDK-049",
+      "claimId": "CLM-D10-SDK-060",
       "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-049.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-060.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-049",
+        "incomingId": "CLM-D10-SDK-060",
         "domainCandidates": [
           "cards-and-masteries"
         ],
-        "subject": "card.lock.swapsAreConstrainedMidRun",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.lock.swapsAreConstrainedMidRun = true.",
+        "subject": "cardMastery.maxUnlockStoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cardMastery.maxUnlockStoneCost = 1250.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "cards-and-masteries": "9dec742d5aba51d9ee018cd5128944dd39472357229702fc694e9e4aa158b781"
+          "cards-and-masteries": "03a890431823625d667dad540cce2ef2150d589ee92c2fece188543357133865"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 66
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-061",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-061.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-061",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.lab.daysAtLevel9",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cardMastery.lab.daysAtLevel9 = 104.17.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "3283250a8dd092a54e14cb311febfa76dfee32c76f1fe7d8b1bb1b80f45e8d28"
         },
         "classification": "SAME_SUBJECT_REVIEW",
         "action": "REVIEW_SCOPE_OR_CONFLICT",
@@ -260,200 +174,591 @@
             "sharedDomains": [
               "cards-and-masteries"
             ],
-            "claimId": "CLM-D10-SDK-038",
-            "subject": "card.lock.swapsAreConstrainedMidRun",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.lock.swapsAreConstrainedMidRun = true.",
+            "claimId": "GKB-CARDS-AND-MASTERIES-0002",
+            "subject": "cardMastery.lab — daysAtLevel9",
+            "claim": "TheTowerSDK Knowledge Graph contains a source assertion reporting cardMastery.lab.daysAtLevel9 = 104.17.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 67
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-062",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-062.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-062",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.unlockTier",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cardMastery.unlockTier = 16.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "4f59476049f5b22db8100d93c510ae8f55066eef2ab6a15c136cf6ad42a5a791"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 68
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-063",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-063.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-063",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.unlockWave",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cardMastery.unlockWave = 100.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "71c75dcea23b567250e48031a04617362b1a01fb9ab0c5551a75676ab260b3a3"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 69
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-064",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-064.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-064",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.nameDiffersFromCardCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cardMastery.nameDiffersFromCardCount = 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "ad5e9f33f158bf30de26edf5d53bdd64bc40ab3c10e5392cd2006299e2cf948c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 70
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-065",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-065.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-065",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.effect.masteriesDescribed",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cardMastery.effect.masteriesDescribed = 31.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "637bbed1a2a4d988f57c5f6bd1e4bb8b2e15b0947435c5cff3cb45bb618572d8"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 71
+      }
+    },
+    {
+      "index": 11,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-066",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-066.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-066",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.effect.addADistinctMechanic",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cardMastery.effect.addADistinctMechanic = 25.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "b560cc3e06f9114225d71117f841efe9fd6f4aba5165773e1c6167dbea32e714"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 72
+      }
+    },
+    {
+      "index": 12,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-067",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-067.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-067",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.lab.daysAtLevel1",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cardMastery.lab.daysAtLevel1 = 20.83.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "be1fef1c364eeb17ec58fb71e3ac5a9daa482da6e5459ae4bed331daee315a3e"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 73
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-068",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-068.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-068",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.Damage.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Damage mastery unlock cost of 750 stones.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "d6f04ec93b95436175a1613dd07e78785db3eb37bbeddd6dfb44ffdf3188d955"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 74
+      }
+    },
+    {
+      "index": 14,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-069",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-069.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-069",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.Damage.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "9affdb80839340ebb0894cfab2d66b1417783d25530ec09a6c8bbbb2c836ea60"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 76
+      }
+    },
+    {
+      "index": 15,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-070",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-070.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-070",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.Damage.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records dmg# as the shorthand for Damage mastery.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "08f5f306ba94d5b996fb76dd355e0c62de2402ccaa6134e3c902dd958bc55c18"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 76
+      }
+    },
+    {
+      "index": 16,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-071",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-071.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-071",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.AttackSpeed.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a AttackSpeed mastery unlock cost of 750 stones.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "107f231f436fb4f148e95a822ec7f9da0367e0e0bfe9e8f924756778bc8b83a4"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-068",
+            "subject": "cardMastery.Damage.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Damage mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 44
+      }
+    },
+    {
+      "index": 17,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-072",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-072.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-072",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "efc0764e27e7ac46103db262fc55ee43e739cf1ae58b6ee6b4f05b29651e22c4"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-069",
+            "subject": "cardMastery.Damage.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
           }
         ],
         "candidateComparisons": 24
       }
     },
     {
-      "index": 6,
+      "index": 18,
       "status": "CREATED",
-      "claimId": "CLM-D10-SDK-050",
+      "claimId": "CLM-D10-SDK-073",
       "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-050.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-073.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-050",
+        "incomingId": "CLM-D10-SDK-073",
         "domainCandidates": [
           "cards-and-masteries"
         ],
-        "subject": "card.mastery.masteryValuesIndexBase",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.mastery.masteryValuesIndexBase = 0.",
+        "subject": "cardMastery.AttackSpeed.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records as# as the shorthand for AttackSpeed mastery.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "cards-and-masteries": "81a83c85e4a2e7fc4339022980083dc16c4d26c522297f5c072c1ea401982f2d"
+          "cards-and-masteries": "fc16642505d16f90f9d23d37d3ac6007486c62283cec695635b52887d2a99b91"
         },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
-          {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-039",
-            "subject": "card.mastery.masteryValuesIndexBase",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.mastery.masteryValuesIndexBase = 0.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          }
-        ],
-        "candidateComparisons": 26
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 79
       }
     },
     {
-      "index": 7,
+      "index": 19,
       "status": "CREATED",
-      "claimId": "CLM-D10-SDK-051",
+      "claimId": "CLM-D10-SDK-074",
       "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-051.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-074.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-051",
+        "incomingId": "CLM-D10-SDK-074",
         "domainCandidates": [
           "cards-and-masteries"
         ],
-        "subject": "card.level.levelValuesIndexBase",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.level.levelValuesIndexBase = 1.",
+        "subject": "cardMastery.Health.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Health mastery unlock cost of 750 stones.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "cards-and-masteries": "bd314677f9cb3bf990adab9d596f278e07d233a2c17b049073861c094456bd97"
+          "cards-and-masteries": "6f8f01cb6cdff038a37ac72edf99a6c0f75e5928a39681f188f9aca8a68703ab"
         },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
         "matches": [
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
             "sharedDomains": [
               "cards-and-masteries"
             ],
-            "claimId": "CLM-D10-SDK-040",
-            "subject": "card.level.levelValuesIndexBase",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.level.levelValuesIndexBase = 1.",
+            "claimId": "CLM-D10-SDK-068",
+            "subject": "cardMastery.Damage.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Damage mastery unlock cost of 750 stones.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-071",
+            "subject": "cardMastery.AttackSpeed.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a AttackSpeed mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 27
+        "candidateComparisons": 47
       }
     },
     {
-      "index": 8,
+      "index": 20,
       "status": "CREATED",
-      "claimId": "CLM-D10-SDK-052",
+      "claimId": "CLM-D10-SDK-075",
       "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-052.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-075.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-052",
+        "incomingId": "CLM-D10-SDK-075",
         "domainCandidates": [
           "cards-and-masteries"
         ],
-        "subject": "card.rarityGrouping.commonCount",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.commonCount = 12.",
+        "subject": "cardMastery.Health.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "cards-and-masteries": "d865bdc928fd10c8caa511880d02652158a69a6badab3007e75454c7a78cc5b3"
+          "cards-and-masteries": "e66e5fea1ae606e8521a874b54698256f7f3f8b5015701b1a80a0a1cba6f0f48"
         },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
         "matches": [
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
             "sharedDomains": [
               "cards-and-masteries"
             ],
-            "claimId": "CLM-D10-SDK-041",
-            "subject": "card.rarityGrouping.commonCount",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.commonCount = 12.",
+            "claimId": "CLM-D10-SDK-069",
+            "subject": "cardMastery.Damage.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          }
-        ],
-        "candidateComparisons": 28
-      }
-    },
-    {
-      "index": 9,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-053",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-053.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-053",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "card.rarityGrouping.rareCount",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.rareCount = 9.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "43318f1a86e6ed62aa51144672aeec4a34d185138c4dfce41c99a892da8c9535"
-        },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
-        "matches": [
+            "origin": "INCOMING_BATCH"
+          },
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
             "sharedDomains": [
               "cards-and-masteries"
             ],
-            "claimId": "CLM-D10-SDK-042",
-            "subject": "card.rarityGrouping.rareCount",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.rareCount = 9.",
+            "claimId": "CLM-D10-SDK-072",
+            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
+            "origin": "INCOMING_BATCH"
           }
         ],
         "candidateComparisons": 29
       }
     },
     {
-      "index": 10,
+      "index": 21,
       "status": "CREATED",
-      "claimId": "CLM-D10-SDK-054",
+      "claimId": "CLM-D10-SDK-076",
       "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-054.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-076.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-054",
+        "incomingId": "CLM-D10-SDK-076",
         "domainCandidates": [
           "cards-and-masteries"
         ],
-        "subject": "card.rarityGrouping.epicCount",
-        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.epicCount = 11.",
+        "subject": "cardMastery.Health.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records hp# as the shorthand for Health mastery.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "cards-and-masteries": "bc8048a97b6a6947dccc2d12c84516428450d96c9eefea2f5c78d80e3d5242d0"
+          "cards-and-masteries": "d254c2538ed2e5b81641524eb7a96350a7a6091dcf0097187484cb7911c38286"
         },
-        "classification": "SAME_SUBJECT_REVIEW",
-        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 82
+      }
+    },
+    {
+      "index": 22,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-077",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-077.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-077",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.HealthRegen.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a HealthRegen mastery unlock cost of 750 stones.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "f77685e2a06092c103a6af1d61070163b3cdbdd68f3ada1f91797536b7f9ac86"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
         "matches": [
           {
-            "matchType": "SAME_SUBJECT_REVIEW",
-            "score": 1,
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
             "sharedDomains": [
               "cards-and-masteries"
             ],
-            "claimId": "CLM-D10-SDK-043",
-            "subject": "card.rarityGrouping.epicCount",
-            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.epicCount = 11.",
+            "claimId": "CLM-D10-SDK-068",
+            "subject": "cardMastery.Damage.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Damage mastery unlock cost of 750 stones.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-071",
+            "subject": "cardMastery.AttackSpeed.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a AttackSpeed mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-074",
+            "subject": "cardMastery.Health.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Health mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 50
+      }
+    },
+    {
+      "index": 23,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-078",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-078.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-078",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "44e023073fc04f3b9cada705a3df05984d07552e7e40a16478791396a30afd59"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-069",
+            "subject": "cardMastery.Damage.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-072",
+            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-075",
+            "subject": "cardMastery.Health.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
           }
         ],
         "candidateComparisons": 30
+      }
+    },
+    {
+      "index": 24,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-079",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-079.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-079",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.HealthRegen.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records hr# as the shorthand for HealthRegen mastery.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "3f57e4fc309608138f59782366138d1353adc7ad78d7255ec830b1a4ab4762aa"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 85
       }
     }
   ]
