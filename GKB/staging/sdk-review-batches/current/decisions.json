@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
   "formatVersion": 1,
-  "domain": "relics",
+  "domain": "vault",
   "sdk": {
     "package": "thetowersdk",
     "version": "0.14.1",
@@ -15,610 +15,601 @@
     "graphArtifactRun": 46086705620,
     "graphSnapshot": "SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0",
     "sourceFiles": [
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/relic-game-truth.test.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/relic-unlock-methods.test.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts"
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/vault/compute.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/vault-tree-traversal.test.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/vault-v29.test.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/vault/compute.test.ts"
     ]
   },
   "reconciliation": {
-    "sourceAssertions": 34,
-    "approvedNew": 14,
-    "deferred": 20,
-    "exactDuplicate": 0,
-    "versionVariant": 1,
-    "conflict": 18,
-    "unresolvedGameOrigin": 1
+    "sourceAssertions": 22,
+    "approvedNew": 17,
+    "deferred": 5,
+    "exactDuplicate": 1,
+    "sameSubjectReview": 2,
+    "unresolvedGameOrigin": 2
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000209-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000230-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-001",
-        "domain": "relics",
-        "subject": "relic.rarityLabel.gameRarityCount",
-        "claim": "The pinned SDK knowledge graph represents the relic rarity taxonomy with three rarity labels.",
+        "claimId": "CLM-D15-SDK-001",
+        "domain": "vault",
+        "subject": "vault.powerTierCount",
+        "claim": "The pinned SDK Vault model represents three Power tree tiers.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000209-assertion-001 records gameRarityCount=3. Its source provenance is code, verifiedAt 2026-10-15, readAgainstVersion v28.3.0.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000230-assertion-001 records powerTierCount=3; source origin code, verifiedAt 2026-08-17.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "The count describes the SDK's represented rarity taxonomy; it does not independently verify live-game rarity availability."
+          "This is a count in the SDK Vault model, not a separate proof of in-game unlock availability."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000209-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000230-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-002",
-        "domain": "relics",
-        "subject": "relic.rarityLabel.malformedRarityValue",
-        "claim": "The pinned SDK relic templates use the literal rarity label `3-Legendary` for the Legendary category.",
+        "claimId": "CLM-D15-SDK-002",
+        "domain": "vault",
+        "subject": "vault.keysForEveryPowerTier",
+        "claim": "The pinned SDK Power tree catalog calculates 4,560 Keys to purchase every Power tree tier.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000209-assertion-002 records malformedRarityValue=`3-Legendary`. The pinned SDK test checks the malformed rarity constant against the relic template labels.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000230-assertion-002 records keysForEveryPowerTier=4560 from the SDK Vault catalog.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/relic-game-truth.test.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/vault/compute.test.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "This is a catalog-label observation. It does not assert how the game displays or filters rarity labels."
+          "This is the SDK catalog's aggregate all-tier cost; it is distinct from the tier-1-only total."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000216-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000230-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-003",
-        "domain": "relics",
-        "subject": "relic.unlockMethod.documentedMethodCount",
-        "claim": "The pinned SDK documents six relic unlock-method definitions.",
+        "claimId": "CLM-D15-SDK-003",
+        "domain": "vault",
+        "subject": "vault.power.tier1.keyCostMultiple",
+        "claim": "The pinned SDK Vault model sets the Power tree tier-1 key-cost multiple to 1×.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000216-assertion-001 records documentedMethodCount=6 in the relic unlock-method node.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000230-assertion-003 records vault.power.tier1 keyCostMultiple=1.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/relic-unlock-methods.test.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "The count describes the SDK's documented method list, not a proof that every method is currently available in-game."
+          "This records the SDK model's per-tier cost multiple."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000216-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000230-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-004",
-        "domain": "relics",
-        "subject": "relic.unlockMethod.templateTypeCount",
-        "claim": "The pinned SDK relic templates use five distinct template type labels.",
+        "claimId": "CLM-D15-SDK-004",
+        "domain": "vault",
+        "subject": "vault.power.tier2.keyCostMultiple",
+        "claim": "The pinned SDK Vault model sets the Power tree tier-2 key-cost multiple to 2×.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000216-assertion-002 records templateTypeCount=5.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000230-assertion-004 records vault.power.tier2 keyCostMultiple=2.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/relic-unlock-methods.test.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "Template type is a separate SDK catalog taxonomy from the documented unlock-method list."
+          "This records the SDK model's per-tier cost multiple."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000216-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000230-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-005",
-        "domain": "relics",
-        "subject": "relic.unlockMethod.relicsCarryingAMethodKey",
-        "claim": "The pinned SDK relic templates contain zero records carrying a structured unlock-method key.",
+        "claimId": "CLM-D15-SDK-005",
+        "domain": "vault",
+        "subject": "vault.power.tier3.keyCostMultiple",
+        "claim": "The pinned SDK Vault model sets the Power tree tier-3 key-cost multiple to 4×.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000216-assertion-003 records relicsCarryingAMethodKey=0.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000230-assertion-005 records vault.power.tier3 keyCostMultiple=4.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/relic-unlock-methods.test.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "This describes the SDK template schema and does not mean the relics lack unlock requirements; requirements are represented separately."
+          "This records the SDK model's per-tier cost multiple."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000216-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000231-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-006",
-        "domain": "relics",
-        "subject": "relic.unlockMethod.methodKeysSharingAWordWithAType",
-        "claim": "The pinned SDK analysis finds two documented unlock-method keys sharing a word with a relic template type.",
+        "claimId": "CLM-D15-SDK-006",
+        "domain": "vault",
+        "subject": "vault.powerTree.singleLevelUpgradeCount",
+        "claim": "The pinned SDK's wiki-derived Vault model lists five Power tree upgrades as single-level upgrades.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000216-assertion-004 records methodKeysSharingAWordWithAType=2.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000231-assertion-001 records singleLevelUpgradeCount=5; source origin wiki, ref `The Vault`.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/relic-unlock-methods.test.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "This is a lexical comparison within the SDK's two separate taxonomies, not a mapping between them."
+          "The count refers to named upgrades in the wiki account, not catalog entries; the SDK separately records 11 single-level catalog nodes."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000216-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000232-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-007",
-        "domain": "relics",
-        "subject": "relic.unlockMethod.distinctRequirementStrings",
-        "claim": "The pinned SDK relic templates contain 126 distinct free-text requirement strings.",
+        "claimId": "CLM-D15-SDK-007",
+        "domain": "vault",
+        "subject": "vault.harmonyTree.upgradesBranchUpward",
+        "claim": "The pinned SDK's wiki-derived Vault model states that Harmony tree upgrades branch upward.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000216-assertion-005 records distinctRequirementStrings=126.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000232-assertion-001 records upgradesBranchUpward=true; source origin wiki, ref `The Vault`.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/relic-unlock-methods.test.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "The value counts distinct requirement strings in the pinned SDK catalog; it is not a count of unlock methods."
+          "This is a wiki-derived description preserved by the SDK, not independent live-game verification."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000217-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000233-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-008",
-        "domain": "relics",
-        "subject": "relic.bonusSummation.equippingAffectsStats",
-        "claim": "The pinned SDK relic-bonus model records that equipping status does not affect whether a relic contributes to the modeled stat bonuses.",
+        "claimId": "CLM-D15-SDK-008",
+        "domain": "vault",
+        "subject": "vault.powerTree.nodeCount",
+        "claim": "The pinned SDK Power tree catalog contains 46 node entries.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000217-assertion-001 records equippingAffectsStats=false. Its source origin is code, verifiedAt 2026-10-15; the assertion itself is marked unverified in the SDK graph.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000233-assertion-001 records vault.powerTree nodeCount=46; source origin code.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/vault-tree-traversal.test.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "This is an unverified SDK model assertion, not independent proof of the live game's relic-slot behavior."
+          "This is the SDK catalog entry count, not a count of unique upgrade names."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000217-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000233-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-009",
-        "domain": "relics",
-        "subject": "relic.bonusSummation.countedRelicState",
-        "claim": "The pinned SDK relic-bonus model records relic state enum value 2 as the counted state.",
+        "claimId": "CLM-D15-SDK-009",
+        "domain": "vault",
+        "subject": "vault.powerTree.tieredNodeCount",
+        "claim": "The pinned SDK Power tree catalog contains 33 nodes with tiered cost arrays.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000217-assertion-002 records countedRelicState=2. Its source origin is code and the assertion is marked unverified.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000233-assertion-003 records tieredNodeCount=33; source origin code.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/vault-tree-traversal.test.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "The numeric state is preserved as the SDK model's enum value; no independent live-game state mapping is asserted."
+          "This describes the data representation of Power tree nodes in the pinned SDK catalog."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000217-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000233-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-010",
-        "domain": "relics",
-        "subject": "relic.bonusSummation.countedRelicStateName",
-        "claim": "The pinned SDK relic-bonus model names the counted relic state `Unlocked`.",
+        "claimId": "CLM-D15-SDK-010",
+        "domain": "vault",
+        "subject": "vault.powerTree.singleLevelNodeCount",
+        "claim": "The pinned SDK Power tree catalog contains 11 single-level node entries.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000217-assertion-003 records countedRelicStateName=`Unlocked`. Its source origin is code and the assertion is marked unverified.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000233-assertion-004 records singleLevelNodeCount=11; source origin code.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/vault-tree-traversal.test.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "This preserves the SDK model's state label and does not independently verify runtime state transitions."
+          "This counts catalog entries; it differs from the five named single-level upgrades because some upgrades occupy multiple branches."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000217-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000233-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-011",
-        "domain": "relics",
-        "subject": "relic.bonusSummation.percentAccumulatorSeed",
-        "claim": "The pinned SDK relic-bonus model initializes percent-valued relic bonus accumulators with a seed value of 1.",
+        "claimId": "CLM-D15-SDK-011",
+        "domain": "vault",
+        "subject": "vault.powerTree.tierGateNodeCount",
+        "claim": "The pinned SDK Power tree catalog identifies two tier-gate nodes.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000217-assertion-004 records percentAccumulatorSeed=1. Its source origin is code and the assertion is marked unverified.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000233-assertion-005 records tierGateNodeCount=2; source origin code.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/vault-tree-traversal.test.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "This is the SDK model's accumulator seed, not independent verification of live-game bonus application."
+          "This is a structural classification in the SDK catalog; it does not infer additional unlock behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000217-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000233-assertion-007",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-012",
-        "domain": "relics",
-        "subject": "relic.bonusSummation.botRangeAccumulatorSeed",
-        "claim": "The pinned SDK relic-bonus model initializes the Bot Range accumulator with a seed value of 0.",
+        "claimId": "CLM-D15-SDK-012",
+        "domain": "vault",
+        "subject": "vault.powerTree.tier1OnlyKeyCost",
+        "claim": "The pinned SDK Power tree catalog calculates 960 Keys to purchase all Power tree nodes at tier 1 only.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000217-assertion-005 records botRangeAccumulatorSeed=0. Its source origin is code and the assertion is marked unverified.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000233-assertion-007 records tier1OnlyKeyCost=960; source origin code.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/vault/compute.test.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "This describes the SDK's separate Bot Range accumulator model; it is not independent live-game verification."
+          "This is the tier-1-only total and must not be confused with the all-tier total."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000217-assertion-006",
+      "stagingRecordId": "sdk-graph-node-000233-assertion-008",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-013",
-        "domain": "relics",
-        "subject": "relic.bonusSummation.statEnumSize",
-        "claim": "The pinned SDK relic-bonus model represents 27 distinct relic stat enum entries.",
+        "claimId": "CLM-D15-SDK-013",
+        "domain": "vault",
+        "subject": "vault.harmonyTree.nodeCount",
+        "claim": "The pinned SDK Harmony tree catalog contains 48 node entries.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000217-assertion-006 records statEnumSize=27. Its source origin is code and the assertion is marked unverified.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000233-assertion-008 records vault.harmonyTree nodeCount=48; source origin code.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/vault-tree-traversal.test.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "The count describes the SDK enum model and is not independent verification of the live-game enum."
+          "This is the SDK catalog entry count, not the number of unique upgrade names."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000217-assertion-007",
+      "stagingRecordId": "sdk-graph-node-000233-assertion-010",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Relics SDK assertion; preserve source scope and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D14-SDK-014",
-        "domain": "relics",
-        "subject": "relic.bonusSummation.bonusesAreAdditive",
-        "claim": "The pinned SDK Relics knowledge node records relic bonuses as additive with one another.",
+        "claimId": "CLM-D15-SDK-014",
+        "domain": "vault",
+        "subject": "vault.harmonyTree.distinctUpgradeCount",
+        "claim": "The pinned SDK Harmony tree catalog contains 24 distinct upgrade names.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000217-assertion-007 records bonusesAreAdditive=true. Its source provenance is the wiki page `Relics`, section `Using Relics`, verifiedAt 2026-08-18.",
-        "sourceName": "TheTowerSDK 0.14.1 — Relics knowledge graph and catalog",
+        "evidence": "SDK assertion sdk-graph-node-000233-assertion-010 records distinctUpgradeCount=24; source origin code.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model or catalog and are not independent live-game verification.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
           "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
         ],
         "limitations": [
-          "This is a wiki-derived statement preserved by the SDK; it remains EXTERNAL-UNVERIFIED in Samantha GKB."
+          "The value counts distinct names across Harmony tree catalog entries."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000214-assertion-001",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000233-assertion-011",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "INSUFFICIENT_EVIDENCE — source origin `game` remains unresolved by the Samantha SDK origin registry; do not map or promote it."
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D15-SDK-015",
+        "domain": "vault",
+        "subject": "vault.harmonyTree.tieredNodeCount",
+        "claim": "The pinned SDK Harmony tree catalog contains zero nodes represented with tiered cost arrays.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000233-assertion-011 records tieredNodeCount=0; source origin code.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This describes the catalog's scalar-cost representation for Harmony nodes."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000214-assertion-002",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000233-assertion-012",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "VERSION_VARIANT / CONFLICT — the historical knowledge-graph assertion records 305 templates, while the same pinned SDK's current RELIC_TEMPLATES and regression test report 321; preserve both source contexts and do not select a winner."
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D15-SDK-016",
+        "domain": "vault",
+        "subject": "vault.harmonyTree.totalKeyCost",
+        "claim": "The pinned SDK Harmony tree catalog calculates a total cost of 745 Keys.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000233-assertion-012 records totalKeyCost=745; source origin code.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/vault/compute.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is the SDK catalog's aggregate Harmony cost."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-001",
-      "decision": "DEFER",
+      "stagingRecordId": "sdk-graph-node-000233-assertion-013",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
+      "note": "NEW_CANDIDATE — distinct Vault SDK catalog/knowledge assertion; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D15-SDK-017",
+        "domain": "vault",
+        "subject": "vault.powerTree.allTiersKeyCostMatchesTree",
+        "claim": "The pinned SDK's calculated all-tier Power tree key cost equals the totalKeyCost stored on its Power tree catalog.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000233-assertion-013 records allTiersKeyCostMatchesTree=true; source origin code.",
+        "sourceName": "TheTowerSDK 0.14.1 — Vault knowledge graph and tree catalog",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/vault.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/vault/compute.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK catalog or knowledge model and are not independent live-game verification.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK verified_here labels are source metadata and are not mapped to Samantha VERIFIED status."
+        ],
+        "limitations": [
+          "This is an internal consistency check within the pinned SDK catalog, not independent game verification."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000231-assertion-002",
       "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
+      "note": "SAME_SUBJECT_REVIEW — aggregate tierKeyMultiples=1/2/4 repeats the three separately represented per-tier multiples; preserve the wiki aggregate as supporting context, not a separate canonical claim."
     },
     {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000232-assertion-002",
       "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
+      "note": "SAME_SUBJECT_REVIEW — this assertion is attached to vault.harmonyTree but derives from VAULT_SINGLE_LEVEL_POWER_NODES (Power tree); the subject assignment needs correction before canonical promotion."
     },
     {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000233-assertion-002",
       "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
+      "note": "INSUFFICIENT_EVIDENCE — source origin `game` remains unresolved by the Samantha SDK origin registry; do not map or promote the game-constant comparison."
     },
     {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000233-assertion-006",
       "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
+      "note": "EXACT_DUPLICATE — allTiersKeyCost=4560 repeats the already approved vault.keysForEveryPowerTier=4560; preserve the second source assertion without a duplicate canonical claim."
     },
     {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-006",
+      "stagingRecordId": "sdk-graph-node-000233-assertion-009",
       "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-007",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-008",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-009",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-010",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-011",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-012",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-013",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-014",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-015",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-016",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-017",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000215-assertion-018",
-      "decision": "DEFER",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICT — the parent relic.publishedTotals knowledge node is source-marked contradicted and combines code, wiki, sheet, and unresolved game-origin assertions; preserve original values and source provenance, defer canonical promotion pending conflict-specific reconciliation."
+      "note": "INSUFFICIENT_EVIDENCE — source origin `game` remains unresolved by the Samantha SDK origin registry; do not map or promote the game-constant comparison."
     }
   ]
 }
