@@ -4,6 +4,8 @@
 - **Repository:** `gamesloricca-afk/SamanthaTheTower`
 - **Canonical branch:** `GKB`
 - **GKB HEAD at the prior revalidation snapshot:** `4251834d36770aa76a611f2a69cd13535a2302fc`
+- **D02 follow-up publisher:** workflow run `46588470865` SUCCESS; publication commit `1cfbbb3bea9e2eb719e11cc559b14dea62db23f0`.
+- **GKB HEAD before this closure-report refresh:** `dc53b39629cc7b337c158bc04c955f175d2f936a`.
 - **GRE source branch / HEAD:** `TestAccount` / `d1918c66c4a2d88656800515ef648124816680ec`
 - **Supporting SDK:** `thetowersdk@0.14.1`
 - **SDK commit:** `9a95672578fa064d71ddd54fad2ce5027a310b3a`
