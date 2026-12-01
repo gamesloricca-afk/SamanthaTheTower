@@ -1,0 +1,597 @@
+{
+  "claimId": "CLM-D08-SDK-LAB-super_tower_bonus",
+  "domain": "research",
+  "subject": "lab.catalog.super_tower_bonus",
+  "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Super Tower Bonus\" (slug \"super_tower_bonus\", category \"Cards\") with 30 level rows through level 30. Its raw record preserves base, unit, value (number), and per-level coin-cost and duration fields.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 199; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Research",
+      "sdkCatalogExport": "LAB_CATALOG",
+      "sdkCatalogSourceRef": "thetowersdk/data#LAB_CATALOG",
+      "sdkCatalogSourceIndex": 199
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+    "No game-version applicability or runtime effect is inferred from the catalog record.",
+    "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "slug": "super_tower_bonus",
+      "name": "Super Tower Bonus",
+      "category": "Cards",
+      "base": 1,
+      "value": 0.03,
+      "levels": [
+        {
+          "level": 1,
+          "duration": "04:59:00",
+          "cost": 2000000000
+        },
+        {
+          "level": 2,
+          "duration": "13:21:00",
+          "cost": 3010000000
+        },
+        {
+          "level": 3,
+          "duration": "21:53:00",
+          "cost": 4070000000
+        },
+        {
+          "level": 4,
+          "duration": "30:54:00",
+          "cost": 5330000000
+        },
+        {
+          "level": 5,
+          "duration": "40:49:00",
+          "cost": 6970000000
+        },
+        {
+          "level": 6,
+          "duration": "52:06:00",
+          "cost": 9260000000
+        },
+        {
+          "level": 7,
+          "duration": "65:17:00",
+          "cost": 8230000000
+        },
+        {
+          "level": 8,
+          "duration": "80:58:00",
+          "cost": 12530000000
+        },
+        {
+          "level": 9,
+          "duration": "99:49:00",
+          "cost": 17130000000
+        },
+        {
+          "level": 10,
+          "duration": "122:31:00",
+          "cost": 32140000000
+        },
+        {
+          "level": 11,
+          "duration": "149:49:00",
+          "cost": 43550000000
+        },
+        {
+          "level": 12,
+          "duration": "182:30:00",
+          "cost": 58320000000
+        },
+        {
+          "level": 13,
+          "duration": "221:23:00",
+          "cost": 77080000000
+        },
+        {
+          "level": 14,
+          "duration": "267:21:00",
+          "cost": 100500000000
+        },
+        {
+          "level": 15,
+          "duration": "321:18:00",
+          "cost": 129310000000
+        },
+        {
+          "level": 16,
+          "duration": "384:09:00",
+          "cost": 164270000000
+        },
+        {
+          "level": 17,
+          "duration": "456:54:00",
+          "cost": 206200000000
+        },
+        {
+          "level": 18,
+          "duration": "540:32:00",
+          "cost": 255960000000
+        },
+        {
+          "level": 19,
+          "duration": "636:06:00",
+          "cost": 314450000000
+        },
+        {
+          "level": 20,
+          "duration": "744:40:00",
+          "cost": 382600000000
+        },
+        {
+          "level": 21,
+          "duration": "867:19:00",
+          "cost": 461420000000
+        },
+        {
+          "level": 22,
+          "duration": "1005:12:00",
+          "cost": 551940000000
+        },
+        {
+          "level": 23,
+          "duration": "1159:27:00",
+          "cost": 655210000000
+        },
+        {
+          "level": 24,
+          "duration": "1331:16:00",
+          "cost": 750900000000
+        },
+        {
+          "level": 25,
+          "duration": "1521:50:00",
+          "cost": 772370000000
+        },
+        {
+          "level": 26,
+          "duration": "1732:25:00",
+          "cost": 904560000000
+        },
+        {
+          "level": 27,
+          "duration": "1964:17:00",
+          "cost": 1220000000000
+        },
+        {
+          "level": 28,
+          "duration": "2218:41:00",
+          "cost": 1400000000000
+        },
+        {
+          "level": 29,
+          "duration": "2496:58:00",
+          "cost": 1610000000000
+        },
+        {
+          "level": 30,
+          "duration": "2800:28:00",
+          "cost": 1830000000000
+        }
+      ]
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0200",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 199,
+        "rawRecord": {
+          "slug": "super_tower_bonus",
+          "name": "Super Tower Bonus",
+          "category": "Cards",
+          "base": 1,
+          "value": 0.03,
+          "levels": [
+            {
+              "level": 1,
+              "duration": "04:59:00",
+              "cost": 2000000000
+            },
+            {
+              "level": 2,
+              "duration": "13:21:00",
+              "cost": 3010000000
+            },
+            {
+              "level": 3,
+              "duration": "21:53:00",
+              "cost": 4070000000
+            },
+            {
+              "level": 4,
+              "duration": "30:54:00",
+              "cost": 5330000000
+            },
+            {
+              "level": 5,
+              "duration": "40:49:00",
+              "cost": 6970000000
+            },
+            {
+              "level": 6,
+              "duration": "52:06:00",
+              "cost": 9260000000
+            },
+            {
+              "level": 7,
+              "duration": "65:17:00",
+              "cost": 8230000000
+            },
+            {
+              "level": 8,
+              "duration": "80:58:00",
+              "cost": 12530000000
+            },
+            {
+              "level": 9,
+              "duration": "99:49:00",
+              "cost": 17130000000
+            },
+            {
+              "level": 10,
+              "duration": "122:31:00",
+              "cost": 32140000000
+            },
+            {
+              "level": 11,
+              "duration": "149:49:00",
+              "cost": 43550000000
+            },
+            {
+              "level": 12,
+              "duration": "182:30:00",
+              "cost": 58320000000
+            },
+            {
+              "level": 13,
+              "duration": "221:23:00",
+              "cost": 77080000000
+            },
+            {
+              "level": 14,
+              "duration": "267:21:00",
+              "cost": 100500000000
+            },
+            {
+              "level": 15,
+              "duration": "321:18:00",
+              "cost": 129310000000
+            },
+            {
+              "level": 16,
+              "duration": "384:09:00",
+              "cost": 164270000000
+            },
+            {
+              "level": 17,
+              "duration": "456:54:00",
+              "cost": 206200000000
+            },
+            {
+              "level": 18,
+              "duration": "540:32:00",
+              "cost": 255960000000
+            },
+            {
+              "level": 19,
+              "duration": "636:06:00",
+              "cost": 314450000000
+            },
+            {
+              "level": 20,
+              "duration": "744:40:00",
+              "cost": 382600000000
+            },
+            {
+              "level": 21,
+              "duration": "867:19:00",
+              "cost": 461420000000
+            },
+            {
+              "level": 22,
+              "duration": "1005:12:00",
+              "cost": 551940000000
+            },
+            {
+              "level": 23,
+              "duration": "1159:27:00",
+              "cost": 655210000000
+            },
+            {
+              "level": 24,
+              "duration": "1331:16:00",
+              "cost": 750900000000
+            },
+            {
+              "level": 25,
+              "duration": "1521:50:00",
+              "cost": 772370000000
+            },
+            {
+              "level": 26,
+              "duration": "1732:25:00",
+              "cost": 904560000000
+            },
+            {
+              "level": 27,
+              "duration": "1964:17:00",
+              "cost": 1220000000000
+            },
+            {
+              "level": 28,
+              "duration": "2218:41:00",
+              "cost": 1400000000000
+            },
+            {
+              "level": 29,
+              "duration": "2496:58:00",
+              "cost": 1610000000000
+            },
+            {
+              "level": 30,
+              "duration": "2800:28:00",
+              "cost": 1830000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0200",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 199,
+        "rawRecord": {
+          "slug": "super_tower_bonus",
+          "name": "Super Tower Bonus",
+          "category": "Cards",
+          "base": 1,
+          "value": 0.03,
+          "levels": [
+            {
+              "level": 1,
+              "duration": "04:59:00",
+              "cost": 2000000000
+            },
+            {
+              "level": 2,
+              "duration": "13:21:00",
+              "cost": 3010000000
+            },
+            {
+              "level": 3,
+              "duration": "21:53:00",
+              "cost": 4070000000
+            },
+            {
+              "level": 4,
+              "duration": "30:54:00",
+              "cost": 5330000000
+            },
+            {
+              "level": 5,
+              "duration": "40:49:00",
+              "cost": 6970000000
+            },
+            {
+              "level": 6,
+              "duration": "52:06:00",
+              "cost": 9260000000
+            },
+            {
+              "level": 7,
+              "duration": "65:17:00",
+              "cost": 8230000000
+            },
+            {
+              "level": 8,
+              "duration": "80:58:00",
+              "cost": 12530000000
+            },
+            {
+              "level": 9,
+              "duration": "99:49:00",
+              "cost": 17130000000
+            },
+            {
+              "level": 10,
+              "duration": "122:31:00",
+              "cost": 32140000000
+            },
+            {
+              "level": 11,
+              "duration": "149:49:00",
+              "cost": 43550000000
+            },
+            {
+              "level": 12,
+              "duration": "182:30:00",
+              "cost": 58320000000
+            },
+            {
+              "level": 13,
+              "duration": "221:23:00",
+              "cost": 77080000000
+            },
+            {
+              "level": 14,
+              "duration": "267:21:00",
+              "cost": 100500000000
+            },
+            {
+              "level": 15,
+              "duration": "321:18:00",
+              "cost": 129310000000
+            },
+            {
+              "level": 16,
+              "duration": "384:09:00",
+              "cost": 164270000000
+            },
+            {
+              "level": 17,
+              "duration": "456:54:00",
+              "cost": 206200000000
+            },
+            {
+              "level": 18,
+              "duration": "540:32:00",
+              "cost": 255960000000
+            },
+            {
+              "level": 19,
+              "duration": "636:06:00",
+              "cost": 314450000000
+            },
+            {
+              "level": 20,
+              "duration": "744:40:00",
+              "cost": 382600000000
+            },
+            {
+              "level": 21,
+              "duration": "867:19:00",
+              "cost": 461420000000
+            },
+            {
+              "level": 22,
+              "duration": "1005:12:00",
+              "cost": 551940000000
+            },
+            {
+              "level": 23,
+              "duration": "1159:27:00",
+              "cost": 655210000000
+            },
+            {
+              "level": 24,
+              "duration": "1331:16:00",
+              "cost": 750900000000
+            },
+            {
+              "level": 25,
+              "duration": "1521:50:00",
+              "cost": 772370000000
+            },
+            {
+              "level": 26,
+              "duration": "1732:25:00",
+              "cost": 904560000000
+            },
+            {
+              "level": 27,
+              "duration": "1964:17:00",
+              "cost": 1220000000000
+            },
+            {
+              "level": 28,
+              "duration": "2218:41:00",
+              "cost": 1400000000000
+            },
+            {
+              "level": 29,
+              "duration": "2496:58:00",
+              "cost": 1610000000000
+            },
+            {
+              "level": 30,
+              "duration": "2800:28:00",
+              "cost": 1830000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Reviewed as a source-catalog record only. Approval does not verify live-game mechanics, current applicability, or community-sheet values.",
+      "claimId": "CLM-D08-SDK-LAB-super_tower_bonus",
+      "domain": "research",
+      "subject": "lab.catalog.super_tower_bonus",
+      "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Super Tower Bonus\" (slug \"super_tower_bonus\", category \"Cards\") with 30 level rows through level 30. Its raw record preserves base, unit, value (number), and per-level coin-cost and duration fields.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 199; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
