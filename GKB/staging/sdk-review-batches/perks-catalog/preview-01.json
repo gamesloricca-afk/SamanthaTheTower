@@ -1,0 +1,3134 @@
+{
+  "format": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "formatVersion": 1,
+  "importedAt": "2026-12-01T02:17:33.689Z",
+  "importedCount": 25,
+  "rejectedOrDeferredCount": 0,
+  "claims": [
+    {
+      "claimId": "CLM-D13-SDK-CAT-001",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.x1-20-max-health",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.20 Max Health\" in the \"standard\" pool with configured quantity 5.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[0]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 0 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 0
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "x1.20 Max Health",
+          "quantity": 5,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0001",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 0,
+            "rawRecord": {
+              "perk": "x1.20 Max Health",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0001",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 0,
+            "rawRecord": {
+              "perk": "x1.20 Max Health",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-001",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.x1-20-max-health",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.20 Max Health\" in the \"standard\" pool with configured quantity 5.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 0 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[0]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-002",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.x1-15-damage",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 Damage\" in the \"standard\" pool with configured quantity 5.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[1]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 1 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 1
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "x1.15 Damage",
+          "quantity": 5,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0002",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 1,
+            "rawRecord": {
+              "perk": "x1.15 Damage",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0002",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 1,
+            "rawRecord": {
+              "perk": "x1.15 Damage",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-002",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.x1-15-damage",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 Damage\" in the \"standard\" pool with configured quantity 5.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 1 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[1]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-003",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.x1-15-all-coin-bonuses",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 All Coin Bonuses\" in the \"standard\" pool with configured quantity 5.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[2]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 2 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 2
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "x1.15 All Coin Bonuses",
+          "quantity": 5,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0003",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 2,
+            "rawRecord": {
+              "perk": "x1.15 All Coin Bonuses",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0003",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 2,
+            "rawRecord": {
+              "perk": "x1.15 All Coin Bonuses",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-003",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.x1-15-all-coin-bonuses",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 All Coin Bonuses\" in the \"standard\" pool with configured quantity 5.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 2 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[2]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-004",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.x1-15-defense-absolute",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 Defense Absolute\" in the \"standard\" pool with configured quantity 5.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[3]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 3 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 3
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "x1.15 Defense Absolute",
+          "quantity": 5,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0004",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 3,
+            "rawRecord": {
+              "perk": "x1.15 Defense Absolute",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0004",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 3,
+            "rawRecord": {
+              "perk": "x1.15 Defense Absolute",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-004",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.x1-15-defense-absolute",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 Defense Absolute\" in the \"standard\" pool with configured quantity 5.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 3 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[3]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-005",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.x1-15-cash-bonus",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 Cash Bonus\" in the \"standard\" pool with configured quantity 5.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[4]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 4 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 4
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "x1.15 Cash Bonus",
+          "quantity": 5,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0005",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 4,
+            "rawRecord": {
+              "perk": "x1.15 Cash Bonus",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0005",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 4,
+            "rawRecord": {
+              "perk": "x1.15 Cash Bonus",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-005",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.x1-15-cash-bonus",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 Cash Bonus\" in the \"standard\" pool with configured quantity 5.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 4 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[4]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-006",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.x1-75-health-regen",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.75 Health Regen\" in the \"standard\" pool with configured quantity 5.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[5]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 5 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 5
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "x1.75 Health Regen",
+          "quantity": 5,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0006",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 5,
+            "rawRecord": {
+              "perk": "x1.75 Health Regen",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0006",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 5,
+            "rawRecord": {
+              "perk": "x1.75 Health Regen",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-006",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.x1-75-health-regen",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.75 Health Regen\" in the \"standard\" pool with configured quantity 5.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 5 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[5]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-007",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.interest-x1-50",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Interest x1.50\" in the \"standard\" pool with configured quantity 5.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[6]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 6 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 6
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Interest x1.50",
+          "quantity": 5,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0007",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 6,
+            "rawRecord": {
+              "perk": "Interest x1.50",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0007",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 6,
+            "rawRecord": {
+              "perk": "Interest x1.50",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-007",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.interest-x1-50",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Interest x1.50\" in the \"standard\" pool with configured quantity 5.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 6 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[6]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-008",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.land-mine-damage-x3-50",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Land Mine Damage x3.50\" in the \"standard\" pool with configured quantity 5.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[7]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 7 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 7
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Land Mine Damage x3.50",
+          "quantity": 5,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0008",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 7,
+            "rawRecord": {
+              "perk": "Land Mine Damage x3.50",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0008",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 7,
+            "rawRecord": {
+              "perk": "Land Mine Damage x3.50",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-008",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.land-mine-damage-x3-50",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Land Mine Damage x3.50\" in the \"standard\" pool with configured quantity 5.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 7 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[7]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-009",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.free-upgrade-chance-for-all-5-0",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Free Upgrade Chance for All +5.0%\" in the \"standard\" pool with configured quantity 5.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[8]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 8 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 8
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Free Upgrade Chance for All +5.0%",
+          "quantity": 5,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0009",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 8,
+            "rawRecord": {
+              "perk": "Free Upgrade Chance for All +5.0%",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0009",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 8,
+            "rawRecord": {
+              "perk": "Free Upgrade Chance for All +5.0%",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-009",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.free-upgrade-chance-for-all-5-0",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Free Upgrade Chance for All +5.0%\" in the \"standard\" pool with configured quantity 5.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 8 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[8]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-010",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.defense-percent-4-00",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Defense Percent +4.00\" in the \"standard\" pool with configured quantity 5.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[9]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 9 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 9
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Defense Percent +4.00",
+          "quantity": 5,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0010",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 9,
+            "rawRecord": {
+              "perk": "Defense Percent +4.00",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0010",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 9,
+            "rawRecord": {
+              "perk": "Defense Percent +4.00",
+              "quantity": 5,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-010",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.defense-percent-4-00",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Defense Percent +4.00\" in the \"standard\" pool with configured quantity 5.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 9 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[9]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-011",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.bounce-shot-2",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Bounce Shot +2\" in the \"standard\" pool with configured quantity 3.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[10]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 10 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 10
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Bounce Shot +2",
+          "quantity": 3,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0011",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 10,
+            "rawRecord": {
+              "perk": "Bounce Shot +2",
+              "quantity": 3,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0011",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 10,
+            "rawRecord": {
+              "perk": "Bounce Shot +2",
+              "quantity": 3,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-011",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.bounce-shot-2",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Bounce Shot +2\" in the \"standard\" pool with configured quantity 3.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 10 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[10]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-012",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.perk-wave-requirement-20-00",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Perk Wave Requirement -20.00%\" in the \"standard\" pool with configured quantity 3.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[11]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 11 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 11
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Perk Wave Requirement -20.00%",
+          "quantity": 3,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0012",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 11,
+            "rawRecord": {
+              "perk": "Perk Wave Requirement -20.00%",
+              "quantity": 3,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0012",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 11,
+            "rawRecord": {
+              "perk": "Perk Wave Requirement -20.00%",
+              "quantity": 3,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-012",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.perk-wave-requirement-20-00",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Perk Wave Requirement -20.00%\" in the \"standard\" pool with configured quantity 3.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 11 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[11]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-013",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.orbs-1",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Orbs +1\" in the \"standard\" pool with configured quantity 2.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[12]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 12 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 12
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Orbs +1",
+          "quantity": 2,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0013",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 12,
+            "rawRecord": {
+              "perk": "Orbs +1",
+              "quantity": 2,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0013",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 12,
+            "rawRecord": {
+              "perk": "Orbs +1",
+              "quantity": 2,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-013",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.orbs-1",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Orbs +1\" in the \"standard\" pool with configured quantity 2.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 12 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[12]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-014",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.unlock-a-random-ultimate-weapon",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Unlock a Random Ultimate Weapon\" in the \"standard\" pool with configured quantity 1.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[13]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 13 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 13
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Unlock a Random Ultimate Weapon",
+          "quantity": 1,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0014",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 13,
+            "rawRecord": {
+              "perk": "Unlock a Random Ultimate Weapon",
+              "quantity": 1,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0014",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 13,
+            "rawRecord": {
+              "perk": "Unlock a Random Ultimate Weapon",
+              "quantity": 1,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-014",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.unlock-a-random-ultimate-weapon",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Unlock a Random Ultimate Weapon\" in the \"standard\" pool with configured quantity 1.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 13 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[13]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-015",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.increase-max-game-speed-by-1-00",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Increase Max Game Speed by +1.00\" in the \"standard\" pool with configured quantity 1.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[14]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 14 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 14
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Increase Max Game Speed by +1.00",
+          "quantity": 1,
+          "pool": "standard"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0015",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 14,
+            "rawRecord": {
+              "perk": "Increase Max Game Speed by +1.00",
+              "quantity": 1,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0015",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 14,
+            "rawRecord": {
+              "perk": "Increase Max Game Speed by +1.00",
+              "quantity": 1,
+              "pool": "standard"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-015",
+          "domain": "perks",
+          "subject": "perk.catalog.standard.increase-max-game-speed-by-1-00",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Increase Max Game Speed by +1.00\" in the \"standard\" pool with configured quantity 1.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 14 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[14]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-016",
+      "domain": "perks",
+      "subject": "perk.catalog.ultimate_weapon.4-more-smart-missiles",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"4 More Smart Missiles\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[15]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 15 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 15
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "4 More Smart Missiles",
+          "quantity": 1,
+          "pool": "ultimate_weapon"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0016",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 15,
+            "rawRecord": {
+              "perk": "4 More Smart Missiles",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0016",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 15,
+            "rawRecord": {
+              "perk": "4 More Smart Missiles",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-016",
+          "domain": "perks",
+          "subject": "perk.catalog.ultimate_weapon.4-more-smart-missiles",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"4 More Smart Missiles\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 15 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[15]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-017",
+      "domain": "perks",
+      "subject": "perk.catalog.ultimate_weapon.swamp-radius-x1-5",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Swamp Radius x1.5\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[16]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 16 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 16
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Swamp Radius x1.5",
+          "quantity": 1,
+          "pool": "ultimate_weapon"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0017",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 16,
+            "rawRecord": {
+              "perk": "Swamp Radius x1.5",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0017",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 16,
+            "rawRecord": {
+              "perk": "Swamp Radius x1.5",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-017",
+          "domain": "perks",
+          "subject": "perk.catalog.ultimate_weapon.swamp-radius-x1-5",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Swamp Radius x1.5\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 16 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[16]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-018",
+      "domain": "perks",
+      "subject": "perk.catalog.ultimate_weapon.1-wave-on-death-wave",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"+1 Wave on Death Wave\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[17]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 17 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 17
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "+1 Wave on Death Wave",
+          "quantity": 1,
+          "pool": "ultimate_weapon"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0018",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 17,
+            "rawRecord": {
+              "perk": "+1 Wave on Death Wave",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0018",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 17,
+            "rawRecord": {
+              "perk": "+1 Wave on Death Wave",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-018",
+          "domain": "perks",
+          "subject": "perk.catalog.ultimate_weapon.1-wave-on-death-wave",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"+1 Wave on Death Wave\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 17 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[17]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-019",
+      "domain": "perks",
+      "subject": "perk.catalog.ultimate_weapon.extra-set-of-inner-mines",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Extra Set of Inner Mines\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[18]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 18 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 18
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Extra Set of Inner Mines",
+          "quantity": 1,
+          "pool": "ultimate_weapon"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0019",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 18,
+            "rawRecord": {
+              "perk": "Extra Set of Inner Mines",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0019",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 18,
+            "rawRecord": {
+              "perk": "Extra Set of Inner Mines",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-019",
+          "domain": "perks",
+          "subject": "perk.catalog.ultimate_weapon.extra-set-of-inner-mines",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Extra Set of Inner Mines\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 18 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[18]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-020",
+      "domain": "perks",
+      "subject": "perk.catalog.ultimate_weapon.golden-tower-bonus-x1-5",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Golden Tower Bonus x1.5\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[19]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 19 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 19
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Golden Tower Bonus x1.5",
+          "quantity": 1,
+          "pool": "ultimate_weapon"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0020",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 19,
+            "rawRecord": {
+              "perk": "Golden Tower Bonus x1.5",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0020",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 19,
+            "rawRecord": {
+              "perk": "Golden Tower Bonus x1.5",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-020",
+          "domain": "perks",
+          "subject": "perk.catalog.ultimate_weapon.golden-tower-bonus-x1-5",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Golden Tower Bonus x1.5\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 19 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[19]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-021",
+      "domain": "perks",
+      "subject": "perk.catalog.ultimate_weapon.chain-lightning-damage-x2",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Chain Lightning Damage x2\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[20]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 20 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 20
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Chain Lightning Damage x2",
+          "quantity": 1,
+          "pool": "ultimate_weapon"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0021",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 20,
+            "rawRecord": {
+              "perk": "Chain Lightning Damage x2",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0021",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 20,
+            "rawRecord": {
+              "perk": "Chain Lightning Damage x2",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-021",
+          "domain": "perks",
+          "subject": "perk.catalog.ultimate_weapon.chain-lightning-damage-x2",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Chain Lightning Damage x2\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 20 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[20]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-022",
+      "domain": "perks",
+      "subject": "perk.catalog.ultimate_weapon.chrono-field-duration-5s",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Chrono Field Duration +5s\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[21]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 21 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 21
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Chrono Field Duration +5s",
+          "quantity": 1,
+          "pool": "ultimate_weapon"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0022",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 21,
+            "rawRecord": {
+              "perk": "Chrono Field Duration +5s",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0022",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 21,
+            "rawRecord": {
+              "perk": "Chrono Field Duration +5s",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-022",
+          "domain": "perks",
+          "subject": "perk.catalog.ultimate_weapon.chrono-field-duration-5s",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Chrono Field Duration +5s\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 21 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[21]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-023",
+      "domain": "perks",
+      "subject": "perk.catalog.ultimate_weapon.black-hole-duration-12-0s",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Black Hole Duration +12.0s\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[22]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 22 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 22
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Black Hole Duration +12.0s",
+          "quantity": 1,
+          "pool": "ultimate_weapon"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0023",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 22,
+            "rawRecord": {
+              "perk": "Black Hole Duration +12.0s",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0023",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 22,
+            "rawRecord": {
+              "perk": "Black Hole Duration +12.0s",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-023",
+          "domain": "perks",
+          "subject": "perk.catalog.ultimate_weapon.black-hole-duration-12-0s",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Black Hole Duration +12.0s\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 22 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[22]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-024",
+      "domain": "perks",
+      "subject": "perk.catalog.ultimate_weapon.spotlight-damage-bonus-x1-5",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Spotlight Damage Bonus x1.5\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[23]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 23 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 23
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "Spotlight Damage Bonus x1.5",
+          "quantity": 1,
+          "pool": "ultimate_weapon"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0024",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 23,
+            "rawRecord": {
+              "perk": "Spotlight Damage Bonus x1.5",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0024",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 23,
+            "rawRecord": {
+              "perk": "Spotlight Damage Bonus x1.5",
+              "quantity": 1,
+              "pool": "ultimate_weapon"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-024",
+          "domain": "perks",
+          "subject": "perk.catalog.ultimate_weapon.spotlight-damage-bonus-x1-5",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Spotlight Damage Bonus x1.5\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 23 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[23]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D13-SDK-CAT-025",
+      "domain": "perks",
+      "subject": "perk.catalog.trade_off.x1-50-tower-damage-but-bosses-have-8x-health",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.50 Tower Damage, but Bosses Have 8x Health\" in the \"trade_off\" pool with configured quantity 1.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[24]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "The raw record at sourceIndex 24 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "limitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Perks",
+          "sdkCatalogExport": "ALL_PERKS",
+          "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+          "sdkCatalogSourceIndex": 24
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "perk": "x1.50 Tower Damage, but Bosses Have 8x Health",
+          "quantity": 1,
+          "pool": "trade_off"
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0025",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 24,
+            "rawRecord": {
+              "perk": "x1.50 Tower Damage, but Bosses Have 8x Health",
+              "quantity": 1,
+              "pool": "trade_off"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-perks-all-perks-0025",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Perks",
+            "exportName": "ALL_PERKS",
+            "sourceRef": "thetowersdk/data#ALL_PERKS",
+            "sourceIndex": 24,
+            "rawRecord": {
+              "perk": "x1.50 Tower Damage, but Bosses Have 8x Health",
+              "quantity": 1,
+              "pool": "trade_off"
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+          "claimId": "CLM-D13-SDK-CAT-025",
+          "domain": "perks",
+          "subject": "perk.catalog.trade_off.x1-50-tower-damage-but-bosses-have-8x-health",
+          "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.50 Tower Damage, but Bosses Have 8x Health\" in the \"trade_off\" pool with configured quantity 1.",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The raw record at sourceIndex 24 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+          "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+          "sourceType": "OTHER",
+          "sourceReference": "thetowersdk/data#ALL_PERKS#record[24]",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+            "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+          ],
+          "limitations": [
+            "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    }
+  ]
+}

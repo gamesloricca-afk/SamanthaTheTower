@@ -1,0 +1,140 @@
+{
+  "claimId": "CLM-D13-SDK-CAT-056",
+  "domain": "perks",
+  "subject": "perk.random-uw-stat.golden-tower",
+  "claim": "The pinned SDK RANDOM_UW_PERK_STATS catalog records the random Ultimate Weapon perk parameters for Golden Tower: weapon=Golden Tower; stoneValue=1639; Bonus=x9.0; Duration=30s; Cooldown=230s.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export RANDOM_UW_PERK_STATS",
+      "sourceReference": "thetowersdk/data#RANDOM_UW_PERK_STATS#record[5]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "The raw record at sourceIndex 5 in RANDOM_UW_PERK_STATS, from thetowersdk/data#RANDOM_UW_PERK_STATS, is preserved in the approved staging envelope.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Perks",
+      "sdkCatalogExport": "RANDOM_UW_PERK_STATS",
+      "sdkCatalogSourceRef": "thetowersdk/data#RANDOM_UW_PERK_STATS",
+      "sdkCatalogSourceIndex": 5
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "weapon": "Golden Tower",
+      "stoneValue": 1639,
+      "effect1": "Bonus",
+      "amount1": "x9.0",
+      "effect2": "Duration",
+      "amount2": "30s",
+      "effect3": "Cooldown",
+      "amount3": "230s"
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-perks-random-uw-perk-stats-0006",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Perks",
+        "exportName": "RANDOM_UW_PERK_STATS",
+        "sourceRef": "thetowersdk/data#RANDOM_UW_PERK_STATS",
+        "sourceIndex": 5,
+        "rawRecord": {
+          "weapon": "Golden Tower",
+          "stoneValue": 1639,
+          "effect1": "Bonus",
+          "amount1": "x9.0",
+          "effect2": "Duration",
+          "amount2": "30s",
+          "effect3": "Cooldown",
+          "amount3": "230s"
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-perks-random-uw-perk-stats-0006",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Perks",
+        "exportName": "RANDOM_UW_PERK_STATS",
+        "sourceRef": "thetowersdk/data#RANDOM_UW_PERK_STATS",
+        "sourceIndex": 5,
+        "rawRecord": {
+          "weapon": "Golden Tower",
+          "stoneValue": 1639,
+          "effect1": "Bonus",
+          "amount1": "x9.0",
+          "effect2": "Duration",
+          "amount2": "30s",
+          "effect3": "Cooldown",
+          "amount3": "230s"
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+      "claimId": "CLM-D13-SDK-CAT-056",
+      "domain": "perks",
+      "subject": "perk.random-uw-stat.golden-tower",
+      "claim": "The pinned SDK RANDOM_UW_PERK_STATS catalog records the random Ultimate Weapon perk parameters for Golden Tower: weapon=Golden Tower; stoneValue=1639; Bonus=x9.0; Duration=30s; Cooldown=230s.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw record at sourceIndex 5 in RANDOM_UW_PERK_STATS, from thetowersdk/data#RANDOM_UW_PERK_STATS, is preserved in the approved staging envelope.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export RANDOM_UW_PERK_STATS",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#RANDOM_UW_PERK_STATS#record[5]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

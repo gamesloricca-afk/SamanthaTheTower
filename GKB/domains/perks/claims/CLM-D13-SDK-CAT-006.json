@@ -1,0 +1,125 @@
+{
+  "claimId": "CLM-D13-SDK-CAT-006",
+  "domain": "perks",
+  "subject": "perk.catalog.standard.x1-75-health-regen",
+  "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.75 Health Regen\" in the \"standard\" pool with configured quantity 5.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+      "sourceReference": "thetowersdk/data#ALL_PERKS#record[5]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "The raw record at sourceIndex 5 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Perks",
+      "sdkCatalogExport": "ALL_PERKS",
+      "sdkCatalogSourceRef": "thetowersdk/data#ALL_PERKS",
+      "sdkCatalogSourceIndex": 5
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "perk": "x1.75 Health Regen",
+      "quantity": 5,
+      "pool": "standard"
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-perks-all-perks-0006",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Perks",
+        "exportName": "ALL_PERKS",
+        "sourceRef": "thetowersdk/data#ALL_PERKS",
+        "sourceIndex": 5,
+        "rawRecord": {
+          "perk": "x1.75 Health Regen",
+          "quantity": 5,
+          "pool": "standard"
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-perks-all-perks-0006",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Perks",
+        "exportName": "ALL_PERKS",
+        "sourceRef": "thetowersdk/data#ALL_PERKS",
+        "sourceIndex": 5,
+        "rawRecord": {
+          "perk": "x1.75 Health Regen",
+          "quantity": 5,
+          "pool": "standard"
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+      "claimId": "CLM-D13-SDK-CAT-006",
+      "domain": "perks",
+      "subject": "perk.catalog.standard.x1-75-health-regen",
+      "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.75 Health Regen\" in the \"standard\" pool with configured quantity 5.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw record at sourceIndex 5 in ALL_PERKS, from thetowersdk/data#ALL_PERKS, is preserved in the approved staging envelope.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export ALL_PERKS",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#ALL_PERKS#record[5]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

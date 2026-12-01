@@ -1,0 +1,645 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T02:17:34.312Z",
+  "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 25,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-001",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-001",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.x1-20-max-health",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.20 Max Health\" in the \"standard\" pool with configured quantity 5.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "ce0262526817fb6afe4b2a015119bbb18909e95c0548708570aada5558043dad"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 20
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-002",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-002",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.x1-15-damage",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 Damage\" in the \"standard\" pool with configured quantity 5.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "ce515041f7a9eea2b2c32e094aba46c5ccc268c4694cec91186521e28f3d03c2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 21
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-003",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-003",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.x1-15-all-coin-bonuses",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 All Coin Bonuses\" in the \"standard\" pool with configured quantity 5.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "c082fab6cc0ceda0909d4c6bd5457b46c34015914633a49444ac78df3d840681"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "perks"
+            ],
+            "claimId": "CLM-D13-SDK-CAT-002",
+            "subject": "perk.catalog.standard.x1-15-damage",
+            "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 Damage\" in the \"standard\" pool with configured quantity 5.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 22
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-004",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-004",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.x1-15-defense-absolute",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 Defense Absolute\" in the \"standard\" pool with configured quantity 5.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "8db338fe1b2c13f843524ae2ab74a04f206754c99f004c8fd8514cbaffe68d58"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "perks"
+            ],
+            "claimId": "CLM-D13-SDK-CAT-002",
+            "subject": "perk.catalog.standard.x1-15-damage",
+            "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 Damage\" in the \"standard\" pool with configured quantity 5.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 23
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-005",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-005.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-005",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.x1-15-cash-bonus",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 Cash Bonus\" in the \"standard\" pool with configured quantity 5.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "e19ed68a2e89d281d97685da60df359081b5736072eec6c90efaf49ea69ade06"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "perks"
+            ],
+            "claimId": "CLM-D13-SDK-CAT-002",
+            "subject": "perk.catalog.standard.x1-15-damage",
+            "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.15 Damage\" in the \"standard\" pool with configured quantity 5.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 23
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-006",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-006.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-006",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.x1-75-health-regen",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.75 Health Regen\" in the \"standard\" pool with configured quantity 5.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "89f35175fed0b4abd8cf7f9a876cc8cc524cc0d5291a77a00d900c0a94fcc083"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 22
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-007",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-007.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-007",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.interest-x1-50",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Interest x1.50\" in the \"standard\" pool with configured quantity 5.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "c69f511a050c93b4c30be69f56dd69381953906726f7615789efaa8f281ecea0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 26
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-008",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-008.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-008",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.land-mine-damage-x3-50",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Land Mine Damage x3.50\" in the \"standard\" pool with configured quantity 5.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "c6bcedb30301f05f56a57e1767f85febf187648dd7a2b59fff1d793f9961b9ee"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 24
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-009",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-009.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-009",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.free-upgrade-chance-for-all-5-0",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Free Upgrade Chance for All +5.0%\" in the \"standard\" pool with configured quantity 5.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "726c2e78c5251cdd8e9b4a4fdbe138687c35a352bef6000a0b4608ea6a71caeb"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 26
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-010",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-010.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-010",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.defense-percent-4-00",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Defense Percent +4.00\" in the \"standard\" pool with configured quantity 5.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "7fea4b97e16da92eee45664bb30fbce56cf047f03a43960cec2fdbcd7c26c989"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 26
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-011",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-011.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-011",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.bounce-shot-2",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Bounce Shot +2\" in the \"standard\" pool with configured quantity 3.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "0d384d29193fe7467362e41476a1e72f896e8b4a657d0ac5a2c2d1638c548c80"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 26
+      }
+    },
+    {
+      "index": 11,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-012",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-012.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-012",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.perk-wave-requirement-20-00",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Perk Wave Requirement -20.00%\" in the \"standard\" pool with configured quantity 3.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "8d54e6dd3034369e9f923f29ad50d02d450a81a44dc81363707ddbd5893fa529"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 38
+      }
+    },
+    {
+      "index": 12,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-013",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-013.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-013",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.orbs-1",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Orbs +1\" in the \"standard\" pool with configured quantity 2.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "72895d1904e30f9d043decb9ba0d5499e51e72a04a04d61a191bd10e11ac1427"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 30
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-014",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-014.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-014",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.unlock-a-random-ultimate-weapon",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Unlock a Random Ultimate Weapon\" in the \"standard\" pool with configured quantity 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "0b9085c75df775a01b1678eb468f2a4bdec5aa0eefbeb41ac813ca605b7e4fa4"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 31
+      }
+    },
+    {
+      "index": 14,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-015",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-015.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-015",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.standard.increase-max-game-speed-by-1-00",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Increase Max Game Speed by +1.00\" in the \"standard\" pool with configured quantity 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "4b3da2ab4c8db8db9cb2cf078d7c3b1e604eed20159a42ac9c823faf9a439bda"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 27
+      }
+    },
+    {
+      "index": 15,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-016",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-016.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-016",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.ultimate_weapon.4-more-smart-missiles",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"4 More Smart Missiles\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "1cfdac3b483a81793eb13c63c8d44fc38343029aab15bcfdbb6e3972cbf38905"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 33
+      }
+    },
+    {
+      "index": 16,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-017",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-017.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-017",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.ultimate_weapon.swamp-radius-x1-5",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Swamp Radius x1.5\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "91075e61c786fa6a7edeaf55df17243fadaa7e1f04e3c49ef67cdf13fd53cad2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 34
+      }
+    },
+    {
+      "index": 17,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-018",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-018.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-018",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.ultimate_weapon.1-wave-on-death-wave",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"+1 Wave on Death Wave\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "24f5466847d3208dffb9a7e7d0ae5e2585c96cc1833a8c29e5e71f715221ae5f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 45
+      }
+    },
+    {
+      "index": 18,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-019",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-019.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-019",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.ultimate_weapon.extra-set-of-inner-mines",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Extra Set of Inner Mines\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "c45ab50f0c11df1b7e8ef039be468d48081fb9dadffe861f4ea89913143941d2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 36
+      }
+    },
+    {
+      "index": 19,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-020",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-020.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-020",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.ultimate_weapon.golden-tower-bonus-x1-5",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Golden Tower Bonus x1.5\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "f5964d44cd3d925165d7b9164f6e3a2c68bd54dd7fc90d56879862aba170f369"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 37
+      }
+    },
+    {
+      "index": 20,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-021",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-021.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-021",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.ultimate_weapon.chain-lightning-damage-x2",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Chain Lightning Damage x2\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "a9a699213f53309e60dc8f3b33c23c4ae4339c337c743f551fe88d1fc8bae421"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 36
+      }
+    },
+    {
+      "index": 21,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-022",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-022.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-022",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.ultimate_weapon.chrono-field-duration-5s",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Chrono Field Duration +5s\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "33ddaa086df76135831ce143aa29f9f31e099663ab358282e4acdb885deffb9f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 40
+      }
+    },
+    {
+      "index": 22,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-023",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-023.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-023",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.ultimate_weapon.black-hole-duration-12-0s",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Black Hole Duration +12.0s\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "8cca36301d546073ee447c588640e3d7e30235d2a2deb38b1a90a744d4e62167"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 38
+      }
+    },
+    {
+      "index": 23,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-024",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-024.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-024",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.ultimate_weapon.spotlight-damage-bonus-x1-5",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Spotlight Damage Bonus x1.5\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "0e36c1214016e0a312624e73801a984c6e24c572c520fb8531dd59662eef47b5"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "perks"
+            ],
+            "claimId": "CLM-D13-SDK-CAT-020",
+            "subject": "perk.catalog.ultimate_weapon.golden-tower-bonus-x1-5",
+            "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"Golden Tower Bonus x1.5\" in the \"ultimate_weapon\" pool with configured quantity 1.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 40
+      }
+    },
+    {
+      "index": 24,
+      "status": "CREATED",
+      "claimId": "CLM-D13-SDK-CAT-025",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-SDK-CAT-025.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-SDK-CAT-025",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "perk.catalog.trade_off.x1-50-tower-damage-but-bosses-have-8x-health",
+        "claim": "The pinned SDK ALL_PERKS catalog contains the perk entry \"x1.50 Tower Damage, but Bosses Have 8x Health\" in the \"trade_off\" pool with configured quantity 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "0c7e1a48ef97ae8bb75f78e872c525dd4ceebfb41647a86c272111256493f96b"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 38
+      }
+    }
+  ]
+}

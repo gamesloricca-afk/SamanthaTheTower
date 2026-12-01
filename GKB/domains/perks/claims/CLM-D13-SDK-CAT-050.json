@@ -1,0 +1,113 @@
+{
+  "claimId": "CLM-D13-SDK-CAT-050",
+  "domain": "perks",
+  "subject": "perk.math.formula.multiplicative",
+  "claim": "The pinned SDK STANDARD_PERK_MATH_FACTS export states: \"Multiplicative perks such as Coin Bonus, Health, and Damage use (1 + Base Value × Quantity) × (1 + Standard Perk Bonus).\"",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export STANDARD_PERK_MATH_FACTS",
+      "sourceReference": "thetowersdk/data#STANDARD_PERK_MATH_FACTS#record[1]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "The raw record at sourceIndex 1 in STANDARD_PERK_MATH_FACTS, from thetowersdk/data#STANDARD_PERK_MATH_FACTS, is preserved in the approved staging envelope.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Perks",
+      "sdkCatalogExport": "STANDARD_PERK_MATH_FACTS",
+      "sdkCatalogSourceRef": "thetowersdk/data#STANDARD_PERK_MATH_FACTS",
+      "sdkCatalogSourceIndex": 1
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": "Multiplicative perks such as Coin Bonus, Health, and Damage use (1 + Base Value × Quantity) × (1 + Standard Perk Bonus).",
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-perks-standard-perk-math-facts-0002",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Perks",
+        "exportName": "STANDARD_PERK_MATH_FACTS",
+        "sourceRef": "thetowersdk/data#STANDARD_PERK_MATH_FACTS",
+        "sourceIndex": 1,
+        "rawRecord": "Multiplicative perks such as Coin Bonus, Health, and Damage use (1 + Base Value × Quantity) × (1 + Standard Perk Bonus)."
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-perks-standard-perk-math-facts-0002",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Perks",
+        "exportName": "STANDARD_PERK_MATH_FACTS",
+        "sourceRef": "thetowersdk/data#STANDARD_PERK_MATH_FACTS",
+        "sourceIndex": 1,
+        "rawRecord": "Multiplicative perks such as Coin Bonus, Health, and Damage use (1 + Base Value × Quantity) × (1 + Standard Perk Bonus)."
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — distinct multiplicative formula expression from the pinned SDK export; no exact duplicate found.",
+      "claimId": "CLM-D13-SDK-CAT-050",
+      "domain": "perks",
+      "subject": "perk.math.formula.multiplicative",
+      "claim": "The pinned SDK STANDARD_PERK_MATH_FACTS export states: \"Multiplicative perks such as Coin Bonus, Health, and Damage use (1 + Base Value × Quantity) × (1 + Standard Perk Bonus).\"",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw record at sourceIndex 1 in STANDARD_PERK_MATH_FACTS, from thetowersdk/data#STANDARD_PERK_MATH_FACTS, is preserved in the approved staging envelope.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export STANDARD_PERK_MATH_FACTS",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#STANDARD_PERK_MATH_FACTS#record[1]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

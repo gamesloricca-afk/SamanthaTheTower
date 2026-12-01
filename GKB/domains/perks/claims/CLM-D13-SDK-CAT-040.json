@@ -1,0 +1,128 @@
+{
+  "claimId": "CLM-D13-SDK-CAT-040",
+  "domain": "perks",
+  "subject": "perk.lab.auto-pick-perks",
+  "claim": "The pinned SDK PERK_LABS catalog records \"Auto Pick Perks\" with 1 level(s), unlock requirement \"Milestones Tier 4 Wave 50 and Unlock Perks completed\", and catalog behavior description: \"Automatically picks the first perk listed when a perk offer appears.\"",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export PERK_LABS",
+      "sourceReference": "thetowersdk/data#PERK_LABS#record[5]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "The raw record at sourceIndex 5 in PERK_LABS, from thetowersdk/data#PERK_LABS, is preserved in the approved staging envelope.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Perks",
+      "sdkCatalogExport": "PERK_LABS",
+      "sdkCatalogSourceRef": "thetowersdk/data#PERK_LABS",
+      "sdkCatalogSourceIndex": 5
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "name": "Auto Pick Perks",
+      "levels": 1,
+      "unlockRequirement": "Milestones Tier 4 Wave 50 and Unlock Perks completed",
+      "behavior": "Automatically picks the first perk listed when a perk offer appears."
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-perks-perk-labs-0006",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Perks",
+        "exportName": "PERK_LABS",
+        "sourceRef": "thetowersdk/data#PERK_LABS",
+        "sourceIndex": 5,
+        "rawRecord": {
+          "name": "Auto Pick Perks",
+          "levels": 1,
+          "unlockRequirement": "Milestones Tier 4 Wave 50 and Unlock Perks completed",
+          "behavior": "Automatically picks the first perk listed when a perk offer appears."
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-perks-perk-labs-0006",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Perks",
+        "exportName": "PERK_LABS",
+        "sourceRef": "thetowersdk/data#PERK_LABS",
+        "sourceIndex": 5,
+        "rawRecord": {
+          "name": "Auto Pick Perks",
+          "levels": 1,
+          "unlockRequirement": "Milestones Tier 4 Wave 50 and Unlock Perks completed",
+          "behavior": "Automatically picks the first perk listed when a perk offer appears."
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — source-indexed raw SDK catalog record manually compared with all 55 existing canonical Perks claims; no exact duplicate found. Retain EXTERNAL-UNVERIFIED status.",
+      "claimId": "CLM-D13-SDK-CAT-040",
+      "domain": "perks",
+      "subject": "perk.lab.auto-pick-perks",
+      "claim": "The pinned SDK PERK_LABS catalog records \"Auto Pick Perks\" with 1 level(s), unlock requirement \"Milestones Tier 4 Wave 50 and Unlock Perks completed\", and catalog behavior description: \"Automatically picks the first perk listed when a perk offer appears.\"",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw record at sourceIndex 5 in PERK_LABS, from thetowersdk/data#PERK_LABS, is preserved in the approved staging envelope.",
+      "sourceName": "TheTowerSDK 0.14.1 — Perks data export PERK_LABS",
+      "sourceType": "OTHER",
+      "sourceReference": "thetowersdk/data#PERK_LABS#record[5]",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK package game-version marker v28.3.0 (not assigned as per-record game compatibility).",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records the pinned SDK data representation, not independent live-game verification.",
+        "The SDK package game-version marker is not treated as the applicable game version for this individual record."
+      ],
+      "limitations": [
+        "The claim is limited to the named SDK catalog record and does not independently establish live-game behavior."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
