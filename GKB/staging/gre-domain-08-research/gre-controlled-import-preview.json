@@ -9,11 +9,11 @@
     "manifestFormat": "SAMANTHA_GKB_GRE_SOURCE_SNAPSHOT",
     "manifestVersion": 1
   },
-  "decisionHistoryCount": 6,
+  "decisionHistoryCount": 7,
   "latestDecisionCount": 6,
-  "approvedCount": 5,
+  "approvedCount": 6,
   "rejectedCount": 0,
-  "deferredCount": 1,
+  "deferredCount": 0,
   "pendingCount": 0,
   "claims": [
     {
@@ -154,10 +154,37 @@
             "fingerprintByDomain": {
               "research": "287842cd1088b2b6a016796a0eb54d8e6814b28c3238b3f865df800730ff8383"
             },
-            "classification": "NEW_CANDIDATE",
-            "action": "STAGE_AS_NEW",
-            "matches": [],
-            "candidateComparisons": 0
+            "classification": "SAME_SUBJECT_REVIEW",
+            "action": "REVIEW_SCOPE_OR_CONFLICT",
+            "matches": [
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "research"
+                ],
+                "claimId": "CLM-D08-GRE-001",
+                "subject": "ResearchCategory named labels",
+                "claim": "The inspected GRE metadata declares `ResearchCategory` (type index 527) with the labels `Main`, `Attack`, `Defense`, `Utility`, `Ultimate`, `Cards`, `Perks`, `Bots`, `Enemies`, `Modules`, and `Favorites`.",
+                "gameVersion": null,
+                "verificationStatus": "VERIFIED",
+                "origin": "CANONICAL"
+              },
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "research"
+                ],
+                "claimId": "CLM-D08-GRE-001",
+                "subject": "ResearchCategory named labels",
+                "claim": "The inspected GRE metadata declares `ResearchCategory` (type index 527) with the labels `Main`, `Attack`, `Defense`, `Utility`, `Ultimate`, `Cards`, `Perks`, `Bots`, `Enemies`, `Modules`, and `Favorites`.",
+                "gameVersion": null,
+                "verificationStatus": "EXTERNAL-UNVERIFIED",
+                "origin": "STAGING"
+              }
+            ],
+            "candidateComparisons": 2
           }
         },
         "reviewDecision": {
@@ -335,9 +362,36 @@
             "fingerprintByDomain": {
               "research": "340e07d80d4801864f99ed92fa15d0688442b3157f153ac39b21794922b250f7"
             },
-            "classification": "NEW_CANDIDATE",
-            "action": "STAGE_AS_NEW",
-            "matches": [],
+            "classification": "SAME_SUBJECT_REVIEW",
+            "action": "REVIEW_SCOPE_OR_CONFLICT",
+            "matches": [
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "research"
+                ],
+                "claimId": "CLM-D08-GRE-002",
+                "subject": "Lab research fields and workflow declarations",
+                "claim": "The inspected GRE metadata declares `Lab` (type index 525) with fields for research identity and presentation, current and maximum level, base and current coin cost and time, progress and benefits, tier and milestone requirements, active and unlocked lab state, completion history, favorites, speed-up state, and research queue state. It also declares methods for requirement checks, research assignment, level changes, completion, unlocking, instant completion, lab upgrades, and Gold Box rush discount calculation.",
+                "gameVersion": null,
+                "verificationStatus": "VERIFIED",
+                "origin": "CANONICAL"
+              },
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "research"
+                ],
+                "claimId": "CLM-D08-GRE-002",
+                "subject": "Lab research fields and workflow declarations",
+                "claim": "The inspected GRE metadata declares `Lab` (type index 525) with fields for research identity and presentation, current and maximum level, base and current coin cost and time, progress and benefits, tier and milestone requirements, active and unlocked lab state, completion history, favorites, speed-up state, and research queue state. It also declares methods for requirement checks, research assignment, level changes, completion, unlocking, instant completion, lab upgrades, and Gold Box rush discount calculation.",
+                "gameVersion": null,
+                "verificationStatus": "EXTERNAL-UNVERIFIED",
+                "origin": "STAGING"
+              }
+            ],
             "candidateComparisons": 2
           }
         },
@@ -516,9 +570,36 @@
             "fingerprintByDomain": {
               "research": "2a4037d4b391602344cd1d51cb8dbde6d1819a421920ce681a5eee09a58fc3ae"
             },
-            "classification": "NEW_CANDIDATE",
-            "action": "STAGE_AS_NEW",
-            "matches": [],
+            "classification": "SAME_SUBJECT_REVIEW",
+            "action": "REVIEW_SCOPE_OR_CONFLICT",
+            "matches": [
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "research"
+                ],
+                "claimId": "CLM-D08-GRE-003",
+                "subject": "LabClock and LabTimeManager progression interfaces",
+                "claim": "The inspected GRE metadata declares `LabClock` (type index 530) methods `ProgressLabs`, `ProcessLabProgress`, `GetCurrentSpeed`, `ApplyTimeStep`, `HandleEvents`, `HandleBoostExpiration`, and `TryAutoQueueSpeedUp`; it declares `LabTimeManager` (type index 536) methods for lab progress update and restart, `ApplyOfflineProgress`, and `UpdateActiveLabTimesFromSideEffect`.",
+                "gameVersion": null,
+                "verificationStatus": "VERIFIED",
+                "origin": "CANONICAL"
+              },
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "research"
+                ],
+                "claimId": "CLM-D08-GRE-003",
+                "subject": "LabClock and LabTimeManager progression interfaces",
+                "claim": "The inspected GRE metadata declares `LabClock` (type index 530) methods `ProgressLabs`, `ProcessLabProgress`, `GetCurrentSpeed`, `ApplyTimeStep`, `HandleEvents`, `HandleBoostExpiration`, and `TryAutoQueueSpeedUp`; it declares `LabTimeManager` (type index 536) methods for lab progress update and restart, `ApplyOfflineProgress`, and `UpdateActiveLabTimesFromSideEffect`.",
+                "gameVersion": null,
+                "verificationStatus": "EXTERNAL-UNVERIFIED",
+                "origin": "STAGING"
+              }
+            ],
             "candidateComparisons": 2
           }
         },
@@ -695,10 +776,37 @@
             "fingerprintByDomain": {
               "research": "3bb8d16f022c6b530dc2d94b9223f378d8acb975494f6cb34d83206bbffc2d3a"
             },
-            "classification": "NEW_CANDIDATE",
-            "action": "STAGE_AS_NEW",
-            "matches": [],
-            "candidateComparisons": 3
+            "classification": "SAME_SUBJECT_REVIEW",
+            "action": "REVIEW_SCOPE_OR_CONFLICT",
+            "matches": [
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "research"
+                ],
+                "claimId": "CLM-D08-GRE-004",
+                "subject": "LabSpeedUp remote configuration and boost interfaces",
+                "claim": "The inspected GRE metadata declares `LabSpeedUp` (type index 534) methods `UpdateSpeedUpCostsFromRemoteConfig`, `BoostDurationSeconds`, `SetBoost`, and `ClearBoost`; `Lab` (type index 525) also declares `BoostHours`, `BoostMultiplier`, and `CalculateLabRushGoldBoxDiscount`.",
+                "gameVersion": null,
+                "verificationStatus": "VERIFIED",
+                "origin": "CANONICAL"
+              },
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "research"
+                ],
+                "claimId": "CLM-D08-GRE-004",
+                "subject": "LabSpeedUp remote configuration and boost interfaces",
+                "claim": "The inspected GRE metadata declares `LabSpeedUp` (type index 534) methods `UpdateSpeedUpCostsFromRemoteConfig`, `BoostDurationSeconds`, `SetBoost`, and `ClearBoost`; `Lab` (type index 525) also declares `BoostHours`, `BoostMultiplier`, and `CalculateLabRushGoldBoxDiscount`.",
+                "gameVersion": null,
+                "verificationStatus": "EXTERNAL-UNVERIFIED",
+                "origin": "STAGING"
+              }
+            ],
+            "candidateComparisons": 2
           }
         },
         "reviewDecision": {
@@ -877,9 +985,36 @@
             "fingerprintByDomain": {
               "research": "54dd1e22b9cdf2f2f46965045691d58f7264636ca8823e6534325d1dace1909f"
             },
-            "classification": "NEW_CANDIDATE",
-            "action": "STAGE_AS_NEW",
-            "matches": [],
+            "classification": "SAME_SUBJECT_REVIEW",
+            "action": "REVIEW_SCOPE_OR_CONFLICT",
+            "matches": [
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "research"
+                ],
+                "claimId": "CLM-D08-GRE-005",
+                "subject": "PlayerData research progression field declarations",
+                "claim": "The inspected GRE metadata declares `PlayerData` (type index 873) fields for lab unlock, level, research index and active state; research level and progress; completion date and completed-lab history; favorite labs; lab queue and speed-up queue state and selections; and total coins spent on research.",
+                "gameVersion": null,
+                "verificationStatus": "VERIFIED",
+                "origin": "CANONICAL"
+              },
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "research"
+                ],
+                "claimId": "CLM-D08-GRE-005",
+                "subject": "PlayerData research progression field declarations",
+                "claim": "The inspected GRE metadata declares `PlayerData` (type index 873) fields for lab unlock, level, research index and active state; research level and progress; completion date and completed-lab history; favorite labs; lab queue and speed-up queue state and selections; and total coins spent on research.",
+                "gameVersion": null,
+                "verificationStatus": "EXTERNAL-UNVERIFIED",
+                "origin": "STAGING"
+              }
+            ],
             "candidateComparisons": 2
           }
         },
@@ -915,6 +1050,209 @@
               "Serialization, save migration, and update timing are not established.",
               "PlayerData is shared across domains; this is not a separate Research runtime class.",
               "GRE metadata format v39 is not a game release/build."
+            ],
+            "relatedClaims": [],
+            "relationships": []
+          }
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D08-GRE-006",
+      "domain": "research",
+      "subject": "Decoded Lab constant candidates",
+      "claim": "The inspected GRE export records decoded candidates `RESEARCH_LIMIT = 260` and `LAB_RUSH_GOLD_BOX_DISCOUNT ≈ 0.015` on `Lab`, plus `EIGHTEEN_MONTHS_IN_SECONDS = 47,088,000` and `ONE_MONTH_IN_SECONDS = 2,592,000` on `LabClock`.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "HYPOTHESIS",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+          "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "evidence": "The pinned GRE metadata and companion Domain 08 export identify four decoded candidates on Lab and LabClock. The structural audit records 15 fields marked DECODED_CANDIDATE in total. TheTowerSDK 0.14.1 at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a contains related but separately named research-count and Gold Box rush-efficiency declarations; equivalence is not established.",
+          "limitations": [
+            "All four values are decoded candidates, not verified live-game values.",
+            "`RESEARCH_LIMIT = 260` does not establish 260 active or named research entries and is not assumed to equal the SDK graph's `slotCount = 250`.",
+            "`LAB_RUSH_GOLD_BOX_DISCOUNT ≈ 0.015` is not assumed to be semantically identical to the SDK's `LAB_GOLD_BOX_RUSH_EFFICIENCY_STEP = 0.015`; the source names and calculation context differ.",
+            "The month-length constants do not establish runtime time limits or edge-case behavior without method bodies.",
+            "GRE metadata format v39 is not a verified game release/build."
+          ]
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+        "GRE source verification labels are retained as source context and are not automatically mapped.",
+        "All four values are decoded candidates, not verified live-game values.",
+        "`RESEARCH_LIMIT = 260` does not establish 260 active or named research entries and is not assumed to equal the SDK graph's `slotCount = 250`.",
+        "`LAB_RUSH_GOLD_BOX_DISCOUNT ≈ 0.015` is not assumed to be semantically identical to the SDK's `LAB_GOLD_BOX_RUSH_EFFICIENCY_STEP = 0.015`; the source names and calculation context differ.",
+        "The month-length constants do not establish runtime time limits or edge-case behavior without method bodies.",
+        "GRE metadata format v39 is not a verified game release/build."
+      ],
+      "sourceRecord": {
+        "greStagingEnvelope": {
+          "recordKind": "GRE_CLAIM",
+          "sourceClaimId": "CLM-D08-GRE-006",
+          "domainSourceLabel": "08 — Research",
+          "domainCandidate": "research",
+          "domainCandidates": [
+            "research"
+          ],
+          "domainLabel": "08 Research",
+          "subject": "Decoded Lab constant candidates",
+          "claimText": "The inspected GRE export records decoded candidates `RESEARCH_LIMIT = 260` and `LAB_RUSH_GOLD_BOX_DISCOUNT ≈ 0.015` on `Lab`, plus `EIGHTEEN_MONTHS_IN_SECONDS = 47,088,000` and `ONE_MONTH_IN_SECONDS = 2,592,000` on `LabClock`.",
+          "classificationCandidate": null,
+          "sourceVerificationLabel": "`HYPOTHESIS` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+          "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "sourceGameVersion": "UNKNOWN",
+          "sourceSdkVersion": null,
+          "sourceMetadataVersion": "v39",
+          "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+          "sourcePublicationDate": "UNKNOWN",
+          "sourceAccessDate": "2026-11-30",
+          "sourceReferences": [
+            "SRC-GRE-METADATA-V39-D08"
+          ],
+          "evidence": [
+            "Companion export: `GRE/1/08_research.md`, `Lab` and `LabClock` candidate decoded constants.",
+            "Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `Decoded constant inventory` section.",
+            "Structural audit records 15 fields as `DECODED_CANDIDATE` across Lab, ResearchCategory, and LabClock."
+          ],
+          "relatedSourceClaimIds": [],
+          "sourceConflictIds": [],
+          "limitations": [
+            "All four values are decoded candidates, not verified live-game values.",
+            "`RESEARCH_LIMIT = 260` does not establish 260 active or named research entries and is not assumed to equal the SDK graph's `slotCount = 250`.",
+            "`LAB_RUSH_GOLD_BOX_DISCOUNT ≈ 0.015` is not assumed to be semantically identical to the SDK's `LAB_GOLD_BOX_RUSH_EFFICIENCY_STEP = 0.015`; the source names and calculation context differ.",
+            "The month-length constants do not establish runtime time limits or edge-case behavior without method bodies.",
+            "GRE metadata format v39 is not a verified game release/build."
+          ],
+          "unknownMetadataFields": [],
+          "sourceRecord": {
+            "relativePath": "claims/CLM-D08-GRE-006-decoded-lab-constant-candidates.md",
+            "rawMarkdown": "# Claim — Decoded Lab constant candidates\n\n- Claim ID: `CLM-D08-GRE-006`\n- Domain: 08 — Research\n- Subject: Decoded Lab constant candidates\n- Claim type: `OBJECTIVE`\n- Verification status: `HYPOTHESIS` (GRE metadata declaration only; decoded candidates remain hypotheses)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39-D08`\n- Source version/ref: `TestAccount`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-11-30\n\n## Claim content\n\nThe inspected GRE export records decoded candidates `RESEARCH_LIMIT = 260` and `LAB_RUSH_GOLD_BOX_DISCOUNT ≈ 0.015` on `Lab`, plus `EIGHTEEN_MONTHS_IN_SECONDS = 47,088,000` and `ONE_MONTH_IN_SECONDS = 2,592,000` on `LabClock`.\n\n## Evidence\n\n- Companion export: `GRE/1/08_research.md`, `Lab` and `LabClock` candidate decoded constants.\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, `Decoded constant inventory` section.\n- Structural audit records 15 fields as `DECODED_CANDIDATE` across Lab, ResearchCategory, and LabClock.\n\n## Limitations\n\n- All four values are decoded candidates, not verified live-game values.\n- `RESEARCH_LIMIT = 260` does not establish 260 active or named research entries and is not assumed to equal the SDK graph's `slotCount = 250`.\n- `LAB_RUSH_GOLD_BOX_DISCOUNT ≈ 0.015` is not assumed to be semantically identical to the SDK's `LAB_GOLD_BOX_RUSH_EFFICIENCY_STEP = 0.015`; the source names and calculation context differ.\n- The month-length constants do not establish runtime time limits or edge-case behavior without method bodies.\n- GRE metadata format v39 is not a verified game release/build.\n\n## Related records\n\n- Related claim IDs: none asserted.\n- Conflict ID(s): none.\n- Relationship(s): none asserted.\n",
+            "parsedFields": {
+              "claimId": "CLM-D08-GRE-006",
+              "sourceDomain": "08 — Research",
+              "claimType": "`OBJECTIVE`",
+              "sourceVerificationLabel": "`HYPOTHESIS` (GRE metadata declaration only; decoded candidates remain hypotheses)",
+              "gameVersion": "UNKNOWN",
+              "sdkVersion": null,
+              "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+              "metadataVersion": "v39",
+              "publicationDate": "UNKNOWN",
+              "accessDate": "2026-11-30"
+            }
+          },
+          "unresolvedSourceReferences": [],
+          "resolvedSources": [
+            {
+              "sourceId": "SRC-GRE-METADATA-V39-D08",
+              "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+              "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+              "unknownMetadataFields": [],
+              "sourceType": "UNKNOWN",
+              "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+              "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+              "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+              "metadataFormatVersion": "v39",
+              "branchRef": "`TestAccount`",
+              "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+              "publicationDate": null,
+              "retrievedAt": "2026-11-30",
+              "gameVersion": "UNKNOWN",
+              "license": null,
+              "limitations": [],
+              "sourceRecord": {
+                "relativePath": "sources/SRC-GRE-METADATA-V39-D08.md",
+                "rawMarkdown": "# Source — Samantha GRE extracted metadata package (format v39), Domain 08 Research\n\n- Source ID: `SRC-GRE-METADATA-V39-D08`\n- Title/name: Samantha GRE extracted metadata package — Domain 08 Research\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/08_research.json`\n  - `GRE/1/08_research.md`\n  - `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- Version: GRE metadata format v39 (metadata format, not a game release version)\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 08 JSON export.\n- The structural inventory and declaration details described in the Domain 08 audit.\n- ResearchCategory enum labels, Lab/LabClock/LabSpeedUp/LabTimeManager interface declarations, and shared PlayerData research-state fields.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Complete current research catalog, exact benefits, coin costs, research durations, prerequisites, speed-up prices, or boost stacking from names alone.\n- Current remote-config values or live-game behavior.\n- Treating decoded candidate constants as verified current gameplay values.\n- Treating PlayerData declarations as universal research mechanics or player-specific account values.\n- A verified game release/build number; metadata format v39 is not a game version.\n\n## Related records\n\n- Claims: `CLM-D08-GRE-001` through `CLM-D08-GRE-006`\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- SDK comparison: TheTowerSDK `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n"
+              }
+            }
+          ],
+          "sourceSnapshot": {
+            "repository": "gamesloricca-afk/SamanthaTheTower",
+            "branch": "TestAccount",
+            "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+            "relativePath": "claims/CLM-D08-GRE-006-decoded-lab-constant-candidates.md",
+            "retrievedAt": "2026-11-30"
+          },
+          "stagingId": "GRE-a732b059fc095ff884e0ca2d",
+          "stagingStatus": "PENDING_REVIEW",
+          "resolvedConflicts": [],
+          "preIngestionMatch": {
+            "incomingId": "CLM-D08-GRE-006",
+            "domainCandidates": [
+              "research"
+            ],
+            "subject": "Decoded Lab constant candidates",
+            "claim": "The inspected GRE export records decoded candidates `RESEARCH_LIMIT = 260` and `LAB_RUSH_GOLD_BOX_DISCOUNT ≈ 0.015` on `Lab`, plus `EIGHTEEN_MONTHS_IN_SECONDS = 47,088,000` and `ONE_MONTH_IN_SECONDS = 2,592,000` on `LabClock`.",
+            "applicableGameVersion": null,
+            "fingerprintByDomain": {
+              "research": "59cbe8a2f959a711367b3339f49243bd11d31283990a489a0b9eded3d5b28aa0"
+            },
+            "classification": "SAME_SUBJECT_REVIEW",
+            "action": "REVIEW_SCOPE_OR_CONFLICT",
+            "matches": [
+              {
+                "matchType": "SAME_SUBJECT_REVIEW",
+                "score": 1,
+                "sharedDomains": [
+                  "research"
+                ],
+                "claimId": "CLM-D08-GRE-006",
+                "subject": "Decoded Lab constant candidates",
+                "claim": "The inspected GRE export records decoded candidates `RESEARCH_LIMIT = 260` and `LAB_RUSH_GOLD_BOX_DISCOUNT ≈ 0.015` on `Lab`, plus `EIGHTEEN_MONTHS_IN_SECONDS = 47,088,000` and `ONE_MONTH_IN_SECONDS = 2,592,000` on `LabClock`.",
+                "gameVersion": null,
+                "verificationStatus": "EXTERNAL-UNVERIFIED",
+                "origin": "STAGING"
+              }
+            ],
+            "candidateComparisons": 1
+          }
+        },
+        "reviewDecision": {
+          "stagingRecordId": "GRE-a732b059fc095ff884e0ca2d",
+          "decision": "APPROVE",
+          "reviewer": "Samantha-2 authorized project directive",
+          "reviewedAt": "2026-12-01",
+          "note": "APPROVE as HYPOTHESIS only. Preserve all four decoded values as candidates; this approval does not verify live-game values or resolve the semantic differences between GRE RESEARCH_LIMIT and SDK slotCount, or between GRE LAB_RUSH_GOLD_BOX_DISCOUNT and the separately named SDK efficiency step.",
+          "canonical": {
+            "claimId": "CLM-D08-GRE-006",
+            "domain": "research",
+            "subject": "Decoded Lab constant candidates",
+            "claim": "The inspected GRE export records decoded candidates `RESEARCH_LIMIT = 260` and `LAB_RUSH_GOLD_BOX_DISCOUNT ≈ 0.015` on `Lab`, plus `EIGHTEEN_MONTHS_IN_SECONDS = 47,088,000` and `ONE_MONTH_IN_SECONDS = 2,592,000` on `LabClock`.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "HYPOTHESIS",
+            "applicableGameVersion": null,
+            "evidence": "The pinned GRE metadata and companion Domain 08 export identify four decoded candidates on Lab and LabClock. The structural audit records 15 fields marked DECODED_CANDIDATE in total. TheTowerSDK 0.14.1 at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a contains related but separately named research-count and Gold Box rush-efficiency declarations; equivalence is not established.",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+            "sourceType": "OTHER",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+            "sourceTypeOverrides": {
+              "SRC-GRE-METADATA-V39-D08": "OTHER"
+            },
+            "provenanceLimitations": [
+              "All four values are decoded candidates, not verified live-game values.",
+              "`RESEARCH_LIMIT = 260` does not establish 260 active or named research entries and is not assumed to equal the SDK graph's `slotCount = 250`.",
+              "`LAB_RUSH_GOLD_BOX_DISCOUNT ≈ 0.015` is not assumed to be semantically identical to the SDK's `LAB_GOLD_BOX_RUSH_EFFICIENCY_STEP = 0.015`; the source names and calculation context differ.",
+              "The month-length constants do not establish runtime time limits or edge-case behavior without method bodies.",
+              "GRE metadata format v39 is not a verified game release/build."
+            ],
+            "limitations": [
+              "All four values are decoded candidates, not verified live-game values.",
+              "`RESEARCH_LIMIT = 260` does not establish 260 active or named research entries and is not assumed to equal the SDK graph's `slotCount = 250`.",
+              "`LAB_RUSH_GOLD_BOX_DISCOUNT ≈ 0.015` is not assumed to be semantically identical to the SDK's `LAB_GOLD_BOX_RUSH_EFFICIENCY_STEP = 0.015`; the source names and calculation context differ.",
+              "The month-length constants do not establish runtime time limits or edge-case behavior without method bodies.",
+              "GRE metadata format v39 is not a verified game release/build."
             ],
             "relatedClaims": [],
             "relationships": []

@@ -1,0 +1,77 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T04:40:17.191Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 1,
+    "skipped": 5,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D08-GRE-001",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-GRE-001.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 1,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D08-GRE-002",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-GRE-002.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 2,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D08-GRE-003",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-GRE-003.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 3,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D08-GRE-004",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-GRE-004.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 4,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D08-GRE-005",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-GRE-005.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D08-GRE-006",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-GRE-006.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-GRE-006",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "Decoded Lab constant candidates",
+        "claim": "The inspected GRE export records decoded candidates `RESEARCH_LIMIT = 260` and `LAB_RUSH_GOLD_BOX_DISCOUNT ≈ 0.015` on `Lab`, plus `EIGHTEEN_MONTHS_IN_SECONDS = 47,088,000` and `ONE_MONTH_IN_SECONDS = 2,592,000` on `LabClock`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "59cbe8a2f959a711367b3339f49243bd11d31283990a489a0b9eded3d5b28aa0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 12
+      }
+    }
+  ]
+}
