@@ -1,0 +1,281 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T07:58:23.893Z",
+  "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 11,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-033",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-033.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-033",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "card.value.distinctValueTypes",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.distinctValueTypes = 4.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "8958afdcd49eaef71a8bd8623f3392a28f7c8d91f50ef967f57fa9b87d05354b"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 9
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-034",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-034.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-034",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "card.value.everyCardHasLevelValues",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.everyCardHasLevelValues = true.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "4975dcce14e8ea176724af1d226c7faf28b5a60b1dce91db0315f450dba61ad1"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 10
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-035",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-035.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-035",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "card.value.levelValuesPerCard",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.levelValuesPerCard = 7.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "cbbaa6b6a52a6a5d107e21b80599118f138e3e9a661d96369157293bf9727134"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 11
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-036",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-036.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-036",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "card.value.cardsWithAGameBenefitRow",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.cardsWithAGameBenefitRow = 32.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "9cd4617778860c4af770e53db3e0e9482b6b61dab6cf35da046960cf5065ffde"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 12
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-037",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-037.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-037",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "card.value.superTowerHasNoBenefitRow",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.superTowerHasNoBenefitRow = true.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "6d8fa368574932068116532f84b9eb474828d965a70dfd2bcfd9560e37967762"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8667,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-034",
+            "subject": "card.value.everyCardHasLevelValues",
+            "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.everyCardHasLevelValues = true.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 13
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-038",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-038.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-038",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "card.lock.swapsAreConstrainedMidRun",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.lock.swapsAreConstrainedMidRun = true.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "9dec742d5aba51d9ee018cd5128944dd39472357229702fc694e9e4aa158b781"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 14
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-039",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-039.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-039",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "card.mastery.masteryValuesIndexBase",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.mastery.masteryValuesIndexBase = 0.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "81a83c85e4a2e7fc4339022980083dc16c4d26c522297f5c072c1ea401982f2d"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 15
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-040",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-040.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-040",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "card.level.levelValuesIndexBase",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.level.levelValuesIndexBase = 1.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "bd314677f9cb3bf990adab9d596f278e07d233a2c17b049073861c094456bd97"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 16
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-041",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-041.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-041",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "card.rarityGrouping.commonCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.commonCount = 12.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "d865bdc928fd10c8caa511880d02652158a69a6badab3007e75454c7a78cc5b3"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 17
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-042",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-042.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-042",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "card.rarityGrouping.rareCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.rareCount = 9.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "43318f1a86e6ed62aa51144672aeec4a34d185138c4dfce41c99a892da8c9535"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 18
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-043",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-043.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-043",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "card.rarityGrouping.epicCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.epicCount = 11.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "bc8048a97b6a6947dccc2d12c84516428450d96c9eefea2f5c78d80e3d5242d0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 19
+      }
+    }
+  ]
+}
