@@ -69,7 +69,7 @@ try{
   assert.equal(report.counts.files,2);
   assert.equal(report.counts.generated,1);
   assert.equal(report.counts.needsAttention,1);
-  assert.equal(report.counts.claims,4);
+  assert.equal(report.counts.claims,6);
   assert.equal(report.counts.decisions,1);
   const generatedPath=path.join(output,'domain-02','candidate-claims','valid.md');
   assert.ok(fs.existsSync(generatedPath));
