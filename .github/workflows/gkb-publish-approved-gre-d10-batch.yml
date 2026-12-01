@@ -6,6 +6,7 @@ on:
       - GKB
     paths:
       - 'GKB/staging/gre-import/publish-d10-d1918c66.json'
+      - 'GKB/staging/gre-import/publish-d10-followup-01-d1918c66.json'
 
 permissions:
   contents: write
@@ -197,4 +198,163 @@ jobs:
           git add GKB/domains/cards-and-masteries/claims/CLM-D10-GRE-00*.json GKB/staging/gre-domain-10-cards-masteries GKB/staging/gre-import/decisions-d10-d1918c66.jsonl GKB/reports/gre-domain-10-publish-report.json GKB/reports/gre-domain-10-integrity-audit.json
           git rm GKB/staging/gre-import/publish-d10-d1918c66.json
           git commit -m "data(GKB): publish GRE Domain 10 reviewed claims"
+          git push origin HEAD:GKB
+
+  publish-followup-01:
+    if: "${{ github.event_name == 'push' && github.event.head_commit.message == 'authorize(GKB): publish approved GRE Domain 10 follow-up 01' }}"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout GKB branch
+        uses: actions/checkout@v5
+        with:
+          ref: GKB
+
+      - name: Verify one-time follow-up authorization and pinned source
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const marker = JSON.parse(fs.readFileSync('../staging/gre-import/publish-d10-followup-01-d1918c66.json', 'utf8'));
+          assert.equal(marker.format, 'SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION');
+          assert.equal(marker.formatVersion, 1);
+          assert.equal(marker.repository, 'gamesloricca-afk/SamanthaTheTower');
+          assert.equal(marker.branch, 'GKB');
+          assert.equal(marker.sourceSnapshotCommit, 'd1918c66c4a2d88656800515ef648124816680ec');
+          assert.equal(marker.snapshotManifestBlobSha, '35852179fbe0d7b29b044ff3e44f5d0c297413cd');
+          assert.equal(marker.decisionsBlobSha, 'e85f256b461a10b046cac452bf2a630d041941c5');
+          assert.equal(marker.previewExpectedCount, 1);
+          assert.deepEqual(marker.claimIds, ['CLM-D10-GRE-009']);
+          console.log('Explicit one-time D10 follow-up authorization verified.');
+          NODE
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: GKB/runtime/package-lock.json
+
+      - name: Install pinned GKB runtime dependencies
+        working-directory: GKB/runtime
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Run existing GRE and canonical publisher safeguards
+        working-directory: GKB/runtime
+        run: |
+          npm run test:gre-staging
+          npm run test:gre-reviewed-claim
+          npm run test:gre-review
+          npm run test:gre-controlled-import-preview
+          npm run test:canonical-publisher
+
+      - name: Rebuild Domain 10 GRE staging from integrity-pinned snapshot
+        working-directory: GKB/runtime
+        run: |
+          npm run stage:gre-evidence -- ../staging/gre-domain-10-cards-masteries-source-snapshot/TestAccount-d1918c66 ../staging/gre-domain-10-cards-masteries 2026-11-30 d1918c66c4a2d88656800515ef648124816680ec 35852179fbe0d7b29b044ff3e44f5d0c297413cd
+
+      - name: Verify Domain 10 staging and follow-up preview
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const report = JSON.parse(fs.readFileSync('../staging/gre-domain-10-cards-masteries/gre-import-report.json', 'utf8'));
+          const staging = JSON.parse(fs.readFileSync('../staging/gre-domain-10-cards-masteries/gre-staging.json', 'utf8'));
+          assert.equal(report.status, 'STAGED');
+          assert.equal(report.sourceSnapshot.commit, 'd1918c66c4a2d88656800515ef648124816680ec');
+          assert.equal(report.counts.claimsParsed, 9);
+          assert.equal(report.counts.recordsStaged, 9);
+          assert.equal(report.counts.invalid, 0);
+          assert.equal(report.counts.unmappedDomain, 0);
+          assert.equal(report.counts.missingSource, 0);
+          assert.equal(report.counts.automaticApprovals, 0);
+          assert.equal(report.counts.canonicalWrites, 0);
+          assert.equal(staging.records.length, 9);
+          const candidate = staging.records.find(x => x.sourceClaimId === 'CLM-D10-GRE-009');
+          assert.ok(candidate);
+          assert.equal(candidate.stagingId, 'GRE-f77df338a0e8d8ed10980b8a');
+          const decisions = '../staging/gre-import/decisions-d10-followup-01-d1918c66.jsonl';
+          const previewPath = '../staging/gre-domain-10-cards-masteries/gre-controlled-import-preview-followup-01.json';
+          console.log(JSON.stringify({status:'STAGING_VERIFIED',records:staging.records.length,candidate:candidate.sourceClaimId,decisions,previewPath},null,2));
+          NODE
+
+      - name: Rebuild controlled preview from follow-up decisions
+        working-directory: GKB/runtime
+        run: |
+          npm run preview:gre-import -- ../staging/gre-domain-10-cards-masteries/gre-staging.json ../staging/gre-import/decisions-d10-followup-01-d1918c66.jsonl ../staging/gre-domain-10-cards-masteries/gre-controlled-import-preview-followup-01.json
+
+      - name: Verify the single approved HYPOTHESIS claim
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const preview = JSON.parse(fs.readFileSync('../staging/gre-domain-10-cards-masteries/gre-controlled-import-preview-followup-01.json', 'utf8'));
+          assert.equal(preview.format, 'SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW');
+          assert.equal(preview.approvedCount, 1);
+          assert.equal(preview.canonicalWrites, 0);
+          assert.equal(preview.automaticApprovals, 0);
+          assert.deepEqual(preview.claims.map(x => x.claimId), ['CLM-D10-GRE-009']);
+          const claim = preview.claims[0];
+          assert.equal(claim.domain, 'cards-and-masteries');
+          assert.equal(claim.classification, 'OBJECTIVE');
+          assert.equal(claim.verificationStatus, 'HYPOTHESIS');
+          assert.equal(claim.applicableGameVersion, null);
+          assert.ok(claim.provenance?.some(p => p.sourceType === 'OTHER'));
+          assert.ok(claim.limitations?.length >= 3);
+          console.log(JSON.stringify({status:'BATCH_VERIFIED',approved:preview.approvedCount,claimId:claim.claimId,verificationStatus:claim.verificationStatus},null,2));
+          NODE
+
+      - name: Publish through the canonical publisher
+        working-directory: GKB/runtime
+        run: |
+          npm run publish:canonical -- --publish ../staging/gre-domain-10-cards-masteries/gre-controlled-import-preview-followup-01.json --report ../reports/gre-domain-10-followup-01-publish-report.json
+
+      - name: Verify publisher report
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const report = JSON.parse(fs.readFileSync('../reports/gre-domain-10-followup-01-publish-report.json', 'utf8'));
+          assert.equal(report.summary.created, 1);
+          assert.equal(report.summary.skipped, 0);
+          assert.equal(report.summary.rejected, 0);
+          assert.equal(report.records.length, 1);
+          assert.equal(report.records[0].claimId, 'CLM-D10-GRE-009');
+          console.log(JSON.stringify({status:'PUBLISHER_VERIFIED',summary:report.summary},null,2));
+          NODE
+
+      - name: Validate canonical integrity and retrieval
+        working-directory: GKB/runtime
+        run: |
+          npm run test:canonical-records
+          npm run test:canonical-search
+          npm run test:canonical-integrity-audit
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
+          import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
+          const audit = auditCanonicalIntegrity();
+          fs.writeFileSync('../reports/gre-domain-10-followup-01-integrity-audit.json', JSON.stringify(audit, null, 2)+'\n', {flag:'wx'});
+          assert.equal(audit.summary.errors, 0, JSON.stringify(audit.findings.filter(x => x.severity === 'ERROR'), null, 2));
+          const domain = searchCanonicalClaims({domain:'cards-and-masteries', limit:200});
+          assert.ok(domain.results.some(x => x.claimId === 'CLM-D10-GRE-009'));
+          console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,domainClaims:domain.totalMatches,followupClaim:'CLM-D10-GRE-009',retrieval:'PASSED'},null,2));
+          NODE
+
+      - name: Run complete GKB validation
+        working-directory: GKB/runtime
+        run: npm run validate:gkb
+
+      - name: Commit canonical claim, review history, and audit reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GKB/domains/cards-and-masteries/claims/CLM-D10-GRE-009.json GKB/staging/gre-domain-10-cards-masteries GKB/staging/gre-import/decisions-d10-followup-01-d1918c66.jsonl GKB/reports/gre-domain-10-followup-01-publish-report.json GKB/reports/gre-domain-10-followup-01-integrity-audit.json
+          git rm GKB/staging/gre-import/publish-d10-followup-01-d1918c66.json
+          git commit -m "data(GKB): publish GRE Domain 10 follow-up hypothesis claim"
           git push origin HEAD:GKB
