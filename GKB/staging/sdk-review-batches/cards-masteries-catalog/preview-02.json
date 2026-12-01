@@ -1,0 +1,1472 @@
+{
+  "format": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "formatVersion": 1,
+  "importedAt": "2026-12-01T08:11:34.876Z",
+  "importedCount": 7,
+  "rejectedOrDeferredCount": 0,
+  "claims": [
+    {
+      "claimId": "CLM-D10-SDK-026",
+      "domain": "cards-and-masteries",
+      "subject": "card.dm",
+      "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Demon Mode (id dm) lists rarity epic; card levelType duration with levelValues [180, 200, 220, 240, 260, 280, 300]; and masteryName \"Demon Revenge\", masteryType multi, with masteryValues [1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6].",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 25, raw record id=dm, name=Demon Mode, rarity=epic, levelType=duration, levelValues=[180,200,220,240,260,280,300], masteryName=\"Demon Revenge\", masteryType=multi, masteryValues=[1.5,2,2.5,3,3.5,4,4.5,5,5.5,6]. The complete raw record is preserved in sourceRecord.",
+          "limitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Cards and Masteries",
+          "sdkCatalogExport": "CARD_TEMPLATES",
+          "sdkCatalogSourceRef": "thetowersdk/data#CARD_TEMPLATES",
+          "sdkCatalogSourceIndex": 25
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+        "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "id": "dm",
+          "name": "Demon Mode",
+          "description": "Once per round, activate Demon Mode, inceasing the damage by x3 and becoming invincible for x sec",
+          "rarity": "epic",
+          "levelType": "duration",
+          "levelValues": [
+            180,
+            200,
+            220,
+            240,
+            260,
+            280,
+            300
+          ],
+          "masteryName": "Demon Revenge",
+          "masteryDescription": "Unlocks a lingering damage buff when activated which lasts for 300 waves",
+          "masteryType": "multi",
+          "masteryValues": [
+            1.5,
+            2,
+            2.5,
+            3,
+            3.5,
+            4,
+            4.5,
+            5,
+            5.5,
+            6
+          ]
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0026",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 25,
+            "rawRecord": {
+              "id": "dm",
+              "name": "Demon Mode",
+              "description": "Once per round, activate Demon Mode, inceasing the damage by x3 and becoming invincible for x sec",
+              "rarity": "epic",
+              "levelType": "duration",
+              "levelValues": [
+                180,
+                200,
+                220,
+                240,
+                260,
+                280,
+                300
+              ],
+              "masteryName": "Demon Revenge",
+              "masteryDescription": "Unlocks a lingering damage buff when activated which lasts for 300 waves",
+              "masteryType": "multi",
+              "masteryValues": [
+                1.5,
+                2,
+                2.5,
+                3,
+                3.5,
+                4,
+                4.5,
+                5,
+                5.5,
+                6
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0026",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 25,
+            "rawRecord": {
+              "id": "dm",
+              "name": "Demon Mode",
+              "description": "Once per round, activate Demon Mode, inceasing the damage by x3 and becoming invincible for x sec",
+              "rarity": "epic",
+              "levelType": "duration",
+              "levelValues": [
+                180,
+                200,
+                220,
+                240,
+                260,
+                280,
+                300
+              ],
+              "masteryName": "Demon Revenge",
+              "masteryDescription": "Unlocks a lingering damage buff when activated which lasts for 300 waves",
+              "masteryType": "multi",
+              "masteryValues": [
+                1.5,
+                2,
+                2.5,
+                3,
+                3.5,
+                4,
+                4.5,
+                5,
+                5.5,
+                6
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — approve the exact raw CARD_TEMPLATES record as an EXTERNAL-UNVERIFIED SDK catalog fact. Preserve all values and unknown fields in sourceRecord; do not infer live-game behavior or normalize units.",
+          "claimId": "CLM-D10-SDK-026",
+          "domain": "cards-and-masteries",
+          "subject": "card.dm",
+          "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Demon Mode (id dm) lists rarity epic; card levelType duration with levelValues [180, 200, 220, 240, 260, 280, 300]; and masteryName \"Demon Revenge\", masteryType multi, with masteryValues [1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6].",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 25, raw record id=dm, name=Demon Mode, rarity=epic, levelType=duration, levelValues=[180,200,220,240,260,280,300], masteryName=\"Demon Revenge\", masteryType=multi, masteryValues=[1.5,2,2.5,3,3.5,4,4.5,5,5.5,6]. The complete raw record is preserved in sourceRecord.",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceType": "OTHER",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "limitations": [
+            "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+            "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D10-SDK-027",
+      "domain": "cards-and-masteries",
+      "subject": "card.es",
+      "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Energy Shield (id es) lists rarity epic; card levelType duration with levelValues [20, 18, 16, 14, 12, 10, 8]; and masteryName \"Repel\", masteryType percent, with masteryValues [5, 10, 15, 20, 25, 30, 35, 40, 45, 50].",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 26, raw record id=es, name=Energy Shield, rarity=epic, levelType=duration, levelValues=[20,18,16,14,12,10,8], masteryName=\"Repel\", masteryType=percent, masteryValues=[5,10,15,20,25,30,35,40,45,50]. The complete raw record is preserved in sourceRecord.",
+          "limitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Cards and Masteries",
+          "sdkCatalogExport": "CARD_TEMPLATES",
+          "sdkCatalogSourceRef": "thetowersdk/data#CARD_TEMPLATES",
+          "sdkCatalogSourceIndex": 26
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+        "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "id": "es",
+          "name": "Energy Shield",
+          "description": "Shield that ignores a single attack, replenishes after x min",
+          "rarity": "epic",
+          "levelType": "duration",
+          "levelValues": [
+            20,
+            18,
+            16,
+            14,
+            12,
+            10,
+            8
+          ],
+          "masteryName": "Repel",
+          "masteryDescription": "Energy Shield activates a blast that repels all enemies back by a percent of tower max range and destroys all enemy projectiles. The charge times of Rays are reset.",
+          "masteryType": "percent",
+          "masteryValues": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0027",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 26,
+            "rawRecord": {
+              "id": "es",
+              "name": "Energy Shield",
+              "description": "Shield that ignores a single attack, replenishes after x min",
+              "rarity": "epic",
+              "levelType": "duration",
+              "levelValues": [
+                20,
+                18,
+                16,
+                14,
+                12,
+                10,
+                8
+              ],
+              "masteryName": "Repel",
+              "masteryDescription": "Energy Shield activates a blast that repels all enemies back by a percent of tower max range and destroys all enemy projectiles. The charge times of Rays are reset.",
+              "masteryType": "percent",
+              "masteryValues": [
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0027",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 26,
+            "rawRecord": {
+              "id": "es",
+              "name": "Energy Shield",
+              "description": "Shield that ignores a single attack, replenishes after x min",
+              "rarity": "epic",
+              "levelType": "duration",
+              "levelValues": [
+                20,
+                18,
+                16,
+                14,
+                12,
+                10,
+                8
+              ],
+              "masteryName": "Repel",
+              "masteryDescription": "Energy Shield activates a blast that repels all enemies back by a percent of tower max range and destroys all enemy projectiles. The charge times of Rays are reset.",
+              "masteryType": "percent",
+              "masteryValues": [
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — approve the exact raw CARD_TEMPLATES record as an EXTERNAL-UNVERIFIED SDK catalog fact. Preserve all values and unknown fields in sourceRecord; do not infer live-game behavior or normalize units.",
+          "claimId": "CLM-D10-SDK-027",
+          "domain": "cards-and-masteries",
+          "subject": "card.es",
+          "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Energy Shield (id es) lists rarity epic; card levelType duration with levelValues [20, 18, 16, 14, 12, 10, 8]; and masteryName \"Repel\", masteryType percent, with masteryValues [5, 10, 15, 20, 25, 30, 35, 40, 45, 50].",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 26, raw record id=es, name=Energy Shield, rarity=epic, levelType=duration, levelValues=[20,18,16,14,12,10,8], masteryName=\"Repel\", masteryType=percent, masteryValues=[5,10,15,20,25,30,35,40,45,50]. The complete raw record is preserved in sourceRecord.",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceType": "OTHER",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "limitations": [
+            "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+            "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D10-SDK-028",
+      "domain": "cards-and-masteries",
+      "subject": "card.wa",
+      "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Wave Accelerator (id wa) lists rarity epic; card levelType percent with levelValues [30, 34, 38, 42, 46, 50, 54]; and masteryName \"Spawn Accelerator\", masteryType percent, with masteryValues [110, 120, 130, 140, 150, 160, 170, 180, 190, 200].",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 27, raw record id=wa, name=Wave Accelerator, rarity=epic, levelType=percent, levelValues=[30,34,38,42,46,50,54], masteryName=\"Spawn Accelerator\", masteryType=percent, masteryValues=[110,120,130,140,150,160,170,180,190,200]. The complete raw record is preserved in sourceRecord.",
+          "limitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Cards and Masteries",
+          "sdkCatalogExport": "CARD_TEMPLATES",
+          "sdkCatalogSourceRef": "thetowersdk/data#CARD_TEMPLATES",
+          "sdkCatalogSourceIndex": 27
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+        "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "id": "wa",
+          "name": "Wave Accelerator",
+          "description": "Reduce the cooldown between waves by x%",
+          "rarity": "epic",
+          "levelType": "percent",
+          "levelValues": [
+            30,
+            34,
+            38,
+            42,
+            46,
+            50,
+            54
+          ],
+          "masteryName": "Spawn Accelerator",
+          "masteryDescription": "Increases the rate at which spawn rates accelerate causing more enemies to spawn in earlier waves",
+          "masteryType": "percent",
+          "masteryValues": [
+            110,
+            120,
+            130,
+            140,
+            150,
+            160,
+            170,
+            180,
+            190,
+            200
+          ]
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0028",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 27,
+            "rawRecord": {
+              "id": "wa",
+              "name": "Wave Accelerator",
+              "description": "Reduce the cooldown between waves by x%",
+              "rarity": "epic",
+              "levelType": "percent",
+              "levelValues": [
+                30,
+                34,
+                38,
+                42,
+                46,
+                50,
+                54
+              ],
+              "masteryName": "Spawn Accelerator",
+              "masteryDescription": "Increases the rate at which spawn rates accelerate causing more enemies to spawn in earlier waves",
+              "masteryType": "percent",
+              "masteryValues": [
+                110,
+                120,
+                130,
+                140,
+                150,
+                160,
+                170,
+                180,
+                190,
+                200
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0028",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 27,
+            "rawRecord": {
+              "id": "wa",
+              "name": "Wave Accelerator",
+              "description": "Reduce the cooldown between waves by x%",
+              "rarity": "epic",
+              "levelType": "percent",
+              "levelValues": [
+                30,
+                34,
+                38,
+                42,
+                46,
+                50,
+                54
+              ],
+              "masteryName": "Spawn Accelerator",
+              "masteryDescription": "Increases the rate at which spawn rates accelerate causing more enemies to spawn in earlier waves",
+              "masteryType": "percent",
+              "masteryValues": [
+                110,
+                120,
+                130,
+                140,
+                150,
+                160,
+                170,
+                180,
+                190,
+                200
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — approve the exact raw CARD_TEMPLATES record as an EXTERNAL-UNVERIFIED SDK catalog fact. Preserve all values and unknown fields in sourceRecord; do not infer live-game behavior or normalize units.",
+          "claimId": "CLM-D10-SDK-028",
+          "domain": "cards-and-masteries",
+          "subject": "card.wa",
+          "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Wave Accelerator (id wa) lists rarity epic; card levelType percent with levelValues [30, 34, 38, 42, 46, 50, 54]; and masteryName \"Spawn Accelerator\", masteryType percent, with masteryValues [110, 120, 130, 140, 150, 160, 170, 180, 190, 200].",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 27, raw record id=wa, name=Wave Accelerator, rarity=epic, levelType=percent, levelValues=[30,34,38,42,46,50,54], masteryName=\"Spawn Accelerator\", masteryType=percent, masteryValues=[110,120,130,140,150,160,170,180,190,200]. The complete raw record is preserved in sourceRecord.",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceType": "OTHER",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "limitations": [
+            "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+            "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D10-SDK-029",
+      "domain": "cards-and-masteries",
+      "subject": "card.zerk",
+      "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Berserker (id zerk) lists rarity epic; card levelType percent with levelValues [0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4]; and masteryName \"Viking Funeral\", masteryType duration, with masteryValues [30, 60, 90, 120, 150, 180, 210, 240, 270, 300].",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 28, raw record id=zerk, name=Berserker, rarity=epic, levelType=percent, levelValues=[0.8,0.9,1,1.1,1.2,1.3,1.4], masteryName=\"Viking Funeral\", masteryType=duration, masteryValues=[30,60,90,120,150,180,210,240,270,300]. The complete raw record is preserved in sourceRecord.",
+          "limitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Cards and Masteries",
+          "sdkCatalogExport": "CARD_TEMPLATES",
+          "sdkCatalogSourceRef": "thetowersdk/data#CARD_TEMPLATES",
+          "sdkCatalogSourceIndex": 28
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+        "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "id": "zerk",
+          "name": "Berserker",
+          "description": "Increases damage by x% of total damage absorbed this round (max of x8 tower damage)",
+          "rarity": "epic",
+          "levelType": "percent",
+          "levelValues": [
+            0.8,
+            0.9,
+            1,
+            1.1,
+            1.2,
+            1.3,
+            1.4
+          ],
+          "masteryName": "Viking Funeral",
+          "masteryDescription": "Increases the damage cap to x500 for a duration when Death Defy is activated",
+          "masteryType": "duration",
+          "masteryValues": [
+            30,
+            60,
+            90,
+            120,
+            150,
+            180,
+            210,
+            240,
+            270,
+            300
+          ]
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0029",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 28,
+            "rawRecord": {
+              "id": "zerk",
+              "name": "Berserker",
+              "description": "Increases damage by x% of total damage absorbed this round (max of x8 tower damage)",
+              "rarity": "epic",
+              "levelType": "percent",
+              "levelValues": [
+                0.8,
+                0.9,
+                1,
+                1.1,
+                1.2,
+                1.3,
+                1.4
+              ],
+              "masteryName": "Viking Funeral",
+              "masteryDescription": "Increases the damage cap to x500 for a duration when Death Defy is activated",
+              "masteryType": "duration",
+              "masteryValues": [
+                30,
+                60,
+                90,
+                120,
+                150,
+                180,
+                210,
+                240,
+                270,
+                300
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0029",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 28,
+            "rawRecord": {
+              "id": "zerk",
+              "name": "Berserker",
+              "description": "Increases damage by x% of total damage absorbed this round (max of x8 tower damage)",
+              "rarity": "epic",
+              "levelType": "percent",
+              "levelValues": [
+                0.8,
+                0.9,
+                1,
+                1.1,
+                1.2,
+                1.3,
+                1.4
+              ],
+              "masteryName": "Viking Funeral",
+              "masteryDescription": "Increases the damage cap to x500 for a duration when Death Defy is activated",
+              "masteryType": "duration",
+              "masteryValues": [
+                30,
+                60,
+                90,
+                120,
+                150,
+                180,
+                210,
+                240,
+                270,
+                300
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — approve the exact raw CARD_TEMPLATES record as an EXTERNAL-UNVERIFIED SDK catalog fact. Preserve all values and unknown fields in sourceRecord; do not infer live-game behavior or normalize units.",
+          "claimId": "CLM-D10-SDK-029",
+          "domain": "cards-and-masteries",
+          "subject": "card.zerk",
+          "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Berserker (id zerk) lists rarity epic; card levelType percent with levelValues [0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4]; and masteryName \"Viking Funeral\", masteryType duration, with masteryValues [30, 60, 90, 120, 150, 180, 210, 240, 270, 300].",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 28, raw record id=zerk, name=Berserker, rarity=epic, levelType=percent, levelValues=[0.8,0.9,1,1.1,1.2,1.3,1.4], masteryName=\"Viking Funeral\", masteryType=duration, masteryValues=[30,60,90,120,150,180,210,240,270,300]. The complete raw record is preserved in sourceRecord.",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceType": "OTHER",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "limitations": [
+            "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+            "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D10-SDK-030",
+      "domain": "cards-and-masteries",
+      "subject": "card.uwc",
+      "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Ultimate Crit (id uwc) lists rarity epic; card levelType percent with levelValues [1, 1.33, 1.66, 2, 2.33, 2.66, 3]; and masteryName \"Ultimate Crit+\", masteryType percent, with masteryValues [0.3, 0.7, 1, 1.3, 1.7, 2, 2.3, 2.7, 3, 3.3].",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 29, raw record id=uwc, name=Ultimate Crit, rarity=epic, levelType=percent, levelValues=[1,1.33,1.66,2,2.33,2.66,3], masteryName=\"Ultimate Crit+\", masteryType=percent, masteryValues=[0.3,0.7,1,1.3,1.7,2,2.3,2.7,3,3.3]. The complete raw record is preserved in sourceRecord.",
+          "limitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Cards and Masteries",
+          "sdkCatalogExport": "CARD_TEMPLATES",
+          "sdkCatalogSourceRef": "thetowersdk/data#CARD_TEMPLATES",
+          "sdkCatalogSourceIndex": 29
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+        "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "id": "uwc",
+          "name": "Ultimate Crit",
+          "description": "Ultimate Weapons gain a chance of x% to deal critical damage equal to current tower critical factor",
+          "rarity": "epic",
+          "levelType": "percent",
+          "levelValues": [
+            1,
+            1.33,
+            1.66,
+            2,
+            2.33,
+            2.66,
+            3
+          ],
+          "masteryName": "Ultimate Crit+",
+          "masteryDescription": "Increases the card's stat multiplier",
+          "masteryType": "percent",
+          "masteryValues": [
+            0.3,
+            0.7,
+            1,
+            1.3,
+            1.7,
+            2,
+            2.3,
+            2.7,
+            3,
+            3.3
+          ]
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0030",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 29,
+            "rawRecord": {
+              "id": "uwc",
+              "name": "Ultimate Crit",
+              "description": "Ultimate Weapons gain a chance of x% to deal critical damage equal to current tower critical factor",
+              "rarity": "epic",
+              "levelType": "percent",
+              "levelValues": [
+                1,
+                1.33,
+                1.66,
+                2,
+                2.33,
+                2.66,
+                3
+              ],
+              "masteryName": "Ultimate Crit+",
+              "masteryDescription": "Increases the card's stat multiplier",
+              "masteryType": "percent",
+              "masteryValues": [
+                0.3,
+                0.7,
+                1,
+                1.3,
+                1.7,
+                2,
+                2.3,
+                2.7,
+                3,
+                3.3
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0030",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 29,
+            "rawRecord": {
+              "id": "uwc",
+              "name": "Ultimate Crit",
+              "description": "Ultimate Weapons gain a chance of x% to deal critical damage equal to current tower critical factor",
+              "rarity": "epic",
+              "levelType": "percent",
+              "levelValues": [
+                1,
+                1.33,
+                1.66,
+                2,
+                2.33,
+                2.66,
+                3
+              ],
+              "masteryName": "Ultimate Crit+",
+              "masteryDescription": "Increases the card's stat multiplier",
+              "masteryType": "percent",
+              "masteryValues": [
+                0.3,
+                0.7,
+                1,
+                1.3,
+                1.7,
+                2,
+                2.3,
+                2.7,
+                3,
+                3.3
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — approve the exact raw CARD_TEMPLATES record as an EXTERNAL-UNVERIFIED SDK catalog fact. Preserve all values and unknown fields in sourceRecord; do not infer live-game behavior or normalize units.",
+          "claimId": "CLM-D10-SDK-030",
+          "domain": "cards-and-masteries",
+          "subject": "card.uwc",
+          "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Ultimate Crit (id uwc) lists rarity epic; card levelType percent with levelValues [1, 1.33, 1.66, 2, 2.33, 2.66, 3]; and masteryName \"Ultimate Crit+\", masteryType percent, with masteryValues [0.3, 0.7, 1, 1.3, 1.7, 2, 2.3, 2.7, 3, 3.3].",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 29, raw record id=uwc, name=Ultimate Crit, rarity=epic, levelType=percent, levelValues=[1,1.33,1.66,2,2.33,2.66,3], masteryName=\"Ultimate Crit+\", masteryType=percent, masteryValues=[0.3,0.7,1,1.3,1.7,2,2.3,2.7,3,3.3]. The complete raw record is preserved in sourceRecord.",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceType": "OTHER",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "limitations": [
+            "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+            "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D10-SDK-031",
+      "domain": "cards-and-masteries",
+      "subject": "card.nuke",
+      "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Nuke (id nuke) lists rarity epic; card levelType percent with levelValues [25, 35, 45, 55, 65, 80, 100]; and masteryName \"Radiation\", masteryType percent, with masteryValues [5, 10, 15, 20, 25, 30, 35, 40, 45, 50].",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 30, raw record id=nuke, name=Nuke, rarity=epic, levelType=percent, levelValues=[25,35,45,55,65,80,100], masteryName=\"Radiation\", masteryType=percent, masteryValues=[5,10,15,20,25,30,35,40,45,50]. The complete raw record is preserved in sourceRecord.",
+          "limitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Cards and Masteries",
+          "sdkCatalogExport": "CARD_TEMPLATES",
+          "sdkCatalogSourceRef": "thetowersdk/data#CARD_TEMPLATES",
+          "sdkCatalogSourceIndex": 30
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+        "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "id": "nuke",
+          "name": "Nuke",
+          "description": "Destroy x% of current on screen enemies",
+          "rarity": "epic",
+          "levelType": "percent",
+          "levelValues": [
+            25,
+            35,
+            45,
+            55,
+            65,
+            80,
+            100
+          ],
+          "masteryName": "Radiation",
+          "masteryDescription": "Unlocks a lingering attack speed slow which lasts for 300 waves after the Nuke",
+          "masteryType": "percent",
+          "masteryValues": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0031",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 30,
+            "rawRecord": {
+              "id": "nuke",
+              "name": "Nuke",
+              "description": "Destroy x% of current on screen enemies",
+              "rarity": "epic",
+              "levelType": "percent",
+              "levelValues": [
+                25,
+                35,
+                45,
+                55,
+                65,
+                80,
+                100
+              ],
+              "masteryName": "Radiation",
+              "masteryDescription": "Unlocks a lingering attack speed slow which lasts for 300 waves after the Nuke",
+              "masteryType": "percent",
+              "masteryValues": [
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0031",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 30,
+            "rawRecord": {
+              "id": "nuke",
+              "name": "Nuke",
+              "description": "Destroy x% of current on screen enemies",
+              "rarity": "epic",
+              "levelType": "percent",
+              "levelValues": [
+                25,
+                35,
+                45,
+                55,
+                65,
+                80,
+                100
+              ],
+              "masteryName": "Radiation",
+              "masteryDescription": "Unlocks a lingering attack speed slow which lasts for 300 waves after the Nuke",
+              "masteryType": "percent",
+              "masteryValues": [
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — approve the exact raw CARD_TEMPLATES record as an EXTERNAL-UNVERIFIED SDK catalog fact. Preserve all values and unknown fields in sourceRecord; do not infer live-game behavior or normalize units.",
+          "claimId": "CLM-D10-SDK-031",
+          "domain": "cards-and-masteries",
+          "subject": "card.nuke",
+          "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Nuke (id nuke) lists rarity epic; card levelType percent with levelValues [25, 35, 45, 55, 65, 80, 100]; and masteryName \"Radiation\", masteryType percent, with masteryValues [5, 10, 15, 20, 25, 30, 35, 40, 45, 50].",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 30, raw record id=nuke, name=Nuke, rarity=epic, levelType=percent, levelValues=[25,35,45,55,65,80,100], masteryName=\"Radiation\", masteryType=percent, masteryValues=[5,10,15,20,25,30,35,40,45,50]. The complete raw record is preserved in sourceRecord.",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceType": "OTHER",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "limitations": [
+            "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+            "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D10-SDK-032",
+      "domain": "cards-and-masteries",
+      "subject": "card.aoe",
+      "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Area of Effect (id aoe) lists rarity epic; card levelType percent with levelValues [5, 8, 11, 14, 17, 20, 25]; and masteryName \"Blast Zone\", masteryType percent, with masteryValues [2.5, 5, 7.5, 10, 12.5, 15, 17.5, 20, 22.5, 25].",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-01",
+      "provenance": [
+        {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "sdkPackage": "thetowersdk",
+          "sdkVersion": "0.14.1",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 31, raw record id=aoe, name=Area of Effect, rarity=epic, levelType=percent, levelValues=[5,8,11,14,17,20,25], masteryName=\"Blast Zone\", masteryType=percent, masteryValues=[2.5,5,7.5,10,12.5,15,17.5,20,22.5,25]. The complete raw record is preserved in sourceRecord.",
+          "limitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "sdkGameVersion": "v28.3.0",
+          "sdkCatalogDomain": "Cards and Masteries",
+          "sdkCatalogExport": "CARD_TEMPLATES",
+          "sdkCatalogSourceRef": "thetowersdk/data#CARD_TEMPLATES",
+          "sdkCatalogSourceIndex": 31
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The complete raw catalog record and source index are preserved in sourceRecord.",
+        "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+        "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+        "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+      ],
+      "sourceRecord": {
+        "sourceCatalogRecord": {
+          "id": "aoe",
+          "name": "Area of Effect",
+          "description": "Increases area of effect damage for Inner Land Mines, Poison Swamp, Smart Missile, Flame Bot and Land Mine by x%.",
+          "rarity": "epic",
+          "levelType": "percent",
+          "levelValues": [
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            25
+          ],
+          "masteryName": "Blast Zone",
+          "masteryDescription": "Increases the range of all damage area of effects.",
+          "masteryType": "percent",
+          "masteryValues": [
+            2.5,
+            5,
+            7.5,
+            10,
+            12.5,
+            15,
+            17.5,
+            20,
+            22.5,
+            25
+          ]
+        },
+        "catalogEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0032",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 31,
+            "rawRecord": {
+              "id": "aoe",
+              "name": "Area of Effect",
+              "description": "Increases area of effect damage for Inner Land Mines, Poison Swamp, Smart Missile, Flame Bot and Land Mine by x%.",
+              "rarity": "epic",
+              "levelType": "percent",
+              "levelValues": [
+                5,
+                8,
+                11,
+                14,
+                17,
+                20,
+                25
+              ],
+              "masteryName": "Blast Zone",
+              "masteryDescription": "Increases the range of all damage area of effects.",
+              "masteryType": "percent",
+              "masteryValues": [
+                2.5,
+                5,
+                7.5,
+                10,
+                12.5,
+                15,
+                17.5,
+                20,
+                22.5,
+                25
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "stagingEnvelope": {
+          "stagingVersion": "1.0.0",
+          "stagingId": "sdk-catalog-cards-and-masteries-card-templates-0032",
+          "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "reviewStatus": "PENDING_REVIEW",
+          "catalog": {
+            "domain": "Cards and Masteries",
+            "exportName": "CARD_TEMPLATES",
+            "sourceRef": "thetowersdk/data#CARD_TEMPLATES",
+            "sourceIndex": 31,
+            "rawRecord": {
+              "id": "aoe",
+              "name": "Area of Effect",
+              "description": "Increases area of effect damage for Inner Land Mines, Poison Swamp, Smart Missile, Flame Bot and Land Mine by x%.",
+              "rarity": "epic",
+              "levelType": "percent",
+              "levelValues": [
+                5,
+                8,
+                11,
+                14,
+                17,
+                20,
+                25
+              ],
+              "masteryName": "Blast Zone",
+              "masteryDescription": "Increases the range of all damage area of effects.",
+              "masteryType": "percent",
+              "masteryValues": [
+                2.5,
+                5,
+                7.5,
+                10,
+                12.5,
+                15,
+                17.5,
+                20,
+                22.5,
+                25
+              ]
+            }
+          },
+          "provenance": {
+            "sdkPackage": "thetowersdk",
+            "sdkVersion": "0.14.1",
+            "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+            "sdkGameVersion": "v28.3.0",
+            "retrievedAt": "2026-12-01"
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewNote": "NEW_CANDIDATE — approve the exact raw CARD_TEMPLATES record as an EXTERNAL-UNVERIFIED SDK catalog fact. Preserve all values and unknown fields in sourceRecord; do not infer live-game behavior or normalize units.",
+          "claimId": "CLM-D10-SDK-032",
+          "domain": "cards-and-masteries",
+          "subject": "card.aoe",
+          "claim": "The pinned TheTowerSDK 0.14.1 CARD_TEMPLATES record for Area of Effect (id aoe) lists rarity epic; card levelType percent with levelValues [5, 8, 11, 14, 17, 20, 25]; and masteryName \"Blast Zone\", masteryType percent, with masteryValues [2.5, 5, 7.5, 10, 12.5, 15, 17.5, 20, 22.5, 25].",
+          "classification": "OBJECTIVE",
+          "reviewedAt": "2026-12-01",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "TheTowerSDK 0.14.1 CARD_TEMPLATES export, sourceIndex 31, raw record id=aoe, name=Area of Effect, rarity=epic, levelType=percent, levelValues=[5,8,11,14,17,20,25], masteryName=\"Blast Zone\", masteryType=percent, masteryValues=[2.5,5,7.5,10,12.5,15,17.5,20,22.5,25]. The complete raw record is preserved in sourceRecord.",
+          "sourceName": "TheTowerSDK 0.14.1 — CARD_TEMPLATES catalog",
+          "sourceType": "OTHER",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; export CARD_TEMPLATES; SDK game-version marker v28.3.0 is package context, not assigned as applicableGameVersion.",
+          "publicationDate": null,
+          "provenanceLimitations": [
+            "This is a pinned third-party SDK data-catalog record, not independent proof of live-game behavior.",
+            "The full raw catalog record is preserved in sourceRecord; numeric arrays are not normalized or converted.",
+            "The source distinguishes levelType and masteryType because numeric values can represent different units; do not compare or combine arrays without those type fields.",
+            "SDK package version 0.14.1 and its game-version marker v28.3.0 are separate provenance fields; applicableGameVersion remains null."
+          ],
+          "limitations": [
+            "This claim records only the named CARD_TEMPLATES export entry and its raw level/mastery arrays.",
+            "No current in-game effect, save-index mapping, or runtime behavior is inferred from this catalog record."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    }
+  ]
+}
