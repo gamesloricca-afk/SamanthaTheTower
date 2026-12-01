@@ -1,0 +1,52 @@
+name: Samantha - SDK Catalog Ingestion Extension Test
+# Re-run after the reviewed-import negative fixture correction.
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - sdk-catalog-ingestion-extension
+    paths:
+      - 'GKB/adapter/reviewed-assertion-normalizer.mjs'
+      - 'GKB/adapter/controlled-import.mjs'
+      - 'GKB/tests/sdk-catalog-controlled-import.test.mjs'
+      - 'GKB/runtime/package.json'
+      - '.github/workflows/sdk-catalog-ingestion-test.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  catalog-ingestion:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Checkout extension branch
+        uses: actions/checkout@v5
+        with:
+          ref: sdk-catalog-ingestion-extension
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: GKB/runtime/package-lock.json
+      - name: Install pinned SDK runtime
+        working-directory: GKB/runtime
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm ls thetowersdk ajv --depth=0
+          node -e "const p=require('./node_modules/thetowersdk/package.json'); if(p.version!=='0.14.1') throw new Error('Unexpected SDK version '+p.version)"
+      - name: Run catalog and publisher tests
+        working-directory: GKB/runtime
+        run: |
+          npm run test:sdk-domain-catalog-staging
+          npm run test:sdk-catalog-controlled-import
+          npm run test:reviewed-assertion-normalizer
+          npm run test:canonical-publisher
+      - name: Generate raw SDK catalog staging snapshot
+        working-directory: GKB/runtime
+        run: npm run stage:sdk-domain-catalogs
+      - name: Validate canonical GKB remains unchanged and valid
+        working-directory: GKB/runtime
+        run: npm run validate:gkb
