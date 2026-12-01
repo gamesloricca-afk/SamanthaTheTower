@@ -1,6 +1,6 @@
 import fs from 'node:fs';import path from 'node:path';import {createRequire} from 'node:module';import {fileURLToPath} from 'node:url';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),require=createRequire(path.join(ROOT,'runtime/package.json')),Ajv=require('ajv/dist/2020.js').default,schema=JSON.parse(fs.readFileSync(path.join(ROOT,'schema/claim.schema.json'),'utf8')),valid=new Ajv({allErrors:true,strict:true,validateFormats:false}).compile(schema),clone=v=>JSON.parse(JSON.stringify(v));
-const date=v=>{if(typeof v!=='string'||!/^\\d{4}-\\d{2}-\\d{2}$/.test(v))return false;const d=new Date(v+'T00:00:00.000Z');return !Number.isNaN(d.getTime())&&d.toISOString().slice(0,10)===v};
+const date=v=>{if(typeof v!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(v))return false;const d=new Date(v+'T00:00:00.000Z');return !Number.isNaN(d.getTime())&&d.toISOString().slice(0,10)===v};
 export function buildCanonicalClaimFromReviewedSourceEvidence(e,r){
  if(e?.recordKind!=='REVIEWED_EXTERNAL_SOURCE_ENVELOPE'||e.formatVersion!==1||r?.decision!=='APPROVE'||!r.reviewer?.trim?.()||!date(r.reviewedAt))throw Error('Reviewed source envelope and explicit APPROVE required');
  const s=e.source,c=r.canonical;if(!s||!['OFFICIAL','COMMUNITY','PLAYER_TESTING','OTHER'].includes(s.sourceType)||!c||c.domain!=='battle-conditions'||c.classification!=='OBJECTIVE')throw Error('Invalid source type or canonical domain/classification');
