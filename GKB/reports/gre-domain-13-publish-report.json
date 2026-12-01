@@ -1,0 +1,152 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T00:10:22.254Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 6,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-001",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-001",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Domain 13 Perks export structural inventory",
+        "claim": "The inspected GRE Domain 13 export contains 39 type records, 1,984 fields, 2,349 methods, and 937 properties. These are export-scope inventory totals and include shared cross-domain types such as Main (#618) and PlayerData (#873); they are not counts of Perks-only implementation.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "2a4d17e7c3a4a38bf45f753af7f395990c00452aa23a90937bc91e3a0a4443c0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 29
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-002",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-002",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks type #778 declaration surface",
+        "claim": "The GRE export declares Perks type #778 with 72 fields, 39 methods, and 4 properties. Selected method signatures are PerkBenefitUp(index: System.Int32, onlyOneLevel: unresolved type reference): System.Double; PerkBenefitDown(index: System.Int32): System.Double; ApplyWaveBenefit(wave: System.Int32): System.Int32; and GetTotalWavesUntil(pickedCount: System.Int32): System.Int32.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "7541c8ac233375f765cd7d55fde026e3572a33fa0a163d7492c6d25c63e450d3"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 17
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-003",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-003",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE ChoicesType #775 enum member labels",
+        "claim": "The GRE export declares ChoicesType (#775) with the member labels FirstPerk, TradeOff, BanPerks, and AutoPick.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "235e1af8d9148e20aeef08f957b85108af2e59b737fe0e7f5a489033c109cbf6"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-004",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-004",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE PerkPick type #779 declaration inventory",
+        "claim": "The GRE Domain 13 export lists PerkPick type #779 with 2 fields, 6 methods, and 2 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "e561df78d66f9a55e53d483fae83fb93f5f65f8673a03f3212e6eb870321c673"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-005",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-005.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-005",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks decoded constant candidates",
+        "claim": "The GRE Domain 13 export records six decoded Perks constant candidates: ULTIMATE_CHANCE=0.20000000298 (raw bytes cdcc4c3e), TRADE_OFF_CHANCE=0.15000000596 (raw bytes 9a99193e), WAVES_TO_PERK=200 (raw bytes 8190), WAVES_TO_PERK_20=250 (raw bytes 81f4), WAVES_TO_PERK_30=300 (raw bytes 8258), and WAVES_TO_PERK_40=350 (raw bytes 82bc).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "f97f03fe09ea0dc179745dac33b50af9ab32fe22d763a3c367cb7d1e448e865b"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 10
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D13-GRE-006",
+      "domain": "perks",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/perks/claims/CLM-D13-GRE-006.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-006",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE shared Main and PlayerData Perks field declarations",
+        "claim": "The shared Main type (#618) declares a field named perks. The shared PlayerData type (#873) includes the Perks-related field names firstPerkIndex, firstTradeOffPerkIndex, bannedPerksIndex, autoPickPerk, perkLevel, perksPickedCount, and perksPicked.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "6a92d736a719d9dac36e3fc090e66a47f5ecfc76064b5e3d99b9251b76c8b774"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    }
+  ]
+}

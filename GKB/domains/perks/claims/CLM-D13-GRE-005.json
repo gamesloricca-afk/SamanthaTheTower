@@ -1,0 +1,195 @@
+{
+  "claimId": "CLM-D13-GRE-005",
+  "domain": "perks",
+  "subject": "GRE Perks decoded constant candidates",
+  "claim": "The GRE Domain 13 export records six decoded Perks constant candidates: ULTIMATE_CHANCE=0.20000000298 (raw bytes cdcc4c3e), TRADE_OFF_CHANCE=0.15000000596 (raw bytes 9a99193e), WAVES_TO_PERK=200 (raw bytes 8190), WAVES_TO_PERK_20=250 (raw bytes 81f4), WAVES_TO_PERK_30=300 (raw bytes 8258), and WAVES_TO_PERK_40=350 (raw bytes 82bc).",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "HYPOTHESIS",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 13 Perks",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/13_perks.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md section 6 transcribes the six field names, decoded candidate values, raw bytes, and decoder labels. The audit explicitly states that it does not decide whether each constant directly controls a live-game rule. The pinned SDK claims listed under Related records contain corresponding pool-rate and wave-bracket model values, but are third-party model evidence rather than independent verification.",
+      "limitations": [
+        "All six values remain decoded candidates; no live-game mechanic is asserted.",
+        "Raw bytes and decoder labels are preserved as reported by the GRE audit; the original native binary was not re-decoded in this ingestion step.",
+        "The SDK cross-reference is third-party model evidence and does not promote these values to VERIFIED.",
+        "Metadata format v39 is not a game release/build version."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D13-SDK-013",
+    "CLM-D13-SDK-014",
+    "CLM-D13-SDK-015",
+    "CLM-D13-SDK-016",
+    "CLM-D13-SDK-017",
+    "CLM-D13-SDK-018"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "All six values remain decoded candidates; no live-game mechanic is asserted.",
+    "Raw bytes and decoder labels are preserved as reported by the GRE audit; the original native binary was not re-decoded in this ingestion step.",
+    "The SDK cross-reference is third-party model evidence and does not promote these values to VERIFIED.",
+    "Metadata format v39 is not a game release/build version."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D13-GRE-005",
+      "domainSourceLabel": "`Perks`",
+      "domainCandidate": "perks",
+      "domainCandidates": [
+        "perks"
+      ],
+      "domainLabel": "13 Perks",
+      "subject": "GRE Perks decoded constant candidates",
+      "claimText": "The GRE Domain 13 export records six decoded Perks constant candidates:\n- `ULTIMATE_CHANCE`: 0.20000000298; raw bytes `cdcc4c3e`; candidate float32 little endian.\n- `TRADE_OFF_CHANCE`: 0.15000000596; raw bytes `9a99193e`; candidate float32 little endian.\n- `WAVES_TO_PERK`: 200; raw bytes `8190`; candidate compressed signed int32.\n- `WAVES_TO_PERK_20`: 250; raw bytes `81f4`; candidate compressed signed int32.\n- `WAVES_TO_PERK_30`: 300; raw bytes `8258`; candidate compressed signed int32.\n- `WAVES_TO_PERK_40`: 350; raw bytes `82bc`; candidate compressed signed int32.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`HYPOTHESIS (decoded candidate values only; not verified gameplay constants)`",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39",
+      "sourcePublicationDate": "`UNKNOWN`",
+      "sourceAccessDate": "`2026-12-01`",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md section 6 transcribes the six field names, decoded candidate values, raw bytes, and decoder labels. The audit explicitly states that it does not decide whether each constant directly controls a live-game rule. The pinned SDK claims listed under Related records contain corresponding pool-rate and wave-bracket model values, but are third-party model evidence rather than independent verification."
+      ],
+      "relatedSourceClaimIds": [
+        "CLM-D13-SDK-013",
+        "CLM-D13-SDK-014",
+        "CLM-D13-SDK-015",
+        "CLM-D13-SDK-016",
+        "CLM-D13-SDK-017",
+        "CLM-D13-SDK-018"
+      ],
+      "sourceConflictIds": [],
+      "limitations": [
+        "All six values remain decoded candidates; no live-game mechanic is asserted.",
+        "Raw bytes and decoder labels are preserved as reported by the GRE audit; the original native binary was not re-decoded in this ingestion step.",
+        "The SDK cross-reference is third-party model evidence and does not promote these values to VERIFIED.",
+        "Metadata format v39 is not a game release/build version."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D13-GRE-005-perk-decoded-constant-candidates.md",
+        "rawMarkdown": "# Claim — GRE Perks decoded constant candidates\n\n- Claim ID: `CLM-D13-GRE-005`\n- Domain: `Perks`\n- Subject: GRE Perks decoded constant candidates\n- Claim type: `OBJECTIVE`\n- Verification status: `HYPOTHESIS (decoded candidate values only; not verified gameplay constants)`\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39`\n- Source version/ref: `TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39\n- Publication/update date: `UNKNOWN`\n- Access date: `2026-12-01`\n- Related records:\n  - `CLM-D13-SDK-013`\n  - `CLM-D13-SDK-014`\n  - `CLM-D13-SDK-015`\n  - `CLM-D13-SDK-016`\n  - `CLM-D13-SDK-017`\n  - `CLM-D13-SDK-018`\n\n## Claim content\n\nThe GRE Domain 13 export records six decoded Perks constant candidates:\n- `ULTIMATE_CHANCE`: 0.20000000298; raw bytes `cdcc4c3e`; candidate float32 little endian.\n- `TRADE_OFF_CHANCE`: 0.15000000596; raw bytes `9a99193e`; candidate float32 little endian.\n- `WAVES_TO_PERK`: 200; raw bytes `8190`; candidate compressed signed int32.\n- `WAVES_TO_PERK_20`: 250; raw bytes `81f4`; candidate compressed signed int32.\n- `WAVES_TO_PERK_30`: 300; raw bytes `8258`; candidate compressed signed int32.\n- `WAVES_TO_PERK_40`: 350; raw bytes `82bc`; candidate compressed signed int32.\n\n## Evidence\n\nGRE/AUDIT/30_domain_13_perks_complete_structural_audit.md section 6 transcribes the six field names, decoded candidate values, raw bytes, and decoder labels. The audit explicitly states that it does not decide whether each constant directly controls a live-game rule. The pinned SDK claims listed under Related records contain corresponding pool-rate and wave-bracket model values, but are third-party model evidence rather than independent verification.\n\n## Limitations\n\n- All six values remain decoded candidates; no live-game mechanic is asserted.\n- Raw bytes and decoder labels are preserved as reported by the GRE audit; the original native binary was not re-decoded in this ingestion step.\n- The SDK cross-reference is third-party model evidence and does not promote these values to VERIFIED.\n- Metadata format v39 is not a game release/build version.\n",
+        "parsedFields": {
+          "claimId": "CLM-D13-GRE-005",
+          "sourceDomain": "`Perks`",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`HYPOTHESIS (decoded candidate values only; not verified gameplay constants)`",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39",
+          "metadataVersion": null,
+          "publicationDate": "`UNKNOWN`",
+          "accessDate": "`2026-12-01`"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 13 Perks",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/13_perks.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-01",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 13 Perks\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 13 Perks\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/13_perks.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/13_perks.json` (blob SHA `0dfbc592dec429c7ef46371d9c9a5e451a4fe5bc`)\n  - `GRE/2/13_perks.md` (blob SHA `45e6e7731c436015bfe7236637732654e89da8f9`)\n  - `GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md` (blob SHA `4d21176b864f4c448c77d3de2fdfbf0ef6302b69`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: 2026-12-01\n- Authority assessment: Direct evidence of declarations and decoded candidate records in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned. The Domain 13 structural audit records the inventory and explicitly limits decoded constants to candidate status.\n\n## What this source supports\n\n- Presence of 39 type records and their field, method, and property metadata in the Domain 13 export.\n- Exact declared type and member names, metadata indices, and the selected method signatures transcribed in the audit.\n- The exact decoded candidate values, raw bytes, and decoder labels recorded in the audit.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- Runtime execution order, numeric formulas, caps, unlock conditions, or behavior from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate defaults as verified gameplay values.\n- Treating shared Main and PlayerData declarations as Perks-exclusive or independent corroboration.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D13-GRE-005-perk-decoded-constant-candidates.md",
+        "retrievedAt": "2026-12-01"
+      },
+      "stagingId": "GRE-f858ba2088fa3069784cfde5",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D13-GRE-005",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks decoded constant candidates",
+        "claim": "The GRE Domain 13 export records six decoded Perks constant candidates:\n- `ULTIMATE_CHANCE`: 0.20000000298; raw bytes `cdcc4c3e`; candidate float32 little endian.\n- `TRADE_OFF_CHANCE`: 0.15000000596; raw bytes `9a99193e`; candidate float32 little endian.\n- `WAVES_TO_PERK`: 200; raw bytes `8190`; candidate compressed signed int32.\n- `WAVES_TO_PERK_20`: 250; raw bytes `81f4`; candidate compressed signed int32.\n- `WAVES_TO_PERK_30`: 300; raw bytes `8258`; candidate compressed signed int32.\n- `WAVES_TO_PERK_40`: 350; raw bytes `82bc`; candidate compressed signed int32.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "c5048d586af54b5599f9855277148d533b0ca538cae755781abb22503776d9b0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 9
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-f858ba2088fa3069784cfde5",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — decoded values are retained as HYPOTHESIS only; SDK cross-reference is not treated as independent proof.",
+      "canonical": {
+        "claimId": "CLM-D13-GRE-005",
+        "domain": "perks",
+        "subject": "GRE Perks decoded constant candidates",
+        "claim": "The GRE Domain 13 export records six decoded Perks constant candidates: ULTIMATE_CHANCE=0.20000000298 (raw bytes cdcc4c3e), TRADE_OFF_CHANCE=0.15000000596 (raw bytes 9a99193e), WAVES_TO_PERK=200 (raw bytes 8190), WAVES_TO_PERK_20=250 (raw bytes 81f4), WAVES_TO_PERK_30=300 (raw bytes 8258), and WAVES_TO_PERK_40=350 (raw bytes 82bc).",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "HYPOTHESIS",
+        "applicableGameVersion": null,
+        "evidence": "GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md section 6 transcribes the six field names, decoded candidate values, raw bytes, and decoder labels. The audit explicitly states that it does not decide whether each constant directly controls a live-game rule. The pinned SDK claims listed under Related records contain corresponding pool-rate and wave-bracket model values, but are third-party model evidence rather than independent verification.",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "relatedClaims": [
+          "CLM-D13-SDK-013",
+          "CLM-D13-SDK-014",
+          "CLM-D13-SDK-015",
+          "CLM-D13-SDK-016",
+          "CLM-D13-SDK-017",
+          "CLM-D13-SDK-018"
+        ],
+        "relationships": [],
+        "limitations": [
+          "All six values remain decoded candidates; no live-game mechanic is asserted.",
+          "Raw bytes and decoder labels are preserved as reported by the GRE audit; the original native binary was not re-decoded in this ingestion step.",
+          "The SDK cross-reference is third-party model evidence and does not promote these values to VERIFIED.",
+          "Metadata format v39 is not a game release/build version."
+        ]
+      }
+    }
+  }
+}

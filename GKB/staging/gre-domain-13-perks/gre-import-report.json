@@ -1,0 +1,176 @@
+{
+  "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-12-01"
+  },
+  "counts": {
+    "claimsParsed": 6,
+    "sourcesParsed": 1,
+    "conflictsParsed": 0,
+    "recordsStaged": 6,
+    "invalid": 0,
+    "unmappedDomain": 0,
+    "missingSource": 0,
+    "unresolvedConflictReference": 0,
+    "unresolvedClaimConflictReference": 0,
+    "unknownFields": 0,
+    "rawSourceRecordsPreserved": 7,
+    "pending": 6,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "preIngestionMatchCounts": {
+      "NEW_CANDIDATE": 6,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "preIngestionMatchComparisons": 67
+  },
+  "duplicateIds": [],
+  "unmappedDomainRecords": [],
+  "unresolvedSourceReferences": [],
+  "unresolvedConflictReferences": [],
+  "unresolvedClaimConflictReferences": [],
+  "unknownFieldRecords": [],
+  "unknownFieldDetection": "TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records",
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 6,
+      "comparableCount": 6,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 4311,
+      "batchIndexing": true,
+      "candidateComparisons": 67,
+      "naiveComparisonCount": 25881,
+      "indexBucketCounts": {
+        "exact": 4276,
+        "subject": 4126,
+        "tokens": 6582
+      },
+      "counts": {
+        "NEW_CANDIDATE": 6,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D13-GRE-001",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Domain 13 Perks export structural inventory",
+        "claim": "The inspected GRE Domain 13 export contains 39 type records, 1,984 fields, 2,349 methods, and 937 properties. These are export-scope inventory totals and include shared cross-domain types such as Main (#618) and PlayerData (#873); they are not counts of Perks-only implementation.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "2a4d17e7c3a4a38bf45f753af7f395990c00452aa23a90937bc91e3a0a4443c0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 29
+      },
+      {
+        "incomingId": "CLM-D13-GRE-002",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks type #778 declaration surface",
+        "claim": "The GRE export declares Perks type #778 with 72 fields, 39 methods, and 4 properties. Selected method signatures are:\n- `PerkBenefitUp(index: System.Int32, onlyOneLevel: unresolved type reference): System.Double`\n- `PerkBenefitDown(index: System.Int32): System.Double`\n- `ApplyWaveBenefit(wave: System.Int32): System.Int32`\n- `GetTotalWavesUntil(pickedCount: System.Int32): System.Int32`",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "ff6f2cd013f403cfe7fc54b21e13a84cfdaa4786c66a5923493a4a015066cb0e"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 17
+      },
+      {
+        "incomingId": "CLM-D13-GRE-003",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE ChoicesType #775 enum member labels",
+        "claim": "The GRE export declares ChoicesType (#775) with the member labels `FirstPerk`, `TradeOff`, `BanPerks`, and `AutoPick`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "235e1af8d9148e20aeef08f957b85108af2e59b737fe0e7f5a489033c109cbf6"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      },
+      {
+        "incomingId": "CLM-D13-GRE-004",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE PerkPick type #779 declaration inventory",
+        "claim": "The GRE Domain 13 export lists PerkPick type #779 with 2 fields, 6 methods, and 2 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "e561df78d66f9a55e53d483fae83fb93f5f65f8673a03f3212e6eb870321c673"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      },
+      {
+        "incomingId": "CLM-D13-GRE-005",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE Perks decoded constant candidates",
+        "claim": "The GRE Domain 13 export records six decoded Perks constant candidates:\n- `ULTIMATE_CHANCE`: 0.20000000298; raw bytes `cdcc4c3e`; candidate float32 little endian.\n- `TRADE_OFF_CHANCE`: 0.15000000596; raw bytes `9a99193e`; candidate float32 little endian.\n- `WAVES_TO_PERK`: 200; raw bytes `8190`; candidate compressed signed int32.\n- `WAVES_TO_PERK_20`: 250; raw bytes `81f4`; candidate compressed signed int32.\n- `WAVES_TO_PERK_30`: 300; raw bytes `8258`; candidate compressed signed int32.\n- `WAVES_TO_PERK_40`: 350; raw bytes `82bc`; candidate compressed signed int32.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "c5048d586af54b5599f9855277148d533b0ca538cae755781abb22503776d9b0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 9
+      },
+      {
+        "incomingId": "CLM-D13-GRE-006",
+        "domainCandidates": [
+          "perks"
+        ],
+        "subject": "GRE shared Main and PlayerData Perks field declarations",
+        "claim": "The shared Main type (#618) declares a field named `perks`. The shared PlayerData type (#873) includes the Perks-related field names `firstPerkIndex`, `firstTradeOffPerkIndex`, `bannedPerksIndex`, `autoPickPerk`, `perkLevel`, `perksPickedCount`, and `perksPicked`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "perks": "6a92d736a719d9dac36e3fc090e66a47f5ecfc76064b5e3d99b9251b76c8b774"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      }
+    ]
+  },
+  "limitations": [
+    "GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.",
+    "All source types remain UNKNOWN until attribution is explicitly reviewed.",
+    "Game version, SDK version, metadata version, publication date, and retrieval date remain separate.",
+    "Conflicting source statements remain separate; no source is ranked or selected.",
+    "This report validates staged Markdown records, not live-game mechanics."
+  ],
+  "status": "STAGED"
+}
