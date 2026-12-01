@@ -1,7 +1,7 @@
 # Claim — GRE Perks type #778 complete method-signature inventory
 
 - Claim ID: `CLM-D13-GRE-016`
-- Domain: `13 Perks`
+- Domain: `Perks`
 - Subject: GRE Perks type #778 complete method-signature inventory
 - Claim type: `OBJECTIVE`
 - Verification status: `VERIFIED (source-scoped metadata declarations only)`
