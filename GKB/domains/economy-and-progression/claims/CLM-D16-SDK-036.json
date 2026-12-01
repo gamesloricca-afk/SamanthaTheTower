@@ -1,0 +1,160 @@
+{
+  "claimId": "CLM-D16-SDK-036",
+  "domain": "economy-and-progression",
+  "subject": "coinsPerWave.paidPerWaveRegardlessOfKills",
+  "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsPerWave.paidPerWaveRegardlessOfKills` = `true`.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "SDK assertion sdk-graph-node-000115-assertion-001 records coinsPerWave.paidPerWaveRegardlessOfKills=true. Raw source origin=wiki; raw source reference=Coins Per Wave; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+        "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+        "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "Coins Per Wave",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-16",
+      "rawOrigin": "wiki",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "wiki"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "coinsPerWave",
+      "predicate": "paidPerWaveRegardlessOfKills",
+      "value": true,
+      "provenance": {
+        "origin": "wiki",
+        "ref": "Coins Per Wave",
+        "verifiedAt": "2026-08-16",
+        "readAgainstVersion": "v28.3.0"
+      }
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000115-assertion-001",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000115",
+      "sourceNodeId": "coinsPerWave",
+      "sourceAssertionIndex": 0,
+      "subject": "coinsPerWave",
+      "predicate": "paidPerWaveRegardlessOfKills",
+      "value": true,
+      "claimPreview": "paidPerWaveRegardlessOfKills = true",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": null,
+      "sourceVerificationPresent": false,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-12-01",
+        "sdkSourceReference": "Coins Per Wave",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-16",
+        "rawOrigin": "wiki",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "wiki"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "coinsPerWave",
+        "predicate": "paidPerWaveRegardlessOfKills",
+        "value": true,
+        "provenance": {
+          "origin": "wiki",
+          "ref": "Coins Per Wave",
+          "verifiedAt": "2026-08-16",
+          "readAgainstVersion": "v28.3.0"
+        }
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "claimId": "CLM-D16-SDK-036",
+      "domain": "economy-and-progression",
+      "subject": "coinsPerWave.paidPerWaveRegardlessOfKills",
+      "claim": "TheTowerSDK 0.14.1 knowledge graph records `coinsPerWave.paidPerWaveRegardlessOfKills` = `true`.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "SDK assertion sdk-graph-node-000115-assertion-001 records coinsPerWave.paidPerWaveRegardlessOfKills=true. Raw source origin=wiki; raw source reference=Coins Per Wave; verifiedAt=2026-08-16; readAgainstVersion v28.3.0. Assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+      "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/simulate-wave-coins.test.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+        "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+        "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+      ],
+      "limitations": [
+        "This is a wiki-derived statement preserved by the SDK; the original page reference and access date are retained, and the claim remains EXTERNAL-UNVERIFIED."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

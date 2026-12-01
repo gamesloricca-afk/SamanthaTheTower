@@ -1,0 +1,162 @@
+{
+  "claimId": "CLM-D16-SDK-034",
+  "domain": "economy-and-progression",
+  "subject": "roundCoinAttribution.adBonusAppliesToFetchedCoins",
+  "claim": "TheTowerSDK 0.14.1 knowledge graph records `roundCoinAttribution.adBonusAppliesToFetchedCoins` = `false`.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/coins-per-hour.test.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "SDK assertion sdk-graph-node-000113-assertion-005 records roundCoinAttribution.adBonusAppliesToFetchedCoins=false. Raw source origin=save; raw source reference=test/playerInfo.dat, round counters; verifiedAt=2026-08-18; readAgainstVersion v28.3.0. Assertion-level sourceVerification=verified_here; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+        "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+        "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "test/playerInfo.dat, round counters",
+      "sdkReadAgainstVersion": null,
+      "sdkVerifiedAt": "2026-08-18",
+      "rawOrigin": "save",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "save"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This is an assertion derived from the SDK's sample save fixture (test/playerInfo.dat), not a user-provided live save; the sample context must not be generalized to every account."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "roundCoinAttribution",
+      "predicate": "adBonusAppliesToFetchedCoins",
+      "value": false,
+      "provenance": {
+        "origin": "save",
+        "ref": "test/playerInfo.dat, round counters",
+        "sourceVersion": "v28.3",
+        "verifiedAt": "2026-08-18"
+      },
+      "verification": "verified_here"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000113-assertion-005",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000113",
+      "sourceNodeId": "roundCoinAttribution",
+      "sourceAssertionIndex": 4,
+      "subject": "roundCoinAttribution",
+      "predicate": "adBonusAppliesToFetchedCoins",
+      "value": false,
+      "claimPreview": "adBonusAppliesToFetchedCoins = false",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "verified_here",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-12-01",
+        "sdkSourceReference": "test/playerInfo.dat, round counters",
+        "sdkReadAgainstVersion": null,
+        "sdkVerifiedAt": "2026-08-18",
+        "rawOrigin": "save",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "save"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "roundCoinAttribution",
+        "predicate": "adBonusAppliesToFetchedCoins",
+        "value": false,
+        "provenance": {
+          "origin": "save",
+          "ref": "test/playerInfo.dat, round counters",
+          "sourceVersion": "v28.3",
+          "verifiedAt": "2026-08-18"
+        },
+        "verification": "verified_here"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — distinct economy/currency assertion; source origin and verification metadata preserved; retain EXTERNAL-UNVERIFIED status.",
+      "claimId": "CLM-D16-SDK-034",
+      "domain": "economy-and-progression",
+      "subject": "roundCoinAttribution.adBonusAppliesToFetchedCoins",
+      "claim": "TheTowerSDK 0.14.1 knowledge graph records `roundCoinAttribution.adBonusAppliesToFetchedCoins` = `false`.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "SDK assertion sdk-graph-node-000113-assertion-005 records roundCoinAttribution.adBonusAppliesToFetchedCoins=false. Raw source origin=save; raw source reference=test/playerInfo.dat, round counters; verifiedAt=2026-08-18; readAgainstVersion v28.3.0. Assertion-level sourceVerification=verified_here; source-node verification=verified_here. This claim preserves the SDK assertion and does not independently verify live-game behavior.",
+      "sourceName": "TheTowerSDK 0.14.1 — Economy knowledge graph and currency catalog",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/economy.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/currency/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/coin-bonus-chain.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/save/coins-per-hour.test.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; claims describe the pinned SDK model, catalog, wiki-derived notes, or sample-save analysis, not independently verified live-game behavior.",
+        "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+        "SDK sourceVerification labels, including verified_here, are not mapped to Samantha VERIFIED status."
+      ],
+      "limitations": [
+        "This is an assertion derived from the SDK's sample save fixture (test/playerInfo.dat), not a user-provided live save; the sample context must not be generalized to every account."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
