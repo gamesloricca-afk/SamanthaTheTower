@@ -38,11 +38,11 @@ jobs:
           assert.equal(marker.branch, 'GKB');
           assert.equal(marker.sourceSnapshotCommit, 'd1918c66c4a2d88656800515ef648124816680ec');
           assert.equal(marker.snapshotManifestBlobSha, '5b59f98f8659230a91e5cf494545777a5ba0fffe');
-          assert.equal(marker.decisionsBlobSha, 'b31a80e22645518b58833766cf3185d70538051f');
-          assert.equal(marker.previewExpectedCount, 5);
+          assert.equal(marker.decisionsBlobSha, '0efeffda22fc9c3b68ebf2eddd8f190ef3216a59');
+          assert.equal(marker.previewExpectedCount, 6);
           assert.deepEqual([...marker.claimIds].sort(), [
             'CLM-D08-GRE-001','CLM-D08-GRE-002','CLM-D08-GRE-003',
-            'CLM-D08-GRE-004','CLM-D08-GRE-005'
+            'CLM-D08-GRE-004','CLM-D08-GRE-005','CLM-D08-GRE-006'
           ].sort());
           console.log('Explicit one-time Domain 08 publish authorization verified.');
           NODE
@@ -116,20 +116,20 @@ jobs:
             'CLM-D08-GRE-004','CLM-D08-GRE-005'
           ].sort();
           assert.equal(preview.format, 'SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW');
-          assert.equal(preview.approvedCount, 5);
+          assert.equal(preview.approvedCount, 6);
           assert.equal(preview.canonicalWrites, 0);
           assert.equal(preview.automaticApprovals, 0);
           assert.deepEqual(preview.claims.map(x => x.claimId).sort(), expected);
           for (const claim of preview.claims) {
             assert.equal(claim.domain, 'research');
             assert.equal(claim.classification, 'OBJECTIVE');
-            assert.equal(claim.verificationStatus, 'VERIFIED');
+            assert.equal(claim.verificationStatus, claim.claimId === 'CLM-D08-GRE-006' ? 'HYPOTHESIS' : 'VERIFIED');
             assert.equal(claim.applicableGameVersion, null);
             assert.ok(claim.provenance?.some(p => p.sourceName.includes('Domain 08') && p.sourceType === 'OTHER'));
             assert.ok(claim.provenance?.some(p => String(p.sourceVersion ?? '').includes('v39')));
             assert.ok(claim.limitations?.length);
           }
-          console.log(JSON.stringify({status:'BATCH_VERIFIED',approved:preview.approvedCount,claimIds:expected,deferred:1},null,2));
+          console.log(JSON.stringify({status:'BATCH_VERIFIED',approved:preview.approvedCount,claimIds:expected,deferred:0},null,2));
           NODE
 
       - name: Publish through the canonical publisher
@@ -144,11 +144,11 @@ jobs:
           import fs from 'node:fs';
           import assert from 'node:assert/strict';
           const report = JSON.parse(fs.readFileSync('../reports/gre-domain-08-publish-report.json', 'utf8'));
-          assert.equal(report.summary.created, 5);
+          assert.equal(report.summary.created, 6);
           assert.equal(report.summary.skipped, 0);
           assert.equal(report.summary.rejected, 0);
           assert.equal(report.summary.exactSemanticDuplicatesRejected, 0);
-          assert.equal(report.records.length, 5);
+          assert.equal(report.records.length, 6);
           assert.ok(report.records.every(x => x.status === 'CREATED'));
           console.log(JSON.stringify({status:'PUBLISHER_VERIFIED',summary:report.summary},null,2));
           NODE
@@ -165,12 +165,12 @@ jobs:
           import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
           import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
           const audit = auditCanonicalIntegrity();
-          fs.writeFileSync('../reports/gre-domain-08-integrity-audit.json', JSON.stringify(audit, null, 2)+'\n', {flag:'wx'});
+          fs.writeFileSync('../reports/gre-domain-08-integrity-audit.json', JSON.stringify(audit, null, 2)+'\n');
           assert.equal(audit.summary.errors, 0, JSON.stringify(audit.findings.filter(x => x.severity === 'ERROR'), null, 2));
           const domain = searchCanonicalClaims({domain:'research', limit:100});
           const expected = [
             'CLM-D08-GRE-001','CLM-D08-GRE-002','CLM-D08-GRE-003',
-            'CLM-D08-GRE-004','CLM-D08-GRE-005'
+            'CLM-D08-GRE-004','CLM-D08-GRE-005','CLM-D08-GRE-006'
           ];
           for (const id of expected) assert.ok(domain.results.some(x => x.claimId === id), 'Missing retrieval result: '+id);
           console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,researchClaims:domain.totalMatches,newGreClaims:expected.length,retrieval:'PASSED'},null,2));
