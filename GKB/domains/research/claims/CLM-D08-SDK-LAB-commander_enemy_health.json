@@ -1,0 +1,597 @@
+{
+  "claimId": "CLM-D08-SDK-LAB-commander_enemy_health",
+  "domain": "research",
+  "subject": "lab.catalog.commander_enemy_health",
+  "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Commander Enemy Health\" (slug \"commander_enemy_health\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 52; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Research",
+      "sdkCatalogExport": "LAB_CATALOG",
+      "sdkCatalogSourceRef": "thetowersdk/data#LAB_CATALOG",
+      "sdkCatalogSourceIndex": 52
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+    "No game-version applicability or runtime effect is inferred from the catalog record.",
+    "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "slug": "commander_enemy_health",
+      "name": "Commander Enemy Health",
+      "category": "Enemies",
+      "base": 0,
+      "value": 0.4,
+      "levels": [
+        {
+          "level": 1,
+          "duration": "350:00:00",
+          "cost": 1000000000000000000
+        },
+        {
+          "level": 2,
+          "duration": "700:00:00",
+          "cost": 1500000000000000000
+        },
+        {
+          "level": 3,
+          "duration": "1050:00:00",
+          "cost": 2300000000000000000
+        },
+        {
+          "level": 4,
+          "duration": "1400:00:00",
+          "cost": 3400000000000000000
+        },
+        {
+          "level": 5,
+          "duration": "1750:00:00",
+          "cost": 5100000000000000000
+        },
+        {
+          "level": 6,
+          "duration": "2100:00:00",
+          "cost": 7600000000000000000
+        },
+        {
+          "level": 7,
+          "duration": "2450:00:00",
+          "cost": 11400000000000000000
+        },
+        {
+          "level": 8,
+          "duration": "2800:00:00",
+          "cost": 17100000000000000000
+        },
+        {
+          "level": 9,
+          "duration": "3150:00:00",
+          "cost": 25600000000000000000
+        },
+        {
+          "level": 10,
+          "duration": "3500:00:00",
+          "cost": 38400000000000000000
+        },
+        {
+          "level": 11,
+          "duration": "3850:00:00",
+          "cost": 57700000000000000000
+        },
+        {
+          "level": 12,
+          "duration": "4200:00:00",
+          "cost": 86500000000000000000
+        },
+        {
+          "level": 13,
+          "duration": "4550:00:00",
+          "cost": 129700000000000000000
+        },
+        {
+          "level": 14,
+          "duration": "4900:00:00",
+          "cost": 194600000000000000000
+        },
+        {
+          "level": 15,
+          "duration": "5250:00:00",
+          "cost": 291900000000000000000
+        },
+        {
+          "level": 16,
+          "duration": "5600:00:00",
+          "cost": 437900000000000000000
+        },
+        {
+          "level": 17,
+          "duration": "5950:00:00",
+          "cost": 656800000000000000000
+        },
+        {
+          "level": 18,
+          "duration": "6300:00:00",
+          "cost": 985300000000000000000
+        },
+        {
+          "level": 19,
+          "duration": "6650:00:00",
+          "cost": 1.4779e+21
+        },
+        {
+          "level": 20,
+          "duration": "7000:00:00",
+          "cost": 2.2168e+21
+        },
+        {
+          "level": 21,
+          "duration": "7350:00:00",
+          "cost": 3.3253e+21
+        },
+        {
+          "level": 22,
+          "duration": "7700:00:00",
+          "cost": 4.9879e+21
+        },
+        {
+          "level": 23,
+          "duration": "8050:00:00",
+          "cost": 7.4818e+21
+        },
+        {
+          "level": 24,
+          "duration": "8400:00:00",
+          "cost": 1.12227e+22
+        },
+        {
+          "level": 25,
+          "duration": "8750:00:00",
+          "cost": 1.68341e+22
+        },
+        {
+          "level": 26,
+          "duration": "9100:00:00",
+          "cost": 2.52512e+22
+        },
+        {
+          "level": 27,
+          "duration": "9450:00:00",
+          "cost": 3.78768e+22
+        },
+        {
+          "level": 28,
+          "duration": "9800:00:00",
+          "cost": 5.68151e+22
+        },
+        {
+          "level": 29,
+          "duration": "10150:00:00",
+          "cost": 8.52227e+22
+        },
+        {
+          "level": 30,
+          "duration": "10500:00:00",
+          "cost": 1.27834e+23
+        }
+      ]
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0053",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 52,
+        "rawRecord": {
+          "slug": "commander_enemy_health",
+          "name": "Commander Enemy Health",
+          "category": "Enemies",
+          "base": 0,
+          "value": 0.4,
+          "levels": [
+            {
+              "level": 1,
+              "duration": "350:00:00",
+              "cost": 1000000000000000000
+            },
+            {
+              "level": 2,
+              "duration": "700:00:00",
+              "cost": 1500000000000000000
+            },
+            {
+              "level": 3,
+              "duration": "1050:00:00",
+              "cost": 2300000000000000000
+            },
+            {
+              "level": 4,
+              "duration": "1400:00:00",
+              "cost": 3400000000000000000
+            },
+            {
+              "level": 5,
+              "duration": "1750:00:00",
+              "cost": 5100000000000000000
+            },
+            {
+              "level": 6,
+              "duration": "2100:00:00",
+              "cost": 7600000000000000000
+            },
+            {
+              "level": 7,
+              "duration": "2450:00:00",
+              "cost": 11400000000000000000
+            },
+            {
+              "level": 8,
+              "duration": "2800:00:00",
+              "cost": 17100000000000000000
+            },
+            {
+              "level": 9,
+              "duration": "3150:00:00",
+              "cost": 25600000000000000000
+            },
+            {
+              "level": 10,
+              "duration": "3500:00:00",
+              "cost": 38400000000000000000
+            },
+            {
+              "level": 11,
+              "duration": "3850:00:00",
+              "cost": 57700000000000000000
+            },
+            {
+              "level": 12,
+              "duration": "4200:00:00",
+              "cost": 86500000000000000000
+            },
+            {
+              "level": 13,
+              "duration": "4550:00:00",
+              "cost": 129700000000000000000
+            },
+            {
+              "level": 14,
+              "duration": "4900:00:00",
+              "cost": 194600000000000000000
+            },
+            {
+              "level": 15,
+              "duration": "5250:00:00",
+              "cost": 291900000000000000000
+            },
+            {
+              "level": 16,
+              "duration": "5600:00:00",
+              "cost": 437900000000000000000
+            },
+            {
+              "level": 17,
+              "duration": "5950:00:00",
+              "cost": 656800000000000000000
+            },
+            {
+              "level": 18,
+              "duration": "6300:00:00",
+              "cost": 985300000000000000000
+            },
+            {
+              "level": 19,
+              "duration": "6650:00:00",
+              "cost": 1.4779e+21
+            },
+            {
+              "level": 20,
+              "duration": "7000:00:00",
+              "cost": 2.2168e+21
+            },
+            {
+              "level": 21,
+              "duration": "7350:00:00",
+              "cost": 3.3253e+21
+            },
+            {
+              "level": 22,
+              "duration": "7700:00:00",
+              "cost": 4.9879e+21
+            },
+            {
+              "level": 23,
+              "duration": "8050:00:00",
+              "cost": 7.4818e+21
+            },
+            {
+              "level": 24,
+              "duration": "8400:00:00",
+              "cost": 1.12227e+22
+            },
+            {
+              "level": 25,
+              "duration": "8750:00:00",
+              "cost": 1.68341e+22
+            },
+            {
+              "level": 26,
+              "duration": "9100:00:00",
+              "cost": 2.52512e+22
+            },
+            {
+              "level": 27,
+              "duration": "9450:00:00",
+              "cost": 3.78768e+22
+            },
+            {
+              "level": 28,
+              "duration": "9800:00:00",
+              "cost": 5.68151e+22
+            },
+            {
+              "level": 29,
+              "duration": "10150:00:00",
+              "cost": 8.52227e+22
+            },
+            {
+              "level": 30,
+              "duration": "10500:00:00",
+              "cost": 1.27834e+23
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0053",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 52,
+        "rawRecord": {
+          "slug": "commander_enemy_health",
+          "name": "Commander Enemy Health",
+          "category": "Enemies",
+          "base": 0,
+          "value": 0.4,
+          "levels": [
+            {
+              "level": 1,
+              "duration": "350:00:00",
+              "cost": 1000000000000000000
+            },
+            {
+              "level": 2,
+              "duration": "700:00:00",
+              "cost": 1500000000000000000
+            },
+            {
+              "level": 3,
+              "duration": "1050:00:00",
+              "cost": 2300000000000000000
+            },
+            {
+              "level": 4,
+              "duration": "1400:00:00",
+              "cost": 3400000000000000000
+            },
+            {
+              "level": 5,
+              "duration": "1750:00:00",
+              "cost": 5100000000000000000
+            },
+            {
+              "level": 6,
+              "duration": "2100:00:00",
+              "cost": 7600000000000000000
+            },
+            {
+              "level": 7,
+              "duration": "2450:00:00",
+              "cost": 11400000000000000000
+            },
+            {
+              "level": 8,
+              "duration": "2800:00:00",
+              "cost": 17100000000000000000
+            },
+            {
+              "level": 9,
+              "duration": "3150:00:00",
+              "cost": 25600000000000000000
+            },
+            {
+              "level": 10,
+              "duration": "3500:00:00",
+              "cost": 38400000000000000000
+            },
+            {
+              "level": 11,
+              "duration": "3850:00:00",
+              "cost": 57700000000000000000
+            },
+            {
+              "level": 12,
+              "duration": "4200:00:00",
+              "cost": 86500000000000000000
+            },
+            {
+              "level": 13,
+              "duration": "4550:00:00",
+              "cost": 129700000000000000000
+            },
+            {
+              "level": 14,
+              "duration": "4900:00:00",
+              "cost": 194600000000000000000
+            },
+            {
+              "level": 15,
+              "duration": "5250:00:00",
+              "cost": 291900000000000000000
+            },
+            {
+              "level": 16,
+              "duration": "5600:00:00",
+              "cost": 437900000000000000000
+            },
+            {
+              "level": 17,
+              "duration": "5950:00:00",
+              "cost": 656800000000000000000
+            },
+            {
+              "level": 18,
+              "duration": "6300:00:00",
+              "cost": 985300000000000000000
+            },
+            {
+              "level": 19,
+              "duration": "6650:00:00",
+              "cost": 1.4779e+21
+            },
+            {
+              "level": 20,
+              "duration": "7000:00:00",
+              "cost": 2.2168e+21
+            },
+            {
+              "level": 21,
+              "duration": "7350:00:00",
+              "cost": 3.3253e+21
+            },
+            {
+              "level": 22,
+              "duration": "7700:00:00",
+              "cost": 4.9879e+21
+            },
+            {
+              "level": 23,
+              "duration": "8050:00:00",
+              "cost": 7.4818e+21
+            },
+            {
+              "level": 24,
+              "duration": "8400:00:00",
+              "cost": 1.12227e+22
+            },
+            {
+              "level": 25,
+              "duration": "8750:00:00",
+              "cost": 1.68341e+22
+            },
+            {
+              "level": 26,
+              "duration": "9100:00:00",
+              "cost": 2.52512e+22
+            },
+            {
+              "level": 27,
+              "duration": "9450:00:00",
+              "cost": 3.78768e+22
+            },
+            {
+              "level": 28,
+              "duration": "9800:00:00",
+              "cost": 5.68151e+22
+            },
+            {
+              "level": 29,
+              "duration": "10150:00:00",
+              "cost": 8.52227e+22
+            },
+            {
+              "level": 30,
+              "duration": "10500:00:00",
+              "cost": 1.27834e+23
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Reviewed as a source-catalog record only. Approval does not verify live-game mechanics, current applicability, or community-sheet values.",
+      "claimId": "CLM-D08-SDK-LAB-commander_enemy_health",
+      "domain": "research",
+      "subject": "lab.catalog.commander_enemy_health",
+      "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Commander Enemy Health\" (slug \"commander_enemy_health\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 52; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

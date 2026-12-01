@@ -1,0 +1,1674 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T05:26:38.495Z",
+  "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 25,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-coins_kill_bonus",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-coins_kill_bonus.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-coins_kill_bonus",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.coins_kill_bonus",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Coins / Kill Bonus\" (slug \"coins_kill_bonus\", category \"Utility\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "f9bd918611453825dbb09b9054eb3b2c0ea97995e1489b9ab50a5b3089328903"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9143,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cash_bonus",
+            "subject": "lab.catalog.cash_bonus",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cash Bonus\" (slug \"cash_bonus\", category \"Utility\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8611,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cash_wave",
+            "subject": "lab.catalog.cash_wave",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cash / Wave\" (slug \"cash_wave\", category \"Utility\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-attack_speed",
+            "subject": "lab.catalog.attack_speed",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed\" (slug \"attack_speed\", category \"Attack\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 55
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-coins_per_wave",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-coins_per_wave.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-coins_per_wave",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.coins_per_wave",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Coins / Wave\" (slug \"coins_per_wave\", category \"Utility\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "993ee45ecd196818ff77e179bf0d1dd12f540993f545947d5d8940723ce720b7"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9412,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cash_wave",
+            "subject": "lab.catalog.cash_wave",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cash / Wave\" (slug \"cash_wave\", category \"Utility\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9143,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-coins_kill_bonus",
+            "subject": "lab.catalog.coins_kill_bonus",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Coins / Kill Bonus\" (slug \"coins_kill_bonus\", category \"Utility\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8857,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cash_bonus",
+            "subject": "lab.catalog.cash_bonus",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cash Bonus\" (slug \"cash_bonus\", category \"Utility\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-attack_speed",
+            "subject": "lab.catalog.attack_speed",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed\" (slug \"attack_speed\", category \"Attack\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 56
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-commander_enemy_health",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-commander_enemy_health.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-commander_enemy_health",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.commander_enemy_health",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Commander Enemy Health\" (slug \"commander_enemy_health\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "308afacec78dfe66cc6c76efae377175c2faba13d9d5f304ab665bedf648757f"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9143,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-boss_health",
+            "subject": "lab.catalog.boss_health",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Boss Health\" (slug \"boss_health\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8611,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-boss_attack",
+            "subject": "lab.catalog.boss_attack",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Boss Attack\" (slug \"boss_attack\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 55
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-common_drop_chance",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-common_drop_chance.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-common_drop_chance",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.common_drop_chance",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Common Drop Chance\" (slug \"common_drop_chance\", category \"Modules\") with 10 level rows through level 10. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "500c88213d6d348be5da248f99d9dc513c123b1e9c1ee2b6a009ba8d558b1017"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 56
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-common_enemy_attack",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-common_enemy_attack.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-common_enemy_attack",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.common_enemy_attack",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Basic Enemy Attack\" (slug \"common_enemy_attack\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "5cfd56fb779ba6b8a2130ae6467781f8c70cad78c1e79f6afe7acba26e7cc736"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-boss_attack",
+            "subject": "lab.catalog.boss_attack",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Boss Attack\" (slug \"boss_attack\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8649,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-commander_enemy_health",
+            "subject": "lab.catalog.commander_enemy_health",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Commander Enemy Health\" (slug \"commander_enemy_health\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8378,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-boss_health",
+            "subject": "lab.catalog.boss_health",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Boss Health\" (slug \"boss_health\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 57
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-common_enemy_health",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-common_enemy_health.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-common_enemy_health",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.common_enemy_health",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Basic Enemy Health\" (slug \"common_enemy_health\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "5327522f45b62721273fa4a88108aee186c7bd660b4ae7e9046db2f557a8bee4"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-common_enemy_attack",
+            "subject": "lab.catalog.common_enemy_attack",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Basic Enemy Attack\" (slug \"common_enemy_attack\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9167,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-commander_enemy_health",
+            "subject": "lab.catalog.commander_enemy_health",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Commander Enemy Health\" (slug \"commander_enemy_health\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-boss_health",
+            "subject": "lab.catalog.boss_health",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Boss Health\" (slug \"boss_health\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8378,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-boss_attack",
+            "subject": "lab.catalog.boss_attack",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Boss Attack\" (slug \"boss_attack\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 58
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-core_effect_bans",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-core_effect_bans.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-core_effect_bans",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.core_effect_bans",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Core Effect Bans\" (slug \"core_effect_bans\", category \"Modules\") with 7 level rows through level 7. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "e717d0eedf70700ccd73dc3a14f6c9979629f0fb047df59fac5663d5dd54454d"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 59
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-critical_chance_mastery",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-critical_chance_mastery.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-critical_chance_mastery",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.critical_chance_mastery",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Critical Chance Mastery\" (slug \"critical_chance_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "203d78c57c3c547605dff73517d5e8df0b7604549157ff1c7db3ac863e8dcc1f"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cash_mastery",
+            "subject": "lab.catalog.cash_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cash Mastery\" (slug \"cash_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cells_mastery",
+            "subject": "lab.catalog.cells_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cells Mastery\" (slug \"cells_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-coins_mastery",
+            "subject": "lab.catalog.coins_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Coins Mastery\" (slug \"coins_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-attack_speed_mastery",
+            "subject": "lab.catalog.attack_speed_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed Mastery\" (slug \"attack_speed_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-berserker_mastery",
+            "subject": "lab.catalog.berserker_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Berzerker Mastery\" (slug \"berserker_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8718,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-area_of_effect_mastery",
+            "subject": "lab.catalog.area_of_effect_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Area of Effect Mastery\" (slug \"area_of_effect_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 57
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-critical_coin_mastery",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-critical_coin_mastery.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-critical_coin_mastery",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.critical_coin_mastery",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Critical Coin Mastery\" (slug \"critical_coin_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "7664c4e5c657d97d4a484a253277c7b3d11b537460a02fe87f0f9ae6e9997175"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9722,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-critical_chance_mastery",
+            "subject": "lab.catalog.critical_chance_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Critical Chance Mastery\" (slug \"critical_chance_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cash_mastery",
+            "subject": "lab.catalog.cash_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cash Mastery\" (slug \"cash_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cells_mastery",
+            "subject": "lab.catalog.cells_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cells Mastery\" (slug \"cells_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-coins_mastery",
+            "subject": "lab.catalog.coins_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Coins Mastery\" (slug \"coins_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-attack_speed_mastery",
+            "subject": "lab.catalog.attack_speed_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed Mastery\" (slug \"attack_speed_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-berserker_mastery",
+            "subject": "lab.catalog.berserker_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Berzerker Mastery\" (slug \"berserker_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-area_of_effect_mastery",
+            "subject": "lab.catalog.area_of_effect_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Area of Effect Mastery\" (slug \"area_of_effect_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 58
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-critical_factor",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-critical_factor.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-critical_factor",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.critical_factor",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Critical Factor\" (slug \"critical_factor\", category \"Attack\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "bb38707dcfcf48d7e9df3c696afa142fac4455fa40b30209ede39c9889defa46"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9118,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-attack_speed",
+            "subject": "lab.catalog.attack_speed",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed\" (slug \"attack_speed\", category \"Attack\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cash_bonus",
+            "subject": "lab.catalog.cash_bonus",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cash Bonus\" (slug \"cash_bonus\", category \"Utility\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cash_wave",
+            "subject": "lab.catalog.cash_wave",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cash / Wave\" (slug \"cash_wave\", category \"Utility\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-coins_per_wave",
+            "subject": "lab.catalog.coins_per_wave",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Coins / Wave\" (slug \"coins_per_wave\", category \"Utility\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 62
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-daily_mission_shards",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-daily_mission_shards.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-daily_mission_shards",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.daily_mission_shards",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Daily Mission Shards\" (slug \"daily_mission_shards\", category \"Modules\") with 50 level rows through level 50. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "a0d1d01731beb68182f0eff790f86204f3bb489894a58a530fe1753437ad255a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 63
+      }
+    },
+    {
+      "index": 11,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-damage",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-damage.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-damage",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.damage",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Damage\" (slug \"damage\", category \"Attack\") with 100 level rows through level 100. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "086836f0312b66c17d02b562dda4fe494c25baa3579553442c2dc2ff5676c05b"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 64
+      }
+    },
+    {
+      "index": 12,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-damage_mastery",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-damage_mastery.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-damage_mastery",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.damage_mastery",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Damage Mastery\" (slug \"damage_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "2c9d66b657256185b287b0b57e6724a46c101e12f086faa41f1d8a2666a8d2d6"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cash_mastery",
+            "subject": "lab.catalog.cash_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cash Mastery\" (slug \"cash_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cells_mastery",
+            "subject": "lab.catalog.cells_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cells Mastery\" (slug \"cells_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-coins_mastery",
+            "subject": "lab.catalog.coins_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Coins Mastery\" (slug \"coins_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-critical_coin_mastery",
+            "subject": "lab.catalog.critical_coin_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Critical Coin Mastery\" (slug \"critical_coin_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-attack_speed_mastery",
+            "subject": "lab.catalog.attack_speed_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed Mastery\" (slug \"attack_speed_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-berserker_mastery",
+            "subject": "lab.catalog.berserker_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Berzerker Mastery\" (slug \"berserker_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-critical_chance_mastery",
+            "subject": "lab.catalog.critical_chance_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Critical Chance Mastery\" (slug \"critical_chance_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-area_of_effect_mastery",
+            "subject": "lab.catalog.area_of_effect_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Area of Effect Mastery\" (slug \"area_of_effect_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 62
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-damage_meter",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-damage_meter.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-damage_meter",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.damage_meter",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Damage / Meter\" (slug \"damage_meter\", category \"Attack\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "d8e245ee14208b8a1c4e0e08deff2df50fc85c815091c57212dc1fcca63744b1"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9118,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-attack_speed",
+            "subject": "lab.catalog.attack_speed",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed\" (slug \"attack_speed\", category \"Attack\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8857,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-critical_factor",
+            "subject": "lab.catalog.critical_factor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Critical Factor\" (slug \"critical_factor\", category \"Attack\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cash_bonus",
+            "subject": "lab.catalog.cash_bonus",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cash Bonus\" (slug \"cash_bonus\", category \"Utility\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cash_wave",
+            "subject": "lab.catalog.cash_wave",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cash / Wave\" (slug \"cash_wave\", category \"Utility\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8333,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-coins_per_wave",
+            "subject": "lab.catalog.coins_per_wave",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Coins / Wave\" (slug \"coins_per_wave\", category \"Utility\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 66
+      }
+    },
+    {
+      "index": 14,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-death_defy_down",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-death_defy_down.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-death_defy_down",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.death_defy_down",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Death Defy Down\" (slug \"death_defy_down\", category \"Battle Condition (Durations/Reductions)\") with 10 level rows through level 10. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "2a322d94a18883210c4aed9485104046f50ef62f79615ce4c8e4561a917b7708"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 64
+      }
+    },
+    {
+      "index": 15,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-death_ray_mastery",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-death_ray_mastery.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-death_ray_mastery",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.death_ray_mastery",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Death Ray Mastery\" (slug \"death_ray_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "8e40116906e77d94619ee86f9d3a2f4c8264a6d2dc8cfd38b25ef10bf1a7b235"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cash_mastery",
+            "subject": "lab.catalog.cash_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cash Mastery\" (slug \"cash_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cells_mastery",
+            "subject": "lab.catalog.cells_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cells Mastery\" (slug \"cells_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-coins_mastery",
+            "subject": "lab.catalog.coins_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Coins Mastery\" (slug \"coins_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-critical_coin_mastery",
+            "subject": "lab.catalog.critical_coin_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Critical Coin Mastery\" (slug \"critical_coin_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-damage_mastery",
+            "subject": "lab.catalog.damage_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Damage Mastery\" (slug \"damage_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-attack_speed_mastery",
+            "subject": "lab.catalog.attack_speed_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed Mastery\" (slug \"attack_speed_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-berserker_mastery",
+            "subject": "lab.catalog.berserker_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Berzerker Mastery\" (slug \"berserker_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-critical_chance_mastery",
+            "subject": "lab.catalog.critical_chance_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Critical Chance Mastery\" (slug \"critical_chance_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8718,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-area_of_effect_mastery",
+            "subject": "lab.catalog.area_of_effect_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Area of Effect Mastery\" (slug \"area_of_effect_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 65
+      }
+    },
+    {
+      "index": 16,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-death_ray_resistance",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-death_ray_resistance.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-death_ray_resistance",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.death_ray_resistance",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Death Ray Resistance\" (slug \"death_ray_resistance\", category \"Battle Condition (Resistances)\") with 20 level rows through level 20. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "65db3998bc298b2103acf9c22928e5a4b890e2751d96ce583fb61e7ff733236f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 66
+      }
+    },
+    {
+      "index": 17,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-death_wave_armor_stripping",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-death_wave_armor_stripping.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-death_wave_armor_stripping",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.death_wave_armor_stripping",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Death Wave Armor Stripping\" (slug \"death_wave_armor_stripping\", category \"Ultimate Weapon\") with 10 level rows through level 10. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "0006224000dc40b6f184ffaeb001e01848817127ca1d85e64054c3abbb4b0aff"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-black_hole_damage",
+            "subject": "lab.catalog.black_hole_damage",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Black Hole Damage\" (slug \"black_hole_damage\", category \"Ultimate Weapon\") with 10 level rows through level 10. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 70
+      }
+    },
+    {
+      "index": 18,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-death_wave_cells_bonus",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-death_wave_cells_bonus.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-death_wave_cells_bonus",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.death_wave_cells_bonus",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Death Wave Cells Bonus\" (slug \"death_wave_cells_bonus\", category \"Ultimate Weapon\") with 20 level rows through level 20. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "47b7dc3492748ca61e6069cb6905c9ee8094e6088e244a40c4f478facdf31c6c"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8684,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-black_hole_coin_bonus",
+            "subject": "lab.catalog.black_hole_coin_bonus",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Black Hole Coin Bonus\" (slug \"black_hole_coin_bonus\", category \"Ultimate Weapon\") with 20 level rows through level 20. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-chrono_field_range",
+            "subject": "lab.catalog.chrono_field_range",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Chrono Field Range\" (slug \"chrono_field_range\", category \"Ultimate Weapon\") with 20 level rows through level 20. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 71
+      }
+    },
+    {
+      "index": 19,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-death_wave_coin_bonus",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-death_wave_coin_bonus.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-death_wave_coin_bonus",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.death_wave_coin_bonus",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Death Wave Coin Bonus\" (slug \"death_wave_coin_bonus\", category \"Ultimate Weapon\") with 20 level rows through level 20. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "642d0b06c1b337d5bbb1afa6859b5dad30ff9f06b8ef374f94a2bb6dfdc32c3b"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9722,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-death_wave_cells_bonus",
+            "subject": "lab.catalog.death_wave_cells_bonus",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Death Wave Cells Bonus\" (slug \"death_wave_cells_bonus\", category \"Ultimate Weapon\") with 20 level rows through level 20. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8919,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-black_hole_coin_bonus",
+            "subject": "lab.catalog.black_hole_coin_bonus",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Black Hole Coin Bonus\" (slug \"black_hole_coin_bonus\", category \"Ultimate Weapon\") with 20 level rows through level 20. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8421,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-chrono_field_range",
+            "subject": "lab.catalog.chrono_field_range",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Chrono Field Range\" (slug \"chrono_field_range\", category \"Ultimate Weapon\") with 20 level rows through level 20. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 72
+      }
+    },
+    {
+      "index": 20,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-death_wave_damage_amplifier",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-death_wave_damage_amplifier.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-death_wave_damage_amplifier",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.death_wave_damage_amplifier",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Death Wave Damage Amplifier\" (slug \"death_wave_damage_amplifier\", category \"Ultimate Weapon\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "ef5d92fb1ec7224ab50da5027ca101ea3ed4f43f5442cc21bc8b47c96ec3eceb"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8421,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-chain_thunder",
+            "subject": "lab.catalog.chain_thunder",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Chain Thunder\" (slug \"chain_thunder\", category \"Ultimate Weapon\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8421,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-chrono_field_duration",
+            "subject": "lab.catalog.chrono_field_duration",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Chrono Field Duration\" (slug \"chrono_field_duration\", category \"Ultimate Weapon\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-chrono_field_reduction",
+            "subject": "lab.catalog.chrono_field_reduction",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Chrono Field Reduction %\" (slug \"chrono_field_reduction\", category \"Ultimate Weapon\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 73
+      }
+    },
+    {
+      "index": 21,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-death_wave_health",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-death_wave_health.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-death_wave_health",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.death_wave_health",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Death Wave Health\" (slug \"death_wave_health\", category \"Ultimate Weapon\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "e8346545e95b0a7ec401603d5b9d07d67f8d54254984fa5998a91e9b9366818c"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-death_wave_damage_amplifier",
+            "subject": "lab.catalog.death_wave_damage_amplifier",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Death Wave Damage Amplifier\" (slug \"death_wave_damage_amplifier\", category \"Ultimate Weapon\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8649,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-chain_thunder",
+            "subject": "lab.catalog.chain_thunder",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Chain Thunder\" (slug \"chain_thunder\", category \"Ultimate Weapon\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8649,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-chrono_field_duration",
+            "subject": "lab.catalog.chrono_field_duration",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Chrono Field Duration\" (slug \"chrono_field_duration\", category \"Ultimate Weapon\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8421,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-chrono_field_reduction",
+            "subject": "lab.catalog.chrono_field_reduction",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Chrono Field Reduction %\" (slug \"chrono_field_reduction\", category \"Ultimate Weapon\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8378,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-boss_health",
+            "subject": "lab.catalog.boss_health",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Boss Health\" (slug \"boss_health\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-chain_lightning_shock_chance",
+            "subject": "lab.catalog.chain_lightning_shock_chance",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Shock Chance\" (slug \"chain_lightning_shock_chance\", category \"Ultimate Weapon\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 74
+      }
+    },
+    {
+      "index": 22,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-defense",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-defense.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-defense",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.defense",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Defense %\" (slug \"defense\", category \"Defense\") with 50 level rows through level 50. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "6c32f77f806be35f4eb95a5441e31e6de8e6742e5916e41e9e63422eb407aa17"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8571,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-daily_mission_shards",
+            "subject": "lab.catalog.daily_mission_shards",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Daily Mission Shards\" (slug \"daily_mission_shards\", category \"Modules\") with 50 level rows through level 50. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 75
+      }
+    },
+    {
+      "index": 23,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-defense_absolute",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-defense_absolute.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-defense_absolute",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.defense_absolute",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Defense Absolute\" (slug \"defense_absolute\", category \"Defense\") with 100 level rows through level 100. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "dd4f52f4c9092cc429aca4bc82ce026f975ad528fd7d4bc0d1a4a10d9f72a699"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8824,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-damage",
+            "subject": "lab.catalog.damage",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Damage\" (slug \"damage\", category \"Attack\") with 100 level rows through level 100. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 76
+      }
+    },
+    {
+      "index": 24,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-demon_mode_mastery",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-demon_mode_mastery.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-demon_mode_mastery",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.demon_mode_mastery",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Demon Mode Mastery\" (slug \"demon_mode_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "961e51be813d3b8a4bb2a7fd86229b15700b3cc64b75cdaff8ccbc3b3ef7b3b4"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cash_mastery",
+            "subject": "lab.catalog.cash_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cash Mastery\" (slug \"cash_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-cells_mastery",
+            "subject": "lab.catalog.cells_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Cells Mastery\" (slug \"cells_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-coins_mastery",
+            "subject": "lab.catalog.coins_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Coins Mastery\" (slug \"coins_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-critical_coin_mastery",
+            "subject": "lab.catalog.critical_coin_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Critical Coin Mastery\" (slug \"critical_coin_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9189,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-damage_mastery",
+            "subject": "lab.catalog.damage_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Damage Mastery\" (slug \"damage_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-attack_speed_mastery",
+            "subject": "lab.catalog.attack_speed_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed Mastery\" (slug \"attack_speed_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-berserker_mastery",
+            "subject": "lab.catalog.berserker_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Berzerker Mastery\" (slug \"berserker_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-critical_chance_mastery",
+            "subject": "lab.catalog.critical_chance_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Critical Chance Mastery\" (slug \"critical_chance_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-death_ray_mastery",
+            "subject": "lab.catalog.death_ray_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Death Ray Mastery\" (slug \"death_ray_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8718,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-area_of_effect_mastery",
+            "subject": "lab.catalog.area_of_effect_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Area of Effect Mastery\" (slug \"area_of_effect_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 74
+      }
+    }
+  ]
+}
