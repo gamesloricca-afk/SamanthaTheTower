@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-12-01T08:20:56.630Z",
+  "publishedAt": "2026-12-01T08:21:44.676Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
     "created": 25,
@@ -13,217 +13,19 @@
     {
       "index": 0,
       "status": "CREATED",
-      "claimId": "CLM-D10-SDK-080",
+      "claimId": "CLM-D10-SDK-105",
       "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-080.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-105.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-080",
+        "incomingId": "CLM-D10-SDK-105",
         "domainCandidates": [
           "cards-and-masteries"
         ],
-        "subject": "cardMastery.Range.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Range mastery unlock cost of 750 stones.",
+        "subject": "cardMastery.FreeUpgrades.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies FreeUpgrades mastery as not scaling its card's own stat.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "cards-and-masteries": "0cd709abf95b280d934da92c314f06d9ab637ad459a10ffc3f863f105f2cc52d"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-068",
-            "subject": "cardMastery.Damage.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Damage mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-071",
-            "subject": "cardMastery.AttackSpeed.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a AttackSpeed mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-074",
-            "subject": "cardMastery.Health.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Health mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-077",
-            "subject": "cardMastery.HealthRegen.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a HealthRegen mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          }
-        ],
-        "candidateComparisons": 52
-      }
-    },
-    {
-      "index": 1,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-081",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-081.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-081",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.Range.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "dd907b639ad31fadc676fe4e7d194ed9688153d218aa1213df9fb7bcf06543c4"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-069",
-            "subject": "cardMastery.Damage.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-072",
-            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-075",
-            "subject": "cardMastery.Health.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-078",
-            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          }
-        ],
-        "candidateComparisons": 34
-      }
-    },
-    {
-      "index": 2,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-082",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-082.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-082",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.Range.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records rng# as the shorthand for Range mastery.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "b9e2f7bba07d630d451ab5bb9216cbcf2f9d45b9f9f5a472709696b398fe0cd1"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 88
-      }
-    },
-    {
-      "index": 3,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-083",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-083.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-083",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.Cash.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Cash mastery unlock cost of 500 stones.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "15bcc4df6e01fd883a666c179f1b917fe92e6efa9dd684dab1ff74f421f32aa3"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 55
-      }
-    },
-    {
-      "index": 4,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-084",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-084.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-084",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.Cash.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "f7816d4b002d10ecc35e7f887d0d63684d6f0406094641cb1884bdfdb9d997d9"
+          "cards-and-masteries": "a818ac93a35c7ca80d2dc7c80357fad726df2ea21ac448024c5dbacb4cfde572"
         },
         "classification": "POTENTIAL_TEXT_MATCH",
         "action": "REVIEW_POSSIBLE_DUPLICATE",
@@ -239,304 +41,7 @@
             "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-069",
-            "subject": "cardMastery.Damage.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-072",
-            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-075",
-            "subject": "cardMastery.Health.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-078",
-            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          }
-        ],
-        "candidateComparisons": 37
-      }
-    },
-    {
-      "index": 5,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-085",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-085.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-085",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.Cash.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cash# as the shorthand for Cash mastery.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "aeaaeaf150b850c58236ffb1d195e0b63c7a19fbbcea2d76f69262cf3c174bc5"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8667,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-073",
-            "subject": "cardMastery.AttackSpeed.shorthand",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records as# as the shorthand for AttackSpeed mastery.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          }
-        ],
-        "candidateComparisons": 91
-      }
-    },
-    {
-      "index": 6,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-086",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-086.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-086",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.Coins.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Coins mastery unlock cost of 1250 stones.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "98ed0e5f16bd3411f9a44eea63121e85b2f16d681a776b83dcb5c066e8bb26e4"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 59
-      }
-    },
-    {
-      "index": 7,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-087",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-087.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-087",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.Coins.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "3cb7112225f4e5f285a26c6cdbb6ae5a44e0d61e2a6dbb471faeb0d9d054af46"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8947,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-069",
-            "subject": "cardMastery.Damage.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8947,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-072",
-            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8947,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-075",
-            "subject": "cardMastery.Health.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8947,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-078",
-            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-081",
-            "subject": "cardMastery.Range.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-084",
-            "subject": "cardMastery.Cash.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 41
-      }
-    },
-    {
-      "index": 8,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-088",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-088.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-088",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.Coins.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records coin# as the shorthand for Coins mastery.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "efcd43c44bda99f57d5dfa5706f79112471cd2f875e36c87e7f0947a0bc05598"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 94
-      }
-    },
-    {
-      "index": 9,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-089",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-089.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-089",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.SlowAura.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a SlowAura mastery unlock cost of 1000 stones.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "5a91047be43e505aafa71a36c9c649dcc787cd7408e41a5a27129709bf18bf4e"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 95
-      }
-    },
-    {
-      "index": 10,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-090",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-090.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-090",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.SlowAura.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SlowAura mastery as not scaling its card's own stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "a51643b0c6062048ff92e993346c6ee46a93c49f5d2de46128f5df8e9b26159a"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-081",
-            "subject": "cardMastery.Range.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
           },
           {
             "matchType": "POTENTIAL_TEXT_MATCH",
@@ -549,234 +54,7 @@
             "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-069",
-            "subject": "cardMastery.Damage.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-072",
-            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-075",
-            "subject": "cardMastery.Health.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-078",
-            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-087",
-            "subject": "cardMastery.Coins.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 42
-      }
-    },
-    {
-      "index": 11,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-091",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-091.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-091",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.SlowAura.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records sa# as the shorthand for SlowAura mastery.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "8b5746b33fee92fac2f916798a5a3e7b00c0cac4b1b098b9903415f81a386e08"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 97
-      }
-    },
-    {
-      "index": 12,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-092",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-092.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-092",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.CriticalChance.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a CriticalChance mastery unlock cost of 750 stones.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "876ceff7054445dd7f4b64931423ec6fdfce7b24eec282f63029dd58318d443d"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-068",
-            "subject": "cardMastery.Damage.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Damage mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-071",
-            "subject": "cardMastery.AttackSpeed.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a AttackSpeed mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-074",
-            "subject": "cardMastery.Health.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Health mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-077",
-            "subject": "cardMastery.HealthRegen.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a HealthRegen mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-080",
-            "subject": "cardMastery.Range.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Range mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 65
-      }
-    },
-    {
-      "index": 13,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-093",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-093.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-093",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.CriticalChance.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalChance mastery as not scaling its card's own stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "792c6295f8a786a1e246b4b1e14a7cc1778f6e71957c05dece2457c2db600e6e"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-081",
-            "subject": "cardMastery.Range.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-084",
-            "subject": "cardMastery.Cash.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
           },
           {
             "matchType": "POTENTIAL_TEXT_MATCH",
@@ -789,195 +67,7 @@
             "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SlowAura mastery as not scaling its card's own stat.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-069",
-            "subject": "cardMastery.Damage.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-072",
-            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-075",
-            "subject": "cardMastery.Health.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-078",
-            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-087",
-            "subject": "cardMastery.Coins.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 45
-      }
-    },
-    {
-      "index": 14,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-094",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-094.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-094",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.CriticalChance.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records cc# as the shorthand for CriticalChance mastery.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "a561b60756c9fb3fc81a4c9e07e1ae2d7a8116a25341740cc322ee6fafa6320c"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 100
-      }
-    },
-    {
-      "index": 15,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-095",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-095.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-095",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.EnemyBalance.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a EnemyBalance mastery unlock cost of 1000 stones.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "45274d3c66f810fba2ce83e9e6feba83167d72524bd186e2dd015fb7bd458e29"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-089",
-            "subject": "cardMastery.SlowAura.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a SlowAura mastery unlock cost of 1000 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 68
-      }
-    },
-    {
-      "index": 16,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-096",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-096.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-096",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.EnemyBalance.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies EnemyBalance mastery as not scaling its card's own stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "ef15fee6af6b9d76cba853dfd48bb14d0db106e193661daf3e8462507f4d544b"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-081",
-            "subject": "cardMastery.Range.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-084",
-            "subject": "cardMastery.Cash.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-090",
-            "subject": "cardMastery.SlowAura.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SlowAura mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
           },
           {
             "matchType": "POTENTIAL_TEXT_MATCH",
@@ -990,500 +80,7 @@
             "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalChance mastery as not scaling its card's own stat.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-069",
-            "subject": "cardMastery.Damage.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-072",
-            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-075",
-            "subject": "cardMastery.Health.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-078",
-            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-087",
-            "subject": "cardMastery.Coins.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 48
-      }
-    },
-    {
-      "index": 17,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-097",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-097.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-097",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.EnemyBalance.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records eb# as the shorthand for EnemyBalance mastery.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "3faa16533864379126189de1f7ab2e3362d58a7c771dec0c9587ea33da338590"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 103
-      }
-    },
-    {
-      "index": 18,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-098",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-098.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-098",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.ExtraDefense.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a ExtraDefense mastery unlock cost of 1000 stones.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "fd921ebe5055c296f233801fb1c96f6546db48aa3fd9373efe9af48ce9910ca6"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-089",
-            "subject": "cardMastery.SlowAura.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a SlowAura mastery unlock cost of 1000 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-095",
-            "subject": "cardMastery.EnemyBalance.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a EnemyBalance mastery unlock cost of 1000 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 71
-      }
-    },
-    {
-      "index": 19,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-099",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-099.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-099",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.ExtraDefense.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraDefense mastery as scaling its card's own stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "507ee5f1909372521407796c7bb6e88e0ecfa5c8c480ca18a57e335496789be2"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8947,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-069",
-            "subject": "cardMastery.Damage.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8947,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-072",
-            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8947,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-075",
-            "subject": "cardMastery.Health.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8947,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-078",
-            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8947,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-087",
-            "subject": "cardMastery.Coins.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-081",
-            "subject": "cardMastery.Range.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-084",
-            "subject": "cardMastery.Cash.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-090",
-            "subject": "cardMastery.SlowAura.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SlowAura mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-093",
-            "subject": "cardMastery.CriticalChance.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalChance mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.85,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-096",
-            "subject": "cardMastery.EnemyBalance.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies EnemyBalance mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 51
-      }
-    },
-    {
-      "index": 20,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-100",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-100.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-100",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.ExtraDefense.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records ed# as the shorthand for ExtraDefense mastery.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "6a1382db55d66a6843538f45709214a064a7321988f892a3bef58f904eda8575"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 106
-      }
-    },
-    {
-      "index": 21,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-101",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-101.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-101",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.Fortress.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Fortress mastery unlock cost of 750 stones.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "8c20a59d4fa44574dbb1c53682327d9a6ab51700525868b3e4527873f1f008fa"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-068",
-            "subject": "cardMastery.Damage.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Damage mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-071",
-            "subject": "cardMastery.AttackSpeed.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a AttackSpeed mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-074",
-            "subject": "cardMastery.Health.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Health mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-077",
-            "subject": "cardMastery.HealthRegen.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a HealthRegen mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "CANONICAL"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-080",
-            "subject": "cardMastery.Range.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Range mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.8889,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-092",
-            "subject": "cardMastery.CriticalChance.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a CriticalChance mastery unlock cost of 750 stones.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          }
-        ],
-        "candidateComparisons": 73
-      }
-    },
-    {
-      "index": 22,
-      "status": "CREATED",
-      "claimId": "CLM-D10-SDK-102",
-      "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-102.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-102",
-        "domainCandidates": [
-          "cards-and-masteries"
-        ],
-        "subject": "cardMastery.Fortress.scalesOwnCardStat",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Fortress mastery as not scaling its card's own stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "cards-and-masteries": "455e75a0ec5e2259d1c02d9bfb68e0a33221ba401f67a95c623bb16cdbb6c988"
-        },
-        "classification": "POTENTIAL_TEXT_MATCH",
-        "action": "REVIEW_POSSIBLE_DUPLICATE",
-        "matches": [
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-081",
-            "subject": "cardMastery.Range.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-084",
-            "subject": "cardMastery.Cash.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-090",
-            "subject": "cardMastery.SlowAura.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SlowAura mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
-          },
-          {
-            "matchType": "POTENTIAL_TEXT_MATCH",
-            "score": 0.9,
-            "sharedDomains": [
-              "cards-and-masteries"
-            ],
-            "claimId": "CLM-D10-SDK-093",
-            "subject": "cardMastery.CriticalChance.scalesOwnCardStat",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalChance mastery as not scaling its card's own stat.",
-            "gameVersion": null,
-            "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
           },
           {
             "matchType": "POTENTIAL_TEXT_MATCH",
@@ -1496,7 +93,20 @@
             "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies EnemyBalance mastery as not scaling its card's own stat.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-102",
+            "subject": "cardMastery.Fortress.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Fortress mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
           },
           {
             "matchType": "POTENTIAL_TEXT_MATCH",
@@ -1561,7 +171,7 @@
             "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
+            "origin": "CANONICAL"
           },
           {
             "matchType": "POTENTIAL_TEXT_MATCH",
@@ -1574,51 +184,51 @@
             "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraDefense mastery as scaling its card's own stat.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
-            "origin": "INCOMING_BATCH"
+            "origin": "CANONICAL"
           }
         ],
-        "candidateComparisons": 55
+        "candidateComparisons": 57
       }
     },
     {
-      "index": 23,
+      "index": 1,
       "status": "CREATED",
-      "claimId": "CLM-D10-SDK-103",
+      "claimId": "CLM-D10-SDK-106",
       "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-103.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-106.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-103",
+        "incomingId": "CLM-D10-SDK-106",
         "domainCandidates": [
           "cards-and-masteries"
         ],
-        "subject": "cardMastery.Fortress.shorthand",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records fort# as the shorthand for Fortress mastery.",
+        "subject": "cardMastery.FreeUpgrades.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records fu# as the shorthand for FreeUpgrades mastery.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "cards-and-masteries": "8d6d28682d4944d450beb152d657272f106177b783b178d19635eddb4d58d05b"
+          "cards-and-masteries": "fde974caefa1e7e7cb5b964cbf2ccf40b962e2f907945a8bd405cee4bb609808"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 109
+        "candidateComparisons": 112
       }
     },
     {
-      "index": 24,
+      "index": 2,
       "status": "CREATED",
-      "claimId": "CLM-D10-SDK-104",
+      "claimId": "CLM-D10-SDK-107",
       "domain": "cards-and-masteries",
-      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-104.json",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-107.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D10-SDK-104",
+        "incomingId": "CLM-D10-SDK-107",
         "domainCandidates": [
           "cards-and-masteries"
         ],
-        "subject": "cardMastery.FreeUpgrades.stoneCost",
-        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a FreeUpgrades mastery unlock cost of 500 stones.",
+        "subject": "cardMastery.ExtraOrb.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a ExtraOrb mastery unlock cost of 750 stones.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "cards-and-masteries": "54247394940441d9657cfea1f2a880eb598c166a4827dd6effb1d79ff14ea837"
+          "cards-and-masteries": "187e546fcff842719f91e8a34e3ef47c4d2361b844ae54aa1382b7403c1bf4c7"
         },
         "classification": "POTENTIAL_TEXT_MATCH",
         "action": "REVIEW_POSSIBLE_DUPLICATE",
@@ -1629,15 +239,2707 @@
             "sharedDomains": [
               "cards-and-masteries"
             ],
-            "claimId": "CLM-D10-SDK-083",
-            "subject": "cardMastery.Cash.stoneCost",
-            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Cash mastery unlock cost of 500 stones.",
+            "claimId": "CLM-D10-SDK-068",
+            "subject": "cardMastery.Damage.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Damage mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-071",
+            "subject": "cardMastery.AttackSpeed.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a AttackSpeed mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-074",
+            "subject": "cardMastery.Health.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Health mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-077",
+            "subject": "cardMastery.HealthRegen.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a HealthRegen mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-080",
+            "subject": "cardMastery.Range.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Range mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-092",
+            "subject": "cardMastery.CriticalChance.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a CriticalChance mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-101",
+            "subject": "cardMastery.Fortress.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Fortress mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 79
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-108",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-108.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-108",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.ExtraOrb.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraOrb mastery as not scaling its card's own stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "18aa9b99a0a3e0aa3c1e1e80822d915d85bfd72fb4cfdb504e8fb8a75544dc60"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-081",
+            "subject": "cardMastery.Range.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-084",
+            "subject": "cardMastery.Cash.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-090",
+            "subject": "cardMastery.SlowAura.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SlowAura mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-093",
+            "subject": "cardMastery.CriticalChance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalChance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-096",
+            "subject": "cardMastery.EnemyBalance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies EnemyBalance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-102",
+            "subject": "cardMastery.Fortress.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Fortress mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-105",
+            "subject": "cardMastery.FreeUpgrades.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies FreeUpgrades mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-069",
+            "subject": "cardMastery.Damage.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-072",
+            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-075",
+            "subject": "cardMastery.Health.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-078",
+            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-087",
+            "subject": "cardMastery.Coins.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-099",
+            "subject": "cardMastery.ExtraDefense.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraDefense mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 61
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-109",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-109.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-109",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.ExtraOrb.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records eo# as the shorthand for ExtraOrb mastery.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "85bf49fe446a8b11c7985da85426b14d48b46e645baaca0ac4bd17f7d1e49d10"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 115
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-110",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-110.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-110",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.PlasmaCannon.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a PlasmaCannon mastery unlock cost of 1250 stones.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "35b1b0cc2e53ad2f94ec895465b10fbd9c2330938368a88a510bf15742e4061a"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-086",
+            "subject": "cardMastery.Coins.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Coins mastery unlock cost of 1250 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 83
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-111",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-111.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-111",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.PlasmaCannon.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies PlasmaCannon mastery as not scaling its card's own stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "051e7b20ecabcd2a9249f73d4c911ae90ea8c97bb46b1acaeb09db98ff752a7c"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-081",
+            "subject": "cardMastery.Range.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-084",
+            "subject": "cardMastery.Cash.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-090",
+            "subject": "cardMastery.SlowAura.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SlowAura mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-093",
+            "subject": "cardMastery.CriticalChance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalChance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-096",
+            "subject": "cardMastery.EnemyBalance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies EnemyBalance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-102",
+            "subject": "cardMastery.Fortress.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Fortress mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-105",
+            "subject": "cardMastery.FreeUpgrades.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies FreeUpgrades mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-108",
+            "subject": "cardMastery.ExtraOrb.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraOrb mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-069",
+            "subject": "cardMastery.Damage.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-072",
+            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-075",
+            "subject": "cardMastery.Health.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-078",
+            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-087",
+            "subject": "cardMastery.Coins.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-099",
+            "subject": "cardMastery.ExtraDefense.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraDefense mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 63
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-112",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-112.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-112",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.PlasmaCannon.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records pc# as the shorthand for PlasmaCannon mastery.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "c9a4ada45d9bee06e86f72e5e60f29d137fdce568a888447a48511a25006e356"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 118
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-113",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-113.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-113",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.CriticalCoin.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a CriticalCoin mastery unlock cost of 1000 stones.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "27fd4b720df952017bc27dfb9f18d44030a3ae734187b2ebaf0c7d9699a7fc59"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-089",
+            "subject": "cardMastery.SlowAura.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a SlowAura mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-095",
+            "subject": "cardMastery.EnemyBalance.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a EnemyBalance mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-098",
+            "subject": "cardMastery.ExtraDefense.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a ExtraDefense mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 86
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-114",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-114.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-114",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.CriticalCoin.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalCoin mastery as not scaling its card's own stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "a82c0d868003e6b81682715d7ba2808de166cded439acb66fbe00368c3a8aa4f"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-081",
+            "subject": "cardMastery.Range.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-084",
+            "subject": "cardMastery.Cash.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-090",
+            "subject": "cardMastery.SlowAura.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SlowAura mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-093",
+            "subject": "cardMastery.CriticalChance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalChance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-096",
+            "subject": "cardMastery.EnemyBalance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies EnemyBalance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-102",
+            "subject": "cardMastery.Fortress.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Fortress mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-105",
+            "subject": "cardMastery.FreeUpgrades.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies FreeUpgrades mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-108",
+            "subject": "cardMastery.ExtraOrb.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraOrb mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-111",
+            "subject": "cardMastery.PlasmaCannon.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies PlasmaCannon mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-069",
+            "subject": "cardMastery.Damage.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-072",
+            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-075",
+            "subject": "cardMastery.Health.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-078",
+            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-087",
+            "subject": "cardMastery.Coins.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-099",
+            "subject": "cardMastery.ExtraDefense.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraDefense mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 66
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-115",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-115.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-115",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.CriticalCoin.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records ccoin# as the shorthand for CriticalCoin mastery.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "ee857d4ac21918e69f71dbff0d693916f17e8fc4c1a050ea0c874945a46eaa61"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 121
+      }
+    },
+    {
+      "index": 11,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-116",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-116.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-116",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.WaveSkip.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a WaveSkip mastery unlock cost of 1000 stones.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "6beb337cd354977bad44eab3b35621ec3f4baa1ad92d7b0f912519591fb8f0a7"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-089",
+            "subject": "cardMastery.SlowAura.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a SlowAura mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-095",
+            "subject": "cardMastery.EnemyBalance.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a EnemyBalance mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-098",
+            "subject": "cardMastery.ExtraDefense.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a ExtraDefense mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-113",
+            "subject": "cardMastery.CriticalCoin.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a CriticalCoin mastery unlock cost of 1000 stones.",
             "gameVersion": null,
             "verificationStatus": "EXTERNAL-UNVERIFIED",
             "origin": "INCOMING_BATCH"
           }
         ],
-        "candidateComparisons": 77
+        "candidateComparisons": 89
+      }
+    },
+    {
+      "index": 12,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-117",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-117.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-117",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.WaveSkip.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies WaveSkip mastery as not scaling its card's own stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "745441db3620a6abf8f30916bb089911c9b6417089f99254c933fc68810a9112"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-081",
+            "subject": "cardMastery.Range.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-084",
+            "subject": "cardMastery.Cash.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-090",
+            "subject": "cardMastery.SlowAura.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SlowAura mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-093",
+            "subject": "cardMastery.CriticalChance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalChance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-096",
+            "subject": "cardMastery.EnemyBalance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies EnemyBalance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-102",
+            "subject": "cardMastery.Fortress.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Fortress mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-105",
+            "subject": "cardMastery.FreeUpgrades.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies FreeUpgrades mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-108",
+            "subject": "cardMastery.ExtraOrb.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraOrb mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-111",
+            "subject": "cardMastery.PlasmaCannon.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies PlasmaCannon mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-114",
+            "subject": "cardMastery.CriticalCoin.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalCoin mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-069",
+            "subject": "cardMastery.Damage.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-072",
+            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-075",
+            "subject": "cardMastery.Health.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-078",
+            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-087",
+            "subject": "cardMastery.Coins.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-099",
+            "subject": "cardMastery.ExtraDefense.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraDefense mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 69
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-118",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-118.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-118",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.WaveSkip.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records ws# as the shorthand for WaveSkip mastery.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "27cba3986cd855ae49182e0d173e0760b1dee5ad67ab5232d160c9143cc01fc2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 124
+      }
+    },
+    {
+      "index": 14,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-119",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-119.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-119",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.IntroSprint.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a IntroSprint mastery unlock cost of 1250 stones.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "215a26c9a919d5a8c2af8cf146341a1522ecfc3434ed58927b7eec46d1c70021"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-086",
+            "subject": "cardMastery.Coins.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Coins mastery unlock cost of 1250 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-110",
+            "subject": "cardMastery.PlasmaCannon.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a PlasmaCannon mastery unlock cost of 1250 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 92
+      }
+    },
+    {
+      "index": 15,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-120",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-120.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-120",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.IntroSprint.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies IntroSprint mastery as not scaling its card's own stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "53cab0444b3596b12103e9d4e28bfbcb119c93fc9893ff490388d64fcf590161"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-081",
+            "subject": "cardMastery.Range.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-084",
+            "subject": "cardMastery.Cash.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-090",
+            "subject": "cardMastery.SlowAura.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SlowAura mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-093",
+            "subject": "cardMastery.CriticalChance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalChance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-096",
+            "subject": "cardMastery.EnemyBalance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies EnemyBalance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-102",
+            "subject": "cardMastery.Fortress.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Fortress mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-105",
+            "subject": "cardMastery.FreeUpgrades.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies FreeUpgrades mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-108",
+            "subject": "cardMastery.ExtraOrb.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraOrb mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-111",
+            "subject": "cardMastery.PlasmaCannon.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies PlasmaCannon mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-114",
+            "subject": "cardMastery.CriticalCoin.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalCoin mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-117",
+            "subject": "cardMastery.WaveSkip.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies WaveSkip mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-069",
+            "subject": "cardMastery.Damage.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-072",
+            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-075",
+            "subject": "cardMastery.Health.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-078",
+            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-087",
+            "subject": "cardMastery.Coins.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-099",
+            "subject": "cardMastery.ExtraDefense.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraDefense mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 72
+      }
+    },
+    {
+      "index": 16,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-121",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-121.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-121",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.IntroSprint.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records is# as the shorthand for IntroSprint mastery.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "e9d538ad53b92d5c32470a5f8d37feeff560904073cb7b42edeb35275d1637ab"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 127
+      }
+    },
+    {
+      "index": 17,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-122",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-122.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-122",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.LandMineStun.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a LandMineStun mastery unlock cost of 1000 stones.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "24e40cf0eab171b7eabdf897052bee4cbc23d340d9a95e3b5f209edcaed59a9e"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-089",
+            "subject": "cardMastery.SlowAura.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a SlowAura mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-095",
+            "subject": "cardMastery.EnemyBalance.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a EnemyBalance mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-098",
+            "subject": "cardMastery.ExtraDefense.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a ExtraDefense mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-113",
+            "subject": "cardMastery.CriticalCoin.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a CriticalCoin mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-116",
+            "subject": "cardMastery.WaveSkip.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a WaveSkip mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 95
+      }
+    },
+    {
+      "index": 18,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-123",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-123.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-123",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.LandMineStun.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies LandMineStun mastery as not scaling its card's own stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "fe4ad09d4817d14ff72f0e5498d8c9654ceaebc25a68b8c96c211369d3dec55a"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-081",
+            "subject": "cardMastery.Range.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-084",
+            "subject": "cardMastery.Cash.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-090",
+            "subject": "cardMastery.SlowAura.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SlowAura mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-093",
+            "subject": "cardMastery.CriticalChance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalChance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-096",
+            "subject": "cardMastery.EnemyBalance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies EnemyBalance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-102",
+            "subject": "cardMastery.Fortress.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Fortress mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-105",
+            "subject": "cardMastery.FreeUpgrades.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies FreeUpgrades mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-108",
+            "subject": "cardMastery.ExtraOrb.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraOrb mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-111",
+            "subject": "cardMastery.PlasmaCannon.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies PlasmaCannon mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-114",
+            "subject": "cardMastery.CriticalCoin.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalCoin mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-117",
+            "subject": "cardMastery.WaveSkip.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies WaveSkip mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-120",
+            "subject": "cardMastery.IntroSprint.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies IntroSprint mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-069",
+            "subject": "cardMastery.Damage.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-072",
+            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-075",
+            "subject": "cardMastery.Health.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-078",
+            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-087",
+            "subject": "cardMastery.Coins.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-099",
+            "subject": "cardMastery.ExtraDefense.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraDefense mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 75
+      }
+    },
+    {
+      "index": 19,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-124",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-124.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-124",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.LandMineStun.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records lms# as the shorthand for LandMineStun mastery.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "840259ea1fe69e841aaf73d884c5ef6f5300c633b91abaf4527d4e3897aef56d"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 130
+      }
+    },
+    {
+      "index": 20,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-125",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-125.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-125",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.PackageChance.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a PackageChance mastery unlock cost of 1000 stones.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "65c02db4821fcc87f0bde568a18b202330d5c404d2c7f1734d506cc2cc5cadbb"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-089",
+            "subject": "cardMastery.SlowAura.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a SlowAura mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-095",
+            "subject": "cardMastery.EnemyBalance.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a EnemyBalance mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-098",
+            "subject": "cardMastery.ExtraDefense.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a ExtraDefense mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-113",
+            "subject": "cardMastery.CriticalCoin.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a CriticalCoin mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-116",
+            "subject": "cardMastery.WaveSkip.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a WaveSkip mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-122",
+            "subject": "cardMastery.LandMineStun.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a LandMineStun mastery unlock cost of 1000 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 98
+      }
+    },
+    {
+      "index": 21,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-126",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-126.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-126",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.PackageChance.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies PackageChance mastery as not scaling its card's own stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "7d2079725408b58cf58e4c72860b983a3bf765a40d9e1ab9d82e76dfe5f89ba2"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-081",
+            "subject": "cardMastery.Range.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-084",
+            "subject": "cardMastery.Cash.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-090",
+            "subject": "cardMastery.SlowAura.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SlowAura mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-093",
+            "subject": "cardMastery.CriticalChance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalChance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-096",
+            "subject": "cardMastery.EnemyBalance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies EnemyBalance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-102",
+            "subject": "cardMastery.Fortress.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Fortress mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-105",
+            "subject": "cardMastery.FreeUpgrades.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies FreeUpgrades mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-108",
+            "subject": "cardMastery.ExtraOrb.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraOrb mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-111",
+            "subject": "cardMastery.PlasmaCannon.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies PlasmaCannon mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-114",
+            "subject": "cardMastery.CriticalCoin.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalCoin mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-117",
+            "subject": "cardMastery.WaveSkip.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies WaveSkip mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-120",
+            "subject": "cardMastery.IntroSprint.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies IntroSprint mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-123",
+            "subject": "cardMastery.LandMineStun.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies LandMineStun mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-069",
+            "subject": "cardMastery.Damage.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-072",
+            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-075",
+            "subject": "cardMastery.Health.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-078",
+            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-087",
+            "subject": "cardMastery.Coins.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-099",
+            "subject": "cardMastery.ExtraDefense.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraDefense mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 78
+      }
+    },
+    {
+      "index": 22,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-127",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-127.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-127",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.PackageChance.shorthand",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records rpc# as the shorthand for PackageChance mastery.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "47b7bb070b2973bcda325882512c03f32a2cfc75d9052c6a6c692287b1b5791c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 133
+      }
+    },
+    {
+      "index": 23,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-128",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-128.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-128",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.DeathRay.stoneCost",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a DeathRay mastery unlock cost of 750 stones.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "8ecf68f489aac1172c311bed67c111347630e041497956a2d34642db0a1a92ac"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-068",
+            "subject": "cardMastery.Damage.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Damage mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-071",
+            "subject": "cardMastery.AttackSpeed.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a AttackSpeed mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-074",
+            "subject": "cardMastery.Health.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Health mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-077",
+            "subject": "cardMastery.HealthRegen.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a HealthRegen mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-080",
+            "subject": "cardMastery.Range.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Range mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-092",
+            "subject": "cardMastery.CriticalChance.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a CriticalChance mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-101",
+            "subject": "cardMastery.Fortress.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a Fortress mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8889,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-107",
+            "subject": "cardMastery.ExtraOrb.stoneCost",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph records a ExtraOrb mastery unlock cost of 750 stones.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 101
+      }
+    },
+    {
+      "index": 24,
+      "status": "CREATED",
+      "claimId": "CLM-D10-SDK-129",
+      "domain": "cards-and-masteries",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/cards-and-masteries/claims/CLM-D10-SDK-129.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D10-SDK-129",
+        "domainCandidates": [
+          "cards-and-masteries"
+        ],
+        "subject": "cardMastery.DeathRay.scalesOwnCardStat",
+        "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies DeathRay mastery as not scaling its card's own stat.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "cards-and-masteries": "3b3799df14ad2ea44a006bff856fa221513ecf83384370344e87746f0538b2b7"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-081",
+            "subject": "cardMastery.Range.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Range mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-084",
+            "subject": "cardMastery.Cash.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Cash mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-090",
+            "subject": "cardMastery.SlowAura.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies SlowAura mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-093",
+            "subject": "cardMastery.CriticalChance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalChance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-096",
+            "subject": "cardMastery.EnemyBalance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies EnemyBalance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-102",
+            "subject": "cardMastery.Fortress.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Fortress mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-105",
+            "subject": "cardMastery.FreeUpgrades.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies FreeUpgrades mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-108",
+            "subject": "cardMastery.ExtraOrb.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraOrb mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-111",
+            "subject": "cardMastery.PlasmaCannon.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies PlasmaCannon mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-114",
+            "subject": "cardMastery.CriticalCoin.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies CriticalCoin mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-117",
+            "subject": "cardMastery.WaveSkip.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies WaveSkip mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-120",
+            "subject": "cardMastery.IntroSprint.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies IntroSprint mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-123",
+            "subject": "cardMastery.LandMineStun.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies LandMineStun mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-126",
+            "subject": "cardMastery.PackageChance.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies PackageChance mastery as not scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-069",
+            "subject": "cardMastery.Damage.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Damage mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-072",
+            "subject": "cardMastery.AttackSpeed.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies AttackSpeed mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-075",
+            "subject": "cardMastery.Health.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Health mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-078",
+            "subject": "cardMastery.HealthRegen.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies HealthRegen mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-087",
+            "subject": "cardMastery.Coins.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies Coins mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.85,
+            "sharedDomains": [
+              "cards-and-masteries"
+            ],
+            "claimId": "CLM-D10-SDK-099",
+            "subject": "cardMastery.ExtraDefense.scalesOwnCardStat",
+            "claim": "The pinned TheTowerSDK 0.14.1 Masteries graph classifies ExtraDefense mastery as scaling its card's own stat.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 81
       }
     }
   ]
