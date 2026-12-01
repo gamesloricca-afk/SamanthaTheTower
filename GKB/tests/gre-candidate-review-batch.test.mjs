@@ -18,10 +18,10 @@ try{
   assert.equal(report.counts.files,2);
   assert.equal(report.counts.ready,1);
   assert.equal(report.counts.needsAttention,1);
-  assert.equal(report.counts.claims,6);
+  assert.equal(report.counts.claims,7);
   assert.equal(report.counts.sources,2);
-  assert.equal(report.counts.evidence,6);
-  assert.equal(report.counts.evidenceLinked,6);
+  assert.equal(report.counts.evidence,7);
+  assert.equal(report.counts.evidenceLinked,7);
   assert.equal(report.counts.evidencePartial,0);
   assert.equal(report.counts.evidenceUnresolved,0);
   const validResult=report.results.find(x=>x.evidenceLinks);

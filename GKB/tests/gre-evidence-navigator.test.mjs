@@ -147,6 +147,7 @@ assert.match(realText, /Inspected commit: 8991fb9bcfbe309b4d41ec17b021886cec825e
 const firstPage = searchEvidence(realIndex, { query: 'v39', limit: 2, offset: 0 });
 const secondPage = searchEvidence(realIndex, { query: 'v39', limit: 2, offset: 2 });
 const thirdPage = searchEvidence(realIndex, { query: 'v39', limit: 2, offset: 4 });
+const fourthPage = searchEvidence(realIndex, { query: 'v39', limit: 2, offset: 6 });
 assert.equal(firstPage.totalMatches, expectedRealClaims);
 assert.equal(firstPage.resultCount, 2);
 assert.equal(firstPage.hasMore, true);
@@ -155,9 +156,12 @@ assert.equal(secondPage.resultCount, 2);
 assert.equal(secondPage.hasMore, true);
 assert.equal(secondPage.nextOffset, 4);
 assert.equal(thirdPage.resultCount, 2);
-assert.equal(thirdPage.hasMore, false);
-assert.equal(thirdPage.nextOffset, null);
-assert.equal(new Set([...firstPage.results, ...secondPage.results, ...thirdPage.results].map(record => record.evidenceId)).size, expectedRealClaims);
+assert.equal(thirdPage.hasMore, true);
+assert.equal(thirdPage.nextOffset, 6);
+assert.equal(fourthPage.resultCount, 1);
+assert.equal(fourthPage.hasMore, false);
+assert.equal(fourthPage.nextOffset, null);
+assert.equal(new Set([...firstPage.results, ...secondPage.results, ...thirdPage.results, ...fourthPage.results].map(record => record.evidenceId)).size, expectedRealClaims);
 
 console.log(JSON.stringify({
   test: 'GRE cross-source evidence navigator',

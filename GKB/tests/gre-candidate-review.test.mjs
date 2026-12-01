@@ -9,7 +9,7 @@ const input=path.resolve(here,'../staging/gre-domain-02-enemies/TestAccount-8991
 const envelope=JSON.parse(fs.readFileSync(input,'utf8'));
 const report=validateGreCandidateEnvelope(envelope);
 assert.notEqual(report.status,'NEEDS_ATTENTION',JSON.stringify(report.issues,null,2));
-assert.equal(report.metrics.claims,6);
+assert.equal(report.metrics.claims,7);
 assert.equal(report.metrics.sources,2);
 assert.equal(report.decisionsCreated,0);
 assert.equal(report.automaticApprovals,0);
