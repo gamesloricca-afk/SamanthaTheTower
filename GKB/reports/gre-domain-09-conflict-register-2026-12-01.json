@@ -53,11 +53,20 @@
         }
       ],
       "evidence": [
-        "The Legendary -> Legendary+ row agrees with the code model.",
-        "The next Legendary+ -> Mythic row does not reconcile: the code model requires one Legendary+ module, while the guide row records four duplicates plus 36 rares.",
-        "The SDK source explicitly says not to reconcile by adjusting either side; no third source resolves the discrepancy."
+        "The pinned code model contains nine merge recipes. In particular, Legendary -> Legendary+ uses one Epic+ same-template fodder; the following Legendary+ -> Mythic step uses one Legendary+ same-type fodder with uniqueOnly=true.",
+        "The community-guide table separately records six rows: Epic -> Legendary (2 duplicates, 0 rares); Legendary -> Legendary+ (2 duplicates, 36 rares); Legendary+ -> Mythic (4 duplicates, 36 rares); Mythic -> Mythic+ (4 duplicates, 108 rares); Mythic+ -> Ancestral (4 duplicates, 180 rares); Ancestral final step (8 duplicates, 180 rares).",
+        "The SDK source comments that the Legendary -> Legendary+ row agrees, but the Legendary+ -> Mythic row does not reconcile: the code model wants one Legendary+ module, described by its helper as eight drawn epics, while the guide records four duplicates plus 36 rares.",
+        "The source explicitly says not to reconcile by adjusting either side; it calls for a third source. The wiki's Merging Modules section confirms the three rarity ceilings but does not provide total costs."
       ],
-      "resolution": "Deferred. No source winner selected. Seventeen module.merge graph assertions remain DEFER pending a canonical conflict record and side-by-side reconciliation."
+      "resolution": "OPEN — retain both source models. The 17 code-model graph assertions are canonical source-scoped records with EXTERNAL-UNVERIFIED status. They do not include or replace the community-guide table. No source winner is selected.",
+      "canonicalConflictRegister": true,
+      "claimLevelConflictMetadata": false,
+      "canonicalCodeModelClaims": [
+        "CLM-D09-SDK-237 through CLM-D09-SDK-253"
+      ],
+      "codeModelPublicationStatus": "PUBLISHED_AS_EXTERNAL_UNVERIFIED",
+      "codeModelSource": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts",
+      "guideSource": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/merge.ts"
     }
   ]
 }
