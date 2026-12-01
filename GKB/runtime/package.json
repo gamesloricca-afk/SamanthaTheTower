@@ -80,7 +80,8 @@
     "test:source-provenance-audit": "node ../tests/source-provenance-audit.test.mjs",
     "audit:source-provenance": "node ../adapter/source-provenance-audit.mjs",
     "test:pre-ingestion-duplicate-guard": "node ../tests/pre-ingestion-duplicate-guard.test.mjs",
-    "match:pre-ingestion": "node ../adapter/pre-ingestion-duplicate-guard.mjs"
+    "match:pre-ingestion": "node ../adapter/pre-ingestion-duplicate-guard.mjs",
+    "test:sdk-catalog-controlled-import": "node ../tests/sdk-catalog-controlled-import.test.mjs"
   },
   "dependencies": {
     "ajv": "8.17.1",
