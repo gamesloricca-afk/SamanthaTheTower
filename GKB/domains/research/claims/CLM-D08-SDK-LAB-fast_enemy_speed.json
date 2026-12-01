@@ -1,0 +1,597 @@
+{
+  "claimId": "CLM-D08-SDK-LAB-fast_enemy_speed",
+  "domain": "research",
+  "subject": "lab.catalog.fast_enemy_speed",
+  "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Fast Enemy Speed\" (slug \"fast_enemy_speed\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 100; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Research",
+      "sdkCatalogExport": "LAB_CATALOG",
+      "sdkCatalogSourceRef": "thetowersdk/data#LAB_CATALOG",
+      "sdkCatalogSourceIndex": 100
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+    "No game-version applicability or runtime effect is inferred from the catalog record.",
+    "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "slug": "fast_enemy_speed",
+      "name": "Fast Enemy Speed",
+      "category": "Enemies",
+      "base": 0,
+      "value": 0.4,
+      "levels": [
+        {
+          "level": 1,
+          "duration": "66:39:00",
+          "cost": 60000000000
+        },
+        {
+          "level": 2,
+          "duration": "75:01:00",
+          "cost": 120010000000
+        },
+        {
+          "level": 3,
+          "duration": "83:34:00",
+          "cost": 180070000000
+        },
+        {
+          "level": 4,
+          "duration": "92:40:00",
+          "cost": 240330000000
+        },
+        {
+          "level": 5,
+          "duration": "102:51:00",
+          "cost": 300970000000
+        },
+        {
+          "level": 6,
+          "duration": "114:43:00",
+          "cost": 362260000000
+        },
+        {
+          "level": 7,
+          "duration": "128:58:00",
+          "cost": 424530000000
+        },
+        {
+          "level": 8,
+          "duration": "146:26:00",
+          "cost": 488130000000
+        },
+        {
+          "level": 9,
+          "duration": "168:00:00",
+          "cost": 553510000000
+        },
+        {
+          "level": 10,
+          "duration": "194:38:00",
+          "cost": 621140000000
+        },
+        {
+          "level": 11,
+          "duration": "227:24:00",
+          "cost": 691550000000
+        },
+        {
+          "level": 12,
+          "duration": "267:25:00",
+          "cost": 765320000000
+        },
+        {
+          "level": 13,
+          "duration": "315:53:00",
+          "cost": 843080000000
+        },
+        {
+          "level": 14,
+          "duration": "374:03:00",
+          "cost": 925500000000
+        },
+        {
+          "level": 15,
+          "duration": "443:15:00",
+          "cost": 1010000000000
+        },
+        {
+          "level": 16,
+          "duration": "524:52:00",
+          "cost": 1110000000000
+        },
+        {
+          "level": 17,
+          "duration": "620:21:00",
+          "cost": 1210000000000
+        },
+        {
+          "level": 18,
+          "duration": "731:13:00",
+          "cost": 1320000000000
+        },
+        {
+          "level": 19,
+          "duration": "859:01:00",
+          "cost": 1430000000000
+        },
+        {
+          "level": 20,
+          "duration": "1005:23:00",
+          "cost": 1560000000000
+        },
+        {
+          "level": 21,
+          "duration": "1171:58:00",
+          "cost": 1700000000000
+        },
+        {
+          "level": 22,
+          "duration": "1360:33:00",
+          "cost": 1850000000000
+        },
+        {
+          "level": 23,
+          "duration": "1572:52:00",
+          "cost": 2010000000000
+        },
+        {
+          "level": 24,
+          "duration": "1810:46:00",
+          "cost": 2190000000000
+        },
+        {
+          "level": 25,
+          "duration": "2076:09:00",
+          "cost": 2380000000000
+        },
+        {
+          "level": 26,
+          "duration": "2370:56:00",
+          "cost": 2590000000000
+        },
+        {
+          "level": 27,
+          "duration": "2697:07:00",
+          "cost": 2810000000000
+        },
+        {
+          "level": 28,
+          "duration": "3056:43:00",
+          "cost": 3050000000000
+        },
+        {
+          "level": 29,
+          "duration": "3451:50:00",
+          "cost": 3320000000000
+        },
+        {
+          "level": 30,
+          "duration": "3884:35:00",
+          "cost": 3600000000000
+        }
+      ]
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0101",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 100,
+        "rawRecord": {
+          "slug": "fast_enemy_speed",
+          "name": "Fast Enemy Speed",
+          "category": "Enemies",
+          "base": 0,
+          "value": 0.4,
+          "levels": [
+            {
+              "level": 1,
+              "duration": "66:39:00",
+              "cost": 60000000000
+            },
+            {
+              "level": 2,
+              "duration": "75:01:00",
+              "cost": 120010000000
+            },
+            {
+              "level": 3,
+              "duration": "83:34:00",
+              "cost": 180070000000
+            },
+            {
+              "level": 4,
+              "duration": "92:40:00",
+              "cost": 240330000000
+            },
+            {
+              "level": 5,
+              "duration": "102:51:00",
+              "cost": 300970000000
+            },
+            {
+              "level": 6,
+              "duration": "114:43:00",
+              "cost": 362260000000
+            },
+            {
+              "level": 7,
+              "duration": "128:58:00",
+              "cost": 424530000000
+            },
+            {
+              "level": 8,
+              "duration": "146:26:00",
+              "cost": 488130000000
+            },
+            {
+              "level": 9,
+              "duration": "168:00:00",
+              "cost": 553510000000
+            },
+            {
+              "level": 10,
+              "duration": "194:38:00",
+              "cost": 621140000000
+            },
+            {
+              "level": 11,
+              "duration": "227:24:00",
+              "cost": 691550000000
+            },
+            {
+              "level": 12,
+              "duration": "267:25:00",
+              "cost": 765320000000
+            },
+            {
+              "level": 13,
+              "duration": "315:53:00",
+              "cost": 843080000000
+            },
+            {
+              "level": 14,
+              "duration": "374:03:00",
+              "cost": 925500000000
+            },
+            {
+              "level": 15,
+              "duration": "443:15:00",
+              "cost": 1010000000000
+            },
+            {
+              "level": 16,
+              "duration": "524:52:00",
+              "cost": 1110000000000
+            },
+            {
+              "level": 17,
+              "duration": "620:21:00",
+              "cost": 1210000000000
+            },
+            {
+              "level": 18,
+              "duration": "731:13:00",
+              "cost": 1320000000000
+            },
+            {
+              "level": 19,
+              "duration": "859:01:00",
+              "cost": 1430000000000
+            },
+            {
+              "level": 20,
+              "duration": "1005:23:00",
+              "cost": 1560000000000
+            },
+            {
+              "level": 21,
+              "duration": "1171:58:00",
+              "cost": 1700000000000
+            },
+            {
+              "level": 22,
+              "duration": "1360:33:00",
+              "cost": 1850000000000
+            },
+            {
+              "level": 23,
+              "duration": "1572:52:00",
+              "cost": 2010000000000
+            },
+            {
+              "level": 24,
+              "duration": "1810:46:00",
+              "cost": 2190000000000
+            },
+            {
+              "level": 25,
+              "duration": "2076:09:00",
+              "cost": 2380000000000
+            },
+            {
+              "level": 26,
+              "duration": "2370:56:00",
+              "cost": 2590000000000
+            },
+            {
+              "level": 27,
+              "duration": "2697:07:00",
+              "cost": 2810000000000
+            },
+            {
+              "level": 28,
+              "duration": "3056:43:00",
+              "cost": 3050000000000
+            },
+            {
+              "level": 29,
+              "duration": "3451:50:00",
+              "cost": 3320000000000
+            },
+            {
+              "level": 30,
+              "duration": "3884:35:00",
+              "cost": 3600000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0101",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 100,
+        "rawRecord": {
+          "slug": "fast_enemy_speed",
+          "name": "Fast Enemy Speed",
+          "category": "Enemies",
+          "base": 0,
+          "value": 0.4,
+          "levels": [
+            {
+              "level": 1,
+              "duration": "66:39:00",
+              "cost": 60000000000
+            },
+            {
+              "level": 2,
+              "duration": "75:01:00",
+              "cost": 120010000000
+            },
+            {
+              "level": 3,
+              "duration": "83:34:00",
+              "cost": 180070000000
+            },
+            {
+              "level": 4,
+              "duration": "92:40:00",
+              "cost": 240330000000
+            },
+            {
+              "level": 5,
+              "duration": "102:51:00",
+              "cost": 300970000000
+            },
+            {
+              "level": 6,
+              "duration": "114:43:00",
+              "cost": 362260000000
+            },
+            {
+              "level": 7,
+              "duration": "128:58:00",
+              "cost": 424530000000
+            },
+            {
+              "level": 8,
+              "duration": "146:26:00",
+              "cost": 488130000000
+            },
+            {
+              "level": 9,
+              "duration": "168:00:00",
+              "cost": 553510000000
+            },
+            {
+              "level": 10,
+              "duration": "194:38:00",
+              "cost": 621140000000
+            },
+            {
+              "level": 11,
+              "duration": "227:24:00",
+              "cost": 691550000000
+            },
+            {
+              "level": 12,
+              "duration": "267:25:00",
+              "cost": 765320000000
+            },
+            {
+              "level": 13,
+              "duration": "315:53:00",
+              "cost": 843080000000
+            },
+            {
+              "level": 14,
+              "duration": "374:03:00",
+              "cost": 925500000000
+            },
+            {
+              "level": 15,
+              "duration": "443:15:00",
+              "cost": 1010000000000
+            },
+            {
+              "level": 16,
+              "duration": "524:52:00",
+              "cost": 1110000000000
+            },
+            {
+              "level": 17,
+              "duration": "620:21:00",
+              "cost": 1210000000000
+            },
+            {
+              "level": 18,
+              "duration": "731:13:00",
+              "cost": 1320000000000
+            },
+            {
+              "level": 19,
+              "duration": "859:01:00",
+              "cost": 1430000000000
+            },
+            {
+              "level": 20,
+              "duration": "1005:23:00",
+              "cost": 1560000000000
+            },
+            {
+              "level": 21,
+              "duration": "1171:58:00",
+              "cost": 1700000000000
+            },
+            {
+              "level": 22,
+              "duration": "1360:33:00",
+              "cost": 1850000000000
+            },
+            {
+              "level": 23,
+              "duration": "1572:52:00",
+              "cost": 2010000000000
+            },
+            {
+              "level": 24,
+              "duration": "1810:46:00",
+              "cost": 2190000000000
+            },
+            {
+              "level": 25,
+              "duration": "2076:09:00",
+              "cost": 2380000000000
+            },
+            {
+              "level": 26,
+              "duration": "2370:56:00",
+              "cost": 2590000000000
+            },
+            {
+              "level": 27,
+              "duration": "2697:07:00",
+              "cost": 2810000000000
+            },
+            {
+              "level": 28,
+              "duration": "3056:43:00",
+              "cost": 3050000000000
+            },
+            {
+              "level": 29,
+              "duration": "3451:50:00",
+              "cost": 3320000000000
+            },
+            {
+              "level": 30,
+              "duration": "3884:35:00",
+              "cost": 3600000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Reviewed as a source-catalog record only. Approval does not verify live-game mechanics, current applicability, or community-sheet values.",
+      "claimId": "CLM-D08-SDK-LAB-fast_enemy_speed",
+      "domain": "research",
+      "subject": "lab.catalog.fast_enemy_speed",
+      "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Fast Enemy Speed\" (slug \"fast_enemy_speed\", category \"Enemies\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 100; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
