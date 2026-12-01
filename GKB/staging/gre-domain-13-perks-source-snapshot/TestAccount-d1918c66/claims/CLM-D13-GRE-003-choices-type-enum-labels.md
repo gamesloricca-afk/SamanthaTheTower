@@ -5,7 +5,7 @@
 - Subject: GRE ChoicesType #775 enum member labels
 - Claim type: `OBJECTIVE`
 - Verification status: `VERIFIED (member labels only)`
-- Game version/build: `UNKNOWN`
+- Game version/build: UNKNOWN
 - Source ID(s): `SRC-GRE-METADATA-V39`
 - Source version/ref: `TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39
 - Publication/update date: `UNKNOWN`
