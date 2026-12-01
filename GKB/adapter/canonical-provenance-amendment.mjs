@@ -1,7 +1,7 @@
 import fs from 'node:fs';import path from 'node:path';import {createHash,randomUUID} from 'node:crypto';import {createRequire} from 'node:module';import {fileURLToPath} from 'node:url';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),require=createRequire(path.join(ROOT,'runtime/package.json')),Ajv=require('ajv/dist/2020.js').default,schema=JSON.parse(fs.readFileSync(path.join(ROOT,'schema/claim.schema.json'),'utf8'));
-const date=v=>{if(typeof v!=='string'||!/^\\d{4}-\\d{2}-\\d{2}$/.test(v))return false;const d=new Date(v+'T00:00:00.000Z');return !Number.isNaN(d.getTime())&&d.toISOString().slice(0,10)===v};
-const ajv=new Ajv({allErrors:true,strict:true,validateFormats:true});ajv.addFormat('date',{type:'string',validate:date});const valid=ajv.compile(schema),clone=v=>JSON.parse(JSON.stringify(v)),sha=s=>createHash('sha1').update(Buffer.from('blob '+Buffer.byteLength(s)+'\\0'+s,'utf8')).digest('hex');
+const date=v=>{if(typeof v!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(v))return false;const d=new Date(v+'T00:00:00.000Z');return !Number.isNaN(d.getTime())&&d.toISOString().slice(0,10)===v};
+const ajv=new Ajv({allErrors:true,strict:true,validateFormats:true});ajv.addFormat('date',{type:'string',validate:date});const valid=ajv.compile(schema),clone=v=>JSON.parse(JSON.stringify(v)),sha=s=>createHash('sha1').update(Buffer.from('blob '+Buffer.byteLength(s)+'\0'+s,'utf8')).digest('hex');
 const patchKeys=new Set(['sourceType','sourceName','sourceReference','sourceVersion','evidence','limitations']);
 function scan(root){const m=new Map();function walk(d){if(!fs.existsSync(d))return;for(const e of fs.readdirSync(d,{withFileTypes:true})){const f=path.join(d,e.name);if(e.isSymbolicLink())throw Error('Symlink in canonical storage');if(e.isDirectory())walk(f);else if(e.isFile()&&e.name.endsWith('.json')&&f.split(path.sep).includes('claims')){const raw=fs.readFileSync(f,'utf8'),c=JSON.parse(raw);if(!c.claimId||m.has(c.claimId))throw Error('Invalid/duplicate claimId');m.set(c.claimId,{path:f,raw,claim:c})}}}walk(root);return m}
 export function amendCanonicalProvenancePreview({preview,domainsRoot=path.join(ROOT,'domains')}){
@@ -25,6 +25,6 @@ export function amendCanonicalProvenancePreview({preview,domainsRoot=path.join(R
   prepared.push({x,t,c,previous});
  }
  const records=[];
- for(const a of prepared){if(sha(fs.readFileSync(a.t.path,'utf8'))!==a.x.expectedBlobSha)throw Error('Target changed during amendment');const tmp=path.join(path.dirname(a.t.path),'.amend-'+randomUUID()+'.tmp');fs.writeFileSync(tmp,JSON.stringify(a.c,null,2)+'\\n',{flag:'wx'});fs.renameSync(tmp,a.t.path);records.push({claimId:a.x.claimId,status:'AMENDED',previousSourceType:a.previous.sourceType,newSourceType:a.c.provenance[a.x.provenanceIndex].sourceType})}
+ for(const a of prepared){if(sha(fs.readFileSync(a.t.path,'utf8'))!==a.x.expectedBlobSha)throw Error('Target changed during amendment');const tmp=path.join(path.dirname(a.t.path),'.amend-'+randomUUID()+'.tmp');fs.writeFileSync(tmp,JSON.stringify(a.c,null,2)+'\n',{flag:'wx'});fs.renameSync(tmp,a.t.path);records.push({claimId:a.x.claimId,status:'AMENDED',previousSourceType:a.previous.sourceType,newSourceType:a.c.provenance[a.x.provenanceIndex].sourceType})}
  return {format:'SAMANTHA_GKB_CANONICAL_PROVENANCE_AMENDMENT_REPORT',formatVersion:1,amendedAt:new Date().toISOString(),summary:{amended:records.length,rejected:0,claimSemanticsChanged:0,verificationStatusesChanged:0},records};
 }
