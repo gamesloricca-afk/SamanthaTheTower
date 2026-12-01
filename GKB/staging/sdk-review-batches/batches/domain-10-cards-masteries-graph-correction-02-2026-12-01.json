@@ -1,0 +1,438 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "cards-and-masteries",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-12-01",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphVersion": 3,
+    "graphGeneratedFor": "2026-10-15",
+    "sourceFiles": [
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts"
+    ]
+  },
+  "reconciliation": {
+    "sourceAssertions": 11,
+    "approvedNew": 11,
+    "correctsMisattributedClaims": 11,
+    "priorClaimIds": "CLM-D10-SDK-033 through CLM-D10-SDK-043",
+    "newClaimIds": "CLM-D10-SDK-044 through CLM-D10-SDK-054",
+    "note": "Correct node indices account for 28 generated unique-module nodes in MODULE_KNOWLEDGE_NODES. The prior batch's 11 staging IDs mapped into Modules and are superseded by this corrected batch. Prior files are preserved; no canonical files are deleted."
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000060-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-033, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D10-SDK-044",
+        "domain": "cards-and-masteries",
+        "subject": "card.value.distinctValueTypes",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.distinctValueTypes = 4.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Corrected SDK graph mapping: node index 60; assertion 1. Raw assertion: subject=card.value, predicate=distinctValueTypes, value=4. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-033.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
+          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
+          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
+          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+        ],
+        "limitations": [
+          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
+          "No current game build, runtime applicability, or independent gameplay verification is established."
+        ],
+        "relatedClaims": [],
+        "relationships": [],
+        "supersedesClaimIds": [
+          "CLM-D10-SDK-033"
+        ]
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000060-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-034, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D10-SDK-045",
+        "domain": "cards-and-masteries",
+        "subject": "card.value.everyCardHasLevelValues",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.everyCardHasLevelValues = true.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Corrected SDK graph mapping: node index 60; assertion 2. Raw assertion: subject=card.value, predicate=everyCardHasLevelValues, value=true. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-034.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
+          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
+          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
+          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+        ],
+        "limitations": [
+          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
+          "No current game build, runtime applicability, or independent gameplay verification is established."
+        ],
+        "relatedClaims": [],
+        "relationships": [],
+        "supersedesClaimIds": [
+          "CLM-D10-SDK-034"
+        ]
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000060-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-035, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D10-SDK-046",
+        "domain": "cards-and-masteries",
+        "subject": "card.value.levelValuesPerCard",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.levelValuesPerCard = 7.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Corrected SDK graph mapping: node index 60; assertion 3. Raw assertion: subject=card.value, predicate=levelValuesPerCard, value=7. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-035.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
+          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
+          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
+          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+        ],
+        "limitations": [
+          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
+          "No current game build, runtime applicability, or independent gameplay verification is established."
+        ],
+        "relatedClaims": [],
+        "relationships": [],
+        "supersedesClaimIds": [
+          "CLM-D10-SDK-035"
+        ]
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000060-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-036, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D10-SDK-047",
+        "domain": "cards-and-masteries",
+        "subject": "card.value.cardsWithAGameBenefitRow",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.cardsWithAGameBenefitRow = 32.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Corrected SDK graph mapping: node index 60; assertion 5. Raw assertion: subject=card.value, predicate=cardsWithAGameBenefitRow, value=32. Raw provenance: origin=code, ref=Versioned SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. This claim supersedes misattributed record CLM-D10-SDK-036.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref Versioned SDK reference model; independent validation not recorded; raw verifiedAt 2026-10-15.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
+          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
+          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
+          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+        ],
+        "limitations": [
+          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
+          "No current game build, runtime applicability, or independent gameplay verification is established."
+        ],
+        "relatedClaims": [],
+        "relationships": [],
+        "supersedesClaimIds": [
+          "CLM-D10-SDK-036"
+        ]
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000060-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-037, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D10-SDK-048",
+        "domain": "cards-and-masteries",
+        "subject": "card.value.superTowerHasNoBenefitRow",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.value.superTowerHasNoBenefitRow = true.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Corrected SDK graph mapping: node index 60; assertion 6. Raw assertion: subject=card.value, predicate=superTowerHasNoBenefitRow, value=true. Raw provenance: origin=code, ref=Versioned SDK reference model; independent validation not recorded, verifiedAt=2026-10-15. This claim supersedes misattributed record CLM-D10-SDK-037.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref Versioned SDK reference model; independent validation not recorded; raw verifiedAt 2026-10-15.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
+          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
+          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
+          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+        ],
+        "limitations": [
+          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
+          "No current game build, runtime applicability, or independent gameplay verification is established."
+        ],
+        "relatedClaims": [],
+        "relationships": [],
+        "supersedesClaimIds": [
+          "CLM-D10-SDK-037"
+        ]
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000063-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-038, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D10-SDK-049",
+        "domain": "cards-and-masteries",
+        "subject": "card.lock.swapsAreConstrainedMidRun",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.lock.swapsAreConstrainedMidRun = true.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Corrected SDK graph mapping: node index 63; assertion 1. Raw assertion: subject=card.lock, predicate=swapsAreConstrainedMidRun, value=true. Raw provenance: origin=wiki, ref=Cards, verifiedAt=2026-08-16. This claim supersedes misattributed record CLM-D10-SDK-038.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Cards; raw verifiedAt 2026-08-16.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
+          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
+          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
+          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+        ],
+        "limitations": [
+          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
+          "No current game build, runtime applicability, or independent gameplay verification is established."
+        ],
+        "relatedClaims": [],
+        "relationships": [],
+        "supersedesClaimIds": [
+          "CLM-D10-SDK-038"
+        ]
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000065-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-039, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D10-SDK-050",
+        "domain": "cards-and-masteries",
+        "subject": "card.mastery.masteryValuesIndexBase",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.mastery.masteryValuesIndexBase = 0.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Corrected SDK graph mapping: node index 65; assertion 4. Raw assertion: subject=card.mastery, predicate=masteryValuesIndexBase, value=0. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-039.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
+          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
+          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
+          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+        ],
+        "limitations": [
+          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
+          "No current game build, runtime applicability, or independent gameplay verification is established."
+        ],
+        "relatedClaims": [],
+        "relationships": [],
+        "supersedesClaimIds": [
+          "CLM-D10-SDK-039"
+        ]
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000065-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-040, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D10-SDK-051",
+        "domain": "cards-and-masteries",
+        "subject": "card.level.levelValuesIndexBase",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.level.levelValuesIndexBase = 1.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Corrected SDK graph mapping: node index 65; assertion 5. Raw assertion: subject=card.level, predicate=levelValuesIndexBase, value=1. Raw provenance: origin=wiki, ref=Cards, verifiedAt=2026-08-16. This claim supersedes misattributed record CLM-D10-SDK-040.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin wiki; raw ref Cards; raw verifiedAt 2026-08-16.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
+          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
+          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
+          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+        ],
+        "limitations": [
+          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
+          "No current game build, runtime applicability, or independent gameplay verification is established."
+        ],
+        "relatedClaims": [],
+        "relationships": [],
+        "supersedesClaimIds": [
+          "CLM-D10-SDK-040"
+        ]
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000066-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-041, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D10-SDK-052",
+        "domain": "cards-and-masteries",
+        "subject": "card.rarityGrouping.commonCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.commonCount = 12.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Corrected SDK graph mapping: node index 66; assertion 2. Raw assertion: subject=card.rarityGrouping, predicate=commonCount, value=12. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-041.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
+          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
+          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
+          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+        ],
+        "limitations": [
+          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
+          "No current game build, runtime applicability, or independent gameplay verification is established."
+        ],
+        "relatedClaims": [],
+        "relationships": [],
+        "supersedesClaimIds": [
+          "CLM-D10-SDK-041"
+        ]
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000066-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-042, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D10-SDK-053",
+        "domain": "cards-and-masteries",
+        "subject": "card.rarityGrouping.rareCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.rareCount = 9.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Corrected SDK graph mapping: node index 66; assertion 3. Raw assertion: subject=card.rarityGrouping, predicate=rareCount, value=9. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-042.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
+          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
+          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
+          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+        ],
+        "limitations": [
+          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
+          "No current game build, runtime applicability, or independent gameplay verification is established."
+        ],
+        "relatedClaims": [],
+        "relationships": [],
+        "supersedesClaimIds": [
+          "CLM-D10-SDK-042"
+        ]
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000066-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "CORRECTION — this corrected approval uses the Cards graph node index verified from TOWER_COMPARTMENTS order after counting the 28 expanded unique-module nodes. It supersedes CLM-D10-SDK-043, whose earlier staging node index was incorrectly offset into Modules. Keep the prior record in history; this corrected claim points to the Cards source assertion. Samantha status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D10-SDK-054",
+        "domain": "cards-and-masteries",
+        "subject": "card.rarityGrouping.epicCount",
+        "claim": "The pinned TheTowerSDK 0.14.1 Cards knowledge graph records card.rarityGrouping.epicCount = 11.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Corrected SDK graph mapping: node index 66; assertion 4. Raw assertion: subject=card.rarityGrouping, predicate=epicCount, value=11. Raw provenance: origin=code, ref=thetowersdk/data cards, verifiedAt=2026-08-17. This claim supersedes misattributed record CLM-D10-SDK-043.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Cards compartment",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/cards.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; graphVersion 3; generatedFor 2026-10-15; raw origin code; raw ref thetowersdk/data cards; raw verifiedAt 2026-08-17.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "This claim records the pinned SDK Cards knowledge-graph assertion, not independent proof of current live-game behavior.",
+          "The SDK assertion's raw source origin and verification date are source metadata and are not mapped to Samantha VERIFIED.",
+          "The SDK graph generatedFor date is not a game release version; applicableGameVersion remains null.",
+          "This corrected claim explicitly supersedes a prior misattributed record caused by a graph node-index offset."
+        ],
+        "limitations": [
+          "This claim is limited to the named SDK Cards compartment assertion and its source context.",
+          "No current game build, runtime applicability, or independent gameplay verification is established."
+        ],
+        "relatedClaims": [],
+        "relationships": [],
+        "supersedesClaimIds": [
+          "CLM-D10-SDK-043"
+        ]
+      }
+    }
+  ]
+}
