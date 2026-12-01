@@ -180,3 +180,45 @@ Canonical publication commit: `87a3dedecc6e4d3fa409ee723d38a2d74ee45269`
 3. The GRE Tournament and Battle History records remain explicitly cross-domain deferred; they were not reclassified into Battle Conditions.
 
 The successful validation above ran in the publication workflow before its canonical commit. A post-commit regression run on the resulting GKB HEAD is still required before claiming post-commit validation complete.
+
+
+## 10. Post-publication review reconciliation and post-commit regression
+
+The six persisted SDK review decision batches were re-read and reconciled by assertion ID, using the latest batch decision for any repeated assertion. This resolves an apparent count discrepancy in batch 01: later batches supersede selected earlier DEFER decisions.
+
+**Effective unique SDK assertion disposition (46 unique assertions):**
+- APPROVE: 31
+- DEFER: 15
+- REJECT: 0
+- PENDING: 0
+
+The 15 final deferred assertions and their reasons are:
+
+- `sdk-graph-node-000208-assertion-001` — decoded heat-index mapping is not established by GRE.
+- `sdk-graph-node-000208-assertion-002`, `-003` — SDK internal catalogue count/collision metadata, not demonstrated game mechanics.
+- `sdk-graph-node-000211-assertion-001` through `-004` — tier-catalog aggregates/counts, not distinct player-facing mechanics.
+- `sdk-graph-node-000221-assertion-001` through `-003` — v29 source label versus `readAgainstVersion v28.3.0` mismatch; preserve source values and do not assign a game version.
+- `sdk-graph-node-000234-assertion-001` — same-subject/count information already represented by `CLM-D03-BC-002`; no duplicate claim.
+- `sdk-graph-node-000234-assertion-002` — decoded `None=0` enum assignment is not independently supported by GRE.
+- `sdk-graph-node-000235-assertion-002` — `maxTierIndex=25` is an SDK lookup/error boundary, not a player-facing game cap.
+- `sdk-graph-node-000315-assertion-001`, `-002` — raw origin `game` remains incompatible with the graph JSON Schema and the SDK display-name set is explicitly incomplete.
+
+The other 17 assertions that were initially deferred in batch 01 were subsequently re-reviewed and approved in batches 02–06. Their original decisions remain in history; the latest decisions are used for the effective count. No deferred assertion was silently promoted.
+
+### Post-commit validator evidence
+
+After the canonical publication commit `87a3dedecc6e4d3fa409ee723d38a2d74ee45269`, the report was updated in commit `8f9f3573344f509354c2819ff3eab8b6d4ffe421`. The post-commit GKB PR Regression run on that HEAD completed successfully:
+
+- Run `46582287224`: SUCCESS.
+- Consolidated GKB validation: 49/49 passed, 0 failed.
+- Canonical integrity audit: 4,656 records, 0 errors, 6,815 warnings, 4,399 informational findings.
+- GRE Structural Metadata Inventory run `46582287422`: SUCCESS.
+- GKB Origin and SDK Compatibility run `46582287223`: workflow SUCCESS, but the graph validator itself still reports `COMPLETED_WITH_CONFLICTS`, `schemaValidationStatus: FAILED`, and 70 unresolved `ORIGIN_GRAPH_SCHEMA_MISMATCH` occurrences for raw origin `game`.
+
+### Closure decision
+
+The publication workflow gap, official Overheat claim gap, and seven incomplete SDK provenance records are now resolved and persisted. The 15 remaining SDK assertions have explicit, evidence-based DEFER dispositions and are not eligible for canonical promotion on current evidence.
+
+**Domain 03 remains OPEN pending an explicit decision on the node 000315 origin mismatch.** This is a repository-wide SDK graph schema compatibility issue, not a missing Battle Conditions claim. No schema was modified because schema changes were outside the authorization granted for the publication workflow and publisher amendment. To close Domain 03 without changing schema, the owner must explicitly accept a domain-scoped exception that node 000315 remains excluded and deferred while the repository-wide 70-occurrence mismatch stays open. Otherwise, a separately authorized schema/compatibility correction is required.
+
+No further Domain 03 candidates are approved for promotion by this review. Domain 04 has not been started.
