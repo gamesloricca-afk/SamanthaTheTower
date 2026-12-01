@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-01T00:00:00.000Z",
+  "generatedAt": "2026-12-01T02:50:00.000Z",
   "source": {
     "name": "TheTowerSDK",
     "sdkPackage": "thetowersdk",
@@ -594,6 +594,79 @@
               "If the result includes a decimal, round it down before multiplying by perk count.",
               "Example: SPB 8% and 3 Perk Wave Requirement perks gives 64.8%, so (200 - 3) × (1 - 0.648) = 69.344, which floors to 69 waves."
             ]
+          }
+        }
+      ]
+    },
+    {
+      "domain": "Perks",
+      "exportName": "PERK_WAVE_REQUIREMENT_BRACKETS",
+      "sourceRef": "thetowersdk/data#PERK_WAVE_REQUIREMENT_BRACKETS",
+      "recordCount": 4,
+      "observedRecordKeys": [
+        "minimumPerksSelected",
+        "baseWavesRequired"
+      ],
+      "records": [
+        {
+          "sourceIndex": 0,
+          "rawRecord": {
+            "minimumPerksSelected": 0,
+            "baseWavesRequired": 200
+          }
+        },
+        {
+          "sourceIndex": 1,
+          "rawRecord": {
+            "minimumPerksSelected": 20,
+            "baseWavesRequired": 250
+          }
+        },
+        {
+          "sourceIndex": 2,
+          "rawRecord": {
+            "minimumPerksSelected": 30,
+            "baseWavesRequired": 300
+          }
+        },
+        {
+          "sourceIndex": 3,
+          "rawRecord": {
+            "minimumPerksSelected": 40,
+            "baseWavesRequired": 350
+          }
+        }
+      ]
+    },
+    {
+      "domain": "Perks",
+      "exportName": "PERK_POOL_RATES",
+      "sourceRef": "thetowersdk/data#PERK_POOL_RATES",
+      "recordCount": 3,
+      "observedRecordKeys": [
+        "pool",
+        "chancePercent"
+      ],
+      "records": [
+        {
+          "sourceIndex": 0,
+          "rawRecord": {
+            "pool": "standard",
+            "chancePercent": 65
+          }
+        },
+        {
+          "sourceIndex": 1,
+          "rawRecord": {
+            "pool": "ultimate_weapon",
+            "chancePercent": 20
+          }
+        },
+        {
+          "sourceIndex": 2,
+          "rawRecord": {
+            "pool": "trade_off",
+            "chancePercent": 15
           }
         }
       ]
