@@ -1,0 +1,649 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "relics",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-12-01",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphArtifactRun": 46086705620,
+    "graphSnapshot": "SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0",
+    "sourceFiles": [
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts"
+    ]
+  },
+  "reconciliation": {
+    "sourceAssertions": 18,
+    "approvedNew": 18,
+    "deferred": 0,
+    "conflictRecords": 2,
+    "conflictingClaims": 4,
+    "sourceNodeVerification": "contradicted"
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-015",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.percentStatsCompared",
+        "claim": "The pinned SDK relic reconciliation compares 25 stat fields between published totals and the SDK template catalog.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-001 records relic.publishedTotals.percentStatsCompared=25. Raw source origin=code; raw source reference=SDK relic-published-total reconciliation; verifiedAt=2026-10-15; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "The count describes the comparison scope, not a claim that the SDK values match the game."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "PRESERVE CONFLICT — publish only with explicit conflict metadata and both source values retained.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-016",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.statsInDisagreement",
+        "claim": "The pinned SDK relic reconciliation records 13 stat fields in disagreement before resolved-name joining.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "CONFLICTING",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-002 records relic.publishedTotals.statsInDisagreement=13. Raw source origin=code; raw source reference=SDK relic-published-total reconciliation; verifiedAt=2026-10-15; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "The parent node also contains a game-origin assertion that templates match every game-catalog stat; both statements are retained as an open conflict."
+        ],
+        "relatedClaims": [
+          "CLM-D14-SDK-022"
+        ],
+        "relationships": [],
+        "conflict": {
+          "conflictId": "GKB-CONFLICT-D14-RELIC-CATALOG-MATCH-001",
+          "relatedClaimIds": [
+            "CLM-D14-SDK-022"
+          ],
+          "status": "OPEN",
+          "note": "The SDK node records 13 stat disagreements while a game-origin assertion says templates match the game catalog on every stat. Both source-specific assertions remain open; no source is selected as the winner."
+        }
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-017",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.statsAgreeing",
+        "claim": "The pinned SDK relic reconciliation records nine stat fields agreeing before resolved-name joining.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-003 records relic.publishedTotals.statsAgreeing=9. Raw source origin=code; raw source reference=SDK relic-published-total reconciliation; verifiedAt=2026-10-15; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This is a source-specific diagnostic count before resolved-name joining."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-004",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-018",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.nameMismatchCount",
+        "claim": "The pinned SDK relic reconciliation records three name mismatches in the initial comparison.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-004 records relic.publishedTotals.nameMismatchCount=3. Raw source origin=code; raw source reference=SDK relic-published-total reconciliation; verifiedAt=2026-10-15; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This is a source-specific diagnostic count and does not itself identify a winner."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-005",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-019",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.publishedTotalsReadOn",
+        "claim": "The pinned SDK records that the published relic totals were read on 2026-08-20.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-005 records relic.publishedTotals.publishedTotalsReadOn=\"2026-08-20\". Raw source origin=wiki; raw source reference=Relics published totals; verifiedAt=2026-08-20; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This is the SDK's recorded access date for the community-published totals, not a game-version date."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-006",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-020",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.templateSumEverBelowPublished",
+        "claim": "The pinned SDK reconciliation records that the summed relic template values were below the published total for at least one compared stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-006 records relic.publishedTotals.templateSumEverBelowPublished=true. Raw source origin=code; raw source reference=SDK relic-published-total reconciliation; verifiedAt=2026-10-15; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This is a comparison outcome within the SDK reconciliation, not a verified game value."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-007",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-021",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.statsWherePublishedIsHigher",
+        "claim": "The pinned SDK reconciliation records one stat where the published total is higher than the SDK template sum.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-007 records relic.publishedTotals.statsWherePublishedIsHigher=1. Raw source origin=code; raw source reference=SDK relic-published-total reconciliation; verifiedAt=2026-10-15; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This is a source-specific diagnostic count."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-008",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "PRESERVE CONFLICT — publish only with explicit conflict metadata and both source values retained.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-022",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.templatesMatchGameCatalogOnEveryStat",
+        "claim": "The pinned SDK contains a game-origin assertion that relic templates match the game catalog on every stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "CONFLICTING",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-008 records relic.publishedTotals.templatesMatchGameCatalogOnEveryStat=true. Raw source origin=game; raw source reference=SDK graph assertion marked game-origin; origin mapping unresolved; verifiedAt=2026-10-15; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This assertion conflicts with the same node's 13-stat disagreement report. Preserve both; raw game origin is not treated as verified."
+        ],
+        "relatedClaims": [
+          "CLM-D14-SDK-016"
+        ],
+        "relationships": [],
+        "conflict": {
+          "conflictId": "GKB-CONFLICT-D14-RELIC-CATALOG-MATCH-001",
+          "relatedClaimIds": [
+            "CLM-D14-SDK-016"
+          ],
+          "status": "OPEN",
+          "note": "The SDK node records 13 stat disagreements while a game-origin assertion says templates match the game catalog on every stat. Both source-specific assertions remain open; no source is selected as the winner."
+        }
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-009",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "PRESERVE CONFLICT — publish only with explicit conflict metadata and both source values retained.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-023",
+        "domain": "relics",
+        "subject": "relic.labSpeed.publishedTotalPercent",
+        "claim": "The pinned SDK's community-published relic totals record Lab Speed at 79%.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "CONFLICTING",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-009 records relic.labSpeed.publishedTotalPercent=79. Raw source origin=wiki; raw source reference=Relics published totals, Lab Speed row; verifiedAt=2026-08-20; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "The SDK's code-origin template sum for Lab Speed is 92%; retain both source values without selecting a winner."
+        ],
+        "relatedClaims": [
+          "CLM-D14-SDK-025"
+        ],
+        "relationships": [],
+        "conflict": {
+          "conflictId": "GKB-CONFLICT-D14-RELIC-LABSPEED-TOTAL-001",
+          "relatedClaimIds": [
+            "CLM-D14-SDK-025"
+          ],
+          "status": "OPEN",
+          "note": "The SDK preserves a community-published Lab Speed total of 79% and a code-origin template sum of 92%. Both values remain open; no source is selected as the winner."
+        }
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-010",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-024",
+        "domain": "relics",
+        "subject": "relic.labSpeed.publishedTotalPercentPreviously",
+        "claim": "The pinned SDK reconciliation records a previous published Lab Speed total of 71%.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-010 records relic.labSpeed.publishedTotalPercentPreviously=71. Raw source origin=wiki; raw source reference=Previous Relics published totals snapshot, Lab Speed row; verifiedAt=2026-08-20; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This is a historical published value and is preserved as a separate snapshot, not substituted for the later 79% value."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-011",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "PRESERVE CONFLICT — publish only with explicit conflict metadata and both source values retained.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-025",
+        "domain": "relics",
+        "subject": "relic.labSpeed.templateSumPercent",
+        "claim": "The pinned SDK relic template catalog sums Lab Speed relic values to 92%.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "CONFLICTING",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-011 records relic.labSpeed.templateSumPercent=92. Raw source origin=code; raw source reference=SDK relic template sum, Lab Speed; verifiedAt=2026-10-15; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This conflicts with the community-published Lab Speed total of 79%; preserve both source values without selecting a winner."
+        ],
+        "relatedClaims": [
+          "CLM-D14-SDK-023"
+        ],
+        "relationships": [],
+        "conflict": {
+          "conflictId": "GKB-CONFLICT-D14-RELIC-LABSPEED-TOTAL-001",
+          "relatedClaimIds": [
+            "CLM-D14-SDK-023"
+          ],
+          "status": "OPEN",
+          "note": "The SDK preserves a community-published Lab Speed total of 79% and a code-origin template sum of 92%. Both values remain open; no source is selected as the winner."
+        }
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-012",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-026",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.statsInDisagreementResolvedJoin",
+        "claim": "After resolving relic names across the compared sources, the pinned SDK reconciliation records 15 stat fields in disagreement.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-012 records relic.publishedTotals.statsInDisagreementResolvedJoin=15. Raw source origin=code; raw source reference=SDK relic-published-total resolved-name reconciliation; verifiedAt=2026-10-15; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This is a source-specific diagnostic count after name resolution."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-013",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-027",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.statsAgreeingResolvedJoin",
+        "claim": "After resolving relic names across the compared sources, the pinned SDK reconciliation records ten stat fields agreeing.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-013 records relic.publishedTotals.statsAgreeingResolvedJoin=10. Raw source origin=code; raw source reference=SDK relic-published-total resolved-name reconciliation; verifiedAt=2026-10-15; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This is a source-specific diagnostic count after name resolution."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-014",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-028",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.explainedByRarityFilter",
+        "claim": "The pinned SDK reconciliation records that the observed published-total discrepancies are not explained by a rarity filter.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-014 records relic.publishedTotals.explainedByRarityFilter=false. Raw source origin=code; raw source reference=SDK relic-published-total reconciliation; verifiedAt=2026-10-15; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This is an SDK reconciliation conclusion; it does not establish which source's relic values are correct."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-015",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-029",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.sheetRelicCount",
+        "claim": "The pinned SDK's community-sheet comparison records 299 relic entries in the sheet.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-015 records relic.publishedTotals.sheetRelicCount=299. Raw source origin=sheet; raw source reference=Community relic sheet inventory; verifiedAt=2026-08-20; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This is a count from the compared community sheet, not a game catalog count."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-016",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-030",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.sheetDisagreementsBelowCutoff",
+        "claim": "The pinned SDK sheet comparison records zero disagreements below its comparison cutoff.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-016 records relic.publishedTotals.sheetDisagreementsBelowCutoff=0. Raw source origin=sheet; raw source reference=Community relic sheet comparison; verifiedAt=2026-08-20; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This is a sheet comparison result under the SDK's stated cutoff."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-017",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-031",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.sheetDisagreementsAtOrAboveCutoff",
+        "claim": "The pinned SDK sheet comparison records 25 disagreements at or above its comparison cutoff.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-017 records relic.publishedTotals.sheetDisagreementsAtOrAboveCutoff=25. Raw source origin=sheet; raw source reference=Community relic sheet comparison; verifiedAt=2026-08-20; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This is a sheet comparison result under the SDK's stated cutoff."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000215-assertion-018",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "SOURCE-SCOPED DIAGNOSTIC — publish as EXTERNAL-UNVERIFIED; parent SDK node remains contradicted.",
+      "canonical": {
+        "claimId": "CLM-D14-SDK-032",
+        "domain": "relics",
+        "subject": "relic.publishedTotals.templateSumIncludesUnreleased",
+        "claim": "The pinned SDK reconciliation records that its relic template sum includes unreleased relic entries.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000215-assertion-018 records relic.publishedTotals.templateSumIncludesUnreleased=true. Raw source origin=code; raw source reference=SDK relic template catalog reconciliation; verifiedAt=2026-10-15; parent node verification=contradicted; readAgainstVersion v28.3.0. This claim preserves the SDK reconciliation record and does not establish a live-game value.",
+        "sourceName": "TheTowerSDK 0.14.1 — Relic published-total reconciliation",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/progression.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/relics-vs-catalog.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; source snapshot date 2026-08-20; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims preserve a source-reconciliation analysis, not verified live-game relic values.",
+          "The parent SDK knowledge node relic.publishedTotals is explicitly marked contradicted; each assertion is retained as source-scoped diagnostic evidence.",
+          "The SDK graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; no applicableGameVersion is assigned."
+        ],
+        "limitations": [
+          "This is the SDK's explanation of one source of divergence; it does not independently verify release status in the live game."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
