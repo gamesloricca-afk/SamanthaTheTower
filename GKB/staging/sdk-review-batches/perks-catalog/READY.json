@@ -4,10 +4,10 @@
   "sdkVersion": "0.14.1",
   "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
   "stagingFile": "GKB/staging/sdk-perks-catalog-0.14.1.json",
-  "decisionBatches": 4,
-  "approvedDecisionCount": 60,
+  "decisionBatches": 5,
+  "approvedDecisionCount": 62,
   "reviewDate": "2026-12-01",
   "canonicalSchemaChanged": false,
   "mainModified": false,
-  "note": "Incremental batch 04 only; batches 01-03 already published and are checked during persistence verification without re-import or overwrite."
+  "note": "Incremental batch 05 adds only the two middle PERK_WAVE_REQUIREMENT_BRACKETS mappings (20→250 and 30→300); endpoint and pool-rate records are classified as duplicates of existing canonical claims. Batches 01-04 remain unchanged and are checked for persistence."
 }
