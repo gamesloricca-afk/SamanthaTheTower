@@ -1,0 +1,164 @@
+{
+  "claimId": "CLM-D09-SDK-050",
+  "domain": "modules",
+  "subject": "module.unique.OrbitalAugment.maxRarity",
+  "claim": "The pinned SDK unique-module template for Orbital Augment records maxRarity=Ancestral 5.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "The graph assertion records subject=module.unique.OrbitalAugment, predicate=maxRarity, value=Ancestral 5; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+        "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+        "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data UNIQUE_MODULE_TEMPLATES",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-18",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+    "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "module.unique.SharpFortitude",
+      "predicate": "maxRarity",
+      "value": "Ancestral 5",
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data UNIQUE_MODULE_TEMPLATES",
+        "verifiedAt": "2026-08-18",
+        "readAgainstVersion": "v28.3.0"
+      },
+      "verification": "verified_here"
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000024-assertion-006",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000024",
+      "sourceNodeId": "module.unique.SharpFortitude",
+      "sourceAssertionIndex": 5,
+      "subject": "module.unique.SharpFortitude",
+      "predicate": "maxRarity",
+      "value": "Ancestral 5",
+      "claimPreview": "maxRarity = \"Ancestral 5\"",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": "verified_here",
+      "sourceVerificationPresent": true,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-12-01",
+        "sdkSourceReference": "thetowersdk/data UNIQUE_MODULE_TEMPLATES",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-18",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "module.unique.SharpFortitude",
+        "predicate": "maxRarity",
+        "value": "Ancestral 5",
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data UNIQUE_MODULE_TEMPLATES",
+          "verifiedAt": "2026-08-18",
+          "readAgainstVersion": "v28.3.0"
+        },
+        "verification": "verified_here"
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "NEW_CANDIDATE — distinct entity-property assertion from the pinned unique-module catalog; manually cross-checked against the catalog template and bidirectional catalog test; retain EXTERNAL-UNVERIFIED status.",
+      "claimId": "CLM-D09-SDK-050",
+      "domain": "modules",
+      "subject": "module.unique.OrbitalAugment.maxRarity",
+      "claim": "The pinned SDK unique-module template for Orbital Augment records maxRarity=Ancestral 5.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The graph assertion records subject=module.unique.OrbitalAugment, predicate=maxRarity, value=Ancestral 5; raw provenance origin=code, ref=thetowersdk/data UNIQUE_MODULE_TEMPLATES, verifiedAt=2026-08-18.",
+      "sourceName": "TheTowerSDK 0.14.1 — Unique module catalog identity",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/modules.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/module-unique-catalog.test.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generatedFor 2026-10-15; module-type list source verifiedAt 2026-08-16; catalog source verifiedAt 2026-08-18; no applicable game version assigned.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation; this claim records its pinned catalog representation, not independent live-game verification.",
+        "The moduleType assertion is wiki-derived; initials and rarity bounds are code-catalog-derived.",
+        "The SDK's internal verified_here label is not equivalent to Samantha VERIFIED."
+      ],
+      "limitations": [
+        "This claim is limited to the named module's catalog property; it does not describe the module's unique-effect mechanics or rarity bonus values.",
+        "The SDK knowledge graph readAgainstVersion is not assigned as applicableGameVersion."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
