@@ -5,7 +5,30 @@ const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const domainRegistry=JSON.parse(fs.readFileSync(path.join(ROOT,'domains/canonical-domain-registry.json'),'utf8'));
 const validDomains=new Set(domainRegistry.domains.flatMap(item=>[item.domainId,item.label]));
 function validDate(v){return typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&!Number.isNaN(new Date(v+'T00:00:00Z').getTime())&&new Date(v+'T00:00:00Z').toISOString().slice(0,10)===v;}
+const SDK_CATALOG_COMMIT = '9a95672578fa064d71ddd54fad2ce5027a310b3a';
+function flattenCatalogStaging(input) {
+ if (Array.isArray(input)) return input;
+ if (!input || !Array.isArray(input.catalogs) || !input.source) throw new TypeError('stagingRecords must be an array or a valid SDK domain-catalog staging report');
+ const slug = value => String(value).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+ return input.catalogs.flatMap(catalog => {
+  if (!Array.isArray(catalog.records)) throw new TypeError('Each staged catalog must contain records[]');
+  return catalog.records.map(item => {
+   if (!item || !Number.isInteger(item.sourceIndex) || !Object.hasOwn(item, 'rawRecord')) throw new TypeError('Each staged catalog record must preserve sourceIndex and rawRecord');
+   const stagingId = `sdk-catalog-${slug(catalog.domain)}-${slug(catalog.exportName)}-${String(item.sourceIndex + 1).padStart(4, '0')}`;
+   return {
+    stagingVersion: '1.0.0',
+    stagingId,
+    recordKind: 'SDK_DATA_CATALOG_RECORD_ENVELOPE',
+    verificationStatus: 'EXTERNAL-UNVERIFIED',
+    reviewStatus: 'PENDING_REVIEW',
+    catalog: {domain:catalog.domain,exportName:catalog.exportName,sourceRef:catalog.sourceRef,sourceIndex:item.sourceIndex,rawRecord:item.rawRecord},
+    provenance: {sdkPackage:input.source.sdkPackage,sdkVersion:input.source.sdkVersion,sdkCommit:SDK_CATALOG_COMMIT,sdkGameVersion:input.source.sdkGameVersion??null,retrievedAt:input.source.retrievedAt}
+   };
+  });
+ });
+}
 export function importReviewedBatch({stagingRecords,decisions,maxBatchSize=25}){
+ stagingRecords=flattenCatalogStaging(stagingRecords);
  if(!Array.isArray(stagingRecords)||!Array.isArray(decisions))throw new TypeError('stagingRecords and decisions must be arrays');
  if(!Number.isInteger(maxBatchSize)||maxBatchSize<1||maxBatchSize>25)throw new RangeError('maxBatchSize must be 1..25');
  const byId=new Map();
