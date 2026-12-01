@@ -442,7 +442,7 @@
     },
     {
       "recordKind": "GRE_CLAIM",
-      "sourceClaimId": "GRE-D02-EN-DAMAGE-SOURCE-ENUM-DECLARATION-01",
+      "sourceClaimId": "CLM-D02-EN-004",
       "stagingId": "GRE-D02-CAND-GRE-D02-EN-DAMAGE-SOURCE-ENUM-DECLARATION-01",
       "domainSourceLabel": "02 Enemies",
       "domainCandidate": "enemies",
@@ -542,7 +542,7 @@
     },
     {
       "recordKind": "GRE_CLAIM",
-      "sourceClaimId": "GRE-D02-EN-APPLYSTUN-METHOD-DECLARATION-01",
+      "sourceClaimId": "CLM-D02-EN-005",
       "stagingId": "GRE-D02-CAND-GRE-D02-EN-APPLYSTUN-METHOD-DECLARATION-01",
       "domainSourceLabel": "02 Enemies",
       "domainCandidate": "enemies",
@@ -551,7 +551,7 @@
       ],
       "domainLabel": "02 Enemies",
       "subject": "Enemy stun method signature",
-      "claimText": "The inspected GRE metadata export declares an Enemy.ApplyStun method with the signature ApplyStun(System.Single stunDuration) -> System.Void.",
+      "claimText": "The inspected GRE metadata export declares an Enemy.ApplyStun(float stunDuration) -> void method signature.",
       "classificationCandidate": "OBJECTIVE",
       "sourceVerificationLabel": "VERIFIED as metadata method signature only; not verified as live-game behavior.",
       "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
@@ -567,7 +567,7 @@
         "SRC-GRE-AUDIT-D02-TESTACCOUNT-8991FB9B"
       ],
       "evidence": [
-        "GRE Domain 02 metadata export, type index 314; method ApplyStun, method index 2368, token 0x06000941, recorded offset 3153124; parameter stunDuration resolves to System.Single."
+        "GRE Audit 03, section 3: Enemy class method signatures. Type #314; ApplyStun(float stunDuration) -> void. The parameter type resolves to System.Single."
       ],
       "relatedSourceClaimIds": [],
       "sourceConflictIds": [],

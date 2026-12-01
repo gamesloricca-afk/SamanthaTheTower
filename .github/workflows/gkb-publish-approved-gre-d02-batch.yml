@@ -149,10 +149,10 @@ jobs:
           const greClaims=result.results.filter(x=>/^CLM-D02-EN-00[1-5]$/.test(x.claimId));
           assert.equal(greClaims.length,5);
           assert.ok(greClaims.every(x=>x.verificationStatus==='VERIFIED'&&x.provenance.every(p=>p.sourceType==='OTHER')));
-          const sdkClaims=result.results.filter(x=>/^CLM-D02-SDK-EN-\\d{3}$/.test(x.claimId));
+          const sdkClaims=result.results.filter(x=>/^CLM-D02-SDK-EN-\d{3}$/.test(x.claimId));
           assert.equal(sdkClaims.length,101);
           assert.ok(sdkClaims.every(x=>x.verificationStatus==='EXTERNAL-UNVERIFIED'&&x.provenance.every(p=>p.sourceType==='OTHER')));
-          console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,enemiesClaims:result.totalMatches,newClaims:newClaims.length,retrieval:'PASSED'},null,2));
+          console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,enemiesClaims:result.totalMatches,greClaims:greClaims.length,sdkClaims:sdkClaims.length,retrieval:'PASSED'},null,2));
           NODE
 
       - name: Commit canonical claims and audit reports
