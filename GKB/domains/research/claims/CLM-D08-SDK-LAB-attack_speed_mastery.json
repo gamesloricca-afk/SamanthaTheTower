@@ -1,0 +1,333 @@
+{
+  "claimId": "CLM-D08-SDK-LAB-attack_speed_mastery",
+  "domain": "research",
+  "subject": "lab.catalog.attack_speed_mastery",
+  "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed Mastery\" (slug \"attack_speed_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 17; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Research",
+      "sdkCatalogExport": "LAB_CATALOG",
+      "sdkCatalogSourceRef": "thetowersdk/data#LAB_CATALOG",
+      "sdkCatalogSourceIndex": 17
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+    "No game-version applicability or runtime effect is inferred from the catalog record.",
+    "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "slug": "attack_speed_mastery",
+      "name": "Attack Speed Mastery",
+      "category": "Card Mastery",
+      "description": "Increases the card's stat multiplier",
+      "unit": "multi",
+      "value": {
+        "0": 1.03,
+        "1": 1.06,
+        "2": 1.09,
+        "3": 1.12,
+        "4": 1.15,
+        "5": 1.18,
+        "6": 1.21,
+        "7": 1.24,
+        "8": 1.27,
+        "9": 1.3
+      },
+      "levels": [
+        {
+          "level": 0,
+          "duration": "0s",
+          "cost": 0
+        },
+        {
+          "level": 1,
+          "duration": "500:00:00",
+          "cost": 1100000000000000
+        },
+        {
+          "level": 2,
+          "duration": "750:00:00",
+          "cost": 1300000000000000
+        },
+        {
+          "level": 3,
+          "duration": "1000:00:00",
+          "cost": 2000000000000000
+        },
+        {
+          "level": 4,
+          "duration": "1250:00:00",
+          "cost": 3400000000000000
+        },
+        {
+          "level": 5,
+          "duration": "1500:00:00",
+          "cost": 5600000000000000
+        },
+        {
+          "level": 6,
+          "duration": "1750:00:00",
+          "cost": 7700000000000000
+        },
+        {
+          "level": 7,
+          "duration": "2000:00:00",
+          "cost": 9100000000000000
+        },
+        {
+          "level": 8,
+          "duration": "2250:00:00",
+          "cost": 9800000000000000
+        },
+        {
+          "level": 9,
+          "duration": "2500:00:00",
+          "cost": 10000000000000000
+        }
+      ]
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0018",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 17,
+        "rawRecord": {
+          "slug": "attack_speed_mastery",
+          "name": "Attack Speed Mastery",
+          "category": "Card Mastery",
+          "description": "Increases the card's stat multiplier",
+          "unit": "multi",
+          "value": {
+            "0": 1.03,
+            "1": 1.06,
+            "2": 1.09,
+            "3": 1.12,
+            "4": 1.15,
+            "5": 1.18,
+            "6": 1.21,
+            "7": 1.24,
+            "8": 1.27,
+            "9": 1.3
+          },
+          "levels": [
+            {
+              "level": 0,
+              "duration": "0s",
+              "cost": 0
+            },
+            {
+              "level": 1,
+              "duration": "500:00:00",
+              "cost": 1100000000000000
+            },
+            {
+              "level": 2,
+              "duration": "750:00:00",
+              "cost": 1300000000000000
+            },
+            {
+              "level": 3,
+              "duration": "1000:00:00",
+              "cost": 2000000000000000
+            },
+            {
+              "level": 4,
+              "duration": "1250:00:00",
+              "cost": 3400000000000000
+            },
+            {
+              "level": 5,
+              "duration": "1500:00:00",
+              "cost": 5600000000000000
+            },
+            {
+              "level": 6,
+              "duration": "1750:00:00",
+              "cost": 7700000000000000
+            },
+            {
+              "level": 7,
+              "duration": "2000:00:00",
+              "cost": 9100000000000000
+            },
+            {
+              "level": 8,
+              "duration": "2250:00:00",
+              "cost": 9800000000000000
+            },
+            {
+              "level": 9,
+              "duration": "2500:00:00",
+              "cost": 10000000000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0018",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 17,
+        "rawRecord": {
+          "slug": "attack_speed_mastery",
+          "name": "Attack Speed Mastery",
+          "category": "Card Mastery",
+          "description": "Increases the card's stat multiplier",
+          "unit": "multi",
+          "value": {
+            "0": 1.03,
+            "1": 1.06,
+            "2": 1.09,
+            "3": 1.12,
+            "4": 1.15,
+            "5": 1.18,
+            "6": 1.21,
+            "7": 1.24,
+            "8": 1.27,
+            "9": 1.3
+          },
+          "levels": [
+            {
+              "level": 0,
+              "duration": "0s",
+              "cost": 0
+            },
+            {
+              "level": 1,
+              "duration": "500:00:00",
+              "cost": 1100000000000000
+            },
+            {
+              "level": 2,
+              "duration": "750:00:00",
+              "cost": 1300000000000000
+            },
+            {
+              "level": 3,
+              "duration": "1000:00:00",
+              "cost": 2000000000000000
+            },
+            {
+              "level": 4,
+              "duration": "1250:00:00",
+              "cost": 3400000000000000
+            },
+            {
+              "level": 5,
+              "duration": "1500:00:00",
+              "cost": 5600000000000000
+            },
+            {
+              "level": 6,
+              "duration": "1750:00:00",
+              "cost": 7700000000000000
+            },
+            {
+              "level": 7,
+              "duration": "2000:00:00",
+              "cost": 9100000000000000
+            },
+            {
+              "level": 8,
+              "duration": "2250:00:00",
+              "cost": 9800000000000000
+            },
+            {
+              "level": 9,
+              "duration": "2500:00:00",
+              "cost": 10000000000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Reviewed as a source-catalog record only. Approval does not verify live-game mechanics, current applicability, or community-sheet values.",
+      "claimId": "CLM-D08-SDK-LAB-attack_speed_mastery",
+      "domain": "research",
+      "subject": "lab.catalog.attack_speed_mastery",
+      "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed Mastery\" (slug \"attack_speed_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 17; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

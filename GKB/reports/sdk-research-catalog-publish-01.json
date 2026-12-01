@@ -1,0 +1,1343 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T05:26:19.086Z",
+  "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 25,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_cannon",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-primary_module_bonus_cannon.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-primary_module_bonus_cannon",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.primary_module_bonus_cannon",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Cannon\" (slug \"primary_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "9fdc5ff3878130b0a94c1d1975464c01ad8eb65b0c2b30457e39415d56da253f"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_armor",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-primary_module_bonus_armor.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-primary_module_bonus_armor",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.primary_module_bonus_armor",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Armor\" (slug \"primary_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "b7f46d2286aa48f39d61fdb17f5c9149ff2b17e9c6be2957948b0a5385e8da7c"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_cannon",
+            "subject": "lab.catalog.primary_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Cannon\" (slug \"primary_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 1
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_generator",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-primary_module_bonus_generator.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-primary_module_bonus_generator",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.primary_module_bonus_generator",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Generator\" (slug \"primary_module_bonus_generator\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "3918f7ee21b7d7c7833ce7d9a10a3029cd639e582a871599734478ff57375a0b"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_armor",
+            "subject": "lab.catalog.primary_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Armor\" (slug \"primary_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_cannon",
+            "subject": "lab.catalog.primary_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Cannon\" (slug \"primary_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_core",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-primary_module_bonus_core.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-primary_module_bonus_core",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.primary_module_bonus_core",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Core\" (slug \"primary_module_bonus_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "f981ee9cf8c130dcf6042d3bf9bd945d9c4eda5e76051f3d91b5fc028e90a9b0"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_armor",
+            "subject": "lab.catalog.primary_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Armor\" (slug \"primary_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_cannon",
+            "subject": "lab.catalog.primary_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Cannon\" (slug \"primary_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9444,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_generator",
+            "subject": "lab.catalog.primary_module_bonus_generator",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Generator\" (slug \"primary_module_bonus_generator\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 3
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-amp_bot_cooldown",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-amp_bot_cooldown.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-amp_bot_cooldown",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.amp_bot_cooldown",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Amplify Bot - Cooldown\" (slug \"amp_bot_cooldown\", category \"Bots\") with 25 level rows through level 25. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "9da4ebf2acfc9d649e4424a2929e18041aaf4d2164f76d89bd739daa9e92182b"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-amp_bot_duration",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-amp_bot_duration.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-amp_bot_duration",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.amp_bot_duration",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Amplify Bot - Duration\" (slug \"amp_bot_duration\", category \"Bots\") with 20 level rows through level 20. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "6e337d8bb6a42845684fe06f2fe5489e8c0e13d24599b35ebc02dd41e1b5cd54"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-area_of_effect_mastery",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-area_of_effect_mastery.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-area_of_effect_mastery",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.area_of_effect_mastery",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Area of Effect Mastery\" (slug \"area_of_effect_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "a1c11f64079ebae209ab885f6cd3499fda64175c9f1706a8a5f06ac5f0907721"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    },
+    {
+      "index": 7,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-armor_effect_bans",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-armor_effect_bans.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-armor_effect_bans",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.armor_effect_bans",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Armor Effect Bans\" (slug \"armor_effect_bans\", category \"Modules\") with 4 level rows through level 4. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "21d686d725841dd86ef1e6bcc35faeb6f4db3d81f343046725ee177f5d1b923e"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 10
+      }
+    },
+    {
+      "index": 8,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-armored_enemies",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-armored_enemies.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-armored_enemies",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.armored_enemies",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Armored Enemies\" (slug \"armored_enemies\", category \"Battle Condition (Enemy/Spawn Buffs)\") with 20 level rows through level 20. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "951d091b3d499e8e6a82daf2df7db32d85382d84defa12753c7bfa5aab2b4a60"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 10
+      }
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_armor",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-assist_module_bonus_armor.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-assist_module_bonus_armor",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.assist_module_bonus_armor",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Armor\" (slug \"assist_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "e23033771f13211a85025ad00d16a311a8ed5c6baa128ed0b47a5646f57dd3e8"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8684,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_armor",
+            "subject": "lab.catalog.primary_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Armor\" (slug \"primary_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_cannon",
+            "subject": "lab.catalog.primary_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Cannon\" (slug \"primary_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_core",
+            "subject": "lab.catalog.primary_module_bonus_core",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Core\" (slug \"primary_module_bonus_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_generator",
+            "subject": "lab.catalog.primary_module_bonus_generator",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Generator\" (slug \"primary_module_bonus_generator\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 11
+      }
+    },
+    {
+      "index": 10,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_cannon",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-assist_module_bonus_cannon.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-assist_module_bonus_cannon",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.assist_module_bonus_cannon",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Cannon\" (slug \"assist_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "ce0cf61c14486ab8c98eea2010b34909ca01b943391740a48fa33fe9aed4cb81"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_armor",
+            "subject": "lab.catalog.assist_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Armor\" (slug \"assist_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8684,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_cannon",
+            "subject": "lab.catalog.primary_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Cannon\" (slug \"primary_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_armor",
+            "subject": "lab.catalog.primary_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Armor\" (slug \"primary_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_core",
+            "subject": "lab.catalog.primary_module_bonus_core",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Core\" (slug \"primary_module_bonus_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_generator",
+            "subject": "lab.catalog.primary_module_bonus_generator",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Generator\" (slug \"primary_module_bonus_generator\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 12
+      }
+    },
+    {
+      "index": 11,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_core",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-assist_module_bonus_core.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-assist_module_bonus_core",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.assist_module_bonus_core",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Core\" (slug \"assist_module_bonus_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "c607cef21846966f0505aa6ffd4d49bbd7374c5c2e3b8a6016ef9bed19503da4"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_armor",
+            "subject": "lab.catalog.assist_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Armor\" (slug \"assist_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_cannon",
+            "subject": "lab.catalog.assist_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Cannon\" (slug \"assist_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8684,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_core",
+            "subject": "lab.catalog.primary_module_bonus_core",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Core\" (slug \"primary_module_bonus_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_armor",
+            "subject": "lab.catalog.primary_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Armor\" (slug \"primary_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_cannon",
+            "subject": "lab.catalog.primary_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Cannon\" (slug \"primary_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_generator",
+            "subject": "lab.catalog.primary_module_bonus_generator",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Generator\" (slug \"primary_module_bonus_generator\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 13
+      }
+    },
+    {
+      "index": 12,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_generator",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-assist_module_bonus_generator.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-assist_module_bonus_generator",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.assist_module_bonus_generator",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Generator\" (slug \"assist_module_bonus_generator\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "481f156fd394eb6894426824174aa42d2face5b8c5b10af9ffa6620210a89317"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_armor",
+            "subject": "lab.catalog.assist_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Armor\" (slug \"assist_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_cannon",
+            "subject": "lab.catalog.assist_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Cannon\" (slug \"assist_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_core",
+            "subject": "lab.catalog.assist_module_bonus_core",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Core\" (slug \"assist_module_bonus_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8684,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_generator",
+            "subject": "lab.catalog.primary_module_bonus_generator",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Generator\" (slug \"primary_module_bonus_generator\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_armor",
+            "subject": "lab.catalog.primary_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Armor\" (slug \"primary_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_cannon",
+            "subject": "lab.catalog.primary_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Cannon\" (slug \"primary_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_core",
+            "subject": "lab.catalog.primary_module_bonus_core",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Core\" (slug \"primary_module_bonus_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 14
+      }
+    },
+    {
+      "index": 13,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-assist_module_substats_armor",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-assist_module_substats_armor.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-assist_module_substats_armor",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.assist_module_substats_armor",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Substats - Armor\" (slug \"assist_module_substats_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "1572d50f109826fb6aa2657ed1a2646685694483721a905aead3876a8634f489"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_armor",
+            "subject": "lab.catalog.assist_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Armor\" (slug \"assist_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_cannon",
+            "subject": "lab.catalog.assist_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Cannon\" (slug \"assist_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_core",
+            "subject": "lab.catalog.assist_module_bonus_core",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Core\" (slug \"assist_module_bonus_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_generator",
+            "subject": "lab.catalog.assist_module_bonus_generator",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Generator\" (slug \"assist_module_bonus_generator\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_armor",
+            "subject": "lab.catalog.primary_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Armor\" (slug \"primary_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 15
+      }
+    },
+    {
+      "index": 14,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-assist_module_substats_cannon",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-assist_module_substats_cannon.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-assist_module_substats_cannon",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.assist_module_substats_cannon",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Substats - Cannon\" (slug \"assist_module_substats_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "c5a07c7e3d98bf390c77b4eee66a9dc173e1eeaff29e47e08d557c22427a9b80"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_cannon",
+            "subject": "lab.catalog.assist_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Cannon\" (slug \"assist_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_substats_armor",
+            "subject": "lab.catalog.assist_module_substats_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Substats - Armor\" (slug \"assist_module_substats_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_armor",
+            "subject": "lab.catalog.assist_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Armor\" (slug \"assist_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_core",
+            "subject": "lab.catalog.assist_module_bonus_core",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Core\" (slug \"assist_module_bonus_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_generator",
+            "subject": "lab.catalog.assist_module_bonus_generator",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Generator\" (slug \"assist_module_bonus_generator\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_cannon",
+            "subject": "lab.catalog.primary_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Cannon\" (slug \"primary_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 16
+      }
+    },
+    {
+      "index": 15,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-assist_module_substats_core",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-assist_module_substats_core.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-assist_module_substats_core",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.assist_module_substats_core",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Substats - Core\" (slug \"assist_module_substats_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "f2b37343bf3cc6fa55b3c0cd157c5a43d6c8fab9fbf0ab04728b9e0888637589"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_core",
+            "subject": "lab.catalog.assist_module_bonus_core",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Core\" (slug \"assist_module_bonus_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_substats_armor",
+            "subject": "lab.catalog.assist_module_substats_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Substats - Armor\" (slug \"assist_module_substats_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_substats_cannon",
+            "subject": "lab.catalog.assist_module_substats_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Substats - Cannon\" (slug \"assist_module_substats_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_armor",
+            "subject": "lab.catalog.assist_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Armor\" (slug \"assist_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_cannon",
+            "subject": "lab.catalog.assist_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Cannon\" (slug \"assist_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_generator",
+            "subject": "lab.catalog.assist_module_bonus_generator",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Generator\" (slug \"assist_module_bonus_generator\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_core",
+            "subject": "lab.catalog.primary_module_bonus_core",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Core\" (slug \"primary_module_bonus_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 17
+      }
+    },
+    {
+      "index": 16,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-assist_module_substats_generator",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-assist_module_substats_generator.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-assist_module_substats_generator",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.assist_module_substats_generator",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Substats - Generator\" (slug \"assist_module_substats_generator\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "ddb08307be678eeecafa590adad179308ff5d1e36100eee0919b73f7a888f11d"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_generator",
+            "subject": "lab.catalog.assist_module_bonus_generator",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Generator\" (slug \"assist_module_bonus_generator\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_substats_armor",
+            "subject": "lab.catalog.assist_module_substats_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Substats - Armor\" (slug \"assist_module_substats_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_substats_cannon",
+            "subject": "lab.catalog.assist_module_substats_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Substats - Cannon\" (slug \"assist_module_substats_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.9459,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_substats_core",
+            "subject": "lab.catalog.assist_module_substats_core",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Substats - Core\" (slug \"assist_module_substats_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_armor",
+            "subject": "lab.catalog.assist_module_bonus_armor",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Armor\" (slug \"assist_module_bonus_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_cannon",
+            "subject": "lab.catalog.assist_module_bonus_cannon",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Cannon\" (slug \"assist_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-assist_module_bonus_core",
+            "subject": "lab.catalog.assist_module_bonus_core",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Bonus - Core\" (slug \"assist_module_bonus_core\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8205,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_generator",
+            "subject": "lab.catalog.primary_module_bonus_generator",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Generator\" (slug \"primary_module_bonus_generator\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 18
+      }
+    },
+    {
+      "index": 17,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-attack_speed_mastery",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-attack_speed_mastery.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-attack_speed_mastery",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.attack_speed_mastery",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed Mastery\" (slug \"attack_speed_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "cf2ef3795c76269d21a4337533eba864328f518e87381a2b161e0362e2bfd60c"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8718,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-area_of_effect_mastery",
+            "subject": "lab.catalog.area_of_effect_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Area of Effect Mastery\" (slug \"area_of_effect_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 24
+      }
+    },
+    {
+      "index": 18,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-attack_speed",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-attack_speed.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-attack_speed",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.attack_speed",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed\" (slug \"attack_speed\", category \"Attack\") with 99 level rows through level 99. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "b2d30ff67e5538427a5e01bd680ccef38bda991964fa1e17ae8e501728f14b44"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 25
+      }
+    },
+    {
+      "index": 19,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-auto_pick_perks",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-auto_pick_perks.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-auto_pick_perks",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.auto_pick_perks",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Auto Pick Perks\" (slug \"auto_pick_perks\", category \"Perks\") with 1 level rows through level 1. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "76d3c642dfa02b681c6a21843f6f1af0d2a8ee79c8fa2072f39d7424f1e6bfad"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 22
+      }
+    },
+    {
+      "index": 20,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-auto_pick_ranking",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-auto_pick_ranking.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-auto_pick_ranking",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.auto_pick_ranking",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Auto Pick Ranking\" (slug \"auto_pick_ranking\", category \"Perks\") with 32 level rows through level 32. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "e17e33e8680d48f690c2debbefbc937713650a2c7c5ac91069dd946c8374d1c4"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 23
+      }
+    },
+    {
+      "index": 21,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-ban_perks",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-ban_perks.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-ban_perks",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.ban_perks",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Ban Perks\" (slug \"ban_perks\", category \"Perks\") with 8 level rows through level 8. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "b8488497c0fd8d1473c4ec3322715e6da92d92a5be82f3e108fd04b0dff2c09a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 24
+      }
+    },
+    {
+      "index": 22,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-basics_ultimate",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-basics_ultimate.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-basics_ultimate",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.basics_ultimate",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Basic's Ultimate\" (slug \"basics_ultimate\", category \"Battle Condition (Enemy Ultimates)\") with 10 level rows through level 10. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "dab0dcfd3fc072b7da7a3cd78501426de8a479b04eb6d51cd7e262a0a3456a1a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 24
+      }
+    },
+    {
+      "index": 23,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-battle_condition_reduction",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-battle_condition_reduction.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-battle_condition_reduction",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.battle_condition_reduction",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Battle Condition Reduction\" (slug \"battle_condition_reduction\", category \"Main\") with 10 level rows through level 10. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "92b2704fb5ed55589a8a94074f6fd16adc3df2824ac44bd6fbe266abdeb25d58"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 26
+      }
+    },
+    {
+      "index": 24,
+      "status": "CREATED",
+      "claimId": "CLM-D08-SDK-LAB-berserker_mastery",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-SDK-LAB-berserker_mastery.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-SDK-LAB-berserker_mastery",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "lab.catalog.berserker_mastery",
+        "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Berzerker Mastery\" (slug \"berserker_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "9269f9a9c548092858701eaba0c678a238dcaf28f83746aac723d95a1cc4c839"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8947,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-attack_speed_mastery",
+            "subject": "lab.catalog.attack_speed_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Attack Speed Mastery\" (slug \"attack_speed_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8718,
+            "sharedDomains": [
+              "research"
+            ],
+            "claimId": "CLM-D08-SDK-LAB-area_of_effect_mastery",
+            "subject": "lab.catalog.area_of_effect_mastery",
+            "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Area of Effect Mastery\" (slug \"area_of_effect_mastery\", category \"Card Mastery\") with 10 level rows through level 9. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+            "gameVersion": null,
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 24
+      }
+    }
+  ]
+}

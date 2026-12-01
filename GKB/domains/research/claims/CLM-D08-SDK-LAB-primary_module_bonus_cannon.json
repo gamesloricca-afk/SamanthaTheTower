@@ -1,0 +1,607 @@
+{
+  "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_cannon",
+  "domain": "research",
+  "subject": "lab.catalog.primary_module_bonus_cannon",
+  "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Cannon\" (slug \"primary_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/primary-module-bonus.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 0; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord.",
+        "This record is sourced from primary-module-bonus.ts, whose file annotation says game 29.1.0; the package-level game marker v28.3.0 is a separate source context."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Research",
+      "sdkCatalogExport": "LAB_CATALOG",
+      "sdkCatalogSourceRef": "thetowersdk/data#LAB_CATALOG",
+      "sdkCatalogSourceIndex": 0
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+    "No game-version applicability or runtime effect is inferred from the catalog record.",
+    "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord.",
+    "This record is sourced from primary-module-bonus.ts, whose file annotation says game 29.1.0; the package-level game marker v28.3.0 is a separate source context."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "slug": "primary_module_bonus_cannon",
+      "name": "Primary Module Bonus - Cannon",
+      "category": "Modules",
+      "description": "Increases the efficiency of the Cannon tower damage multiplier for Primary Modules.",
+      "unit": "multi",
+      "base": 1,
+      "value": 0.01,
+      "levels": [
+        {
+          "level": 1,
+          "cost": 100000000000000000000,
+          "duration": "16d 16h 0m"
+        },
+        {
+          "level": 2,
+          "cost": 150000000000000000000,
+          "duration": "33d 8h 0m"
+        },
+        {
+          "level": 3,
+          "cost": 225000000000000000000,
+          "duration": "50d 0h 0m"
+        },
+        {
+          "level": 4,
+          "cost": 337500000000000000000,
+          "duration": "66d 16h 0m"
+        },
+        {
+          "level": 5,
+          "cost": 506250000000000000000,
+          "duration": "83d 8h 0m"
+        },
+        {
+          "level": 6,
+          "cost": 759375000000000000000,
+          "duration": "100d 0h 0m"
+        },
+        {
+          "level": 7,
+          "cost": 1.1390625e+21,
+          "duration": "116d 16h 0m"
+        },
+        {
+          "level": 8,
+          "cost": 1.70859375e+21,
+          "duration": "133d 8h 0m"
+        },
+        {
+          "level": 9,
+          "cost": 2.562890625e+21,
+          "duration": "150d 0h 0m"
+        },
+        {
+          "level": 10,
+          "cost": 3.8443359375e+21,
+          "duration": "166d 16h 0m"
+        },
+        {
+          "level": 11,
+          "cost": 5.76650390625e+21,
+          "duration": "183d 8h 0m"
+        },
+        {
+          "level": 12,
+          "cost": 8.649755859375e+21,
+          "duration": "200d 0h 0m"
+        },
+        {
+          "level": 13,
+          "cost": 1.29746337890625e+22,
+          "duration": "216d 16h 0m"
+        },
+        {
+          "level": 14,
+          "cost": 1.946195068359375e+22,
+          "duration": "233d 8h 0m"
+        },
+        {
+          "level": 15,
+          "cost": 2.9192926025390624e+22,
+          "duration": "250d 0h 0m"
+        },
+        {
+          "level": 16,
+          "cost": 4.378938903808594e+22,
+          "duration": "266d 16h 0m"
+        },
+        {
+          "level": 17,
+          "cost": 6.568408203125e+22,
+          "duration": "283d 8h 0m"
+        },
+        {
+          "level": 18,
+          "cost": 9.8526123046875e+22,
+          "duration": "300d 0h 0m"
+        },
+        {
+          "level": 19,
+          "cost": 1.477891845703125e+23,
+          "duration": "316d 16h 0m"
+        },
+        {
+          "level": 20,
+          "cost": 2.216837890625e+23,
+          "duration": "333d 8h 0m"
+        },
+        {
+          "level": 21,
+          "cost": 3.3252568359375e+23,
+          "duration": "350d 0h 0m"
+        },
+        {
+          "level": 22,
+          "cost": 4.98788525390625e+23,
+          "duration": "366d 16h 0m"
+        },
+        {
+          "level": 23,
+          "cost": 7.48182763671875e+23,
+          "duration": "383d 8h 0m"
+        },
+        {
+          "level": 24,
+          "cost": 1.12227412109375e+24,
+          "duration": "400d 0h 0m"
+        },
+        {
+          "level": 25,
+          "cost": 1.6834111328125e+24,
+          "duration": "416d 16h 0m"
+        },
+        {
+          "level": 26,
+          "cost": 2.525116796875e+24,
+          "duration": "433d 8h 0m"
+        },
+        {
+          "level": 27,
+          "cost": 3.787675390625e+24,
+          "duration": "450d 0h 0m"
+        },
+        {
+          "level": 28,
+          "cost": 5.681512890625e+24,
+          "duration": "466d 16h 0m"
+        },
+        {
+          "level": 29,
+          "cost": 8.52226953125e+24,
+          "duration": "483d 8h 0m"
+        },
+        {
+          "level": 30,
+          "cost": 1.278340390625e+25,
+          "duration": "500d 0h 0m"
+        }
+      ]
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0001",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 0,
+        "rawRecord": {
+          "slug": "primary_module_bonus_cannon",
+          "name": "Primary Module Bonus - Cannon",
+          "category": "Modules",
+          "description": "Increases the efficiency of the Cannon tower damage multiplier for Primary Modules.",
+          "unit": "multi",
+          "base": 1,
+          "value": 0.01,
+          "levels": [
+            {
+              "level": 1,
+              "cost": 100000000000000000000,
+              "duration": "16d 16h 0m"
+            },
+            {
+              "level": 2,
+              "cost": 150000000000000000000,
+              "duration": "33d 8h 0m"
+            },
+            {
+              "level": 3,
+              "cost": 225000000000000000000,
+              "duration": "50d 0h 0m"
+            },
+            {
+              "level": 4,
+              "cost": 337500000000000000000,
+              "duration": "66d 16h 0m"
+            },
+            {
+              "level": 5,
+              "cost": 506250000000000000000,
+              "duration": "83d 8h 0m"
+            },
+            {
+              "level": 6,
+              "cost": 759375000000000000000,
+              "duration": "100d 0h 0m"
+            },
+            {
+              "level": 7,
+              "cost": 1.1390625e+21,
+              "duration": "116d 16h 0m"
+            },
+            {
+              "level": 8,
+              "cost": 1.70859375e+21,
+              "duration": "133d 8h 0m"
+            },
+            {
+              "level": 9,
+              "cost": 2.562890625e+21,
+              "duration": "150d 0h 0m"
+            },
+            {
+              "level": 10,
+              "cost": 3.8443359375e+21,
+              "duration": "166d 16h 0m"
+            },
+            {
+              "level": 11,
+              "cost": 5.76650390625e+21,
+              "duration": "183d 8h 0m"
+            },
+            {
+              "level": 12,
+              "cost": 8.649755859375e+21,
+              "duration": "200d 0h 0m"
+            },
+            {
+              "level": 13,
+              "cost": 1.29746337890625e+22,
+              "duration": "216d 16h 0m"
+            },
+            {
+              "level": 14,
+              "cost": 1.946195068359375e+22,
+              "duration": "233d 8h 0m"
+            },
+            {
+              "level": 15,
+              "cost": 2.9192926025390624e+22,
+              "duration": "250d 0h 0m"
+            },
+            {
+              "level": 16,
+              "cost": 4.378938903808594e+22,
+              "duration": "266d 16h 0m"
+            },
+            {
+              "level": 17,
+              "cost": 6.568408203125e+22,
+              "duration": "283d 8h 0m"
+            },
+            {
+              "level": 18,
+              "cost": 9.8526123046875e+22,
+              "duration": "300d 0h 0m"
+            },
+            {
+              "level": 19,
+              "cost": 1.477891845703125e+23,
+              "duration": "316d 16h 0m"
+            },
+            {
+              "level": 20,
+              "cost": 2.216837890625e+23,
+              "duration": "333d 8h 0m"
+            },
+            {
+              "level": 21,
+              "cost": 3.3252568359375e+23,
+              "duration": "350d 0h 0m"
+            },
+            {
+              "level": 22,
+              "cost": 4.98788525390625e+23,
+              "duration": "366d 16h 0m"
+            },
+            {
+              "level": 23,
+              "cost": 7.48182763671875e+23,
+              "duration": "383d 8h 0m"
+            },
+            {
+              "level": 24,
+              "cost": 1.12227412109375e+24,
+              "duration": "400d 0h 0m"
+            },
+            {
+              "level": 25,
+              "cost": 1.6834111328125e+24,
+              "duration": "416d 16h 0m"
+            },
+            {
+              "level": 26,
+              "cost": 2.525116796875e+24,
+              "duration": "433d 8h 0m"
+            },
+            {
+              "level": 27,
+              "cost": 3.787675390625e+24,
+              "duration": "450d 0h 0m"
+            },
+            {
+              "level": 28,
+              "cost": 5.681512890625e+24,
+              "duration": "466d 16h 0m"
+            },
+            {
+              "level": 29,
+              "cost": 8.52226953125e+24,
+              "duration": "483d 8h 0m"
+            },
+            {
+              "level": 30,
+              "cost": 1.278340390625e+25,
+              "duration": "500d 0h 0m"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0001",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 0,
+        "rawRecord": {
+          "slug": "primary_module_bonus_cannon",
+          "name": "Primary Module Bonus - Cannon",
+          "category": "Modules",
+          "description": "Increases the efficiency of the Cannon tower damage multiplier for Primary Modules.",
+          "unit": "multi",
+          "base": 1,
+          "value": 0.01,
+          "levels": [
+            {
+              "level": 1,
+              "cost": 100000000000000000000,
+              "duration": "16d 16h 0m"
+            },
+            {
+              "level": 2,
+              "cost": 150000000000000000000,
+              "duration": "33d 8h 0m"
+            },
+            {
+              "level": 3,
+              "cost": 225000000000000000000,
+              "duration": "50d 0h 0m"
+            },
+            {
+              "level": 4,
+              "cost": 337500000000000000000,
+              "duration": "66d 16h 0m"
+            },
+            {
+              "level": 5,
+              "cost": 506250000000000000000,
+              "duration": "83d 8h 0m"
+            },
+            {
+              "level": 6,
+              "cost": 759375000000000000000,
+              "duration": "100d 0h 0m"
+            },
+            {
+              "level": 7,
+              "cost": 1.1390625e+21,
+              "duration": "116d 16h 0m"
+            },
+            {
+              "level": 8,
+              "cost": 1.70859375e+21,
+              "duration": "133d 8h 0m"
+            },
+            {
+              "level": 9,
+              "cost": 2.562890625e+21,
+              "duration": "150d 0h 0m"
+            },
+            {
+              "level": 10,
+              "cost": 3.8443359375e+21,
+              "duration": "166d 16h 0m"
+            },
+            {
+              "level": 11,
+              "cost": 5.76650390625e+21,
+              "duration": "183d 8h 0m"
+            },
+            {
+              "level": 12,
+              "cost": 8.649755859375e+21,
+              "duration": "200d 0h 0m"
+            },
+            {
+              "level": 13,
+              "cost": 1.29746337890625e+22,
+              "duration": "216d 16h 0m"
+            },
+            {
+              "level": 14,
+              "cost": 1.946195068359375e+22,
+              "duration": "233d 8h 0m"
+            },
+            {
+              "level": 15,
+              "cost": 2.9192926025390624e+22,
+              "duration": "250d 0h 0m"
+            },
+            {
+              "level": 16,
+              "cost": 4.378938903808594e+22,
+              "duration": "266d 16h 0m"
+            },
+            {
+              "level": 17,
+              "cost": 6.568408203125e+22,
+              "duration": "283d 8h 0m"
+            },
+            {
+              "level": 18,
+              "cost": 9.8526123046875e+22,
+              "duration": "300d 0h 0m"
+            },
+            {
+              "level": 19,
+              "cost": 1.477891845703125e+23,
+              "duration": "316d 16h 0m"
+            },
+            {
+              "level": 20,
+              "cost": 2.216837890625e+23,
+              "duration": "333d 8h 0m"
+            },
+            {
+              "level": 21,
+              "cost": 3.3252568359375e+23,
+              "duration": "350d 0h 0m"
+            },
+            {
+              "level": 22,
+              "cost": 4.98788525390625e+23,
+              "duration": "366d 16h 0m"
+            },
+            {
+              "level": 23,
+              "cost": 7.48182763671875e+23,
+              "duration": "383d 8h 0m"
+            },
+            {
+              "level": 24,
+              "cost": 1.12227412109375e+24,
+              "duration": "400d 0h 0m"
+            },
+            {
+              "level": 25,
+              "cost": 1.6834111328125e+24,
+              "duration": "416d 16h 0m"
+            },
+            {
+              "level": 26,
+              "cost": 2.525116796875e+24,
+              "duration": "433d 8h 0m"
+            },
+            {
+              "level": 27,
+              "cost": 3.787675390625e+24,
+              "duration": "450d 0h 0m"
+            },
+            {
+              "level": 28,
+              "cost": 5.681512890625e+24,
+              "duration": "466d 16h 0m"
+            },
+            {
+              "level": 29,
+              "cost": 8.52226953125e+24,
+              "duration": "483d 8h 0m"
+            },
+            {
+              "level": 30,
+              "cost": 1.278340390625e+25,
+              "duration": "500d 0h 0m"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Reviewed as a source-catalog record only. Approval does not verify live-game mechanics, current applicability, or community-sheet values.",
+      "claimId": "CLM-D08-SDK-LAB-primary_module_bonus_cannon",
+      "domain": "research",
+      "subject": "lab.catalog.primary_module_bonus_cannon",
+      "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Primary Module Bonus - Cannon\" (slug \"primary_module_bonus_cannon\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (number), and per-level coin-cost and duration fields.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 0; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/primary-module-bonus.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord.",
+        "This record is sourced from primary-module-bonus.ts, whose file annotation says game 29.1.0; the package-level game marker v28.3.0 is a separate source context."
+      ],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord.",
+        "This record is sourced from primary-module-bonus.ts, whose file annotation says game 29.1.0; the package-level game marker v28.3.0 is a separate source context."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}

@@ -1,0 +1,693 @@
+{
+  "claimId": "CLM-D08-SDK-LAB-assist_module_substats_armor",
+  "domain": "research",
+  "subject": "lab.catalog.assist_module_substats_armor",
+  "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Substats - Armor\" (slug \"assist_module_substats_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 13; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "sdkGameVersion": "v28.3.0",
+      "sdkCatalogDomain": "Research",
+      "sdkCatalogExport": "LAB_CATALOG",
+      "sdkCatalogSourceRef": "thetowersdk/data#LAB_CATALOG",
+      "sdkCatalogSourceIndex": 13
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The complete raw catalog record and source index are preserved in sourceRecord.",
+    "No gameplay mechanics, runtime effect, or game-version applicability is inferred from the catalog record.",
+    "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+    "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+    "No game-version applicability or runtime effect is inferred from the catalog record.",
+    "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+  ],
+  "sourceRecord": {
+    "sourceCatalogRecord": {
+      "slug": "assist_module_substats_armor",
+      "name": "Assist Module Substats - Armor",
+      "category": "Modules",
+      "description": "Increases substats for Armor assist modules.",
+      "unit": "percent",
+      "value": {
+        "1": 0.01,
+        "2": 0.02,
+        "3": 0.03,
+        "4": 0.04,
+        "5": 0.05,
+        "6": 0.06,
+        "7": 0.07,
+        "8": 0.08,
+        "9": 0.09,
+        "10": 0.1,
+        "11": 0.11,
+        "12": 0.12,
+        "13": 0.13,
+        "14": 0.14,
+        "15": 0.15,
+        "16": 0.16,
+        "17": 0.17,
+        "18": 0.18,
+        "19": 0.19,
+        "20": 0.2,
+        "21": 0.21,
+        "22": 0.22,
+        "23": 0.23,
+        "24": 0.24,
+        "25": 0.25,
+        "26": 0.26,
+        "27": 0.27,
+        "28": 0.28,
+        "29": 0.29,
+        "30": 0.3
+      },
+      "levels": [
+        {
+          "level": 1,
+          "duration": "10d 19h 11m",
+          "cost": 250000000000000000
+        },
+        {
+          "level": 2,
+          "duration": "21d 14h 22m",
+          "cost": 500000000000000000
+        },
+        {
+          "level": 3,
+          "duration": "32d 9h 33m",
+          "cost": 750000000000000000
+        },
+        {
+          "level": 4,
+          "duration": "43d 4h 45m",
+          "cost": 1000000000000000000
+        },
+        {
+          "level": 5,
+          "duration": "53d 23h 56m",
+          "cost": 1250000000000000000
+        },
+        {
+          "level": 6,
+          "duration": "64d 19h 7m",
+          "cost": 1500000000000000000
+        },
+        {
+          "level": 7,
+          "duration": "75d 14h 19m",
+          "cost": 1750000000000000000
+        },
+        {
+          "level": 8,
+          "duration": "86d 9h 30m",
+          "cost": 2000000000000000000
+        },
+        {
+          "level": 9,
+          "duration": "97d 4h 41m",
+          "cost": 2250000000000000000
+        },
+        {
+          "level": 10,
+          "duration": "107d 23h 53m",
+          "cost": 2500000000000000000
+        },
+        {
+          "level": 11,
+          "duration": "118d 19h 4m",
+          "cost": 2750000000000000000
+        },
+        {
+          "level": 12,
+          "duration": "129d 14h 15m",
+          "cost": 3000000000000000000
+        },
+        {
+          "level": 13,
+          "duration": "140d 9h 27m",
+          "cost": 3250000000000000000
+        },
+        {
+          "level": 14,
+          "duration": "151d 4h 38m",
+          "cost": 3500000000000000000
+        },
+        {
+          "level": 15,
+          "duration": "161d 23h 49m",
+          "cost": 3750000000000000000
+        },
+        {
+          "level": 16,
+          "duration": "172d 19h 0m",
+          "cost": 4000000000000000000
+        },
+        {
+          "level": 17,
+          "duration": "183d 14h 12m",
+          "cost": 4250000000000000000
+        },
+        {
+          "level": 18,
+          "duration": "194d 9h 23m",
+          "cost": 4500000000000000000
+        },
+        {
+          "level": 19,
+          "duration": "205d 4h 34m",
+          "cost": 4750000000000000000
+        },
+        {
+          "level": 20,
+          "duration": "215d 23h 46m",
+          "cost": 5000000000000000000
+        },
+        {
+          "level": 21,
+          "duration": "226d 18h 57m",
+          "cost": 5250000000000000000
+        },
+        {
+          "level": 22,
+          "duration": "237d 14h 8m",
+          "cost": 5500000000000000000
+        },
+        {
+          "level": 23,
+          "duration": "248d 9h 20m",
+          "cost": 5750000000000000000
+        },
+        {
+          "level": 24,
+          "duration": "259d 4h 31m",
+          "cost": 6000000000000000000
+        },
+        {
+          "level": 25,
+          "duration": "269d 23h 42m",
+          "cost": 6250000000000000000
+        },
+        {
+          "level": 26,
+          "duration": "280d 18h 54m",
+          "cost": 6500000000000000000
+        },
+        {
+          "level": 27,
+          "duration": "291d 14h 5m",
+          "cost": 6750000000000000000
+        },
+        {
+          "level": 28,
+          "duration": "302d 9h 16m",
+          "cost": 7000000000000000000
+        },
+        {
+          "level": 29,
+          "duration": "313d 4h 27m",
+          "cost": 7250000000000000000
+        },
+        {
+          "level": 30,
+          "duration": "323d 23h 39m",
+          "cost": 7500000000000000000
+        }
+      ]
+    },
+    "catalogEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0014",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 13,
+        "rawRecord": {
+          "slug": "assist_module_substats_armor",
+          "name": "Assist Module Substats - Armor",
+          "category": "Modules",
+          "description": "Increases substats for Armor assist modules.",
+          "unit": "percent",
+          "value": {
+            "1": 0.01,
+            "2": 0.02,
+            "3": 0.03,
+            "4": 0.04,
+            "5": 0.05,
+            "6": 0.06,
+            "7": 0.07,
+            "8": 0.08,
+            "9": 0.09,
+            "10": 0.1,
+            "11": 0.11,
+            "12": 0.12,
+            "13": 0.13,
+            "14": 0.14,
+            "15": 0.15,
+            "16": 0.16,
+            "17": 0.17,
+            "18": 0.18,
+            "19": 0.19,
+            "20": 0.2,
+            "21": 0.21,
+            "22": 0.22,
+            "23": 0.23,
+            "24": 0.24,
+            "25": 0.25,
+            "26": 0.26,
+            "27": 0.27,
+            "28": 0.28,
+            "29": 0.29,
+            "30": 0.3
+          },
+          "levels": [
+            {
+              "level": 1,
+              "duration": "10d 19h 11m",
+              "cost": 250000000000000000
+            },
+            {
+              "level": 2,
+              "duration": "21d 14h 22m",
+              "cost": 500000000000000000
+            },
+            {
+              "level": 3,
+              "duration": "32d 9h 33m",
+              "cost": 750000000000000000
+            },
+            {
+              "level": 4,
+              "duration": "43d 4h 45m",
+              "cost": 1000000000000000000
+            },
+            {
+              "level": 5,
+              "duration": "53d 23h 56m",
+              "cost": 1250000000000000000
+            },
+            {
+              "level": 6,
+              "duration": "64d 19h 7m",
+              "cost": 1500000000000000000
+            },
+            {
+              "level": 7,
+              "duration": "75d 14h 19m",
+              "cost": 1750000000000000000
+            },
+            {
+              "level": 8,
+              "duration": "86d 9h 30m",
+              "cost": 2000000000000000000
+            },
+            {
+              "level": 9,
+              "duration": "97d 4h 41m",
+              "cost": 2250000000000000000
+            },
+            {
+              "level": 10,
+              "duration": "107d 23h 53m",
+              "cost": 2500000000000000000
+            },
+            {
+              "level": 11,
+              "duration": "118d 19h 4m",
+              "cost": 2750000000000000000
+            },
+            {
+              "level": 12,
+              "duration": "129d 14h 15m",
+              "cost": 3000000000000000000
+            },
+            {
+              "level": 13,
+              "duration": "140d 9h 27m",
+              "cost": 3250000000000000000
+            },
+            {
+              "level": 14,
+              "duration": "151d 4h 38m",
+              "cost": 3500000000000000000
+            },
+            {
+              "level": 15,
+              "duration": "161d 23h 49m",
+              "cost": 3750000000000000000
+            },
+            {
+              "level": 16,
+              "duration": "172d 19h 0m",
+              "cost": 4000000000000000000
+            },
+            {
+              "level": 17,
+              "duration": "183d 14h 12m",
+              "cost": 4250000000000000000
+            },
+            {
+              "level": 18,
+              "duration": "194d 9h 23m",
+              "cost": 4500000000000000000
+            },
+            {
+              "level": 19,
+              "duration": "205d 4h 34m",
+              "cost": 4750000000000000000
+            },
+            {
+              "level": 20,
+              "duration": "215d 23h 46m",
+              "cost": 5000000000000000000
+            },
+            {
+              "level": 21,
+              "duration": "226d 18h 57m",
+              "cost": 5250000000000000000
+            },
+            {
+              "level": 22,
+              "duration": "237d 14h 8m",
+              "cost": 5500000000000000000
+            },
+            {
+              "level": 23,
+              "duration": "248d 9h 20m",
+              "cost": 5750000000000000000
+            },
+            {
+              "level": 24,
+              "duration": "259d 4h 31m",
+              "cost": 6000000000000000000
+            },
+            {
+              "level": 25,
+              "duration": "269d 23h 42m",
+              "cost": 6250000000000000000
+            },
+            {
+              "level": 26,
+              "duration": "280d 18h 54m",
+              "cost": 6500000000000000000
+            },
+            {
+              "level": 27,
+              "duration": "291d 14h 5m",
+              "cost": 6750000000000000000
+            },
+            {
+              "level": 28,
+              "duration": "302d 9h 16m",
+              "cost": 7000000000000000000
+            },
+            {
+              "level": 29,
+              "duration": "313d 4h 27m",
+              "cost": 7250000000000000000
+            },
+            {
+              "level": 30,
+              "duration": "323d 23h 39m",
+              "cost": 7500000000000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-catalog-research-lab-catalog-0014",
+      "recordKind": "SDK_DATA_CATALOG_RECORD_ENVELOPE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "catalog": {
+        "domain": "Research",
+        "exportName": "LAB_CATALOG",
+        "sourceRef": "thetowersdk/data#LAB_CATALOG",
+        "sourceIndex": 13,
+        "rawRecord": {
+          "slug": "assist_module_substats_armor",
+          "name": "Assist Module Substats - Armor",
+          "category": "Modules",
+          "description": "Increases substats for Armor assist modules.",
+          "unit": "percent",
+          "value": {
+            "1": 0.01,
+            "2": 0.02,
+            "3": 0.03,
+            "4": 0.04,
+            "5": 0.05,
+            "6": 0.06,
+            "7": 0.07,
+            "8": 0.08,
+            "9": 0.09,
+            "10": 0.1,
+            "11": 0.11,
+            "12": 0.12,
+            "13": 0.13,
+            "14": 0.14,
+            "15": 0.15,
+            "16": 0.16,
+            "17": 0.17,
+            "18": 0.18,
+            "19": 0.19,
+            "20": 0.2,
+            "21": 0.21,
+            "22": 0.22,
+            "23": 0.23,
+            "24": 0.24,
+            "25": 0.25,
+            "26": 0.26,
+            "27": 0.27,
+            "28": 0.28,
+            "29": 0.29,
+            "30": 0.3
+          },
+          "levels": [
+            {
+              "level": 1,
+              "duration": "10d 19h 11m",
+              "cost": 250000000000000000
+            },
+            {
+              "level": 2,
+              "duration": "21d 14h 22m",
+              "cost": 500000000000000000
+            },
+            {
+              "level": 3,
+              "duration": "32d 9h 33m",
+              "cost": 750000000000000000
+            },
+            {
+              "level": 4,
+              "duration": "43d 4h 45m",
+              "cost": 1000000000000000000
+            },
+            {
+              "level": 5,
+              "duration": "53d 23h 56m",
+              "cost": 1250000000000000000
+            },
+            {
+              "level": 6,
+              "duration": "64d 19h 7m",
+              "cost": 1500000000000000000
+            },
+            {
+              "level": 7,
+              "duration": "75d 14h 19m",
+              "cost": 1750000000000000000
+            },
+            {
+              "level": 8,
+              "duration": "86d 9h 30m",
+              "cost": 2000000000000000000
+            },
+            {
+              "level": 9,
+              "duration": "97d 4h 41m",
+              "cost": 2250000000000000000
+            },
+            {
+              "level": 10,
+              "duration": "107d 23h 53m",
+              "cost": 2500000000000000000
+            },
+            {
+              "level": 11,
+              "duration": "118d 19h 4m",
+              "cost": 2750000000000000000
+            },
+            {
+              "level": 12,
+              "duration": "129d 14h 15m",
+              "cost": 3000000000000000000
+            },
+            {
+              "level": 13,
+              "duration": "140d 9h 27m",
+              "cost": 3250000000000000000
+            },
+            {
+              "level": 14,
+              "duration": "151d 4h 38m",
+              "cost": 3500000000000000000
+            },
+            {
+              "level": 15,
+              "duration": "161d 23h 49m",
+              "cost": 3750000000000000000
+            },
+            {
+              "level": 16,
+              "duration": "172d 19h 0m",
+              "cost": 4000000000000000000
+            },
+            {
+              "level": 17,
+              "duration": "183d 14h 12m",
+              "cost": 4250000000000000000
+            },
+            {
+              "level": 18,
+              "duration": "194d 9h 23m",
+              "cost": 4500000000000000000
+            },
+            {
+              "level": 19,
+              "duration": "205d 4h 34m",
+              "cost": 4750000000000000000
+            },
+            {
+              "level": 20,
+              "duration": "215d 23h 46m",
+              "cost": 5000000000000000000
+            },
+            {
+              "level": 21,
+              "duration": "226d 18h 57m",
+              "cost": 5250000000000000000
+            },
+            {
+              "level": 22,
+              "duration": "237d 14h 8m",
+              "cost": 5500000000000000000
+            },
+            {
+              "level": 23,
+              "duration": "248d 9h 20m",
+              "cost": 5750000000000000000
+            },
+            {
+              "level": 24,
+              "duration": "259d 4h 31m",
+              "cost": 6000000000000000000
+            },
+            {
+              "level": 25,
+              "duration": "269d 23h 42m",
+              "cost": 6250000000000000000
+            },
+            {
+              "level": 26,
+              "duration": "280d 18h 54m",
+              "cost": 6500000000000000000
+            },
+            {
+              "level": 27,
+              "duration": "291d 14h 5m",
+              "cost": 6750000000000000000
+            },
+            {
+              "level": 28,
+              "duration": "302d 9h 16m",
+              "cost": 7000000000000000000
+            },
+            {
+              "level": 29,
+              "duration": "313d 4h 27m",
+              "cost": 7250000000000000000
+            },
+            {
+              "level": 30,
+              "duration": "323d 23h 39m",
+              "cost": 7500000000000000000
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+        "sdkGameVersion": "v28.3.0",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewNote": "Reviewed as a source-catalog record only. Approval does not verify live-game mechanics, current applicability, or community-sheet values.",
+      "claimId": "CLM-D08-SDK-LAB-assist_module_substats_armor",
+      "domain": "research",
+      "subject": "lab.catalog.assist_module_substats_armor",
+      "claim": "TheTowerSDK@0.14.1 LAB_CATALOG export contains the record \"Assist Module Substats - Armor\" (slug \"assist_module_substats_armor\", category \"Modules\") with 30 level rows through level 30. Its raw record preserves the base, unit, value (level-keyed object), and per-level coin-cost and duration fields.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-01",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "Pinned thetowersdk@0.14.1 LAB_CATALOG export, merged source index 13; raw record preserved in sourceRecord.sourceCatalogRecord. Source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.",
+      "sourceName": "TheTowerSDK@0.14.1 Research LAB_CATALOG",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "limitations": [
+        "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
+        "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
+        "No game-version applicability or runtime effect is inferred from the catalog record.",
+        "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+}
