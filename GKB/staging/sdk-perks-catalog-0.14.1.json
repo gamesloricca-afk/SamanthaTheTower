@@ -670,6 +670,111 @@
           }
         }
       ]
+    },
+    {
+      "domain": "Perks",
+      "exportName": "PERK_OVERVIEW_FACTS",
+      "sourceRef": "thetowersdk/data#PERK_OVERVIEW_FACTS",
+      "recordCount": 3,
+      "observedRecordKeys": [],
+      "records": [
+        {
+          "sourceIndex": 0,
+          "rawRecord": "Perks are run-based advantages earned during a round."
+        },
+        {
+          "sourceIndex": 1,
+          "rawRecord": "Perks are unlocked through labs after the Unlock Perks milestone unlock at Tier 2 Wave 150."
+        },
+        {
+          "sourceIndex": 2,
+          "rawRecord": "Perks start appearing at wave 200 once the unlock path is complete."
+        }
+      ]
+    },
+    {
+      "domain": "Perks",
+      "exportName": "STANDARD_PERK_NOTES",
+      "sourceRef": "thetowersdk/data#STANDARD_PERK_NOTES",
+      "recordCount": 3,
+      "observedRecordKeys": [],
+      "records": [
+        {
+          "sourceIndex": 0,
+          "rawRecord": "Bounce Shot +2 is unavailable if Bounce Shot has not been unlocked."
+        },
+        {
+          "sourceIndex": 1,
+          "rawRecord": "Standard perk bonus is increased by the Standard Perk Bonus lab."
+        },
+        {
+          "sourceIndex": 2,
+          "rawRecord": "When Standard Perk Bonus is maxed, Increase Max Game Speed by +1.00 becomes +1.25, making the displayed cap 6.3 while the actual cap is 6.25."
+        }
+      ]
+    },
+    {
+      "domain": "Perks",
+      "exportName": "UW_PERK_NOTES",
+      "sourceRef": "thetowersdk/data#UW_PERK_NOTES",
+      "recordCount": 3,
+      "observedRecordKeys": [],
+      "records": [
+        {
+          "sourceIndex": 0,
+          "rawRecord": "Ultimate Weapon perks only appear when the affected weapon is unlocked."
+        },
+        {
+          "sourceIndex": 1,
+          "rawRecord": "If the player unlocks a weapon through the random ultimate weapon perk, that weapon-specific perk can then appear during the same run."
+        },
+        {
+          "sourceIndex": 2,
+          "rawRecord": "Golden Tower Bonus x1.5 does not apply to the Golden Tower bonus submodule effect."
+        }
+      ]
+    },
+    {
+      "domain": "Perks",
+      "exportName": "TRADE_OFF_PERK_NOTES",
+      "sourceRef": "thetowersdk/data#TRADE_OFF_PERK_NOTES",
+      "recordCount": 2,
+      "observedRecordKeys": [],
+      "records": [
+        {
+          "sourceIndex": 0,
+          "rawRecord": "Improve Trade-Off Perks increases the benefit side of trade-off perks."
+        },
+        {
+          "sourceIndex": 1,
+          "rawRecord": "The ranged-enemy-distance trade-off perk is the exception and does not scale with Improve Trade-Off Perks."
+        }
+      ]
+    },
+    {
+      "domain": "Perks",
+      "exportName": "RANDOM_UW_PERK_NOTES",
+      "sourceRef": "thetowersdk/data#RANDOM_UW_PERK_NOTES",
+      "recordCount": 4,
+      "observedRecordKeys": [],
+      "records": [
+        {
+          "sourceIndex": 0,
+          "rawRecord": "The random ultimate weapon perk picks a weapon the player does not already own and grants a semi-upgraded version for that run."
+        },
+        {
+          "sourceIndex": 1,
+          "rawRecord": "Unlocking a weapon this way does not unlock the related labs for that run."
+        },
+        {
+          "sourceIndex": 2,
+          "rawRecord": "Relevant module substats still affect the granted weapon during the run."
+        },
+        {
+          "sourceIndex": 3,
+          "rawRecord": "When all ultimate weapons are already owned, the random ultimate weapon perk is removed from the pool."
+        }
+      ]
     }
   ],
   "policy": {
