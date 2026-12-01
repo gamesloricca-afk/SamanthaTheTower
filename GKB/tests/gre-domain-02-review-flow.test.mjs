@@ -10,7 +10,9 @@ const here=path.dirname(fileURLToPath(import.meta.url));
 const stagingPath=path.resolve(here,'../staging/gre-domain-02-enemies/TestAccount-8991fb9b/candidate-claims/gre-staging.json');
 const staging=JSON.parse(fs.readFileSync(stagingPath,'utf8'));
 assert.equal(staging.format,'SAMANTHA_GKB_GRE_STAGING');
-assert.equal(staging.records.length,4);
+assert.equal(staging.records.length,6);
+assert.ok(staging.records.some(item=>item.sourceClaimId==='GRE-D02-EN-DAMAGE-SOURCE-ENUM-DECLARATION-01'));
+assert.ok(staging.records.some(item=>item.sourceClaimId==='GRE-D02-EN-APPLYSTUN-METHOD-DECLARATION-01'));
 
 const dir=fs.mkdtempSync(path.join(os.tmpdir(),'samantha-domain02-review-flow-'));
 const logPath=path.join(dir,'decisions.jsonl');
