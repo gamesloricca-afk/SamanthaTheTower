@@ -14,7 +14,8 @@
     "sdkVersion": "0.14.1",
     "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
     "canonicalModuleClaimFilesBefore": 108,
-    "canonicalModuleClaimFilesAfter": 263
+    "canonicalModuleClaimFilesAfter": 264,
+    "canonicalCommitAtFinalD09Publication": "d23f8e6e1fc429b1e85fa46e34675102a08b2f04"
   },
   "sources": [
     "GRE Domain 09 source snapshot and audit evidence at TestAccount d1918c66c4a2d88656800515ef648124816680ec",
@@ -25,21 +26,13 @@
   "reconciliation": {
     "gre": {
       "staged": 10,
-      "published": 8,
-      "deferred": 2,
+      "published": 9,
+      "deferred": 1,
       "rejected": 0,
       "claimIdsPublished": [
-        "CLM-D09-GRE-001",
-        "CLM-D09-GRE-002",
-        "CLM-D09-GRE-003",
-        "CLM-D09-GRE-004",
-        "CLM-D09-GRE-005",
-        "CLM-D09-GRE-006",
-        "CLM-D09-GRE-007",
-        "CLM-D09-GRE-008"
+        "CLM-D09-GRE-001 through CLM-D09-GRE-009"
       ],
       "deferredClaimIds": [
-        "CLM-D09-GRE-009",
         "CLM-D09-GRE-010"
       ]
     },
@@ -56,7 +49,7 @@
     "dispositionsTotal": 310
   },
   "newKnowledge": {
-    "newCanonicalClaims": 155,
+    "newCanonicalClaims": 156,
     "sdkClaimIds": [
       "CLM-D09-SDK-099 through CLM-D09-SDK-253"
     ],
@@ -79,6 +72,15 @@
         "maxRarity"
       ],
       "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+    },
+    "greClaimIds": [
+      "CLM-D09-GRE-009"
+    ],
+    "canonicalModuleComposition": {
+      "sdkClaims": 253,
+      "greClaims": 9,
+      "legacyRecords": 2,
+      "totalFiles": 264
     }
   },
   "conflicts": [
@@ -108,7 +110,7 @@
   ],
   "implementation": {
     "branch": "GKB",
-    "canonicalCommitAtLastPublisherWrite": "3b0b128350eaa425df4d0b5e7033d09054e0aa84",
+    "canonicalCommitAtLastPublisherWrite": "d23f8e6e1fc429b1e85fa46e34675102a08b2f04",
     "publisherBatches": [
       {
         "batch": "unique-catalog-05",
@@ -144,6 +146,13 @@
         "batch": "assertions-11-merge-reconciliation",
         "created": 17,
         "run": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46597633828"
+      },
+      {
+        "batch": "gre-followup-01-hypothesis",
+        "created": 1,
+        "skipped": 8,
+        "rejected": 0,
+        "run": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46598752716"
       }
     ],
     "reportArchives": [
@@ -153,7 +162,8 @@
       "GKB/reports/sdk-controlled-publish-report-d09-assertions-08.json",
       "GKB/reports/sdk-controlled-publish-report-d09-assertions-09.json",
       "GKB/reports/sdk-controlled-publish-report-d09-assertions-10.json",
-      "GKB/reports/sdk-controlled-publish-report-d09-assertions-11.json"
+      "GKB/reports/sdk-controlled-publish-report-d09-assertions-11.json",
+      "GKB/reports/gre-domain-09-followup-01-publish-report.json"
     ]
   },
   "validation": {
@@ -164,14 +174,22 @@
       "status": "EMPTY_FILE",
       "bytes": 0,
       "note": "Do not interpret this empty artifact as a successful standalone canonical integrity audit."
+    },
+    "integrityAudit": {
+      "path": "GKB/reports/gre-domain-09-followup-01-integrity-audit.json",
+      "status": "PASSED_WITH_WARNINGS",
+      "bytes": 3584803,
+      "totalFindings": 12009,
+      "errors": 0,
+      "warnings": 7213,
+      "info": 4796,
+      "note": "The file is large; use its Git blob rather than the contents endpoint when retrieving it."
     }
   },
   "remainingGaps": [
-    "CLM-D09-GRE-009 remains HYPOTHESIS: decoded constants include INVENTORY_LIMIT=350, PITY=150, RARE_PITY=10, MODULE_DROP_COOLDOWN=5, ASSIST_MODULE_SLOT_UNLOCK_COST=1000, MODULE_BASE_PRESETS=2 and NUM_DEFINED_MODULES=53; metadata v39 does not establish a game build or active runtime semantics.",
-    "CLM-D09-GRE-010 remains a source-level merge-model discrepancy. The 17 code-model assertions are now canonical as EXTERNAL-UNVERIFIED; the separate community-guide cost table remains preserved in the conflict register. No live-game winner is selected.",
+    "CLM-D09-GRE-010 remains a source-level merge-model discrepancy. The 17 SDK code-model assertions are canonical as EXTERNAL-UNVERIFIED; the separate community-guide cost table remains preserved. No source winner is selected.",
     "The open merge-model discrepancy still lacks independent game-side evidence or a third source that reconciles the complete progression cost totals.",
-    "GKB/domains/modules-unique.json still records sourceRevision=main. Its 28 unique-module identity fields match the pinned SDK commit, but effect-template and rarity-bonus content was not fully reconciled, so its mutable source provenance was not rewritten.",
-    "The dedicated D09 integrity-audit report remains empty (0 bytes). Full validate:gkb and origin-compatibility workflows passed, but a standalone current-canonical audit artifact remains to be generated through an authorized existing workflow."
+    "GKB/domains/modules-unique.json still records sourceRevision=main. Its 28 unique-module identity fields match the pinned SDK commit, but effect-template and rarity-bonus content was not fully reconciled, so its mutable source provenance was not rewritten."
   ],
-  "nextPriority": "Resolve or further evidence the source-level merge discrepancy without selecting a winner prematurely; review GRE decoded candidates for CLM-D09-GRE-009; generate the standalone canonical integrity-audit artifact; then reassess whether D09 can be closed without remaining actionable gaps."
+  "nextPriority": "Complete a full field-level comparison of GKB/domains/modules-unique.json against the pinned SDK templates, effect resolver and rarity-bonus data. If the full dataset matches, update its provenance to the exact SDK commit using the existing review path; otherwise document every difference. Then leave the merge conflict open until independent game-side evidence exists and begin Domain 10 Cards and Masteries."
 }
