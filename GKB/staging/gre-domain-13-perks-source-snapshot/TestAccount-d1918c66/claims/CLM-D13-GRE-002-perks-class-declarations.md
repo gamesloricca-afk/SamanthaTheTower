@@ -5,7 +5,7 @@
 - Subject: GRE Perks type #778 declaration surface
 - Claim type: `OBJECTIVE`
 - Verification status: `VERIFIED (source-scoped declarations and signatures only)`
-- Game version/build: `UNKNOWN`
+- Game version/build: UNKNOWN
 - Source ID(s): `SRC-GRE-METADATA-V39`
 - Source version/ref: `TestAccount` at `d1918c66c4a2d88656800515ef648124816680ec`; Assembly-CSharp.dll metadata v39
 - Publication/update date: `UNKNOWN`
