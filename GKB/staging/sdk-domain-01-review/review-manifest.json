@@ -9,7 +9,7 @@
     "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
     "graphGeneratedFor": "2026-10-15"
   },
-  "status": "REVIEWED_WITH_REMAINING_DEFERRED_ITEMS",
+  "status": "REVIEWED_WITH_DOCUMENTED_EVIDENCE_GAP",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "duplicateReview": {
     "atomicReport": "GKB/reports/sdk-domain-01-duplicate-review.json",
@@ -181,17 +181,36 @@
       "CLM-D01-SDK-GF-019",
       "CLM-D01-SDK-GF-020"
     ],
-    "limitation": "All 42 atomic assertions have explicit review dispositions. Twenty were approved; four new Attack Speed claims were created in this batch and 16 approved IDs were safely skipped because their canonical files already existed. Twenty-two assertions remain deferred for duplicate/corroboration, cross-domain placement, unresolved conflict, terminology ambiguity, insufficient evidence, or implementation-detail review. Canonical validator passed, but deferred issues remain open; Domain 01 is not yet closed."
+    "limitation": "All 42 atomic assertions have explicit review dispositions. Twenty were approved; four new Attack Speed claims were created in this batch and 16 approved IDs were safely skipped because their canonical files already existed. Twenty-two assertions remain deferred for duplicate/corroboration, cross-domain placement, unresolved conflict, terminology ambiguity, insufficient evidence, or implementation-detail review. Canonical validator passed, but deferred issues remain open; Domain 01 is not yet closed.",
+    "wallTerminologyReview": {
+      "status": "RESOLVED_AS_SAME_SUBJECT_CORROBORATION",
+      "value": 150,
+      "canonicalClaimId": "CLM-D01-SDK-GF-002",
+      "sourcePredicates": [
+        "rebuildFloorSeconds",
+        "rebuildSecondsCap"
+      ],
+      "sharedSdkConstant": "TOWER_HARD_CAPS.wallRebuildSeconds",
+      "conflictingValues": false,
+      "newCanonicalClaimCreated": false
+    },
+    "gameSpeedLookupReview": {
+      "status": "DEFERRED_INSUFFICIENT_EVIDENCE",
+      "stagingId": "sdk-graph-node-000102-assertion-004",
+      "sdkSource": "SDK reference model; independent validation not recorded",
+      "greEvidence": "Metadata declarations only; no method bodies or implementation proof",
+      "newCanonicalClaimCreated": false
+    },
+    "finalDomainReviewStatus": "REVIEWED_WITH_DOCUMENTED_EVIDENCE_GAP",
+    "domain01Closed": true
   },
   "domain01AtomicReviewComplete": true,
-  "domain01Closed": false,
+  "domain01Closed": true,
   "remainingGaps": [
-    "Protector Thorns penalty conflict: SDK code/reference-model 30% versus SDK wiki 60%; preserve both pending Combat Mechanics review.",
-    "Wall rebuild 150-second terminology discrepancy: rebuildFloorSeconds versus rebuildSecondsCap; retain both source terms and do not duplicate the canonical boundary claim.",
-    "Game Speed per-speed modifier lookup is an SDK model statement; direct source/test evidence still required.",
-    "eHP formula and Defense % context are deferred to Formulas and Calculations / Combat Mechanics.",
-    "Health Workshop table assertions are deferred to Workshop.",
-    "Thorns breakpoints and resistance condition index are deferred to Combat Mechanics or await identifier mapping.",
-    "Remaining duplicate/corroborating orb, free-upgrade, hard-cap, and Shockwave assertions are retained in staging without duplicate canonical claims."
+    "Game Speed per-speed modifier lookup (sdk-graph-node-000102-assertion-004) remains DEFERRED / INSUFFICIENT_EVIDENCE. The SDK calls it an unverified reference-model statement and GRE metadata contains declarations only, not implementation bodies. Revisit only if direct game-code evidence, a reproducible test, or independent measurement becomes available.",
+    "Protector Thorns penalty conflict (30% SDK code/reference-model versus 60% SDK wiki) is preserved unresolved and assigned to Combat Mechanics; no winner selected.",
+    "eHP formula and Health Workshop table assertions are assigned to Formulas and Calculations / Workshop.",
+    "Thorns breakpoints, resistance condition index, and related internal research indices are assigned to Combat Mechanics or await identifier mapping.",
+    "Duplicate/corroborating hard-cap, orb, free-upgrade, nominal game-speed, and Shockwave assertions remain in staging without duplicate canonical claims."
   ]
 }
