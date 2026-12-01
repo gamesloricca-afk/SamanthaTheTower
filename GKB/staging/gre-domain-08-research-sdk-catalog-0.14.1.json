@@ -9,7 +9,8 @@
     "retrievedAt": "2026-12-01",
     "classification": "OBJECTIVE",
     "verificationStatus": "EXTERNAL-UNVERIFIED",
-    "note": "Raw SDK LAB_CATALOG export snapshot from pinned package commit. Package-level game version is separate from file-level annotations; no values are independently verified."
+    "note": "Raw SDK LAB_CATALOG export snapshot from pinned package commit. Package-level game version is separate from file-level annotations; no values are independently verified.",
+    "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
   },
   "catalogs": [
     {
@@ -35382,6 +35383,7 @@
     "Snapshot was reconstructed from the pinned SDK source export, preserving raw records and source order.",
     "The LAB_CATALOG source comments identify it as hand-owned/front-end data, with no live lab API; cost/time tables are checked against the community Effective Paths sheet.",
     "Primary Module Bonus records are declared in a separate source file annotated for game 29.1.0, while the package-level SDK marker is v28.3.0; do not infer one uniform game version for all records.",
-    "All values remain EXTERNAL-UNVERIFIED; this staging snapshot is not canonical claim publication."
+    "All values remain EXTERNAL-UNVERIFIED; this staging snapshot is not canonical claim publication.",
+    "SDK source comment for the generated research index identifies packages/platform/src/tools/tower-asset-tables.json as its source; the exact game build represented by every row is not independently established."
   ]
 }
