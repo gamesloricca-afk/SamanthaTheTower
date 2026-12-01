@@ -4,7 +4,7 @@
   "domain": "modules",
   "domainLabel": "09 — Modules",
   "reviewedAt": "2026-12-01",
-  "status": "CLOSED_WITH_DOCUMENTED_OPEN_CONFLICTS",
+  "status": "CLOSED_WITH_DOCUMENTED_OPEN_CONFLICTS_AND_CATALOG_RECONCILIATION_GAPS",
   "inspection": {
     "canonicalBranch": "GKB",
     "canonicalCommitBeforeClosureReport": "bec16d66acc3c6e04d61097238ab9e2572b2ed2b",
@@ -187,9 +187,23 @@
     }
   },
   "remainingGaps": [
-    "CLM-D09-GRE-010 remains a source-level merge-model discrepancy. The 17 SDK code-model assertions are canonical as EXTERNAL-UNVERIFIED; the separate community-guide cost table remains preserved. No source winner is selected.",
-    "The open merge-model discrepancy still lacks independent game-side evidence or a third source that reconciles the complete progression cost totals.",
-    "GKB/domains/modules-unique.json still records sourceRevision=main. Its 28 unique-module identity fields match the pinned SDK commit, but effect-template and rarity-bonus content was not fully reconciled, so its mutable source provenance was not rewritten."
+    "CLM-D09-GRE-010 remains deferred because the merge-model discrepancy lacks independent game-side evidence or a third source that reconciles the complete progression costs. The 17 code-model assertions are canonical as EXTERNAL-UNVERIFIED; no source winner is selected.",
+    "GKB/domains/modules-unique.json retains sourceRevision=main, sourceVersion=null and retrievedAt=null. Its 28 identity fields match the pinned SDK; 26/28 rarity-bonus arrays match exactly, Gilded Sniper appears to use a different numeric scale, Multiverse Nexus has an additional Ancestral -10 row absent from the SDK, and 24/28 effect descriptions are paraphrased. These differences are documented in the catalog reconciliation report; no values or provenance were overwritten."
   ],
-  "nextPriority": "Complete a full field-level comparison of GKB/domains/modules-unique.json against the pinned SDK templates, effect resolver and rarity-bonus data. If the full dataset matches, update its provenance to the exact SDK commit using the existing review path; otherwise document every difference. Then leave the merge conflict open until independent game-side evidence exists and begin Domain 10 Cards and Masteries."
+  "nextPriority": "D09 has been reviewed, populated where supported, validated, and its remaining gaps are documented. Proceed to Domain 10 Cards and Masteries. Keep the D09 merge-model and unique-catalog discrepancies open for future independent evidence.",
+  "catalogReconciliation": {
+    "report": "GKB/reports/domain-09-modules-unique-catalog-reconciliation-2026-12-01.json",
+    "sdkMainHeadAtReview": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "sdkTemplatesBlobSha": "b1e351e0b4ec826a678ddea5c6475d76213ce322",
+    "identityMatches": 28,
+    "rarityBonusExactMatches": 26,
+    "effectTemplateExactMatches": 4,
+    "unresolvedRarityBonusDifferences": [
+      "gilded-sniper: canonical 10/20/30/40 vs SDK 0.1/0.2/0.3/0.4; likely unit-scale difference, unit contract not established",
+      "multiverse-nexus: canonical includes Ancestral -10; SDK has no Ancestral row"
+    ],
+    "effectTemplateWordingDifferences": 24,
+    "sdkBaseEffectFields": 6,
+    "provenanceUpdated": false
+  }
 }
