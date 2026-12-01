@@ -1,0 +1,112 @@
+{
+  "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-12-01"
+  },
+  "counts": {
+    "claimsParsed": 2,
+    "sourcesParsed": 1,
+    "conflictsParsed": 0,
+    "recordsStaged": 2,
+    "invalid": 0,
+    "unmappedDomain": 0,
+    "missingSource": 0,
+    "unresolvedConflictReference": 0,
+    "unresolvedClaimConflictReference": 0,
+    "unknownFields": 0,
+    "rawSourceRecordsPreserved": 3,
+    "pending": 2,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "preIngestionMatchCounts": {
+      "NEW_CANDIDATE": 2,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "preIngestionMatchComparisons": 10
+  },
+  "duplicateIds": [],
+  "unmappedDomainRecords": [],
+  "unresolvedSourceReferences": [],
+  "unresolvedConflictReferences": [],
+  "unresolvedClaimConflictReferences": [],
+  "unknownFieldRecords": [],
+  "unknownFieldDetection": "TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records",
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 2,
+      "comparableCount": 2,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 4727,
+      "batchIndexing": true,
+      "candidateComparisons": 10,
+      "naiveComparisonCount": 9455,
+      "indexBucketCounts": {
+        "exact": 4669,
+        "subject": 4515,
+        "tokens": 7859
+      },
+      "counts": {
+        "NEW_CANDIDATE": 2,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D08-GRE-007",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "ResearchCategory decoded enum value candidates",
+        "claim": "The GRE metadata records decoded numeric candidates for the `ResearchCategory` type (index 527): `Main=0`, `Attack=1`, `Defense=2`, `Utility=3`, `Ultimate=4`, `Cards=5`, `Perks=6`, `Bots=7`, `Enemies=8`, `Modules=9`, and `Favorites=10`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "7a6be22b66b935a68dc9805ee2dda9a29cac46769400ab19d13d0c8fc877f9c4"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      },
+      {
+        "incomingId": "CLM-D08-GRE-008",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "Auxiliary Research history, timing-step, logger and notification declarations",
+        "claim": "The inspected GRE metadata declares five auxiliary Research types: `CompletedLab` (#526) with completion date, lab number and level fields; `Step` (#528) with before/after timestamps, research levels, remaining research and boost seconds, speed multiplier, elapsed seconds and processed research seconds; `LabClockLogger` (#529) with session state and `BeginSession`, `LogStep`, and `FlushToConsoleIfNeeded` methods; `LabFloating` (#531) with lab notification UI fields and `EnqueueLab`/`ShowNew` methods; and `LabFloatingNotification` (#532) with research text and Gold Box notification fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "29ea07bf20dbd6294e3ff81ce4403577d92b5e9cced1c19b2c7aa140d79562dd"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    ]
+  },
+  "limitations": [
+    "GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.",
+    "All source types remain UNKNOWN until attribution is explicitly reviewed.",
+    "Game version, SDK version, metadata version, publication date, and retrieval date remain separate.",
+    "Conflicting source statements remain separate; no source is ranked or selected.",
+    "This report validates staged Markdown records, not live-game mechanics."
+  ],
+  "status": "STAGED"
+}

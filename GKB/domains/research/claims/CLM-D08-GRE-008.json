@@ -1,0 +1,198 @@
+{
+  "claimId": "CLM-D08-GRE-008",
+  "domain": "research",
+  "subject": "Auxiliary Research history, timing-step, logger and notification declarations",
+  "claim": "The inspected GRE metadata declares five auxiliary Research types: `CompletedLab` (#526) with completion date, lab number and level fields; `Step` (#528) with before/after timestamps, research levels, remaining research and boost seconds, speed multiplier, elapsed seconds and processed research seconds; `LabClockLogger` (#529) with session state and `BeginSession`, `LogStep`, and `FlushToConsoleIfNeeded` methods; `LabFloating` (#531) with lab notification UI fields and `EnqueueLab`/`ShowNew` methods; and `LabFloatingNotification` (#532) with research text and Gold Box notification fields.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-01",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+      "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-01",
+      "evidence": "The pinned GRE metadata directly records the five named type records and their field, method, parameter and property declarations. The complete JSON export and Domain 08 structural audit index these members; the structural inventory preserves their full records.",
+      "limitations": [
+        "These are type/member declarations only; no native method bodies or runtime call graph are present.",
+        "The `Step` member names do not establish how time steps are applied, how boost stacking works, or how progress is rounded.",
+        "The logger declarations do not establish when logging is enabled or whether logging affects gameplay.",
+        "The floating UI declarations do not establish notification trigger conditions or player-visible behavior.",
+        "Compiler-generated closure/coroutine types are preserved in the structural inventory but are not treated as independent gameplay claims.",
+        "GRE metadata format v39 is not a verified game release/build."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "These are type/member declarations only; no native method bodies or runtime call graph are present.",
+    "Step member names do not establish how time steps are applied, how boost stacking works, or how progress is rounded.",
+    "Logger declarations do not establish when logging is enabled or whether logging affects gameplay.",
+    "Floating UI declarations do not establish notification trigger conditions or player-visible behavior.",
+    "Compiler-generated closure/coroutine types are preserved in the structural inventory but are not treated as independent gameplay claims.",
+    "GRE metadata format v39 is not a verified game release/build."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D08-GRE-008",
+      "domainSourceLabel": "08 — Research",
+      "domainCandidate": "research",
+      "domainCandidates": [
+        "research"
+      ],
+      "domainLabel": "08 Research",
+      "subject": "Auxiliary Research history, timing-step, logger and notification declarations",
+      "claimText": "The inspected GRE metadata declares five auxiliary Research types: `CompletedLab` (#526) with completion date, lab number and level fields; `Step` (#528) with before/after timestamps, research levels, remaining research and boost seconds, speed multiplier, elapsed seconds and processed research seconds; `LabClockLogger` (#529) with session state and `BeginSession`, `LogStep`, and `FlushToConsoleIfNeeded` methods; `LabFloating` (#531) with lab notification UI fields and `EnqueueLab`/`ShowNew` methods; and `LabFloatingNotification` (#532) with research text and Gold Box notification fields.",
+      "classificationCandidate": null,
+      "sourceVerificationLabel": "`VERIFIED` (GRE metadata declarations only)",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": "v39",
+      "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+      "sourcePublicationDate": "UNKNOWN",
+      "sourceAccessDate": "2026-12-01",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39-D08"
+      ],
+      "evidence": [
+        "Exact source: `GRE/1/08_research.json`, type records #526, #528, #529, #531 and #532; JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56`.",
+        "Structural audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, complete 15-type inventory.",
+        "The complete field, method, parameter and property records are preserved in `GKB/staging/gre-domain-08-research/gre-structural-inventory.json`."
+      ],
+      "relatedSourceClaimIds": [
+        "CLM-D08-GRE-002",
+        "CLM-D08-GRE-003",
+        "CLM-D08-GRE-005"
+      ],
+      "sourceConflictIds": [],
+      "limitations": [
+        "These are type/member declarations only; no native method bodies or runtime call graph are present.",
+        "The `Step` member names do not establish how time steps are applied, how boost stacking works, or how progress is rounded.",
+        "The logger declarations do not establish when logging is enabled or whether logging affects gameplay.",
+        "The floating UI declarations do not establish notification trigger conditions or player-visible behavior.",
+        "Compiler-generated closure/coroutine types are preserved in the structural inventory but are not treated as independent gameplay claims.",
+        "GRE metadata format v39 is not a verified game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D08-GRE-008-auxiliary-research-type-declarations.md",
+        "rawMarkdown": "# Claim — Auxiliary Research history, timing-step, logger and notification declarations\n\n- Claim ID: `CLM-D08-GRE-008`\n- Domain: 08 — Research\n- Subject: Auxiliary Research history, timing-step, logger and notification declarations\n- Claim type: `OBJECTIVE`\n- Verification status: `VERIFIED` (GRE metadata declarations only)\n- Game version/build: UNKNOWN\n- Source ID(s): `SRC-GRE-METADATA-V39-D08`\n- Source version/ref: `TestAccount`; GRE metadata format v39\n- Publication/update date: UNKNOWN\n- Access date: 2026-12-01\n\n## Claim content\n\nThe inspected GRE metadata declares five auxiliary Research types: `CompletedLab` (#526) with completion date, lab number and level fields; `Step` (#528) with before/after timestamps, research levels, remaining research and boost seconds, speed multiplier, elapsed seconds and processed research seconds; `LabClockLogger` (#529) with session state and `BeginSession`, `LogStep`, and `FlushToConsoleIfNeeded` methods; `LabFloating` (#531) with lab notification UI fields and `EnqueueLab`/`ShowNew` methods; and `LabFloatingNotification` (#532) with research text and Gold Box notification fields.\n\n## Evidence\n\n- Exact source: `GRE/1/08_research.json`, type records #526, #528, #529, #531 and #532; JSON blob SHA `945812fbf0e41de7239e1800cd5bef5c765c7c56`.\n- Structural audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`, complete 15-type inventory.\n- The complete field, method, parameter and property records are preserved in `GKB/staging/gre-domain-08-research/gre-structural-inventory.json`.\n\n## Limitations\n\n- These are type/member declarations only; no native method bodies or runtime call graph are present.\n- The `Step` member names do not establish how time steps are applied, how boost stacking works, or how progress is rounded.\n- The logger declarations do not establish when logging is enabled or whether logging affects gameplay.\n- The floating UI declarations do not establish notification trigger conditions or player-visible behavior.\n- Compiler-generated closure/coroutine types are preserved in the structural inventory but are not treated as independent gameplay claims.\n- GRE metadata format v39 is not a verified game release/build.\n\n## Related records\n\n- Related claim IDs: `CLM-D08-GRE-002`, `CLM-D08-GRE-003`, `CLM-D08-GRE-005`\n- Conflict ID(s): none.\n- Relationship(s): none asserted.\n",
+        "parsedFields": {
+          "claimId": "CLM-D08-GRE-008",
+          "sourceDomain": "08 — Research",
+          "claimType": "`OBJECTIVE`",
+          "sourceVerificationLabel": "`VERIFIED` (GRE metadata declarations only)",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`TestAccount`; GRE metadata format v39",
+          "metadataVersion": "v39",
+          "publicationDate": "UNKNOWN",
+          "accessDate": "2026-12-01"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39-D08",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+          "sourceVersion": "GRE metadata format v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-30",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39-D08.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package (format v39), Domain 08 Research\n\n- Source ID: `SRC-GRE-METADATA-V39-D08`\n- Title/name: Samantha GRE extracted metadata package — Domain 08 Research\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/1/08_research.json`\n  - `GRE/1/08_research.md`\n  - `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- Version: GRE metadata format v39 (metadata format, not a game release version)\n- GRE metadata format: `v39` (not a game release version)\n- Game version/build: UNKNOWN\n- Access date: 2026-11-30\n- Authority assessment: Direct evidence of what the extracted metadata package declares; not developer-official runtime implementation evidence.\n- Recency assessment: TestAccount commit inspected 2026-11-30; do not infer game build from export date or metadata format.\n\n## What this source supports\n\n- Exact type, field, method, property, parameter, token, and offset declarations present in the Domain 08 JSON export.\n- The structural inventory and declaration details described in the Domain 08 audit.\n- ResearchCategory enum labels, Lab/LabClock/LabSpeedUp/LabTimeManager interface declarations, and shared PlayerData research-state fields.\n\n## What this source does not support\n\n- Native method-body logic or exact call graph.\n- Complete current research catalog, exact benefits, coin costs, research durations, prerequisites, speed-up prices, or boost stacking from names alone.\n- Current remote-config values or live-game behavior.\n- Treating decoded candidate constants as verified current gameplay values.\n- Treating PlayerData declarations as universal research mechanics or player-specific account values.\n- A verified game release/build number; metadata format v39 is not a game version.\n\n## Related records\n\n- Claims: `CLM-D08-GRE-001` through `CLM-D08-GRE-006`\n- Audit: `GRE/AUDIT/38_domain_08_research_complete_structural_audit.md`\n- SDK comparison: TheTowerSDK `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D08-GRE-008-auxiliary-research-type-declarations.md",
+        "retrievedAt": "2026-12-01"
+      },
+      "stagingId": "GRE-23218a331ffc4c50a5f851b6",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-GRE-008",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "Auxiliary Research history, timing-step, logger and notification declarations",
+        "claim": "The inspected GRE metadata declares five auxiliary Research types: `CompletedLab` (#526) with completion date, lab number and level fields; `Step` (#528) with before/after timestamps, research levels, remaining research and boost seconds, speed multiplier, elapsed seconds and processed research seconds; `LabClockLogger` (#529) with session state and `BeginSession`, `LogStep`, and `FlushToConsoleIfNeeded` methods; `LabFloating` (#531) with lab notification UI fields and `EnqueueLab`/`ShowNew` methods; and `LabFloatingNotification` (#532) with research text and Gold Box notification fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "29ea07bf20dbd6294e3ff81ce4403577d92b5e9cced1c19b2c7aa140d79562dd"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-23218a331ffc4c50a5f851b6",
+      "decision": "APPROVE",
+      "reviewer": "Samantha-2 authorized project directive",
+      "reviewedAt": "2026-12-01",
+      "note": "APPROVE as a structural declaration claim only. No behavior, formula, timing order, or player-visible trigger is inferred from these type/member declarations.",
+      "canonical": {
+        "claimId": "CLM-D08-GRE-008",
+        "domain": "research",
+        "subject": "Auxiliary Research history, timing-step, logger and notification declarations",
+        "claim": "The inspected GRE metadata declares five auxiliary Research types: `CompletedLab` (#526) with completion date, lab number and level fields; `Step` (#528) with before/after timestamps, research levels, remaining research and boost seconds, speed multiplier, elapsed seconds and processed research seconds; `LabClockLogger` (#529) with session state and `BeginSession`, `LogStep`, and `FlushToConsoleIfNeeded` methods; `LabFloating` (#531) with lab notification UI fields and `EnqueueLab`/`ShowNew` methods; and `LabFloatingNotification` (#532) with research text and Gold Box notification fields.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned GRE metadata directly records the five named type records and their field, method, parameter and property declarations. The complete JSON export and Domain 08 structural audit index these members; the structural inventory preserves their full records.",
+        "sourceName": "Samantha GRE extracted metadata package — Domain 08 Research",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/1/08_research.json",
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39-D08": "OTHER"
+        },
+        "provenanceLimitations": [
+          "These are type/member declarations only; no native method bodies or runtime call graph are present.",
+          "Step member names do not establish how time steps are applied, how boost stacking works, or how progress is rounded.",
+          "Logger declarations do not establish when logging is enabled or whether logging affects gameplay.",
+          "Floating UI declarations do not establish notification trigger conditions or player-visible behavior.",
+          "Compiler-generated closure/coroutine types are preserved in the structural inventory but are not treated as independent gameplay claims.",
+          "GRE metadata format v39 is not a verified game release/build."
+        ],
+        "limitations": [
+          "These are type/member declarations only; no native method bodies or runtime call graph are present.",
+          "Step member names do not establish how time steps are applied, how boost stacking works, or how progress is rounded.",
+          "Logger declarations do not establish when logging is enabled or whether logging affects gameplay.",
+          "Floating UI declarations do not establish notification trigger conditions or player-visible behavior.",
+          "Compiler-generated closure/coroutine types are preserved in the structural inventory but are not treated as independent gameplay claims.",
+          "GRE metadata format v39 is not a verified game release/build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  }
+}

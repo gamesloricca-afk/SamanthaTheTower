@@ -1,0 +1,60 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-01T04:46:04.022Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 2,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D08-GRE-007",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-GRE-007.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-GRE-007",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "ResearchCategory decoded enum value candidates",
+        "claim": "The GRE metadata records decoded numeric candidates for the `ResearchCategory` type (index 527): `Main=0`, `Attack=1`, `Defense=2`, `Utility=3`, `Ultimate=4`, `Cards=5`, `Perks=6`, `Bots=7`, `Enemies=8`, `Modules=9`, and `Favorites=10`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "7a6be22b66b935a68dc9805ee2dda9a29cac46769400ab19d13d0c8fc877f9c4"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D08-GRE-008",
+      "domain": "research",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/research/claims/CLM-D08-GRE-008.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D08-GRE-008",
+        "domainCandidates": [
+          "research"
+        ],
+        "subject": "Auxiliary Research history, timing-step, logger and notification declarations",
+        "claim": "The inspected GRE metadata declares five auxiliary Research types: `CompletedLab` (#526) with completion date, lab number and level fields; `Step` (#528) with before/after timestamps, research levels, remaining research and boost seconds, speed multiplier, elapsed seconds and processed research seconds; `LabClockLogger` (#529) with session state and `BeginSession`, `LogStep`, and `FlushToConsoleIfNeeded` methods; `LabFloating` (#531) with lab notification UI fields and `EnqueueLab`/`ShowNew` methods; and `LabFloatingNotification` (#532) with research text and Gold Box notification fields.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "research": "29ea07bf20dbd6294e3ff81ce4403577d92b5e9cced1c19b2c7aa140d79562dd"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    }
+  ]
+}
