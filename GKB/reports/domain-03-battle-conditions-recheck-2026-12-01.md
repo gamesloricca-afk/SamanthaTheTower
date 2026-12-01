@@ -123,3 +123,60 @@ The recheck report was persisted on branch `GKB` in commit `e0333515dfebefd13d65
 - GKB Origin and SDK Compatibility Tests: run `46579975802`, workflow success; the SDK graph result still reports `COMPLETED_WITH_CONFLICTS`, `schemaValidationStatus: FAILED`, and 70 unresolved raw-origin `game` mismatches.
 
 At this post-commit check, the GKB branch HEAD was `e0333515dfebefd13d654282b918dc3063163ff8`; all 33 Domain 03 canonical claim files remained present. This report commit changed no canonical claim files and added no canonical claim.
+
+
+## 9. Authorized Domain 03 publication and provenance amendment — persisted
+
+The requested workflow and publisher amendment route have now been implemented, tested, executed, and persisted on canonical branch `GKB`.
+
+### Implementation
+
+- Added `GKB/adapter/reviewed-source-claim-normalizer.mjs` for explicitly reviewed external-source evidence envelopes.
+- Added `GKB/adapter/canonical-provenance-amendment.mjs` for SHA-pinned provenance-only amendments.
+- Extended `GKB/adapter/canonical-publisher.mjs` with reviewed external evidence publishing and the explicit `--amend` route.
+- Added regression tests for the new source-claim and amendment paths, including stale-blob protection, preservation of original provenance, and invariance of claim semantics and verification status.
+- Added workflow `.github/workflows/gkb-publish-domain03-official-evidence.yml`. It is triggered by a one-time authorization commit, checks the exact batch, invokes the canonical publisher, validates, commits, and consumes the authorization file.
+- No schema was changed and no files on `main` were modified.
+
+### Canonical publication
+
+Workflow: run `46582084583` — SUCCESS  
+URL: https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46582084583
+
+Canonical publication commit: `87a3dedecc6e4d3fa409ee723d38a2d74ee45269`
+
+1. New official-source claim:
+   - `CLM-D03-BC-003`
+   - Subject: Official v28.0.0 Overheat unlock and tournament conditions.
+   - Verification: `VERIFIED`, applicable version `v28.0.0`.
+   - Provenance: Tech Tree Games official v28.0.0 patch notes, publication date 2026-04-07.
+   - Publisher report: `GKB/reports/domain-03-official-overheat-publish-report.json`.
+   - Result: created 1, skipped 0, rejected 0.
+
+2. Seven existing SDK claim provenance amendments:
+   - `CLM-D03-SDK-BC-024` through `CLM-D03-SDK-BC-030`.
+   - Source reference now points to the pinned TheTowerSDK 0.14.1 implementation file at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+   - Source type corrected from `UNKNOWN` to `OTHER`.
+   - Source version/evidence now explicitly records the implementation's v29 label and the graph's `readAgainstVersion v28.3.0` discrepancy.
+   - Original provenance values are preserved under `sourceRecord.provenanceAmendments`.
+   - Claim text, `EXTERNAL-UNVERIFIED` status, and null `applicableGameVersion` are unchanged.
+   - Amendment report: `GKB/reports/domain-03-sdk-provenance-amendment-report.json`.
+   - Result: amended 7, rejected 0, semantic changes 0, verification-status changes 0.
+
+### Canonical counts and validation
+
+- Domain 03 canonical claim files: 33 → **34**.
+- Total canonical claim files: 4,655 → **4,656**.
+- Net new canonical claims: **+1**. The seven amendments do not count as new claims.
+- GKB validation: **49/49 checks passed**, 0 failed.
+- Canonical integrity audit: 0 errors, 6,815 warnings, 4,399 informational findings (11,214 total findings). Warnings remain repository-wide and are not represented as zero.
+
+### Remaining closure blockers
+
+**Domain 03 is still OPEN.** The publication and provenance blockers above are resolved, but the domain cannot yet be marked complete because:
+
+1. The 15 deferred SDK assertions have not all received a final evidence-backed disposition. They remain deferred; the internal aggregates, duplicate assertions, enum assignments, and version/source-context gaps must not be promoted merely to close the domain.
+2. The SDK graph raw-origin `game` mismatch remains unresolved: 70 occurrences, graph JSON Schema failure, and affected node 000315. No schema was changed and no exception was fabricated.
+3. The GRE Tournament and Battle History records remain explicitly cross-domain deferred; they were not reclassified into Battle Conditions.
+
+The successful validation above ran in the publication workflow before its canonical commit. A post-commit regression run on the resulting GKB HEAD is still required before claiming post-commit validation complete.
