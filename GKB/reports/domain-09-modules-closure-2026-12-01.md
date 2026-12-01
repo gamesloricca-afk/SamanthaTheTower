@@ -1,6 +1,6 @@
-# Domain 09 — Modules: updated closure review
+# Domain 09 — Modules: final closure review
 
-**Status:** CLOSED WITH DOCUMENTED OPEN CONFLICTS  
+**Status:** CLOSED WITH DOCUMENTED OPEN CONFLICTS AND CATALOG RECONCILIATION GAPS  
 **Review date:** 2026-12-01  
 **Canonical branch:** `GKB`  
 **Canonical Modules claim files:** 108 before → 264 after (**+156 persisted claims**)
@@ -14,7 +14,7 @@ Review GRE Domain 09 against the pinned `thetowersdk@0.14.1` source, reconcile a
 - GRE source: `TestAccount` commit `d1918c66c4a2d88656800515ef648124816680ec`
 - SDK: `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`
 - Canonical target: `GKB`
-- Final D09 publication commit: `d23f8e6e1fc429b1e85fa46e34675102a08b2f04`
+- Final D09 claim publication commit: `d23f8e6e1fc429b1e85fa46e34675102a08b2f04`
 
 ## Reconciliation
 
@@ -69,9 +69,21 @@ The 112 unique-module catalog properties cover all 28 modules, including Gilded 
 
 Structured register: `GKB/reports/gre-domain-09-conflict-register-2026-12-01.json`.
 
+## Unique-module catalog reconciliation
+
+The full field-level comparison is documented in `GKB/reports/domain-09-modules-unique-catalog-reconciliation-2026-12-01.json`.
+
+- All 28 module identity tuples match the pinned SDK.
+- 26 of 28 rarity-bonus arrays match exactly.
+- Gilded Sniper uses 10/20/30/40 in the canonical catalog versus 0.1/0.2/0.3/0.4 in the SDK; the SDK description multiplies by 100, suggesting a unit-scale difference, but the canonical unit contract is not established.
+- Multiverse Nexus has an Ancestral -10 row in the canonical catalog that is absent from the SDK template.
+- Only 4 of 28 effect descriptions match exactly; 24 are wording variants. The SDK has six separate `baseEffect` fields with no separate canonical field.
+
+The SDK `main` HEAD at review equaled the pinned 0.14.1 commit, and the template file blob was identical at both refs. However, the original canonical catalog source revision and retrieval date were not captured. The canonical source metadata is therefore not rewritten, and none of the differing values is silently changed.
+
 ## Implementation and validation
 
-Seven controlled SDK publisher batches succeeded. The final SDK batch 11 published the 17 merge code-model assertions. The GRE follow-up publisher then created the one hypothesis claim and skipped the eight already-canonical GRE claims without overwriting them.
+Seven controlled SDK publisher batches succeeded. Batch 11 published the 17 merge code-model assertions. The GRE follow-up publisher created the one hypothesis claim and skipped the eight already-canonical GRE claims without overwriting them.
 
 - [SDK merge batch 11](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46597633828)
 - [GRE hypothesis follow-up](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46598752716)
@@ -80,15 +92,15 @@ Seven controlled SDK publisher batches succeeded. The final SDK batch 11 publish
 
 The GRE follow-up passed staging, reviewed-claim normalization, canonical publisher, record validation, retrieval validation, and the full `npm run validate:gkb` suite. Publisher result: created 1, skipped 8, rejected 0.
 
-The standalone audit report is now persisted at `GKB/reports/gre-domain-09-followup-01-integrity-audit.json`. It is **PASSED_WITH_WARNINGS** with 12,009 findings: 0 errors, 7,213 warnings, and 4,796 informational findings. The canonical audit test also passed. The full repository validator passed.
+The standalone audit report is persisted at `GKB/reports/gre-domain-09-followup-01-integrity-audit.json`. It is **PASSED_WITH_WARNINGS** with 12,009 findings: 0 errors, 7,213 warnings, and 4,796 informational findings. The canonical audit test passed. The full repository validator passed.
 
 The D01 active review queue remains restored exactly from its archive: 42 decisions, byte-identical to the preserved file.
 
 ## Remaining gaps
 
 - `CLM-D09-GRE-010` remains deferred because the merge-model discrepancy lacks independent game-side evidence or a third source that reconciles the complete progression costs.
-- `GKB/domains/modules-unique.json` still records `sourceRevision=main`. Its 28 unique-module identity fields match the pinned SDK commit, but effect-template and rarity-bonus content was not fully reconciled; provenance was not rewritten.
+- `GKB/domains/modules-unique.json` retains `sourceRevision=main`, `sourceVersion=null`, and `retrievedAt=null`. The exact field-level differences above are documented; no values or provenance were overwritten.
 
 ## Next priority
 
-Complete a field-level comparison of `GKB/domains/modules-unique.json` against the pinned SDK templates, effect resolver, and rarity-bonus data. Update provenance only if the entire dataset matches the pinned commit. Preserve the unresolved merge conflict, then proceed to Domain 10 Cards and Masteries.
+D09 has been reviewed, populated where supported, validated, and its remaining gaps are documented. Proceed to Domain 10 Cards and Masteries. Keep the D09 merge-model and unique-catalog discrepancies open for future independent evidence.
