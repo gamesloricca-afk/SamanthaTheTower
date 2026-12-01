@@ -210,19 +210,19 @@ jobs:
 
             if [ -f "GKB/$report_file" ]; then
               echo "Batch $batch_id already has a committed publisher report; verify and skip."
-              node - "$decisions_file" "$report_file" <<'NODE'
-              const fs = require('node:fs');
-              const path = require('node:path');
-              const decisions = JSON.parse(fs.readFileSync(path.join('GKB', process.argv[2]), 'utf8'));
-              const report = JSON.parse(fs.readFileSync(path.join('GKB', process.argv[3]), 'utf8'));
-              const approved = decisions.filter(item => item.decision === 'APPROVE');
-              if (report.summary.created + report.summary.skipped !== approved.length || report.summary.rejected !== 0) throw new Error('Previously published batch totals do not reconcile');
-              for (const item of approved) {
-                const file = path.join('GKB/domains', item.canonical.domain, 'claims', item.canonical.claimId + '.json');
-                if (!fs.existsSync(file)) throw new Error('Persisted claim missing: ' + file);
-              }
-              console.log(JSON.stringify({approved:approved.length,summary:report.summary,persistedFilesVerified:approved.length}));
-              NODE
+              node -e '
+                const fs = require("node:fs");
+                const path = require("node:path");
+                const decisions = JSON.parse(fs.readFileSync(path.join("GKB", process.argv[1]), "utf8"));
+                const report = JSON.parse(fs.readFileSync(path.join("GKB", process.argv[2]), "utf8"));
+                const approved = decisions.filter(item => item.decision === "APPROVE");
+                if (report.summary.created + report.summary.skipped !== approved.length || report.summary.rejected !== 0) throw new Error("Previously published batch totals do not reconcile");
+                for (const item of approved) {
+                  const file = path.join("GKB/domains", item.canonical.domain, "claims", item.canonical.claimId + ".json");
+                  if (!fs.existsSync(file)) throw new Error("Persisted claim missing: " + file);
+                }
+                console.log(JSON.stringify({approved:approved.length,summary:report.summary,persistedFilesVerified:approved.length}));
+              ' "$decisions_file" "$report_file"
               (cd GKB/runtime && npm run validate:gkb)
               continue
             fi
@@ -232,21 +232,21 @@ jobs:
             (cd GKB/runtime && node ../adapter/canonical-publisher.mjs --publish "../$preview_file" --report "../$report_file")
             (cd GKB/runtime && npm run validate:gkb)
 
-            node - "$decisions_file" "$report_file" <<'NODE'
-            const fs = require('node:fs');
-            const path = require('node:path');
-            const decisions = JSON.parse(fs.readFileSync(path.join('GKB', process.argv[2]), 'utf8'));
-            const report = JSON.parse(fs.readFileSync(path.join('GKB', process.argv[3]), 'utf8'));
-            const approved = decisions.filter(item => item.decision === 'APPROVE');
-            if (report.summary.created + report.summary.skipped !== approved.length || report.summary.rejected !== 0) {
-              throw new Error('Publish totals do not reconcile: ' + JSON.stringify({approved:approved.length,summary:report.summary}));
-            }
-            for (const item of approved) {
-              const file = path.join('GKB/domains', item.canonical.domain, 'claims', item.canonical.claimId + '.json');
-              if (!fs.existsSync(file)) throw new Error('Approved claim is not persisted: ' + file);
-            }
-            console.log(JSON.stringify({approved:approved.length,summary:report.summary,persistedFilesVerified:approved.length}));
-            NODE
+            node -e '
+              const fs = require("node:fs");
+              const path = require("node:path");
+              const decisions = JSON.parse(fs.readFileSync(path.join("GKB", process.argv[1]), "utf8"));
+              const report = JSON.parse(fs.readFileSync(path.join("GKB", process.argv[2]), "utf8"));
+              const approved = decisions.filter(item => item.decision === "APPROVE");
+              if (report.summary.created + report.summary.skipped !== approved.length || report.summary.rejected !== 0) {
+                throw new Error("Publish totals do not reconcile: " + JSON.stringify({approved:approved.length,summary:report.summary}));
+              }
+              for (const item of approved) {
+                const file = path.join("GKB/domains", item.canonical.domain, "claims", item.canonical.claimId + ".json");
+                if (!fs.existsSync(file)) throw new Error("Approved claim is not persisted: " + file);
+              }
+              console.log(JSON.stringify({approved:approved.length,summary:report.summary,persistedFilesVerified:approved.length}));
+            ' "$decisions_file" "$report_file"
 
             git add GKB/domains/research/claims "GKB/$preview_file" "GKB/$report_file"
             if [ "$batch_id" = "01" ]; then
