@@ -30,12 +30,10 @@
   },
   "reconciliation": {
     "sourceAssertions": 25,
-    "approvedNew": 25,
-    "deferred": 0,
-    "exactDuplicate": 0,
-    "sameSubjectReview": 0,
-    "conflictRecords": 0,
-    "duplicateStagingDecisionsRemoved": 2
+    "approvedNew": 24,
+    "deferred": 1,
+    "conflictRecords": 1,
+    "exactDuplicate": 0
   },
   "decisions": [
     {
@@ -232,36 +230,10 @@
     },
     {
       "stagingRecordId": "sdk-graph-node-000095-assertion-007",
-      "decision": "APPROVE",
+      "decision": "DEFER",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "CONFLICTING SOURCE ASSERTION — publish only as EXPLICIT CONFLICTING, preserving both source values and context.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-032",
-        "domain": "formulas-and-calculations",
-        "subject": "freeUpgradeChance.hardCap",
-        "claim": "The pinned SDK hard-cap node records freeUpgradeChance.hardCap=0.9075, while the same node's summary explicitly warns that free-upgrade chance is not a hard cap; preserve this internal contradiction without selecting a winner.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "CONFLICTING",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000095-assertion-007 records freeUpgradeChance.hardCap=0.9075. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior.",
-          "The SDK assertion and its parent-node summary contradict each other on whether this value is a hard cap."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
+      "note": "CONFLICT / INSUFFICIENT EVIDENCE — the assertion labels freeUpgradeChance=0.9075 as a hard cap, while the same SDK node's disambiguation explicitly says free-upgrade chance is not a hard cap. No independent source resolves this internal contradiction; preserve the raw assertion in staging and do not publish a canonical claim."
     },
     {
       "stagingRecordId": "sdk-graph-node-000095-assertion-008",
@@ -580,8 +552,18 @@
           "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior.",
           "A separate wiki-origin assertion in the same SDK node records 60%; both values are retained as CONFLICTING."
         ],
-        "relatedClaims": [],
-        "relationships": []
+        "relatedClaims": [
+          "CLM-D17-SDK-043"
+        ],
+        "relationships": [],
+        "conflict": {
+          "conflictId": "GKB-CONFLICT-D17-THORNS-PROTECTOR-PENALTY-001",
+          "relatedClaimIds": [
+            "CLM-D17-SDK-043"
+          ],
+          "status": "OPEN",
+          "note": "The pinned SDK knowledge graph preserves code-origin Protector penalty 30% and wiki-origin Protector penalty 60% for the same subject. Both source-specific claims remain open; no source is selected as the winner."
+        }
       }
     },
     {
@@ -613,8 +595,18 @@
           "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior.",
           "A separate code-origin assertion in the same SDK node records 30%; both values are retained as CONFLICTING."
         ],
-        "relatedClaims": [],
-        "relationships": []
+        "relatedClaims": [
+          "CLM-D17-SDK-042"
+        ],
+        "relationships": [],
+        "conflict": {
+          "conflictId": "GKB-CONFLICT-D17-THORNS-PROTECTOR-PENALTY-001",
+          "relatedClaimIds": [
+            "CLM-D17-SDK-042"
+          ],
+          "status": "OPEN",
+          "note": "The pinned SDK knowledge graph preserves code-origin Protector penalty 30% and wiki-origin Protector penalty 60% for the same subject. Both source-specific claims remain open; no source is selected as the winner."
+        }
       }
     },
     {
