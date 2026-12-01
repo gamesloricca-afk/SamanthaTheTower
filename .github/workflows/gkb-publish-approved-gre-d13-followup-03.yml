@@ -1,0 +1,185 @@
+name: Samantha - Explicit GKB GRE Domain 13 Follow-up Batch 03 Canonical Publish
+
+on:
+  push:
+    branches:
+      - GKB
+    paths:
+      - 'GKB/staging/gre-import/publish-d13-followup-03.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: samantha-gkb-domain13-followup-03-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: "${{ github.event_name == 'push' && github.event.head_commit.message == 'authorize(GKB): publish GRE Domain 13 follow-up batch 03' }}"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout GKB branch
+        uses: actions/checkout@v5
+        with:
+          ref: GKB
+
+      - name: Verify one-time authorization, snapshot, and decision log
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          import {execFileSync} from 'node:child_process';
+          const marker = JSON.parse(fs.readFileSync('../staging/gre-import/publish-d13-followup-03.json', 'utf8'));
+          assert.equal(marker.format, 'SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION');
+          assert.equal(marker.formatVersion, 1);
+          assert.equal(marker.repository, 'gamesloricca-afk/SamanthaTheTower');
+          assert.equal(marker.branch, 'GKB');
+          assert.equal(marker.sourceSnapshotCommit, 'd1918c66c4a2d88656800515ef648124816680ec');
+          assert.equal(marker.snapshotManifestBlobSha, '26a8c2a33181267913c75080c196a0dc4f63fe5c');
+          assert.equal(marker.decisionsBlobSha, '09ef6425776e1919810c803ec5ce3422b46060bc');
+          assert.equal(marker.previewExpectedCount, 5);
+          assert.deepEqual([...marker.claimIds].sort(), ["CLM-D13-GRE-015","CLM-D13-GRE-016","CLM-D13-GRE-017","CLM-D13-GRE-018","CLM-D13-GRE-019"].sort());
+          const actualDecisionSha = execFileSync('git', ['hash-object', '../staging/gre-import/decisions-d13-followup-03.jsonl'], {encoding:'utf8'}).trim();
+          assert.equal(actualDecisionSha, marker.decisionsBlobSha);
+          console.log('Explicit one-time Domain 13 follow-up batch 03 authorization verified.');
+          NODE
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: GKB/runtime/package-lock.json
+
+      - name: Install pinned GKB runtime dependencies
+        working-directory: GKB/runtime
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Run existing GRE and canonical publisher safeguards
+        working-directory: GKB/runtime
+        run: |
+          npm run test:gre-staging
+          npm run test:gre-reviewed-claim
+          npm run test:gre-review
+          npm run test:gre-controlled-import-preview
+          npm run test:canonical-publisher
+
+      - name: Rebuild Domain 13 follow-up staging from integrity-pinned snapshot
+        working-directory: GKB/runtime
+        run: |
+          npm run stage:gre-evidence -- ../staging/gre-domain-13-perks-source-snapshot/TestAccount-d1918c66-followup-03 ../staging/gre-domain-13-perks-followup-03 2026-12-01 d1918c66c4a2d88656800515ef648124816680ec 26a8c2a33181267913c75080c196a0dc4f63fe5c
+
+      - name: Verify staging and reconciliation
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const report = JSON.parse(fs.readFileSync('../staging/gre-domain-13-perks-followup-03/gre-import-report.json', 'utf8'));
+          const staging = JSON.parse(fs.readFileSync('../staging/gre-domain-13-perks-followup-03/gre-staging.json', 'utf8'));
+          assert.equal(report.status, 'STAGED');
+          assert.equal(report.sourceSnapshot.commit, 'd1918c66c4a2d88656800515ef648124816680ec');
+          assert.equal(report.counts.claimsParsed, 5);
+          assert.equal(report.counts.sourcesParsed, 1);
+          assert.equal(report.counts.conflictsParsed, 0);
+          assert.equal(report.counts.recordsStaged, 5);
+          assert.equal(report.counts.invalid, 0);
+          assert.equal(report.counts.unmappedDomain, 0);
+          assert.equal(report.counts.missingSource, 0);
+          assert.deepEqual(report.unresolvedSourceReferences, []);
+          assert.equal(report.counts.automaticApprovals, 0);
+          assert.equal(report.counts.canonicalWrites, 0);
+          assert.equal(staging.records.length, 5);
+          assert.ok(staging.records.every(x => x.domainCandidate === 'perks'));
+          assert.ok(staging.records.every(x => x.provisionalVerificationStatus === 'EXTERNAL-UNVERIFIED'));
+          console.log(JSON.stringify({status:'STAGING_VERIFIED',counts:report.counts,preIngestionMatches:report.counts.preIngestionMatchCounts},null,2));
+          NODE
+
+      - name: Rebuild controlled preview from append-only decisions
+        working-directory: GKB/runtime
+        run: |
+          npm run preview:gre-import -- ../staging/gre-domain-13-perks-followup-03/gre-staging.json ../staging/gre-import/decisions-d13-followup-03.jsonl ../staging/gre-domain-13-perks-followup-03/gre-controlled-import-preview.json
+
+      - name: Verify exact approved batch and provenance
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const preview = JSON.parse(fs.readFileSync('../staging/gre-domain-13-perks-followup-03/gre-controlled-import-preview.json', 'utf8'));
+          const expected = ["CLM-D13-GRE-015","CLM-D13-GRE-016","CLM-D13-GRE-017","CLM-D13-GRE-018","CLM-D13-GRE-019"];
+          assert.equal(preview.format, 'SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW');
+          assert.equal(preview.approvedCount, 5);
+          assert.equal(preview.canonicalWrites, 0);
+          assert.equal(preview.automaticApprovals, 0);
+          assert.deepEqual(preview.claims.map(x => x.claimId).sort(), [...expected].sort());
+          for (const claim of preview.claims) {
+            assert.equal(claim.domain, 'perks');
+            assert.equal(claim.classification, 'OBJECTIVE');
+            assert.equal(claim.verificationStatus, 'VERIFIED');
+            assert.equal(claim.applicableGameVersion, null);
+            assert.ok(claim.provenance?.some(p => p.sourceId === 'gre-metadata-v39' && p.sourceType === 'OTHER'));
+            assert.ok(claim.limitations?.length);
+          }
+          console.log(JSON.stringify({status:'BATCH_VERIFIED',approved:preview.approvedCount,claimIds:expected,scope:'GRE metadata declarations only'},null,2));
+          NODE
+
+      - name: Publish through the existing canonical publisher
+        working-directory: GKB/runtime
+        run: |
+          npm run publish:canonical -- --publish ../staging/gre-domain-13-perks-followup-03/gre-controlled-import-preview.json --report ../reports/gre-domain-13-followup-03-publish-report.json
+
+      - name: Verify publisher report
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const report = JSON.parse(fs.readFileSync('../reports/gre-domain-13-followup-03-publish-report.json', 'utf8'));
+          assert.equal(report.summary.created, 5);
+          assert.equal(report.summary.skipped, 0);
+          assert.equal(report.summary.rejected, 0);
+          assert.equal(report.records.length, 5);
+          assert.ok(report.records.every(x => x.status === 'CREATED'));
+          console.log(JSON.stringify({status:'PUBLISHER_VERIFIED',summary:report.summary},null,2));
+          NODE
+
+      - name: Validate canonical records, integrity, and retrieval
+        working-directory: GKB/runtime
+        run: |
+          npm run test:canonical-records
+          npm run test:canonical-search
+          npm run test:canonical-integrity-audit
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
+          import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
+          const audit = auditCanonicalIntegrity();
+          fs.writeFileSync('../reports/gre-domain-13-followup-03-integrity-audit.json', JSON.stringify(audit, null, 2)+'\n', {flag:'wx'});
+          assert.equal(audit.summary.errors, 0, JSON.stringify(audit.findings.filter(x => x.severity === 'ERROR'), null, 2));
+          const domain = searchCanonicalClaims({domain:'perks', limit:100});
+          const expected = ["CLM-D13-GRE-015","CLM-D13-GRE-016","CLM-D13-GRE-017","CLM-D13-GRE-018","CLM-D13-GRE-019"];
+          for (const id of expected) assert.ok(domain.results.some(x => x.claimId === id), 'Missing retrieval result: '+id);
+          console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,perksClaims:domain.totalMatches,newClaims:expected.length,retrieval:'PASSED'},null,2));
+          NODE
+
+      - name: Run the complete existing GKB test suite
+        working-directory: GKB/runtime
+        run: npm run validate:gkb
+
+      - name: Commit canonical claims, staging records, and audit reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GKB/domains/perks/claims/CLM-D13-GRE-015.json GKB/domains/perks/claims/CLM-D13-GRE-016.json GKB/domains/perks/claims/CLM-D13-GRE-017.json GKB/domains/perks/claims/CLM-D13-GRE-018.json GKB/domains/perks/claims/CLM-D13-GRE-019.json
+          git add GKB/staging/gre-domain-13-perks-source-snapshot/TestAccount-d1918c66-followup-03 GKB/staging/gre-domain-13-perks-followup-03 GKB/staging/gre-import/decisions-d13-followup-03.jsonl
+          git add GKB/reports/gre-domain-13-followup-03-publish-report.json GKB/reports/gre-domain-13-followup-03-integrity-audit.json
+          git rm GKB/staging/gre-import/publish-d13-followup-03.json
+          git commit -m "data(GKB): publish GRE Domain 13 follow-up batch 03 claims"
+          git fetch origin GKB
+          git rebase origin/GKB
+          git push origin HEAD:GKB
