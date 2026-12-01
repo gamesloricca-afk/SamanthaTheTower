@@ -11,6 +11,8 @@ import {isDeepStrictEqual} from 'node:util';
 import {buildCanonicalClaimFromReviewedAssertion} from './reviewed-assertion-normalizer.mjs';
 import {buildCanonicalClaimFromReviewedGreRecord} from './gre-reviewed-claim-normalizer.mjs';
 import {matchIncomingKnowledge} from './pre-ingestion-duplicate-guard.mjs';
+import {buildCanonicalClaimFromReviewedSourceEvidence} from './reviewed-source-claim-normalizer.mjs';
+import {amendCanonicalProvenancePreview} from './canonical-provenance-amendment.mjs';
 
 const HERE=path.dirname(fileURLToPath(import.meta.url));
 const ROOT=path.resolve(HERE,'..');
@@ -34,7 +36,8 @@ const validateClaim=ajv.compile(claimSchema);
 const CLAIM_ID_PATTERN=/^[A-Za-z0-9][A-Za-z0-9._-]*$/;
 const SUPPORTED_FORMATS=new Set([
   'SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW',
-  'SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW'
+  'SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW',
+  'SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW'
 ]);
 
 function clone(value){return JSON.parse(JSON.stringify(value));}
@@ -43,7 +46,7 @@ function validatePreviewEnvelope(preview){
   if(!SUPPORTED_FORMATS.has(preview.format))throw new Error('Unsupported preview format: '+String(preview.format));
   if(preview.formatVersion!==1)throw new Error('Unsupported preview formatVersion: '+String(preview.formatVersion));
   if(!Array.isArray(preview.claims))throw new TypeError('Preview claims must be an array');
-  const declared=preview.format==='SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW'?preview.importedCount:preview.approvedCount;
+  const declared=preview.format==='SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW'?preview.importedCount:(preview.format==='SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW'?preview.sourceApprovedCount:preview.approvedCount);
   if(declared!==preview.claims.length)throw new Error('Preview claim count does not match its declared count');
   if(preview.claims.length>100)throw new RangeError('Canonical publishing is limited to 100 claims per batch');
 }
@@ -68,6 +71,9 @@ function rebuildApprovedClaim(claim,previewFormat){
       sourceRecord.sourceNode??null,
       decision
     );
+  }else if(previewFormat==='SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW'){
+    if(!sourceRecord.sourceEvidenceEnvelope)throw new Error('External source preview missing sourceEvidenceEnvelope');
+    rebuilt=buildCanonicalClaimFromReviewedSourceEvidence(sourceRecord.sourceEvidenceEnvelope,decision);
   }else{
     if(!sourceRecord.greStagingEnvelope)
       throw new Error('GRE preview claim is missing its original greStagingEnvelope');
@@ -223,35 +229,5 @@ function usage(){
   ].join('\n'));
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
-  try{
-    const args=process.argv.slice(2);
-    if(args[0]!=='--publish')throw new Error('Publishing requires the explicit --publish flag');
-    const previewPath=args[1];
-    if(!previewPath||previewPath.startsWith('--'))throw new Error('A preview JSON path is required after --publish');
-    let reportPath=null;
-    for(let index=2;index<args.length;index++){
-      if(args[index]==='--report'&&args[index+1]){
-        reportPath=args[++index];
-      }else{
-        throw new Error('Unknown or incomplete argument: '+args[index]);
-      }
-    }
-    const preview=JSON.parse(fs.readFileSync(path.resolve(previewPath),'utf8'));
-    const report=publishCanonicalPreview({preview});
-    if(reportPath){
-      const resolved=path.resolve(reportPath);
-      fs.mkdirSync(path.dirname(resolved),{recursive:true});
-      fs.writeFileSync(resolved,JSON.stringify(report,null,2)+'\n',{encoding:'utf8',flag:'wx'});
-    }
-    console.log(JSON.stringify({
-      status:report.summary.rejected===0?'PUBLISHED':'PUBLISHED_WITH_REJECTIONS',
-      summary:report.summary,
-      reportPath:reportPath?path.resolve(reportPath):null
-    },null,2));
-    if(report.summary.rejected>0)process.exitCode=1;
-  }catch(error){
-    console.error(error.message);
-    usage();
-    process.exitCode=1;
-  }
+ try{const args=process.argv.slice(2),mode=args[0];if(!['--publish','--amend'].includes(mode))throw Error('Use --publish or --amend');const f=args[1];if(!f||f.startsWith('--'))throw Error('Preview file required');let reportPath=null;for(let i=2;i<args.length;i++){if(args[i]==='--report'&&args[i+1])reportPath=args[++i];else throw Error('Unknown argument '+args[i])}const preview=JSON.parse(fs.readFileSync(path.resolve(f),'utf8')),report=mode==='--amend'?amendCanonicalProvenancePreview({preview}):publishCanonicalPreview({preview});if(reportPath){const out=path.resolve(reportPath);fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify(report,null,2)+'\\n',{flag:'wx'})}const rejected=report.summary.rejected??0;console.log(JSON.stringify({status:rejected?'WITH_REJECTIONS':(mode==='--amend'?'AMENDED':'PUBLISHED'),summary:report.summary,reportPath},null,2));if(rejected)process.exitCode=1}catch(e){console.error(e.message);process.exitCode=1}
 }
