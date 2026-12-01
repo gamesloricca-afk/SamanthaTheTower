@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_D01_SDK_CANDIDATE_REVIEW_MANIFEST",
   "formatVersion": 1,
-  "reviewDate": "2026-11-30",
+  "reviewDate": "2026-12-01",
   "domain": "game-fundamentals",
   "source": {
     "package": "thetowersdk",
@@ -9,7 +9,7 @@
     "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
     "graphGeneratedFor": "2026-10-15"
   },
-  "status": "REVIEWED_WITH_DEFERRED_CROSS_DOMAIN_ITEMS",
+  "status": "REVIEWED_WITH_REMAINING_DEFERRED_ITEMS",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "duplicateReview": {
     "atomicReport": "GKB/reports/sdk-domain-01-duplicate-review.json",
@@ -39,104 +39,126 @@
       "subject": "tower.hardCap",
       "claim": "Ceilings the stat cannot pass no matter how many sources feed it: Defense % at 98%, a 150s wall rebuild floor, a 7s shockwave frequency floor, and Thorns at 99% (49.5% against bosses). The commonly-listed 14 orbs and 90.75% free upgrade chance are NOT in this category — see the trap below. Game speed reaches 6.25x.",
       "assertionCount": 10,
-      "reviewStatus": "PENDING_REVIEW",
+      "reviewStatus": "REVIEWED",
       "verificationStatus": "EXTERNAL-UNVERIFIED",
-      "manualDisposition": "Retain as a grouped candidate; split the numeric assertions into atomic claims during manual review. Do not infer a single shared cap mechanic from the summary."
+      "manualDisposition": "Atomic cap values reviewed separately. Previously approved claims remain persisted; duplicate/corroborating occurrences are retained in staging without duplicate canonical claims."
     },
     {
       "stagingId": "sdk-graph-node-000096",
       "subject": "effectiveHp",
       "claim": "eHP = (Health + Defense Absolute) / (1 - Defense %). With Chrono Field damage reduction it becomes (Health / (1 - Chrono Field Reduction %) + Defense Absolute) / (1 - Defense %). It is the damage needed to reach zero health in a single hit.",
       "assertionCount": 2,
-      "reviewStatus": "PENDING_REVIEW",
+      "reviewStatus": "REVIEWED_CROSS_DOMAIN_DEFERRED",
       "verificationStatus": "EXTERNAL-UNVERIFIED",
-      "manualDisposition": "Retain formula summary and defense-percent assertion separately; formula requires a clear source-specific evidence review."
+      "manualDisposition": "Reviewed and deferred to Formulas and Calculations / Workshop respectively; do not duplicate Game Fundamentals claims."
     },
     {
       "stagingId": "sdk-graph-node-000097",
       "subject": "orb",
       "claim": "Rotating projectiles that instantly kill most enemies on contact. Up to 11 clockwise and 3 counter-clockwise (Extra Orbs) — 14 in total across workshop, perk, sub-module, assist and vault sources.",
       "assertionCount": 4,
-      "reviewStatus": "PENDING_REVIEW",
+      "reviewStatus": "REVIEWED",
       "verificationStatus": "EXTERNAL-UNVERIFIED",
-      "manualDisposition": "Retain one grouped candidate. maxTotal=14 is repeated in the hard-cap node and orb node; clockwise 11 and counter-clockwise 3 are corroborating source assertions, not three independent canonical claims."
+      "manualDisposition": "Orb total and directional counts reviewed; repeated values are corroborating assertions, not separate canonical claims."
     },
     {
       "stagingId": "sdk-graph-node-000098",
       "subject": "thorns",
       "claim": "Deals a percentage of an enemy's max health back when it hits the tower. 99 workshop levels to 99%, halved against bosses at 49.5%.",
       "assertionCount": 9,
-      "reviewStatus": "PENDING_REVIEW",
+      "reviewStatus": "REVIEWED_WITH_DEFERRED_CONFLICT",
       "verificationStatus": "EXTERNAL-UNVERIFIED",
-      "manualDisposition": "Retain all assertions and preserve protectorPenaltyPercent 30 (code/reference-model origin) versus 60 (wiki origin) as CONFLICTING. Do not resolve automatically."
+      "manualDisposition": "Preserve Protector penalty 30 (SDK code/reference-model) versus 60 (SDK wiki) as unresolved conflict; defer to Combat Mechanics. Thorns breakpoint and resistance-index assertions also remain outside Game Fundamentals or insufficiently evidenced."
     },
     {
       "stagingId": "sdk-graph-node-000099",
       "subject": "freeUpgrades",
       "claim": "A per-wave chance for an Attack, Defense or Utility upgrade to level for free. Three separate chances of up to 49.5% each from the workshop, capped at 90.75% with card and perk.",
       "assertionCount": 2,
-      "reviewStatus": "PENDING_REVIEW",
+      "reviewStatus": "REVIEWED",
       "verificationStatus": "EXTERNAL-UNVERIFIED",
-      "manualDisposition": "Retain chance cap 0.9075 and separate workshop chances assertion. The 0.9075 value is duplicated in hard-cap node as freeUpgradeChance.hardCap."
+      "manualDisposition": "Free-upgrade cap corroboration reviewed; repeated 0.9075 assertion is not published twice. Workshop chance details remain cross-context."
     },
     {
       "stagingId": "sdk-graph-node-000100",
       "subject": "health",
       "claim": "Maximum tower health, from 6000 workshop levels plus labs and the Health card, which multiplies with other multipliers. The basis of effective HP.",
       "assertionCount": 3,
-      "reviewStatus": "PENDING_REVIEW",
+      "reviewStatus": "REVIEWED_CROSS_DOMAIN_DEFERRED",
       "verificationStatus": "EXTERNAL-UNVERIFIED",
-      "manualDisposition": "Retain the workshop data assertions (max level 6000, row count 6001, level-zero value 5) as source table evidence; confirm exact table mapping before canonicalization."
+      "manualDisposition": "Reviewed and deferred to Formulas and Calculations / Workshop respectively; do not duplicate Game Fundamentals claims."
     },
     {
       "stagingId": "sdk-graph-node-000101",
       "subject": "attackSpeed",
       "claim": "Projectiles fired per unit time. (Workshop × Lab × Card + Module Sub Effect) × Enhancement. 99 workshop levels from a base of 1.00, +0.05 each, to 5.95.",
       "assertionCount": 4,
-      "reviewStatus": "PENDING_REVIEW",
+      "reviewStatus": "REVIEWED",
       "verificationStatus": "EXTERNAL-UNVERIFIED",
-      "manualDisposition": "Retain base 1, step 0.05, maximum 5.95, and 99 levels as one table-derived candidate. Raw origin 'game' is unresolved under current origin compatibility review; do not normalize."
+      "manualDisposition": "Four atomic Attack Speed workshop assertions (base 1.00, step 0.05, maximum 5.95, 99 levels) were approved and persisted as CLM-D01-SDK-GF-017 through -020. Raw origin 'game' remains preserved and unresolved; canonical sourceType UNKNOWN is a non-mapping representation. All four remain EXTERNAL-UNVERIFIED."
     },
     {
       "stagingId": "sdk-graph-node-000102",
       "subject": "rule.gameSpeed",
       "claim": "Accelerates everything timer-driven. Reaches ×6.25 with the Game Speed perk and a maxed Standard Perk Bonus lab, displayed as 6.3.",
       "assertionCount": 4,
-      "reviewStatus": "PENDING_REVIEW",
+      "reviewStatus": "REVIEWED_WITH_IMPLEMENTATION_GAP",
       "verificationStatus": "EXTERNAL-UNVERIFIED",
-      "manualDisposition": "Retain maximum multiplier 6.25, displayed rounding, base ladder top 5, and modifier lookup assertions; distinguish displayed value from actual multiplier."
+      "manualDisposition": "Existing multiplier/display claims retained. Per-speed modifier lookup remains deferred pending direct source/test evidence."
     },
     {
       "stagingId": "sdk-graph-node-000103",
       "subject": "wall",
       "claim": "A destructible barrier whose health is a percentage of tower health — 20% at unlock rising to 200% across 1800 upgrades. Rebuilds over time; the hard cap on rebuild is 150s.",
       "assertionCount": 2,
-      "reviewStatus": "PENDING_REVIEW",
+      "reviewStatus": "REVIEWED_WITH_TERMINOLOGY_GAP",
       "verificationStatus": "EXTERNAL-UNVERIFIED",
-      "manualDisposition": "Retain 150-second rebuild boundary and downward-improvement assertion; source uses both floor/cap wording, so preserve exact source terminology."
+      "manualDisposition": "The SDK uses both rebuildFloorSeconds and rebuildSecondsCap for the 150-second boundary. Existing canonical claim retained; no second claim created and no source terminology silently rewritten."
     },
     {
       "stagingId": "sdk-graph-node-000104",
       "subject": "shockwave",
       "claim": "A periodic wave pushing enemies away from the tower. Workshop reduces frequency from 20s to 14s across 40 levels; the hard cap is 7s.",
       "assertionCount": 2,
-      "reviewStatus": "PENDING_REVIEW",
+      "reviewStatus": "REVIEWED",
       "verificationStatus": "EXTERNAL-UNVERIFIED",
-      "manualDisposition": "Retain 7-second frequency boundary and downward-improvement assertion; preserve source terminology and do not infer timing behavior beyond the source."
+      "manualDisposition": "The 7-second Shockwave frequency boundary is already canonical; repeated SDK occurrence retained as corroborating source."
     }
   ],
   "canonicalPublication": {
-    "performed": false,
-    "reason": "No explicit approval to publish these newly identified SDK candidates; duplicate matching is not semantic proof."
+    "performed": true,
+    "workflow": "Samantha - GKB SDK Controlled Batch Publish",
+    "workflowRunId": 46571213567,
+    "workflowUrl": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46571213567",
+    "report": "GKB/reports/sdk-domain-01-publish-report.json",
+    "summary": {
+      "created": 4,
+      "skipped": 16,
+      "rejected": 0
+    },
+    "commit": "009a328d94828433ee18660b4ac028065ab22237"
   },
   "reviewExecution": {
-    "reviewedAt": "2026-11-30",
+    "reviewedAt": "2026-12-01",
     "reviewedDecisionCount": 42,
-    "approvedDecisionCount": 16,
-    "canonicalClaimsCreatedAcrossBatches": 12,
-    "approvedClaimsAlreadyPresentBeforeCurrentBatches": 4,
+    "approvedDecisionCount": 20,
+    "deferredDecisionCount": 22,
     "rejectedDecisionCount": 0,
-    "pendingCandidateCount": 0,
+    "canonicalClaimsCreatedAcrossBatches": 16,
+    "previouslyPersistedApprovedClaimsSkippedInCurrentBatch": 16,
+    "canonicalBeforeClaims": 4646,
+    "canonicalAfterClaims": 4650,
+    "canonicalNetGrowth": 4,
+    "domain01BeforeClaims": 2358,
+    "domain01AfterClaims": 2362,
+    "domain01NetGrowth": 4,
+    "latestCanonicalCommit": "009a328d94828433ee18660b4ac028065ab22237",
+    "validation": {
+      "status": "PASSED",
+      "passed": 47,
+      "failed": 0,
+      "workflowRunId": 46571213567
+    },
     "publishedClaimIds": [
       "CLM-D01-SDK-GF-001",
       "CLM-D01-SDK-GF-002",
@@ -153,19 +175,23 @@
       "CLM-D01-SDK-GF-013",
       "CLM-D01-SDK-GF-014",
       "CLM-D01-SDK-GF-015",
-      "CLM-D01-SDK-GF-016"
+      "CLM-D01-SDK-GF-016",
+      "CLM-D01-SDK-GF-017",
+      "CLM-D01-SDK-GF-018",
+      "CLM-D01-SDK-GF-019",
+      "CLM-D01-SDK-GF-020"
     ],
-    "canonicalBeforeClaims": 3728,
-    "canonicalAfterClaims": 3740,
-    "canonicalNetGrowth": 12,
-    "latestCanonicalCommit": "1f63992dc230e9a26592598145101f2a0e5c8f5d",
-    "validation": {
-      "status": "PASSED",
-      "passed": 46,
-      "failed": 0
-    },
-    "limitation": "All 42 Domain 01 atomic assertions have explicit dispositions. 16 approved assertions are already persisted (12 new canonical claims across prior batches; 4 pre-existing claim IDs were skipped as duplicates). 26 were explicitly deferred as duplicates/corroboration, cross-domain candidates, unresolved raw-origin='game', or insufficient evidence. No unresolved item was promoted. SDK claims remain EXTERNAL-UNVERIFIED.",
-    "deferredDecisionCount": 26,
-    "domain01AtomicReviewComplete": true
-  }
+    "limitation": "All 42 atomic assertions have explicit review dispositions. Twenty were approved; four new Attack Speed claims were created in this batch and 16 approved IDs were safely skipped because their canonical files already existed. Twenty-two assertions remain deferred for duplicate/corroboration, cross-domain placement, unresolved conflict, terminology ambiguity, insufficient evidence, or implementation-detail review. Canonical validator passed, but deferred issues remain open; Domain 01 is not yet closed."
+  },
+  "domain01AtomicReviewComplete": true,
+  "domain01Closed": false,
+  "remainingGaps": [
+    "Protector Thorns penalty conflict: SDK code/reference-model 30% versus SDK wiki 60%; preserve both pending Combat Mechanics review.",
+    "Wall rebuild 150-second terminology discrepancy: rebuildFloorSeconds versus rebuildSecondsCap; retain both source terms and do not duplicate the canonical boundary claim.",
+    "Game Speed per-speed modifier lookup is an SDK model statement; direct source/test evidence still required.",
+    "eHP formula and Defense % context are deferred to Formulas and Calculations / Combat Mechanics.",
+    "Health Workshop table assertions are deferred to Workshop.",
+    "Thorns breakpoints and resistance condition index are deferred to Combat Mechanics or await identifier mapping.",
+    "Remaining duplicate/corroborating orb, free-upgrade, hard-cap, and Shockwave assertions are retained in staging without duplicate canonical claims."
+  ]
 }
