@@ -7,7 +7,7 @@
     "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
   },
   "domain": "game-fundamentals",
-  "reviewedAt": "2026-11-30",
+  "reviewedAt": "2026-12-01",
   "decisions": [
     {
       "stagingRecordId": "sdk-graph-node-000095-assertion-001",
@@ -676,31 +676,148 @@
     },
     {
       "stagingRecordId": "sdk-graph-node-000101-assertion-001",
-      "decision": "DEFER",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "DEFER — SOURCE_ORIGIN_UNRESOLVED. Raw origin 'game' is part of the documented SDK graph/schema compatibility conflict. Do not normalize or promote."
+      "reviewedAt": "2026-12-01",
+      "note": "Approved as a source-scoped SDK table statement only. Raw origin 'game' remains preserved and unresolved; canonical sourceType UNKNOWN is a non-mapping compatibility representation. Status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-017",
+        "domain": "game-fundamentals",
+        "subject": "Attack Speed workshop starting value",
+        "claim": "TheTowerSDK@0.14.1 records the Attack Speed workshop starting value as 1.00.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph assertion is subject=attackSpeed, predicate=workshopBase, value=1. Its provenance cites WORKSHOP_DATA (extracted workshop table), sourceVersion v28.3.0, verifiedAt 2026-08-20. The SDK source comments state that the Attack Speed values were confirmed against the extracted workshop table on 2026-08-20.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Attack Speed / WORKSHOP_DATA",
+        "sourceType": "UNKNOWN",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; WORKSHOP_DATA sourceVersion v28.3.0",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion.",
+          "This is a workshop-table value only; it does not describe the complete Attack Speed calculation after Labs, Cards, Modules, or Enhancements."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
       "stagingRecordId": "sdk-graph-node-000101-assertion-002",
-      "decision": "DEFER",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "DEFER — SOURCE_ORIGIN_UNRESOLVED. Raw origin 'game' is part of the documented SDK graph/schema compatibility conflict. Do not normalize or promote."
+      "reviewedAt": "2026-12-01",
+      "note": "Approved as a source-scoped SDK table statement only. Raw origin 'game' remains preserved and unresolved; canonical sourceType UNKNOWN is a non-mapping compatibility representation. Status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-018",
+        "domain": "game-fundamentals",
+        "subject": "Attack Speed workshop increment",
+        "claim": "TheTowerSDK@0.14.1 records the Attack Speed workshop increment as 0.05 per level.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph assertion is subject=attackSpeed, predicate=workshopStep, value=0.05. The SDK source comments note the underlying float32 table value reads 0.049999952 and is represented as 0.05; the assertion provenance cites WORKSHOP_DATA, sourceVersion v28.3.0, verifiedAt 2026-08-20.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Attack Speed / WORKSHOP_DATA",
+        "sourceType": "UNKNOWN",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; WORKSHOP_DATA sourceVersion v28.3.0",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion.",
+          "This is a workshop-table value only; it does not describe the complete Attack Speed calculation after Labs, Cards, Modules, or Enhancements."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
       "stagingRecordId": "sdk-graph-node-000101-assertion-003",
-      "decision": "DEFER",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "DEFER — SOURCE_ORIGIN_UNRESOLVED. Raw origin 'game' is part of the documented SDK graph/schema compatibility conflict. Do not normalize or promote."
+      "reviewedAt": "2026-12-01",
+      "note": "Approved as a source-scoped SDK table statement only. Raw origin 'game' remains preserved and unresolved; canonical sourceType UNKNOWN is a non-mapping compatibility representation. Status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-019",
+        "domain": "game-fundamentals",
+        "subject": "Attack Speed workshop maximum",
+        "claim": "TheTowerSDK@0.14.1 records the Attack Speed workshop maximum as 5.95.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph assertion is subject=attackSpeed, predicate=workshopMax, value=5.95. The SDK source comments note the underlying float32 table value reads 5.950000286 and is represented as 5.95; the assertion provenance cites WORKSHOP_DATA, sourceVersion v28.3.0, verifiedAt 2026-08-20.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Attack Speed / WORKSHOP_DATA",
+        "sourceType": "UNKNOWN",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; WORKSHOP_DATA sourceVersion v28.3.0",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion.",
+          "This is a workshop-table value only; it does not describe the complete Attack Speed calculation after Labs, Cards, Modules, or Enhancements."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
       "stagingRecordId": "sdk-graph-node-000101-assertion-004",
-      "decision": "DEFER",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-11-30",
-      "note": "DEFER — SOURCE_ORIGIN_UNRESOLVED. Raw origin 'game' is part of the documented SDK graph/schema compatibility conflict. Do not normalize or promote."
+      "reviewedAt": "2026-12-01",
+      "note": "Approved as a source-scoped SDK table statement only. Raw origin 'game' remains preserved and unresolved; canonical sourceType UNKNOWN is a non-mapping compatibility representation. Status remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D01-SDK-GF-020",
+        "domain": "game-fundamentals",
+        "subject": "Attack Speed workshop levels",
+        "claim": "TheTowerSDK@0.14.1 records 99 Attack Speed workshop levels.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The pinned SDK knowledge graph assertion is subject=attackSpeed, predicate=workshopLevels, value=99. The SDK source comments distinguish 99 upgrade levels from 100 table rows including level 0 and state the highest level was independently confirmed against the extracted workshop table.",
+        "sourceName": "TheTowerSDK Knowledge Graph — Attack Speed / WORKSHOP_DATA",
+        "sourceType": "UNKNOWN",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+        "sourceVersion": "thetowersdk@0.14.1; git-commit:9a95672578fa064d71ddd54fad2ce5027a310b3a; WORKSHOP_DATA sourceVersion v28.3.0",
+        "provenanceLimitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion."
+        ],
+        "limitations": [
+          "This claim records the pinned TheTowerSDK@0.14.1 representation and is not independent proof of live in-game behavior.",
+          "The SDK source assertion carries verification=verified_here, but this is not Samantha verification; the canonical status remains EXTERNAL-UNVERIFIED.",
+          "The SDK raw provenance origin 'game' is preserved unchanged. Samantha sourceType UNKNOWN is used only because no approved source-type mapping exists; it does not reinterpret or normalize the raw origin.",
+          "The SDK table provenance names sourceVersion v28.3.0; this is source context only and is not assigned as applicableGameVersion.",
+          "This is a workshop-table value only; it does not describe the complete Attack Speed calculation after Labs, Cards, Modules, or Enhancements.",
+          "99 is the maximum upgrade level; the corresponding table has 100 rows when level 0 is included."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
       "stagingRecordId": "sdk-graph-node-000102-assertion-001",
@@ -730,5 +847,11 @@
       "reviewedAt": "2026-11-30",
       "note": "DEFER — EXACT_DUPLICATE / terminology review. The 7-second Shockwave frequency boundary is already represented by CLM-D01-SDK-GF-003; preserve source wording 'cap' separately in staging."
     }
-  ]
+  ],
+  "reconciliation": {
+    "attackSpeedAssertionsApproved": 4,
+    "attackSpeedRawOrigin": "game (preserved; unresolved)",
+    "attackSpeedCanonicalSourceType": "UNKNOWN (non-mapping)",
+    "verificationStatus": "EXTERNAL-UNVERIFIED"
+  }
 }
