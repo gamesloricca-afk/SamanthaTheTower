@@ -1,0 +1,214 @@
+name: Samantha - Explicit GKB GRE Domain 09 Follow-up 01 Canonical Publish
+
+on:
+  push:
+    branches:
+      - GKB
+    paths:
+      - 'GKB/staging/gre-import/publish-d09-followup-01.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: samantha-gkb-domain09-followup-01-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: "${{ github.event_name == 'push' && github.event.head_commit.message == 'authorize(GKB): publish GRE Domain 09 follow-up 01 hypothesis candidate' }}"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Checkout GKB branch
+        uses: actions/checkout@v5
+        with:
+          ref: GKB
+          persist-credentials: true
+
+      - name: Verify one-time authorization and pinned source snapshot
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          import {execFileSync} from 'node:child_process';
+          const marker = JSON.parse(fs.readFileSync('../staging/gre-import/publish-d09-followup-01.json', 'utf8'));
+          assert.equal(marker.format, 'SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION');
+          assert.equal(marker.formatVersion, 1);
+          assert.equal(marker.repository, 'gamesloricca-afk/SamanthaTheTower');
+          assert.equal(marker.branch, 'GKB');
+          assert.equal(marker.sourceSnapshotCommit, 'd1918c66c4a2d88656800515ef648124816680ec');
+          assert.equal(marker.snapshotManifestBlobSha, 'ce9c65029368f18c12a32184e63c406c48c870af');
+          assert.equal(marker.decisionsBlobSha, 'a65f2954cb334e36c0d2106e73f8d276ad53dd1a');
+          assert.equal(marker.previewExpectedCount, 9);
+          assert.deepEqual([...marker.claimIds].sort(), [
+            'CLM-D09-GRE-001','CLM-D09-GRE-002','CLM-D09-GRE-003','CLM-D09-GRE-004',
+            'CLM-D09-GRE-005','CLM-D09-GRE-006','CLM-D09-GRE-007','CLM-D09-GRE-008',
+            'CLM-D09-GRE-009'
+          ].sort());
+          const manifestSha = execFileSync('git', ['hash-object', '../staging/gre-domain-09-modules-source-snapshot/TestAccount-d1918c66/snapshot-manifest.json'], {encoding:'utf8'}).trim();
+          const decisionsSha = execFileSync('git', ['hash-object', '../staging/gre-import/decisions-d09-d1918c66.jsonl'], {encoding:'utf8'}).trim();
+          assert.equal(manifestSha, marker.snapshotManifestBlobSha);
+          assert.equal(decisionsSha, marker.decisionsBlobSha);
+          console.log('Explicit D09 follow-up authorization and source hashes verified.');
+          NODE
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: GKB/runtime/package-lock.json
+
+      - name: Install pinned GKB runtime dependencies
+        working-directory: GKB/runtime
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Run existing GRE review and canonical publisher safeguards
+        working-directory: GKB/runtime
+        run: |
+          npm run test:gre-staging
+          npm run test:gre-reviewed-claim
+          npm run test:gre-review
+          npm run test:gre-controlled-import-preview
+          npm run test:canonical-publisher
+
+      - name: Rebuild Domain 09 staging from integrity-pinned snapshot
+        working-directory: GKB/runtime
+        run: |
+          npm run stage:gre-evidence -- ../staging/gre-domain-09-modules-source-snapshot/TestAccount-d1918c66 ../staging/gre-domain-09-modules-followup-01 2026-11-30 d1918c66c4a2d88656800515ef648124816680ec ce9c65029368f18c12a32184e63c406c48c870af
+
+      - name: Verify staged candidates and source limitations
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const report = JSON.parse(fs.readFileSync('../staging/gre-domain-09-modules-followup-01/gre-import-report.json', 'utf8'));
+          const staging = JSON.parse(fs.readFileSync('../staging/gre-domain-09-modules-followup-01/gre-staging.json', 'utf8'));
+          assert.equal(report.status, 'STAGED');
+          assert.equal(report.sourceSnapshot.commit, 'd1918c66c4a2d88656800515ef648124816680ec');
+          assert.equal(report.counts.claimsParsed, 10);
+          assert.equal(report.counts.sourcesParsed, 2);
+          assert.equal(report.counts.conflictsParsed, 0);
+          assert.equal(report.counts.recordsStaged, 10);
+          assert.equal(report.counts.invalid, 0);
+          assert.equal(report.counts.unmappedDomain, 0);
+          assert.equal(report.counts.missingSource, 0);
+          assert.deepEqual(report.unresolvedSourceReferences, []);
+          assert.equal(report.counts.automaticApprovals, 0);
+          assert.equal(report.counts.canonicalWrites, 0);
+          assert.equal(staging.records.length, 10);
+          assert.ok(staging.records.every(x => x.domainCandidate === 'modules'));
+          const candidate = staging.records.find(x => x.sourceClaimId === 'CLM-D09-GRE-009');
+          assert.ok(candidate);
+          assert.equal(candidate.provisionalVerificationStatus, 'EXTERNAL-UNVERIFIED');
+          assert.ok(candidate.evidence.some(x => x.includes('09_modules.md')));
+          console.log(JSON.stringify({status:'STAGING_VERIFIED',counts:report.counts,candidate009:candidate.stagingId},null,2));
+          NODE
+
+      - name: Rebuild controlled preview from append-only D09 decisions
+        working-directory: GKB/runtime
+        run: |
+          npm run preview:gre-import -- ../staging/gre-domain-09-modules-followup-01/gre-staging.json ../staging/gre-import/decisions-d09-d1918c66.jsonl ../staging/gre-domain-09-modules-followup-01/gre-controlled-import-preview.json
+
+      - name: Verify exact follow-up preview and HYPOTHESIS status
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const preview = JSON.parse(fs.readFileSync('../staging/gre-domain-09-modules-followup-01/gre-controlled-import-preview.json', 'utf8'));
+          const expected = [
+            'CLM-D09-GRE-001','CLM-D09-GRE-002','CLM-D09-GRE-003','CLM-D09-GRE-004',
+            'CLM-D09-GRE-005','CLM-D09-GRE-006','CLM-D09-GRE-007','CLM-D09-GRE-008',
+            'CLM-D09-GRE-009'
+          ].sort();
+          assert.equal(preview.format, 'SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW');
+          assert.equal(preview.approvedCount, 9);
+          assert.equal(preview.canonicalWrites, 0);
+          assert.equal(preview.automaticApprovals, 0);
+          assert.deepEqual(preview.claims.map(x => x.claimId).sort(), expected);
+          for (const claim of preview.claims) {
+            assert.equal(claim.domain, 'modules');
+            assert.equal(claim.classification, 'OBJECTIVE');
+            assert.equal(claim.applicableGameVersion, null);
+            assert.ok(claim.provenance?.length);
+            assert.ok(claim.limitations?.length);
+          }
+          const hypothesis = preview.claims.find(x => x.claimId === 'CLM-D09-GRE-009');
+          assert.equal(hypothesis.verificationStatus, 'HYPOTHESIS');
+          assert.ok(hypothesis.claim.includes('INVENTORY_LIMIT = 350'));
+          assert.ok(hypothesis.claim.includes('NUM_DEFINED_MODULES = 53'));
+          assert.ok(hypothesis.limitations.some(x => x.includes('empty (0 bytes)')));
+          for (const id of ['CLM-D09-GRE-001','CLM-D09-GRE-002','CLM-D09-GRE-003','CLM-D09-GRE-004','CLM-D09-GRE-005','CLM-D09-GRE-006']) {
+            assert.equal(preview.claims.find(x => x.claimId === id).verificationStatus, 'VERIFIED');
+          }
+          for (const id of ['CLM-D09-GRE-007','CLM-D09-GRE-008']) {
+            assert.equal(preview.claims.find(x => x.claimId === id).verificationStatus, 'EXTERNAL-UNVERIFIED');
+          }
+          console.log(JSON.stringify({status:'BATCH_VERIFIED',approved:preview.approvedCount,hypothesis:'CLM-D09-GRE-009'},null,2));
+          NODE
+
+      - name: Publish through the existing canonical publisher
+        working-directory: GKB/runtime
+        run: npm run publish:canonical -- --publish ../staging/gre-domain-09-modules-followup-01/gre-controlled-import-preview.json --report ../reports/gre-domain-09-followup-01-publish-report.json
+
+      - name: Verify publisher results
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const report = JSON.parse(fs.readFileSync('../reports/gre-domain-09-followup-01-publish-report.json', 'utf8'));
+          assert.equal(report.summary.created, 1);
+          assert.equal(report.summary.skipped, 8);
+          assert.equal(report.summary.rejected, 0);
+          assert.equal(report.records.length, 9);
+          assert.equal(report.records.filter(x => x.status === 'CREATED').length, 1);
+          assert.equal(report.records.filter(x => x.status === 'SKIPPED').length, 8);
+          assert.ok(report.records.every(x => x.status === 'CREATED' || x.status === 'SKIPPED'));
+          console.log(JSON.stringify({status:'PUBLISHER_VERIFIED',summary:report.summary},null,2));
+          NODE
+
+      - name: Validate canonical records, integrity, and retrieval
+        working-directory: GKB/runtime
+        run: |
+          npm run test:canonical-records
+          npm run test:canonical-search
+          npm run test:canonical-integrity-audit
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
+          import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
+          const audit = auditCanonicalIntegrity();
+          fs.writeFileSync('../reports/gre-domain-09-followup-01-integrity-audit.json', JSON.stringify(audit, null, 2)+'\n');
+          assert.equal(audit.summary.errors, 0, JSON.stringify(audit.findings.filter(x => x.severity === 'ERROR'), null, 2));
+          const domain = searchCanonicalClaims({domain:'modules', limit:100});
+          assert.ok(domain.results.some(x => x.claimId === 'CLM-D09-GRE-009'));
+          const hypothesis = domain.results.find(x => x.claimId === 'CLM-D09-GRE-009');
+          assert.equal(hypothesis.verificationStatus, 'HYPOTHESIS');
+          console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,moduleClaims:domain.totalMatches,hypothesis:hypothesis.claimId,retrieval:'PASSED'},null,2));
+          NODE
+
+      - name: Run the complete existing GKB test suite
+        working-directory: GKB/runtime
+        run: npm run validate:gkb
+
+      - name: Commit canonical claim, staging, decision history, and audit reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GKB/domains/modules/claims/CLM-D09-GRE-009.json
+          git add GKB/staging/gre-domain-09-modules-followup-01 GKB/staging/gre-import/decisions-d09-d1918c66.jsonl
+          git add GKB/reports/gre-domain-09-followup-01-publish-report.json GKB/reports/gre-domain-09-followup-01-integrity-audit.json
+          git rm GKB/staging/gre-import/publish-d09-followup-01.json
+          git commit -m "data(GKB): publish GRE Domain 09 HYPOTHESIS candidate"
+          git push origin HEAD:GKB
+
+      - name: Verify persisted hypothesis on GKB
+        run: |
+          test -f GKB/domains/modules/claims/CLM-D09-GRE-009.json
+          node -e "const c=require('./GKB/domains/modules/claims/CLM-D09-GRE-009.json'); if(c.verificationStatus!=='HYPOTHESIS') throw new Error('GRE-009 status mismatch'); console.log(JSON.stringify({claimId:c.claimId,status:c.verificationStatus,domain:c.domain}))"
