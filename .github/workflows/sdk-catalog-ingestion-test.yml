@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches:
+      - GKB
       - sdk-catalog-ingestion-extension
     paths:
       - 'GKB/adapter/reviewed-assertion-normalizer.mjs'
