@@ -1,865 +1,127 @@
 {
   "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
   "formatVersion": 1,
-  "domain": "formulas-and-calculations",
+  "domain": "bots",
+  "reviewedAt": "2026-12-02",
   "sdk": {
     "package": "thetowersdk",
     "version": "0.14.1",
-    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
-  },
-  "reviewedAt": "2026-12-02",
-  "sourceProvenance": {
-    "repository": "TmRxJD/TheTowerSDK",
     "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
-    "packageVersion": "0.14.1",
-    "graphArtifactRun": 46086705620,
-    "graphSnapshot": "SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0",
-    "sourceFiles": [
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/damage.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/damage-reduction.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/tower-fire.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/workshop/defense-stats.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/effective-paths-formula.test.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-caps-agree.test.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/workshop-damage.test.ts"
-    ]
+    "graphVersion": 3,
+    "graphGeneratedFor": "2026-10-15",
+    "readAgainstVersion": "v28.3.0"
   },
   "reconciliation": {
-    "sourceAssertions": 25,
-    "approvedNew": 25,
-    "deferred": 0,
-    "exactDuplicate": 0,
-    "sameSubjectReview": 0,
-    "conflictRecords": 1,
-    "duplicateStagingDecisionsRemoved": 2,
-    "publicationBlockedInternalConflict": 0,
-    "reviewCorrection": "Pinned tower.ts confirms the free-upgrade 0.9075 cap is consistent; the existing independent Thorns 30%/60% conflict remains open and explicitly paired."
+    "source": "GKB/staging/objects/6453c7eceb1b07d423370beec54557c27456985bb6e1f0ba3197014e37fb2439.json",
+    "parentNodes": "GKB/staging/objects/5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9.json",
+    "note": "These decisions use the actual staged source assertion IDs and their parent nodes 199–201. They do not reuse the rejected node-map artifact's incorrect IDs 457–467 or its colliding claim IDs 001–011."
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000094-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000199-assertion-002",
       "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-026",
-        "domain": "formulas-and-calculations",
-        "subject": "lifesteal.independentOfMaxHealth",
-        "claim": "The pinned TheTowerSDK model records `lifesteal.independentOfMaxHealth` = `true`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000094-assertion-003 records lifesteal.independentOfMaxHealth=true. Raw origin=wiki; raw source reference=Lifesteal; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000095-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-027",
-        "domain": "formulas-and-calculations",
-        "subject": "wall.rebuildFloorSeconds",
-        "claim": "The pinned TheTowerSDK model records `wall.rebuildFloorSeconds` = `150`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000095-assertion-002 records wall.rebuildFloorSeconds=150. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000095-assertion-003",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-028",
-        "domain": "formulas-and-calculations",
-        "subject": "shockwave.frequencyFloorSeconds",
-        "claim": "The pinned TheTowerSDK model records `shockwave.frequencyFloorSeconds` = `7`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000095-assertion-003 records shockwave.frequencyFloorSeconds=7. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000095-assertion-004",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-029",
-        "domain": "formulas-and-calculations",
-        "subject": "thorns.hardCap",
-        "claim": "The pinned TheTowerSDK model records `thorns.hardCap` = `0.99`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000095-assertion-004 records thorns.hardCap=0.99. Raw origin=wiki; raw source reference=Thorn Damage; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000095-assertion-005",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-030",
-        "domain": "formulas-and-calculations",
-        "subject": "thorns.hardCapVsBoss",
-        "claim": "The pinned TheTowerSDK model records `thorns.hardCapVsBoss` = `0.495`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000095-assertion-005 records thorns.hardCapVsBoss=0.495. Raw origin=wiki; raw source reference=Thorn Damage; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000095-assertion-006",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-031",
-        "domain": "formulas-and-calculations",
-        "subject": "orb.maxTotal",
-        "claim": "The pinned TheTowerSDK model records `orb.maxTotal` = `14`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000095-assertion-006 records orb.maxTotal=14. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000095-assertion-007",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewer": "User-directed review",
       "reviewedAt": "2026-12-02",
-      "note": "REVIEW CORRECTION — inspected pinned tower.ts directly: TOWER_HARD_CAPS.freeUpgradeChance=0.9075 and the freeUpgrades node summary states it is capped at 90.75%. No internal contradiction is present in this source. Publish as EXTERNAL-UNVERIFIED; do not imply live-game verification.",
+      "note": "NEW_CANDIDATE — re-opened the exact staged bot.range assertion and its correct parent node 199. Preserve as an SDK source-model claim; do not promote to live-game VERIFIED.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-032",
-        "domain": "formulas-and-calculations",
-        "subject": "freeUpgradeChance.hardCap",
-        "claim": "The pinned TheTowerSDK model records the Free Upgrades chance cap as 0.9075 (90.75%).",
+        "claimId": "CLM-D11-SDK-032",
+        "domain": "bots",
+        "subject": "bot.range.towerRangeAmplification",
+        "claim": "The pinned TheTowerSDK Bots knowledge node states that Bot Range is amplified by the tower's own range. The claim records the SDK model's dependency statement only; it does not assert an independently measured in-game radius formula.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000095-assertion-007 records freeUpgradeChance.hardCap=0.9075. In the same pinned source file, TOWER_HARD_CAPS.freeUpgradeChance is 0.9075 and the freeUpgrades node summary describes the chance as capped at 90.75% with card and perk. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. The inspected source does not support the earlier interpretation that the node summary contradicts the cap. This preserves the SDK model assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
+        "evidence": "Correct staged source assertion sdk-graph-node-000199-assertion-002 records bot.range.amplifiedByTowerRange=true. Its parent source node sdk-graph-node-000199 describes Bot Range as the radius covered while active and states that every bot's range is additionally amplified by tower range. Raw source origin is wiki, ref Golden Bot, verifiedAt 2026-08-16, readAgainstVersion v28.3.0.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bots knowledge graph and effective-range model",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; raw assertion source ref Golden Bot. This is SDK source context, not an assigned applicable game version.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source.",
+          "The raw assertion originates from the SDK knowledge graph's wiki context and is not independent runtime measurement.",
+          "SDK readAgainstVersion v28.3.0 is retained as source metadata and is not assigned as applicableGameVersion."
         ],
         "limitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; this claim records the pinned SDK model and does not independently verify current live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "The source assertion and implementation are internally consistent in tower.ts; SDK source verification remains unverified."
+          "This claim records the SDK dependency statement only; no exact radius multiplier, interpolation, or current live-game formula is asserted.",
+          "No independent version-matched in-game measurement was performed."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-004"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000095-assertion-008",
+      "stagingRecordId": "sdk-graph-node-000200-assertion-002",
       "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
+      "reviewer": "User-directed review",
+      "reviewedAt": "2026-12-02",
+      "note": "NEW_CANDIDATE — re-opened the exact staged bot.cooldown assertion and its correct parent node 200. Keep the directional meaning separate from the existing claim that Cooldown is universal; retain EXTERNAL-UNVERIFIED.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-033",
-        "domain": "formulas-and-calculations",
-        "subject": "orb.maxClockwise",
-        "claim": "The pinned TheTowerSDK model records `orb.maxClockwise` = `11`.",
+        "claimId": "CLM-D11-SDK-033",
+        "domain": "bots",
+        "subject": "bot.cooldown.downwardImprovement",
+        "claim": "The pinned TheTowerSDK Bot Cooldown knowledge node records that lower cooldown values are improvements (the stat improves downward). This is distinct from the existing claim that Cooldown is a universal bot stat.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000095-assertion-008 records orb.maxClockwise=11. Raw origin=wiki; raw source reference=Orbs; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
+        "evidence": "Correct staged source assertion sdk-graph-node-000200-assertion-002 records bot.cooldown.improvesDownward=true. Its parent source node sdk-graph-node-000200 describes cooldown as time between activations and explicitly warns that lower values are better. Raw source origin is wiki, ref Golden Bot, verifiedAt 2026-08-16, readAgainstVersion v28.3.0.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bots knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; raw assertion source ref Golden Bot. This is SDK source context, not an assigned applicable game version.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source.",
+          "The directional statement originates from the SDK knowledge graph's wiki context and is not independent runtime measurement.",
+          "The node's 120s starting value, 3s step, upgrade-only floor, and lab-adjusted floor are not included in this atomic claim."
         ],
         "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
+          "This claim records only the direction of improvement; it does not assert a universal cooldown base, level cap, or final floor.",
+          "No independent version-matched in-game measurement was performed."
         ],
-        "relatedClaims": [],
+        "relatedClaims": [
+          "CLM-D11-SDK-004"
+        ],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000095-assertion-009",
+      "stagingRecordId": "sdk-graph-node-000201-assertion-001",
       "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
+      "reviewer": "User-directed review",
+      "reviewedAt": "2026-12-02",
+      "note": "NEW_CANDIDATE — re-opened the exact staged bot.bonus assertion and correct parent node 201. The parent node preserves both non-universal status and the three-bot count; keep the statement source-scoped.",
       "canonical": {
-        "claimId": "CLM-D17-SDK-034",
-        "domain": "formulas-and-calculations",
-        "subject": "orb.maxCounterClockwise",
-        "claim": "The pinned TheTowerSDK model records `orb.maxCounterClockwise` = `3`.",
+        "claimId": "CLM-D11-SDK-034",
+        "domain": "bots",
+        "subject": "bot.bonus.nonUniversalDistribution",
+        "claim": "The pinned TheTowerSDK model treats Bonus as a non-universal bot stat and records it on three of the five bot records.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000095-assertion-009 records orb.maxCounterClockwise=3. Raw origin=wiki; raw source reference=Orbs; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
+        "evidence": "Correct staged source assertions sdk-graph-node-000201-assertion-001 and sdk-graph-node-000201-assertion-002 record bot.bonus.isAUniversalBotStat=false and bot.bonus.botsWithThisStat=3. The parent source node sdk-graph-node-000201 warns that the same field name can represent different effects across bots. Raw source origin for both assertions is code, ref the pinned SDK BOT_UPGRADES_DATA, verifiedAt 2026-08-17, readAgainstVersion v28.3.0.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and Bots knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0. This is SDK source context, not an assigned applicable game version.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source.",
+          "The count and non-universal status are properties of the pinned SDK catalog/model, not independent proof of live-game behavior.",
+          "The same Bonus label is not treated as a shared effect or common unit across bots."
         ],
         "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
+          "This claim does not identify the three bots or assert their distinct Bonus formulas.",
+          "No independent version-matched in-game measurement was performed."
         ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000095-assertion-010",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-035",
-        "domain": "formulas-and-calculations",
-        "subject": "tower.maxGameSpeed",
-        "claim": "The pinned TheTowerSDK model records `tower.maxGameSpeed` = `6.25`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000095-assertion-010 records tower.maxGameSpeed=6.25. Raw origin=wiki; raw source reference=Game Speed; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
+        "relatedClaims": [
+          "CLM-D11-SDK-005"
         ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000096-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-036",
-        "domain": "formulas-and-calculations",
-        "subject": "effectiveHp.formulaDividesByOneMinusDefense",
-        "claim": "The pinned TheTowerSDK model records `effectiveHp.formulaDividesByOneMinusDefense` = `true`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000096-assertion-002 records effectiveHp.formulaDividesByOneMinusDefense=true. Raw origin=wiki; raw source reference=Health; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/effective-paths-formula.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-037",
-        "domain": "formulas-and-calculations",
-        "subject": "thorns.scalesOffMaxHealth",
-        "claim": "The pinned TheTowerSDK model records `thorns.scalesOffMaxHealth` = `true`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000098-assertion-001 records thorns.scalesOffMaxHealth=true. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-038",
-        "domain": "formulas-and-calculations",
-        "subject": "thorns.bossMultiplier",
-        "claim": "The pinned TheTowerSDK model records `thorns.bossMultiplier` = `0.5`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000098-assertion-002 records thorns.bossMultiplier=0.5. Raw origin=wiki; raw source reference=Thorn Damage; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-003",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-039",
-        "domain": "formulas-and-calculations",
-        "subject": "thorns.breakpointCount",
-        "claim": "The pinned TheTowerSDK model records `thorns.breakpointCount` = `9`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000098-assertion-003 records thorns.breakpointCount=9. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-004",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-040",
-        "domain": "formulas-and-calculations",
-        "subject": "thorns.killRequiresExceedingMaxHealth",
-        "claim": "The pinned TheTowerSDK model records `thorns.killRequiresExceedingMaxHealth` = `true`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000098-assertion-004 records thorns.killRequiresExceedingMaxHealth=true. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-005",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-041",
-        "domain": "formulas-and-calculations",
-        "subject": "thorns.resistanceConditionIndex",
-        "claim": "The pinned TheTowerSDK model records `thorns.resistanceConditionIndex` = `2`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000098-assertion-005 records thorns.resistanceConditionIndex=2. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-006",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICTING SOURCE ASSERTION — publish only as EXPLICIT CONFLICTING, preserving both source values and context.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-042",
-        "domain": "formulas-and-calculations",
-        "subject": "thorns.protectorPenaltyPercent",
-        "claim": "The pinned SDK's code-origin Thorns assertion records a Protector penalty of 30%. The same node also carries a wiki-origin value of 60%; this record preserves the code-origin value as conflicting evidence, not as a selected winner.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "CONFLICTING",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000098-assertion-006 records thorns.protectorPenaltyPercent=30. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior.",
-          "A separate wiki-origin assertion in the same SDK node records 60%; both values are retained as CONFLICTING."
-        ],
-        "relatedClaims": [],
-        "relationships": [],
-        "conflict": {
-          "conflictId": "GKB-CONFLICT-D17-THORNS-PROTECTOR-PENALTY-001",
-          "relatedClaimIds": [
-            "CLM-D17-SDK-043"
-          ],
-          "status": "OPEN",
-          "note": "The pinned SDK knowledge graph preserves code-origin Protector penalty 30% and wiki-origin Protector penalty 60% for the same subject. Both source-specific claims remain open; no source is selected as the winner."
-        }
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-007",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "CONFLICTING SOURCE ASSERTION — publish only as EXPLICIT CONFLICTING, preserving both source values and context.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-043",
-        "domain": "formulas-and-calculations",
-        "subject": "thorns.protectorPenaltyPercent",
-        "claim": "The pinned SDK's wiki-origin Thorns assertion records a Protector penalty of 60%. The same node also carries a code-origin value of 30%; this record preserves the wiki-origin value as conflicting evidence, not as a selected winner.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "CONFLICTING",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000098-assertion-007 records thorns.protectorPenaltyPercent=60. Raw origin=wiki; raw source reference=Thorn Damage; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior.",
-          "A separate code-origin assertion in the same SDK node records 30%; both values are retained as CONFLICTING."
-        ],
-        "relatedClaims": [],
-        "relationships": [],
-        "conflict": {
-          "conflictId": "GKB-CONFLICT-D17-THORNS-PROTECTOR-PENALTY-001",
-          "relatedClaimIds": [
-            "CLM-D17-SDK-042"
-          ],
-          "status": "OPEN",
-          "note": "The pinned SDK knowledge graph preserves code-origin Protector penalty 30% and wiki-origin Protector penalty 60% for the same subject. Both source-specific claims remain open; no source is selected as the winner."
-        }
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-008",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-044",
-        "domain": "formulas-and-calculations",
-        "subject": "thorns.protectorLabResearchIndex",
-        "claim": "The pinned TheTowerSDK model records `thorns.protectorLabResearchIndex` = `123`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000098-assertion-008 records thorns.protectorLabResearchIndex=123. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000098-assertion-009",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-045",
-        "domain": "formulas-and-calculations",
-        "subject": "thorns.bossBreakpointPercent",
-        "claim": "The pinned TheTowerSDK model records `thorns.bossBreakpointPercent` = `67`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000098-assertion-009 records thorns.bossBreakpointPercent=67. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000100-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-046",
-        "domain": "formulas-and-calculations",
-        "subject": "health.workshopMaxLevel",
-        "claim": "The pinned TheTowerSDK model records `health.workshopMaxLevel` = `6000`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000100-assertion-001 records health.workshopMaxLevel=6000. Raw origin=code; raw source reference=thetowersdk/data WORKSHOP_DATA; verifiedAt=2026-08-17; readAgainstVersion v28.3.0; assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000100-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-047",
-        "domain": "formulas-and-calculations",
-        "subject": "health.workshopRowCount",
-        "claim": "The pinned TheTowerSDK model records `health.workshopRowCount` = `6001`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000100-assertion-002 records health.workshopRowCount=6001. Raw origin=code; raw source reference=thetowersdk/data WORKSHOP_DATA; verifiedAt=2026-08-17; readAgainstVersion v28.3.0; assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000100-assertion-003",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-048",
-        "domain": "formulas-and-calculations",
-        "subject": "health.workshopLevel0Value",
-        "claim": "The pinned TheTowerSDK model records `health.workshopLevel0Value` = `5`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000100-assertion-003 records health.workshopLevel0Value=5. Raw origin=code; raw source reference=thetowersdk/data WORKSHOP_DATA; verifiedAt=2026-08-17; readAgainstVersion v28.3.0; assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000101-assertion-001",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-049",
-        "domain": "formulas-and-calculations",
-        "subject": "attackSpeed.workshopBase",
-        "claim": "The pinned TheTowerSDK model records `attackSpeed.workshopBase` = `1`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000101-assertion-001 records attackSpeed.workshopBase=1. Raw origin=game; raw source reference=WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs; verifiedAt=2026-08-20; readAgainstVersion v28.3.0; assertion-level sourceVerification=verified_here; source-node verification=verified_here. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
-        "relationships": []
-      }
-    },
-    {
-      "stagingRecordId": "sdk-graph-node-000101-assertion-002",
-      "decision": "APPROVE",
-      "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
-      "canonical": {
-        "claimId": "CLM-D17-SDK-050",
-        "domain": "formulas-and-calculations",
-        "subject": "attackSpeed.workshopStep",
-        "claim": "The pinned TheTowerSDK model records `attackSpeed.workshopStep` = `0.05`.",
-        "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
-        "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000101-assertion-002 records attackSpeed.workshopStep=0.05. Raw origin=game; raw source reference=WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs; verifiedAt=2026-08-20; readAgainstVersion v28.3.0; assertion-level sourceVerification=verified_here; source-node verification=verified_here. This claim preserves the SDK assertion, not independent live-game verification.",
-        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
-        "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
-        "publicationDate": null,
-        "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
-          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
-        ],
-        "limitations": [
-          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
-        ],
-        "relatedClaims": [],
         "relationships": []
       }
     }
   ],
-  "note": "Corrected archive superseding domain-17-formulas-01-2026-12-01.json: removed two duplicate staging decisions for sdk-graph-node-000092-assertion-001/002 and normalized canonical claim IDs."
+  "note": "Prepared from the correct staged assertion IDs and exact pinned SDK source context. This batch is staged for the existing controlled-import workflow; it is not a canonical publisher preview and does not claim publication or persistence."
 }
