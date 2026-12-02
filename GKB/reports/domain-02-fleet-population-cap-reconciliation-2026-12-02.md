@@ -150,7 +150,7 @@ The existing GRE-to-GKB review requirements remain in force. The pinned D02 publ
 
 ## Validation and persistence
 
-- File scope: one new report under GKB/reports/.
+- File scope: one existing audit report updated with a V29 Tournament-mode addendum.
 - Canonical claim files changed: 0.
 - Canonical claim growth: 0.
 - Canonical publisher: not run.
