@@ -1,0 +1,106 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-02T07:37:45.623Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 4,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D19-GRE-001",
+      "domain": "game-version-history",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-version-history/claims/CLM-D19-GRE-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D19-GRE-001",
+        "domainCandidates": [
+          "game-version-history"
+        ],
+        "subject": "versionHistory.metadataInventory",
+        "claim": "The pinned GRE Version History export contains 23 type records, 1,072 fields, 2,127 methods, and 956 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-version-history": "664394fec15cc48edb4c40728a79c8b1a7619116851a670087c3a0e5f6a0ee3c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D19-GRE-002",
+      "domain": "game-version-history",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-version-history/claims/CLM-D19-GRE-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D19-GRE-002",
+        "domainCandidates": [
+          "game-version-history"
+        ],
+        "subject": "saveLoad.versionDataDeclarations",
+        "claim": "The GRE export declares SaveLoad (#881) with decoded constant candidates VERSION_NUMBER=1301, VERSION_UPDATE_NOTES=642, CURRENT_DATA_VERSION=35, and BETA_BOT_PRESET_INDEX=3, alongside save/load, migration, and sanitization method declarations.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-version-history": "fe84f83c36fed11258e4782eac40b247e36aa3176791b502614b15108394e418"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D19-GRE-003",
+      "domain": "game-version-history",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-version-history/claims/CLM-D19-GRE-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D19-GRE-003",
+        "domainCandidates": [
+          "game-version-history"
+        ],
+        "subject": "versionLockManager.declaredInterface",
+        "claim": "The GRE export declares VersionLockManager (#1108) with 12 fields, 23 methods, and 7 properties, including interfaces for remote/current minimum version, latest version, force-lock state, update availability, version-lock decisions, update popups, and store-page navigation.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-version-history": "9aa4f8bd79300932941b99a0d95454396746d03b354ae04f74416b9473b383e1"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D19-GRE-004",
+      "domain": "game-version-history",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/game-version-history/claims/CLM-D19-GRE-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D19-GRE-004",
+        "domainCandidates": [
+          "game-version-history"
+        ],
+        "subject": "saveType.enumMetadataCandidates",
+        "claim": "The GRE export declares SaveType (#872) with decoded enum candidates Normal=0, IgnoreCloud=1, IgnoreCloudIfTimer=2, ForceLocalToCloud=3, and LastSave=4.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "game-version-history": "a5e8d54af46d3107daeed2692ac754678c87a4c70b695cedc58877cda8bdd4b2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    }
+  ]
+}
