@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
   "formatVersion": 1,
-  "domain": "experimental-and-community-knowledge",
+  "domain": "formulas-and-calculations",
   "sdk": {
     "package": "thetowersdk",
     "version": "0.14.1",
@@ -14,663 +14,833 @@
     "packageVersion": "0.14.1",
     "graphArtifactRun": 46086705620,
     "graphSnapshot": "SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0",
-    "communityGuide": "Dissonance (v28.0.3) by NanaSeiYuri; verifiedAt 2026-08-26",
     "sourceFiles": [
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts",
-      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts"
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/damage.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/damage-reduction.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/tower-fire.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/workshop/defense-stats.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/effective-paths-formula.test.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-caps-agree.test.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/workshop-damage.test.ts"
     ]
   },
   "reconciliation": {
-    "sourceAssertions": 20,
-    "approvedNew": 20,
+    "sourceAssertions": 25,
+    "approvedNew": 25,
     "deferred": 0,
     "exactDuplicate": 0,
-    "conflict": 0,
-    "internalWordingMismatch": 2
+    "sameSubjectReview": 0,
+    "conflictRecords": 0,
+    "duplicateStagingDecisionsRemoved": 2
   },
   "decisions": [
     {
-      "stagingRecordId": "sdk-graph-node-000234-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000094-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-001",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.typeCount",
-        "claim": "The pinned SDK Dissonance model represents four selectable dissonance types: Attack, Defense, Utility, and Ultimate Weapon.",
+        "claimId": "CLM-D17-SDK-026",
+        "domain": "formulas-and-calculations",
+        "subject": "lifesteal.independentOfMaxHealth",
+        "claim": "The pinned TheTowerSDK model records `lifesteal.independentOfMaxHealth` = `true`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records typeCount=4; source origin=code; source ref=SDK reference model; verifiedAt=2026-10-15.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000094-assertion-003 records lifesteal.independentOfMaxHealth=true. Raw origin=wiki; raw source reference=Lifesteal; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is the SDK model's selectable-type count; the None enum member is counted separately."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000234-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-002",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.noneEnumValue",
-        "claim": "The pinned SDK Dissonance enum assigns value 0 to `None`, before the four selectable types.",
+        "claimId": "CLM-D17-SDK-027",
+        "domain": "formulas-and-calculations",
+        "subject": "wall.rebuildFloorSeconds",
+        "claim": "The pinned TheTowerSDK model records `wall.rebuildFloorSeconds` = `150`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records noneEnumValue=0; source origin=code; source ref=SDK reference model; verifiedAt=2026-10-15.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000095-assertion-002 records wall.rebuildFloorSeconds=150. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "The value is an SDK enum declaration and is not independently verified against the live game."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000234-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-003",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.echoLabCount",
-        "claim": "The pinned SDK lab catalog contains four Dissonant Echo lab entries.",
+        "claimId": "CLM-D17-SDK-028",
+        "domain": "formulas-and-calculations",
+        "subject": "shockwave.frequencyFloorSeconds",
+        "claim": "The pinned TheTowerSDK model records `shockwave.frequencyFloorSeconds` = `7`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records echoLabCount=4; source origin=code; source ref=LAB_CATALOG dissonant_echo_*; verifiedAt=2026-08-18.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000095-assertion-003 records shockwave.frequencyFloorSeconds=7. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is a count from the pinned SDK lab catalog, not independent live-game verification."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000234-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-004",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.unlockTier",
-        "claim": "The pinned SDK's community-guide source records Dissonance unlocking at Tier 4.",
+        "claimId": "CLM-D17-SDK-029",
+        "domain": "formulas-and-calculations",
+        "subject": "thorns.hardCap",
+        "claim": "The pinned TheTowerSDK model records `thorns.hardCap` = `0.99`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records unlockTier=4; source origin=wiki; source ref=The Tower: Early Game Tower Guide (community, 2026-08); verifiedAt=2026-08-18.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000095-assertion-004 records thorns.hardCap=0.99. Raw origin=wiki; raw source reference=Thorn Damage; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This unlock condition is community-guide-derived and remains EXTERNAL-UNVERIFIED."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000234-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-005",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.unlockWave",
-        "claim": "The pinned SDK's community-guide source records Dissonance unlocking at Wave 90.",
+        "claimId": "CLM-D17-SDK-030",
+        "domain": "formulas-and-calculations",
+        "subject": "thorns.hardCapVsBoss",
+        "claim": "The pinned TheTowerSDK model records `thorns.hardCapVsBoss` = `0.495`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records unlockWave=90; source origin=wiki; source ref=The Tower: Early Game Tower Guide (community, 2026-08); verifiedAt=2026-08-18.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000095-assertion-005 records thorns.hardCapVsBoss=0.495. Raw origin=wiki; raw source reference=Thorn Damage; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This unlock condition is community-guide-derived and remains EXTERNAL-UNVERIFIED."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000235-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-006",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-006",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.boost.exponent",
-        "claim": "The pinned SDK Dissonance boost curve uses an exponent of 1.75.",
+        "claimId": "CLM-D17-SDK-031",
+        "domain": "formulas-and-calculations",
+        "subject": "orb.maxTotal",
+        "claim": "The pinned TheTowerSDK model records `orb.maxTotal` = `14`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records exponent=1.75; source origin=code; source ref=SDK reference model; verifiedAt=2026-10-15.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000095-assertion-006 records orb.maxTotal=14. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is the exponent in the SDK model's per-tier boost curve, not an independently verified live-game formula."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000235-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-007",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "CONFLICTING SOURCE ASSERTION — publish only as EXPLICIT CONFLICTING, preserving both source values and context.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-007",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.boost.maxTierIndex",
-        "claim": "The pinned SDK Dissonance boost model uses 25 as its maximum accepted tier index boundary.",
+        "claimId": "CLM-D17-SDK-032",
+        "domain": "formulas-and-calculations",
+        "subject": "freeUpgradeChance.hardCap",
+        "claim": "The pinned SDK hard-cap node records freeUpgradeChance.hardCap=0.9075, while the same node's summary explicitly warns that free-upgrade chance is not a hard cap; preserve this internal contradiction without selecting a winner.",
         "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "verificationStatus": "CONFLICTING",
         "applicableGameVersion": null,
-        "evidence": "The assertion records maxTierIndex=25; source origin=code; source ref=SDK reference model; verifiedAt=2026-10-15.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000095-assertion-007 records freeUpgradeChance.hardCap=0.9075. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is an index boundary in the SDK lookup, not a statement that the game has 25 Dissonance tiers."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior.",
+          "The SDK assertion and its parent-node summary contradict each other on whether this value is a hard cap."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000235-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-008",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-008",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.boost.capWave",
-        "claim": "The pinned SDK Dissonance boost model caps wave progress at Wave 5,000.",
+        "claimId": "CLM-D17-SDK-033",
+        "domain": "formulas-and-calculations",
+        "subject": "orb.maxClockwise",
+        "claim": "The pinned TheTowerSDK model records `orb.maxClockwise` = `11`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records capWave=5000; source origin=wiki; source ref=The Tower: Early Game Tower Guide (community, 2026-08); verifiedAt=2026-08-18. The SDK's community-sheet regression test also checks that the maximum is reached at 5,000 waves.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000095-assertion-008 records orb.maxClockwise=11. Raw origin=wiki; raw source reference=Orbs; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This cap is community-guide-derived and cross-checked by the SDK test against the Dissonance v28.0.3 sheet; it remains EXTERNAL-UNVERIFIED."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000236-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-009",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-009",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.Attack.boostsStat",
-        "claim": "The pinned SDK maps the Attack Dissonance type to a damage boost.",
+        "claimId": "CLM-D17-SDK-034",
+        "domain": "formulas-and-calculations",
+        "subject": "orb.maxCounterClockwise",
+        "claim": "The pinned TheTowerSDK model records `orb.maxCounterClockwise` = `3`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records boostsStat=damage for Attack; source origin=code; source ref=DISSONANCE_TRADE; verifiedAt=2026-10-15.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000095-assertion-009 records orb.maxCounterClockwise=3. Raw origin=wiki; raw source reference=Orbs; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This describes the SDK's type-to-stat mapping."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000236-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000095-assertion-010",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-010",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.Defense.boostsStat",
-        "claim": "The pinned SDK maps the Defense Dissonance type to a health boost.",
+        "claimId": "CLM-D17-SDK-035",
+        "domain": "formulas-and-calculations",
+        "subject": "tower.maxGameSpeed",
+        "claim": "The pinned TheTowerSDK model records `tower.maxGameSpeed` = `6.25`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records boostsStat=health for Defense; source origin=code; source ref=DISSONANCE_TRADE; verifiedAt=2026-10-15.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000095-assertion-010 records tower.maxGameSpeed=6.25. Raw origin=wiki; raw source reference=Game Speed; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This describes the SDK's type-to-stat mapping."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000236-assertion-003",
+      "stagingRecordId": "sdk-graph-node-000096-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-011",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.Utility.boostsStat",
-        "claim": "The pinned SDK maps the Utility Dissonance type to a coin boost.",
+        "claimId": "CLM-D17-SDK-036",
+        "domain": "formulas-and-calculations",
+        "subject": "effectiveHp.formulaDividesByOneMinusDefense",
+        "claim": "The pinned TheTowerSDK model records `effectiveHp.formulaDividesByOneMinusDefense` = `true`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records boostsStat=coin for Utility; source origin=code; source ref=DISSONANCE_TRADE; verifiedAt=2026-10-15.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000096-assertion-002 records effectiveHp.formulaDividesByOneMinusDefense=true. Raw origin=wiki; raw source reference=Health; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/effective-paths-formula.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This describes the SDK's type-to-stat mapping."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000236-assertion-004",
+      "stagingRecordId": "sdk-graph-node-000098-assertion-001",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-012",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.UltimateWeapon.boostsStat",
-        "claim": "The pinned SDK maps the Ultimate Weapon Dissonance type to an Ultimate Weapon damage boost.",
+        "claimId": "CLM-D17-SDK-037",
+        "domain": "formulas-and-calculations",
+        "subject": "thorns.scalesOffMaxHealth",
+        "claim": "The pinned TheTowerSDK model records `thorns.scalesOffMaxHealth` = `true`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records boostsStat=ultimateWeaponDamage for UltimateWeapon; source origin=code; source ref=DISSONANCE_TRADE; verifiedAt=2026-10-15.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000098-assertion-001 records thorns.scalesOffMaxHealth=true. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This describes the SDK's type-to-stat mapping."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000236-assertion-005",
+      "stagingRecordId": "sdk-graph-node-000098-assertion-002",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-013",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.Attack.echoResearchIndex",
-        "claim": "The pinned SDK maps the Attack Dissonant Echo lab to research index 239.",
+        "claimId": "CLM-D17-SDK-038",
+        "domain": "formulas-and-calculations",
+        "subject": "thorns.bossMultiplier",
+        "claim": "The pinned TheTowerSDK model records `thorns.bossMultiplier` = `0.5`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records echoResearchIndex=239 for Attack; source origin=code; source ref=DISSONANCE_ECHO_RESEARCH_INDEX; verifiedAt=2026-10-15.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000098-assertion-002 records thorns.bossMultiplier=0.5. Raw origin=wiki; raw source reference=Thorn Damage; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is the SDK's research-index mapping and remains external-unverified."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000236-assertion-006",
+      "stagingRecordId": "sdk-graph-node-000098-assertion-003",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-014",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.Defense.echoResearchIndex",
-        "claim": "The pinned SDK maps the Defense Dissonant Echo lab to research index 240.",
+        "claimId": "CLM-D17-SDK-039",
+        "domain": "formulas-and-calculations",
+        "subject": "thorns.breakpointCount",
+        "claim": "The pinned TheTowerSDK model records `thorns.breakpointCount` = `9`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records echoResearchIndex=240 for Defense; source origin=code; source ref=DISSONANCE_ECHO_RESEARCH_INDEX; verifiedAt=2026-10-15.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000098-assertion-003 records thorns.breakpointCount=9. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is the SDK's research-index mapping and remains external-unverified."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000236-assertion-007",
+      "stagingRecordId": "sdk-graph-node-000098-assertion-004",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-015",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.Utility.echoResearchIndex",
-        "claim": "The pinned SDK maps the Utility Dissonant Echo lab to research index 238.",
+        "claimId": "CLM-D17-SDK-040",
+        "domain": "formulas-and-calculations",
+        "subject": "thorns.killRequiresExceedingMaxHealth",
+        "claim": "The pinned TheTowerSDK model records `thorns.killRequiresExceedingMaxHealth` = `true`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records echoResearchIndex=238 for Utility; source origin=code; source ref=DISSONANCE_ECHO_RESEARCH_INDEX; verifiedAt=2026-10-15.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000098-assertion-004 records thorns.killRequiresExceedingMaxHealth=true. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is the SDK's research-index mapping and remains external-unverified."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000236-assertion-008",
+      "stagingRecordId": "sdk-graph-node-000098-assertion-005",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-016",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.UltimateWeapon.echoResearchIndex",
-        "claim": "The pinned SDK maps the Ultimate Weapon Dissonant Echo lab to research index 241.",
+        "claimId": "CLM-D17-SDK-041",
+        "domain": "formulas-and-calculations",
+        "subject": "thorns.resistanceConditionIndex",
+        "claim": "The pinned TheTowerSDK model records `thorns.resistanceConditionIndex` = `2`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records echoResearchIndex=241 for UltimateWeapon; source origin=code; source ref=DISSONANCE_ECHO_RESEARCH_INDEX; verifiedAt=2026-10-15.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000098-assertion-005 records thorns.resistanceConditionIndex=2. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is the SDK's research-index mapping and remains external-unverified."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000236-assertion-009",
+      "stagingRecordId": "sdk-graph-node-000098-assertion-006",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "CONFLICTING SOURCE ASSERTION — publish only as EXPLICIT CONFLICTING, preserving both source values and context.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-017",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.echo.benefitPerLevel",
-        "claim": "The pinned SDK Dissonant Echo model adds 0.005 (0.5%) benefit per lab level.",
+        "claimId": "CLM-D17-SDK-042",
+        "domain": "formulas-and-calculations",
+        "subject": "thorns.protectorPenaltyPercent",
+        "claim": "The pinned SDK's code-origin Thorns assertion records a Protector penalty of 30%. The same node also carries a wiki-origin value of 60%; this record preserves the code-origin value as conflicting evidence, not as a selected winner.",
         "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "verificationStatus": "CONFLICTING",
         "applicableGameVersion": null,
-        "evidence": "The assertion records benefitPerLevel=0.005; source origin=code; source ref=LAB_CATALOG dissonant_echo_*; verifiedAt=2026-08-18.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000098-assertion-006 records thorns.protectorPenaltyPercent=30. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is the SDK's lab catalog value; level-zero handling is described separately in the source code."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior.",
+          "A separate wiki-origin assertion in the same SDK node records 60%; both values are retained as CONFLICTING."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000236-assertion-010",
+      "stagingRecordId": "sdk-graph-node-000098-assertion-007",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "CONFLICTING SOURCE ASSERTION — publish only as EXPLICIT CONFLICTING, preserving both source values and context.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-018",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.echo.maxBenefit",
-        "claim": "The pinned SDK Dissonant Echo model caps the lab benefit at 0.105 (10.5%).",
+        "claimId": "CLM-D17-SDK-043",
+        "domain": "formulas-and-calculations",
+        "subject": "thorns.protectorPenaltyPercent",
+        "claim": "The pinned SDK's wiki-origin Thorns assertion records a Protector penalty of 60%. The same node also carries a code-origin value of 30%; this record preserves the wiki-origin value as conflicting evidence, not as a selected winner.",
         "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "verificationStatus": "CONFLICTING",
         "applicableGameVersion": null,
-        "evidence": "The assertion records maxBenefit=0.105; source origin=code; source ref=LAB_CATALOG dissonant_echo_*; verifiedAt=2026-08-18. The community-sheet regression test checks the maximum echo value at lab level 20.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000098-assertion-007 records thorns.protectorPenaltyPercent=60. Raw origin=wiki; raw source reference=Thorn Damage; verifiedAt=2026-08-16; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "This is the SDK's catalog-derived maximum and remains EXTERNAL-UNVERIFIED."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior.",
+          "A separate code-origin assertion in the same SDK node records 30%; both values are retained as CONFLICTING."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000237-assertion-001",
+      "stagingRecordId": "sdk-graph-node-000098-assertion-008",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-019",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.echoTierRange.includesTiersAbove",
-        "claim": "The pinned SDK Dissonant Echo model includes progress from tiers above the tier currently being evaluated.",
+        "claimId": "CLM-D17-SDK-044",
+        "domain": "formulas-and-calculations",
+        "subject": "thorns.protectorLabResearchIndex",
+        "claim": "The pinned TheTowerSDK model records `thorns.protectorLabResearchIndex` = `123`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records includesTiersAbove=true; source origin=code; source ref=SDK reference model; verifiedAt=2026-10-15.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000098-assertion-008 records thorns.protectorLabResearchIndex=123. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "The `dissonance.echo` summary says lower tiers, while the echo-tier-range disambiguation and code model say all other tiers, including higher tiers. Preserve this wording discrepancy; do not infer a lower-tier-only rule."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     },
     {
-      "stagingRecordId": "sdk-graph-node-000237-assertion-002",
+      "stagingRecordId": "sdk-graph-node-000098-assertion-009",
       "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
       "reviewedAt": "2026-12-01",
-      "note": "NEW_CANDIDATE — distinct Dissonance mechanic/community-sheet assertion; preserve SDK and community provenance and EXTERNAL-UNVERIFIED status.",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
       "canonical": {
-        "claimId": "CLM-D20-SDK-020",
-        "domain": "experimental-and-community-knowledge",
-        "subject": "dissonance.echoTierRange.includesCurrentTier",
-        "claim": "The pinned SDK Dissonant Echo model excludes the current tier from its own Echo calculation.",
+        "claimId": "CLM-D17-SDK-045",
+        "domain": "formulas-and-calculations",
+        "subject": "thorns.bossBreakpointPercent",
+        "claim": "The pinned TheTowerSDK model records `thorns.bossBreakpointPercent` = `67`.",
         "classification": "OBJECTIVE",
         "verificationStatus": "EXTERNAL-UNVERIFIED",
         "applicableGameVersion": null,
-        "evidence": "The assertion records includesCurrentTier=false; source origin=code; source ref=SDK reference model; verifiedAt=2026-10-15. The community-sheet regression test checks that the tier being played is excluded from its own Echo.",
-        "sourceName": "TheTowerSDK 0.14.1 — Dissonance mechanics and community-sheet cross-check",
+        "evidence": "SDK assertion sdk-graph-node-000098-assertion-009 records thorns.bossBreakpointPercent=67. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
         "sourceType": "OTHER",
-        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/dissonance.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ehp-model.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/dissonance-matches-the-community-sheet.test.ts",
-        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; community guide Dissonance (v28.0.3), author NanaSeiYuri, verifiedAt 2026-08-26; no applicableGameVersion assigned.",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/combat/thorns.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/tower-thorns.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned Dissonance model, lab catalog, and community-guide cross-check.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; the community sheet is titled Dissonance (v28.0.3) and was recorded as verifiedAt 2026-08-26.",
-          "SDK code and community-source labels are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
         ],
         "limitations": [
-          "The SDK's summary/disambiguation wording is inconsistent about lower versus higher tiers; the code assertion and test support exclusion of the current tier, not a lower-tier-only cutoff."
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000100-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D17-SDK-046",
+        "domain": "formulas-and-calculations",
+        "subject": "health.workshopMaxLevel",
+        "claim": "The pinned TheTowerSDK model records `health.workshopMaxLevel` = `6000`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000100-assertion-001 records health.workshopMaxLevel=6000. Raw origin=code; raw source reference=thetowersdk/data WORKSHOP_DATA; verifiedAt=2026-08-17; readAgainstVersion v28.3.0; assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000100-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D17-SDK-047",
+        "domain": "formulas-and-calculations",
+        "subject": "health.workshopRowCount",
+        "claim": "The pinned TheTowerSDK model records `health.workshopRowCount` = `6001`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000100-assertion-002 records health.workshopRowCount=6001. Raw origin=code; raw source reference=thetowersdk/data WORKSHOP_DATA; verifiedAt=2026-08-17; readAgainstVersion v28.3.0; assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000100-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D17-SDK-048",
+        "domain": "formulas-and-calculations",
+        "subject": "health.workshopLevel0Value",
+        "claim": "The pinned TheTowerSDK model records `health.workshopLevel0Value` = `5`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000100-assertion-003 records health.workshopLevel0Value=5. Raw origin=code; raw source reference=thetowersdk/data WORKSHOP_DATA; verifiedAt=2026-08-17; readAgainstVersion v28.3.0; assertion-level sourceVerification=unspecified; source-node verification=verified_here. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D17-SDK-049",
+        "domain": "formulas-and-calculations",
+        "subject": "attackSpeed.workshopBase",
+        "claim": "The pinned TheTowerSDK model records `attackSpeed.workshopBase` = `1`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000101-assertion-001 records attackSpeed.workshopBase=1. Raw origin=game; raw source reference=WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs; verifiedAt=2026-08-20; readAgainstVersion v28.3.0; assertion-level sourceVerification=verified_here; source-node verification=verified_here. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000101-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct formula/stat assertion; retain EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D17-SDK-050",
+        "domain": "formulas-and-calculations",
+        "subject": "attackSpeed.workshopStep",
+        "claim": "The pinned TheTowerSDK model records `attackSpeed.workshopStep` = `0.05`.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000101-assertion-002 records attackSpeed.workshopStep=0.05. Raw origin=game; raw source reference=WORKSHOP_DATA (extracted workshop table), verified by scripts/acs/verify-tower-claims.mjs; verifiedAt=2026-08-20; readAgainstVersion v28.3.0; assertion-level sourceVerification=verified_here; source-node verification=verified_here. This claim preserves the SDK assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This is a source-attributed SDK assertion; it does not independently establish current live-game behavior."
         ],
         "relatedClaims": [],
         "relationships": []
       }
     }
-  ]
+  ],
+  "note": "Corrected archive superseding domain-17-formulas-01-2026-12-01.json: removed two duplicate staging decisions for sdk-graph-node-000092-assertion-001/002 and normalized canonical claim IDs."
 }
