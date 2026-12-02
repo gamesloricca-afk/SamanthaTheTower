@@ -1,0 +1,704 @@
+{
+  "format": "SAMANTHA_GKB_REVIEW_QUEUE",
+  "formatVersion": 1,
+  "records": [
+    {
+      "stagingRecordId": "GRE-441f4499ba7a5698b4a900dd",
+      "recordKind": "GRE_CLAIM",
+      "sourceSubject": "`economy.metadataInventory`",
+      "sourcePredicate": null,
+      "sourceValue": "The pinned GRE Economy and Progression export contains 137 type records, 3,001 fields, 3,363 methods, and 1,160 properties.",
+      "sourceVerification": "VERIFIED",
+      "decision": "PENDING",
+      "canonical": null,
+      "sourceContext": {
+        "recordKind": "GRE_CLAIM",
+        "sourceClaimId": "CLM-D16-GRE-001",
+        "domainSourceLabel": "`16 — Economy and Progression`",
+        "domainCandidate": "economy-and-progression",
+        "domainCandidates": [
+          "economy-and-progression"
+        ],
+        "domainLabel": "16 Economy and Progression",
+        "subject": "`economy.metadataInventory`",
+        "claimText": "The pinned GRE Economy and Progression export contains 137 type records, 3,001 fields, 3,363 methods, and 1,160 properties.",
+        "classificationCandidate": "OBJECTIVE",
+        "sourceVerificationLabel": "VERIFIED",
+        "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+        "reviewStatus": "PENDING_REVIEW",
+        "sourceGameVersion": "UNKNOWN",
+        "sourceSdkVersion": null,
+        "sourceMetadataVersion": null,
+        "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+        "sourcePublicationDate": null,
+        "sourceAccessDate": "`2026-12-02`",
+        "sourceReferences": [
+          "SRC-GRE-METADATA-V39"
+        ],
+        "evidence": [
+          "The JSON export declares 137 type indices and contains the corresponding type records.",
+          "The complete structural audit tabulates 137 type records, 3,001 fields, 3,363 methods, and 1,160 properties.",
+          "JSON blob SHA: `d8aec98a2202730a667668940c1e7f090c016466`.",
+          "Inspected TestAccount commit: `d1918c66c4a2d88656800515ef648124816680ec`."
+        ],
+        "relatedSourceClaimIds": [],
+        "sourceConflictIds": [],
+        "limitations": [
+          "VERIFIED applies only to the inventory of the pinned metadata export, not to in-game behavior.",
+          "The export does not include method bodies or IL.",
+          "The inventory includes shared and compiler-generated types; it is not a count of independent Economy and Progression gameplay systems.",
+          "Metadata format v39 is not a verified game release/build."
+        ],
+        "unknownMetadataFields": [],
+        "sourceRecord": {
+          "relativePath": "claims/CLM-D16-GRE-001-economy-metadata-inventory.md",
+          "rawMarkdown": "# Claim — CLM-D16-GRE-001\n\n- Claim ID: `CLM-D16-GRE-001`\n- Domain: `16 — Economy and Progression`\n- Subject: `economy.metadataInventory`\n- Claim type: OBJECTIVE\n- Verification status: VERIFIED\n- Game version/build: UNKNOWN\n- Source ID: `SRC-GRE-METADATA-V39`\n- Source ref: `GRE/2/16_economy_progression.json`; `GRE/2/16_economy_progression.md`; `GRE/AUDIT/33_domain_16_economy_progression_complete_structural_audit.md`\n- Source version/ref: `Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`\n- Access date: `2026-12-02`\n\n## Claim content\n\nThe pinned GRE Economy and Progression export contains 137 type records, 3,001 fields, 3,363 methods, and 1,160 properties.\n\n## Evidence\n\n- The JSON export declares 137 type indices and contains the corresponding type records.\n- The complete structural audit tabulates 137 type records, 3,001 fields, 3,363 methods, and 1,160 properties.\n- JSON blob SHA: `d8aec98a2202730a667668940c1e7f090c016466`.\n- Inspected TestAccount commit: `d1918c66c4a2d88656800515ef648124816680ec`.\n\n## Limitations\n\n- VERIFIED applies only to the inventory of the pinned metadata export, not to in-game behavior.\n- The export does not include method bodies or IL.\n- The inventory includes shared and compiler-generated types; it is not a count of independent Economy and Progression gameplay systems.\n- Metadata format v39 is not a verified game release/build.\n",
+          "parsedFields": {
+            "claimId": "CLM-D16-GRE-001",
+            "sourceDomain": "`16 — Economy and Progression`",
+            "claimType": "OBJECTIVE",
+            "sourceVerificationLabel": "VERIFIED",
+            "gameVersion": "UNKNOWN",
+            "sdkVersion": null,
+            "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+            "metadataVersion": null,
+            "publicationDate": null,
+            "accessDate": "`2026-12-02`"
+          }
+        },
+        "unresolvedSourceReferences": [],
+        "resolvedSources": [
+          {
+            "sourceId": "SRC-GRE-METADATA-V39",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 16 Economy and Progression",
+            "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+            "unknownMetadataFields": [],
+            "sourceType": "UNKNOWN",
+            "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/16_economy_progression.json",
+            "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+            "metadataFormatVersion": "v39",
+            "branchRef": "`TestAccount`",
+            "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+            "publicationDate": null,
+            "retrievedAt": "`2026-12-02`",
+            "gameVersion": "UNKNOWN",
+            "license": null,
+            "limitations": [],
+            "sourceRecord": {
+              "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+              "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 16 Economy and Progression\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 16 Economy and Progression\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/16_economy_progression.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/16_economy_progression.json` (blob SHA `d8aec98a2202730a667668940c1e7f090c016466`)\n  - `GRE/2/16_economy_progression.md` (blob SHA `6fd94cdfa4966975440c81fdffade89461ba66ed`)\n  - `GRE/AUDIT/33_domain_16_economy_progression_complete_structural_audit.md` (blob SHA `05c54e9c04ca3dcf49713e8fdd42b6379660c910`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: `2026-12-02`\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned.\n\n## What this source supports\n\n- Exact type, field, method, property, metadata-index, token, and available signature declarations in the pinned Economy and Progression JSON export.\n- The decoded candidate labels and raw values recorded in the export and companion index.\n- The structural relationships explicitly encoded in the export.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- Runtime execution order, income formulas, reward rules, currency persistence, or purchase behavior inferred from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate values as verified gameplay values.\n- Treating overlapping shared types in other domain exports as independent corroboration.\n"
+            }
+          }
+        ],
+        "sourceSnapshot": {
+          "repository": "gamesloricca-afk/SamanthaTheTower",
+          "branch": "TestAccount",
+          "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "relativePath": "claims/CLM-D16-GRE-001-economy-metadata-inventory.md",
+          "retrievedAt": "2026-12-02"
+        },
+        "stagingId": "GRE-441f4499ba7a5698b4a900dd",
+        "stagingStatus": "PENDING_REVIEW",
+        "resolvedConflicts": [],
+        "preIngestionMatch": {
+          "incomingId": "CLM-D16-GRE-001",
+          "domainCandidates": [
+            "economy-and-progression"
+          ],
+          "subject": "`economy.metadataInventory`",
+          "claim": "The pinned GRE Economy and Progression export contains 137 type records, 3,001 fields, 3,363 methods, and 1,160 properties.",
+          "applicableGameVersion": null,
+          "fingerprintByDomain": {
+            "economy-and-progression": "757e54f2a8b70557a81f0edf5224e4ae228993ca46d8fd394a3a7b745897fe74"
+          },
+          "classification": "NEW_CANDIDATE",
+          "action": "STAGE_AS_NEW",
+          "matches": [],
+          "candidateComparisons": 54
+        }
+      }
+    },
+    {
+      "stagingRecordId": "GRE-9569c4da8c2590fb529dd9cc",
+      "recordKind": "GRE_CLAIM",
+      "sourceSubject": "`economy.currencyTypeEnum`",
+      "sourcePredicate": null,
+      "sourceValue": "The GRE export declares `CurrencyType` (#229) with 13 fields: one enum backing field and 12 named currency candidates, with decoded candidate values `None=0`, `Coin=1`, `Gem=2`, `Stone=3`, `Medal=4`, `Ticket=5`, `Ad=6`, `ModuleTicket=7`, `Cell=8`, `Key=9`, `Tokens=10`, and `Bits=11`.",
+      "sourceVerification": "EXTERNAL-UNVERIFIED",
+      "decision": "PENDING",
+      "canonical": null,
+      "sourceContext": {
+        "recordKind": "GRE_CLAIM",
+        "sourceClaimId": "CLM-D16-GRE-002",
+        "domainSourceLabel": "`16 — Economy and Progression`",
+        "domainCandidate": "economy-and-progression",
+        "domainCandidates": [
+          "economy-and-progression"
+        ],
+        "domainLabel": "16 Economy and Progression",
+        "subject": "`economy.currencyTypeEnum`",
+        "claimText": "The GRE export declares `CurrencyType` (#229) with 13 fields: one enum backing field and 12 named currency candidates, with decoded candidate values `None=0`, `Coin=1`, `Gem=2`, `Stone=3`, `Medal=4`, `Ticket=5`, `Ad=6`, `ModuleTicket=7`, `Cell=8`, `Key=9`, `Tokens=10`, and `Bits=11`.",
+        "classificationCandidate": "OBJECTIVE",
+        "sourceVerificationLabel": "EXTERNAL-UNVERIFIED",
+        "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+        "reviewStatus": "PENDING_REVIEW",
+        "sourceGameVersion": "UNKNOWN",
+        "sourceSdkVersion": null,
+        "sourceMetadataVersion": null,
+        "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+        "sourcePublicationDate": null,
+        "sourceAccessDate": "`2026-12-02`",
+        "sourceReferences": [
+          "SRC-GRE-METADATA-V39"
+        ],
+        "evidence": [
+          "The `CurrencyType` (#229) type record has 13 fields.",
+          "The companion index records the 12 named entries and decoded candidate values 0–11.",
+          "JSON blob SHA: `d8aec98a2202730a667668940c1e7f090c016466`."
+        ],
+        "relatedSourceClaimIds": [
+          "CLM-D16-SDK-048"
+        ],
+        "sourceConflictIds": [],
+        "limitations": [
+          "Numeric assignments are marked `DECODED_CANDIDATE`; this preserves the decoded source representation and does not promote them to verified live-game behavior.",
+          "The SDK knowledge graph separately reports `currency.definitionCount=10` in `CLM-D16-SDK-048`. The GRE enum count and SDK definition count are retained as source-scoped observations; their scopes are not assumed equivalent and no winner is selected.",
+          "`DevPanelCurrencyTypes` (#269) is a separate development-panel declaration and is not silently merged with `CurrencyType`.",
+          "Metadata format v39 is not a verified game release/build."
+        ],
+        "unknownMetadataFields": [],
+        "sourceRecord": {
+          "relativePath": "claims/CLM-D16-GRE-002-currency-type-enum.md",
+          "rawMarkdown": "# Claim — CLM-D16-GRE-002\n\n- Claim ID: `CLM-D16-GRE-002`\n- Domain: `16 — Economy and Progression`\n- Subject: `economy.currencyTypeEnum`\n- Claim type: OBJECTIVE\n- Verification status: EXTERNAL-UNVERIFIED\n- Game version/build: UNKNOWN\n- Source ID: `SRC-GRE-METADATA-V39`\n- Source ref: `GRE/2/16_economy_progression.json`; `GRE/2/16_economy_progression.md`; `GRE/AUDIT/33_domain_16_economy_progression_complete_structural_audit.md`\n- Source version/ref: `Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`\n- Access date: `2026-12-02`\n\n## Claim content\n\nThe GRE export declares `CurrencyType` (#229) with 13 fields: one enum backing field and 12 named currency candidates, with decoded candidate values `None=0`, `Coin=1`, `Gem=2`, `Stone=3`, `Medal=4`, `Ticket=5`, `Ad=6`, `ModuleTicket=7`, `Cell=8`, `Key=9`, `Tokens=10`, and `Bits=11`.\n\n## Evidence\n\n- The `CurrencyType` (#229) type record has 13 fields.\n- The companion index records the 12 named entries and decoded candidate values 0–11.\n- JSON blob SHA: `d8aec98a2202730a667668940c1e7f090c016466`.\n\n## Limitations\n\n- Numeric assignments are marked `DECODED_CANDIDATE`; this preserves the decoded source representation and does not promote them to verified live-game behavior.\n- The SDK knowledge graph separately reports `currency.definitionCount=10` in `CLM-D16-SDK-048`. The GRE enum count and SDK definition count are retained as source-scoped observations; their scopes are not assumed equivalent and no winner is selected.\n- `DevPanelCurrencyTypes` (#269) is a separate development-panel declaration and is not silently merged with `CurrencyType`.\n- Metadata format v39 is not a verified game release/build.\n",
+          "parsedFields": {
+            "claimId": "CLM-D16-GRE-002",
+            "sourceDomain": "`16 — Economy and Progression`",
+            "claimType": "OBJECTIVE",
+            "sourceVerificationLabel": "EXTERNAL-UNVERIFIED",
+            "gameVersion": "UNKNOWN",
+            "sdkVersion": null,
+            "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+            "metadataVersion": null,
+            "publicationDate": null,
+            "accessDate": "`2026-12-02`"
+          }
+        },
+        "unresolvedSourceReferences": [],
+        "resolvedSources": [
+          {
+            "sourceId": "SRC-GRE-METADATA-V39",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 16 Economy and Progression",
+            "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+            "unknownMetadataFields": [],
+            "sourceType": "UNKNOWN",
+            "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/16_economy_progression.json",
+            "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+            "metadataFormatVersion": "v39",
+            "branchRef": "`TestAccount`",
+            "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+            "publicationDate": null,
+            "retrievedAt": "`2026-12-02`",
+            "gameVersion": "UNKNOWN",
+            "license": null,
+            "limitations": [],
+            "sourceRecord": {
+              "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+              "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 16 Economy and Progression\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 16 Economy and Progression\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/16_economy_progression.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/16_economy_progression.json` (blob SHA `d8aec98a2202730a667668940c1e7f090c016466`)\n  - `GRE/2/16_economy_progression.md` (blob SHA `6fd94cdfa4966975440c81fdffade89461ba66ed`)\n  - `GRE/AUDIT/33_domain_16_economy_progression_complete_structural_audit.md` (blob SHA `05c54e9c04ca3dcf49713e8fdd42b6379660c910`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: `2026-12-02`\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned.\n\n## What this source supports\n\n- Exact type, field, method, property, metadata-index, token, and available signature declarations in the pinned Economy and Progression JSON export.\n- The decoded candidate labels and raw values recorded in the export and companion index.\n- The structural relationships explicitly encoded in the export.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- Runtime execution order, income formulas, reward rules, currency persistence, or purchase behavior inferred from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate values as verified gameplay values.\n- Treating overlapping shared types in other domain exports as independent corroboration.\n"
+            }
+          }
+        ],
+        "sourceSnapshot": {
+          "repository": "gamesloricca-afk/SamanthaTheTower",
+          "branch": "TestAccount",
+          "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "relativePath": "claims/CLM-D16-GRE-002-currency-type-enum.md",
+          "retrievedAt": "2026-12-02"
+        },
+        "stagingId": "GRE-9569c4da8c2590fb529dd9cc",
+        "stagingStatus": "PENDING_REVIEW",
+        "resolvedConflicts": [],
+        "preIngestionMatch": {
+          "incomingId": "CLM-D16-GRE-002",
+          "domainCandidates": [
+            "economy-and-progression"
+          ],
+          "subject": "`economy.currencyTypeEnum`",
+          "claim": "The GRE export declares `CurrencyType` (#229) with 13 fields: one enum backing field and 12 named currency candidates, with decoded candidate values `None=0`, `Coin=1`, `Gem=2`, `Stone=3`, `Medal=4`, `Ticket=5`, `Ad=6`, `ModuleTicket=7`, `Cell=8`, `Key=9`, `Tokens=10`, and `Bits=11`.",
+          "applicableGameVersion": null,
+          "fingerprintByDomain": {
+            "economy-and-progression": "18d6a338d14693a4fc1dcfa783264dec4288a4ba1cdecda45b3a63ff4ea8c0a0"
+          },
+          "classification": "NEW_CANDIDATE",
+          "action": "STAGE_AS_NEW",
+          "matches": [],
+          "candidateComparisons": 12
+        }
+      }
+    },
+    {
+      "stagingRecordId": "GRE-b0e75615378947f3cf06b8ae",
+      "recordKind": "GRE_CLAIM",
+      "sourceSubject": "`economy.currencyCategoryEnum`",
+      "sourcePredicate": null,
+      "sourceValue": "The GRE export declares `CurrencyCategory` (#225) with 74 fields: one enum backing field and 73 named category candidates with decoded candidate values 0–72.\n\nThe companion index records these names and candidate values: Iap=0, Tournament=1, FreeMilestone=2, PremiumMilestone=3, Mail=4, WebstorePurchase=5, AdGemClaimFree=6, AdClaimWatched=7, StoreClaimFree=8, StoreClaimAdWatched=9, CompletedRun=10, BobClaimFree=11, EventShop=12, GuildShop=13, OfferWall=14, DailyMission=15, GuildChest=16, WorkshopRespec=17, WorkshopEnhanceRespec=18, IntroBonus=19, EventMission=20, EventBoost=21, ModuleShatter=22, SupportGift=23, ModuleUnmerge=24, BossDrop=25, EliteDrop=26, FleetsDrop=27, Fetch=28, LabUpgrade=29, Refund=30, AccountLink=31, WebstoreFreeGift=32, FreeGift=33, CalendarEventReward=34, AdClaimWatchedFallback=35, StoreClaimAdWatchedFallback=36, WorkshopUpgrade=37, WorkshopUnlock=38, BuyCardx1=39, BuyCardx10=40, BuyFeaturedModulex1=41, BuyFeaturedModulex10=42, BuyStandardModulex1=43, BuyStandardModulex10=44, LabRush=45, ModuleUpgrade=46, BuyUltimateWeapon=47, UltimateWeaponUpgrade=48, WorkshopEnhanceUpgrade=49, WorkshopEnhanceUnlock=50, LabSlotUnlock=51, CardSlotUnlock=52, ModuleSlotUnlock=53, GuardianSlotUnlock=54, UltimateWeaponPlusUpgrade=55, DailyMissionReroll=56, CardMastery=57, ModuleReroll=58, Guardian=59, ChipUpgrade=60, LabBoost=61, BotPreset=62, TowerBuddy=63, Vault=64, Synchronicity=65, GuardianPreset=66, EventRelic=67, PresetSwap=68, GuildSeasonReset=69, DevGrant=70, SaveLoaded=71, NoLog=72.",
+      "sourceVerification": "EXTERNAL-UNVERIFIED",
+      "decision": "PENDING",
+      "canonical": null,
+      "sourceContext": {
+        "recordKind": "GRE_CLAIM",
+        "sourceClaimId": "CLM-D16-GRE-003",
+        "domainSourceLabel": "`16 — Economy and Progression`",
+        "domainCandidate": "economy-and-progression",
+        "domainCandidates": [
+          "economy-and-progression"
+        ],
+        "domainLabel": "16 Economy and Progression",
+        "subject": "`economy.currencyCategoryEnum`",
+        "claimText": "The GRE export declares `CurrencyCategory` (#225) with 74 fields: one enum backing field and 73 named category candidates with decoded candidate values 0–72.\n\nThe companion index records these names and candidate values: Iap=0, Tournament=1, FreeMilestone=2, PremiumMilestone=3, Mail=4, WebstorePurchase=5, AdGemClaimFree=6, AdClaimWatched=7, StoreClaimFree=8, StoreClaimAdWatched=9, CompletedRun=10, BobClaimFree=11, EventShop=12, GuildShop=13, OfferWall=14, DailyMission=15, GuildChest=16, WorkshopRespec=17, WorkshopEnhanceRespec=18, IntroBonus=19, EventMission=20, EventBoost=21, ModuleShatter=22, SupportGift=23, ModuleUnmerge=24, BossDrop=25, EliteDrop=26, FleetsDrop=27, Fetch=28, LabUpgrade=29, Refund=30, AccountLink=31, WebstoreFreeGift=32, FreeGift=33, CalendarEventReward=34, AdClaimWatchedFallback=35, StoreClaimAdWatchedFallback=36, WorkshopUpgrade=37, WorkshopUnlock=38, BuyCardx1=39, BuyCardx10=40, BuyFeaturedModulex1=41, BuyFeaturedModulex10=42, BuyStandardModulex1=43, BuyStandardModulex10=44, LabRush=45, ModuleUpgrade=46, BuyUltimateWeapon=47, UltimateWeaponUpgrade=48, WorkshopEnhanceUpgrade=49, WorkshopEnhanceUnlock=50, LabSlotUnlock=51, CardSlotUnlock=52, ModuleSlotUnlock=53, GuardianSlotUnlock=54, UltimateWeaponPlusUpgrade=55, DailyMissionReroll=56, CardMastery=57, ModuleReroll=58, Guardian=59, ChipUpgrade=60, LabBoost=61, BotPreset=62, TowerBuddy=63, Vault=64, Synchronicity=65, GuardianPreset=66, EventRelic=67, PresetSwap=68, GuildSeasonReset=69, DevGrant=70, SaveLoaded=71, NoLog=72.",
+        "classificationCandidate": "OBJECTIVE",
+        "sourceVerificationLabel": "EXTERNAL-UNVERIFIED",
+        "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+        "reviewStatus": "PENDING_REVIEW",
+        "sourceGameVersion": "UNKNOWN",
+        "sourceSdkVersion": null,
+        "sourceMetadataVersion": null,
+        "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+        "sourcePublicationDate": null,
+        "sourceAccessDate": "`2026-12-02`",
+        "sourceReferences": [
+          "SRC-GRE-METADATA-V39"
+        ],
+        "evidence": [
+          "The `CurrencyCategory` (#225) type record has 74 fields.",
+          "The companion index lists 73 named categories, from `Iap=0` through `NoLog=72`.",
+          "JSON blob SHA: `d8aec98a2202730a667668940c1e7f090c016466`."
+        ],
+        "relatedSourceClaimIds": [],
+        "sourceConflictIds": [],
+        "limitations": [
+          "Numeric assignments are marked `DECODED_CANDIDATE`; this preserves the decoded source representation and does not establish actual runtime attribution for every currency event.",
+          "Category identifiers are not currency types. They describe a separate declaration and must not be merged with `CurrencyType`.",
+          "Metadata format v39 is not a verified game release/build."
+        ],
+        "unknownMetadataFields": [],
+        "sourceRecord": {
+          "relativePath": "claims/CLM-D16-GRE-003-currency-category-enum.md",
+          "rawMarkdown": "# Claim — CLM-D16-GRE-003\n\n- Claim ID: `CLM-D16-GRE-003`\n- Domain: `16 — Economy and Progression`\n- Subject: `economy.currencyCategoryEnum`\n- Claim type: OBJECTIVE\n- Verification status: EXTERNAL-UNVERIFIED\n- Game version/build: UNKNOWN\n- Source ID: `SRC-GRE-METADATA-V39`\n- Source ref: `GRE/2/16_economy_progression.json`; `GRE/2/16_economy_progression.md`; `GRE/AUDIT/33_domain_16_economy_progression_complete_structural_audit.md`\n- Source version/ref: `Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`\n- Access date: `2026-12-02`\n\n## Claim content\n\nThe GRE export declares `CurrencyCategory` (#225) with 74 fields: one enum backing field and 73 named category candidates with decoded candidate values 0–72.\n\nThe companion index records these names and candidate values: Iap=0, Tournament=1, FreeMilestone=2, PremiumMilestone=3, Mail=4, WebstorePurchase=5, AdGemClaimFree=6, AdClaimWatched=7, StoreClaimFree=8, StoreClaimAdWatched=9, CompletedRun=10, BobClaimFree=11, EventShop=12, GuildShop=13, OfferWall=14, DailyMission=15, GuildChest=16, WorkshopRespec=17, WorkshopEnhanceRespec=18, IntroBonus=19, EventMission=20, EventBoost=21, ModuleShatter=22, SupportGift=23, ModuleUnmerge=24, BossDrop=25, EliteDrop=26, FleetsDrop=27, Fetch=28, LabUpgrade=29, Refund=30, AccountLink=31, WebstoreFreeGift=32, FreeGift=33, CalendarEventReward=34, AdClaimWatchedFallback=35, StoreClaimAdWatchedFallback=36, WorkshopUpgrade=37, WorkshopUnlock=38, BuyCardx1=39, BuyCardx10=40, BuyFeaturedModulex1=41, BuyFeaturedModulex10=42, BuyStandardModulex1=43, BuyStandardModulex10=44, LabRush=45, ModuleUpgrade=46, BuyUltimateWeapon=47, UltimateWeaponUpgrade=48, WorkshopEnhanceUpgrade=49, WorkshopEnhanceUnlock=50, LabSlotUnlock=51, CardSlotUnlock=52, ModuleSlotUnlock=53, GuardianSlotUnlock=54, UltimateWeaponPlusUpgrade=55, DailyMissionReroll=56, CardMastery=57, ModuleReroll=58, Guardian=59, ChipUpgrade=60, LabBoost=61, BotPreset=62, TowerBuddy=63, Vault=64, Synchronicity=65, GuardianPreset=66, EventRelic=67, PresetSwap=68, GuildSeasonReset=69, DevGrant=70, SaveLoaded=71, NoLog=72.\n\n## Evidence\n\n- The `CurrencyCategory` (#225) type record has 74 fields.\n- The companion index lists 73 named categories, from `Iap=0` through `NoLog=72`.\n- JSON blob SHA: `d8aec98a2202730a667668940c1e7f090c016466`.\n\n## Limitations\n\n- Numeric assignments are marked `DECODED_CANDIDATE`; this preserves the decoded source representation and does not establish actual runtime attribution for every currency event.\n- Category identifiers are not currency types. They describe a separate declaration and must not be merged with `CurrencyType`.\n- Metadata format v39 is not a verified game release/build.\n",
+          "parsedFields": {
+            "claimId": "CLM-D16-GRE-003",
+            "sourceDomain": "`16 — Economy and Progression`",
+            "claimType": "OBJECTIVE",
+            "sourceVerificationLabel": "EXTERNAL-UNVERIFIED",
+            "gameVersion": "UNKNOWN",
+            "sdkVersion": null,
+            "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+            "metadataVersion": null,
+            "publicationDate": null,
+            "accessDate": "`2026-12-02`"
+          }
+        },
+        "unresolvedSourceReferences": [],
+        "resolvedSources": [
+          {
+            "sourceId": "SRC-GRE-METADATA-V39",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 16 Economy and Progression",
+            "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+            "unknownMetadataFields": [],
+            "sourceType": "UNKNOWN",
+            "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/16_economy_progression.json",
+            "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+            "metadataFormatVersion": "v39",
+            "branchRef": "`TestAccount`",
+            "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+            "publicationDate": null,
+            "retrievedAt": "`2026-12-02`",
+            "gameVersion": "UNKNOWN",
+            "license": null,
+            "limitations": [],
+            "sourceRecord": {
+              "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+              "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 16 Economy and Progression\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 16 Economy and Progression\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/16_economy_progression.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/16_economy_progression.json` (blob SHA `d8aec98a2202730a667668940c1e7f090c016466`)\n  - `GRE/2/16_economy_progression.md` (blob SHA `6fd94cdfa4966975440c81fdffade89461ba66ed`)\n  - `GRE/AUDIT/33_domain_16_economy_progression_complete_structural_audit.md` (blob SHA `05c54e9c04ca3dcf49713e8fdd42b6379660c910`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: `2026-12-02`\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned.\n\n## What this source supports\n\n- Exact type, field, method, property, metadata-index, token, and available signature declarations in the pinned Economy and Progression JSON export.\n- The decoded candidate labels and raw values recorded in the export and companion index.\n- The structural relationships explicitly encoded in the export.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- Runtime execution order, income formulas, reward rules, currency persistence, or purchase behavior inferred from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate values as verified gameplay values.\n- Treating overlapping shared types in other domain exports as independent corroboration.\n"
+            }
+          }
+        ],
+        "sourceSnapshot": {
+          "repository": "gamesloricca-afk/SamanthaTheTower",
+          "branch": "TestAccount",
+          "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "relativePath": "claims/CLM-D16-GRE-003-currency-category-enum.md",
+          "retrievedAt": "2026-12-02"
+        },
+        "stagingId": "GRE-b0e75615378947f3cf06b8ae",
+        "stagingStatus": "PENDING_REVIEW",
+        "resolvedConflicts": [],
+        "preIngestionMatch": {
+          "incomingId": "CLM-D16-GRE-003",
+          "domainCandidates": [
+            "economy-and-progression"
+          ],
+          "subject": "`economy.currencyCategoryEnum`",
+          "claim": "The GRE export declares `CurrencyCategory` (#225) with 74 fields: one enum backing field and 73 named category candidates with decoded candidate values 0–72.\n\nThe companion index records these names and candidate values: Iap=0, Tournament=1, FreeMilestone=2, PremiumMilestone=3, Mail=4, WebstorePurchase=5, AdGemClaimFree=6, AdClaimWatched=7, StoreClaimFree=8, StoreClaimAdWatched=9, CompletedRun=10, BobClaimFree=11, EventShop=12, GuildShop=13, OfferWall=14, DailyMission=15, GuildChest=16, WorkshopRespec=17, WorkshopEnhanceRespec=18, IntroBonus=19, EventMission=20, EventBoost=21, ModuleShatter=22, SupportGift=23, ModuleUnmerge=24, BossDrop=25, EliteDrop=26, FleetsDrop=27, Fetch=28, LabUpgrade=29, Refund=30, AccountLink=31, WebstoreFreeGift=32, FreeGift=33, CalendarEventReward=34, AdClaimWatchedFallback=35, StoreClaimAdWatchedFallback=36, WorkshopUpgrade=37, WorkshopUnlock=38, BuyCardx1=39, BuyCardx10=40, BuyFeaturedModulex1=41, BuyFeaturedModulex10=42, BuyStandardModulex1=43, BuyStandardModulex10=44, LabRush=45, ModuleUpgrade=46, BuyUltimateWeapon=47, UltimateWeaponUpgrade=48, WorkshopEnhanceUpgrade=49, WorkshopEnhanceUnlock=50, LabSlotUnlock=51, CardSlotUnlock=52, ModuleSlotUnlock=53, GuardianSlotUnlock=54, UltimateWeaponPlusUpgrade=55, DailyMissionReroll=56, CardMastery=57, ModuleReroll=58, Guardian=59, ChipUpgrade=60, LabBoost=61, BotPreset=62, TowerBuddy=63, Vault=64, Synchronicity=65, GuardianPreset=66, EventRelic=67, PresetSwap=68, GuildSeasonReset=69, DevGrant=70, SaveLoaded=71, NoLog=72.",
+          "applicableGameVersion": null,
+          "fingerprintByDomain": {
+            "economy-and-progression": "db3199a1208033b53922b1c023a5ec7d72df39e641e609bae6d250a4c347183d"
+          },
+          "classification": "NEW_CANDIDATE",
+          "action": "STAGE_AS_NEW",
+          "matches": [],
+          "candidateComparisons": 1
+        }
+      }
+    },
+    {
+      "stagingRecordId": "GRE-c78dfa687ab2c79c69f50ca5",
+      "recordKind": "GRE_CLAIM",
+      "sourceSubject": "`economy.currencyCounterEnums`",
+      "sourcePredicate": null,
+      "sourceValue": "The GRE export records decoded enum candidates `Earn=0` and `Spend=1` for `CurrencyChangeType` (#226), and `Earned=0`, `Bought=1`, `SpentRefund=2`, and `None=3` for `LifetimeCounter` (#223).",
+      "sourceVerification": "EXTERNAL-UNVERIFIED",
+      "decision": "PENDING",
+      "canonical": null,
+      "sourceContext": {
+        "recordKind": "GRE_CLAIM",
+        "sourceClaimId": "CLM-D16-GRE-004",
+        "domainSourceLabel": "`16 — Economy and Progression`",
+        "domainCandidate": "economy-and-progression",
+        "domainCandidates": [
+          "economy-and-progression"
+        ],
+        "domainLabel": "16 Economy and Progression",
+        "subject": "`economy.currencyCounterEnums`",
+        "claimText": "The GRE export records decoded enum candidates `Earn=0` and `Spend=1` for `CurrencyChangeType` (#226), and `Earned=0`, `Bought=1`, `SpentRefund=2`, and `None=3` for `LifetimeCounter` (#223).",
+        "classificationCandidate": "OBJECTIVE",
+        "sourceVerificationLabel": "EXTERNAL-UNVERIFIED",
+        "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+        "reviewStatus": "PENDING_REVIEW",
+        "sourceGameVersion": "UNKNOWN",
+        "sourceSdkVersion": null,
+        "sourceMetadataVersion": null,
+        "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+        "sourcePublicationDate": null,
+        "sourceAccessDate": "`2026-12-02`",
+        "sourceReferences": [
+          "SRC-GRE-METADATA-V39"
+        ],
+        "evidence": [
+          "`CurrencyChangeType` (#226) has 3 fields, including the backing field and two named candidates.",
+          "`LifetimeCounter` (#223) has 5 fields, including the backing field and four named candidates.",
+          "The companion index marks the decoded values as `DECODED_CANDIDATE`.",
+          "JSON blob SHA: `d8aec98a2202730a667668940c1e7f090c016466`."
+        ],
+        "relatedSourceClaimIds": [],
+        "sourceConflictIds": [],
+        "limitations": [
+          "These numeric assignments are source-level decoded candidates, not verified live-game values or proof of currency-accounting behavior.",
+          "The export does not include the implementations that consume these enums.",
+          "Metadata format v39 is not a verified game release/build."
+        ],
+        "unknownMetadataFields": [],
+        "sourceRecord": {
+          "relativePath": "claims/CLM-D16-GRE-004-currency-counter-enums.md",
+          "rawMarkdown": "# Claim — CLM-D16-GRE-004\n\n- Claim ID: `CLM-D16-GRE-004`\n- Domain: `16 — Economy and Progression`\n- Subject: `economy.currencyCounterEnums`\n- Claim type: OBJECTIVE\n- Verification status: EXTERNAL-UNVERIFIED\n- Game version/build: UNKNOWN\n- Source ID: `SRC-GRE-METADATA-V39`\n- Source ref: `GRE/2/16_economy_progression.json`; `GRE/2/16_economy_progression.md`; `GRE/AUDIT/33_domain_16_economy_progression_complete_structural_audit.md`\n- Source version/ref: `Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`\n- Access date: `2026-12-02`\n\n## Claim content\n\nThe GRE export records decoded enum candidates `Earn=0` and `Spend=1` for `CurrencyChangeType` (#226), and `Earned=0`, `Bought=1`, `SpentRefund=2`, and `None=3` for `LifetimeCounter` (#223).\n\n## Evidence\n\n- `CurrencyChangeType` (#226) has 3 fields, including the backing field and two named candidates.\n- `LifetimeCounter` (#223) has 5 fields, including the backing field and four named candidates.\n- The companion index marks the decoded values as `DECODED_CANDIDATE`.\n- JSON blob SHA: `d8aec98a2202730a667668940c1e7f090c016466`.\n\n## Limitations\n\n- These numeric assignments are source-level decoded candidates, not verified live-game values or proof of currency-accounting behavior.\n- The export does not include the implementations that consume these enums.\n- Metadata format v39 is not a verified game release/build.\n",
+          "parsedFields": {
+            "claimId": "CLM-D16-GRE-004",
+            "sourceDomain": "`16 — Economy and Progression`",
+            "claimType": "OBJECTIVE",
+            "sourceVerificationLabel": "EXTERNAL-UNVERIFIED",
+            "gameVersion": "UNKNOWN",
+            "sdkVersion": null,
+            "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+            "metadataVersion": null,
+            "publicationDate": null,
+            "accessDate": "`2026-12-02`"
+          }
+        },
+        "unresolvedSourceReferences": [],
+        "resolvedSources": [
+          {
+            "sourceId": "SRC-GRE-METADATA-V39",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 16 Economy and Progression",
+            "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+            "unknownMetadataFields": [],
+            "sourceType": "UNKNOWN",
+            "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/16_economy_progression.json",
+            "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+            "metadataFormatVersion": "v39",
+            "branchRef": "`TestAccount`",
+            "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+            "publicationDate": null,
+            "retrievedAt": "`2026-12-02`",
+            "gameVersion": "UNKNOWN",
+            "license": null,
+            "limitations": [],
+            "sourceRecord": {
+              "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+              "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 16 Economy and Progression\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 16 Economy and Progression\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/16_economy_progression.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/16_economy_progression.json` (blob SHA `d8aec98a2202730a667668940c1e7f090c016466`)\n  - `GRE/2/16_economy_progression.md` (blob SHA `6fd94cdfa4966975440c81fdffade89461ba66ed`)\n  - `GRE/AUDIT/33_domain_16_economy_progression_complete_structural_audit.md` (blob SHA `05c54e9c04ca3dcf49713e8fdd42b6379660c910`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: `2026-12-02`\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned.\n\n## What this source supports\n\n- Exact type, field, method, property, metadata-index, token, and available signature declarations in the pinned Economy and Progression JSON export.\n- The decoded candidate labels and raw values recorded in the export and companion index.\n- The structural relationships explicitly encoded in the export.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- Runtime execution order, income formulas, reward rules, currency persistence, or purchase behavior inferred from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate values as verified gameplay values.\n- Treating overlapping shared types in other domain exports as independent corroboration.\n"
+            }
+          }
+        ],
+        "sourceSnapshot": {
+          "repository": "gamesloricca-afk/SamanthaTheTower",
+          "branch": "TestAccount",
+          "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "relativePath": "claims/CLM-D16-GRE-004-currency-counter-enums.md",
+          "retrievedAt": "2026-12-02"
+        },
+        "stagingId": "GRE-c78dfa687ab2c79c69f50ca5",
+        "stagingStatus": "PENDING_REVIEW",
+        "resolvedConflicts": [],
+        "preIngestionMatch": {
+          "incomingId": "CLM-D16-GRE-004",
+          "domainCandidates": [
+            "economy-and-progression"
+          ],
+          "subject": "`economy.currencyCounterEnums`",
+          "claim": "The GRE export records decoded enum candidates `Earn=0` and `Spend=1` for `CurrencyChangeType` (#226), and `Earned=0`, `Bought=1`, `SpentRefund=2`, and `None=3` for `LifetimeCounter` (#223).",
+          "applicableGameVersion": null,
+          "fingerprintByDomain": {
+            "economy-and-progression": "34d3249abf21599fd1acf8f96d829f739d0225dcf81ad4eff7594ba41b0b2440"
+          },
+          "classification": "NEW_CANDIDATE",
+          "action": "STAGE_AS_NEW",
+          "matches": [],
+          "candidateComparisons": 56
+        }
+      }
+    },
+    {
+      "stagingRecordId": "GRE-725f779e08a587e3ffdc4cd7",
+      "recordKind": "GRE_CLAIM",
+      "sourceSubject": "`economy.currencyAuditMetadataSurface`",
+      "sourcePredicate": null,
+      "sourceValue": "The GRE export declares `CurrencyAudit` (#221) with 13 fields, 23 methods, and 1 property, and `CurrencyAuditEntry` (#222) with 7 fields, 15 methods, and 7 properties.",
+      "sourceVerification": "VERIFIED",
+      "decision": "PENDING",
+      "canonical": null,
+      "sourceContext": {
+        "recordKind": "GRE_CLAIM",
+        "sourceClaimId": "CLM-D16-GRE-005",
+        "domainSourceLabel": "`16 — Economy and Progression`",
+        "domainCandidate": "economy-and-progression",
+        "domainCandidates": [
+          "economy-and-progression"
+        ],
+        "domainLabel": "16 Economy and Progression",
+        "subject": "`economy.currencyAuditMetadataSurface`",
+        "claimText": "The GRE export declares `CurrencyAudit` (#221) with 13 fields, 23 methods, and 1 property, and `CurrencyAuditEntry` (#222) with 7 fields, 15 methods, and 7 properties.",
+        "classificationCandidate": "OBJECTIVE",
+        "sourceVerificationLabel": "VERIFIED",
+        "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+        "reviewStatus": "PENDING_REVIEW",
+        "sourceGameVersion": "UNKNOWN",
+        "sourceSdkVersion": null,
+        "sourceMetadataVersion": null,
+        "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+        "sourcePublicationDate": null,
+        "sourceAccessDate": "`2026-12-02`",
+        "sourceReferences": [
+          "SRC-GRE-METADATA-V39"
+        ],
+        "evidence": [
+          "`CurrencyAudit` declares methods including `Record`, `TryExtendRun`, `ClearRun`, `CheckLoadDivergence`, `Flush`, `BuildCategory`, `Append`, `Serialize`, `ReadPending`, `ParseFields`, and `Discard`.",
+          "`CurrencyAuditEntry` declares its own entry structure and property/method surface.",
+          "The structural audit records the same type indices and member counts.",
+          "JSON blob SHA: `d8aec98a2202730a667668940c1e7f090c016466`."
+        ],
+        "relatedSourceClaimIds": [],
+        "sourceConflictIds": [],
+        "limitations": [
+          "VERIFIED applies only to the declared metadata structure and signatures.",
+          "Method names and signatures do not establish audit persistence, server communication, runtime invocation, or exact currency logging behavior.",
+          "The export does not include method bodies or IL.",
+          "Metadata format v39 is not a verified game release/build."
+        ],
+        "unknownMetadataFields": [],
+        "sourceRecord": {
+          "relativePath": "claims/CLM-D16-GRE-005-currency-audit-surface.md",
+          "rawMarkdown": "# Claim — CLM-D16-GRE-005\n\n- Claim ID: `CLM-D16-GRE-005`\n- Domain: `16 — Economy and Progression`\n- Subject: `economy.currencyAuditMetadataSurface`\n- Claim type: OBJECTIVE\n- Verification status: VERIFIED\n- Game version/build: UNKNOWN\n- Source ID: `SRC-GRE-METADATA-V39`\n- Source ref: `GRE/2/16_economy_progression.json`; `GRE/2/16_economy_progression.md`; `GRE/AUDIT/33_domain_16_economy_progression_complete_structural_audit.md`\n- Source version/ref: `Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`\n- Access date: `2026-12-02`\n\n## Claim content\n\nThe GRE export declares `CurrencyAudit` (#221) with 13 fields, 23 methods, and 1 property, and `CurrencyAuditEntry` (#222) with 7 fields, 15 methods, and 7 properties.\n\n## Evidence\n\n- `CurrencyAudit` declares methods including `Record`, `TryExtendRun`, `ClearRun`, `CheckLoadDivergence`, `Flush`, `BuildCategory`, `Append`, `Serialize`, `ReadPending`, `ParseFields`, and `Discard`.\n- `CurrencyAuditEntry` declares its own entry structure and property/method surface.\n- The structural audit records the same type indices and member counts.\n- JSON blob SHA: `d8aec98a2202730a667668940c1e7f090c016466`.\n\n## Limitations\n\n- VERIFIED applies only to the declared metadata structure and signatures.\n- Method names and signatures do not establish audit persistence, server communication, runtime invocation, or exact currency logging behavior.\n- The export does not include method bodies or IL.\n- Metadata format v39 is not a verified game release/build.\n",
+          "parsedFields": {
+            "claimId": "CLM-D16-GRE-005",
+            "sourceDomain": "`16 — Economy and Progression`",
+            "claimType": "OBJECTIVE",
+            "sourceVerificationLabel": "VERIFIED",
+            "gameVersion": "UNKNOWN",
+            "sdkVersion": null,
+            "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+            "metadataVersion": null,
+            "publicationDate": null,
+            "accessDate": "`2026-12-02`"
+          }
+        },
+        "unresolvedSourceReferences": [],
+        "resolvedSources": [
+          {
+            "sourceId": "SRC-GRE-METADATA-V39",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 16 Economy and Progression",
+            "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+            "unknownMetadataFields": [],
+            "sourceType": "UNKNOWN",
+            "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/16_economy_progression.json",
+            "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+            "metadataFormatVersion": "v39",
+            "branchRef": "`TestAccount`",
+            "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+            "publicationDate": null,
+            "retrievedAt": "`2026-12-02`",
+            "gameVersion": "UNKNOWN",
+            "license": null,
+            "limitations": [],
+            "sourceRecord": {
+              "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+              "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 16 Economy and Progression\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 16 Economy and Progression\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/16_economy_progression.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/16_economy_progression.json` (blob SHA `d8aec98a2202730a667668940c1e7f090c016466`)\n  - `GRE/2/16_economy_progression.md` (blob SHA `6fd94cdfa4966975440c81fdffade89461ba66ed`)\n  - `GRE/AUDIT/33_domain_16_economy_progression_complete_structural_audit.md` (blob SHA `05c54e9c04ca3dcf49713e8fdd42b6379660c910`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: `2026-12-02`\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned.\n\n## What this source supports\n\n- Exact type, field, method, property, metadata-index, token, and available signature declarations in the pinned Economy and Progression JSON export.\n- The decoded candidate labels and raw values recorded in the export and companion index.\n- The structural relationships explicitly encoded in the export.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- Runtime execution order, income formulas, reward rules, currency persistence, or purchase behavior inferred from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate values as verified gameplay values.\n- Treating overlapping shared types in other domain exports as independent corroboration.\n"
+            }
+          }
+        ],
+        "sourceSnapshot": {
+          "repository": "gamesloricca-afk/SamanthaTheTower",
+          "branch": "TestAccount",
+          "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "relativePath": "claims/CLM-D16-GRE-005-currency-audit-surface.md",
+          "retrievedAt": "2026-12-02"
+        },
+        "stagingId": "GRE-725f779e08a587e3ffdc4cd7",
+        "stagingStatus": "PENDING_REVIEW",
+        "resolvedConflicts": [],
+        "preIngestionMatch": {
+          "incomingId": "CLM-D16-GRE-005",
+          "domainCandidates": [
+            "economy-and-progression"
+          ],
+          "subject": "`economy.currencyAuditMetadataSurface`",
+          "claim": "The GRE export declares `CurrencyAudit` (#221) with 13 fields, 23 methods, and 1 property, and `CurrencyAuditEntry` (#222) with 7 fields, 15 methods, and 7 properties.",
+          "applicableGameVersion": null,
+          "fingerprintByDomain": {
+            "economy-and-progression": "831bd2fa96a731c010984cafb845eb3e4fd78884aaa19f8b9ebc0643c3551e33"
+          },
+          "classification": "NEW_CANDIDATE",
+          "action": "STAGE_AS_NEW",
+          "matches": [],
+          "candidateComparisons": 4
+        }
+      }
+    },
+    {
+      "stagingRecordId": "GRE-ee740bd0fe07735bbfde69dc",
+      "recordKind": "GRE_CLAIM",
+      "sourceSubject": "`economy.devPanelCurrencyTypes`",
+      "sourcePredicate": null,
+      "sourceValue": "The GRE export separately declares `DevPanelCurrencyTypes` (#269) with 17 fields and decoded candidates for development-panel labels including Cash, Coins, Gems, Stones, Medals, Cells, Keys, Tokens, Bits, TournamentTickets, ModuleTickets, Reroll, and equipment shard types.",
+      "sourceVerification": "EXTERNAL-UNVERIFIED",
+      "decision": "PENDING",
+      "canonical": null,
+      "sourceContext": {
+        "recordKind": "GRE_CLAIM",
+        "sourceClaimId": "CLM-D16-GRE-006",
+        "domainSourceLabel": "`16 — Economy and Progression`",
+        "domainCandidate": "economy-and-progression",
+        "domainCandidates": [
+          "economy-and-progression"
+        ],
+        "domainLabel": "16 Economy and Progression",
+        "subject": "`economy.devPanelCurrencyTypes`",
+        "claimText": "The GRE export separately declares `DevPanelCurrencyTypes` (#269) with 17 fields and decoded candidates for development-panel labels including Cash, Coins, Gems, Stones, Medals, Cells, Keys, Tokens, Bits, TournamentTickets, ModuleTickets, Reroll, and equipment shard types.",
+        "classificationCandidate": "OBJECTIVE",
+        "sourceVerificationLabel": "EXTERNAL-UNVERIFIED",
+        "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+        "reviewStatus": "PENDING_REVIEW",
+        "sourceGameVersion": "UNKNOWN",
+        "sourceSdkVersion": null,
+        "sourceMetadataVersion": null,
+        "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+        "sourcePublicationDate": null,
+        "sourceAccessDate": "`2026-12-02`",
+        "sourceReferences": [
+          "SRC-GRE-METADATA-V39"
+        ],
+        "evidence": [
+          "Type #269 is named `DevPanelCurrencyTypes` and has 17 fields in the GRE JSON export.",
+          "The companion index records the development-panel label candidates and raw field metadata.",
+          "JSON blob SHA: `d8aec98a2202730a667668940c1e7f090c016466`."
+        ],
+        "relatedSourceClaimIds": [],
+        "sourceConflictIds": [],
+        "limitations": [
+          "Decoded values are marked `DECODED_CANDIDATE` and are not verified live-game values.",
+          "The development-panel enum is a distinct source declaration and is not assumed to be identical to `CurrencyType` (#229).",
+          "Metadata format v39 is not a verified game release/build."
+        ],
+        "unknownMetadataFields": [],
+        "sourceRecord": {
+          "relativePath": "claims/CLM-D16-GRE-006-dev-panel-currency-enum.md",
+          "rawMarkdown": "# Claim — CLM-D16-GRE-006\n\n- Claim ID: `CLM-D16-GRE-006`\n- Domain: `16 — Economy and Progression`\n- Subject: `economy.devPanelCurrencyTypes`\n- Claim type: OBJECTIVE\n- Verification status: EXTERNAL-UNVERIFIED\n- Game version/build: UNKNOWN\n- Source ID: `SRC-GRE-METADATA-V39`\n- Source ref: `GRE/2/16_economy_progression.json`; `GRE/2/16_economy_progression.md`; `GRE/AUDIT/33_domain_16_economy_progression_complete_structural_audit.md`\n- Source version/ref: `Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`\n- Access date: `2026-12-02`\n\n## Claim content\n\nThe GRE export separately declares `DevPanelCurrencyTypes` (#269) with 17 fields and decoded candidates for development-panel labels including Cash, Coins, Gems, Stones, Medals, Cells, Keys, Tokens, Bits, TournamentTickets, ModuleTickets, Reroll, and equipment shard types.\n\n## Evidence\n\n- Type #269 is named `DevPanelCurrencyTypes` and has 17 fields in the GRE JSON export.\n- The companion index records the development-panel label candidates and raw field metadata.\n- JSON blob SHA: `d8aec98a2202730a667668940c1e7f090c016466`.\n\n## Limitations\n\n- Decoded values are marked `DECODED_CANDIDATE` and are not verified live-game values.\n- The development-panel enum is a distinct source declaration and is not assumed to be identical to `CurrencyType` (#229).\n- Metadata format v39 is not a verified game release/build.\n",
+          "parsedFields": {
+            "claimId": "CLM-D16-GRE-006",
+            "sourceDomain": "`16 — Economy and Progression`",
+            "claimType": "OBJECTIVE",
+            "sourceVerificationLabel": "EXTERNAL-UNVERIFIED",
+            "gameVersion": "UNKNOWN",
+            "sdkVersion": null,
+            "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+            "metadataVersion": null,
+            "publicationDate": null,
+            "accessDate": "`2026-12-02`"
+          }
+        },
+        "unresolvedSourceReferences": [],
+        "resolvedSources": [
+          {
+            "sourceId": "SRC-GRE-METADATA-V39",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 16 Economy and Progression",
+            "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+            "unknownMetadataFields": [],
+            "sourceType": "UNKNOWN",
+            "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/16_economy_progression.json",
+            "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+            "metadataFormatVersion": "v39",
+            "branchRef": "`TestAccount`",
+            "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+            "publicationDate": null,
+            "retrievedAt": "`2026-12-02`",
+            "gameVersion": "UNKNOWN",
+            "license": null,
+            "limitations": [],
+            "sourceRecord": {
+              "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+              "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 16 Economy and Progression\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 16 Economy and Progression\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/16_economy_progression.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/16_economy_progression.json` (blob SHA `d8aec98a2202730a667668940c1e7f090c016466`)\n  - `GRE/2/16_economy_progression.md` (blob SHA `6fd94cdfa4966975440c81fdffade89461ba66ed`)\n  - `GRE/AUDIT/33_domain_16_economy_progression_complete_structural_audit.md` (blob SHA `05c54e9c04ca3dcf49713e8fdd42b6379660c910`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: `2026-12-02`\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned.\n\n## What this source supports\n\n- Exact type, field, method, property, metadata-index, token, and available signature declarations in the pinned Economy and Progression JSON export.\n- The decoded candidate labels and raw values recorded in the export and companion index.\n- The structural relationships explicitly encoded in the export.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- Runtime execution order, income formulas, reward rules, currency persistence, or purchase behavior inferred from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate values as verified gameplay values.\n- Treating overlapping shared types in other domain exports as independent corroboration.\n"
+            }
+          }
+        ],
+        "sourceSnapshot": {
+          "repository": "gamesloricca-afk/SamanthaTheTower",
+          "branch": "TestAccount",
+          "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "relativePath": "claims/CLM-D16-GRE-006-dev-panel-currency-enum.md",
+          "retrievedAt": "2026-12-02"
+        },
+        "stagingId": "GRE-ee740bd0fe07735bbfde69dc",
+        "stagingStatus": "PENDING_REVIEW",
+        "resolvedConflicts": [],
+        "preIngestionMatch": {
+          "incomingId": "CLM-D16-GRE-006",
+          "domainCandidates": [
+            "economy-and-progression"
+          ],
+          "subject": "`economy.devPanelCurrencyTypes`",
+          "claim": "The GRE export separately declares `DevPanelCurrencyTypes` (#269) with 17 fields and decoded candidates for development-panel labels including Cash, Coins, Gems, Stones, Medals, Cells, Keys, Tokens, Bits, TournamentTickets, ModuleTickets, Reroll, and equipment shard types.",
+          "applicableGameVersion": null,
+          "fingerprintByDomain": {
+            "economy-and-progression": "bd91f29aa4863f41894efdb39341d272930ddeb486e3d1f47a1c864983fc210e"
+          },
+          "classification": "NEW_CANDIDATE",
+          "action": "STAGE_AS_NEW",
+          "matches": [],
+          "candidateComparisons": 7
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-12-02"
+  },
+  "counts": {
+    "claimsParsed": 6,
+    "sourcesParsed": 1,
+    "conflictsParsed": 0,
+    "recordsStaged": 6,
+    "invalid": 0,
+    "unmappedDomain": 0,
+    "missingSource": 0,
+    "unresolvedConflictReference": 0,
+    "unresolvedClaimConflictReference": 0,
+    "unknownFields": 0,
+    "rawSourceRecordsPreserved": 7,
+    "pending": 6,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "preIngestionMatchCounts": {
+      "NEW_CANDIDATE": 6,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "preIngestionMatchComparisons": 134
+  },
+  "duplicateIds": [],
+  "unmappedDomainRecords": [],
+  "unresolvedSourceReferences": [],
+  "unresolvedConflictReferences": [],
+  "unresolvedClaimConflictReferences": [],
+  "unknownFieldRecords": [],
+  "unknownFieldDetection": "TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records",
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 6,
+      "comparableCount": 6,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 5307,
+      "batchIndexing": true,
+      "candidateComparisons": 134,
+      "naiveComparisonCount": 31857,
+      "indexBucketCounts": {
+        "exact": 5226,
+        "subject": 5069,
+        "tokens": 8652
+      },
+      "counts": {
+        "NEW_CANDIDATE": 6,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D16-GRE-001",
+        "domainCandidates": [
+          "economy-and-progression"
+        ],
+        "subject": "`economy.metadataInventory`",
+        "claim": "The pinned GRE Economy and Progression export contains 137 type records, 3,001 fields, 3,363 methods, and 1,160 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "economy-and-progression": "757e54f2a8b70557a81f0edf5224e4ae228993ca46d8fd394a3a7b745897fe74"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 54
+      },
+      {
+        "incomingId": "CLM-D16-GRE-002",
+        "domainCandidates": [
+          "economy-and-progression"
+        ],
+        "subject": "`economy.currencyTypeEnum`",
+        "claim": "The GRE export declares `CurrencyType` (#229) with 13 fields: one enum backing field and 12 named currency candidates, with decoded candidate values `None=0`, `Coin=1`, `Gem=2`, `Stone=3`, `Medal=4`, `Ticket=5`, `Ad=6`, `ModuleTicket=7`, `Cell=8`, `Key=9`, `Tokens=10`, and `Bits=11`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "economy-and-progression": "18d6a338d14693a4fc1dcfa783264dec4288a4ba1cdecda45b3a63ff4ea8c0a0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 12
+      },
+      {
+        "incomingId": "CLM-D16-GRE-003",
+        "domainCandidates": [
+          "economy-and-progression"
+        ],
+        "subject": "`economy.currencyCategoryEnum`",
+        "claim": "The GRE export declares `CurrencyCategory` (#225) with 74 fields: one enum backing field and 73 named category candidates with decoded candidate values 0–72.\n\nThe companion index records these names and candidate values: Iap=0, Tournament=1, FreeMilestone=2, PremiumMilestone=3, Mail=4, WebstorePurchase=5, AdGemClaimFree=6, AdClaimWatched=7, StoreClaimFree=8, StoreClaimAdWatched=9, CompletedRun=10, BobClaimFree=11, EventShop=12, GuildShop=13, OfferWall=14, DailyMission=15, GuildChest=16, WorkshopRespec=17, WorkshopEnhanceRespec=18, IntroBonus=19, EventMission=20, EventBoost=21, ModuleShatter=22, SupportGift=23, ModuleUnmerge=24, BossDrop=25, EliteDrop=26, FleetsDrop=27, Fetch=28, LabUpgrade=29, Refund=30, AccountLink=31, WebstoreFreeGift=32, FreeGift=33, CalendarEventReward=34, AdClaimWatchedFallback=35, StoreClaimAdWatchedFallback=36, WorkshopUpgrade=37, WorkshopUnlock=38, BuyCardx1=39, BuyCardx10=40, BuyFeaturedModulex1=41, BuyFeaturedModulex10=42, BuyStandardModulex1=43, BuyStandardModulex10=44, LabRush=45, ModuleUpgrade=46, BuyUltimateWeapon=47, UltimateWeaponUpgrade=48, WorkshopEnhanceUpgrade=49, WorkshopEnhanceUnlock=50, LabSlotUnlock=51, CardSlotUnlock=52, ModuleSlotUnlock=53, GuardianSlotUnlock=54, UltimateWeaponPlusUpgrade=55, DailyMissionReroll=56, CardMastery=57, ModuleReroll=58, Guardian=59, ChipUpgrade=60, LabBoost=61, BotPreset=62, TowerBuddy=63, Vault=64, Synchronicity=65, GuardianPreset=66, EventRelic=67, PresetSwap=68, GuildSeasonReset=69, DevGrant=70, SaveLoaded=71, NoLog=72.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "economy-and-progression": "db3199a1208033b53922b1c023a5ec7d72df39e641e609bae6d250a4c347183d"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      },
+      {
+        "incomingId": "CLM-D16-GRE-004",
+        "domainCandidates": [
+          "economy-and-progression"
+        ],
+        "subject": "`economy.currencyCounterEnums`",
+        "claim": "The GRE export records decoded enum candidates `Earn=0` and `Spend=1` for `CurrencyChangeType` (#226), and `Earned=0`, `Bought=1`, `SpentRefund=2`, and `None=3` for `LifetimeCounter` (#223).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "economy-and-progression": "34d3249abf21599fd1acf8f96d829f739d0225dcf81ad4eff7594ba41b0b2440"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 56
+      },
+      {
+        "incomingId": "CLM-D16-GRE-005",
+        "domainCandidates": [
+          "economy-and-progression"
+        ],
+        "subject": "`economy.currencyAuditMetadataSurface`",
+        "claim": "The GRE export declares `CurrencyAudit` (#221) with 13 fields, 23 methods, and 1 property, and `CurrencyAuditEntry` (#222) with 7 fields, 15 methods, and 7 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "economy-and-progression": "831bd2fa96a731c010984cafb845eb3e4fd78884aaa19f8b9ebc0643c3551e33"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      },
+      {
+        "incomingId": "CLM-D16-GRE-006",
+        "domainCandidates": [
+          "economy-and-progression"
+        ],
+        "subject": "`economy.devPanelCurrencyTypes`",
+        "claim": "The GRE export separately declares `DevPanelCurrencyTypes` (#269) with 17 fields and decoded candidates for development-panel labels including Cash, Coins, Gems, Stones, Medals, Cells, Keys, Tokens, Bits, TournamentTickets, ModuleTickets, Reroll, and equipment shard types.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "economy-and-progression": "bd91f29aa4863f41894efdb39341d272930ddeb486e3d1f47a1c864983fc210e"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    ]
+  },
+  "limitations": [
+    "GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.",
+    "All source types remain UNKNOWN until attribution is explicitly reviewed.",
+    "Game version, SDK version, metadata version, publication date, and retrieval date remain separate.",
+    "Conflicting source statements remain separate; no source is ranked or selected.",
+    "This report validates staged Markdown records, not live-game mechanics."
+  ],
+  "status": "STAGED"
+}
