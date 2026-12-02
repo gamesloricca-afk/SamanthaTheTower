@@ -1,0 +1,160 @@
+{
+  "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-12-02"
+  },
+  "counts": {
+    "claimsParsed": 5,
+    "sourcesParsed": 1,
+    "conflictsParsed": 0,
+    "recordsStaged": 5,
+    "invalid": 0,
+    "unmappedDomain": 0,
+    "missingSource": 0,
+    "unresolvedConflictReference": 0,
+    "unresolvedClaimConflictReference": 0,
+    "unknownFields": 0,
+    "rawSourceRecordsPreserved": 6,
+    "pending": 5,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "preIngestionMatchCounts": {
+      "NEW_CANDIDATE": 5,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "preIngestionMatchComparisons": 44
+  },
+  "duplicateIds": [],
+  "unmappedDomainRecords": [],
+  "unresolvedSourceReferences": [],
+  "unresolvedConflictReferences": [],
+  "unresolvedClaimConflictReferences": [],
+  "unknownFieldRecords": [],
+  "unknownFieldDetection": "TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records",
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 5,
+      "comparableCount": 5,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 5357,
+      "batchIndexing": true,
+      "candidateComparisons": 44,
+      "naiveComparisonCount": 26795,
+      "indexBucketCounts": {
+        "exact": 5260,
+        "subject": 5085,
+        "tokens": 8883
+      },
+      "counts": {
+        "NEW_CANDIDATE": 5,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D20-GRE-001",
+        "domainCandidates": [
+          "experimental-and-community-knowledge"
+        ],
+        "subject": "`experimentalCommunity.metadataInventory`",
+        "claim": "The pinned GRE Experimental and Community export contains 12 type records, 63 fields, 81 methods, and 24 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "experimental-and-community-knowledge": "5d9be6556b5cdb7e14c93b494a03250fd627c8cedf37858de6319b6465d0776e"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 20
+      },
+      {
+        "incomingId": "CLM-D20-GRE-002",
+        "domainCandidates": [
+          "experimental-and-community-knowledge"
+        ],
+        "subject": "`dissonanceManager.declaredInterface`",
+        "claim": "The GRE export declares DissonanceManager (#289) with 12 fields, 30 methods, and 13 properties, including Damage, Health, Coin, and Ultimate Weapon boost references; active/selected-run state; disabled-category properties; and update, run-start, record, and boost-access method declarations.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "experimental-and-community-knowledge": "368809f88ee3c6f7a5eb16c142990802ac43ece62c66593a2d2a2312e084d8f9"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 5
+      },
+      {
+        "incomingId": "CLM-D20-GRE-003",
+        "domainCandidates": [
+          "experimental-and-community-knowledge"
+        ],
+        "subject": "`dissonanceBoost.declaredInterface`",
+        "claim": "The GRE export declares DissonanceBoost (#284) with 7 fields, 15 methods, and 2 properties, including waveReached, research-index, bonus, maximum-wave, and tier-cache fields plus value, research-bonus, record, and global-bonus method declarations.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "experimental-and-community-knowledge": "898d409ef38e778dcb7d1fdbe280aa8385add374c621580c3a41c81c25f30d91"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      },
+      {
+        "incomingId": "CLM-D20-GRE-004",
+        "domainCandidates": [
+          "experimental-and-community-knowledge"
+        ],
+        "subject": "`dissonanceRemoteData.declaredShape`",
+        "claim": "The GRE export declares DissonanceRemoteData (#288) with five fields: maxWave, attackBonus, defenseBonus, utilityBonus, and ultimateBonus.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "experimental-and-community-knowledge": "89bb3d8551e99b9430618ecc8b53e16919e839c6f485fee55249d27bb01aaf45"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      },
+      {
+        "incomingId": "CLM-D20-GRE-005",
+        "domainCandidates": [
+          "experimental-and-community-knowledge"
+        ],
+        "subject": "`dissonance.typeEnum.metadataCandidate`",
+        "claim": "The GRE export declares DissonanceType (#286) with decoded enum candidates None=0, Attack=1, Defense=2, Utility=3, and UltimateWeapon=4.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "experimental-and-community-knowledge": "375e207b877e12881a42afc5787f62ebbbbdeeb7d0af8c61470f534e2b92e124"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 12
+      }
+    ]
+  },
+  "limitations": [
+    "GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.",
+    "All source types remain UNKNOWN until attribution is explicitly reviewed.",
+    "Game version, SDK version, metadata version, publication date, and retrieval date remain separate.",
+    "Conflicting source statements remain separate; no source is ranked or selected.",
+    "This report validates staged Markdown records, not live-game mechanics."
+  ],
+  "status": "STAGED"
+}
