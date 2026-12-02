@@ -1,0 +1,185 @@
+# Domain 10 — Cards and Masteries: closure with documented SDK/source gaps
+
+- Review date: 2026-12-02
+- Canonical repository/branch: `gamesloricca-afk/SamanthaTheTower` / `GKB`
+- GRE repository/branch: `gamesloricca-afk/SamanthaTheTower` / `TestAccount`
+- GRE HEAD: `d1918c66c4a2d88656800515ef648124816680ec`
+- GRE metadata: `Assembly-CSharp.dll metadata v39` (metadata format, not a public game release identifier)
+- SDK: `thetowersdk@0.14.1`
+- SDK commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`
+- SDK knowledge graph: version 3, generated 2026-10-15
+- GKB HEAD before this report: `7458d31ff2b4c800c1c5793550912621fff98983`
+
+## 1. Closure decision
+
+**Domain 10 — Cards and Masteries: CLOSED FOR THIS INGESTION PASS WITH DOCUMENTED EVIDENCE AND SDK-CATALOG GAPS.**
+
+The available GRE metadata, pinned SDK card catalog, SDK card/mastery graph assertions, existing review decisions, catalog crosswalk, canonical claim files, publisher reports, and current GKB validation were rechecked. Eligible source-scoped records are persisted. Deferred/rejected assertions and source-model limitations remain recorded; this closure does not imply all card/mastery mechanics are independently verified in the live game.
+
+## 2. Inspection
+
+### GRE — TestAccount
+
+Reviewed:
+- `GRE/1/10_cards_masteries.json` and `GRE/1/10_cards_masteries.md`
+- `GRE/AUDIT/22_domain_10_cards_masteries_full_json_metadata.md`
+- `GKB/staging/gre-domain-10-cards-masteries/gre-import-report.json`
+- `gre-review-queue.json`
+- `gre-controlled-import-preview.json`
+- `gre-controlled-import-preview-followup-01.json`
+- Pinned source snapshot manifest and claim source records under `GKB/staging/gre-domain-10-cards-masteries-source-snapshot/TestAccount-d1918c66/`
+
+The GRE domain export has 49 type records. The primary `Cards` type declares 185 fields, 63 methods, and 8 properties. The export also includes PlayerData card/mastery save-state fields, CardRarity, CardDropRateData, CardDropRateEntry, CardID, and DevPanelCards. These are metadata declarations; they do not reveal native method bodies or independently prove card draw, upgrade, mastery, or save behavior.
+
+GRE metadata format v39 is not treated as a game version. Numeric values marked `DECODED_CANDIDATE` remain hypotheses unless independently evidenced.
+
+### TheTowerSDK
+
+The exact package manifest and source snapshot were pinned to `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. Files inspected include:
+- `src/data/cards/data.ts`
+- `src/data/cards/types.ts`
+- `src/mechanics/cards/costs.ts`
+- `tests/data/cards.test.ts`
+- `src/knowledge/compartments/cards` and `masteries` graph assertions via the preserved review-disposition files.
+
+SDK package version 0.14.1, SDK game-version marker v28.3.0, graph version 3, graph generation date 2026-10-15, and source wiki references are kept as distinct provenance. The SDK is a third-party reference model, not independent proof of current live-game behavior.
+
+### Canonical GKB
+
+At GKB HEAD `7458d31ff2b4c800c1c5793550912621fff98983`:
+- Total canonical claim files: **5,263**.
+- Cards and Masteries canonical claim files: **171**.
+- The 171 files consist of 9 GRE claims, 160 SDK claims, and 2 legacy SDK graph claims.
+
+## 3. GRE candidate reconciliation and publication
+
+The GRE import report records:
+- 9 claims parsed and staged.
+- 2 source records parsed.
+- 0 conflicts parsed.
+- 0 invalid records.
+- 0 unmapped domains.
+- 0 missing sources.
+- 0 unresolved source/conflict references.
+- 4 unknown top-level metadata fields, with raw source records preserved.
+- 0 automatic approvals and 0 automatic canonical writes at initial intake.
+
+All nine incoming candidates were flagged `SAME_SUBJECT_REVIEW` against existing canonical/staging material; this was a review prompt, not proof of duplication. The explicit review decisions separated scope:
+- Eight claims approved in the initial preview and published as `CLM-D10-GRE-001` through `CLM-D10-GRE-008`.
+- One additional claim, `CLM-D10-GRE-009`, was separately approved and published as a `HYPOTHESIS`, preserving decoded candidate constants and limitations.
+- The initial preview deferred one claim; the follow-up preview records one approved and eight deferred decisions, with no pending or rejected decisions in that decision history.
+
+The canonical GRE status split is:
+- `VERIFIED`: 4 claims, for the presence of declarations in the inspected metadata only.
+- `EXTERNAL-UNVERIFIED`: 4 mixed GRE/SDK source-model claims.
+- `HYPOTHESIS`: 1 decoded-constant candidate claim.
+
+No GRE metadata candidate was promoted as a verified live-game card rule.
+
+## 4. SDK catalog and graph reconciliation
+
+### Raw card catalog
+
+The pinned `CARD_TEMPLATES` export contains 32 card records. The two approved catalog batches published 32 canonical records:
+- `CLM-D10-SDK-001` through `CLM-D10-SDK-032`.
+- Publisher results: 32 created, 0 skipped, 0 rejected, 0 exact semantic duplicates rejected.
+
+The raw catalog records preserve rarity, `levelType`, `levelValues`, mastery name/description, `masteryType`, and `masteryValues`. Numeric arrays were not normalized across unlike units.
+
+### Card graph assertions
+
+The preserved card graph review-disposition file records 37 source assertions:
+- 11 approved;
+- 19 deferred;
+- 7 rejected.
+
+The separately published card graph batches created 22 claims, `CLM-D10-SDK-033` through `CLM-D10-SDK-054`. Their reports record 22 created, 0 skipped, 0 rejected. The 19 deferred assertions and 7 rejected assertions remain in the review-disposition record; they are not silently promoted or deleted.
+
+### Mastery graph assertions
+
+The preserved mastery graph review-disposition file records 183 source assertions:
+- 106 approved;
+- 36 deferred;
+- 41 rejected.
+
+Five controlled publisher batches created 106 claims, `CLM-D10-SDK-055` through `CLM-D10-SDK-160`. Their reports record 106 created, 0 skipped, 0 rejected. Deferred and rejected assertions remain represented by their review decisions.
+
+### Total SDK claim accounting
+
+| SDK source group | Canonical claims |
+|---|---:|
+| CARD_TEMPLATES catalog | 32 |
+| Card graph approved claims | 22 |
+| Mastery graph approved claims | 106 |
+| **Total SDK claims** | **160** |
+
+All 160 SDK claims remain `EXTERNAL-UNVERIFIED`. The two legacy graph claims also remain `EXTERNAL-UNVERIFIED`.
+
+## 5. Source-backed observations retained
+
+1. The SDK card catalog contains 32 templates across Common, Rare, and Epic rarity buckets.
+2. Card level values use seven entries, with index 0 corresponding to card level 1.
+3. Mastery values use ten entries, with index 0 corresponding to mastery effect level 0.
+4. The SDK distinguishes nine mastery lab upgrade levels (1–9) from ten mastery effect levels (0–9).
+5. The SDK cost helper uses cumulative card-copy requirements `[0, 1, 3, 8, 16, 28, 48, 80]` and a 20-gem per-copy model.
+6. The catalog test checks the seven-level card arrays and the separate 0–9 mastery effect indexing.
+7. The SDK tests compare selected card values against the Effective Paths sheet; these tests validate the SDK's own source model, not game-server parity.
+8. The SDK graph source review preserves a 28-slot maximum model, 22 gem-purchasable slots, and a 30-maxed-card mastery threshold as SDK model assertions, not live-game verified rules.
+9. The SDK card draw model records base rarity rates of Common 80%, Rare 17%, and Epic 3% before rarity exhaustion.
+10. The card/mastery source review preserves a distinction between catalog entries and the separate graph assertion layer.
+
+These observations are already represented by the published canonical claims and source records; this closure report does not create duplicate claims.
+
+## 6. Cross-domain comparison and source gaps
+
+The preserved SDK Research–Cards/Masteries comparison is read-only and records:
+- 1 exact Research slug / Card ID match candidate (`range`);
+- 6 exact Research name / card name candidates;
+- 1 Research name / mastery name candidate;
+- no ambiguous candidates in the selected fields;
+- no canonical mappings or relationships approved.
+
+These text/identifier overlaps are candidates only. No Research-to-Card relationship is inferred.
+
+The mastery graph disposition records two SDK-internal data gaps:
+1. The SDK cost map has 32 mastery cost entries, including `Cells = 1000`, while `CARD_MASTERY_EFFECTS` has no Cells effect entry and no generated per-card mastery node. This is a source-coverage gap, not proof that the game lacks a Cells mastery.
+2. The current name map contains one alias, `Package Chance` → `Recovery Package Chance`, while stale graph prose says there are two mismatches and references `Berserker` → `Berzerker`. Preserve the prose-versus-table inconsistency; do not infer a second live-game alias.
+
+The SDK source test also records prior card catalog/test corrections (Fortress level curve, missing Wave Skip rare bucket, and mastery level indexing). These are source/test history, not claims about a live-game patch date.
+
+## 7. Canonical result and verification
+
+| Metric | Result |
+|---|---:|
+| Canonical Cards and Masteries files | 171 |
+| GRE claims | 9 |
+| SDK claims | 160 |
+| Legacy SDK claims | 2 |
+| `VERIFIED` (metadata declarations only) | 4 |
+| `EXTERNAL-UNVERIFIED` | 166 |
+| `HYPOTHESIS` | 1 |
+| New claims from this closure-report commit | 0 |
+
+The preserved D10 integrity-audit report records 10,155 findings: 0 errors, 6,292 warnings, and 3,863 informational findings. Those are report-level audit totals, not a count of D10-specific defects; warnings remain visible and are not represented as a clean audit.
+
+The subsequent GKB commit `7458d31ff2b4c800c1c5793550912621fff98983`, which contains all 171 D10 records, passed:
+- GKB Regression;
+- GKB Origin;
+- GRE Structural Inventory.
+
+All three GitHub Actions checks concluded `success`. This verifies the repository state at that commit; this report-only commit will trigger its own checks separately.
+
+No schema changes were made. No changes were made to `main`.
+
+## 8. Remaining gaps
+
+1. Independently validate current live card level values, draw rates, rarity exhaustion behavior, and card slot unlocks against a version-matched game client or official developer source.
+2. Independently validate mastery effect values and unlock/lab progression; the SDK test suite is not independent game evidence.
+3. Resolve the missing Cells mastery effect/cost-map mismatch using a new SDK revision or independent game evidence.
+4. Reconcile the stale mastery naming prose with the current alias table without assuming the stale second alias is valid.
+5. Keep Research/Card text and identifier overlaps as unapproved candidates until a semantic relationship is evidenced.
+6. Reopen the domain if a new GRE snapshot, SDK version, official patch note, or controlled in-game test adds evidence.
+
+## 9. Next roadmap priority
+
+D10 is closed for the inspected snapshots with the above limitations retained. Continue in order with **D11 — Bots**, which does not yet have a final domain-closure report in the current GKB reports directory.
