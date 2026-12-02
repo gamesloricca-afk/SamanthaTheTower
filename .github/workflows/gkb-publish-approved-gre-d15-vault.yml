@@ -171,7 +171,7 @@ jobs:
           import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
           const marker=JSON.parse(fs.readFileSync('../staging/gre-import/publish-d15-vault.json','utf8'));
           const audit=auditCanonicalIntegrity();
-          fs.writeFileSync('../reports/gre-domain-15-integrity-audit.json',JSON.stringify(audit,null,2)+'\\n',{flag:'wx'});
+          fs.writeFileSync('../reports/gre-domain-15-integrity-audit.json',JSON.stringify(audit,null,2)+'\n',{flag:'wx'});
           assert.equal(audit.summary.errors,0,JSON.stringify(audit.findings.filter(x=>x.severity==='ERROR'),null,2));
           const domain=searchCanonicalClaims({domain:'vault',limit:1000});
           for(const id of marker.claimIds) assert.ok(domain.results.some(x=>x.claimId===id),'Missing retrieval result: '+id);
