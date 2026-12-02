@@ -1,0 +1,128 @@
+{
+  "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-12-02"
+  },
+  "counts": {
+    "claimsParsed": 3,
+    "sourcesParsed": 1,
+    "conflictsParsed": 0,
+    "recordsStaged": 3,
+    "invalid": 0,
+    "unmappedDomain": 0,
+    "missingSource": 0,
+    "unresolvedConflictReference": 0,
+    "unresolvedClaimConflictReference": 0,
+    "unknownFields": 0,
+    "rawSourceRecordsPreserved": 4,
+    "pending": 3,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "preIngestionMatchCounts": {
+      "NEW_CANDIDATE": 3,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "preIngestionMatchComparisons": 86
+  },
+  "duplicateIds": [],
+  "unmappedDomainRecords": [],
+  "unresolvedSourceReferences": [],
+  "unresolvedConflictReferences": [],
+  "unresolvedClaimConflictReferences": [],
+  "unknownFieldRecords": [],
+  "unknownFieldDetection": "TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records",
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 3,
+      "comparableCount": 3,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 5319,
+      "batchIndexing": true,
+      "candidateComparisons": 86,
+      "naiveComparisonCount": 15960,
+      "indexBucketCounts": {
+        "exact": 5230,
+        "subject": 5072,
+        "tokens": 8692
+      },
+      "counts": {
+        "NEW_CANDIDATE": 3,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D17-GRE-001",
+        "domainCandidates": [
+          "formulas-and-calculations"
+        ],
+        "subject": "`formulas.metadataInventory`",
+        "claim": "The pinned GRE Formulas and Calculations export contains 57 type records, 1,701 fields, 1,257 methods, and 229 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "formulas-and-calculations": "d24beb61cc5880b4e51db58ec180d555b76ff9d414bee8be8d573bf8f11fe854"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 78
+      },
+      {
+        "incomingId": "CLM-D17-GRE-002",
+        "domainCandidates": [
+          "formulas-and-calculations"
+        ],
+        "subject": "`statsValueCalculator.declaredInterface`",
+        "claim": "The GRE export declares `StatsValueCalculator` (#927) with eight methods and no fields or properties: two `GetStatValue` overloads, `GetCurrentRoundValue`, `GetBattleHistoryValue`, `GetNumericStatValue`, `GetCurrentRoundNumericValue`, `GetBattleHistoryNumericValue`, and `GetTierValue`.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "formulas-and-calculations": "cdadf91bb32f0c4fcb59c3c50f971b2a8c1ba1c3180937ed30e21dc181203137"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      },
+      {
+        "incomingId": "CLM-D17-GRE-003",
+        "domainCandidates": [
+          "formulas-and-calculations"
+        ],
+        "subject": "`ultimateWeaponStats.metadataSurface`",
+        "claim": "The GRE export declares `UltimateWeaponStats` (#1086) with 12 fields and a static constructor. The declared field names cover selected Ultimate Weapon damage, duration, cooldown, bonus-cost, angle-cost, and plus-cost exponent/scale values.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "formulas-and-calculations": "a2307a873d38a119aece7a0ead862075417399078e9e2b923150f4d7075f3faf"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    ]
+  },
+  "limitations": [
+    "GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.",
+    "All source types remain UNKNOWN until attribution is explicitly reviewed.",
+    "Game version, SDK version, metadata version, publication date, and retrieval date remain separate.",
+    "Conflicting source statements remain separate; no source is ranked or selected.",
+    "This report validates staged Markdown records, not live-game mechanics."
+  ],
+  "status": "STAGED"
+}

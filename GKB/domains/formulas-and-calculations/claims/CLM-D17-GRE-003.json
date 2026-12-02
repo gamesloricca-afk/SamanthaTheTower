@@ -1,0 +1,176 @@
+{
+  "claimId": "CLM-D17-GRE-003",
+  "domain": "formulas-and-calculations",
+  "subject": "ultimateWeaponStats.metadataSurface",
+  "claim": "The GRE export declares UltimateWeaponStats (#1086) with 12 fields and a static constructor. The declared field names cover selected Ultimate Weapon damage, duration, cooldown, bonus-cost, angle-cost, and plus-cost exponent/scale values.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-02",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 17 Formulas and Calculations",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/17_formulas_calculations.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-02",
+      "evidence": "Type #1086 is named UltimateWeaponStats and the structural audit records 12 fields and one static constructor. The companion audit lists ChainLightningDamage, SmartMissilesDamage, DeathWaveDamage, InnerLandMinesDamage, PoisonSwampDamage, PoisonSwampDuration, PoisonSwampCooldown, GoldenTowerBonusCost, SpotlightAngleCost, plusCostsExpHigh, plusCostsExpLow, and plusCostsMid. JSON blob SHA b6cc574abe109730d7140ca8525a8d14e071144a.",
+      "limitations": [
+        "VERIFIED applies only to the declared metadata structure and field names.",
+        "The fields do not establish the values, cost equations, damage calculations, scaling rules, or runtime use of those values.",
+        "The export does not include method bodies or IL.",
+        "Metadata format v39 is not a verified game release/build."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "VERIFIED applies only to the declared metadata structure and field names.",
+    "The fields do not establish the values, cost equations, damage calculations, scaling rules, or runtime use of those values.",
+    "The export does not include method bodies or IL.",
+    "Metadata format v39 is not a verified game release/build."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D17-GRE-003",
+      "domainSourceLabel": "`17 — Formulas and Calculations`",
+      "domainCandidate": "formulas-and-calculations",
+      "domainCandidates": [
+        "formulas-and-calculations"
+      ],
+      "domainLabel": "17 Formulas and Calculations",
+      "subject": "`ultimateWeaponStats.metadataSurface`",
+      "claimText": "The GRE export declares `UltimateWeaponStats` (#1086) with 12 fields and a static constructor. The declared field names cover selected Ultimate Weapon damage, duration, cooldown, bonus-cost, angle-cost, and plus-cost exponent/scale values.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "VERIFIED",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "`2026-12-02`",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "Type #1086 is named `UltimateWeaponStats` and the structural audit records 12 fields and one static constructor.",
+        "The companion audit lists fields including `ChainLightningDamage`, `SmartMissilesDamage`, `DeathWaveDamage`, `InnerLandMinesDamage`, `PoisonSwampDamage`, `PoisonSwampDuration`, `PoisonSwampCooldown`, `GoldenTowerBonusCost`, `SpotlightAngleCost`, `plusCostsExpHigh`, `plusCostsExpLow`, and `plusCostsMid`.",
+        "JSON blob SHA: `b6cc574abe109730d7140ca8525a8d14e071144a`."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "VERIFIED applies only to the declared metadata structure and field names.",
+        "The fields do not establish the values, cost equations, damage calculations, scaling rules, or runtime use of those values.",
+        "The export does not include method bodies or IL.",
+        "Metadata format v39 is not a verified game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D17-GRE-003-ultimate-weapon-stats-surface.md",
+        "rawMarkdown": "# Claim — CLM-D17-GRE-003\n\n- Claim ID: `CLM-D17-GRE-003`\n- Domain: `17 — Formulas and Calculations`\n- Subject: `ultimateWeaponStats.metadataSurface`\n- Claim type: OBJECTIVE\n- Verification status: VERIFIED\n- Game version/build: UNKNOWN\n- Source ID: `SRC-GRE-METADATA-V39`\n- Source ref: `GRE/2/17_formulas_calculations.json`; `GRE/2/17_formulas_calculations.md`; `GRE/AUDIT/34_domain_17_formulas_calculations_complete_structural_audit.md`\n- Source version/ref: `Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`\n- Access date: `2026-12-02`\n\n## Claim content\n\nThe GRE export declares `UltimateWeaponStats` (#1086) with 12 fields and a static constructor. The declared field names cover selected Ultimate Weapon damage, duration, cooldown, bonus-cost, angle-cost, and plus-cost exponent/scale values.\n\n## Evidence\n\n- Type #1086 is named `UltimateWeaponStats` and the structural audit records 12 fields and one static constructor.\n- The companion audit lists fields including `ChainLightningDamage`, `SmartMissilesDamage`, `DeathWaveDamage`, `InnerLandMinesDamage`, `PoisonSwampDamage`, `PoisonSwampDuration`, `PoisonSwampCooldown`, `GoldenTowerBonusCost`, `SpotlightAngleCost`, `plusCostsExpHigh`, `plusCostsExpLow`, and `plusCostsMid`.\n- JSON blob SHA: `b6cc574abe109730d7140ca8525a8d14e071144a`.\n\n## Limitations\n\n- VERIFIED applies only to the declared metadata structure and field names.\n- The fields do not establish the values, cost equations, damage calculations, scaling rules, or runtime use of those values.\n- The export does not include method bodies or IL.\n- Metadata format v39 is not a verified game release/build.\n",
+        "parsedFields": {
+          "claimId": "CLM-D17-GRE-003",
+          "sourceDomain": "`17 — Formulas and Calculations`",
+          "claimType": "OBJECTIVE",
+          "sourceVerificationLabel": "VERIFIED",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+          "metadataVersion": null,
+          "publicationDate": null,
+          "accessDate": "`2026-12-02`"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 17 Formulas and Calculations",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/17_formulas_calculations.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "`2026-12-02`",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 17 Formulas and Calculations\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 17 Formulas and Calculations\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/17_formulas_calculations.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/17_formulas_calculations.json` (blob SHA `b6cc574abe109730d7140ca8525a8d14e071144a`)\n  - `GRE/2/17_formulas_calculations.md` (blob SHA `c1f59ee05f28e1f0289f9283526d3414a5caf72a`)\n  - `GRE/AUDIT/34_domain_17_formulas_calculations_complete_structural_audit.md` (blob SHA `8798be47cf06bbeff5f4d07aeb4386850901907c`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: `2026-12-02`\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned.\n\n## What this source supports\n\n- Exact type, field, method, property, metadata-index, token, and available signature declarations in the pinned Formulas and Calculations JSON export.\n- The decoded candidate labels and raw values recorded in the export and companion index.\n- The structural relationships explicitly encoded in the export.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- Exact damage-reduction order, damage formulas, enemy scaling equations, reward multipliers, lab costs/times, or stat display calculation logic inferred from method names.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate values as verified gameplay values.\n- Treating repeated shared types in other domain exports as independent corroboration.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D17-GRE-003-ultimate-weapon-stats-surface.md",
+        "retrievedAt": "2026-12-02"
+      },
+      "stagingId": "GRE-2d226655784635ac6253c519",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D17-GRE-003",
+        "domainCandidates": [
+          "formulas-and-calculations"
+        ],
+        "subject": "`ultimateWeaponStats.metadataSurface`",
+        "claim": "The GRE export declares `UltimateWeaponStats` (#1086) with 12 fields and a static constructor. The declared field names cover selected Ultimate Weapon damage, duration, cooldown, bonus-cost, angle-cost, and plus-cost exponent/scale values.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "formulas-and-calculations": "a2307a873d38a119aece7a0ead862075417399078e9e2b923150f4d7075f3faf"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-2d226655784635ac6253c519",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-02",
+      "note": "NEW_CANDIDATE — preserve the UltimateWeaponStats metadata surface separately from UltimateWeaponPlusStats and other UW data models; no values or formulas inferred.",
+      "canonical": {
+        "claimId": "CLM-D17-GRE-003",
+        "domain": "formulas-and-calculations",
+        "subject": "ultimateWeaponStats.metadataSurface",
+        "claim": "The GRE export declares UltimateWeaponStats (#1086) with 12 fields and a static constructor. The declared field names cover selected Ultimate Weapon damage, duration, cooldown, bonus-cost, angle-cost, and plus-cost exponent/scale values.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Type #1086 is named UltimateWeaponStats and the structural audit records 12 fields and one static constructor. The companion audit lists ChainLightningDamage, SmartMissilesDamage, DeathWaveDamage, InnerLandMinesDamage, PoisonSwampDamage, PoisonSwampDuration, PoisonSwampCooldown, GoldenTowerBonusCost, SpotlightAngleCost, plusCostsExpHigh, plusCostsExpLow, and plusCostsMid. JSON blob SHA b6cc574abe109730d7140ca8525a8d14e071144a.",
+        "relatedClaims": [],
+        "relationships": [],
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "limitations": [
+          "VERIFIED applies only to the declared metadata structure and field names.",
+          "The fields do not establish the values, cost equations, damage calculations, scaling rules, or runtime use of those values.",
+          "The export does not include method bodies or IL.",
+          "Metadata format v39 is not a verified game release/build."
+        ]
+      }
+    }
+  }
+}

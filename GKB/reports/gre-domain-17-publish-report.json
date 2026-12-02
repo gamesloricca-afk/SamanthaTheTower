@@ -1,0 +1,83 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-02T05:38:57.841Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 3,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D17-GRE-001",
+      "domain": "formulas-and-calculations",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/formulas-and-calculations/claims/CLM-D17-GRE-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D17-GRE-001",
+        "domainCandidates": [
+          "formulas-and-calculations"
+        ],
+        "subject": "formulas.metadataInventory",
+        "claim": "The pinned GRE Formulas and Calculations export contains 57 type records, 1,701 fields, 1,257 methods, and 229 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "formulas-and-calculations": "d24beb61cc5880b4e51db58ec180d555b76ff9d414bee8be8d573bf8f11fe854"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 78
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D17-GRE-002",
+      "domain": "formulas-and-calculations",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/formulas-and-calculations/claims/CLM-D17-GRE-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D17-GRE-002",
+        "domainCandidates": [
+          "formulas-and-calculations"
+        ],
+        "subject": "statsValueCalculator.declaredInterface",
+        "claim": "The GRE export declares StatsValueCalculator (#927) with eight methods and no fields or properties: two GetStatValue overloads, GetCurrentRoundValue, GetBattleHistoryValue, GetNumericStatValue, GetCurrentRoundNumericValue, GetBattleHistoryNumericValue, and GetTierValue.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "formulas-and-calculations": "cdadf91bb32f0c4fcb59c3c50f971b2a8c1ba1c3180937ed30e21dc181203137"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D17-GRE-003",
+      "domain": "formulas-and-calculations",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/formulas-and-calculations/claims/CLM-D17-GRE-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D17-GRE-003",
+        "domainCandidates": [
+          "formulas-and-calculations"
+        ],
+        "subject": "ultimateWeaponStats.metadataSurface",
+        "claim": "The GRE export declares UltimateWeaponStats (#1086) with 12 fields and a static constructor. The declared field names cover selected Ultimate Weapon damage, duration, cooldown, bonus-cost, angle-cost, and plus-cost exponent/scale values.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "formulas-and-calculations": "a2307a873d38a119aece7a0ead862075417399078e9e2b923150f4d7075f3faf"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 7
+      }
+    }
+  ]
+}
