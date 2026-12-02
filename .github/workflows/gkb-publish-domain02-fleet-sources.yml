@@ -80,7 +80,7 @@ jobs:
           const a=auditCanonicalIntegrity(); assert.equal(a.summary.errors,0,JSON.stringify(a.findings.filter(x=>x.severity==='ERROR')));
           const s=searchCanonicalClaims({domain:'enemies',limit:1000});
           for(let i=1;i<=7;i++){const id='CLM-D02-FLEET-'+String(i).padStart(3,'0');const c=s.results.find(x=>x.claimId===id);assert.ok(c,'Missing '+id);assert.equal(c.verificationStatus,'EXTERNAL-UNVERIFIED');}
-          fs.writeFileSync('../reports/domain-02-fleet-integrity-audit-2026-12-02.json',JSON.stringify(a,null,2)+'\\n',{flag:'wx'});
+          fs.writeFileSync('../reports/domain-02-fleet-integrity-audit-2026-12-02.json',JSON.stringify(a,null,2)+'\n',{flag:'wx'});
           console.log(JSON.stringify({status:'VALIDATED',created:r.summary.created,enemiesClaims:s.totalMatches,integrity:a.summary}));
           NODE
       - name: Commit canonical claims and reports
