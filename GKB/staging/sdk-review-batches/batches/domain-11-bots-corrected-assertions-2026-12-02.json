@@ -1,0 +1,127 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "bots",
+  "reviewedAt": "2026-12-02",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "graphVersion": 3,
+    "graphGeneratedFor": "2026-10-15",
+    "readAgainstVersion": "v28.3.0"
+  },
+  "reconciliation": {
+    "source": "GKB/staging/objects/6453c7eceb1b07d423370beec54557c27456985bb6e1f0ba3197014e37fb2439.json",
+    "parentNodes": "GKB/staging/objects/5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9.json",
+    "note": "These decisions use the actual staged source assertion IDs and their parent nodes 199–201. They do not reuse the rejected node-map artifact's incorrect IDs 457–467 or its colliding claim IDs 001–011."
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000199-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "User-directed review",
+      "reviewedAt": "2026-12-02",
+      "note": "NEW_CANDIDATE — re-opened the exact staged bot.range assertion and its correct parent node 199. Preserve as an SDK source-model claim; do not promote to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D11-SDK-032",
+        "domain": "bots",
+        "subject": "bot.range.towerRangeAmplification",
+        "claim": "The pinned TheTowerSDK Bots knowledge node states that Bot Range is amplified by the tower's own range. The claim records the SDK model's dependency statement only; it does not assert an independently measured in-game radius formula.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Correct staged source assertion sdk-graph-node-000199-assertion-002 records bot.range.amplifiedByTowerRange=true. Its parent source node sdk-graph-node-000199 describes Bot Range as the radius covered while active and states that every bot's range is additionally amplified by tower range. Raw source origin is wiki, ref Golden Bot, verifiedAt 2026-08-16, readAgainstVersion v28.3.0.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bots knowledge graph and effective-range model",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; raw assertion source ref Golden Bot. This is SDK source context, not an assigned applicable game version.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source.",
+          "The raw assertion originates from the SDK knowledge graph's wiki context and is not independent runtime measurement.",
+          "SDK readAgainstVersion v28.3.0 is retained as source metadata and is not assigned as applicableGameVersion."
+        ],
+        "limitations": [
+          "This claim records the SDK dependency statement only; no exact radius multiplier, interpolation, or current live-game formula is asserted.",
+          "No independent version-matched in-game measurement was performed."
+        ],
+        "relatedClaims": [
+          "CLM-D11-SDK-004"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000200-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "User-directed review",
+      "reviewedAt": "2026-12-02",
+      "note": "NEW_CANDIDATE — re-opened the exact staged bot.cooldown assertion and its correct parent node 200. Keep the directional meaning separate from the existing claim that Cooldown is universal; retain EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D11-SDK-033",
+        "domain": "bots",
+        "subject": "bot.cooldown.downwardImprovement",
+        "claim": "The pinned TheTowerSDK Bot Cooldown knowledge node records that lower cooldown values are improvements (the stat improves downward). This is distinct from the existing claim that Cooldown is a universal bot stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Correct staged source assertion sdk-graph-node-000200-assertion-002 records bot.cooldown.improvesDownward=true. Its parent source node sdk-graph-node-000200 describes cooldown as time between activations and explicitly warns that lower values are better. Raw source origin is wiki, ref Golden Bot, verifiedAt 2026-08-16, readAgainstVersion v28.3.0.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bots knowledge graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; raw assertion source ref Golden Bot. This is SDK source context, not an assigned applicable game version.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source.",
+          "The directional statement originates from the SDK knowledge graph's wiki context and is not independent runtime measurement.",
+          "The node's 120s starting value, 3s step, upgrade-only floor, and lab-adjusted floor are not included in this atomic claim."
+        ],
+        "limitations": [
+          "This claim records only the direction of improvement; it does not assert a universal cooldown base, level cap, or final floor.",
+          "No independent version-matched in-game measurement was performed."
+        ],
+        "relatedClaims": [
+          "CLM-D11-SDK-004"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000201-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "User-directed review",
+      "reviewedAt": "2026-12-02",
+      "note": "NEW_CANDIDATE — re-opened the exact staged bot.bonus assertion and correct parent node 201. The parent node preserves both non-universal status and the three-bot count; keep the statement source-scoped.",
+      "canonical": {
+        "claimId": "CLM-D11-SDK-034",
+        "domain": "bots",
+        "subject": "bot.bonus.nonUniversalDistribution",
+        "claim": "The pinned TheTowerSDK model treats Bonus as a non-universal bot stat and records it on three of the five bot records.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Correct staged source assertions sdk-graph-node-000201-assertion-001 and sdk-graph-node-000201-assertion-002 record bot.bonus.isAUniversalBotStat=false and bot.bonus.botsWithThisStat=3. The parent source node sdk-graph-node-000201 warns that the same field name can represent different effects across bots. Raw source origin for both assertions is code, ref the pinned SDK BOT_UPGRADES_DATA, verifiedAt 2026-08-17, readAgainstVersion v28.3.0.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and Bots knowledge graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0. This is SDK source context, not an assigned applicable game version.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source.",
+          "The count and non-universal status are properties of the pinned SDK catalog/model, not independent proof of live-game behavior.",
+          "The same Bonus label is not treated as a shared effect or common unit across bots."
+        ],
+        "limitations": [
+          "This claim does not identify the three bots or assert their distinct Bonus formulas.",
+          "No independent version-matched in-game measurement was performed."
+        ],
+        "relatedClaims": [
+          "CLM-D11-SDK-005"
+        ],
+        "relationships": []
+      }
+    }
+  ],
+  "note": "Prepared from the correct staged assertion IDs and exact pinned SDK source context. This batch is staged for the existing controlled-import workflow; it is not a canonical publisher preview and does not claim publication or persistence."
+}
