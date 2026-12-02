@@ -1,4 +1,4 @@
-# D02–D20 — consolidated status, 32 source-backed findings, and final validation
+# D02–D20 — consolidated status, 34 source-backed findings, and final validation
 
 - Report date: 2026-12-02
 - Canonical repository: `gamesloricca-afk/SamanthaTheTower`
@@ -12,7 +12,7 @@
 
 This report consolidates the current D02–D20 domain status after rechecking canonical GKB and the existing domain reports.
 
-**32 source-backed findings are listed below.** This is a count of distinct, traceable observations and source assertions, not a claim that 32 new canonical files were created in this session.
+**34 source-backed findings are listed below.** This is a count of distinct, traceable observations and source assertions, not a claim that 32 new canonical files were created in this session.
 
 ### Domain status
 
@@ -58,8 +58,13 @@ These domain counts are file counts under their canonical domain `claims/` direc
 ### D13 — Perks
 
 8. The pinned GRE Perks export contains 39 type records, 1,984 fields, 2,349 methods, and 937 properties; field type references remain unresolved in the export.
-9. The SDK generated Research index reports 260 rows (236 named and 24 unnamed), while the hand-maintained LAB_CATALOG contains 234 records. These are different SDK arrays, not automatically one live-game count.
+9. GRE declares `Perks` (#778) with 72 fields, 39 methods, and 4 properties, and `PerkPick` (#779) with 2 fields, 6 methods, and 2 properties; signatures do not prove selection or auto-pick behavior.
 10. `GKB-PERKS-0001` and `GKB-PERKS-0002` preserve the Perk Wave Requirement source disagreement: `multiply` versus `add`. Both remain CONFLICTING.
+
+### D08 — Research (cross-domain discrepancy reminder)
+
+33. The SDK generated Research index reports 260 rows (236 named and 24 unnamed), while the hand-maintained LAB_CATALOG contains 234 records; the save-format fixture separately documents a 250-slot labOrder. These are different source arrays/contexts, not a resolved live-game cap.
+34. `CLM-D08-GRE-006` keeps `RESEARCH_LIMIT=260` as HYPOTHESIS; the 250/260 and 225/234 discrepancies remain open and no winner is selected.
 
 ### D14 — Relics
 
