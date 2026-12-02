@@ -70,7 +70,7 @@ jobs:
       - name: Rebuild Domain 14 staging from integrity-pinned GRE snapshot
         working-directory: GKB/runtime
         run: |
-          npm run stage:gre-evidence -- ../staging/gre-domain-14-relics-source-snapshot/TestAccount-d1918c66 ../staging/gre-domain-14-relics 2026-12-02 d1918c66c4a2d88656800515ef648124816680ec 20e03b93e8aa58459c3ffeab00ebf3de41a1bf1c
+          npm run stage:gre-evidence -- ../staging/gre-domain-14-relics-source-snapshot/TestAccount-d1918c66 ../staging/gre-domain-14-relics 2026-12-02 d1918c66c4a2d88656800515ef648124816680ec 707b4cc18ea3a81954c5ba1c74ba69b0fd6f09a7
 
       - name: Verify staging and source reconciliation
         working-directory: GKB/runtime
