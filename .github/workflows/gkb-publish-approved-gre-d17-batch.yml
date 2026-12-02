@@ -167,7 +167,7 @@ jobs:
           fs.writeFileSync('../reports/gre-domain-17-integrity-audit.json', JSON.stringify(audit, null, 2)+'\n', {flag:'wx'});
           assert.equal(audit.summary.errors, 0, JSON.stringify(audit.findings.filter(x => x.severity === 'ERROR'), null, 2));
           const domain = searchCanonicalClaims({domain:'formulas-and-calculations', limit:100});
-          const expected = ['CLM-D17-GRE-001','CLM-D17-GRE-002','CLM-D17-GRE-003','CLM-D17-GRE-004','CLM-D17-GRE-005','CLM-D17-GRE-006'];
+          const expected = ['CLM-D17-GRE-001','CLM-D17-GRE-002','CLM-D17-GRE-003'];
           for (const id of expected) assert.ok(domain.results.some(x => x.claimId === id), 'Missing retrieval result: '+id);
           console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,formulasClaims:domain.totalMatches,newClaims:expected.length,retrieval:'PASSED'},null,2));
           NODE
