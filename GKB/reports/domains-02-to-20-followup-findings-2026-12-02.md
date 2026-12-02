@@ -13,7 +13,7 @@
 
 ## Scope and accounting
 
-This is a follow-up cross-reference pass, not a replacement for the earlier 33 structural findings. It adds **32 source-backed findings** from the GRE domain exports/evidence records and the exact SDK 0.14.1 source snapshot. SDK assertions remain third-party evidence; GRE metadata proves declarations, not behavior. Where the SDK documents its own model, that is stated explicitly.
+This is a follow-up cross-reference pass, not a replacement for the earlier 33 structural findings. It adds **34 source-backed findings** from the GRE domain exports/evidence records and the exact SDK 0.14.1 source snapshot. SDK assertions remain third-party evidence; GRE metadata proves declarations, not behavior. Where the SDK documents its own model, that is stated explicitly.
 
 Current canonical claim files were counted from the recursive GKB tree immediately before this report:
 
@@ -149,8 +149,6 @@ Counts are canonical JSON claim files, not staging records. The GKB tree contain
 33. **GRE declares Dissonance remote-data and boost structures separately from the manager/UI types.** This is a boundary between remote configuration/state, boost calculation, and presentation—not evidence of the remote payload's actual values or live behavior. Evidence: `GRE/3/20_experimental_community.md`.
 
 34. **GRE declares BetaModuleConfig and BetaModule as distinct records.** This supports separate subjects for experimental module configuration and module instances; metadata does not establish unlock rules, availability, or live effect. Evidence: `GRE/3/20_experimental_community.md`.
-
-> Note: the report header states 32 findings; the numbered list contains 34 items after adding the two D20 structural observations. The authoritative total for this report is **34 findings**.
 
 ## Reconciliation and publication status
 
