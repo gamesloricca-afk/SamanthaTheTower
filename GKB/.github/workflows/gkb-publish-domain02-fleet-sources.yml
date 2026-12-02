@@ -1,0 +1,91 @@
+name: Samantha - Publish Reviewed Domain 02 Fleet Source Batch
+on:
+  push:
+    branches: [GKB]
+    paths:
+      - 'GKB/staging/domain-02-fleet/authorize.json'
+permissions:
+  contents: write
+concurrency:
+  group: samantha-gkb-domain02-fleet-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: "${{ github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet sources' }}"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: GKB
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: GKB/runtime/package-lock.json
+      - name: Verify pinned batch authorization
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          const a=JSON.parse(fs.readFileSync('../staging/domain-02-fleet/authorize.json','utf8'));
+          const b=JSON.parse(fs.readFileSync('../staging/domain-02-fleet/source-batch.json','utf8'));
+          assert.equal(a.format,'SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION'); assert.equal(a.branch,'GKB');
+          assert.equal(a.baseCommit,'e56ae84c99fa1137ca05eed9e3e97b54655cd2a2'); assert.equal(b.baseCommit,a.baseCommit);
+          assert.equal(a.claimCount,7); assert.equal(b.records.length,7);
+          assert.ok(b.records.every(x=>x.review.reviewer==='User-directed review'&&x.review.decision==='APPROVE'));
+          assert.ok(b.records.every(x=>x.review.canonical.verificationStatus==='EXTERNAL-UNVERIFIED'));
+          console.log('Pinned seven-record batch and explicit authorization verified.');
+          NODE
+      - name: Install pinned runtime
+        working-directory: GKB/runtime
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Run source-normalizer and publisher safeguards
+        working-directory: GKB/runtime
+        run: |
+          npm run test:reviewed-source-claim
+          npm run test:canonical-publisher
+          npm run test:canonical-records
+          npm run test:canonical-search
+          npm run test:canonical-integrity-audit
+      - name: Build controlled preview
+        working-directory: GKB/runtime
+        run: node ../adapter/reviewed-external-source-batch-preview.mjs ../staging/domain-02-fleet/source-batch.json ../staging/domain-02-fleet/preview.json
+      - name: Verify preview identity and provenance
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          const p=JSON.parse(fs.readFileSync('../staging/domain-02-fleet/preview.json','utf8'));
+          assert.equal(p.sourceApprovedCount,7); assert.equal(p.canonicalWrites,undefined);
+          assert.deepEqual(p.claims.map(x=>x.claimId),Array.from({length:7},(_,i)=>'CLM-D02-FLEET-'+String(i+1).padStart(3,'0')));
+          assert.ok(p.claims.every(x=>x.domain==='enemies'&&x.verificationStatus==='EXTERNAL-UNVERIFIED'));
+          assert.ok(p.claims.every(x=>x.provenance.length===1&&x.provenance[0].sourceReference));
+          console.log('Preview source/provenance assertions passed.');
+          NODE
+      - name: Publish through canonical publisher
+        working-directory: GKB/runtime
+        run: npm run publish:canonical -- --publish ../staging/domain-02-fleet/preview.json --report ../reports/domain-02-fleet-publish-report-2026-12-02.json
+      - name: Validate persisted canonical claims
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
+          import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
+          const r=JSON.parse(fs.readFileSync('../reports/domain-02-fleet-publish-report-2026-12-02.json','utf8'));
+          assert.deepEqual(r.summary,{created:7,skipped:0,rejected:0,exactSemanticDuplicatesRejected:0});
+          const a=auditCanonicalIntegrity(); assert.equal(a.summary.errors,0,JSON.stringify(a.findings.filter(x=>x.severity==='ERROR')));
+          const s=searchCanonicalClaims({domain:'enemies',limit:1000});
+          for(let i=1;i<=7;i++){const id='CLM-D02-FLEET-'+String(i).padStart(3,'0');const c=s.results.find(x=>x.claimId===id);assert.ok(c,'Missing '+id);assert.equal(c.verificationStatus,'EXTERNAL-UNVERIFIED');}
+          fs.writeFileSync('../reports/domain-02-fleet-integrity-audit-2026-12-02.json',JSON.stringify(a,null,2)+'\\n',{flag:'wx'});
+          console.log(JSON.stringify({status:'VALIDATED',created:r.summary.created,enemiesClaims:s.totalMatches,integrity:a.summary}));
+          NODE
+      - name: Commit canonical claims and reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GKB/domains/enemies/claims GKB/reports/domain-02-fleet-publish-report-2026-12-02.json GKB/reports/domain-02-fleet-integrity-audit-2026-12-02.json
+          git rm GKB/staging/domain-02-fleet/authorize.json
+          git commit -m "data(GKB): publish reviewed Domain 02 Fleet sources"
+          git push origin HEAD:GKB

@@ -1,0 +1,276 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_EXTERNAL_SOURCE_BATCH",
+  "formatVersion": 1,
+  "repository": "gamesloricca-afk/SamanthaTheTower",
+  "targetBranch": "GKB",
+  "baseCommit": "e56ae84c99fa1137ca05eed9e3e97b54655cd2a2",
+  "reviewer": "User-directed review",
+  "records": [
+    {
+      "envelope": {
+        "formatVersion": 1,
+        "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+        "source": {
+          "sourceType": "OTHER",
+          "sourceName": "TheTowerSDK",
+          "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts",
+          "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-02",
+          "evidence": "TheTowerSDK 0.14.1 enemy data and enemy knowledge compartment state that Fleet enemies use normal spawn-cap slots.",
+          "limitations": [
+            "SDK declarations are supporting evidence only and do not independently prove live-game behavior."
+          ]
+        }
+      },
+      "review": {
+        "decision": "APPROVE",
+        "reviewer": "User-directed review",
+        "reviewedAt": "2026-12-02",
+        "canonical": {
+          "claimId": "CLM-D02-FLEET-001",
+          "domain": "enemies",
+          "subject": "SDK Fleet normal cap",
+          "claim": "TheTowerSDK 0.14.1 enemy data and enemy knowledge compartment state that Fleet enemies use normal spawn-cap slots.",
+          "classification": "OBJECTIVE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "TheTowerSDK 0.14.1 enemy data and enemy knowledge compartment state that Fleet enemies use normal spawn-cap slots.",
+          "limitations": [
+            "SDK declarations are supporting evidence only and do not independently prove live-game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "envelope": {
+        "formatVersion": 1,
+        "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+        "source": {
+          "sourceType": "COMMUNITY",
+          "sourceName": "Towerstats — Enemies guide",
+          "sourceReference": "https://towerstats.org/guide/enemies/",
+          "sourceVersion": "Page updated 2026-11-19",
+          "publicationDate": "2026-11-19",
+          "retrievedAt": "2026-12-02",
+          "evidence": "Towerstats reports that Fleet enemies count toward the normal enemy spawn cap.",
+          "limitations": [
+            "Community-maintained guide; statement is preserved as a source report, not independently verified game behavior."
+          ]
+        }
+      },
+      "review": {
+        "decision": "APPROVE",
+        "reviewer": "User-directed review",
+        "reviewedAt": "2026-12-02",
+        "canonical": {
+          "claimId": "CLM-D02-FLEET-002",
+          "domain": "enemies",
+          "subject": "Towerstats Fleet normal cap",
+          "claim": "Towerstats reports that Fleet enemies count toward the normal enemy spawn cap.",
+          "classification": "OBJECTIVE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "Towerstats reports that Fleet enemies count toward the normal enemy spawn cap.",
+          "limitations": [
+            "Community-maintained guide; statement is preserved as a source report, not independently verified game behavior."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "envelope": {
+        "formatVersion": 1,
+        "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+        "source": {
+          "sourceType": "COMMUNITY",
+          "sourceName": "Tower Hub — Enemies overview",
+          "sourceReference": "https://www.tower-hub.com/wiki/enemy/enemies",
+          "sourceVersion": "Page date not stated",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-02",
+          "evidence": "Tower Hub reports that Fleet enemies do not count toward the normal enemy spawn cap.",
+          "limitations": [
+            "Community-maintained page; publication date and exact applicable game version are not stated."
+          ]
+        }
+      },
+      "review": {
+        "decision": "APPROVE",
+        "reviewer": "User-directed review",
+        "reviewedAt": "2026-12-02",
+        "canonical": {
+          "claimId": "CLM-D02-FLEET-003",
+          "domain": "enemies",
+          "subject": "Tower Hub Fleet excluded from normal cap",
+          "claim": "Tower Hub reports that Fleet enemies do not count toward the normal enemy spawn cap.",
+          "classification": "OBJECTIVE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "Tower Hub reports that Fleet enemies do not count toward the normal enemy spawn cap.",
+          "limitations": [
+            "Community-maintained page; publication date and exact applicable game version are not stated."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "envelope": {
+        "formatVersion": 1,
+        "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+        "source": {
+          "sourceType": "COMMUNITY",
+          "sourceName": "The Tower Fandom Wiki — Enemies",
+          "sourceReference": "https://the-tower-idle-tower-defense.fandom.com/wiki/Enemies",
+          "sourceVersion": "V27-era page context; exact publication date not stated",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-02",
+          "evidence": "The Tower Fandom Wiki reports that Fleet enemies occupy normal enemy spawn-cap slots.",
+          "limitations": [
+            "Fan-maintained page with V27-era context; exact publication date and current-version applicability are not established."
+          ]
+        }
+      },
+      "review": {
+        "decision": "APPROVE",
+        "reviewer": "User-directed review",
+        "reviewedAt": "2026-12-02",
+        "canonical": {
+          "claimId": "CLM-D02-FLEET-004",
+          "domain": "enemies",
+          "subject": "Fandom Fleet normal cap",
+          "claim": "The Tower Fandom Wiki reports that Fleet enemies occupy normal enemy spawn-cap slots.",
+          "classification": "OBJECTIVE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "The Tower Fandom Wiki reports that Fleet enemies occupy normal enemy spawn-cap slots.",
+          "limitations": [
+            "Fan-maintained page with V27-era context; exact publication date and current-version applicability are not established."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "envelope": {
+        "formatVersion": 1,
+        "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+        "source": {
+          "sourceType": "OFFICIAL",
+          "sourceName": "Tech Tree Games — V28.3 Patch Notes",
+          "sourceReference": "https://www.techtreegames.com/post/v28-3-patch-notes",
+          "sourceVersion": "v28.3; published 2026-06-29",
+          "publicationDate": "2026-06-29",
+          "retrievedAt": "2026-12-02",
+          "evidence": "Tech Tree Games states that support enemies spawning alongside Fleets have their own spawn cap beginning with V28.3.",
+          "limitations": [
+            "This statement establishes the official patch-note text; it does not specify the cap size or Fleet main-unit slot accounting."
+          ]
+        }
+      },
+      "review": {
+        "decision": "APPROVE",
+        "reviewer": "User-directed review",
+        "reviewedAt": "2026-12-02",
+        "canonical": {
+          "claimId": "CLM-D02-FLEET-005",
+          "domain": "enemies",
+          "subject": "Official separate escort cap",
+          "claim": "Tech Tree Games states that support enemies spawning alongside Fleets have their own spawn cap beginning with V28.3.",
+          "classification": "OBJECTIVE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "Tech Tree Games states that support enemies spawning alongside Fleets have their own spawn cap beginning with V28.3.",
+          "limitations": [
+            "This statement establishes the official patch-note text; it does not specify the cap size or Fleet main-unit slot accounting."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "envelope": {
+        "formatVersion": 1,
+        "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+        "source": {
+          "sourceType": "COMMUNITY",
+          "sourceName": "Towerstats — Enemies guide",
+          "sourceReference": "https://towerstats.org/guide/enemies/",
+          "sourceVersion": "Page updated 2026-11-19",
+          "publicationDate": "2026-11-19",
+          "retrievedAt": "2026-12-02",
+          "evidence": "Towerstats reports Fleet escort groups of 10–14 support enemies.",
+          "limitations": [
+            "Community-maintained reported range; not independently verified."
+          ]
+        }
+      },
+      "review": {
+        "decision": "APPROVE",
+        "reviewer": "User-directed review",
+        "reviewedAt": "2026-12-02",
+        "canonical": {
+          "claimId": "CLM-D02-FLEET-006",
+          "domain": "enemies",
+          "subject": "Towerstats escort group size",
+          "claim": "Towerstats reports Fleet escort groups of 10–14 support enemies.",
+          "classification": "OBJECTIVE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "Towerstats reports Fleet escort groups of 10–14 support enemies.",
+          "limitations": [
+            "Community-maintained reported range; not independently verified."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    },
+    {
+      "envelope": {
+        "formatVersion": 1,
+        "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+        "source": {
+          "sourceType": "COMMUNITY",
+          "sourceName": "Tower Hub — Fleet Enemies",
+          "sourceReference": "https://www.tower-hub.com/wiki/enemy/fleet-enemies",
+          "sourceVersion": "Page date not stated",
+          "publicationDate": null,
+          "retrievedAt": "2026-12-02",
+          "evidence": "Tower Hub reports Fleet escort groups of 10–15 support enemies.",
+          "limitations": [
+            "Community-maintained reported range; publication date and exact applicable game version are not stated."
+          ]
+        }
+      },
+      "review": {
+        "decision": "APPROVE",
+        "reviewer": "User-directed review",
+        "reviewedAt": "2026-12-02",
+        "canonical": {
+          "claimId": "CLM-D02-FLEET-007",
+          "domain": "enemies",
+          "subject": "Tower Hub escort group size",
+          "claim": "Tower Hub reports Fleet escort groups of 10–15 support enemies.",
+          "classification": "OBJECTIVE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "applicableGameVersion": null,
+          "evidence": "Tower Hub reports Fleet escort groups of 10–15 support enemies.",
+          "limitations": [
+            "Community-maintained reported range; publication date and exact applicable game version are not stated."
+          ],
+          "relatedClaims": [],
+          "relationships": []
+        }
+      }
+    }
+  ]
+}
