@@ -1,0 +1,353 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
+  "formatVersion": 1,
+  "domain": "strategies-and-build-interactions",
+  "sdk": {
+    "package": "thetowersdk",
+    "version": "0.14.1",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+  },
+  "reviewedAt": "2026-12-01",
+  "sourceProvenance": {
+    "repository": "TmRxJD/TheTowerSDK",
+    "commit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+    "packageVersion": "0.14.1",
+    "graphArtifactRun": 46086705620,
+    "graphSnapshot": "SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0",
+    "sourceFiles": [
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/build-targets.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts",
+      "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/build-target-conditions.test.ts"
+    ]
+  },
+  "reconciliation": {
+    "sourceAssertions": 10,
+    "approvedNew": 10,
+    "deferred": 0,
+    "conflict": 0,
+    "exactDuplicate": 0
+  },
+  "decisions": [
+    {
+      "stagingRecordId": "sdk-graph-node-000302-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct build-target/strategy assertion; preserve community-versus-catalog provenance and EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D18-SDK-001",
+        "domain": "strategies-and-build-interactions",
+        "subject": "buildTarget.weaponInitialCount",
+        "claim": "The pinned SDK community-vocabulary model recognizes nine weapon initials for build-target shorthand.",
+        "classification": "SENTIMENT",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The assertion records weaponInitialCount=9; source origin=user; source ref=community build vocabulary; verifiedAt 2026-08-17.",
+        "sourceName": "TheTowerSDK 0.14.1 — Build target and strategy vocabulary",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/build-targets.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/build-target-conditions.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its build-target grammar, catalog-derived conditions, or community-derived assertions.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK source origins user and code are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "The value describes community shorthand vocabulary, not a game-defined mode or state."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000302-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct build-target/strategy assertion; preserve community-versus-catalog provenance and EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D18-SDK-002",
+        "domain": "strategies-and-build-interactions",
+        "subject": "buildTarget.weaponInitialsAllResolve",
+        "claim": "Every weapon initial in the pinned SDK build-target grammar resolves to a weapon name in its Ultimate Weapon stat catalog.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The assertion records weaponInitialsAllResolve=true; source origin=code; source ref=thetowersdk ULTIMATE_WEAPON_STATS; verifiedAt 2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Build target and strategy vocabulary",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/build-targets.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/build-target-conditions.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its build-target grammar, catalog-derived conditions, or community-derived assertions.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK source origins user and code are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This verifies the SDK's grammar-to-catalog mapping, not whether every combination is reachable."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000302-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct build-target/strategy assertion; preserve community-versus-catalog provenance and EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D18-SDK-003",
+        "domain": "strategies-and-build-interactions",
+        "subject": "buildTarget.permaAndQuantityAreDisjoint",
+        "claim": "The pinned SDK Ultimate Weapon stat catalog makes perma targets and quantity targets disjoint: no weapon appears in both sets, and together the sets cover all nine weapons.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The assertion records permaAndQuantityAreDisjoint=true; source origin=code; source ref=thetowersdk ULTIMATE_WEAPON_STATS; verifiedAt 2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Build target and strategy vocabulary",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/build-targets.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/build-target-conditions.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its build-target grammar, catalog-derived conditions, or community-derived assertions.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK source origins user and code are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This is a derived property of the pinned SDK stat catalog and does not make every parsed shorthand target reachable."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000303-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct build-target/strategy assertion; preserve community-versus-catalog provenance and EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D18-SDK-004",
+        "domain": "strategies-and-build-interactions",
+        "subject": "buildTarget.perma.weaponCount",
+        "claim": "The pinned SDK Ultimate Weapon stat catalog identifies four weapons with both Duration and Cooldown stats, so only those four can satisfy its perma-target condition.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The assertion records weaponCount=4; source origin=code; source ref=thetowersdk ULTIMATE_WEAPON_STATS; verifiedAt 2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Build target and strategy vocabulary",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/build-targets.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/build-target-conditions.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its build-target grammar, catalog-derived conditions, or community-derived assertions.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK source origins user and code are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This is a catalog-derived count; it is not a recommendation to pursue a perma build."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000303-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct build-target/strategy assertion; preserve community-versus-catalog provenance and EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D18-SDK-005",
+        "domain": "strategies-and-build-interactions",
+        "subject": "buildTarget.perma.requiresDurationAndCooldown",
+        "claim": "The pinned SDK perma-target condition requires both Duration and Cooldown; a weapon missing either stat has no defined perma target.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The assertion records requiresDurationAndCooldown=true; source origin=code; source ref=thetowersdk ULTIMATE_WEAPON_STATS; verifiedAt 2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Build target and strategy vocabulary",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/build-targets.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/build-target-conditions.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its build-target grammar, catalog-derived conditions, or community-derived assertions.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK source origins user and code are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "The claim describes the SDK's community-target definition, not a native game flag."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000304-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct build-target/strategy assertion; preserve community-versus-catalog provenance and EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D18-SDK-006",
+        "domain": "strategies-and-build-interactions",
+        "subject": "buildTarget.quantity.weaponCount",
+        "claim": "The pinned SDK Ultimate Weapon stat catalog identifies five weapons with a Quantity stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The assertion records weaponCount=5; source origin=code; source ref=thetowersdk ULTIMATE_WEAPON_STATS; verifiedAt 2026-08-18.",
+        "sourceName": "TheTowerSDK 0.14.1 — Build target and strategy vocabulary",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/build-targets.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/build-target-conditions.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its build-target grammar, catalog-derived conditions, or community-derived assertions.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK source origins user and code are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This is a count of weapons with a Quantity stat in the pinned SDK catalog."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000304-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct build-target/strategy assertion; preserve community-versus-catalog provenance and EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D18-SDK-007",
+        "domain": "strategies-and-build-interactions",
+        "subject": "buildTarget.quantity.subStatContributionFloors",
+        "claim": "The pinned SDK community-derived build-target model records that module Quantity sub-stat contributions floor rather than round.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The assertion records subStatContributionFloors=true; source origin=user; source ref=community build vocabulary; verifiedAt 2026-08-17.",
+        "sourceName": "TheTowerSDK 0.14.1 — Build target and strategy vocabulary",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/build-targets.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/build-target-conditions.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its build-target grammar, catalog-derived conditions, or community-derived assertions.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK source origins user and code are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This is a community-derived statement preserved by the SDK; it remains external-unverified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000305-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct build-target/strategy assertion; preserve community-versus-catalog provenance and EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D18-SDK-008",
+        "domain": "strategies-and-build-interactions",
+        "subject": "buildTarget.slowThreshold.chronoFieldOwnStatMaxPercent",
+        "claim": "The pinned SDK community-derived slow-threshold model records Chrono Field's own Speed Reduction stat maximum as 75%.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The assertion records chronoFieldOwnStatMaxPercent=75; source origin=user; source ref=community build vocabulary; verifiedAt 2026-08-17.",
+        "sourceName": "TheTowerSDK 0.14.1 — Build target and strategy vocabulary",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/build-targets.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/build-target-conditions.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its build-target grammar, catalog-derived conditions, or community-derived assertions.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK source origins user and code are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This is a community-derived threshold record; it does not establish a universal build recommendation."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000305-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct build-target/strategy assertion; preserve community-versus-catalog provenance and EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D18-SDK-009",
+        "domain": "strategies-and-build-interactions",
+        "subject": "buildTarget.slowThreshold.slowHardCapPercent",
+        "claim": "The pinned SDK community-derived slow-threshold model records an overall slow hard cap of 90% across sources.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The assertion records slowHardCapPercent=90; source origin=user; source ref=community build vocabulary; verifiedAt 2026-08-17.",
+        "sourceName": "TheTowerSDK 0.14.1 — Build target and strategy vocabulary",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/build-targets.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/build-target-conditions.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its build-target grammar, catalog-derived conditions, or community-derived assertions.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK source origins user and code are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This is a community-derived cap statement preserved by the SDK and remains external-unverified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000305-assertion-003",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-01",
+      "note": "NEW_CANDIDATE — distinct build-target/strategy assertion; preserve community-versus-catalog provenance and EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D18-SDK-010",
+        "domain": "strategies-and-build-interactions",
+        "subject": "buildTarget.slowThreshold.slowSourcesMultiply",
+        "claim": "The pinned SDK community-derived slow-threshold model records slow sources as multiplying rather than adding.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The assertion records slowSourcesMultiply=true; source origin=user; source ref=community build vocabulary; verifiedAt 2026-08-17.",
+        "sourceName": "TheTowerSDK 0.14.1 — Build target and strategy vocabulary",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/build-targets.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/ultimate-weapons.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/reference/community-guides.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/knowledge/build-target-conditions.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe its build-target grammar, catalog-derived conditions, or community-derived assertions.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; that context is preserved separately and is not assigned as applicableGameVersion.",
+          "SDK source origins user and code are preserved in evidence; no claim is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "This is a community-derived stacking statement; no live-game behavior is independently verified here."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
+    }
+  ]
+}
