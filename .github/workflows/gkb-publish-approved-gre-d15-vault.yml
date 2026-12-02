@@ -78,7 +78,7 @@ jobs:
       - name: Rebuild Domain 15 GRE staging from the integrity-pinned snapshot
         working-directory: GKB/runtime
         run: |
-          npm run stage:gre-evidence -- ../staging/gre-domain-15-vault-source-snapshot/TestAccount-d1918c66 ../staging/gre-domain-15-vault 2026-12-02 d1918c66c4a2d88656800515ef648124816680ec "$(node -e "process.stdout.write(JSON.parse(require('fs').readFileSync('../staging/gre-import/publish-d15-vault.json','utf8')).snapshotManifestBlobSha)")"
+          npm run stage:gre-evidence -- ../staging/gre-domain-15-vault-source-snapshot/TestAccount-d1918c66 ../staging/gre-domain-15-vault $(date -u +%F) d1918c66c4a2d88656800515ef648124816680ec "$(node -e "process.stdout.write(JSON.parse(require('fs').readFileSync('../staging/gre-import/publish-d15-vault.json','utf8')).snapshotManifestBlobSha)")"
 
       - name: Verify staging and Vault domain reconciliation
         working-directory: GKB/runtime
@@ -171,7 +171,7 @@ jobs:
           import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
           const marker=JSON.parse(fs.readFileSync('../staging/gre-import/publish-d15-vault.json','utf8'));
           const audit=auditCanonicalIntegrity();
-          fs.writeFileSync('../reports/gre-domain-15-integrity-audit.json',JSON.stringify(audit,null,2)+'\n',{flag:'wx'});
+          fs.writeFileSync('../reports/gre-domain-15-integrity-audit.json',JSON.stringify(audit,null,2)+'\n');
           assert.equal(audit.summary.errors,0,JSON.stringify(audit.findings.filter(x=>x.severity==='ERROR'),null,2));
           const domain=searchCanonicalClaims({domain:'vault',limit:1000});
           for(const id of marker.claimIds) assert.ok(domain.results.some(x=>x.claimId===id),'Missing retrieval result: '+id);
