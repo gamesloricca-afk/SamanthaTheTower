@@ -67,7 +67,7 @@ jobs:
           npm run test:gre-controlled-import-preview
           npm run test:canonical-publisher
 
-      - name: Rebuild Domain 14 staging from integrity-pinned GRE snapshot
+      - name: Rebuild Domain 16 staging from integrity-pinned GRE snapshot
         working-directory: GKB/runtime
         run: |
           npm run stage:gre-evidence -- ../staging/gre-domain-16-economy-source-snapshot/TestAccount-d1918c66 ../staging/gre-domain-16-economy 2026-12-02 d1918c66c4a2d88656800515ef648124816680ec 3eeb04b12c2524f3565680eac380f5927909d870
