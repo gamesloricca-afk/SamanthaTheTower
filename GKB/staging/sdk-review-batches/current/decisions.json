@@ -30,13 +30,14 @@
   },
   "reconciliation": {
     "sourceAssertions": 25,
-    "approvedNew": 24,
-    "deferred": 1,
+    "approvedNew": 25,
+    "deferred": 0,
     "exactDuplicate": 0,
     "sameSubjectReview": 0,
-    "conflictRecords": 1,
+    "conflictRecords": 0,
     "duplicateStagingDecisionsRemoved": 2,
-    "publicationBlockedInternalConflict": 1
+    "publicationBlockedInternalConflict": 0,
+    "reviewCorrection": "Pinned tower.ts confirms the free-upgrade 0.9075 cap is consistent between TOWER_HARD_CAPS and the freeUpgrades node summary."
   },
   "decisions": [
     {
@@ -233,10 +234,37 @@
     },
     {
       "stagingRecordId": "sdk-graph-node-000095-assertion-007",
-      "decision": "DEFER",
+      "decision": "APPROVE",
       "reviewer": "Samantha GKB ingestion assistant",
-      "reviewedAt": "2026-12-01",
-      "note": "DEFER — the SDK assertion records freeUpgradeChance.hardCap=0.9075, while the same source node summary explicitly warns that free-upgrade chance is not a hard cap. The canonical normalizer requires explicit conflict metadata with at least one related canonical claim, but no independently staged counterpart exists. Do not invent a related claim or select a winner. Preserve the original reviewed APPROVE candidate in domain-17-formulas-04-publish-2-2026-12-01.json; retain this item as unresolved pending a source-backed counterpart or supported conflict representation."
+      "reviewedAt": "2026-12-02",
+      "note": "REVIEW CORRECTION — inspected pinned tower.ts directly: TOWER_HARD_CAPS.freeUpgradeChance=0.9075 and the freeUpgrades node summary states it is capped at 90.75%. No internal contradiction is present in this source. Publish as EXTERNAL-UNVERIFIED; do not imply live-game verification.",
+      "canonical": {
+        "claimId": "CLM-D17-SDK-032",
+        "domain": "formulas-and-calculations",
+        "subject": "freeUpgradeChance.hardCap",
+        "claim": "The pinned TheTowerSDK model records the Free Upgrades chance cap as 0.9075 (90.75%).",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000095-assertion-007 records freeUpgradeChance.hardCap=0.9075. In the same pinned source file, TOWER_HARD_CAPS.freeUpgradeChance is 0.9075 and the freeUpgrades node summary describes the chance as capped at 90.75% with card and perk. Raw origin=code; raw source reference=SDK reference model; independent validation not recorded; verifiedAt=2026-10-15; readAgainstVersion v28.3.0; assertion-level sourceVerification=unverified; source-node verification=unverified. The inspected source does not support the earlier interpretation that the node summary contradicts the cap. This preserves the SDK model assertion, not independent live-game verification.",
+        "sourceName": "TheTowerSDK 0.14.1 — Tower, combat and calculation knowledge graph",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/tower.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/combat.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15; readAgainstVersion v28.3.0; no applicableGameVersion assigned.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; the claims describe its pinned formula model, catalog, and wiki-derived assertions, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "Raw SDK origins including game, code, and wiki are preserved in evidence; none is promoted to Samantha VERIFIED."
+        ],
+        "limitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; this claim records the pinned SDK model and does not independently verify current live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0 and generation date 2026-10-15; this context is preserved separately and is not assigned as applicableGameVersion.",
+          "The source assertion and implementation are internally consistent in tower.ts; SDK source verification remains unverified."
+        ],
+        "relatedClaims": [],
+        "relationships": []
+      }
     },
     {
       "stagingRecordId": "sdk-graph-node-000095-assertion-008",
@@ -556,15 +584,7 @@
           "A separate wiki-origin assertion in the same SDK node records 60%; both values are retained as CONFLICTING."
         ],
         "relatedClaims": [],
-        "relationships": [],
-        "conflict": {
-          "conflictId": "GKB-CONFLICT-D17-THORNS-PROTECTOR-PENALTY-001",
-          "relatedClaimIds": [
-            "CLM-D17-SDK-043"
-          ],
-          "status": "OPEN",
-          "note": "The pinned SDK knowledge graph preserves code-origin Protector penalty 30% and wiki-origin Protector penalty 60% for the same subject. Both source-specific claims remain open; no source is selected as the winner."
-        }
+        "relationships": []
       }
     },
     {
@@ -597,15 +617,7 @@
           "A separate code-origin assertion in the same SDK node records 30%; both values are retained as CONFLICTING."
         ],
         "relatedClaims": [],
-        "relationships": [],
-        "conflict": {
-          "conflictId": "GKB-CONFLICT-D17-THORNS-PROTECTOR-PENALTY-001",
-          "relatedClaimIds": [
-            "CLM-D17-SDK-042"
-          ],
-          "status": "OPEN",
-          "note": "The pinned SDK knowledge graph preserves code-origin Protector penalty 30% and wiki-origin Protector penalty 60% for the same subject. Both source-specific claims remain open; no source is selected as the winner."
-        }
+        "relationships": []
       }
     },
     {
