@@ -1,7 +1,7 @@
 # Claim — CLM-D14-GRE-001
 
 - Claim ID: `CLM-D14-GRE-001`
-- Domain: `14 Relics`
+- Domain: `14 — Relics`
 - Subject: `relic.metadataInventory`
 - Claim type: OBJECTIVE
 - Verification status: VERIFIED
