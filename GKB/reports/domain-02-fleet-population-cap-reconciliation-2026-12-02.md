@@ -168,3 +168,49 @@ The existing GRE-to-GKB review requirements remain in force. The pinned D02 publ
 5. Continue the independent Fleet Thorns investigation; do not use population-cap evidence to resolve Thorns.
 
 Domain 02 remains active. The population-cap question is narrowed but not resolved; do not proceed to Domain 03.
+
+
+## Follow-up review — V29 Tournament Fleet Waves and current source pages
+
+Additional sources inspected after the initial reconciliation:
+
+- Official Tech Tree Games V29 Patch Notes, 2026-08-25:
+  https://www.techtreegames.com/post/v29-patch-notes
+- Official Tech Tree Games Zendesk article, "Tournaments - Legend and Mythic New Fleet Wave Mechanics":
+  https://techtreegames.zendesk.com/hc/en-us/articles/58296439461403--The-Tower-Tournaments-Legend-and-Mythic-New-Fleet-Wave-Mechanics
+- Tower Hub Fleet Enemies page, retrieved 2026-12-02:
+  https://www.tower-hub.com/wiki/enemy/fleet-enemies
+- Tower Hub Enemies overview, retrieved 2026-12-02:
+  https://www.tower-hub.com/wiki/enemy/enemies
+- Towerstats Enemies guide, updated 2026-11-19:
+  https://towerstats.org/guide/enemies/
+
+### V29 Tournament-specific behavior
+
+The official V29 patch notes and Zendesk explanation state that, in leagues with Fleets:
+- Fleet(s) spawn at the beginning of their wave.
+- Fleet-wave progress is determined by remaining Fleet health rather than the ordinary timer.
+- The next wave begins only after all Fleet(s) are dead.
+- Other enemy types continue to spawn as normal while the Fleet wave is active.
+
+This is a Tournament wave-progression rule. It does not specify the numerical normal-enemy cap, whether Fleet units themselves occupy normal slots, or whether normal enemies can exceed 120 in that mode. The phrase "continue to spawn as normal" must not be expanded into a claim that the normal cap is removed. Keep Tournament-specific Fleet-wave progression separate from the ordinary simultaneous spawn-cap question.
+
+### Current community page wording
+
+The current Towerstats Enemies guide continues to state that Fleet enemies count toward the normal 120 cap and that 10–14 escorts have a separate cap since V28.3.
+
+The current Tower Hub Enemies overview continues to attribute the statement that Fleets do not count toward the 120 normal cap to player reports, explicitly describing the cap figures as community-reported and unconfirmed. Its separate Fleet Enemies page says escorts have their own cap since V28.3 and describes a 10–15 escort group.
+
+The sources therefore still disagree about Fleet-unit cap membership. The V29 official patch note does not resolve that disagreement.
+
+### Updated disposition
+
+- Fleet-unit membership in the 120 normal cap: remains CONFLICTING / unresolved.
+- Escort/support separate cap: remains explicitly supported by official V28.3 patch notes.
+- Tournament Fleet-wave timing and progression: supported by official V29 patch notes and Zendesk article; scope is Tournament mode only.
+- Exact escort cap size and whether the cap is shared across Fleet groups: not established by the official sources inspected.
+- Escort group count: community sources differ (10–14 versus 10–15); unresolved.
+- Overall simultaneous enemy count: do not state 150 as a hard ceiling after V28.3 escorts are considered.
+
+No canonical claim or source conflict is resolved by this follow-up. No source is promoted to Samantha VERIFIED for live-game cap membership.
+
