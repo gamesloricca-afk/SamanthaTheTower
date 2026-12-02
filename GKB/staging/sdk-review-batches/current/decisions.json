@@ -34,10 +34,10 @@
     "deferred": 0,
     "exactDuplicate": 0,
     "sameSubjectReview": 0,
-    "conflictRecords": 0,
+    "conflictRecords": 1,
     "duplicateStagingDecisionsRemoved": 2,
     "publicationBlockedInternalConflict": 0,
-    "reviewCorrection": "Pinned tower.ts confirms the free-upgrade 0.9075 cap is consistent between TOWER_HARD_CAPS and the freeUpgrades node summary."
+    "reviewCorrection": "Pinned tower.ts confirms the free-upgrade 0.9075 cap is consistent; the existing independent Thorns 30%/60% conflict remains open and explicitly paired."
   },
   "decisions": [
     {
@@ -584,7 +584,15 @@
           "A separate wiki-origin assertion in the same SDK node records 60%; both values are retained as CONFLICTING."
         ],
         "relatedClaims": [],
-        "relationships": []
+        "relationships": [],
+        "conflict": {
+          "conflictId": "GKB-CONFLICT-D17-THORNS-PROTECTOR-PENALTY-001",
+          "relatedClaimIds": [
+            "CLM-D17-SDK-043"
+          ],
+          "status": "OPEN",
+          "note": "The pinned SDK knowledge graph preserves code-origin Protector penalty 30% and wiki-origin Protector penalty 60% for the same subject. Both source-specific claims remain open; no source is selected as the winner."
+        }
       }
     },
     {
@@ -617,7 +625,15 @@
           "A separate code-origin assertion in the same SDK node records 30%; both values are retained as CONFLICTING."
         ],
         "relatedClaims": [],
-        "relationships": []
+        "relationships": [],
+        "conflict": {
+          "conflictId": "GKB-CONFLICT-D17-THORNS-PROTECTOR-PENALTY-001",
+          "relatedClaimIds": [
+            "CLM-D17-SDK-042"
+          ],
+          "status": "OPEN",
+          "note": "The pinned SDK knowledge graph preserves code-origin Protector penalty 30% and wiki-origin Protector penalty 60% for the same subject. Both source-specific claims remain open; no source is selected as the winner."
+        }
       }
     },
     {
