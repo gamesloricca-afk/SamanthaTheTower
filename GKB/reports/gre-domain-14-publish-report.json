@@ -1,0 +1,83 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-02T05:30:45.442Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 3,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D14-GRE-001",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-GRE-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-GRE-001",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.metadataInventory",
+        "claim": "The pinned GRE Relics export contains 45 type records, 1,534 fields, 673 methods, and 104 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "34c2a16efc44210d982d9eee21363b803d8d148847d40a666401c013fa0d8c00"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 32
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D14-GRE-002",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-GRE-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-GRE-002",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.identifierEnum",
+        "claim": "The GRE Relics export declares an enum-like Relic type (#837) with 352 fields: one backing field and 351 named entries. The companion index records None = -1 and 350 non-None relic identifier values as decoded candidates spanning 0–349.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "041c47e20ff24796b104207901a177fefabdfefeffa8dc38afda847cea4024b2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 11
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D14-GRE-003",
+      "domain": "relics",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/relics/claims/CLM-D14-GRE-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-GRE-003",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "relic.enumTaxonomy",
+        "claim": "The GRE Relics export records decoded enum candidates for 27 named RelicStat identifiers, 7 UnlockType identifiers, 3 RarityType identifiers, and 3 RelicState identifiers.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "a3c5eb838ad29cf6a9702f11c1a959c75d8314dbdcb5493db71f07a17b28bdfd"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 21
+      }
+    }
+  ]
+}

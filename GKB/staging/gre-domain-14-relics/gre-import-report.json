@@ -1,0 +1,128 @@
+{
+  "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-12-02"
+  },
+  "counts": {
+    "claimsParsed": 3,
+    "sourcesParsed": 1,
+    "conflictsParsed": 0,
+    "recordsStaged": 3,
+    "invalid": 0,
+    "unmappedDomain": 0,
+    "missingSource": 0,
+    "unresolvedConflictReference": 0,
+    "unresolvedClaimConflictReference": 0,
+    "unknownFields": 0,
+    "rawSourceRecordsPreserved": 4,
+    "pending": 3,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "preIngestionMatchCounts": {
+      "NEW_CANDIDATE": 3,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "preIngestionMatchComparisons": 64
+  },
+  "duplicateIds": [],
+  "unmappedDomainRecords": [],
+  "unresolvedSourceReferences": [],
+  "unresolvedConflictReferences": [],
+  "unresolvedClaimConflictReferences": [],
+  "unknownFieldRecords": [],
+  "unknownFieldDetection": "TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records",
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 3,
+      "comparableCount": 3,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 5301,
+      "batchIndexing": true,
+      "candidateComparisons": 64,
+      "naiveComparisonCount": 15906,
+      "indexBucketCounts": {
+        "exact": 5220,
+        "subject": 5063,
+        "tokens": 8511
+      },
+      "counts": {
+        "NEW_CANDIDATE": 3,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D14-GRE-001",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "`relic.metadataInventory`",
+        "claim": "The pinned GRE Relics export contains 45 type records, 1,534 fields, 673 methods, and 104 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "34c2a16efc44210d982d9eee21363b803d8d148847d40a666401c013fa0d8c00"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 32
+      },
+      {
+        "incomingId": "CLM-D14-GRE-002",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "`relic.identifierEnum`",
+        "claim": "The GRE Relics export declares an enum-like `Relic` type (#837) with 352 fields: one backing field and 351 named entries. The companion index records `None = -1` and 350 non-None relic identifier values as decoded candidates spanning 0–349.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "041c47e20ff24796b104207901a177fefabdfefeffa8dc38afda847cea4024b2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 11
+      },
+      {
+        "incomingId": "CLM-D14-GRE-003",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "`relic.enumTaxonomy`",
+        "claim": "The GRE Relics export records decoded enum candidates for 27 named `RelicStat` identifiers, 7 `UnlockType` identifiers, 3 `RarityType` identifiers, and 3 `RelicState` identifiers.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "a3c5eb838ad29cf6a9702f11c1a959c75d8314dbdcb5493db71f07a17b28bdfd"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 21
+      }
+    ]
+  },
+  "limitations": [
+    "GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.",
+    "All source types remain UNKNOWN until attribution is explicitly reviewed.",
+    "Game version, SDK version, metadata version, publication date, and retrieval date remain separate.",
+    "Conflicting source statements remain separate; no source is ranked or selected.",
+    "This report validates staged Markdown records, not live-game mechanics."
+  ],
+  "status": "STAGED"
+}

@@ -1,0 +1,181 @@
+{
+  "claimId": "CLM-D14-GRE-003",
+  "domain": "relics",
+  "subject": "relic.enumTaxonomy",
+  "claim": "The GRE Relics export records decoded enum candidates for 27 named RelicStat identifiers, 7 UnlockType identifiers, 3 RarityType identifiers, and 3 RelicState identifiers.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-02",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceId": "gre-metadata-v39",
+      "sourceName": "Samantha GRE extracted metadata package — Domain 14 Relics",
+      "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/14_relics.json",
+      "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-02",
+      "evidence": "GRE types RelicStat (#838), UnlockType (#839), RarityType (#840), and RelicState (#841) contain 27, 7, 3, and 3 named enum candidates respectively. The source JSON labels their decoded values DECODED_CANDIDATE and preserves raw data. Source JSON blob SHA 7f802e1525793c7fd4b418c5505d4dce9ffa132c; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec.",
+      "limitations": [
+        "These are source-level enum and decoded-value observations, not proof of current live-game rarity, unlock, or state behavior.",
+        "The SDK review separately records a three-label rarity taxonomy and a 27-entry stat enum size; those are distinct SDK-source assertions, not independent verification of the GRE decoded values.",
+        "Metadata format v39 is not a verified game release/build."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D14-SDK-001",
+    "CLM-D14-SDK-013"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Generated from a controlled preview after explicit human APPROVE; canonical publication is tracked separately in the publisher report.",
+    "GRE source verification labels are retained as source context and are not automatically mapped.",
+    "Enum names and decoded values are source-level observations, not proof of current live-game rarity, unlock, or state behavior.",
+    "The SDK's three-label rarity and 27-entry stat-size assertions are separate source statements; they do not independently verify the GRE decoded values.",
+    "Metadata format v39 is not a verified game release/build."
+  ],
+  "sourceRecord": {
+    "greStagingEnvelope": {
+      "recordKind": "GRE_CLAIM",
+      "sourceClaimId": "CLM-D14-GRE-003",
+      "domainSourceLabel": "`14 — Relics`",
+      "domainCandidate": "relics",
+      "domainCandidates": [
+        "relics"
+      ],
+      "domainLabel": "14 Relics",
+      "subject": "`relic.enumTaxonomy`",
+      "claimText": "The GRE Relics export records decoded enum candidates for 27 named `RelicStat` identifiers, 7 `UnlockType` identifiers, 3 `RarityType` identifiers, and 3 `RelicState` identifiers.",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceVerificationLabel": "EXTERNAL-UNVERIFIED",
+      "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "sourceGameVersion": "UNKNOWN",
+      "sourceSdkVersion": null,
+      "sourceMetadataVersion": null,
+      "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+      "sourcePublicationDate": null,
+      "sourceAccessDate": "`2026-12-02`",
+      "sourceReferences": [
+        "SRC-GRE-METADATA-V39"
+      ],
+      "evidence": [
+        "`RelicStat` (#838) contains 27 named stat identifiers with candidate values 0–26.",
+        "`UnlockType` (#839) contains 7 named identifiers with candidate values 0–6.",
+        "`RarityType` (#840) contains `Rare`, `Epic`, and `Legendary` candidates.",
+        "`RelicState` (#841) contains `Locked`, `Mailed`, and `Unlocked` candidates.",
+        "The export marks these decoded values as `DECODED_CANDIDATE` and retains their raw data.",
+        "JSON blob SHA: `7f802e1525793c7fd4b418c5505d4dce9ffa132c`."
+      ],
+      "relatedSourceClaimIds": [],
+      "sourceConflictIds": [],
+      "limitations": [
+        "These are source-level enum and decoded-value observations, not proof of current live-game rarity, unlock, or state behavior.",
+        "The SDK review separately records a three-label rarity taxonomy and a 27-entry stat enum size; those are distinct SDK-source assertions, not independent verification of the GRE decoded values.",
+        "Metadata format v39 is not a verified game release/build."
+      ],
+      "unknownMetadataFields": [],
+      "sourceRecord": {
+        "relativePath": "claims/CLM-D14-GRE-003-relic-enum-taxonomy.md",
+        "rawMarkdown": "# Claim — CLM-D14-GRE-003\n\n- Claim ID: `CLM-D14-GRE-003`\n- Domain: `14 — Relics`\n- Subject: `relic.enumTaxonomy`\n- Claim type: OBJECTIVE\n- Verification status: EXTERNAL-UNVERIFIED\n- Game version/build: UNKNOWN\n- Source ID: `SRC-GRE-METADATA-V39`\n- Source ref: `GRE/2/14_relics.json`; `GRE/2/14_relics.md`; `GRE/AUDIT/31_domain_14_relics_complete_structural_audit.md`\n- Source version/ref: `Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`\n- Access date: `2026-12-02`\n\n## Claim content\n\nThe GRE Relics export records decoded enum candidates for 27 named `RelicStat` identifiers, 7 `UnlockType` identifiers, 3 `RarityType` identifiers, and 3 `RelicState` identifiers.\n\n## Evidence\n\n- `RelicStat` (#838) contains 27 named stat identifiers with candidate values 0–26.\n- `UnlockType` (#839) contains 7 named identifiers with candidate values 0–6.\n- `RarityType` (#840) contains `Rare`, `Epic`, and `Legendary` candidates.\n- `RelicState` (#841) contains `Locked`, `Mailed`, and `Unlocked` candidates.\n- The export marks these decoded values as `DECODED_CANDIDATE` and retains their raw data.\n- JSON blob SHA: `7f802e1525793c7fd4b418c5505d4dce9ffa132c`.\n\n## Limitations\n\n- These are source-level enum and decoded-value observations, not proof of current live-game rarity, unlock, or state behavior.\n- The SDK review separately records a three-label rarity taxonomy and a 27-entry stat enum size; those are distinct SDK-source assertions, not independent verification of the GRE decoded values.\n- Metadata format v39 is not a verified game release/build.\n",
+        "parsedFields": {
+          "claimId": "CLM-D14-GRE-003",
+          "sourceDomain": "`14 — Relics`",
+          "claimType": "OBJECTIVE",
+          "sourceVerificationLabel": "EXTERNAL-UNVERIFIED",
+          "gameVersion": "UNKNOWN",
+          "sdkVersion": null,
+          "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+          "metadataVersion": null,
+          "publicationDate": null,
+          "accessDate": "`2026-12-02`"
+        }
+      },
+      "unresolvedSourceReferences": [],
+      "resolvedSources": [
+        {
+          "sourceId": "SRC-GRE-METADATA-V39",
+          "sourceName": "Samantha GRE extracted metadata package — Domain 14 Relics",
+          "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+          "unknownMetadataFields": [],
+          "sourceType": "UNKNOWN",
+          "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+          "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/14_relics.json",
+          "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+          "metadataFormatVersion": "v39",
+          "branchRef": "`TestAccount`",
+          "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+          "publicationDate": null,
+          "retrievedAt": "`2026-12-02`",
+          "gameVersion": "UNKNOWN",
+          "license": null,
+          "limitations": [],
+          "sourceRecord": {
+            "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+            "rawMarkdown": "# Source — Samantha GRE extracted metadata package, Domain 14 Relics\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 14 Relics\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/2/14_relics.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/2/14_relics.json` (blob SHA `7f802e1525793c7fd4b418c5505d4dce9ffa132c`)\n  - `GRE/2/14_relics.md` (blob SHA `45ad8022a58c1d585fbaf6207083982cab903847`)\n  - `GRE/AUDIT/31_domain_14_relics_complete_structural_audit.md` (blob SHA `ac6400055d3a0900d7794b25e3aef18017ae8ee3`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: `2026-12-02`\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned.\n\n## What this source supports\n\n- Exact type, field, method, property, metadata-index, token, and available signature declarations in the pinned Relics JSON export.\n- The decoded candidate labels and raw values recorded in the export and companion index.\n- The structural relationships explicitly encoded in the export.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- Runtime execution order, relic unlock rules, bonus calculations, availability, or effects inferred from names alone.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate values as verified gameplay values.\n- Treating overlapping shared types in the Relics export as independent corroboration.\n"
+          }
+        }
+      ],
+      "sourceSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+        "relativePath": "claims/CLM-D14-GRE-003-relic-enum-taxonomy.md",
+        "retrievedAt": "2026-12-02"
+      },
+      "stagingId": "GRE-dfa2f16fa119168c9b31df2e",
+      "stagingStatus": "PENDING_REVIEW",
+      "resolvedConflicts": [],
+      "preIngestionMatch": {
+        "incomingId": "CLM-D14-GRE-003",
+        "domainCandidates": [
+          "relics"
+        ],
+        "subject": "`relic.enumTaxonomy`",
+        "claim": "The GRE Relics export records decoded enum candidates for 27 named `RelicStat` identifiers, 7 `UnlockType` identifiers, 3 `RarityType` identifiers, and 3 `RelicState` identifiers.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "relics": "a3c5eb838ad29cf6a9702f11c1a959c75d8314dbdcb5493db71f07a17b28bdfd"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 21
+      }
+    },
+    "reviewDecision": {
+      "stagingRecordId": "GRE-dfa2f16fa119168c9b31df2e",
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-02",
+      "note": "SAME_SUBJECT_REVIEW — preserve GRE enum names and candidate mappings alongside SDK taxonomy-size assertions; not independent verification of game behavior.",
+      "canonical": {
+        "claimId": "CLM-D14-GRE-003",
+        "domain": "relics",
+        "subject": "relic.enumTaxonomy",
+        "claim": "The GRE Relics export records decoded enum candidates for 27 named RelicStat identifiers, 7 UnlockType identifiers, 3 RarityType identifiers, and 3 RelicState identifiers.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "GRE types RelicStat (#838), UnlockType (#839), RarityType (#840), and RelicState (#841) contain 27, 7, 3, and 3 named enum candidates respectively. The source JSON labels their decoded values DECODED_CANDIDATE and preserves raw data. Source JSON blob SHA 7f802e1525793c7fd4b418c5505d4dce9ffa132c; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec.",
+        "relatedClaims": [
+          "CLM-D14-SDK-001",
+          "CLM-D14-SDK-013"
+        ],
+        "relationships": [],
+        "sourceTypeOverrides": {
+          "SRC-GRE-METADATA-V39": "OTHER"
+        },
+        "limitations": [
+          "Enum names and decoded values are source-level observations, not proof of current live-game rarity, unlock, or state behavior.",
+          "The SDK's three-label rarity and 27-entry stat-size assertions are separate source statements; they do not independently verify the GRE decoded values.",
+          "Metadata format v39 is not a verified game release/build."
+        ]
+      }
+    }
+  }
+}
