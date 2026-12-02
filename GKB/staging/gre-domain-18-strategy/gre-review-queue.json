@@ -1,0 +1,234 @@
+{
+  "format": "SAMANTHA_GKB_REVIEW_QUEUE",
+  "formatVersion": 1,
+  "records": [
+    {
+      "stagingRecordId": "GRE-7edcda43a7cc384a5d1eeb25",
+      "recordKind": "GRE_CLAIM",
+      "sourceSubject": "`strategy.metadataInventory`",
+      "sourcePredicate": null,
+      "sourceValue": "The pinned GRE Strategy Interactions export contains 58 type records, 1,565 fields, 1,247 methods, and 235 properties.",
+      "sourceVerification": "VERIFIED",
+      "decision": "PENDING",
+      "canonical": null,
+      "sourceContext": {
+        "recordKind": "GRE_CLAIM",
+        "sourceClaimId": "CLM-D18-GRE-001",
+        "domainSourceLabel": "`18 — Strategy Interactions`",
+        "domainCandidate": "strategies-and-build-interactions",
+        "domainCandidates": [
+          "strategies-and-build-interactions"
+        ],
+        "domainLabel": "18 Strategy Interactions",
+        "subject": "`strategy.metadataInventory`",
+        "claimText": "The pinned GRE Strategy Interactions export contains 58 type records, 1,565 fields, 1,247 methods, and 235 properties.",
+        "classificationCandidate": "OBJECTIVE",
+        "sourceVerificationLabel": "VERIFIED",
+        "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+        "reviewStatus": "PENDING_REVIEW",
+        "sourceGameVersion": "UNKNOWN",
+        "sourceSdkVersion": null,
+        "sourceMetadataVersion": null,
+        "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+        "sourcePublicationDate": null,
+        "sourceAccessDate": "`2026-12-02`",
+        "sourceReferences": [
+          "SRC-GRE-METADATA-V39"
+        ],
+        "evidence": [
+          "The GRE JSON export declares 58 type indices and contains the corresponding type records. The complete structural audit tabulates 58 type records, 1,565 fields, 1,247 methods, and 235 properties. JSON blob SHA 2cf4d5b8867bea26919d3a228a44da8a44a0c35b; audit blob SHA 17a01eabb3fdf36a0238cc654a2abd93be000960."
+        ],
+        "relatedSourceClaimIds": [],
+        "sourceConflictIds": [],
+        "limitations": [
+          "VERIFIED applies only to the inventory of the pinned metadata export, not to in-game strategy outcomes or behavior.",
+          "The export does not include method bodies or IL.",
+          "The inventory includes shared and compiler-generated types; repeated types are not independent corroboration across domains.",
+          "Metadata format v39 is not a verified game release/build."
+        ],
+        "unknownMetadataFields": [],
+        "sourceRecord": {
+          "relativePath": "claims/CLM-D18-GRE-001-strategy-metadata-inventory.md",
+          "rawMarkdown": "# Claim — CLM-D18-GRE-001\n\n- Claim ID: `CLM-D18-GRE-001`\n- Domain: `18 — Strategy Interactions`\n- Subject: `strategy.metadataInventory`\n- Claim type: OBJECTIVE\n- Verification status: VERIFIED\n- Game version/build: UNKNOWN\n- Source ID: `SRC-GRE-METADATA-V39`\n- Source ref: `GRE/3/18_strategy_interactions.json`; `GRE/3/18_strategy_interactions.md`; `GRE/AUDIT/35_domain_18_strategy_interactions_complete_structural_audit.md`\n- Source version/ref: `Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`\n- Access date: `2026-12-02`\n\n## Claim content\n\nThe pinned GRE Strategy Interactions export contains 58 type records, 1,565 fields, 1,247 methods, and 235 properties.\n\n## Evidence\n\n- The GRE JSON export declares 58 type indices and contains the corresponding type records. The complete structural audit tabulates 58 type records, 1,565 fields, 1,247 methods, and 235 properties. JSON blob SHA 2cf4d5b8867bea26919d3a228a44da8a44a0c35b; audit blob SHA 17a01eabb3fdf36a0238cc654a2abd93be000960.\n\n## Limitations\n\n- VERIFIED applies only to the inventory of the pinned metadata export, not to in-game strategy outcomes or behavior.\n- The export does not include method bodies or IL.\n- The inventory includes shared and compiler-generated types; repeated types are not independent corroboration across domains.\n- Metadata format v39 is not a verified game release/build.\n",
+          "parsedFields": {
+            "claimId": "CLM-D18-GRE-001",
+            "sourceDomain": "`18 — Strategy Interactions`",
+            "claimType": "OBJECTIVE",
+            "sourceVerificationLabel": "VERIFIED",
+            "gameVersion": "UNKNOWN",
+            "sdkVersion": null,
+            "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+            "metadataVersion": null,
+            "publicationDate": null,
+            "accessDate": "`2026-12-02`"
+          }
+        },
+        "unresolvedSourceReferences": [],
+        "resolvedSources": [
+          {
+            "sourceId": "SRC-GRE-METADATA-V39",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 18 Strategy Interactions",
+            "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+            "unknownMetadataFields": [],
+            "sourceType": "UNKNOWN",
+            "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/3/18_strategy_interactions.json",
+            "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+            "metadataFormatVersion": "v39",
+            "branchRef": "`TestAccount`",
+            "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+            "publicationDate": null,
+            "retrievedAt": "`2026-12-02`",
+            "gameVersion": "UNKNOWN",
+            "license": null,
+            "limitations": [],
+            "sourceRecord": {
+              "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+              "rawMarkdown": "# Source — Samantha GRE extracted metadata package — Domain 18 Strategy Interactions\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 18 Strategy Interactions\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/3/18_strategy_interactions.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/3/18_strategy_interactions.json` (blob SHA `2cf4d5b8867bea26919d3a228a44da8a44a0c35b`)\n  - `GRE/3/18_strategy_interactions.md` (blob SHA `a90be9f89548c40f5b8e973a0ee1ad2f67acf419`)\n  - `GRE/AUDIT/35_domain_18_strategy_interactions_complete_structural_audit.md` (blob SHA `17a01eabb3fdf36a0238cc654a2abd93be000960`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: `2026-12-02`\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned.\n\n## What this source supports\n\n- Exact type, field, method, property, metadata-index, token, and available signature declarations in the pinned Strategy Interactions JSON export.\n- The decoded candidate labels and raw values recorded in the export and companion index.\n- The structural relationships explicitly encoded in the export.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- In-game behavior inferred solely from type, field, property, or method names.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate values as verified gameplay values.\n- Treating repeated shared types in other domain exports as independent corroboration.\n"
+            }
+          }
+        ],
+        "sourceSnapshot": {
+          "repository": "gamesloricca-afk/SamanthaTheTower",
+          "branch": "TestAccount",
+          "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "relativePath": "claims/CLM-D18-GRE-001-strategy-metadata-inventory.md",
+          "retrievedAt": "2026-12-02"
+        },
+        "stagingId": "GRE-7edcda43a7cc384a5d1eeb25",
+        "stagingStatus": "PENDING_REVIEW",
+        "resolvedConflicts": [],
+        "preIngestionMatch": {
+          "incomingId": "CLM-D18-GRE-001",
+          "domainCandidates": [
+            "strategies-and-build-interactions"
+          ],
+          "subject": "`strategy.metadataInventory`",
+          "claim": "The pinned GRE Strategy Interactions export contains 58 type records, 1,565 fields, 1,247 methods, and 235 properties.",
+          "applicableGameVersion": null,
+          "fingerprintByDomain": {
+            "strategies-and-build-interactions": "32c8983a610d37c8d7a6d8aaf30fca94cbed833bdeaa6a854854f52235feaab0"
+          },
+          "classification": "NEW_CANDIDATE",
+          "action": "STAGE_AS_NEW",
+          "matches": [],
+          "candidateComparisons": 10
+        }
+      }
+    },
+    {
+      "stagingRecordId": "GRE-f316c863305144b8f3ee132d",
+      "recordKind": "GRE_CLAIM",
+      "sourceSubject": "`globalPresetManager.declaredInterface`",
+      "sourcePredicate": null,
+      "sourceValue": "The GRE export declares GlobalPresetManager (#392) with 14 fields, 27 methods, and 4 properties. Its fields include TIER_CONTEXT, TOURNAMENT_CONTEXT, and DISSONANT_CONTEXT; its method declarations include SaveActivePresetsToGlobalPreset, ContextPreset, SelectPresetForContext, ApplyWorkshop, ApplyCards, ApplyBots, ApplyModules, and ApplyGuardians.",
+      "sourceVerification": "VERIFIED",
+      "decision": "PENDING",
+      "canonical": null,
+      "sourceContext": {
+        "recordKind": "GRE_CLAIM",
+        "sourceClaimId": "CLM-D18-GRE-002",
+        "domainSourceLabel": "`18 — Strategy Interactions`",
+        "domainCandidate": "strategies-and-build-interactions",
+        "domainCandidates": [
+          "strategies-and-build-interactions"
+        ],
+        "domainLabel": "18 Strategy Interactions",
+        "subject": "`globalPresetManager.declaredInterface`",
+        "claimText": "The GRE export declares GlobalPresetManager (#392) with 14 fields, 27 methods, and 4 properties. Its fields include TIER_CONTEXT, TOURNAMENT_CONTEXT, and DISSONANT_CONTEXT; its method declarations include SaveActivePresetsToGlobalPreset, ContextPreset, SelectPresetForContext, ApplyWorkshop, ApplyCards, ApplyBots, ApplyModules, and ApplyGuardians.",
+        "classificationCandidate": "OBJECTIVE",
+        "sourceVerificationLabel": "VERIFIED",
+        "provisionalVerificationStatus": "EXTERNAL-UNVERIFIED",
+        "reviewStatus": "PENDING_REVIEW",
+        "sourceGameVersion": "UNKNOWN",
+        "sourceSdkVersion": null,
+        "sourceMetadataVersion": null,
+        "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+        "sourcePublicationDate": null,
+        "sourceAccessDate": "`2026-12-02`",
+        "sourceReferences": [
+          "SRC-GRE-METADATA-V39"
+        ],
+        "evidence": [
+          "Type #392 is named GlobalPresetManager. The JSON record and complete structural audit record 14 fields, 27 methods, and 4 properties. The listed context fields and method names are present in the pinned declaration record. JSON blob SHA 2cf4d5b8867bea26919d3a228a44da8a44a0c35b; audit blob SHA 17a01eabb3fdf36a0238cc654a2abd93be000960."
+        ],
+        "relatedSourceClaimIds": [],
+        "sourceConflictIds": [],
+        "limitations": [
+          "VERIFIED applies only to the declared type, fields, methods, and properties.",
+          "Names and signatures do not establish preset eligibility, context-selection rules, application order, or actual runtime effects.",
+          "The export does not include method bodies or IL.",
+          "Metadata format v39 is not a verified game release/build."
+        ],
+        "unknownMetadataFields": [],
+        "sourceRecord": {
+          "relativePath": "claims/CLM-D18-GRE-002-global-preset-manager-interface.md",
+          "rawMarkdown": "# Claim — CLM-D18-GRE-002\n\n- Claim ID: `CLM-D18-GRE-002`\n- Domain: `18 — Strategy Interactions`\n- Subject: `globalPresetManager.declaredInterface`\n- Claim type: OBJECTIVE\n- Verification status: VERIFIED\n- Game version/build: UNKNOWN\n- Source ID: `SRC-GRE-METADATA-V39`\n- Source ref: `GRE/3/18_strategy_interactions.json`; `GRE/3/18_strategy_interactions.md`; `GRE/AUDIT/35_domain_18_strategy_interactions_complete_structural_audit.md`\n- Source version/ref: `Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`\n- Access date: `2026-12-02`\n\n## Claim content\n\nThe GRE export declares GlobalPresetManager (#392) with 14 fields, 27 methods, and 4 properties. Its fields include TIER_CONTEXT, TOURNAMENT_CONTEXT, and DISSONANT_CONTEXT; its method declarations include SaveActivePresetsToGlobalPreset, ContextPreset, SelectPresetForContext, ApplyWorkshop, ApplyCards, ApplyBots, ApplyModules, and ApplyGuardians.\n\n## Evidence\n\n- Type #392 is named GlobalPresetManager. The JSON record and complete structural audit record 14 fields, 27 methods, and 4 properties. The listed context fields and method names are present in the pinned declaration record. JSON blob SHA 2cf4d5b8867bea26919d3a228a44da8a44a0c35b; audit blob SHA 17a01eabb3fdf36a0238cc654a2abd93be000960.\n\n## Limitations\n\n- VERIFIED applies only to the declared type, fields, methods, and properties.\n- Names and signatures do not establish preset eligibility, context-selection rules, application order, or actual runtime effects.\n- The export does not include method bodies or IL.\n- Metadata format v39 is not a verified game release/build.\n",
+          "parsedFields": {
+            "claimId": "CLM-D18-GRE-002",
+            "sourceDomain": "`18 — Strategy Interactions`",
+            "claimType": "OBJECTIVE",
+            "sourceVerificationLabel": "VERIFIED",
+            "gameVersion": "UNKNOWN",
+            "sdkVersion": null,
+            "sourceVersionRef": "`Assembly-CSharp.dll metadata v39; TestAccount commit d1918c66c4a2d88656800515ef648124816680ec`",
+            "metadataVersion": null,
+            "publicationDate": null,
+            "accessDate": "`2026-12-02`"
+          }
+        },
+        "unresolvedSourceReferences": [],
+        "resolvedSources": [
+          {
+            "sourceId": "SRC-GRE-METADATA-V39",
+            "sourceName": "Samantha GRE extracted metadata package — Domain 18 Strategy Interactions",
+            "sourceTypeLabel": "Reverse-engineered metadata export / structural extraction",
+            "unknownMetadataFields": [],
+            "sourceType": "UNKNOWN",
+            "authorOrMaintainer": "Samantha project repository; original extractor/source attribution not fully established",
+            "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/3/18_strategy_interactions.json",
+            "sourceVersion": "Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)",
+            "metadataFormatVersion": "v39",
+            "branchRef": "`TestAccount`",
+            "inspectedCommit": "`d1918c66c4a2d88656800515ef648124816680ec`",
+            "publicationDate": null,
+            "retrievedAt": "`2026-12-02`",
+            "gameVersion": "UNKNOWN",
+            "license": null,
+            "limitations": [],
+            "sourceRecord": {
+              "relativePath": "sources/SRC-GRE-METADATA-V39.md",
+              "rawMarkdown": "# Source — Samantha GRE extracted metadata package — Domain 18 Strategy Interactions\n\n- Source ID: `SRC-GRE-METADATA-V39`\n- Title/name: Samantha GRE extracted metadata package — Domain 18 Strategy Interactions\n- Author/maintainer: Samantha project repository; original extractor/source attribution not fully established\n- Source type: Reverse-engineered metadata export / structural extraction\n- Repository: https://github.com/gamesloricca-afk/SamanthaTheTower/blob/d1918c66c4a2d88656800515ef648124816680ec/GRE/3/18_strategy_interactions.json\n- Branch/ref inspected: `TestAccount`\n- Inspected commit: `d1918c66c4a2d88656800515ef648124816680ec`\n- Source files:\n  - `GRE/3/18_strategy_interactions.json` (blob SHA `2cf4d5b8867bea26919d3a228a44da8a44a0c35b`)\n  - `GRE/3/18_strategy_interactions.md` (blob SHA `a90be9f89548c40f5b8e973a0ee1ad2f67acf419`)\n  - `GRE/AUDIT/35_domain_18_strategy_interactions_complete_structural_audit.md` (blob SHA `17a01eabb3fdf36a0238cc654a2abd93be000960`)\n- Version: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)\n- GRE metadata format: `v39`\n- Game version/build: UNKNOWN\n- Access date: `2026-12-02`\n- Authority assessment: Direct evidence of declarations in the inspected metadata export; not developer-official runtime implementation evidence.\n- Recency assessment: Exact TestAccount commit and source blob identities are pinned.\n\n## What this source supports\n\n- Exact type, field, method, property, metadata-index, token, and available signature declarations in the pinned Strategy Interactions JSON export.\n- The decoded candidate labels and raw values recorded in the export and companion index.\n- The structural relationships explicitly encoded in the export.\n\n## What this source does not support\n\n- Native method-body logic, IL, or a complete runtime call graph.\n- In-game behavior inferred solely from type, field, property, or method names.\n- A verified game release/build number; metadata format v39 is not a game version.\n- Treating decoded candidate values as verified gameplay values.\n- Treating repeated shared types in other domain exports as independent corroboration.\n"
+            }
+          }
+        ],
+        "sourceSnapshot": {
+          "repository": "gamesloricca-afk/SamanthaTheTower",
+          "branch": "TestAccount",
+          "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+          "relativePath": "claims/CLM-D18-GRE-002-global-preset-manager-interface.md",
+          "retrievedAt": "2026-12-02"
+        },
+        "stagingId": "GRE-f316c863305144b8f3ee132d",
+        "stagingStatus": "PENDING_REVIEW",
+        "resolvedConflicts": [],
+        "preIngestionMatch": {
+          "incomingId": "CLM-D18-GRE-002",
+          "domainCandidates": [
+            "strategies-and-build-interactions"
+          ],
+          "subject": "`globalPresetManager.declaredInterface`",
+          "claim": "The GRE export declares GlobalPresetManager (#392) with 14 fields, 27 methods, and 4 properties. Its fields include TIER_CONTEXT, TOURNAMENT_CONTEXT, and DISSONANT_CONTEXT; its method declarations include SaveActivePresetsToGlobalPreset, ContextPreset, SelectPresetForContext, ApplyWorkshop, ApplyCards, ApplyBots, ApplyModules, and ApplyGuardians.",
+          "applicableGameVersion": null,
+          "fingerprintByDomain": {
+            "strategies-and-build-interactions": "65540f8461d04edb366f1268f6474912e3472ae182e4aa7eaf1a93b27b583b68"
+          },
+          "classification": "NEW_CANDIDATE",
+          "action": "STAGE_AS_NEW",
+          "matches": [],
+          "candidateComparisons": 3
+        }
+      }
+    }
+  ]
+}

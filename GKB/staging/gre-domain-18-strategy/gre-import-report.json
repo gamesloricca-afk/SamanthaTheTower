@@ -1,0 +1,112 @@
+{
+  "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-12-02"
+  },
+  "counts": {
+    "claimsParsed": 2,
+    "sourcesParsed": 1,
+    "conflictsParsed": 0,
+    "recordsStaged": 2,
+    "invalid": 0,
+    "unmappedDomain": 0,
+    "missingSource": 0,
+    "unresolvedConflictReference": 0,
+    "unresolvedClaimConflictReference": 0,
+    "unknownFields": 0,
+    "rawSourceRecordsPreserved": 3,
+    "pending": 2,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "preIngestionMatchCounts": {
+      "NEW_CANDIDATE": 2,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "preIngestionMatchComparisons": 13
+  },
+  "duplicateIds": [],
+  "unmappedDomainRecords": [],
+  "unresolvedSourceReferences": [],
+  "unresolvedConflictReferences": [],
+  "unresolvedClaimConflictReferences": [],
+  "unknownFieldRecords": [],
+  "unknownFieldDetection": "TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records",
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 2,
+      "comparableCount": 2,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 5345,
+      "batchIndexing": true,
+      "candidateComparisons": 13,
+      "naiveComparisonCount": 10691,
+      "indexBucketCounts": {
+        "exact": 5251,
+        "subject": 5076,
+        "tokens": 8784
+      },
+      "counts": {
+        "NEW_CANDIDATE": 2,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D18-GRE-001",
+        "domainCandidates": [
+          "strategies-and-build-interactions"
+        ],
+        "subject": "`strategy.metadataInventory`",
+        "claim": "The pinned GRE Strategy Interactions export contains 58 type records, 1,565 fields, 1,247 methods, and 235 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "strategies-and-build-interactions": "32c8983a610d37c8d7a6d8aaf30fca94cbed833bdeaa6a854854f52235feaab0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 10
+      },
+      {
+        "incomingId": "CLM-D18-GRE-002",
+        "domainCandidates": [
+          "strategies-and-build-interactions"
+        ],
+        "subject": "`globalPresetManager.declaredInterface`",
+        "claim": "The GRE export declares GlobalPresetManager (#392) with 14 fields, 27 methods, and 4 properties. Its fields include TIER_CONTEXT, TOURNAMENT_CONTEXT, and DISSONANT_CONTEXT; its method declarations include SaveActivePresetsToGlobalPreset, ContextPreset, SelectPresetForContext, ApplyWorkshop, ApplyCards, ApplyBots, ApplyModules, and ApplyGuardians.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "strategies-and-build-interactions": "65540f8461d04edb366f1268f6474912e3472ae182e4aa7eaf1a93b27b583b68"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    ]
+  },
+  "limitations": [
+    "GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.",
+    "All source types remain UNKNOWN until attribution is explicitly reviewed.",
+    "Game version, SDK version, metadata version, publication date, and retrieval date remain separate.",
+    "Conflicting source statements remain separate; no source is ranked or selected.",
+    "This report validates staged Markdown records, not live-game mechanics."
+  ],
+  "status": "STAGED"
+}

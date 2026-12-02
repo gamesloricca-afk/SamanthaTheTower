@@ -1,0 +1,60 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-02T07:35:09.479Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 2,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D18-GRE-001",
+      "domain": "strategies-and-build-interactions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/strategies-and-build-interactions/claims/CLM-D18-GRE-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D18-GRE-001",
+        "domainCandidates": [
+          "strategies-and-build-interactions"
+        ],
+        "subject": "strategy.metadataInventory",
+        "claim": "The pinned GRE Strategy Interactions export contains 58 type records, 1,565 fields, 1,247 methods, and 235 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "strategies-and-build-interactions": "32c8983a610d37c8d7a6d8aaf30fca94cbed833bdeaa6a854854f52235feaab0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 10
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D18-GRE-002",
+      "domain": "strategies-and-build-interactions",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/strategies-and-build-interactions/claims/CLM-D18-GRE-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D18-GRE-002",
+        "domainCandidates": [
+          "strategies-and-build-interactions"
+        ],
+        "subject": "globalPresetManager.declaredInterface",
+        "claim": "The GRE export declares GlobalPresetManager (#392) with 14 fields, 27 methods, and 4 properties. Its fields include TIER_CONTEXT, TOURNAMENT_CONTEXT, and DISSONANT_CONTEXT; its method declarations include SaveActivePresetsToGlobalPreset, ContextPreset, SelectPresetForContext, ApplyWorkshop, ApplyCards, ApplyBots, ApplyModules, and ApplyGuardians.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "strategies-and-build-interactions": "65540f8461d04edb366f1268f6474912e3472ae182e4aa7eaf1a93b27b583b68"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 3
+      }
+    }
+  ]
+}
