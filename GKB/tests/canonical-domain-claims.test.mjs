@@ -591,7 +591,7 @@ for(const expected of vaultExpected){
      'raw SDK node source game-version context must be preserved');
  }
 }
-assert.equal(records.filter(record=>record.domain==='vault'&&/^GKB-VAULT-\\d{4}$/.test(record.claimId)).length,22,'all 22 legacy Vault source records must remain present');
+assert.equal(records.filter(record=>record.domain==='vault'&&/^GKB-VAULT-\d{4}$/.test(record.claimId)).length,22,'all 22 legacy Vault source records must remain present');
 
 console.log(JSON.stringify({
   test:'Canonical Domain Claim Records',
