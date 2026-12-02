@@ -1,0 +1,37 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-02T07:11:15.158Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 1,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D15-GRE-001",
+      "domain": "vault",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/vault/claims/CLM-D15-GRE-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D15-GRE-001",
+        "domainCandidates": [
+          "vault"
+        ],
+        "subject": "vault.metadataInventory",
+        "claim": "The pinned GRE Vault export contains 59 type records, 1,446 fields, 829 methods, and 147 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "vault": "c3a0b271fae086ea24c7d4e316d5d7568e724263567524dd91511cdd9ebb4dd2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 39
+      }
+    }
+  ]
+}

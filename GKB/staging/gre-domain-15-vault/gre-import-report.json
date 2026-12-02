@@ -1,0 +1,96 @@
+{
+  "format": "SAMANTHA_GKB_GRE_IMPORT_REPORT",
+  "formatVersion": 1,
+  "sourceSnapshot": {
+    "repository": "gamesloricca-afk/SamanthaTheTower",
+    "branch": "TestAccount",
+    "commit": "d1918c66c4a2d88656800515ef648124816680ec",
+    "retrievedAt": "2026-12-02"
+  },
+  "counts": {
+    "claimsParsed": 1,
+    "sourcesParsed": 1,
+    "conflictsParsed": 0,
+    "recordsStaged": 1,
+    "invalid": 0,
+    "unmappedDomain": 0,
+    "missingSource": 0,
+    "unresolvedConflictReference": 0,
+    "unresolvedClaimConflictReference": 0,
+    "unknownFields": 0,
+    "rawSourceRecordsPreserved": 2,
+    "pending": 1,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "preIngestionMatchCounts": {
+      "NEW_CANDIDATE": 1,
+      "EXACT_DUPLICATE": 0,
+      "VERSION_VARIANT": 0,
+      "SAME_SUBJECT_REVIEW": 0,
+      "POTENTIAL_TEXT_MATCH": 0
+    },
+    "preIngestionMatchComparisons": 39
+  },
+  "duplicateIds": [],
+  "unmappedDomainRecords": [],
+  "unresolvedSourceReferences": [],
+  "unresolvedConflictReferences": [],
+  "unresolvedClaimConflictReferences": [],
+  "unknownFieldRecords": [],
+  "unknownFieldDetection": "TOP_LEVEL_METADATA_KEYS_ONLY; complete raw Markdown retained for all source records",
+  "preIngestionMatchReport": {
+    "format": "SAMANTHA_GKB_PRE_INGESTION_MATCH_REPORT",
+    "formatVersion": 1,
+    "readOnly": true,
+    "automaticMerges": 0,
+    "automaticApprovals": 0,
+    "canonicalWrites": 0,
+    "summary": {
+      "incomingCount": 1,
+      "comparableCount": 1,
+      "invalidOrUnsupportedCount": 0,
+      "existingCount": 5343,
+      "batchIndexing": true,
+      "candidateComparisons": 39,
+      "naiveComparisonCount": 5343,
+      "indexBucketCounts": {
+        "exact": 5249,
+        "subject": 5074,
+        "tokens": 8754
+      },
+      "counts": {
+        "NEW_CANDIDATE": 1,
+        "EXACT_DUPLICATE": 0,
+        "VERSION_VARIANT": 0,
+        "SAME_SUBJECT_REVIEW": 0,
+        "POTENTIAL_TEXT_MATCH": 0
+      }
+    },
+    "results": [
+      {
+        "incomingId": "CLM-D15-GRE-001",
+        "domainCandidates": [
+          "vault"
+        ],
+        "subject": "`vault.metadataInventory`",
+        "claim": "The pinned GRE Vault export contains 59 type records, 1,446 fields, 829 methods, and 147 properties.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "vault": "c3a0b271fae086ea24c7d4e316d5d7568e724263567524dd91511cdd9ebb4dd2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 39
+      }
+    ]
+  },
+  "limitations": [
+    "GRE source verification labels are retained verbatim and are not promoted to Samantha verification status.",
+    "All source types remain UNKNOWN until attribution is explicitly reviewed.",
+    "Game version, SDK version, metadata version, publication date, and retrieval date remain separate.",
+    "Conflicting source statements remain separate; no source is ranked or selected.",
+    "This report validates staged Markdown records, not live-game mechanics."
+  ],
+  "status": "STAGED"
+}
