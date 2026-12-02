@@ -41,7 +41,7 @@ jobs:
           assert.equal(marker.snapshotManifestBlobSha, '29980abeb21a5674962114b76acb4428e09a58d5');
           assert.equal(marker.decisionsBlobSha, 'd227706482c7525a374018c2dd951d61da4c5141');
           assert.equal(marker.previewExpectedCount, 3);
-          assert.deepEqual([...marker.claimIds].sort(), ['CLM-D17-GRE-001','CLM-D17-GRE-002','CLM-D17-GRE-003','CLM-D17-GRE-004','CLM-D17-GRE-005','CLM-D17-GRE-006'].sort());
+          assert.deepEqual([...marker.claimIds].sort(), ['CLM-D17-GRE-001','CLM-D17-GRE-002','CLM-D17-GRE-003'].sort());
           const actualDecisionSha = execFileSync('git', ['hash-object', '../staging/gre-import/decisions-d17-formulas.jsonl'], {encoding:'utf8'}).trim();
           assert.equal(actualDecisionSha, marker.decisionsBlobSha);
           console.log('Explicit one-time Domain 17 Formulas publish authorization verified.');
