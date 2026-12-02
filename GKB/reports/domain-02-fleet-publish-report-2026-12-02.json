@@ -1,0 +1,189 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-02T15:10:21.450Z",
+  "previewFormat": "SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW",
+  "summary": {
+    "created": 7,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D02-FLEET-001",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-FLEET-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-FLEET-001",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "SDK Fleet normal cap",
+        "claim": "TheTowerSDK 0.14.1 enemy data and enemy knowledge compartment state that Fleet enemies use normal spawn-cap slots.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "f880a3ebb5664adb3a6e08a3ec8313c7adf8b1d5969dd6f7323fdd25ee899e67"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 220
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D02-FLEET-002",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-FLEET-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-FLEET-002",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "Towerstats Fleet normal cap",
+        "claim": "Towerstats reports that Fleet enemies count toward the normal enemy spawn cap.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "587eeed78f4d902e72bcd44854b6a68f04890aded1d3bbed7928aafbf4e1ac33"
+        },
+        "classification": "POTENTIAL_TEXT_MATCH",
+        "action": "REVIEW_POSSIBLE_DUPLICATE",
+        "matches": [
+          {
+            "matchType": "POTENTIAL_TEXT_MATCH",
+            "score": 0.8462,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "GKB-ENEMIES-0005",
+            "subject": "Fleet contribution to Normal enemy population cap",
+            "claim": "The Towerstats Enemies guide reports that Fleet enemies count toward the Normal enemy cap.",
+            "gameVersion": null,
+            "verificationStatus": "CONFLICTING",
+            "origin": "CANONICAL"
+          }
+        ],
+        "candidateComparisons": 239
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D02-FLEET-003",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-FLEET-003.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-FLEET-003",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "Tower Hub Fleet excluded from normal cap",
+        "claim": "Tower Hub reports that Fleet enemies do not count toward the normal enemy spawn cap.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "24629b240b6d32866446dd318b07c91ed074c037ea87a0ee5ff80a1b257bfc6c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 328
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D02-FLEET-004",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-FLEET-004.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-FLEET-004",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "Fandom Fleet normal cap",
+        "claim": "The Tower Fandom Wiki reports that Fleet enemies occupy normal enemy spawn-cap slots.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "469ae8c89ea843ae9df6dd6f69ef496e6150517d1f8ff9763a9a0f55f59eb0f3"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 321
+      }
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D02-FLEET-005",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-FLEET-005.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-FLEET-005",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "Official separate escort cap",
+        "claim": "Tech Tree Games states that support enemies spawning alongside Fleets have their own spawn cap beginning with V28.3.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "fecc590ea4985263357d37d4af266973aa474957cca61e83d1c0f0ba7248e329"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 21
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D02-FLEET-006",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-FLEET-006.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-FLEET-006",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "Towerstats escort group size",
+        "claim": "Towerstats reports Fleet escort groups of 10–14 support enemies.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "41fbf4d8687bef23d780e244a081da98bbdb2339ed4951829dcf757f36984b7c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 190
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D02-FLEET-007",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-FLEET-007.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-FLEET-007",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "Tower Hub escort group size",
+        "claim": "Tower Hub reports Fleet escort groups of 10–15 support enemies.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "9be2f515d53334a195ae21df0c7fbaba99b9b2938f492d41cdaf951bf3cd4e78"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 314
+      }
+    }
+  ]
+}
