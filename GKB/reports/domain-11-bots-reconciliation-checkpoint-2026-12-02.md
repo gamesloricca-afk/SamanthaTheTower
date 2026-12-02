@@ -74,7 +74,7 @@ The SDK graph and fixture provenance are not conflated: the graph read-against m
 
 ## 4. Rejected node-map artifact: exact reconciliation
 
-The artifact `GKB/staging/sdk-review-batches/batches/domain-11-bots-rejected-node-map-2026-11-30.json` contains 11 APPROVE decisions, but the `stagingRecordId` values point to graph nodes 457–467. The pinned assertion-staging object contains the relevant Bots compartment at graph nodes 197–207. The decision artifact therefore does not bind those approvals to the correct staged source assertions.
+The artifact `GKB/staging/sdk-review-batches/batches/domain-11-bots-rejected-node-map-2026-11-30.json` contains 11 APPROVE decisions, but the `stagingRecordId` values point to graph nodes 457–467. The pinned assertion-staging object contains the relevant Bots compartment at graph nodes 197–207. The decision artifact therefore does not bind those approvals to the correct staged source assertions. A corrected, separate review packet has now been staged at `GKB/staging/sdk-review-batches/batches/domain-11-bots-corrected-assertions-2026-12-02.json`. It uses the correct source IDs for nodes 199–201 and unique claim IDs `CLM-D11-SDK-032`–`034`; it does not modify or overwrite the rejected artifact.
 
 The 11 claim IDs in that artifact also reuse `CLM-D11-SDK-001`–`011`, which already exist canonically with different subject/predicate scopes. The current publisher is append-only and will not overwrite those records. The artifact cannot be sent to the canonical publisher unchanged.
 
@@ -118,10 +118,11 @@ No canonical claims were changed in this checkpoint. No schema or workflow was c
 
 ## 7. Remaining D11 work
 
-1. Rebuild a review packet for the three potential new assertions using the correct staged source IDs and their exact parent nodes (199–201); preserve the original rejected node-map artifact.
+1. The corrected review packet for three new assertions is staged at `GKB/staging/sdk-review-batches/batches/domain-11-bots-corrected-assertions-2026-12-02.json`, using source IDs 199–201 and unique IDs 032–034.
 2. Reconcile the cooldown level/floor detail with the exact source fixture and keep the upgrade-only floor separate from the lab-adjusted floor.
 3. Preserve the graph-versus-catalog Thunder Bot max-upgrade discrepancy as deferred until version applicability is resolved.
 4. Keep the 11 wrong-map decisions out of the publisher; their reused IDs and incorrect staging references make them unsafe to publish unchanged.
-5. After corrected decisions are prepared, use the existing assertion normalizer, controlled preview, duplicate guard, canonical publisher, and validators. Do not add a new ingestion adapter or change the schema.
+5. The generic SDK publisher workflow consumes `GKB/staging/sdk-review-batches/current/decisions.json`. That file currently contains 25 approved D17 Formulas and Calculations decisions. Temporarily replacing it for D11 would make restoration trigger the D17 publisher out of roadmap order, so the D11 packet is not sent through that shared workflow yet. Preserve the D17 active queue exactly.
+6. Once the shared current queue can be used without prematurely publishing D17, run the existing assertion normalizer, controlled preview, duplicate guard, canonical publisher, and validators. Do not add a new ingestion adapter or change the schema.
 
 **D11 remains active.** Do not move to D12 until the corrected candidate review is completed, eligible claims are published through the existing pipeline, and the remaining source gaps are recorded.
