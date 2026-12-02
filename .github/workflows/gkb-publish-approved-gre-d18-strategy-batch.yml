@@ -40,11 +40,11 @@ jobs:
           assert.equal(marker.sourceSnapshotCommit, 'd1918c66c4a2d88656800515ef648124816680ec');
           assert.equal(marker.snapshotManifestBlobSha, '1e271bcf3b3f2dc62f5c3e650176a2eb810c48f3');
           assert.equal(marker.decisionsBlobSha, '37f1cbf723738dcfc787edb5e7ea09df90efbe51');
-          assert.equal(marker.previewExpectedCount, 3);
+          assert.equal(marker.previewExpectedCount, 2);
           assert.deepEqual([...marker.claimIds].sort(), ['CLM-D18-GRE-001','CLM-D18-GRE-002'].sort());
           const actualDecisionSha = execFileSync('git', ['hash-object', '../staging/gre-import/decisions-d18-strategy.jsonl'], {encoding:'utf8'}).trim();
           assert.equal(actualDecisionSha, marker.decisionsBlobSha);
-          console.log('Explicit one-time Domain 17 Formulas publish authorization verified.');
+          console.log('Explicit one-time Domain 18 Strategy Interactions publish authorization verified.');
           NODE
 
       - name: Setup Node.js
@@ -67,7 +67,7 @@ jobs:
           npm run test:gre-controlled-import-preview
           npm run test:canonical-publisher
 
-      - name: Rebuild Domain 17 staging from integrity-pinned GRE snapshot
+      - name: Rebuild Domain 18 Strategy Interactions staging from integrity-pinned GRE snapshot
         working-directory: GKB/runtime
         run: |
           npm run stage:gre-evidence -- ../staging/gre-domain-18-strategy-source-snapshot/TestAccount-d1918c66 ../staging/gre-domain-18-strategy 2026-12-02 d1918c66c4a2d88656800515ef648124816680ec 1e271bcf3b3f2dc62f5c3e650176a2eb810c48f3
