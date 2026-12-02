@@ -1,0 +1,197 @@
+name: Samantha - Explicit GKB GRE Domain 15 Vault Canonical Publish
+
+on:
+  push:
+    branches:
+      - GKB
+    paths:
+      - 'GKB/staging/gre-import/publish-d15-vault.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: samantha-gkb-domain15-vault-canonical-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: "${{ github.event_name == 'push' && github.event.head_commit.message == 'authorize(GKB): publish GRE Domain 15 Vault batch' }}"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Checkout canonical GKB branch
+        uses: actions/checkout@v5
+        with:
+          ref: GKB
+          persist-credentials: true
+
+      - name: Verify one-time authorization, pinned GRE snapshot, and append-only decisions
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          import {execFileSync} from 'node:child_process';
+          const markerPath = '../staging/gre-import/publish-d15-vault.json';
+          const snapshot = '../staging/gre-domain-15-vault-source-snapshot/TestAccount-d1918c66';
+          const decisions = '../staging/gre-import/decisions-d15-vault.jsonl';
+          const marker = JSON.parse(fs.readFileSync(markerPath, 'utf8'));
+          assert.equal(marker.format, 'SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION');
+          assert.equal(marker.formatVersion, 1);
+          assert.equal(marker.repository, 'gamesloricca-afk/SamanthaTheTower');
+          assert.equal(marker.branch, 'GKB');
+          assert.equal(marker.sourceSnapshotCommit, 'd1918c66c4a2d88656800515ef648124816680ec');
+          assert.ok(/^[0-9a-f]{40}$/.test(marker.snapshotManifestBlobSha), 'A pinned snapshot manifest blob SHA is required');
+          assert.ok(/^[0-9a-f]{40}$/.test(marker.decisionsBlobSha), 'A pinned append-only decision log blob SHA is required');
+          assert.ok(Number.isInteger(marker.previewExpectedCount) && marker.previewExpectedCount > 0);
+          assert.ok(Array.isArray(marker.claimIds) && marker.claimIds.length === marker.previewExpectedCount);
+          assert.equal(new Set(marker.claimIds).size, marker.claimIds.length, 'Claim IDs must be unique');
+          assert.ok(marker.claimIds.every(id => /^CLM-D15-GRE-[0-9]{3}$/.test(id)), 'Only D15 GRE claim IDs may be published');
+          const manifestSha = execFileSync('git', ['hash-object', snapshot + '/snapshot-manifest.json'], {encoding:'utf8'}).trim();
+          const decisionsSha = execFileSync('git', ['hash-object', decisions], {encoding:'utf8'}).trim();
+          assert.equal(manifestSha, marker.snapshotManifestBlobSha, 'GRE snapshot manifest changed after review');
+          assert.equal(decisionsSha, marker.decisionsBlobSha, 'Append-only review decisions changed after authorization');
+          console.log(JSON.stringify({status:'AUTHORIZATION_VERIFIED',sourceSnapshotCommit:marker.sourceSnapshotCommit,previewExpectedCount:marker.previewExpectedCount,claimIds:marker.claimIds},null,2));
+          NODE
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: GKB/runtime/package-lock.json
+
+      - name: Install pinned GKB runtime dependencies
+        working-directory: GKB/runtime
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Run existing GRE and canonical publisher safeguards
+        working-directory: GKB/runtime
+        run: |
+          npm run test:gre-staging
+          npm run test:gre-reviewed-claim
+          npm run test:gre-review
+          npm run test:gre-controlled-import-preview
+          npm run test:canonical-publisher
+
+      - name: Rebuild Domain 15 GRE staging from the integrity-pinned snapshot
+        working-directory: GKB/runtime
+        run: |
+          npm run stage:gre-evidence -- ../staging/gre-domain-15-vault-source-snapshot/TestAccount-d1918c66 ../staging/gre-domain-15-vault 2026-12-02 d1918c66c4a2d88656800515ef648124816680ec "$(node -e "process.stdout.write(JSON.parse(require('fs').readFileSync('../staging/gre-import/publish-d15-vault.json','utf8')).snapshotManifestBlobSha)")"
+
+      - name: Verify staging and Vault domain reconciliation
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const marker = JSON.parse(fs.readFileSync('../staging/gre-import/publish-d15-vault.json','utf8'));
+          const report = JSON.parse(fs.readFileSync('../staging/gre-domain-15-vault/gre-import-report.json','utf8'));
+          const staging = JSON.parse(fs.readFileSync('../staging/gre-domain-15-vault/gre-staging.json','utf8'));
+          assert.equal(report.status,'STAGED');
+          assert.equal(report.sourceSnapshot.commit,'d1918c66c4a2d88656800515ef648124816680ec');
+          assert.equal(report.counts.claimsParsed,marker.previewExpectedCount);
+          assert.equal(report.counts.recordsStaged,marker.previewExpectedCount);
+          assert.equal(report.counts.invalid,0);
+          assert.equal(report.counts.unmappedDomain,0);
+          assert.equal(report.counts.missingSource,0);
+          assert.deepEqual(report.unresolvedSourceReferences,[]);
+          assert.equal(report.counts.automaticApprovals,0);
+          assert.equal(report.counts.canonicalWrites,0);
+          assert.equal(staging.records.length,marker.previewExpectedCount);
+          assert.ok(staging.records.every(x=>x.domainCandidate==='vault'));
+          assert.ok(staging.records.every(x=>x.provisionalVerificationStatus==='EXTERNAL-UNVERIFIED'));
+          console.log(JSON.stringify({status:'STAGING_VERIFIED',counts:report.counts},null,2));
+          NODE
+
+      - name: Rebuild controlled preview from append-only Domain 15 decisions
+        working-directory: GKB/runtime
+        run: |
+          npm run preview:gre-import -- ../staging/gre-domain-15-vault/gre-staging.json ../staging/gre-import/decisions-d15-vault.jsonl ../staging/gre-domain-15-vault/gre-controlled-import-preview.json
+
+      - name: Verify exact approved batch, provenance, and verification scope
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const marker = JSON.parse(fs.readFileSync('../staging/gre-import/publish-d15-vault.json','utf8'));
+          const preview = JSON.parse(fs.readFileSync('../staging/gre-domain-15-vault/gre-controlled-import-preview.json','utf8'));
+          assert.equal(preview.format,'SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW');
+          assert.equal(preview.approvedCount,marker.previewExpectedCount);
+          assert.equal(preview.canonicalWrites,0);
+          assert.equal(preview.automaticApprovals,0);
+          assert.deepEqual([...preview.claims.map(x=>x.claimId)].sort(),[...marker.claimIds].sort());
+          for(const claim of preview.claims){
+            assert.equal(claim.domain,'vault');
+            assert.equal(claim.classification,'OBJECTIVE');
+            assert.equal(claim.verificationStatus,'EXTERNAL-UNVERIFIED');
+            assert.equal(claim.applicableGameVersion,null);
+            assert.ok(claim.provenance?.some(p=>p.sourceId==='gre-metadata-v39'&&p.sourceType==='OTHER'));
+            assert.ok(claim.limitations?.length);
+          }
+          console.log(JSON.stringify({status:'BATCH_VERIFIED',approved:preview.approvedCount,claimIds:marker.claimIds,verificationStatus:'EXTERNAL-UNVERIFIED'},null,2));
+          NODE
+
+      - name: Publish through the existing canonical publisher
+        working-directory: GKB/runtime
+        run: |
+          npm run publish:canonical -- --publish ../staging/gre-domain-15-vault/gre-controlled-import-preview.json --report ../reports/gre-domain-15-publish-report.json
+
+      - name: Verify publisher report and canonical persistence
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const marker = JSON.parse(fs.readFileSync('../staging/gre-import/publish-d15-vault.json','utf8'));
+          const report = JSON.parse(fs.readFileSync('../reports/gre-domain-15-publish-report.json','utf8'));
+          assert.equal(report.summary.created + report.summary.skipped,marker.previewExpectedCount);
+          assert.equal(report.summary.rejected,0);
+          assert.equal(report.records.length,marker.previewExpectedCount);
+          assert.ok(report.records.every(x=>['CREATED','SKIPPED'].includes(x.status)));
+          for(const id of marker.claimIds){
+            const file='../domains/vault/claims/'+id+'.json';
+            assert.ok(fs.existsSync(file),'Approved claim was not persisted: '+file);
+          }
+          console.log(JSON.stringify({status:'PUBLISHER_VERIFIED',summary:report.summary,persistedClaimFiles:marker.claimIds.length},null,2));
+          NODE
+
+      - name: Validate canonical records, integrity, and retrieval
+        working-directory: GKB/runtime
+        run: |
+          npm run test:canonical-records
+          npm run test:canonical-search
+          npm run test:canonical-integrity-audit
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
+          import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
+          const marker=JSON.parse(fs.readFileSync('../staging/gre-import/publish-d15-vault.json','utf8'));
+          const audit=auditCanonicalIntegrity();
+          fs.writeFileSync('../reports/gre-domain-15-integrity-audit.json',JSON.stringify(audit,null,2)+'\\n',{flag:'wx'});
+          assert.equal(audit.summary.errors,0,JSON.stringify(audit.findings.filter(x=>x.severity==='ERROR'),null,2));
+          const domain=searchCanonicalClaims({domain:'vault',limit:1000});
+          for(const id of marker.claimIds) assert.ok(domain.results.some(x=>x.claimId===id),'Missing retrieval result: '+id);
+          console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,vaultClaims:domain.totalMatches,newClaimIds:marker.claimIds,retrieval:'PASSED'},null,2));
+          NODE
+
+      - name: Run the complete existing GKB validation suite
+        working-directory: GKB/runtime
+        run: npm run validate:gkb
+
+      - name: Commit persisted claims, staging records, and audit reports to GKB
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GKB/domains/vault/claims
+          git add GKB/staging/gre-domain-15-vault-source-snapshot/TestAccount-d1918c66 GKB/staging/gre-domain-15-vault
+          git add GKB/staging/gre-import/decisions-d15-vault.jsonl
+          git add GKB/reports/gre-domain-15-publish-report.json GKB/reports/gre-domain-15-integrity-audit.json
+          git rm GKB/staging/gre-import/publish-d15-vault.json
+          git commit -m "data(GKB): publish GRE Domain 15 Vault reviewed claims"
+          git fetch origin GKB
+          git rebase origin/GKB
+          git push origin HEAD:GKB
