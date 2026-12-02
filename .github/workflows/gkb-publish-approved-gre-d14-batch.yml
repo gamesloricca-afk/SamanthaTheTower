@@ -38,7 +38,7 @@ jobs:
           assert.equal(marker.repository, 'gamesloricca-afk/SamanthaTheTower');
           assert.equal(marker.branch, 'GKB');
           assert.equal(marker.sourceSnapshotCommit, 'd1918c66c4a2d88656800515ef648124816680ec');
-          assert.equal(marker.snapshotManifestBlobSha, '20e03b93e8aa58459c3ffeab00ebf3de41a1bf1c');
+          assert.equal(marker.snapshotManifestBlobSha, '707b4cc18ea3a81954c5ba1c74ba69b0fd6f09a7');
           assert.equal(marker.decisionsBlobSha, 'c1fd60965e0c4a27a9a0433f9a31ae376e65c4b1');
           assert.equal(marker.previewExpectedCount, 3);
           assert.deepEqual([...marker.claimIds].sort(), ['CLM-D14-GRE-001','CLM-D14-GRE-002','CLM-D14-GRE-003'].sort());
