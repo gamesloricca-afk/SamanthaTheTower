@@ -70,7 +70,7 @@ jobs:
       - name: Rebuild Domain 17 staging from integrity-pinned GRE snapshot
         working-directory: GKB/runtime
         run: |
-          npm run stage:gre-evidence -- ../staging/gre-domain-16-formulas-source-snapshot/TestAccount-d1918c66 ../staging/gre-domain-17-formulas 2026-12-02 d1918c66c4a2d88656800515ef648124816680ec 29980abeb21a5674962114b76acb4428e09a58d5
+          npm run stage:gre-evidence -- ../staging/gre-domain-17-formulas-source-snapshot/TestAccount-d1918c66 ../staging/gre-domain-17-formulas 2026-12-02 d1918c66c4a2d88656800515ef648124816680ec 29980abeb21a5674962114b76acb4428e09a58d5
 
       - name: Verify staging and source reconciliation
         working-directory: GKB/runtime
@@ -181,7 +181,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add GKB/domains/formulas-and-calculations/claims/CLM-D17-GRE-001.json GKB/domains/formulas-and-calculations/claims/CLM-D17-GRE-002.json GKB/domains/formulas-and-calculations/claims/CLM-D17-GRE-003.json
-          git add GKB/staging/gre-domain-16-formulas-source-snapshot/TestAccount-d1918c66 GKB/staging/gre-domain-17-formulas
+          git add GKB/staging/gre-domain-17-formulas-source-snapshot/TestAccount-d1918c66 GKB/staging/gre-domain-17-formulas
           git add GKB/staging/gre-import/decisions-d17-formulas.jsonl
           git add GKB/reports/gre-domain-17-publish-report.json GKB/reports/gre-domain-17-integrity-audit.json
           git rm GKB/staging/gre-import/publish-d17-formulas.json
