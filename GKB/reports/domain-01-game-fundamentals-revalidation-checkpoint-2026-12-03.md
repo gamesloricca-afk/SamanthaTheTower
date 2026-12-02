@@ -1,21 +1,24 @@
-# Domain 01 — Game Fundamentals: revalidation checkpoint
+# Domain 01 — Game Fundamentals: revalidation checkpoint and correction
 
 - Review date: 2026-12-03
 - Canonical repository/branch: `gamesloricca-afk/SamanthaTheTower` / `GKB`
-- GKB HEAD inspected before this checkpoint: `410ac233c2544dd731d1adab0ae123c0536ccaf6`
-- GRE source branch: `TestAccount`
-- GRE HEAD: `d1918c66c4a2d88656800515ef648124816680ec`
-- GRE metadata: Assembly-CSharp.dll metadata v39 (metadata format; not a game release version)
+- GKB HEAD before this checkpoint: `410ac233c2544dd731d1adab0ae123c0536ccaf6`
+- GRE source branch/HEAD: `TestAccount` / `d1918c66c4a2d88656800515ef648124816680ec`
+- GRE metadata: Assembly-CSharp.dll metadata v39 (metadata format, not a game release version)
 - SDK: `thetowersdk@0.14.1`
 - SDK commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`
 
-## 1. Status
+## 1. Correction and status
 
-**D01 remains OPEN FOR REVALIDATION. Do not mark this domain closed based on this checkpoint.**
+**Correction:** the first draft of this checkpoint incorrectly said that no consolidated D01 closure/review record had been found and marked D01 OPEN. A deeper inspection found the existing D01 review artifacts:
 
-The canonical domain is populated, and its original GRE and SDK publisher reports are present. However, no consolidated D01 closure report was found in the current GKB tree. The existing D01 integrity audit is historical and predates the current 5,266-claim tree. The source-level review queue therefore needs an explicit final disposition before D01 can be called complete.
+- `GKB/staging/sdk-domain-01-review/2026-11-30.md`
+- `GKB/staging/sdk-domain-01-review/duplicate-review-disposition.md`
+- `GKB/staging/sdk-domain-01-review/review-manifest.json`
 
-This checkpoint does not select a source winner, merge claims, modify verification statuses, or infer that an earlier similarity classification is a semantic duplicate.
+The review manifest explicitly records `finalDomainReviewStatus=REVIEWED_WITH_DOCUMENTED_EVIDENCE_GAP`, `domain01AtomicReviewComplete=true`, and `domain01Closed=true`. The 2026-11-30 review records 42 atomic assertion decisions: 20 APPROVE, 22 DEFER, and 0 REJECT. Therefore D01 is **CLOSED FOR THAT INGESTION PASS WITH DOCUMENTED EVIDENCE GAPS**, not open. This correction supersedes the inaccurate status statement in the initial checkpoint draft.
+
+The closure is scoped to the reviewed GRE/SDK snapshot and the recorded D01 review batch. It does not claim that every legacy D01 record has been individually revalidated or that every Game Fundamentals mechanic is known.
 
 ## 2. Current canonical inventory
 
@@ -23,15 +26,15 @@ The current GKB tree contains 2,362 files under `GKB/domains/game-fundamentals/c
 
 - 2 GRE claims: `CLM-D01-GF-001` and `CLM-D01-GF-002`.
 - 20 SDK claims: `CLM-D01-SDK-GF-001` through `CLM-D01-SDK-GF-020`.
-- 2,340 legacy canonical records with `GKB-GAME-FUNDAMENTALS-` identifiers.
+- 2,340 other legacy canonical records.
 
 The two GRE claims record `StatType` and `UpgradeType` enum member declarations. Their VERIFIED scope is limited to declaration presence in the inspected metadata artifact; decoded numeric assignments and live-game use are not thereby verified.
 
-The 20 SDK claims remain `EXTERNAL-UNVERIFIED`. Claims 001–016 were already present and the publisher skipped them without overwriting; claims 017–020 were newly created by the SDK publisher and record Attack Speed workshop starting value 1.00, increment 0.05, maximum 5.95, and 99 levels.
+All 20 SDK claims remain `EXTERNAL-UNVERIFIED`. Claims 001–016 already existed and were safely skipped by the later publisher without overwriting; claims 017–020 were newly created and record Attack Speed workshop starting value 1.00, increment 0.05, maximum 5.95, and 99 levels.
 
-The 2,340 legacy records were counted from the current tree but were not all individually reopened in this checkpoint. Their presence is not represented as a fresh semantic or provenance audit.
+The 2,340 other legacy records are counted from the current tree. This checkpoint does not claim that every one of those records was individually reopened. Their presence is not represented as a fresh full-domain semantic/provenance audit.
 
-## 3. GRE publication evidence
+## 3. GRE publication and evidence scope
 
 `GKB/reports/gre-domain-01-publish-report.json` records:
 
@@ -39,17 +42,23 @@ The 2,340 legacy records were counted from the current tree but were not all ind
 - Skipped: 0.
 - Rejected: 0.
 
-The source is `GRE/1/01_game_fundamentals.json` and its companion Markdown/audit material at TestAccount commit `d1918c66c4a2d88656800515ef648124816680ec`.
+The GRE source was inspected at TestAccount commit `d1918c66c4a2d88656800515ef648124816680ec`:
 
-The metadata source uses format v39. It does not provide a public game release identifier, and declaration metadata is not treated as method-body or runtime evidence.
+- `GRE/1/01_game_fundamentals.json` (blob `9e254db404a2b4760d6864483b32a7a81a9fa15e`).
+- `GRE/1/01_game_fundamentals.md` (blob `6bae1d60da7ea169744f1a5cf643cf5b4c2e2528`).
+- `GRE/AUDIT/02_domain_01_game_fundamentals.md` (blob `a44ff90614a559b50ed00864737e4fdfa76f1b91`).
 
-## 4. SDK reconciliation records re-opened
+The GRE JSON contains 53 type records: 16 named types and 37 compiler-generated/helper records. The audit explicitly warns that names do not prove runtime behavior; decoded enum numbers are candidates. `Main` is a cross-domain hub with 946 fields, 487 methods, and 62 properties, not a reason to assign every member to Game Fundamentals.
 
-### Assertion-level pre-ingestion report
+## 4. SDK review and reconciliation
+
+Pinned SDK provenance: `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`; graph version 3, generated 2026-10-15, read against v28.3.0.
+
+### Atomic assertion review
 
 `GKB/reports/sdk-domain-01-duplicate-review.json` records 42 incoming assertions:
 
-| Classification | Count |
+| Initial matcher classification | Count |
 |---|---:|
 | `NEW_CANDIDATE` | 12 |
 | `SAME_SUBJECT_REVIEW` | 30 |
@@ -57,21 +66,38 @@ The metadata source uses format v39. It does not provide a public game release i
 | `VERSION_VARIANT` | 0 |
 | `POTENTIAL_TEXT_MATCH` | 0 |
 
-The matching report is read-only. It records zero automatic merges, zero automatic approvals, and zero canonical writes. Its `SAME_SUBJECT_REVIEW` entries are review prompts, not proof of duplication or conflict. The report's matches include incoming-batch comparisons and must not be misrepresented as confirmed matches to existing canonical claims.
+The 30 same-subject matches were generated by earlier records **within the incoming batch** (`origin: INCOMING_BATCH`), not by canonical records. They are not 30 confirmed canonical duplicates or 30 conflicts. The matcher is lexical/subject triage, not semantic proof.
 
-### Whole-node pre-ingestion report
+The final human review records:
 
-`GKB/reports/sdk-domain-01-node-duplicate-review.json` records 10 incoming SDK graph nodes:
+- APPROVE: 20.
+- DEFER: 22.
+- REJECT: 0.
 
-- 10 `NEW_CANDIDATE`.
-- 0 `EXACT_DUPLICATE`.
-- 0 `VERSION_VARIANT`.
-- 0 `SAME_SUBJECT_REVIEW`.
-- 0 `POTENTIAL_TEXT_MATCH`.
+The 22 deferred assertions were preserved with these reasons:
 
-It also records zero automatic merges, zero automatic approvals, and zero canonical writes. These are node-level pre-ingestion classifications, not final claim approvals.
+- 6 exact duplicate/corroboration occurrences.
+- 7 same-subject/context reviews, including Wall terminology.
+- 4 new candidates routed to other domains.
+- 3 insufficient-evidence/unresolved internal-identifier assertions.
+- 2 Protector Thorns conflict assertions (30% versus 60%).
 
-### SDK publisher report
+### Whole-node review
+
+`GKB/reports/sdk-domain-01-node-duplicate-review.json` records 10 incoming graph-node summaries, all initially classified `NEW_CANDIDATE` by the read-only matcher. The later review manifest records their manual dispositions:
+
+- `tower.hardCap`: atomic cap assertions reviewed separately; no single shared cap mechanic inferred.
+- `effectiveHp`: formula and defense assertion routed to Formulas and Calculations / Workshop.
+- `orb`: total and directional counts reviewed; repeated occurrences treated as corroboration, not separate claims.
+- `thorns`: 30% SDK reference-model/code and 60% SDK wiki Protector penalty preserved as unresolved conflict; routed to Combat Mechanics.
+- `freeUpgrades`: repeated 0.9075 cap not published twice; Workshop context retained separately.
+- `health`: 6000 max level, 6001 rows, and level-zero value 5 reviewed and routed to Formulas and Calculations / Workshop.
+- `attackSpeed`: base 1.00, step 0.05, maximum 5.95, 99 levels approved as four source-scoped claims; raw origin `game` remains preserved and unresolved.
+- `rule.gameSpeed`: 6.25 multiplier, display rounding, base ladder top 5, and modifier lookup separated; per-speed lookup deferred.
+- `wall`: 150-second boundary retained with source wording `rebuildFloorSeconds` and `rebuildSecondsCap`; no terminology rewritten.
+- `shockwave`: 7-second boundary retained; repeated occurrence is corroboration.
+
+## 5. Canonical publication
 
 `GKB/reports/sdk-domain-01-publish-report.json` records:
 
@@ -79,15 +105,15 @@ It also records zero automatic merges, zero automatic approvals, and zero canoni
 - Skipped as existing claim IDs: 16 — `CLM-D01-SDK-GF-001` through `016`.
 - Rejected: 0.
 
-The publisher report confirms that existing files were not overwritten. It does not by itself disposition every one of the 42 assertion-level or 10 node-level review entries.
+The review manifest records 16 approved SDK claims persisted across earlier batches and safely skipped as existing IDs in the later batch, plus four newly created claims. The controlled publisher validation reported 47 passed, 0 failed (workflow run `46571213567`). No existing claim was overwritten.
 
-## 5. Source statements retained
+## 6. Source statements and differences retained
 
-The 20 persisted SDK claims include distinct source assertions about:
+The 20 persisted SDK claims include distinct assertions about:
 
 - Defense % hard cap: 98%.
-- Wall rebuild-time floor: 150 seconds.
-- Shockwave frequency floor: 7 seconds.
+- Wall rebuild boundary: 150 seconds, with both `rebuildFloorSeconds` and `rebuildSecondsCap` source predicates.
+- Shockwave frequency boundary: 7 seconds.
 - Nominal maximum game-speed multiplier: 6.25x, alongside the SDK note that measured timer speed is closer to 5x.
 - Thorns general cap: 99% and boss-target cap: 49.5%.
 - Orb total: 14, with 11 clockwise and 3 counter-clockwise.
@@ -98,40 +124,34 @@ The 20 persisted SDK claims include distinct source assertions about:
 - Thorns damage basis recorded by the SDK as enemy maximum health.
 - Attack Speed workshop values recorded in claims 017–020.
 
-These are separate source-scoped statements. A shared subject does not make them duplicates. In particular, a summary assertion and its component values can coexist when their scopes differ. Any apparent terminology mismatch (for example, floor versus cap) must remain visible and be reviewed against the exact source text rather than silently normalized.
+These remain source-attributed statements, not a universal consensus. In particular:
 
-## 6. Cross-domain routing and open review work
+- Protector Thorns: SDK code/reference-model 30% versus SDK wiki 60%; both preserved as `CONFLICTING`/unresolved.
+- Game Speed: nominal multiplier 6.25x versus SDK note that measured timer speed is closer to 5x; the per-speed modifier lookup remains insufficiently evidenced.
+- Wall: 150 seconds is labelled as a floor in one SDK assertion and a cap in another; the shared value does not erase the predicate wording.
+- The SDK's raw origin `game` for Attack Speed is preserved; it is not silently mapped to another source type.
 
-The D01 pre-ingestion reports include subjects also represented in other roadmap domains, including Combat Mechanics, Workshop, Formulas and Calculations, and Enemies. The later domain reports document several of these source assertions in their respective domains. That later review does not authorize an automatic merge into D01 or erase the original D01 source occurrence.
+## 7. Remaining evidence gaps
 
-Remaining work before D01 closure:
+1. Game Speed per-speed modifier lookup remains `DEFERRED / INSUFFICIENT_EVIDENCE`; the SDK calls it an unverified reference-model statement and GRE metadata contains declarations only, not implementation bodies.
+2. Protector Thorns 30% versus 60% remains an unresolved source difference routed to Combat Mechanics.
+3. eHP formula and Health Workshop table assertions are routed to Formulas and Calculations / Workshop.
+4. Thorns breakpoints, resistance condition index, and related internal research indices are routed to Combat Mechanics or await identifier mapping.
+5. Duplicate/corroborating hard-cap, orb, free-upgrade, nominal game-speed, and Shockwave assertions remain in staging without duplicate canonical claims.
+6. GRE metadata v39 is not a game release version; method signatures and decoded constants do not establish runtime formulas.
+7. The broad legacy set is not re-audited record-by-record by this checkpoint.
 
-1. Build a row-by-row disposition map for all 42 assertion-level entries, linking each to its source assertion, current canonical claim(s), and final classification.
-2. Build a separate disposition map for all 10 whole-node entries; do not conflate node-level and assertion-level classifications.
-3. For every `SAME_SUBJECT_REVIEW`, distinguish same subject from exact duplicate, version variant, scope difference, or genuine conflict. Keep both claims when they express different assertions.
-4. Reopen the 2,340 legacy records in controlled batches for source/provenance and duplicate review; the current count is an inventory, not a completed audit.
-5. Inspect the complete current GRE structural inventory and historical publication/review records for additional D01 evidence not represented by the two current GRE claim files.
-6. Only publish genuinely new, supported claims through the existing reviewed publisher. Do not create duplicates merely to increase counts.
+## 8. Current repository validation
 
-No claim is newly approved by this checkpoint. No verification status, schema, validator, or canonical claim file is changed by this report.
+The GKB HEAD before this checkpoint, `410ac233c2544dd731d1adab0ae123c0536ccaf6`, had successful repository-wide GitHub Actions:
 
-## 7. Validation and current repository state
+- GKB PR Regression run `46929573422` — SUCCESS, including consolidated GKB validation and canonical integrity audit.
+- GKB Origin and SDK Compatibility run `46929573983` — SUCCESS.
+- GRE Structural Metadata Inventory run `46929573765` — SUCCESS.
 
-At the inspected GKB HEAD:
+This checkpoint commit requires its own CI results. Historical D01 audit `GKB/reports/gre-domain-01-integrity-audit.json` has sourceCount 3,724 and is not a fresh audit of the current 5,266-claim tree.
 
-- Total canonical claim files: 5,266.
-- D01 Game Fundamentals claim files: 2,362.
-- Saved D01 integrity audit sourceCount: 3,724; it is historical, not a fresh audit of the current tree.
-
-The current GKB HEAD `410ac233c2544dd731d1adab0ae123c0536ccaf6` has successful GitHub Actions runs:
-
-- GKB PR Regression: run `46929573422` — SUCCESS. The consolidated GKB validation, canonical integrity audit, GRE candidate triage/review packet generation, origin compatibility tests, TypeScript origin parser tests, source origin mapping tests, SDK JSON Schema inspection, and actual SDK knowledge-graph validation all succeeded.
-- GKB Origin and SDK Compatibility: run `46929573983` — SUCCESS.
-- GRE Structural Metadata Inventory: run `46929573765` — SUCCESS.
-
-These are fresh repository-wide checks for the inspected HEAD. They do not replace the missing D01 row-by-row semantic review, and they do not mean the saved D01 audit itself is current.
-
-## 8. Canonical result
+## 9. Canonical result
 
 - D01 claim files before/after this checkpoint: 2,362 / 2,362.
 - New canonical claims from this checkpoint: 0.
@@ -139,4 +159,4 @@ These are fresh repository-wide checks for the inspected HEAD. They do not repla
 - Schema/validator changes: none.
 - Branch `main`: not modified.
 
-**Next priority remains D01: finish the assertion/node disposition maps and legacy provenance review before declaring the first roadmap domain closed.**
+**Corrected D01 status: CLOSED FOR THE REVIEWED INGESTION PASS WITH DOCUMENTED EVIDENCE GAPS.** The 22 deferred assertions remain visible and may be revisited when new source evidence arrives. The 2,340 legacy records remain counted, not falsely represented as individually revalidated.
