@@ -1,7 +1,7 @@
 # Claim — CLM-D14-GRE-003
 
 - Claim ID: `CLM-D14-GRE-003`
-- Domain: `14 Relics`
+- Domain: `14 — Relics`
 - Subject: `relic.enumTaxonomy`
 - Claim type: OBJECTIVE
 - Verification status: EXTERNAL-UNVERIFIED
