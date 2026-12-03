@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   publish:
-    if: "\${{ github.event_name == 'push' && github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet Thorns source claims' }}"
+    if: "${{ github.event_name == 'push' && github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet Thorns source claims' }}"
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
