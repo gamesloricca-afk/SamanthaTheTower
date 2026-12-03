@@ -126,3 +126,14 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Immediately before this three-file audit-log refresh, AUDIT `ae1b81ad2c533a55efb4300e75e5a80533ae9ee0` vs GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760`: diverged, 114 / 2,430; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`.
 - P2 starting AUDIT HEAD `475154a3dbaa300059a06ce9ae94064b1b228869` to this snapshot: exactly four changed paths, 9 commits ahead / 0 behind.
 - Verify final AUDIT ref after this log update; no non-AUDIT branch was changed.
+
+
+## 2026-12-03 — Central recommendation and work backlog
+
+- Task: `AUDIT-RECOMMENDATION-BACKLOG-2026-12-03`.
+- User explicitly approved creating the backlog on the same `AUDIT` branch.
+- Added `AUDIT/PROJECT-RECOMMENDATION-BACKLOG.md` with 16 initial items, seeded from verified project audit records and MasterPrompt.
+- Categories include REL contract/implementation, GKB documentation/dependencies/domain status, repository governance, SJI, SDE, SOP, and end-to-end acceptance.
+- Status and approval boundaries are explicit; recommendation registration does not authorize implementation.
+- Coverage is qualified: this is not yet a complete retrospective of all prior conversations.
+- No changes to non-AUDIT branches, code, tests, schemas, workflows, canonical data, or integration state.
