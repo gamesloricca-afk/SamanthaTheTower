@@ -1,0 +1,147 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-03T03:28:56.936Z",
+  "previewFormat": "SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW",
+  "summary": {
+    "created": 4,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D02-FAN-001",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-FAN-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-FAN-001",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "Fleet enemy Thorns resistance",
+        "claim": "The Tower Fandom Wiki Enemies page reports that Fleet enemies have 90% resistance to Thorns.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "d8bcb827b6f867b37a0f59f5250eb2a3150f01179c1ef5ca34359d8b41b51b68"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 212
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D02-REDDIT-001",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-REDDIT-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-REDDIT-001",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "Fleet enemy Thorns resistance",
+        "claim": "A Reddit commenter in the 2025-09 TheTowerGame discussion reports that Fleet enemies have 90% resistance to Thorns.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "a15ea3b87c6b7f28387363dbe9c747045dc09a49d29ffb4ab046d5c1f317cec1"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-FAN-001",
+            "subject": "Fleet enemy Thorns resistance",
+            "claim": "The Tower Fandom Wiki Enemies page reports that Fleet enemies have 90% resistance to Thorns.",
+            "gameVersion": null,
+            "verificationStatus": "CONFLICTING",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 208
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D02-TOWERHUB-001",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-TOWERHUB-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-TOWERHUB-001",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "Fleet enemy Thorns resistance",
+        "claim": "Tower Hub's Fleet Enemies page reports that Fleet enemies have 85% resistance to Thorns.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "f29c6c1f660c6b7dcd215a19ea90dd0ab061d579f1c24c29eff3bda4173d144d"
+        },
+        "classification": "SAME_SUBJECT_REVIEW",
+        "action": "REVIEW_SCOPE_OR_CONFLICT",
+        "matches": [
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-FAN-001",
+            "subject": "Fleet enemy Thorns resistance",
+            "claim": "The Tower Fandom Wiki Enemies page reports that Fleet enemies have 90% resistance to Thorns.",
+            "gameVersion": null,
+            "verificationStatus": "CONFLICTING",
+            "origin": "INCOMING_BATCH"
+          },
+          {
+            "matchType": "SAME_SUBJECT_REVIEW",
+            "score": 1,
+            "sharedDomains": [
+              "enemies"
+            ],
+            "claimId": "CLM-D02-REDDIT-001",
+            "subject": "Fleet enemy Thorns resistance",
+            "claim": "A Reddit commenter in the 2025-09 TheTowerGame discussion reports that Fleet enemies have 90% resistance to Thorns.",
+            "gameVersion": null,
+            "verificationStatus": "CONFLICTING",
+            "origin": "INCOMING_BATCH"
+          }
+        ],
+        "candidateComparisons": 325
+      }
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D02-DEV-001",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-DEV-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-DEV-001",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "Official V28.3 Fleet Thorns effectiveness and calculation basis",
+        "claim": "Tech Tree Games' V28.3 patch notes state that Thorns effectiveness against Fleets changed from 10% effective to 15% effective, and that Fleet Thorns damage uses a percentage of health remaining rather than absolute health.",
+        "applicableGameVersion": "v28.3",
+        "fingerprintByDomain": {
+          "enemies": "57bb5fe47f0f998ad4b753d70651e40a7023b73457d11e2b3f3e6931a64b138c"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 13
+      }
+    }
+  ]
+}

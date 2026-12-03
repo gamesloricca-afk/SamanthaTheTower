@@ -1,0 +1,98 @@
+{
+  "claimId": "CLM-D02-DEV-001",
+  "domain": "enemies",
+  "subject": "Official V28.3 Fleet Thorns effectiveness and calculation basis",
+  "claim": "Tech Tree Games' V28.3 patch notes state that Thorns effectiveness against Fleets changed from 10% effective to 15% effective, and that Fleet Thorns damage uses a percentage of health remaining rather than absolute health.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": "v28.3",
+  "lastReviewedAt": "2026-12-03",
+  "provenance": [
+    {
+      "sourceType": "OFFICIAL",
+      "sourceName": "Tech Tree Games — V28.3 Patch Notes",
+      "sourceReference": "https://www.techtreegames.com/post/v28-3-patch-notes",
+      "sourceVersion": "v28.3; published 2026-06-29; GRE TestAccount snapshot d1918c66c4a2d88656800515ef648124816680ec",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": "2026-06-29",
+      "retrievedAt": "2026-12-03",
+      "evidence": "Fleet Changes → Overall Changes, lines 68–82: Thorns effectiveness against Fleets changed from 10% effective to 15% effective; Fleet Thorns now take a percentage of health remaining rather than a percentage of absolute health.",
+      "limitations": [
+        "This claim verifies the official patch-note statement only.",
+        "The patch notes state effectiveness, not a value labelled resistance; 15% effectiveness is not converted into 85% resistance.",
+        "This is version context, not a selection of a winning fanmade source."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D02-SDK-EN-090",
+    "CLM-D02-FAN-001",
+    "CLM-D02-REDDIT-001",
+    "CLM-D02-TOWERHUB-001"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "VERIFIED applies to the accuracy of this official patch-note statement, not to an independently tested reconstruction of the live-game calculation.",
+    "The patch note does not label 15% as resistance and must not be converted into an 85% resistance claim."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "greSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec"
+      },
+      "greEvidenceReference": "GRE/EVIDENCE/claims/CLM-D02-DEV-001-v28-3-fleet-thorns-effectiveness.md",
+      "greEvidenceBlobSha": "54ebfdc34dd2ab66b78acc4eee52762fa9388004",
+      "greSourceRecordReference": "GRE/EVIDENCE/sources/SRC-TTG-V28-3-PATCH-NOTES.md",
+      "greSourceRecordBlobSha": "11071a163101dc6fe5f6ae0e727b28e592bf8c14",
+      "greConflictReference": "GRE/EVIDENCE/conflicts/CNF-D02-EN-001-fleet-thorns-resistance.md",
+      "greConflictBlobSha": "d4626ac63154451434bce0a5724eb13b7bee32c6",
+      "source": {
+        "sourceType": "OFFICIAL",
+        "sourceName": "Tech Tree Games — V28.3 Patch Notes",
+        "sourceReference": "https://www.techtreegames.com/post/v28-3-patch-notes",
+        "sourceVersion": "v28.3; published 2026-06-29; GRE TestAccount snapshot d1918c66c4a2d88656800515ef648124816680ec",
+        "publicationDate": "2026-06-29",
+        "retrievedAt": "2026-12-03",
+        "evidence": "Fleet Changes → Overall Changes, lines 68–82: Thorns effectiveness against Fleets changed from 10% effective to 15% effective; Fleet Thorns now take a percentage of health remaining rather than a percentage of absolute health.",
+        "limitations": [
+          "This claim verifies the official patch-note statement only.",
+          "The patch notes state effectiveness, not a value labelled resistance; 15% effectiveness is not converted into 85% resistance.",
+          "This is version context, not a selection of a winning fanmade source."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "User-directed review",
+      "reviewedAt": "2026-12-03",
+      "canonical": {
+        "claimId": "CLM-D02-DEV-001",
+        "domain": "enemies",
+        "subject": "Official V28.3 Fleet Thorns effectiveness and calculation basis",
+        "claim": "Tech Tree Games' V28.3 patch notes state that Thorns effectiveness against Fleets changed from 10% effective to 15% effective, and that Fleet Thorns damage uses a percentage of health remaining rather than absolute health.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": "v28.3",
+        "evidence": "Official V28.3 Patch Notes, Fleet Changes → Overall Changes, lines 68–82 (published 2026-06-29).",
+        "relatedClaims": [
+          "CLM-D02-SDK-EN-090",
+          "CLM-D02-FAN-001",
+          "CLM-D02-REDDIT-001",
+          "CLM-D02-TOWERHUB-001"
+        ],
+        "relationships": [],
+        "limitations": [
+          "VERIFIED applies to the accuracy of this official patch-note statement, not to an independently tested reconstruction of the live-game calculation.",
+          "The patch note does not label 15% as resistance and must not be converted into an 85% resistance claim."
+        ]
+      }
+    }
+  }
+}

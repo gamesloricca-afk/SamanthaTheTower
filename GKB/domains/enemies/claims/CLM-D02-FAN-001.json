@@ -1,0 +1,122 @@
+{
+  "claimId": "CLM-D02-FAN-001",
+  "domain": "enemies",
+  "subject": "Fleet enemy Thorns resistance",
+  "claim": "The Tower Fandom Wiki Enemies page reports that Fleet enemies have 90% resistance to Thorns.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "CONFLICTING",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-03",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "The Tower Fandom Wiki — Enemies",
+      "sourceReference": "https://the-tower-idle-tower-defense.fandom.com/wiki/Enemies",
+      "sourceVersion": "Page revision unknown; Fleet section includes a V27-era implementation disclaimer; GRE TestAccount snapshot d1918c66c4a2d88656800515ef648124816680ec",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-03",
+      "evidence": "The Fandom Enemies page states: Fleet enemies have 90% resistance to Thorns (Enemies → Fleet Enemies; statement preserved from indexed page content).",
+      "limitations": [
+        "Direct page access returned HTTP 402; statement was captured from indexed content only.",
+        "The page itself warns that the Fleet section derives partly from Developer Notes and may differ from V27 implementation or contain bugs.",
+        "Exact page revision and applicable game version are unknown.",
+        "This is a source-specific report, not independent live-game verification."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D02-SDK-EN-090",
+    "CLM-D02-REDDIT-001",
+    "CLM-D02-TOWERHUB-001",
+    "CLM-D02-DEV-001"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "Source-level status in GRE: EXTERNAL-UNVERIFIED; canonical CONFLICTING status denotes membership in the unresolved 85%/90% source conflict.",
+    "Do not present this source statement as a universal or current value."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "greSnapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "d1918c66c4a2d88656800515ef648124816680ec"
+      },
+      "greEvidenceReference": "GRE/EVIDENCE/claims/CLM-D02-FAN-001-fandom-fleet-thorns-resistance.md",
+      "greEvidenceBlobSha": "8b60d29e8230f749204440869b3dddc114667def",
+      "greSourceRecordReference": "GRE/EVIDENCE/sources/SRC-FANDOM-ENEMIES.md",
+      "greSourceRecordBlobSha": "a3721dee8c1a5d26dba96e59ec0f4956c8801179",
+      "greConflictReference": "GRE/EVIDENCE/conflicts/CNF-D02-EN-001-fleet-thorns-resistance.md",
+      "greConflictBlobSha": "d4626ac63154451434bce0a5724eb13b7bee32c6",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "The Tower Fandom Wiki — Enemies",
+        "sourceReference": "https://the-tower-idle-tower-defense.fandom.com/wiki/Enemies",
+        "sourceVersion": "Page revision unknown; Fleet section includes a V27-era implementation disclaimer; GRE TestAccount snapshot d1918c66c4a2d88656800515ef648124816680ec",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-03",
+        "evidence": "The Fandom Enemies page states: Fleet enemies have 90% resistance to Thorns (Enemies → Fleet Enemies; statement preserved from indexed page content).",
+        "limitations": [
+          "Direct page access returned HTTP 402; statement was captured from indexed content only.",
+          "The page itself warns that the Fleet section derives partly from Developer Notes and may differ from V27 implementation or contain bugs.",
+          "Exact page revision and applicable game version are unknown.",
+          "This is a source-specific report, not independent live-game verification."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "User-directed review",
+      "reviewedAt": "2026-12-03",
+      "canonical": {
+        "claimId": "CLM-D02-FAN-001",
+        "domain": "enemies",
+        "subject": "Fleet enemy Thorns resistance",
+        "claim": "The Tower Fandom Wiki Enemies page reports that Fleet enemies have 90% resistance to Thorns.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "CONFLICTING",
+        "applicableGameVersion": null,
+        "evidence": "Source statement: 90% resistance to Thorns; Enemies page → Fleet Enemies section.",
+        "relatedClaims": [
+          "CLM-D02-SDK-EN-090",
+          "CLM-D02-REDDIT-001",
+          "CLM-D02-TOWERHUB-001",
+          "CLM-D02-DEV-001"
+        ],
+        "relationships": [],
+        "conflict": {
+          "conflictId": "CNF-D02-EN-001-THORNS-RESISTANCE",
+          "relatedClaimIds": [
+            "CLM-D02-SDK-EN-090",
+            "CLM-D02-REDDIT-001",
+            "CLM-D02-TOWERHUB-001",
+            "CLM-D02-DEV-001"
+          ],
+          "status": "OPEN",
+          "note": "Open source conflict: TheTowerSDK 0.14.1 and Tower Hub report 85% Thorns resistance; Fandom and a 2025-09 Reddit comment report 90%. The V28.3 developer patch note states 15% Thorns effectiveness and remaining-health calculation, not a resistance percentage. Preserve each source statement separately; no universal value selected."
+        },
+        "limitations": [
+          "Source-level status in GRE: EXTERNAL-UNVERIFIED; canonical CONFLICTING status denotes membership in the unresolved 85%/90% source conflict.",
+          "Do not present this source statement as a universal or current value."
+        ]
+      }
+    }
+  },
+  "conflict": {
+    "conflictId": "CNF-D02-EN-001-THORNS-RESISTANCE",
+    "relatedClaimIds": [
+      "CLM-D02-SDK-EN-090",
+      "CLM-D02-REDDIT-001",
+      "CLM-D02-TOWERHUB-001",
+      "CLM-D02-DEV-001"
+    ],
+    "status": "OPEN",
+    "note": "Open source conflict: TheTowerSDK 0.14.1 and Tower Hub report 85% Thorns resistance; Fandom and a 2025-09 Reddit comment report 90%. The V28.3 developer patch note states 15% Thorns effectiveness and remaining-health calculation, not a resistance percentage. Preserve each source statement separately; no universal value selected."
+  }
+}
