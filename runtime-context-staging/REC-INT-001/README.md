@@ -262,3 +262,6 @@ Corrections in this increment:
 **Reproducibility boundary:** this increment does not yet use a committed `package-lock.json`. Exact package versions are pinned in `package.json` (including transitive overrides), and the resolved tree is printed/checked in CI. The GitHub-hosted `ubuntu-24.04` image and npm registry availability remain externally managed inputs.
 
 **CI status:** pending CTEST-002 commit and workflow execution. No live module adapter, Runtime, cross-module integration or E2E behavior is included. Samantha remains **NOT OPERATIONAL**.
+
+
+**CI correction note (2026-12-04):** the first CTEST-002 run (`47228976799`) failed during strict AJV compilation because conditional `then` schemas omitted explicit array/object types and the raw-account exclusion referenced undeclared property names. This was a schema-authoring issue, not a dependency installation failure. The conditional branches now declare their types explicitly and the excluded raw fields are declared for strictRequired analysis while remaining rejected by the `not` rule. A rerun is pending.
