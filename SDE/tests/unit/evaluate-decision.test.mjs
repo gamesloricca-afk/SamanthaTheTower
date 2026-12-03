@@ -67,3 +67,19 @@ test("evaluation does not mutate the caller's request", () => {
   evaluateDecision(request);
   assert.deepEqual(request,before);
 });
+
+test("explicit opportunity-cost entries remain separate from direct costs", () => {
+  const request = structuredClone(fixture);
+  request.alternatives[0].costs = [
+    {resource:"Stones",amount:15,unit:"Stones",costType:"direct"},
+    {resource:"Coins",amount:100,unit:"M",costType:"opportunity"}
+  ];
+  const result = evaluateDecision(request);
+  assert.equal(result.opportunityCost.length,1);
+  assert.equal(result.opportunityCost[0].costType,"opportunity");
+});
+test("known benefit requires a baseline, expected value, and unit", () => {
+  const request = structuredClone(fixture);
+  request.alternatives[0].benefits = [{metric:"damage",state:"known"}];
+  assert.equal(evaluateDecision(request).status,"invalid_input");
+});
