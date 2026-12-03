@@ -1,0 +1,320 @@
+# Project Recommendation & Work Backlog
+
+**Task ID:** `AUDIT-RECOMMENDATION-BACKLOG-2026-12-03`  
+**Created:** 2026-12-03T18:04:00+07:00  
+**Repository:** `gamesloricca-afk/SamanthaTheTower`  
+**Branch:** `AUDIT`  
+**Initial AUDIT HEAD verified:** `1ca00db78bb5da02c1972f4287a5ac0ccfeb1465`  
+**Governing instruction:** `AUDIT/MasterPrompt.md`, blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`  
+**Mode:** Controlled write, limited to this backlog and its AUDIT project-record references.
+
+## 1. Purpose
+
+This file is the central register for project recommendations, improvement ideas, audit follow-ups, proposed work, risks, blockers, and decisions that affect Samantha Builder.
+
+It exists to:
+- Preserve recommendations so they are not lost between work sessions.
+- Give each item a stable identifier and traceable origin.
+- Distinguish a suggestion from an approved task and from completed implementation.
+- Record dependencies, evidence, priority, owner branch, and next action.
+- Reduce duplicate investigations and untracked scope expansion.
+- Provide a single starting point for project planning.
+
+This backlog is a governance and tracking document. It does not itself authorize implementation, canonical-data changes, publishing, branch merges, branch retirement, or other consequential operations.
+
+## 2. Scope and coverage limitation
+
+The initial entries below were seeded from the currently verified AUDIT project records, especially:
+- `AUDIT/MasterPrompt.md`
+- `AUDIT/PROJECT-CHECKPOINT.md`
+- `AUDIT/PROJECT-PROGRESS.md`
+- `AUDIT/PROJECT-CHANGELOG.md`
+- `AUDIT/P1-GKB-DOCUMENTATION-RECONCILIATION-2026-12-03.md`
+- `AUDIT/P2-REL-AUDIT-2026-12-03.md`
+- The recommendations and next-step decisions recorded in those documents.
+
+**Coverage is not yet a complete retrospective of every Samantha conversation or every historical branch.** Items are only marked as sourced when they are supported by the inspected project records. Conversation-only suggestions, if not yet represented in those records, must be added in a later capture pass rather than silently treated as already registered.
+
+The backlog must be updated when:
+1. A new suggestion, improvement idea, audit finding, risk, blocker, or follow-up is raised.
+2. An item is accepted, rejected, deferred, reprioritized, or split.
+3. Work starts, changes branch, becomes blocked, or completes.
+4. Validation changes the evidence or implementation status.
+5. A dependency or decision changes.
+
+## 3. Status vocabulary
+
+| Status | Meaning |
+|---|---|
+| `PROPOSED` | Recommendation recorded; no implementation approval implied. |
+| `UNDER_REVIEW` | Needs technical or owner review before a decision. |
+| `APPROVED` | Explicit approval exists for the stated scope only. |
+| `PLANNED` | Included in the governing project sequence, but not necessarily separately authorized for implementation. |
+| `IN_PROGRESS` | Work has actually started and evidence is being recorded. |
+| `BLOCKED` | Cannot proceed until a named dependency or decision is resolved. |
+| `COMPLETED` | Defined task completed and evidence/validation recorded. |
+| `REJECTED` | Explicitly declined; retain the record and reason. |
+| `DEFERRED` | Deliberately postponed with a reason or review trigger. |
+
+An item marked `APPROVED` does not authorize work outside its recorded scope. A project phase listed in MasterPrompt as planned does not by itself establish that implementation is approved or completed.
+
+## 4. Priority vocabulary
+
+- `P0`: Governance, correctness, or prerequisite work that blocks reliable project progress.
+- `P1`: Core knowledge integrity, dependency, or module-contract work.
+- `P2`: Required module implementation or contract-completion work.
+- `P3`: Integration, operational validation, or lower-priority follow-up.
+
+Priority is a planning aid, not an approval.
+
+## 5. Recommendation register
+
+### REC-GKB-001 — Reconcile stale canonical-search documentation
+
+- **Category:** Documentation correctness / evidence reconciliation
+- **Priority:** P1
+- **Status:** PROPOSED
+- **Origin:** P2 REL audit, section 4; GKB README, Integration Contracts, Architecture Reference, Architecture Map findings.
+- **Evidence:** P2 audit verified that current canonical search uses `...record` and tests assert preservation of `sourceRecord` and an unknown top-level field, while several documentation statements still describe a projection gap.
+- **Recommendation:** Reconcile contradictory GKB documentation against the inspected implementation and regression tests. Preserve qualifications: retrieval projection may add `file` and normalize optional fields; current tests do not prove every possible nested unknown-field case.
+- **Affected owner:** GKB documentation; report status remains tracked on AUDIT.
+- **Dependencies:** Re-open current GKB HEAD and exact files before editing; verify whether documentation has changed since P2.
+- **Next action:** Perform a focused documentation/source recheck and prepare a scoped correction proposal.
+- **Approval boundary:** No GKB edit is authorized by this backlog entry.
+
+### REC-GKB-002 — Complete GKB dependency/path audit and migration map
+
+- **Category:** Architecture / dependency integrity / migration planning
+- **Priority:** P0
+- **Status:** PLANNED
+- **Origin:** PROJECT-CHECKPOINT.md and PROJECT-PROGRESS.md P0/P1 unfinished-work records.
+- **Evidence:** Prior records explicitly state that GKB dependency/path audit and stale-document remediation planning remain incomplete.
+- **Recommendation:** Map references and dependencies across adapters, schemas, tests, workflows, package scripts, cross-record references, documentation, and runtime; then produce a path migration map before any migration.
+- **Affected owner:** GKB, with project-level findings reported on AUDIT.
+- **Dependencies:** Re-verify current GKB HEAD and existing migration artifacts; inventory all relevant path consumers.
+- **Next action:** Resume from the first unverified dependency/path-audit item; do not repeat already verified inventory without a reason.
+- **Approval boundary:** Audit/planning and any later file moves or edits must follow their own explicit scope approval.
+
+### REC-GKB-003 — Resolve Domain 11 closure status
+
+- **Category:** Domain completeness / audit follow-up
+- **Priority:** P1
+- **Status:** UNDER_REVIEW
+- **Origin:** PROJECT-PROGRESS.md prior blocker record.
+- **Evidence:** Previous progress record says Domain 11 was not closed according to its latest inspected checkpoint. This is a historical finding and requires refresh.
+- **Recommendation:** Inspect the current Domain 11 checkpoint, outstanding review items, validation evidence, and owner status; establish whether it remains open.
+- **Affected owner:** GKB domain owner; audit record on AUDIT.
+- **Dependencies:** Verify current GKB and Domain 11 checkpoint SHA before acting.
+- **Next action:** Refresh Domain 11 status and document exact remaining acceptance criteria.
+- **Approval boundary:** No canonical claim change or domain closure is authorized here.
+
+### REC-REL-001 — Reconcile REL depth and result-bound contract
+
+- **Category:** REL specification / contract consistency
+- **Priority:** P1
+- **Status:** PROPOSED
+- **Origin:** P2 REL audit, section 6, recommendation 1.
+- **Evidence:** MasterPrompt requires default depth 3 and maximum depth 3; inspected Technical Specification 04 and REL-02 still say default depth 1. The intended result bound is 50 claims including seeds.
+- **Recommendation:** Align Technical Specification 04 and REL-02 with MasterPrompt. Preserve historical decision context using a dated superseding note in the REL register rather than silently rewriting history.
+- **Affected owner:** TestAccount REL specification.
+- **Dependencies:** Re-read MasterPrompt and current TestAccount REL docs; confirm current branch HEAD.
+- **Next action:** Prepare exact proposed spec/register diff for review.
+- **Approval boundary:** No TestAccount document edit is authorized by this entry.
+
+### REC-REL-002 — Preserve complete canonical records in REL results
+
+- **Category:** REL data integrity / provenance
+- **Priority:** P1
+- **Status:** PROPOSED
+- **Origin:** P2 REL audit, section 6, recommendation 2.
+- **Evidence:** Inspected prototype returns selected-field node projections; REL-11 is unmet. Current GKB canonical-search projection spreads the loaded record and has tests for `sourceRecord` and an unknown top-level field.
+- **Recommendation:** Ensure REL node results preserve the complete canonical record, identity, provenance, source payload, conflict metadata, limitations, superseded status, and unknown fields without mutating or normalizing GKB-owned records.
+- **Affected owner:** REL implementation branch, with GKB contract compatibility review.
+- **Dependencies:** Decide safe canonical-record access pattern; test unknown top-level and nested fields.
+- **Next action:** Draft implementation design and preservation contract.
+- **Approval boundary:** No code or canonical-data changes authorized.
+
+### REC-REL-003 — Add 1–10 unique seed claims
+
+- **Category:** REL traversal capability
+- **Priority:** P1
+- **Status:** PROPOSED
+- **Origin:** P2 REL audit, section 6, recommendation 3; MasterPrompt section 2.3.
+- **Evidence:** Prototype API/CLI accepts one claim ID; MasterPrompt requires 1–10 seed claims.
+- **Recommendation:** Support 1–10 unique seed claim IDs with explicit validation for empty input, duplicates, invalid IDs, and upper-bound overflow.
+- **Affected owner:** REL implementation branch.
+- **Dependencies:** Contract reconciliation and deterministic multi-seed ordering.
+- **Next action:** Define input/output behavior and boundary test matrix.
+- **Approval boundary:** No implementation authorized.
+
+### REC-REL-004 — Support incoming, outgoing, and both directions
+
+- **Category:** REL traversal capability / graph semantics
+- **Priority:** P1
+- **Status:** PROPOSED
+- **Origin:** P2 REL audit, section 6, recommendation 4; MasterPrompt section 2.3.
+- **Evidence:** Prototype traverses stored outgoing edges only; MasterPrompt requires incoming, outgoing, and both.
+- **Recommendation:** Implement all three traversal directions. Incoming discovery must locate stored edges targeting the current claim and must not fabricate reciprocal relationship records.
+- **Affected owner:** REL implementation branch.
+- **Dependencies:** Define incoming index/discovery strategy and stable ordering.
+- **Next action:** Specify direction semantics and tests for one-way edges.
+- **Approval boundary:** No implementation authorized.
+
+### REC-REL-005 — Enforce bounded traversal and truncation metadata
+
+- **Category:** REL safety / resource bounds
+- **Priority:** P1
+- **Status:** PROPOSED
+- **Origin:** P2 REL audit, section 6, recommendation 5; MasterPrompt section 2.3.
+- **Evidence:** Prototype has depth stopping but no total-claim cap. MasterPrompt specifies 50 claims by default, including seeds, with bounded configurable traversal.
+- **Recommendation:** Enforce the total claim cap, deterministic deduplication, cycle protection, and explicit truncation/limit metadata. Ensure seeds count toward the bound.
+- **Affected owner:** REL implementation branch.
+- **Dependencies:** Multi-seed and direction contracts; deterministic traversal policy.
+- **Next action:** Define boundary semantics for 0/1/50/51 eligible claims and seed overflow.
+- **Approval boundary:** No implementation authorized.
+
+### REC-REL-006 — Include conflict-group members without selecting a winner
+
+- **Category:** REL conflict handling / evidence integrity
+- **Priority:** P1
+- **Status:** PROPOSED
+- **Origin:** P2 REL audit, section 6, recommendation 6; MasterPrompt section 2.3.
+- **Evidence:** Prototype has no conflict-group expansion; MasterPrompt requires relevant conflict groups to be includable and forbids REL from choosing a winner.
+- **Recommendation:** Include relevant conflict-group members within the same traversal bound, preserve conflict relationships and provenance, and leave winner selection to a separately governed evaluation process.
+- **Affected owner:** REL implementation branch; GKB canonical record contract.
+- **Dependencies:** Confirm canonical conflict-group representation and interaction with the max-claims cap.
+- **Next action:** Map existing conflict schema/records and propose expansion semantics.
+- **Approval boundary:** No canonical conflict resolution or implementation authorized.
+
+### REC-REL-007 — Complete REL contract and regression coverage
+
+- **Category:** REL quality / validation
+- **Priority:** P1
+- **Status:** PROPOSED
+- **Origin:** P2 REL audit, section 6, recommendation 7.
+- **Evidence:** Existing prototype focused test covers only part of the contract; P2 records missing multi-seed, directions, max-claims, conflict expansion, full-record preservation, and truncation.
+- **Recommendation:** Add contract/regression tests for depth and claim boundaries; 1/10/11 seeds; incoming/outgoing/both; malformed JSON/records; unknown top-level/nested fields; missing targets; conflict expansion; SUPERSEDED retention; cycles; duplicate seeds/claims; large-result truncation; and read-only behavior.
+- **Affected owner:** REL implementation branch and TestAccount contract.
+- **Dependencies:** Finalized REL contract and implementation behavior.
+- **Next action:** Turn the matrix into named test cases with expected results and fixtures.
+- **Approval boundary:** No test/code changes authorized.
+
+### REC-GOV-001 — Resolve historical PR dependency status
+
+- **Category:** Governance / dependency traceability
+- **Priority:** P0
+- **Status:** BLOCKED
+- **Origin:** PROJECT-CHECKPOINT.md and PROJECT-PROGRESS.md branch/PR inventory.
+- **Evidence:** Historical PRs #8, #9, #18, and #19 were not conclusively resolved; prior search found no matching open PRs and direct PR listing returned 404. Their final disposition remains UNKNOWN.
+- **Recommendation:** Use an accessible GitHub endpoint or repository evidence to establish each PR's state, merge commit, and dependency impact before branch retirement or cleanup decisions.
+- **Affected owner:** Repository governance; report on AUDIT.
+- **Dependencies:** Accessible PR metadata and branch/workflow dependency evidence.
+- **Next action:** Retry a supported PR listing/detail route and record per-PR evidence.
+- **Approval boundary:** No PR closure, merge, or branch deletion authorized.
+
+### REC-GOV-002 — Reassess branch retention only after dependency checks
+
+- **Category:** Governance / branch lifecycle
+- **Priority:** P0
+- **Status:** PROPOSED
+- **Origin:** PROJECT-CHECKPOINT.md branch inventory.
+- **Evidence:** Prior inventory identified diverged branches with unique commits and behind-only branches whose PR/workflow dependencies were not fully resolved. The AUDIT branch is mandatory and must be preserved.
+- **Recommendation:** Recompute current branch ancestry and changed paths, inspect unique artifacts and dependencies, and prepare a disposition matrix. Never treat behind-only status alone as deletion approval.
+- **Affected owner:** Repository governance; audit record on AUDIT.
+- **Dependencies:** REC-GOV-001 and fresh branch inventory.
+- **Next action:** Refresh branch inventory after PR dependency evidence is available.
+- **Approval boundary:** No branch deletion, rename, force update, or merge authorized.
+
+### REC-SJI-001 — Perform P3 SJI implementation and contract audit
+
+- **Category:** Module audit / account data integrity
+- **Priority:** P1
+- **Status:** PLANNED
+- **Origin:** MasterPrompt section 6 P3; P2 report and project checkpoint next-stage plan.
+- **Evidence:** Prior project records identify SJI audit as the next module phase after P2. Current status must be refreshed against the latest SJI owner branch before conclusions.
+- **Recommendation:** Audit UAP manifest, validator, schema/version handling, raw account preservation, unknown fields, unsupported-version status, validation tests, and runtime integration. Distinguish documentation from executable implementation.
+- **Affected owner:** SJI branch; project findings reported on AUDIT.
+- **Dependencies:** Verify current AUDIT and SJI HEAD; inspect current checkpoint and implementation tree.
+- **Next action:** Start P3 read-only audit and record REL-to-SJI dependencies where evidenced.
+- **Approval boundary:** Audit only unless a separate implementation scope is approved.
+
+### REC-SDE-001 — Perform P4 SDE contract and implementation audit
+
+- **Category:** Module audit / decision evaluation
+- **Priority:** P2
+- **Status:** PLANNED
+- **Origin:** MasterPrompt section 6 P4.
+- **Evidence:** MasterPrompt defines SDE responsibilities and required evaluation explanations; previous checkpoint describes SDE materials as documentation/draft-only at its inspected baseline.
+- **Recommendation:** Refresh the SDE branch and audit input/output contract, evaluation criteria and weights, costs/benefits, opportunity cost, uncertainty, confidence, risks, scenarios, and implementation/test evidence.
+- **Affected owner:** SDE owner branch; project findings reported on AUDIT.
+- **Dependencies:** P3 SJI findings and verified GKB/REL contracts.
+- **Next action:** Perform after P3 and record any blocking contracts.
+- **Approval boundary:** Audit only unless separately authorized.
+
+### REC-SOP-001 — Perform P5 SOP governance and implementation audit
+
+- **Category:** Governance / operational procedure
+- **Priority:** P2
+- **Status:** PLANNED
+- **Origin:** MasterPrompt section 6 P5.
+- **Evidence:** Previous checkpoint identified SOP documentation as draft/pending owner review; current state requires re-verification.
+- **Recommendation:** Audit evidence classification, freshness, account verification, conflict handling, human review, approvals, controlled publishing, audit trail, fail-safe behavior, and consistency with actual module capabilities.
+- **Affected owner:** SOP owner branch; project findings reported on AUDIT.
+- **Dependencies:** P3/P4 findings and actual module capabilities.
+- **Next action:** Perform after P4; classify each procedure as implemented, documented-only, missing, or unsupported.
+- **Approval boundary:** Audit only unless separately authorized.
+
+### REC-INT-001 — Establish end-to-end integration and operational acceptance evidence
+
+- **Category:** Integration / acceptance
+- **Priority:** P2
+- **Status:** PLANNED
+- **Origin:** MasterPrompt sections 4, 6 P6, and 9.
+- **Evidence:** P2 and prior project records explicitly state no end-to-end Samantha acceptance has been demonstrated.
+- **Recommendation:** After module contracts stabilize, validate the full question-to-recommendation flow: intent routing, SJI account validation, GKB retrieval, REL traversal, evidence/conflict validation, context assembly, SDE evaluation, and auditable recommendation.
+- **Affected owner:** Integration/runtime branch to be identified after branch ownership review.
+- **Dependencies:** GKB/REL/SJI/SDE/SOP contracts, tests, and human approval gates.
+- **Next action:** Draft measurable E2E scenario and acceptance evidence checklist; do not declare operational before every criterion passes.
+- **Approval boundary:** No integration, publishing, or operational declaration authorized.
+
+## 6. Decision and approval log
+
+| Date | Item(s) | Decision | Evidence / scope |
+|---|---|---|---|
+| 2026-12-03 | Backlog creation | APPROVED | User explicitly instructed creation in the same branch. Authorization covers this backlog and the necessary AUDIT checkpoint/progress/changelog references only. |
+| 2026-12-03 | REC-REL-001–007 | PROPOSED | Recorded from P2 audit recommendations. No implementation approval inferred. |
+| 2026-12-03 | REC-GKB-001–003, REC-GOV-001–002, REC-SJI-001, REC-SDE-001, REC-SOP-001, REC-INT-001 | PROPOSED / PLANNED / BLOCKED as individually labelled | Carried forward from existing AUDIT evidence and MasterPrompt work sequence; no new implementation authorization. |
+
+## 7. Update protocol and minimum entry fields
+
+Every new backlog item must include:
+1. Stable ID.
+2. Date recorded.
+3. Category and priority.
+4. Status.
+5. Origin/source reference.
+6. Verified evidence or explicit statement that evidence is pending.
+7. Recommendation and intended outcome.
+8. Owner branch/module.
+9. Dependencies and risks.
+10. Next action.
+11. Approval boundary.
+12. Decision history and completion evidence when applicable.
+
+When work starts or finishes, update the item and the relevant project checkpoint/progress/changelog in the same reporting cycle. Link the task report and commit SHA. Never mark an item complete based solely on a plan, specification, prototype, or isolated passing test.
+
+## 8. Current backlog snapshot
+
+- Total registered items: **16**.
+- Proposed: **10**.
+- Planned: **4**.
+- Under review: **1**.
+- Blocked: **1**.
+- Approved implementation items: **0**.
+- Completed items in this backlog: **0**.
+
+Counts describe this initial register only. They do not imply that the historical conversation archive has been fully mined.
+
+## 9. Operational note
+
+This backlog is a project recommendation register, not proof of Samantha operational readiness. Samantha remains **NOT OPERATIONAL** until MasterPrompt end-to-end acceptance criteria are demonstrated with reproducible evidence.
