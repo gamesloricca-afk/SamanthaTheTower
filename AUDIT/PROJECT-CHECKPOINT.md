@@ -62,3 +62,14 @@ These results validate the workflow suites at this commit. They do not establish
 ## Scope limitations
 
 This checkpoint records a focused resumption and one approved report move. It is not a complete P0 baseline, GKB dependency audit, module implementation audit, or end-to-end operational acceptance.
+
+## Branch and pull-request refresh
+
+At the post-move refresh:
+- Current branch inventory: 36 branches.
+- All 27 branches listed in the 2026-11-30 historical retirement audit still exist.
+- Nine additional branch names are now present: AUDIT, gkb/audit-validation-20261202, gkb/duplicate-subject-audit, gkb/enemy-subject-duplicate-review, gkb/game-fundamentals-coin-bonus-provenance, gkb/pre-ingestion-duplicate-guard, gkb/run-canonical-integrity-audit, integration/gre-sdk-gkb-pipeline, sdk-catalog-ingestion-extension.
+- AUDIT is now an explicit required governance/reference branch and must be preserved. The old report's six-branch retention target is therefore stale and must not be used as a current deletion plan.
+- No branch was deleted or modified by this inventory.
+- Current PR search returned no matching PRs. The direct PR listing endpoint remained unavailable (404), so PR disposition is UNKNOWN; do not infer that historical PRs #8, #9, #18, and #19 were merged or closed.
+- Current heads: AUDIT 85561ff239913eaedb51a7842ee90785df103ad8; main 4cb2c1424cb4689ace1c8d4cba234181b45f7cd3; GKB 1d8827d7b86afe7e197e1cc251b61a1222bf662f.
