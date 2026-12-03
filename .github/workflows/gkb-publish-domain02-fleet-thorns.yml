@@ -1,0 +1,123 @@
+name: Samantha - Publish Reviewed Domain 02 Fleet Thorns Source Claims
+
+on:
+  push:
+    branches: [GKB]
+    paths:
+      - 'GKB/staging/domain-02-fleet-thorns/authorize.json'
+      - '.github/workflows/gkb-publish-domain02-fleet-thorns.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: samantha-gkb-domain02-fleet-thorns-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: "\${{ github.event_name == 'push' && github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet Thorns source claims' }}"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: GKB
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: GKB/runtime/package-lock.json
+      - name: Verify one-time authorization and pinned source evidence
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const root='../staging/domain-02-fleet-thorns/';
+          const a=JSON.parse(fs.readFileSync(root+'authorize.json','utf8'));
+          const b=JSON.parse(fs.readFileSync(root+'source-batch.json','utf8'));
+          const expected=['CLM-D02-FAN-001','CLM-D02-REDDIT-001','CLM-D02-TOWERHUB-001','CLM-D02-DEV-001'].sort();
+          assert.equal(a.format,'SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION');
+          assert.equal(a.formatVersion,1);
+          assert.equal(a.repository,'gamesloricca-afk/SamanthaTheTower');
+          assert.equal(a.branch,'GKB');
+          assert.equal(a.baseCommit,'5ace6b3958e7c41f767f8a65c8ea8f45b4f47a00');
+          assert.equal(b.baseCommit,a.baseCommit);
+          assert.equal(b.sourceSnapshot.commit,'d1918c66c4a2d88656800515ef648124816680ec');
+          assert.deepEqual([...a.claimIds].sort(),expected);
+          assert.deepEqual(b.records.map(x=>x.review.canonical.claimId).sort(),expected);
+          assert.equal(b.records.length,4);
+          assert.ok(b.records.every(x=>x.review.decision==='APPROVE'&&x.review.reviewer==='User-directed review'));
+          assert.equal(b.records.filter(x=>x.review.canonical.conflict?.conflictId==='CNF-D02-EN-001-THORNS-RESISTANCE').length,3);
+          assert.equal(b.records.find(x=>x.review.canonical.claimId==='CLM-D02-DEV-001').review.canonical.verificationStatus,'VERIFIED');
+          console.log('Pinned four-source authorization and evidence snapshot verified.');
+          NODE
+      - name: Run existing source-normalizer and canonical publisher safeguards
+        working-directory: GKB/runtime
+        run: |
+          npm run test:reviewed-source-claim
+          npm run test:canonical-publisher
+          npm run test:canonical-records
+          npm run test:canonical-search
+          npm run test:canonical-integrity-audit
+          npm run test:pre-ingestion-duplicate-guard
+      - name: Build controlled preview with existing reviewed-source normalizer
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          import {buildCanonicalClaimFromReviewedSourceEvidence} from '../adapter/reviewed-source-claim-normalizer.mjs';
+          const root='../staging/domain-02-fleet-thorns/';
+          const batch=JSON.parse(fs.readFileSync(root+'source-batch.json','utf8'));
+          const claims=batch.records.map(x=>buildCanonicalClaimFromReviewedSourceEvidence(x.envelope,x.review));
+          const expected=['CLM-D02-FAN-001','CLM-D02-REDDIT-001','CLM-D02-TOWERHUB-001','CLM-D02-DEV-001'];
+          assert.deepEqual(claims.map(x=>x.claimId).sort(),expected.slice().sort());
+          assert.ok(claims.filter(x=>x.conflict?.conflictId==='CNF-D02-EN-001-THORNS-RESISTANCE').length===3);
+          assert.ok(claims.filter(x=>x.conflict).every(x=>x.conflict.status==='OPEN'&&x.verificationStatus==='CONFLICTING'));
+          const dev=claims.find(x=>x.claimId==='CLM-D02-DEV-001');
+          assert.equal(dev.verificationStatus,'VERIFIED');
+          assert.equal(dev.applicableGameVersion,'v28.3');
+          assert.equal(dev.conflict,undefined);
+          assert.ok(claims.every(x=>x.provenance.length===1&&x.provenance[0].sourceReference));
+          assert.ok(claims.every(x=>x.sourceRecord.sourceEvidenceEnvelope.greSnapshot.commit===batch.sourceSnapshot.commit));
+          const preview={format:'SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW',formatVersion:1,sourceApprovedCount:claims.length,claims};
+          assert.equal(preview.canonicalWrites,undefined);
+          fs.writeFileSync(root+'preview.json',JSON.stringify(preview,null,2)+'\\n',{flag:'wx'});
+          console.log(JSON.stringify({status:'PREVIEW_READY',claims:claims.map(x=>({claimId:x.claimId,status:x.verificationStatus,conflict:x.conflict?.conflictId??null}))},null,2));
+          NODE
+      - name: Publish through canonical publisher
+        working-directory: GKB/runtime
+        run: npm run publish:canonical -- --publish ../staging/domain-02-fleet-thorns/preview.json --report ../reports/domain-02-fleet-thorns-publish-report-2026-12-03.json
+      - name: Verify persisted claims, conflict group, and integrity
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
+          import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
+          const ids=['CLM-D02-FAN-001','CLM-D02-REDDIT-001','CLM-D02-TOWERHUB-001','CLM-D02-DEV-001'];
+          const report=JSON.parse(fs.readFileSync('../reports/domain-02-fleet-thorns-publish-report-2026-12-03.json','utf8'));
+          assert.deepEqual(report.summary,{created:4,skipped:0,rejected:0,exactSemanticDuplicatesRejected:0});
+          const search=searchCanonicalClaims({domain:'enemies',limit:2000});
+          for(const id of ids)assert.ok(search.results.some(x=>x.claimId===id),'Missing canonical claim '+id);
+          const conflict=searchCanonicalClaims({conflictId:'CNF-D02-EN-001-THORNS-RESISTANCE',limit:100});
+          assert.ok(conflict.totalMatches>=4);
+          assert.ok(conflict.results.every(x=>x.conflict.status==='OPEN'));
+          const audit=auditCanonicalIntegrity();
+          fs.writeFileSync('../reports/domain-02-fleet-thorns-integrity-audit-2026-12-03.json',JSON.stringify(audit,null,2)+'\\n',{flag:'wx'});
+          assert.equal(audit.summary.errors,0,JSON.stringify(audit.findings.filter(x=>x.severity==='ERROR')));
+          const missing=audit.findings.filter(x=>x.code==='REFERENCE_RESOLUTION'&&ids.includes(x.targetClaimId));
+          assert.equal(missing.length,0,JSON.stringify(missing));
+          console.log(JSON.stringify({status:'VALIDATED',created:report.summary.created,enemiesClaims:search.totalMatches,conflictClaims:conflict.totalMatches,integrity:audit.summary},null,2));
+          NODE
+      - name: Commit canonical claims and reports; consume authorization
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GKB/domains/enemies/claims GKB/reports/domain-02-fleet-thorns-publish-report-2026-12-03.json GKB/reports/domain-02-fleet-thorns-integrity-audit-2026-12-03.json
+          git rm GKB/staging/domain-02-fleet-thorns/authorize.json
+          git commit -m "data(GKB): publish reviewed Domain 02 Fleet Thorns source claims"
+          git push origin HEAD:GKB
