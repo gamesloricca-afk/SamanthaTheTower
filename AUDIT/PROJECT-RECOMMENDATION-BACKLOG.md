@@ -306,8 +306,8 @@ When work starts or finishes, update the item and the relevant project checkpoin
 ## 8. Current backlog snapshot
 
 - Total registered items: **16**.
-- Proposed: **10**.
-- Planned: **4**.
+- Proposed: **9**.
+- Planned: **5**.
 - Under review: **1**.
 - Blocked: **1**.
 - Approved implementation items: **0**.
