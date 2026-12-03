@@ -128,3 +128,11 @@ Task ID: `P2-REL-AUDIT-2026-12-03`.
 - Updated checkpoint, progress, and changelog; all three project records are present on AUDIT.
 - Scope: AUDIT reporting only. No source code, tests, schemas, canonical data, GKB docs, TestAccount REL docs, workflows, runtime, or branch refs changed; no merge.
 - Next stage: P3 SJI audit, then P4 SDE, P5 SOP. Samantha remains NOT OPERATIONAL.
+
+
+## P2 final branch ancestry verification — 2026-12-03T08:55:41.102Z
+
+- Final pre-ancestry-log AUDIT HEAD: `71f9db0a994e1964c4e5e00fb8dde928d6684f48`; GKB HEAD: `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- AUDIT vs GKB: diverged, 111 ahead / 2,430 behind; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`.
+- TestAccount: `d1918c66c4a2d88656800515ef648124816680ec`; REL prototype: `ce3a07e68ae98cf4dd59937bca9777549a25143a`; MasterPrompt blob unchanged.
+- Compare from the P2 starting AUDIT HEAD shows exactly four changed paths (P2 report and three project records), six commits ahead / zero behind. No GKB/TestAccount/prototype ref changed; no merge.
