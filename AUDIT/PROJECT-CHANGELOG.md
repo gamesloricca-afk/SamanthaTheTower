@@ -35,3 +35,11 @@
 - Six additional branches are behind-only with zero unique commits relative to GKB at comparison time; these are candidates for later retirement only after dependency and PR checks.
 - Full counts, merge bases, and dispositions are recorded in PROJECT-CHECKPOINT.md.
 - No branch was deleted, merged, renamed, or force-updated.
+
+## 2026-12-03 — Refresh of historical branch ancestry
+
+- Recompared all 21 temporary branches from the 2026-11-30 audit against GKB HEAD 1d8827d7b86afe7e197e1cc251b61a1222bf662f.
+- Confirmed 13 diverged branches still have unique commits and 8 behind-only branches have zero unique commits relative to current GKB.
+- Current behind counts and changed-path counts are in PROJECT-CHECKPOINT.md.
+- Combined inventory: 15 diverged non-core branches, 14 behind-only non-core branches, six historical target branches, and required AUDIT branch.
+- No branch was deleted, merged, renamed, or force-updated.
