@@ -87,7 +87,7 @@ jobs:
           assert.ok(claims.every(x=>x.sourceRecord.sourceEvidenceEnvelope.greSnapshot.commit===batch.sourceSnapshot.commit));
           const preview={format:'SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW',formatVersion:1,sourceApprovedCount:claims.length,claims};
           assert.equal(preview.canonicalWrites,undefined);
-          fs.writeFileSync(root+'preview.json',JSON.stringify(preview,null,2)+'\\n',{flag:'wx'});
+          fs.writeFileSync(root+'preview.json',JSON.stringify(preview,null,2)+'\n',{flag:'wx'});
           console.log(JSON.stringify({status:'PREVIEW_READY',claims:claims.map(x=>({claimId:x.claimId,status:x.verificationStatus,conflict:x.conflict?.conflictId??null}))},null,2));
           NODE
       - name: Publish through canonical publisher
@@ -110,7 +110,7 @@ jobs:
           assert.ok(conflict.totalMatches>=4);
           assert.ok(conflict.results.every(x=>x.conflict.status==='OPEN'));
           const audit=auditCanonicalIntegrity();
-          fs.writeFileSync('../reports/domain-02-fleet-thorns-integrity-audit-2026-12-03.json',JSON.stringify(audit,null,2)+'\\n',{flag:'wx'});
+          fs.writeFileSync('../reports/domain-02-fleet-thorns-integrity-audit-2026-12-03.json',JSON.stringify(audit,null,2)+'\n',{flag:'wx'});
           assert.equal(audit.summary.errors,0,JSON.stringify(audit.findings.filter(x=>x.severity==='ERROR')));
           const missing=audit.findings.filter(x=>x.code==='REFERENCE_RESOLUTION'&&ids.includes(x.targetClaimId));
           assert.equal(missing.length,0,JSON.stringify(missing));
