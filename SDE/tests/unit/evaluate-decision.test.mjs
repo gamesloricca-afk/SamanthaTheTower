@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import { evaluateDecision, checkFeasibility } from "../../src/index.mjs";
-import fixture from "../fixtures/third-uw-request.json" with { type:"json" };
+const fixture = JSON.parse(fs.readFileSync(new URL("../fixtures/third-uw-request.json", import.meta.url), "utf8"));
 
 test("third-UW regression abstains from inventing a winner", () => {
   const result = evaluateDecision(fixture);
@@ -31,4 +32,10 @@ test("sole feasible option can be recommended only with complete evidence", () =
   const result = evaluateDecision(request);
   assert.equal(result.status, "recommendation");
   assert.equal(result.recommendation.alternativeId, "SM");
+});
+test("invalid input returns the full result envelope and explicit errors", () => {
+  const result = evaluateDecision({schemaVersion:"9"});
+  assert.equal(result.status, "invalid_input");
+  assert.ok(result.errors.length > 0);
+  assert.equal(result.confidence, "Insufficient");
 });
