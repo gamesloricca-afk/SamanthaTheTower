@@ -171,3 +171,12 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Commits: report `50a822dcfd76cc6c902da9aa70d7431cdff385d8`; backlog `1f354866e006d6e2c0bf99930649c9707e8a6616`; checkpoint `f1fabff8a9c9b11387c3ebd3b54ac82b8619358f`; progress `0e1f449bccea95eae7a0eaa33ce3f520974ca0bd`.
 - No SDE or other non-AUDIT branch, code, schema, test, workflow, integration, or canonical data was modified. No merge or test execution claimed.
 - Status: P4 audit complete; SDE implementation not complete; Samantha remains NOT OPERATIONAL. Next: prepare SDE implementation proposal under separate approval and continue P5 SOP audit.
+
+
+## 2026-12-03T19:26:00+07:00 — SDE-IMPL-001 standalone core implementation recorded
+
+- SDE owner branch advanced to `9cba8beac1d938824fe31c2cc65a9c453ce7853c`; 17 implementation paths are present in the AUDIT...SDE comparison. Branches remain diverged (41 ahead / 135 behind); no merge.
+- GitHub Actions run `47105009351` / job `sde-tests`: SUCCESS. Retrieved job log confirms 25/25 tests passed, 0 failed, 0 skipped, Node.js 20.20.2.
+- Standalone core implements versioned schemas, Ajv validation, policy, evaluation/feasibility, abstention, traceability, deterministic tests, and CI. Sensitivity calculation remains unimplemented; no approved weighted scalar ranking exists.
+- Overall SDE remains PARTIAL because upstream adapters, SJI/REL integration, runtime integration, and E2E acceptance are not verified. Samantha remains NOT OPERATIONAL.
+- This AUDIT update is limited to the four project records; no merge, canonical-data change, or non-AUDIT branch write.
