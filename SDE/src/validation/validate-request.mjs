@@ -13,7 +13,7 @@ export function validateRequest(request){
   const target=`${x.alternativeId}|${x.valueKind}|${x.metric}`;if(targets.has(target))errors.push(`${p} duplicates a sensitivity target`);targets.add(target);
   if(![x.low,x.base,x.high].every(Number.isFinite)||x.low>x.base||x.base>x.high)errors.push(`${p} must provide finite ordered low <= base <= high values`);
   if(x.valueKind==="cost_amount"&&x.low<0)errors.push(`${p}/low must not be negative for a cost amount`);
-  if(!["verified","supported"].includes(x.provenance?.status)||!x.provenance?.ref)errors.push(`${p}/provenance requires a source ref with verified or supported status`);
+  const source=request.evidence?.sources?.find(s=>s.ref===x.provenance?.ref);if(!["verified","supported"].includes(x.provenance?.status)||!x.provenance?.ref||!source||source.status!==x.provenance.status)errors.push(`${p}/provenance must match a verified/supported evidence source ref and status`);
   const alt=request.alternatives.find(a=>a.id===x.alternativeId);if(!alt){errors.push(`${p}/alternativeId must reference an existing alternative`);continue;}
   if(x.valueKind==="benefit_expected"){const m=alt.benefits.filter(b=>b.metric===x.metric);if(m.length!==1||m[0].state!=="known"||typeof m[0].baseline!=="number"||typeof m[0].expected!=="number"||m[0].baseline!==x.baseline||m[0].expected!==x.base||m[0].unit!==x.unit)errors.push(`${p} must match one known numeric benefit baseline, expected base, and unit`);}
   if(x.valueKind==="cost_amount"){const m=alt.costs.filter(c=>c.resource===x.metric);if(m.length!==1||typeof m[0].amount!=="number"||m[0].amount!==x.base||m[0].unit!==x.unit)errors.push(`${p} must match one numeric cost amount and unit`);}
