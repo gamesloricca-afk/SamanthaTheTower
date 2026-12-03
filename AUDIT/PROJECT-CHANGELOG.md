@@ -43,3 +43,11 @@
 - Current behind counts and changed-path counts are in PROJECT-CHECKPOINT.md.
 - Combined inventory: 15 diverged non-core branches, 14 behind-only non-core branches, six historical target branches, and required AUDIT branch.
 - No branch was deleted, merged, renamed, or force-updated.
+
+## 2026-12-03 — GKB structure and module implementation audit
+
+- Inspected complete GKB tree at 1d8827d7b86afe7e197e1cc251b61a1222bf662f: 6,342 entries, 5,283 canonical claim JSON files across 20 domains.
+- Identified stale README/architecture counts (11 claims, 3 domains; 2026-11-29 snapshot) and missing REL row in integration contracts.
+- Inspected complete SJI, SDE, and SOP branch trees: documentation-only; SDE and SOP documents remain drafts.
+- No REL branch or REL implementation in GKB. Unmerged relationship traversal branch is partial and does not satisfy the MasterPrompt REL contract.
+- Findings and evidence are recorded in PROJECT-CHECKPOINT.md. No GKB docs or canonical data changed.
