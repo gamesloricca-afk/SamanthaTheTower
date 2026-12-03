@@ -1,0 +1,32 @@
+name: SDE Standalone Tests
+
+on:
+  push:
+    branches: [SDE]
+    paths:
+      - "SDE/**"
+      - ".github/workflows/sde-tests.yml"
+  pull_request:
+    branches: [SDE]
+    paths:
+      - "SDE/**"
+      - ".github/workflows/sde-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  sde-tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: SDE
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run standalone SDE tests
+        run: npm test
