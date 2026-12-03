@@ -255,14 +255,28 @@ Priority is a planning aid, not an approval.
 
 - **Category:** Module audit / decision evaluation
 - **Priority:** P2
-- **Status:** PLANNED
+- **Status:** COMPLETED
 - **Origin:** MasterPrompt section 6 P4.
-- **Evidence:** MasterPrompt defines SDE responsibilities and required evaluation explanations; previous checkpoint describes SDE materials as documentation/draft-only at its inspected baseline.
-- **Recommendation:** Refresh the SDE branch and audit input/output contract, evaluation criteria and weights, costs/benefits, opportunity cost, uncertainty, confidence, risks, scenarios, and implementation/test evidence.
-- **Affected owner:** SDE owner branch; project findings reported on AUDIT.
-- **Dependencies:** P3 SJI findings and verified GKB/REL contracts.
-- **Next action:** Perform after P3 and record any blocking contracts.
-- **Approval boundary:** Audit only unless separately authorized.
+- **Evidence:** Completed and recorded in `AUDIT/P4-SDE-AUDIT-2026-12-03.md`. Verified SDE HEAD `34a6b43f9a1beb07322f695fb740116bd76905b6`, framework blob `40536742b69275c38997d9431a892ab7399ba6d3`, complete four-entry tree, absence of executable source/schema/tests/runtime, framework draft/pending-owner-approval status, GKB `DESIGN_ONLY` contract row, SJI upstream implementation gap, and divergent branch ancestry.
+- **Recommendation:** P4 audit is complete only. SDE implementation remains an urgent separate deliverable and is tracked under `REC-SDE-002`.
+- **Affected owner:** SDE owner branch; audit record on AUDIT.
+- **Dependencies:** None for the audit. Implementation depends on approved contracts and verified upstream SJI/GKB/REL interfaces.
+- **Next action:** Prioritize `REC-SDE-002` and obtain explicit implementation authorization.
+- **Approval boundary:** Completion covers read-only investigation and AUDIT reporting only. No SDE implementation, owner-branch edit, test, integration, or merge is authorized.
+
+### REC-SDE-002 — Urgently complete SDE contracts, evaluation model, and implementation
+
+- **Category:** Required module implementation / strategic decision evaluation
+- **Priority:** P1 — URGENT
+- **Status:** PROPOSED
+- **Origin:** MasterPrompt §§2.4, 4, 6 P4, 7–9; P4 SDE audit `AUDIT/P4-SDE-AUDIT-2026-12-03.md`; explicit user direction on 2026-12-03 that SDE must be completed promptly.
+- **Evidence:** P4 verified that SDE branch `34a6b43f9a1beb07322f695fb740116bd76905b6` contains only README variants and a draft framework; no executable source, formal input/output schema, tests, or runtime integration were found. Framework blob: `40536742b69275c38997d9431a892ab7399ba6d3`. GKB Integration Contracts classifies SDE as `DESIGN_ONLY`. SJI runtime and REL integration are also not verified.
+- **Recommendation:** Treat SDE completion as an urgent P4 project priority. Reconcile the framework with the current MasterPrompt architecture; define versioned input/output contracts; formalize criteria, weights, normalization, hard/soft constraints, missing-data and abstention behavior; define traceable cost/benefit and opportunity-cost calculations; define risk, uncertainty, evidence quality, confidence, and sensitivity; convert scenarios into deterministic fixtures; implement the evaluation core and adapters in stages; add unit, contract, regression, negative, boundary, malformed, stale/conflicting-data, and dependency-failure tests; then verify integration and a reproducible E2E recommendation.
+- **Affected owner:** SDE owner branch; upstream dependencies include SJI validated account context, GKB canonical knowledge, REL relationship context, and SOP governance.
+- **Dependencies:** Human-approved input/output contract; evidence-backed account and knowledge interfaces; verified handling of absent/partial SJI or REL context; criteria/weight and calculation policy review. Do not fabricate cross-resource conversions or confidence values.
+- **Next action:** Prepare the detailed SDE implementation proposal, contract drafts, milestone plan, and test matrix for review. Start implementation only after explicit approval for the SDE owner-branch scope.
+- **Approval boundary:** This backlog entry records urgency and recommendation only. It does not authorize edits to SDE, implementation, schema/test creation, integration, publishing, or merge. Separate explicit user approval is required.
+- **Decision history:** 2026-12-03 — user directed that SDE must be completed promptly; urgency recorded as P1/URGENT.
 
 ### REC-SOP-001 — Perform P5 SOP governance and implementation audit
 
@@ -319,16 +333,24 @@ When work starts or finishes, update the item and the relevant project checkpoin
 
 ## 8. Current backlog snapshot
 
-- Total registered items: **17**.
-- Proposed: **10**.
-- Planned: **4**.
+- Total registered items: **18**.
+- Proposed: **11**.
+- Planned: **3**.
 - Under review: **1**.
 - Blocked: **1**.
-- Completed: **1** (`REC-SJI-001`, audit task only).
+- Completed: **2** (`REC-SJI-001` and `REC-SDE-001`, audit tasks only).
 - Approved implementation items: **0**.
 
-This current snapshot follows P3. It does not imply that the historical conversation archive has been fully mined. The SJI runtime implementation remains proposed under `REC-SJI-002`; the completed P3 audit is not implementation completion.
+This snapshot follows P4. `REC-SDE-001` and `REC-SJI-001` close audit tasks only, not module implementations. SDE implementation is marked P1/URGENT under `REC-SDE-002`; it remains proposed and requires separate explicit implementation authorization. SJI runtime implementation remains proposed under `REC-SJI-002`.
 
 ## 9. Operational note
 
 This backlog is a project recommendation register, not proof of Samantha operational readiness. Samantha remains **NOT OPERATIONAL** until MasterPrompt end-to-end acceptance criteria are demonstrated with reproducible evidence.
+
+
+## P4 decision and approval log update — 2026-12-03
+
+| Date | Item(s) | Decision | Evidence / scope |
+|---|---|---|---|
+| 2026-12-03 | P4 SDE audit report and AUDIT project-record updates | APPROVED | User explicitly authorized the P4 report and updates to checkpoint, progress, changelog, and backlog on AUDIT only; user additionally directed that SDE must be completed promptly. This does not authorize SDE owner-branch implementation or integration. |
+| 2026-12-03 | REC-SDE-002 | PROPOSED — P1 / URGENT | Priority instruction recorded from user. Implementation, schema/test creation, integration, and merge still require separate explicit approval. |
