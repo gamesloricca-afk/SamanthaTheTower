@@ -312,3 +312,16 @@ The following decisions supersede the unresolved maintainer/branch statements in
 - **Production Runtime branch:** NOT SELECTED. The former candidate `runtime/context-assembly` was not created and is not the staging branch.
 - **Implementation authorization:** NOT GRANTED. Only the documentation staging folder and the specified AUDIT reporting records were authorized.
 - **Current REC-INT-001 disposition:** DESIGN ACCEPTED — STAGING DOCUMENTED — IMPLEMENTATION NOT AUTHORIZED. Samantha remains NOT OPERATIONAL.
+
+
+## 12. REC-INT-001-CTEST-001 — implementation status superseding design-time plan (2026-12-03)
+
+The approved contract-test implementation has now been created on `TestAccount` and validated by GitHub Actions. See `AUDIT/REC-INT-001-CTEST-001-IMPLEMENTATION-REPORT-2026-12-03.md`.
+
+- **Staging branch:** `TestAccount`; final HEAD `2bc9cb9ab294bc3f87c1d15819961c471d8a8e94`.
+- **Staging contract test status:** IMPLEMENTED — CI VERIFIED (18 passed, 0 failed; run `47131696047`).
+- **Contracts:** SJI UAP Slice v1.0.0; GKB Retrieval Result v1.0.0; REL Traversal Result v1.0.0; Unified Context Bundle v1.0.0; SDE Decision Request Adapter v1.0.0. GKB claim and SDE request/result schemas are pinned references with provenance.
+- **Implementation boundary:** schema/fixture/test/configuration only. No live module adapters, production Runtime, cross-module integration or E2E execution.
+- **Owner branches:** GKB/SJI/SDE/SOP/REL prototype remain unchanged at the SHAs listed in the implementation report.
+- **Current disposition:** DESIGN ACCEPTED — STAGING CONTRACT TESTS IMPLEMENTED AND CI VERIFIED — LIVE INTEGRATION NOT AUTHORIZED BY THIS TASK.
+- **Operational status:** Samantha remains NOT OPERATIONAL. CI success is not end-to-end acceptance.
