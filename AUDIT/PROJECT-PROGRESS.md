@@ -37,3 +37,11 @@ Branch: AUDIT
 - Preserve AUDIT as a required governance branch. The old six-branch retention list is stale.
 - PR search returned no matches; direct PR listing returned 404. Historical PR disposition remains UNKNOWN.
 - No branch deletion, merge, or ref update was performed during inventory.
+
+## New-branch ancestry comparison
+Compared all nine branches added since the 2026-11-30 retirement audit against GKB HEAD 1d8827d7b86afe7e197e1cc251b61a1222bf662f:
+- Diverged and preserve: AUDIT (79 ahead / 2,424 behind), integration/gre-sdk-gkb-pipeline (51 / 1,012), sdk-catalog-ingestion-extension (10 / 451).
+- Behind-only with zero unique commits at comparison time: gkb/audit-validation-20261202 (166 behind), gkb/duplicate-subject-audit (1,065), gkb/enemy-subject-duplicate-review (1,061), gkb/game-fundamentals-coin-bonus-provenance (1,013), gkb/pre-ingestion-duplicate-guard (1,023), gkb/run-canonical-integrity-audit (1,063).
+- Preserve AUDIT; its unique diff includes domain 11–18 exports, TheTowerData SDK assets, workflows, and project instructions.
+- The integration branch contains 19 changed paths; the SDK extension contains 6. Review unique work before any disposition.
+- Behind-only is not deletion authorization. No branches were changed.
