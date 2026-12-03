@@ -29,3 +29,11 @@ Branch: AUDIT
 1. Poll and record the three CI conclusions.
 2. Resume P0/P1 from the first unverified item.
 3. Refresh PR/branch inventory using an accessible endpoint before considering branch retirement.
+
+## Branch inventory refresh
+- Current branch count: 36, compared with 27 in the 2026-11-30 historical report.
+- All 27 historically inventoried branches still exist.
+- Nine additional branches: AUDIT, gkb/audit-validation-20261202, gkb/duplicate-subject-audit, gkb/enemy-subject-duplicate-review, gkb/game-fundamentals-coin-bonus-provenance, gkb/pre-ingestion-duplicate-guard, gkb/run-canonical-integrity-audit, integration/gre-sdk-gkb-pipeline, sdk-catalog-ingestion-extension.
+- Preserve AUDIT as a required governance branch. The old six-branch retention list is stale.
+- PR search returned no matches; direct PR listing returned 404. Historical PR disposition remains UNKNOWN.
+- No branch deletion, merge, or ref update was performed during inventory.
