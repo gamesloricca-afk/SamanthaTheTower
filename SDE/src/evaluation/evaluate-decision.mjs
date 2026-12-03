@@ -51,7 +51,7 @@ export function evaluateDecision(request) {
     objective:request.objective.description,
     inputs:{contextStatus:request.contextStatus, alternativeIds:evaluated.map(a=>a.id), constraintCount:request.constraints.length},
     sources:request.evidence.sources, accountContext:request.accountContext, alternatives:evaluated,
-    costBenefit:allBenefits, opportunityCost:allCosts.filter(c=>c.resource.toLowerCase().includes("opportunity") || c.category==="opportunity_cost"),
+    costBenefit:allBenefits, opportunityCost:allCosts.filter(c=>c.costType === "opportunity"),
     riskAndUncertainty:allRisks,
     criteriaAndWeights:{criteria:CRITERIA.map(([id,label])=>({id,label})), weighting:"not_configured_no_scalar_score"},
     confidence:status==="abstained" ? "Insufficient" : request.evidence.confidence,
