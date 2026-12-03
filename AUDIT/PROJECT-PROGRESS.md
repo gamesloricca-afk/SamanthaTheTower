@@ -197,3 +197,30 @@ Task ID: `P2-REL-AUDIT-2026-12-03`.
 - **Validation:** Full MasterPrompt and relevant SDE/GKB/SJI artifacts re-fetched; SDE complete tree and branch ancestry checked. No SDE tests/CI run; no non-AUDIT branch changed.
 - **Commits:** P4 report `50a822dcfd76cc6c902da9aa70d7431cdff385d8`; backlog `1f354866e006d6e2c0bf99930649c9707e8a6616`; checkpoint `f1fabff8a9c9b11387c3ebd3b54ac82b8619358f`.
 - **Next:** prepare SDE implementation plan and contract/test proposals for separate approval; proceed to P5 SOP audit. Samantha remains NOT OPERATIONAL.
+
+
+## AUDIT-SDE-IMPL-RECORD-2026-12-03 — SDE-IMPL-001 standalone core implementation
+
+- **Date/time:** 2026-12-03T19:26:00+07:00
+- **Status:** Standalone implementation complete; AUDIT reporting in progress.
+
+
+---
+
+## AUDIT-SDE-IMPL-RECORD-2026-12-03 — SDE-IMPL-001 standalone implementation update (2026-12-03T19:26:00+07:00)
+
+- **Authorization:** User explicitly authorized updating the four project records on branch `AUDIT` only. The prior separate authorization covered SDE-IMPL-001 implementation and commit on branch `SDE`; it did not authorize merge or integration.
+- **Repository:** `gamesloricca-afk/SamanthaTheTower`.
+- **Audit baseline:** branch `AUDIT`, HEAD before these writes `4fdbe857a22c0eb5f1e83ee5e69da78d1ef4fcc4`.
+- **Owner branch verified:** `SDE`, current HEAD `9cba8beac1d938824fe31c2cc65a9c453ce7853c`.
+- **MasterPrompt:** `AUDIT/MasterPrompt.md`, blob SHA `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`; read in full before recording.
+- **SDE implementation commit:** `9cba8beac1d938824fe31c2cc65a9c453ce7853c`, message `SDE-IMPL-001: require explicit resource provenance`.
+- **CI evidence:** GitHub Actions workflow `SDE Standalone Tests`, run `47105009351`, job `sde-tests`, conclusion `success`. Job logs confirm Node.js `20.20.2`, `npm test`, 25 tests passed, 0 failed, 0 skipped. This is standalone SDE CI evidence only.
+- **Scope evidence:** AUDIT...SDE comparison is `diverged`, 41 commits ahead / 135 behind, merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. The comparison reports exactly 17 SDE paths added/changed for the standalone implementation. No merge was performed.
+- **Implemented standalone scope:** versioned Draft 2020-12 request/result schemas; Ajv validation; evaluation policy; standalone evaluation and feasibility modules; explicit nine-factor criteria handling; resource-unit preservation; evidence-gated incremental benefit; opportunity-cost separation; qualitative risk/confidence handling; abstention; calculation trace; deterministic fixture/tests; GitHub Actions workflow; reconciled SDE README/framework.
+- **Verified test areas:** schema compilation and version alignment; fixture/result schema conformance; unsupported versions; duplicate alternative IDs; missing objective/unknown fields; stale/conflicting account context; hard-constraint failure/unknown state; deterministic output; no input mutation; separate resource units/opportunity cost; provenance-gated incremental benefit; third-UW GT+BH scenario abstention; explicit resource-cost provenance.
+- **Known limitations:** sensitivity analysis is not implemented as a calculation; output reports this limitation. No numeric weighting policy has been approved, so there is no scalar weighted ranking or weighted winner. SJI parser/runtime, REL integration, GKB/SJI/REL adapters, Samantha runtime integration, and end-to-end acceptance remain outside this task and unverified.
+- **Status:** SDE standalone core is **IMPLEMENTED** and its recorded standalone CI run is **PASS**. Overall SDE is **PARTIAL**; integration and E2E acceptance are not verified. Samantha remains **NOT OPERATIONAL** under MasterPrompt §9.
+- **Integrity boundary:** No GKB/SJI canonical data changed; no other owner branch changed as part of this reporting task; no merge, publishing, runtime integration, or operational declaration.
+- **Next:** continue P5 SOP audit; track SDE sensitivity analysis and upstream adapter/integration/E2E work as separate follow-ups with their own scope and approval. Do not re-run completed standalone work without a specific reason.
+
