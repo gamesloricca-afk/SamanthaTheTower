@@ -1,6 +1,6 @@
 # PROJECT-CHECKPOINT
 
-Updated: 2026-12-03T07:40:03Z
+Updated: 2026-12-03T08:40:01.434Z
 Repository: https://github.com/gamesloricca-afk/SamanthaTheTower
 Audit branch: AUDIT
 MasterPrompt: AUDIT/MasterPrompt.md
@@ -53,11 +53,11 @@ These results validate the workflow suites at this commit. They do not establish
 
 ## Next actions
 
-1. Check terminal results for all three CI runs at the new GKB HEAD.
-2. Record their conclusions in this checkpoint and PROJECT-PROGRESS.md.
-3. Continue P0/P1 audit from the first unverified item; do not repeat the completed move.
-4. Reconcile current branch and PR state before any branch-retirement action.
-5. Keep all project-level audit updates on branch AUDIT.
+1. Verify the new documentation commits and post-write validation.
+2. Check CI for the current GKB documentation commit; do not infer success from the earlier baseline.
+3. Continue P2–P5 module audits after P1 documentation validation.
+4. Keep branch isolation; no merge or retirement action is authorized.
+
 
 ## Scope limitations
 
@@ -159,3 +159,47 @@ Status: structural inventory complete; dependency/path audit and stale-document 
 ## Latest AUDIT ancestry refresh
 
 After the project checkpoint/progress/changelog updates, AUDIT HEAD is bd60fb76965229730803984e40f018ccd608caf4. A fresh compare against GKB HEAD 1d8827d7b86afe7e197e1cc251b61a1222bf662f reports diverged, 88 commits ahead, 2,424 behind, merge base bc9240b70a3d5763dbff05bf85694d16cc09e058, and 45 changed paths. Preserve AUDIT; do not merge it into GKB.
+
+---
+
+## P1 GKB documentation reconciliation — 2026-12-03
+
+Task ID: P1-GKB-DOC-RECONCILIATION-2026-12-03  
+Inspection timestamp: 2026-12-03T08:40:01.434Z  
+User authorization: approved AUDIT project-document updates and documentation-only edits to the five named GKB documents.
+
+Verified branch baselines:
+- AUDIT before this report: `44407c3b004c8e1d66342af41fd1c66224544aaa`.
+- GKB before documentation changes: `1d8827d7b86afe7e197e1cc251b61a1222bf662f`.
+- GKB after documentation changes: `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- MasterPrompt blob: `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`.
+
+Verified GKB inventory: 5,283 canonical claim files across 20 domains; 56 adapters; 15 schemas; 47 test-directory entries (46 executable test files + 1 JSON fixture); 28 validation Markdown files; 39 workflow files (30 filenames contain publish); 49 package test scripts. Publisher maximum: 100 claims per batch.
+
+REL evidence: design specification on TestAccount; prototype and focused test on `gkb/canonical-relationship-traversal` HEAD `ce3a07e68ae98cf4dd59937bca9777549a25143a`; no REL adapter/test in GKB. Status: PROTOTYPE / NOT INTEGRATED.
+
+GKB vs TestAccount: diverged, GKB-only 2,424 / TestAccount-only 361; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. AUDIT vs GKB: diverged, 91 ahead / 2,424 behind. No merge performed.
+
+Written:
+- Report: `AUDIT/P1-GKB-DOCUMENTATION-RECONCILIATION-2026-12-03.md`.
+- Updated this checkpoint, progress, and changelog.
+- GKB documentation changes restricted to README, Architecture Guide, Architecture Reference, Architecture Map JSON, and Integration Contracts.
+- GKB diff from pre-update HEAD contains exactly those five paths.
+
+Post-change structural validation:
+- Architecture Map JSON parsed successfully.
+- Inventory arrays/counts reconciled to the recursive tree.
+- Adapter responsibility groups are disjoint and cover all 56 modules.
+- REL matrix and 100-claim publisher limit verified.
+- Stale factual counts/SHAs checked; no stale factual matches remain. Historical filenames/dates remain intact.
+- No tests were run locally. At last check, GKB PR Regression run `47068251218` and Origin/SDK Compatibility run `47068251255` were IN_PROGRESS; GRE Structural Metadata Inventory run `47068251211` was SUCCESS. Poll before final CI status.
+
+Scope exclusions preserved: canonical claims, source registries, adapter source, tests, schemas, workflow YAML, runtime, staging, main, branch merge/deletion.
+
+Status: documentation writes complete; structural post-change checks pass; CI partially pending. P1 documentation reconciliation is complete, but broader P1 path/dependency closure remains subject to remaining checks. Samantha remains NOT OPERATIONAL.
+
+Next:
+1. Poll workflow runs and append actual outcomes.
+2. Finish remaining P1 path/dependency checks.
+3. Start P2 REL audit; then P3 SJI, P4 SDE, P5 SOP.
+
