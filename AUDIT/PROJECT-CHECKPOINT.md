@@ -306,3 +306,19 @@ Immediately before this final three-file audit-log refresh:
 - AUDIT vs GKB: DIVERGED, 114 ahead / 2,430 behind; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`.
 - Compare from P2 starting AUDIT HEAD `475154a3dbaa300059a06ce9ae94064b1b228869`: exactly four changed paths (P2 report and three project records), 9 commits ahead / 0 behind.
 - The three-file refresh records this snapshot only. Verify the resulting final AUDIT HEAD after the refresh. No GKB/TestAccount/prototype branch change or merge.
+
+
+---
+
+## Project Recommendation & Work Backlog — 2026-12-03T18:04:00+07:00
+
+- Task ID: `AUDIT-RECOMMENDATION-BACKLOG-2026-12-03`.
+- User explicitly approved creating the central recommendation/work backlog on the same branch. Scope: new backlog plus references in AUDIT project records only.
+- Re-verified AUDIT HEAD before write: `1ca00db78bb5da02c1972f4287a5ac0ccfeb1465`; compare from the last verified HEAD showed identical (0 ahead / 0 behind; no intervening changes).
+- Re-read `AUDIT/MasterPrompt.md` in full; blob SHA unchanged: `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`.
+- Re-read current checkpoint, progress, changelog, and P2 report. Confirmed P2 recommendations and outstanding P0/P1 and P3–P6 follow-ups.
+- Created `AUDIT/PROJECT-RECOMMENDATION-BACKLOG.md` (16 initial items): seven REL recommendations; GKB documentation/path/domain follow-ups; governance PR/branch follow-ups; P3 SJI, P4 SDE, P5 SOP, and P6 end-to-end acceptance.
+- Backlog explicitly distinguishes PROPOSED, PLANNED, UNDER_REVIEW, BLOCKED, APPROVED, IN_PROGRESS, COMPLETED, REJECTED, and DEFERRED. It states that priority/status do not authorize implementation.
+- Coverage qualification: seeded from verified AUDIT records and MasterPrompt; not claimed to be a complete retrospective of every historical conversation.
+- No GKB, TestAccount, REL prototype, SJI, SDE, SOP, canonical data, code, tests, workflows, or non-AUDIT branch changed. No merge or branch operation.
+- Validation and resulting HEAD are recorded in the final verification entry below after re-fetching all changed files and comparing the branch.
