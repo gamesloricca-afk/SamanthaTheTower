@@ -95,3 +95,20 @@
 ## Final branch comparison clarification — 2026-12-03T08:44:44.496Z
 
 Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD `d1918c66c4a2d88656800515ef648124816680ec`: diverged, GKB-only 2,430 commits / TestAccount-only 361 commits; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. The Architecture Map's 2,424 / 361 comparison is tied to its explicitly recorded pre-documentation GKB snapshot `1d8827d7b86afe7e197e1cc251b61a1222bf662f`; it is not the final post-doc branch comparison.
+
+
+## 2026-12-03T08:55:41.102Z — P2 REL retrieval and relationship traversal audit
+
+- **Task:** `P2-REL-AUDIT-2026-12-03`.
+- **AUDIT baseline:** `475154a3dbaa300059a06ce9ae94064b1b228869`.
+- **Inspected GKB:** `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- **Inspected TestAccount:** `d1918c66c4a2d88656800515ef648124816680ec`.
+- **REL prototype:** `ce3a07e68ae98cf4dd59937bca9777549a25143a`.
+- **Branch comparison:** prototype vs GKB diverged, 7 ahead / 1,803 behind; four changed paths. No merge.
+- **Result:** P2 audit complete. Prototype does not meet REL-01–14 as a whole: single seed/outgoing-only, depth default/range mismatch, no 50-claim bound, no conflict expansion, incomplete node projection, no truncation metadata. Directed-edge preservation, visited-set protection, missing-target reporting, and a focused test exist.
+- **CI:** prototype GKB PR Regression run `46175793764` — SUCCESS; this is not full REL contract acceptance or GKB integration.
+- **Correction:** current GKB canonical search uses `...record`, and tests assert preservation of `sourceRecord` and unknown top-level fields. Several GKB documents still state the old projection gap; record as documentation follow-up.
+- **Report:** `AUDIT/P2-REL-AUDIT-2026-12-03.md`.
+- **Project records:** checkpoint and progress updated.
+- **Scope:** AUDIT reporting only. No GKB/TestAccount/prototype code or docs, tests, schemas, canonical claims, workflows, runtime, branch refs, or merges changed.
+- **Next:** P3 SJI, P4 SDE, P5 SOP. Samantha remains NOT OPERATIONAL.
