@@ -236,3 +236,6 @@ Synthetic fixtures and executable Node tests cover schema compilation, valid pay
 A staging-only GitHub Actions workflow runs the suite on relevant pushes to `TestAccount`. AJV dependencies are pinned.
 
 **Evidence boundary:** tests validate schemas and semantic expectations using synthetic fixtures and pinned schema snapshots only. They do not invoke live SJI/GKB/REL/SDE adapters, do not prove cross-module integration, and do not establish Runtime or Samantha operational readiness. Owner schema snapshots require deliberate refresh when upstream contracts change.
+
+
+**CI correction note:** the first workflow attempt exposed AJV strict-mode incompatibilities with the pinned owner schema snapshots. The test harness was adjusted to compile the external schemas in compatibility mode and to validate the SDE request independently against the pinned v2 schema. The initial failure is retained in the audit trail; the corrected run is the acceptance evidence.
