@@ -1,0 +1,15 @@
+{
+  "schemaVersion":"1.0.0",
+  "requestId":"regression-third-uw-no-invented-winner",
+  "policyVersion":"1.0.0",
+  "objective":{"description":"Compare third Ultimate Weapon candidates for a validated GT and BH account","timeHorizon":"long_term","priorityContext":["farming","tournament"]},
+  "contextStatus":"complete",
+  "accountContext":{"owner":"SJI","status":"validated","accountRef":"fixture-account","observedAt":"2026-12-03T00:00:00Z","facts":[{"field":"ownedUltimateWeapons","state":"known","value":["GT","BH"],"unit":null,"provenance":{"ref":"fixture:SJI:account"}}]},
+  "alternatives":[
+    {"id":"SM","label":"Smart Missiles","constraintChecks":[{"constraintId":"account_valid","status":"pass","evidenceRef":"fixture:SJI:account"}],"criteria":[{"criterionId":"account_fit","assessment":"positive"},{"criterionId":"objective_fit","assessment":"unknown"},{"criterionId":"existing_synergy","assessment":"unknown"},{"criterionId":"resource_cost","assessment":"unknown"},{"criterionId":"opportunity_cost","assessment":"unknown"},{"criterionId":"immediate_value","assessment":"unknown"},{"criterionId":"long_term_value","assessment":"unknown"},{"criterionId":"reliability","assessment":"unknown"},{"criterionId":"flexibility","assessment":"unknown"}],"costs":[],"benefits":[{"metric":"damage","state":"unknown"}],"risks":[]},
+    {"id":"PS","label":"Poison Swamp","constraintChecks":[{"constraintId":"account_valid","status":"pass","evidenceRef":"fixture:SJI:account"}],"criteria":[],"costs":[],"benefits":[],"risks":[]},
+    {"id":"ILM","label":"Inner Land Mines","constraintChecks":[{"constraintId":"account_valid","status":"pass","evidenceRef":"fixture:SJI:account"}],"criteria":[],"costs":[],"benefits":[],"risks":[]}
+  ],
+  "constraints":[{"id":"account_valid","description":"Account context must be validated","hard":true}],
+  "evidence":{"status":"supported","confidence":"Low","sources":[{"ref":"fixture:SJI:account","owner":"SJI","status":"verified","retrievedAt":"2026-12-03T00:00:00Z"}]}
+}
