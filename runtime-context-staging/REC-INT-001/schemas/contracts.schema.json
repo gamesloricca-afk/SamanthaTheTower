@@ -251,16 +251,25 @@
       "not": {
         "anyOf": [
           {
+            "properties": {
+              "rawAccountData": {}
+            },
             "required": [
               "rawAccountData"
             ]
           },
           {
+            "properties": {
+              "rawSave": {}
+            },
             "required": [
               "rawSave"
             ]
           },
           {
+            "properties": {
+              "credentials": {}
+            },
             "required": [
               "credentials"
             ]
@@ -639,7 +648,8 @@
                 },
                 "required": [
                   "truncated"
-                ]
+                ],
+                "type": "object"
               }
             },
             "required": [
@@ -1068,7 +1078,8 @@
                 },
                 "required": [
                   "truncated"
-                ]
+                ],
+                "type": "object"
               }
             },
             "required": [

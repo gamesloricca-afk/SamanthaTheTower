@@ -265,3 +265,6 @@ Corrections in this increment:
 
 
 **CI correction note (2026-12-04):** the first CTEST-002 run (`47228976799`) failed during strict AJV compilation because conditional `then` schemas omitted explicit array/object types and the raw-account exclusion referenced undeclared property names. This was a schema-authoring issue, not a dependency installation failure. The conditional branches now declare their types explicitly and the excluded raw fields are declared for strictRequired analysis while remaining rejected by the `not` rule. A rerun is pending.
+
+
+**Second CI correction note (2026-12-04):** run `47229130062` identified two remaining strict-mode authoring issues: strictRequired checks excluded-property names within each `not` branch, and conditional `if` schemas need an explicit object type for nested `limits`. Both are now declared at the exact schema scopes. CI rerun pending.
