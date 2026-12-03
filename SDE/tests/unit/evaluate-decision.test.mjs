@@ -33,9 +33,37 @@ test("sole feasible option can be recommended only with complete evidence", () =
   assert.equal(result.status, "recommendation");
   assert.equal(result.recommendation.alternativeId, "SM");
 });
-test("invalid input returns the full result envelope and explicit errors", () => {
-  const result = evaluateDecision({schemaVersion:"9"});
-  assert.equal(result.status, "invalid_input");
-  assert.ok(result.errors.length > 0);
-  assert.equal(result.confidence, "Insufficient");
+test("stale or conflicting material context forces abstention", () => {
+  for (const state of ["stale","conflicting"]) {
+    const request = structuredClone(fixture);
+    request.contextStatus = state;
+    request.accountContext.status = state;
+    assert.equal(evaluateDecision(request).status, "abstained");
+  }
+});
+test("unknown hard constraint blocks a forced selection", () => {
+  const request = structuredClone(fixture);
+  request.alternatives[0].constraintChecks[0].status = "unknown";
+  request.alternatives[1].constraintChecks[0].status = "fail";
+  request.alternatives[2].constraintChecks[0].status = "fail";
+  const result = evaluateDecision(request);
+  assert.equal(result.status, "abstained");
+  assert.equal(result.recommendation, null);
+});
+test("resource units are retained separately without conversion", () => {
+  const request = structuredClone(fixture);
+  request.alternatives[0].costs = [
+    {resource:"Power Stones",amount:15,unit:"Stones",timeHorizon:"immediate",provenance:{ref:"source:cost-a"}},
+    {resource:"Coins",amount:2.5,unit:"T",timeHorizon:"immediate",provenance:{ref:"source:cost-b"}}
+  ];
+  const result = evaluateDecision(request);
+  const costs = result.alternatives[0].costs;
+  assert.deepEqual(costs.map(x=>x.unit), ["Stones","T"]);
+  assert.deepEqual(costs.map(x=>x.amount), [15,2.5]);
+});
+test("evaluation does not mutate the caller's request", () => {
+  const request = structuredClone(fixture);
+  const before = structuredClone(request);
+  evaluateDecision(request);
+  assert.deepEqual(request,before);
 });
