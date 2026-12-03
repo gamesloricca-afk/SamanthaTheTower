@@ -53,8 +53,8 @@ test("unknown hard constraint blocks a forced selection", () => {
 test("resource units are retained separately without conversion", () => {
   const request = structuredClone(fixture);
   request.alternatives[0].costs = [
-    {resource:"Power Stones",amount:15,unit:"Stones",timeHorizon:"immediate",provenance:{ref:"source:cost-a"}},
-    {resource:"Coins",amount:2.5,unit:"T",timeHorizon:"immediate",provenance:{ref:"source:cost-b"}}
+    {resource:"Power Stones",amount:15,unit:"Stones",costType:"direct",timeHorizon:"immediate",provenance:{ref:"source:cost-a"}},
+    {resource:"Coins",amount:2.5,unit:"T",costType:"direct",timeHorizon:"immediate",provenance:{ref:"source:cost-b"}}
   ];
   const result = evaluateDecision(request);
   const costs = result.alternatives[0].costs;
@@ -71,8 +71,8 @@ test("evaluation does not mutate the caller's request", () => {
 test("explicit opportunity-cost entries remain separate from direct costs", () => {
   const request = structuredClone(fixture);
   request.alternatives[0].costs = [
-    {resource:"Stones",amount:15,unit:"Stones",costType:"direct"},
-    {resource:"Coins",amount:100,unit:"M",costType:"opportunity"}
+    {resource:"Stones",amount:15,unit:"Stones",costType:"direct",provenance:{ref:"source:direct"}},
+    {resource:"Coins",amount:100,unit:"M",costType:"opportunity",provenance:{ref:"source:opportunity"}}
   ];
   const result = evaluateDecision(request);
   assert.equal(result.opportunityCost.length,1);
