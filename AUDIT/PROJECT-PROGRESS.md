@@ -267,3 +267,27 @@ At comparison snapshot against AUDIT, branches were diverged: SOP 2 ahead / 140 
 - **Approvals needed:** SOP owner review/approval for revised SOP; explicit ownership decision for context assembly; separate scopes for upstream adapters/runtime integration.
 - **Next:** execute separately authorized SDE-SENS-001 on SDE; prepare versioned context/interface design; then seek specific implementation scope. Samantha remains NOT OPERATIONAL.
 
+
+
+## SDE-SENS-001 — completion update (2026-12-03T13:00:12.945Z)
+
+**Verified facts**
+- AUDIT HEAD before this update: `7a607f48b61cfbea7247b0eabead99f6ad6c11b4`; MasterPrompt blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5` was re-read.
+- SDE HEAD: `5bae96a6a14469669112735ae25f3eb4a6ab1141`; 4 commits ahead / 0 behind the SDE-IMPL-001 baseline.
+- CI run `47110378466` completed SUCCESS: 33 tests passed, 0 failed, 0 skipped.
+- v2 request/result contracts and policy, sensitivity engine, validation, tests, and documentation are committed. Provenance must match an evidence-manifest source reference and status.
+
+**Implemented behavior and limits**
+- Benefit low/base/high ranges produce incremental benefit and break-even information when supported by a matching numeric baseline.
+- Cost ranges and range width remain in the original unit; no cross-resource conversion is performed.
+- Sensitivity is one-factor-at-a-time and descriptive only. It does not rank alternatives, assign weights, create scalar scores, infer probabilities, or change feasibility/selection.
+- Insufficient or incomplete context returns an explicit non-computable/not-computed result.
+
+**Status**
+- `SDE-SENS-001`: COMPLETED / standalone CI VERIFIED.
+- `REC-SDE-002`: IN_PROGRESS; upstream adapters, integration, and E2E remain open.
+- `REC-INT-001`: BLOCKED; unified context contract and runtime owner remain unresolved.
+- `REC-SOP-001`: UNDER_REVIEW; SOP v1.7 remains draft/unapproved.
+- No merge or integration was performed. Samantha remains NOT OPERATIONAL.
+
+**Next action:** prepare a versioned GKB/SJI/REL-to-SDE context/interface contract and establish runtime ownership; obtain separate approval before implementation.

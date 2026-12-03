@@ -193,3 +193,14 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - SDE result contract still forces sensitivity to not-computed. A versioned schema/policy implementation is required for sensitivity analysis.
 - Unified context bundle and runtime owner branch remain unresolved. Upstream integration remains blocked; no merge or E2E test was performed.
 - Status: P5 audit COMPLETE; dependency/interface resolution BLOCKED; Samantha NOT OPERATIONAL.
+
+
+## 2026-12-03T13:00:12.945Z — SDE-SENS-001 implemented and CI verified
+
+- **Task:** `SDE-SENS-001`; authorized implementation on branch `SDE` and authorized project-record update on `AUDIT`.
+- **Repository refs:** AUDIT before reporting update `7a607f48b61cfbea7247b0eabead99f6ad6c11b4`; SDE final `5bae96a6a14469669112735ae25f3eb4a6ab1141`.
+- **Changes:** added v2.0.0 request/result schemas and evaluation policy; one-factor-at-a-time sensitivity engine; source-manifest provenance linkage; validation; unit/contract/regression fixtures; README/framework documentation. Retained v1 schema artifacts.
+- **Validation:** GitHub Actions run `47110378466` / job `sde-tests` SUCCESS; 33 passed, 0 failed, 0 skipped. Final run is on the final SDE HEAD.
+- **Correction history:** first implementation CI failed because the result contract did not permit the explicit `not_computed` state. The schema was corrected; later hardening requires each sensitivity provenance ref/status to match the request evidence manifest. Subsequent CI runs succeeded; final run 23 passed all 33 tests.
+- **Scope boundary:** no upstream adapter, runtime integration, GKB/SJI/REL change, canonical data mutation, merge, or E2E acceptance.
+- **Status:** `SDE-SENS-001` COMPLETED / standalone CI VERIFIED. `REC-SDE-002` remains IN_PROGRESS for integration/adapters/E2E; Samantha remains NOT OPERATIONAL.

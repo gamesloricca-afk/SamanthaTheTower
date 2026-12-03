@@ -268,13 +268,13 @@ Priority is a planning aid, not an approval.
 
 - **Category:** Required module implementation / strategic decision evaluation
 - **Priority:** P1 — URGENT
-- **Status:** IN_PROGRESS — standalone core implementation completed; remaining sensitivity and integration work is pending
+- **Status:** IN_PROGRESS — standalone core and sensitivity implemented; upstream integration/adapters/E2E remain open
 - **Origin:** MasterPrompt §§2.4, 4, 6 P4, 7–9; P4 SDE audit `AUDIT/P4-SDE-AUDIT-2026-12-03.md`; explicit user direction on 2026-12-03 that SDE must be completed promptly.
 - **Evidence:** Initial P4 audit found SDE documentation-only at branch HEAD `34a6b43f9a1beb07322f695fb740116bd76905b6`. After separate explicit implementation authorization, SDE-IMPL-001 was implemented at `9cba8beac1d938824fe31c2cc65a9c453ce7853c`. GitHub Actions run `47105009351` succeeded; retrieved logs confirm 25 tests passed, 0 failed, 0 skipped. The SDE branch now contains versioned request/result schemas, Ajv validation, evaluation policy and standalone engine, feasibility checks, trace/abstention behavior, regression fixture, tests, README/framework updates, and CI workflow. AUDIT...SDE remains diverged (41 ahead / 135 behind; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`).
 - **Recommendation:** Preserve the completed standalone core. Close remaining work separately: implement sensitivity calculation; verify upstream GKB/SJI/REL contracts and adapters when those owners provide executable interfaces; then run integration and reproducible E2E acceptance. Do not introduce weighted scalar ranking until a numeric weighting policy is explicitly approved.
 - **Affected owner:** SDE owner branch; upstream dependencies include SJI validated account context, GKB canonical knowledge, REL relationship context, and SOP governance.
 - **Dependencies:** Human-approved input/output contract; evidence-backed account and knowledge interfaces; verified handling of absent/partial SJI or REL context; criteria/weight and calculation policy review. Do not fabricate cross-resource conversions or confidence values.
-- **Next action:** Continue P5 SOP audit. Track sensitivity calculation and upstream adapter/integration/E2E work as separate follow-ups; do not repeat completed standalone implementation/tests absent a concrete regression or change.
+- **Next action:** Standalone core and sensitivity are complete. Continue with upstream interface/context-contract design, then separately authorize adapters, runtime integration, and E2E acceptance; do not repeat completed standalone tests absent a concrete regression or change.
 - **Approval boundary:** User approved SDE-IMPL-001 on branch `SDE`, including schemas, policy, source, tests, documentation, and commit, without merge. That authorization is consumed and does not authorize additional sensitivity work, adapters, runtime integration, publishing, canonical-data changes, or merge. Separate explicit scope/approval is required for further changes.
 - **Decision history:** 2026-12-03 — user directed urgent completion; priority recorded P1/URGENT. User then approved SDE-IMPL-001 standalone implementation on `SDE`; commit `9cba8beac1d938824fe31c2cc65a9c453ce7853c`. User separately approved updates to the four project records on `AUDIT`.
 ### REC-SOP-001 — Perform P5 SOP governance and implementation audit
@@ -332,16 +332,16 @@ When work starts or finishes, update the item and the relevant project checkpoin
 
 ## 8. Current backlog snapshot
 
-- Total registered items: **18**.
+- Total registered items: **19**.
 - Proposed: **10**.
 - In progress: **1** (`REC-SDE-002`; standalone core implemented, remaining sensitivity/integration work pending).
 - Planned: **3**.
 - Under review: **1**.
 - Blocked: **1**.
-- Completed: **2** (`REC-SJI-001` and `REC-SDE-001`, audit tasks only).
-- Approved implementation items currently in progress: **1** (`SDE-IMPL-001` standalone scope only; further work requires separate authorization).
+- Completed: **3** (`REC-SJI-001` and `REC-SDE-001`, audit tasks; `REC-SDE-SENS-001`, standalone implementation task).
+- Approved implementation items currently in progress: **0** (`SDE-IMPL-001` and `SDE-SENS-001` authorized scopes are complete; integration remains separately blocked/unauthorized).
 
-This snapshot follows SDE-IMPL-001. `REC-SDE-001` and `REC-SJI-001` close audit tasks only, not module implementations. `REC-SDE-002` remains IN_PROGRESS because sensitivity calculation, adapters, integration, and E2E acceptance remain open. SJI runtime implementation remains proposed under `REC-SJI-002`.
+This snapshot follows SDE-SENS-001. `REC-SDE-001` and `REC-SJI-001` close audit tasks only. `REC-SDE-SENS-001` closes the separately authorized standalone sensitivity scope. `REC-SDE-002` remains IN_PROGRESS because upstream adapters, integration, and E2E acceptance remain open. SJI runtime implementation remains proposed under `REC-SJI-002`.
 
 ## 9. Operational note
 
@@ -397,10 +397,14 @@ This backlog is a project recommendation register, not proof of Samantha operati
 
 - **Category:** SDE capability / quantitative robustness
 - **Priority:** P1
-- **Status:** APPROVED / IN_PROGRESS
+- **Status:** COMPLETED — standalone implementation and CI verified
 - **Origin:** P4/SDE implementation boundary and P5 contract audit.
-- **Authorization:** User explicitly approved versioned schema, policy, source, tests, documentation, and commit on branch `SDE`, without merge, on 2026-12-03.
-- **Scope:** One-factor-at-a-time sensitivity for evidence-supported numeric assumptions; low/base/high ranges; same-unit cost reporting; benefit incremental range and break-even threshold where baseline/range support it; deterministic trace; explicit non-computable/abstention states. No numeric weights, scalar ranking, cross-resource conversion, or uncalibrated probabilities.
-- **Dependencies:** Current request/result contract and policy reviewed; no upstream adapter dependency for standalone sensitivity computation.
-- **Next action:** Implement v2 contracts/policy and deterministic calculation/tests; run CI and report exact commit.
+- **Authorization:** User explicitly approved versioned schema, policy, source, tests, documentation, and commit on branch `SDE`, without merge, on 2026-12-03; user subsequently approved closing this item in the AUDIT project records.
+- **Scope delivered:** One-factor-at-a-time sensitivity for evidence-supported numeric assumptions; low/base/high ranges; same-unit cost reporting; benefit incremental range and break-even threshold where baseline/range support it; deterministic trace; explicit non-computable/not-computed states. No numeric weights, scalar ranking, cross-resource conversion, or uncalibrated probabilities.
+- **Implementation evidence:** SDE HEAD `5bae96a6a14469669112735ae25f3eb4a6ab1141`; four commits ahead / zero behind baseline `9cba8beac1d938824fe31c2cc65a9c453ce7853c`. Versioned contracts `SDE/contracts/decision-request.v2.schema.json`, `SDE/contracts/decision-result.v2.schema.json`; policy `SDE/policies/evaluation-policy.v2.json`; source `SDE/src/sensitivity/analyze-sensitivity.mjs`; validator/evaluator, tests, fixtures, README, and framework updated.
+- **Validation:** GitHub Actions run `47110378466`, job `sde-tests`, final SDE HEAD, SUCCESS — 33 passed, 0 failed, 0 skipped. Earlier failed CI was corrected before completion; final run is the acceptance evidence.
+- **Dependencies:** No upstream adapter dependency for this standalone computation. Provenance references must match source refs/statuses in the supplied evidence manifest; SDE does not independently fetch/authenticate those claims.
 - **Exclusions:** No GKB/SJI/REL adapter, runtime integration, E2E acceptance, merge, or canonical data change.
+- **Next action:** No further action for this standalone task. Continue interface/context-contract design under `REC-INT-001` before separately authorizing integration work.
+- **Approval boundary:** Only the standalone SDE scope described above was authorized and executed. Upstream adapters, runtime integration, publishing, canonical data changes, and merge remain outside this authorization.
+- **Decision/completion history:** 2026-12-03 — approved by user; implementation committed in `3b4b43680c371115efdd812b700e0410133d23ef`, with subsequent fixes/alignment commits `655e4da59695aab4738788538fc8678ba8486e32`, `e9e349f86d31aaeba49659811c21dfabed4752d2`, and final `5bae96a6a14469669112735ae25f3eb4a6ab1141`; CI run `47110378466` SUCCESS. AUDIT close-out authorized by user on 2026-12-03.
