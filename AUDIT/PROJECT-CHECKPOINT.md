@@ -465,3 +465,22 @@ Immediately before this final three-file audit-log refresh:
 - **Files changed:** AUDIT decision/design record, project checkpoint, progress, changelog and recommendation backlog only. No GKB/SJI/REL/SDE/SOP owner-branch file, code, schema, test, adapter, runtime, canonical data, workflow, branch, PR or merge was changed/created.
 - **Tests/validation:** documentation-only update; no code tests run. Post-write verification completed: all five authorized files were re-fetched from AUDIT; decision fields and scope boundaries were confirmed, and compare against the pre-update HEAD reports only these five intended files changed.
 - **Next:** Project Owner may appoint an accountable human maintainer and decide the runtime branch/base after ancestry review. Only then prepare a separate implementation scope and obtain explicit authorization. Samantha remains **NOT OPERATIONAL**; no E2E acceptance evidence exists.
+
+
+## REC-INT-001 — TestAccount staging established (2026-12-03)
+
+- **Task ID:** `REC-INT-001-STAGING-001`.
+- **Authorization:** Project Owner explicitly instructed creation of a new test/staging folder and README on branch `TestAccount`, and required the corresponding AUDIT report update. This authorization is limited to the staging documentation and project audit records; it is not implementation or integration authorization.
+- **MasterPrompt:** `AUDIT/MasterPrompt.md`, blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`, re-read in full before writes.
+- **AUDIT HEAD before this reporting update:** `04c567074a5abd6f13ab3d8feebc0f28bc3f8a2f`.
+- **TestAccount HEAD before staging write:** `d1918c66c4a2d88656800515ef648124816680ec`.
+- **Staging artifact:** `TestAccount/runtime-context-staging/REC-INT-001/README.md`; created and re-fetched; content matched the intended document. Staging commit: `9431621897bfed3cef2c516f6aeff1ce534821bc`. TestAccount HEAD after write: `9431621897bfed3cef2c516f6aeff1ce534821bc`.
+- **Maintainer decision:** Project Owner is the Accountable Human Maintainer for Samantha Runtime / Context Orchestrator (user decision, 2026-12-03).
+- **Staging decision:** use existing `TestAccount` branch as a non-production staging area. The previous candidate `runtime/context-assembly` is not used for this staging task and was not created. This does not decide or create a future production/owner implementation branch.
+- **README scope:** purpose, logical ownership, included/excluded work, proposed versioned contract family, Context Bundle requirements, SJI/GKB/REL/SDE boundaries, runtime flow, test/acceptance matrix, known blockers, provenance, exit criteria and non-operational status.
+- **Changes intentionally excluded:** no module code/schema/test/adapter, canonical GKB data, raw account/save data, SJI implementation, REL owner branch, SDE implementation, SOP governance, workflow, PR, merge or publishing was changed.
+- **TestAccount ancestry context:** at the pre-write snapshot, comparison against `main` was `diverged`, 360 ahead / 69 behind, merge base `66c6659c708160d218ae046735cc9c04bc4388cd`; compare output was capped at 300 paths. No merge or ancestry reconciliation was attempted because staging is isolated and does not require it.
+- **Validation:** README was fetched from `TestAccount` after creation and exact content equality was confirmed. No code tests were run because this change is documentation-only.
+- **Status:** staging folder created; documentation-only; implementation not authorized; no integration evidence. Samantha remains **NOT OPERATIONAL**.
+- **Next:** if approved separately, define test fixtures and contract/schema implementation scope; recheck module HEADs/dependencies first. Keep all live module integration and E2E claims blocked until reproducible evidence exists.
+- **Timestamp note:** GitHub connector did not expose an exact operation clock time; date and timezone are recorded without inventing a minute/second value.
