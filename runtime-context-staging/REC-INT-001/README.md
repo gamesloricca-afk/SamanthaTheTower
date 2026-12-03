@@ -242,3 +242,23 @@ A staging-only GitHub Actions workflow runs the suite on relevant pushes to `Tes
 
 
 **Final CI evidence:** GitHub Actions run `47131263967` completed successfully on 2026-12-03; 18 tests passed, 0 failed. The tests cover schema compilation, positive/negative/boundary payloads, unknown major versions, malformed payloads, account-data exclusion, REL limits/missing targets/cycle-safe deduplicated representation, provenance/status retention, snapshot consistency, and SDE v2 schema compatibility. This remains synthetic contract validation, not live integration.
+
+
+## 14. REC-INT-001-CTEST-002 — contract and reproducibility corrections
+
+**Task ID:** `REC-INT-001-CTEST-002`  
+**Authorization:** Project Owner explicitly authorized corrections to this staging folder, tests, package/workflow configuration, CI and AUDIT reporting; no owner-branch changes, PR or merge.
+
+Corrections in this increment:
+
+- Internal staging contracts are compiled with AJV strict mode. Pinned upstream GKB/SDE schemas are compiled separately in compatibility mode because their schema strictness is owned by those modules.
+- The SDE adapter's embedded `request` is referenced to and validated against the exact pinned SDE Decision Request v2.0.0 schema. The envelope alone is no longer treated as sufficient compatibility evidence.
+- SJI field provenance has a structured state enum, provenance reference, observation/effective timestamps, value-kind, unit and conflict references. Executable semantic tests require one provenance entry for every selected field.
+- Context Bundle quality now requires a status and warning list. Each evidence-ledger item requires record identity, native status, eligibility status, timestamps, version metadata, limitations and conflict references.
+- GKB and REL results distinguish `NO_MATCH`, `MISSING_DATA`, `DEPENDENCY_FAILED` and `TRUNCATED`; legacy `NO_RESULTS` and `FAILED` values remain explicit aliases during this staging increment.
+- REL fixture tests enforce unique nodes/edges, source-record edge orientation, explicit missing targets and bounded results. These are output-contract invariants, not proof of a live REL traversal algorithm.
+- Workflow actions use immutable commit references; Node.js is pinned to 24.22.3; direct AJV dependencies and their transitive packages are exact-version pinned with npm overrides.
+
+**Reproducibility boundary:** this increment does not yet use a committed `package-lock.json`. Exact package versions are pinned in `package.json` (including transitive overrides), and the resolved tree is printed/checked in CI. The GitHub-hosted `ubuntu-24.04` image and npm registry availability remain externally managed inputs.
+
+**CI status:** pending CTEST-002 commit and workflow execution. No live module adapter, Runtime, cross-module integration or E2E behavior is included. Samantha remains **NOT OPERATIONAL**.

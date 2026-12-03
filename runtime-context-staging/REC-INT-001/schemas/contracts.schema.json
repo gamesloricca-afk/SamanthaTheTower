@@ -99,13 +99,15 @@
               "type": [
                 "string",
                 "null"
-              ]
+              ],
+              "format": "date-time"
             },
             "validatedAt": {
               "type": [
                 "string",
                 "null"
-              ]
+              ],
+              "format": "date-time"
             }
           }
         },
@@ -118,11 +120,21 @@
           "uniqueItems": true,
           "items": {
             "type": "string"
-          }
+          },
+          "minItems": 0
         },
         "fieldProvenance": {
           "type": "object",
-          "additionalProperties": true
+          "additionalProperties": false,
+          "propertyNames": {
+            "type": "string",
+            "minLength": 1
+          },
+          "patternProperties": {
+            "^.+$": {
+              "$ref": "#/$defs/sjiFieldProvenance"
+            }
+          }
         },
         "missing": {
           "type": "array",
@@ -280,10 +292,14 @@
           "enum": [
             "COMPLETE",
             "PARTIAL",
-            "NO_RESULTS",
-            "FAILED",
+            "NO_MATCH",
+            "MISSING_DATA",
+            "DEPENDENCY_FAILED",
+            "TRUNCATED",
             "UNSUPPORTED",
-            "STALE"
+            "STALE",
+            "NO_RESULTS",
+            "FAILED"
           ]
         },
         "query": {
@@ -432,6 +448,12 @@
             },
             "truncated": {
               "type": "boolean"
+            },
+            "truncationReason": {
+              "type": [
+                "string",
+                "null"
+              ]
             }
           }
         },
@@ -495,7 +517,10 @@
           "if": {
             "properties": {
               "status": {
-                "const": "NO_RESULTS"
+                "enum": [
+                  "NO_MATCH",
+                  "NO_RESULTS"
+                ]
               }
             },
             "required": [
@@ -509,6 +534,13 @@
               },
               "errors": {
                 "maxItems": 0
+              },
+              "limits": {
+                "properties": {
+                  "truncated": {
+                    "const": false
+                  }
+                }
               }
             }
           }
@@ -517,7 +549,10 @@
           "if": {
             "properties": {
               "status": {
-                "const": "FAILED"
+                "enum": [
+                  "DEPENDENCY_FAILED",
+                  "FAILED"
+                ]
               }
             },
             "required": [
@@ -528,6 +563,90 @@
             "properties": {
               "errors": {
                 "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "MISSING_DATA"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "missingReferences": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "TRUNCATED"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "limits": {
+                "properties": {
+                  "truncated": {
+                    "const": true
+                  },
+                  "truncationReason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "truncated",
+                  "truncationReason"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "limits": {
+                "properties": {
+                  "truncated": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "truncated"
+                ]
+              }
+            },
+            "required": [
+              "limits"
+            ]
+          },
+          "then": {
+            "properties": {
+              "limits": {
+                "properties": {
+                  "truncationReason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "truncationReason"
+                ]
               }
             }
           }
@@ -563,9 +682,13 @@
           "enum": [
             "COMPLETE",
             "PARTIAL",
+            "NO_MATCH",
+            "MISSING_DATA",
+            "DEPENDENCY_FAILED",
+            "TRUNCATED",
+            "UNSUPPORTED",
             "NO_RESULTS",
-            "FAILED",
-            "UNSUPPORTED"
+            "FAILED"
           ]
         },
         "snapshot": {
@@ -626,7 +749,7 @@
           "properties": {
             "maxDepth": {
               "type": "integer",
-              "minimum": 1,
+              "minimum": 0,
               "maximum": 3
             },
             "maxClaims": {
@@ -819,7 +942,10 @@
           "if": {
             "properties": {
               "status": {
-                "const": "NO_RESULTS"
+                "enum": [
+                  "NO_MATCH",
+                  "NO_RESULTS"
+                ]
               }
             },
             "required": [
@@ -829,6 +955,9 @@
           "then": {
             "properties": {
               "claims": {
+                "maxItems": 0
+              },
+              "edges": {
                 "maxItems": 0
               },
               "errors": {
@@ -841,7 +970,10 @@
           "if": {
             "properties": {
               "status": {
-                "const": "FAILED"
+                "enum": [
+                  "DEPENDENCY_FAILED",
+                  "FAILED"
+                ]
               }
             },
             "required": [
@@ -852,6 +984,90 @@
             "properties": {
               "errors": {
                 "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "MISSING_DATA"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "missingTargetIds": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "TRUNCATED"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "limits": {
+                "properties": {
+                  "truncated": {
+                    "const": true
+                  },
+                  "truncationReason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "truncated",
+                  "truncationReason"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "limits": {
+                "properties": {
+                  "truncated": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "truncated"
+                ]
+              }
+            },
+            "required": [
+              "limits"
+            ]
+          },
+          "then": {
+            "properties": {
+              "limits": {
+                "properties": {
+                  "truncationReason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "truncationReason"
+                ]
               }
             }
           }
@@ -924,27 +1140,43 @@
           ],
           "properties": {
             "runtime": {
-              "type": [
-                "object",
-                "null"
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/snapshot"
+                },
+                {
+                  "type": "null"
+                }
               ]
             },
             "sji": {
-              "type": [
-                "object",
-                "null"
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/snapshot"
+                },
+                {
+                  "type": "null"
+                }
               ]
             },
             "gkb": {
-              "type": [
-                "object",
-                "null"
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/snapshot"
+                },
+                {
+                  "type": "null"
+                }
               ]
             },
             "rel": {
-              "type": [
-                "object",
-                "null"
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/snapshot"
+                },
+                {
+                  "type": "null"
+                }
               ]
             }
           }
@@ -1047,8 +1279,17 @@
             "required": [
               "evidenceRef",
               "owner",
+              "recordRef",
               "nativeStatus",
-              "eligibility"
+              "eligibilityStatus",
+              "retrievedAt",
+              "observedAt",
+              "applicableGameVersion",
+              "sourceVersion",
+              "sdkVersion",
+              "publicationDate",
+              "limitations",
+              "conflictRefs"
             ],
             "properties": {
               "evidenceRef": {
@@ -1065,11 +1306,15 @@
                   "EXTERNAL"
                 ]
               },
+              "recordRef": {
+                "type": "string",
+                "minLength": 1
+              },
               "nativeStatus": {
                 "type": "string",
                 "minLength": 1
               },
-              "eligibility": {
+              "eligibilityStatus": {
                 "enum": [
                   "ELIGIBLE",
                   "INELIGIBLE",
@@ -1081,12 +1326,53 @@
                 "type": [
                   "string",
                   "null"
+                ],
+                "format": "date-time"
+              },
+              "observedAt": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date-time"
+              },
+              "applicableGameVersion": {
+                "type": [
+                  "string",
+                  "null"
                 ]
+              },
+              "sourceVersion": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "sdkVersion": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "publicationDate": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
               },
               "limitations": {
                 "type": "array",
                 "items": {
                   "type": "string"
+                }
+              },
+              "conflictRefs": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
                 }
               }
             }
@@ -1096,11 +1382,13 @@
           "type": "object",
           "additionalProperties": true,
           "required": [
+            "status",
             "missing",
             "unknown",
             "unsupported",
             "stale",
-            "conflicting"
+            "conflicting",
+            "warnings"
           ],
           "properties": {
             "missing": {
@@ -1128,6 +1416,22 @@
               }
             },
             "conflicting": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "status": {
+              "enum": [
+                "complete",
+                "partial",
+                "missing",
+                "conflicting",
+                "unsupported",
+                "stale"
+              ]
+            },
+            "warnings": {
               "type": "array",
               "items": {
                 "type": "string"
@@ -1164,8 +1468,7 @@
           "minLength": 1
         },
         "request": {
-          "type": "object",
-          "additionalProperties": true
+          "$ref": "https://samantha.invalid/sde/contracts/decision-request.v2.schema.json"
         }
       }
     },
@@ -1195,7 +1498,8 @@
           "type": [
             "string",
             "null"
-          ]
+          ],
+          "format": "date-time"
         }
       }
     },
@@ -1288,6 +1592,75 @@
             "string",
             "null"
           ]
+        }
+      }
+    },
+    "sjiFieldProvenance": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "state",
+        "provenanceRef",
+        "observedAt",
+        "effectiveAt",
+        "valueKind",
+        "unit",
+        "conflictRefs"
+      ],
+      "properties": {
+        "state": {
+          "enum": [
+            "PRESENT_VALIDATED",
+            "PRESENT_USER_REPORTED",
+            "PRESENT_UNVERIFIED",
+            "MISSING",
+            "UNKNOWN",
+            "UNSUPPORTED",
+            "INVALID",
+            "CONFLICTED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "provenanceRef": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "effectiveAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "valueKind": {
+          "enum": [
+            "EXACT",
+            "APPROXIMATE",
+            "DERIVED",
+            "UNKNOWN",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conflictRefs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       }
     }

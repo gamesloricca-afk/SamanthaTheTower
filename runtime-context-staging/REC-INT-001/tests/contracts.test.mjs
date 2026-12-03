@@ -5,46 +5,141 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
+
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
 const json=p=>JSON.parse(fs.readFileSync(path.join(root,p),"utf8"));
 const fx=json("fixtures/valid-fixtures.json");
-const ajv=new Ajv2020({allErrors:true,strict:false,allowUnionTypes:true}); addFormats(ajv);
-const refs=["references/gkb-claim.schema.snapshot.json","references/sde-decision-request.v2.schema.snapshot.json","references/sde-decision-result.v2.schema.snapshot.json"].map(json);
 const contracts=json("schemas/contracts.schema.json");
-for(const s of [...refs,contracts]) ajv.addSchema(s);
-const validate=key=>ajv.compile({$ref:contracts.$id+"#/$defs/"+key});
-test("all pinned schemas and contract definitions compile",()=>{for(const s of [...refs,contracts])assert.ok(ajv.getSchema(s.$id),s.$id);for(const k of ["sjiUapSlice","gkbRetrievalResult","relTraversalResult","unifiedContextBundle","sdeDecisionRequestAdapter"])assert.doesNotThrow(()=>validate(k));});
-test("valid SJI, GKB, REL and Context Bundle fixtures conform",()=>{assert.equal(validate("sjiUapSlice")(fx.sji),true);assert.equal(validate("gkbRetrievalResult")(fx.gkb),true);assert.equal(validate("relTraversalResult")(fx.rel),true);assert.equal(validate("unifiedContextBundle")(fx.bundle),true);});
-test("SDE adapter request and result match pinned v2 schemas",()=>{assert.equal(validate("sdeDecisionRequestAdapter")(fx.adapter),true);assert.equal(fx.adapter.contextBundleRequestId,fx.adapter.request.requestId);assert.equal(ajv.getSchema("https://samantha.invalid/sde/contracts/decision-result.v2.schema.json")(fx.sdeResult),true);});
-test("unknown major contract versions fail closed",()=>{for(const [key,name] of [["sjiUapSlice","sji"],["gkbRetrievalResult","gkb"],["relTraversalResult","rel"],["unifiedContextBundle","bundle"]]){const x=structuredClone(fx[name]);x.contractVersion="2.0.0";assert.equal(validate(key)(x),false,key);}});
-test("SJI slice excludes raw account data, raw saves and credentials",()=>{for(const k of ["rawAccountData","rawSave","credentials"]){const x=structuredClone(fx.sji);x[k]={synthetic:true};assert.equal(validate("sjiUapSlice")(x),false,k);}});
-test("REL seed, depth and result bounds are enforced",()=>{const a=structuredClone(fx.rel);a.seedClaimIds=Array.from({length:11},(_,i)=>String(i));assert.equal(validate("relTraversalResult")(a),false);const b=structuredClone(fx.rel);b.limits.maxDepth=4;assert.equal(validate("relTraversalResult")(b),false);const c=structuredClone(fx.rel);c.claims=Array.from({length:51},(_,i)=>({...fx.rel.claims[0],claimId:String(i)}));assert.equal(validate("relTraversalResult")(c),false);});
-test("GKB NO_RESULTS is distinct from FAILED",()=>{const a=structuredClone(fx.gkb);a.status="NO_RESULTS";a.claims=[];a.errors=[];assert.equal(validate("gkbRetrievalResult")(a),true);a.claims=[fx.gkb.claims[0]];assert.equal(validate("gkbRetrievalResult")(a),false);const b=structuredClone(fx.gkb);b.status="FAILED";b.errors=[];assert.equal(validate("gkbRetrievalResult")(b),false);b.claims=[];b.errors=[{code:"DEPENDENCY_UNAVAILABLE",message:"Synthetic failure."}];assert.equal(validate("gkbRetrievalResult")(b),true);});
-test("canonical sourceRecord and unknown fields survive serialization",()=>{const x=fx.gkb.claims[0].record,y=JSON.parse(JSON.stringify(x));assert.deepEqual(y.sourceRecord,x.sourceRecord);assert.deepEqual(y.unknownTopLevel,x.unknownTopLevel);});
-test("conflict members stay together without a winner",()=>{const g=fx.gkb.conflictGroups[0];assert.deepEqual(new Set(g.claimIds),new Set(fx.gkb.claims.map(c=>c.claimId)));assert.equal(Object.hasOwn(g,"winnerClaimId"),false);});
-test("incoming REL edge keeps stored source-to-target orientation",()=>{const e=fx.rel.edges[0],source=fx.rel.claims.find(c=>c.claimId===e.fromClaimId);assert.equal(e.traversalDirection,"INCOMING");assert.ok(source.record.relationships.some(r=>r.targetClaimId===e.toClaimId&&r.type===e.relationshipType));});
-test("GKB and REL use the same immutable canonical snapshot",()=>{assert.equal(fx.bundle.snapshots.gkb.commitSha,fx.bundle.snapshots.rel.commitSha);assert.equal(fx.bundle.knowledge.snapshot.commitSha,fx.bundle.relationships.snapshot.commitSha);});
-test("partial and conflicting native statuses are not promoted",()=>{assert.equal(fx.bundle.accountSlice.status,"PARTIAL");assert.equal(fx.bundle.componentStatus.SJI,"PARTIAL");assert.equal(fx.bundle.knowledge.claims[0].record.verificationStatus,"CONFLICTING");assert.equal(fx.bundle.evidenceLedger[1].nativeStatus,"CONFLICTING");assert.equal(fx.bundle.evidenceLedger[1].eligibility,"UNKNOWN");});
-test("unknown bundle fields and unknown/zero/null/absent values remain distinct",()=>{const y=JSON.parse(JSON.stringify(fx.bundle));assert.deepEqual(y.extraUnknownBundleField,fx.bundle.extraUnknownBundleField);assert.equal(fx.sji.uap.research.Damage,"UNKNOWN");assert.equal(fx.sji.uap.workshop.Damage,0);assert.equal(Object.hasOwn(fx.sji.uap.emptyDomain,"emptyValue"),false);assert.equal(fx.sji.snapshot.gameVersion,null);});
-test("SDE adapter retains request identity and exact evidence ref/status",()=>{const r=fx.adapter.request;assert.equal(r.contextStatus,"partial");assert.equal(r.accountContext.status,"partial");assert.equal(r.evidence.status,"conflicting");assert.equal(r.evidence.sources[0].ref,fx.gkb.claims[0].claimId);assert.equal(r.evidence.sources[0].status,"conflicting");});
+const gkbSchema=json("references/gkb-claim.schema.snapshot.json");
+const sdeRequestSchema=json("references/sde-decision-request.v2.schema.snapshot.json");
+const sdeResultSchema=json("references/sde-decision-result.v2.schema.snapshot.json");
 
-test("REL output reports missing relationship targets explicitly",()=>{
-  assert.deepEqual(fx.rel.missingTargetIds,["claim:synthetic-missing-target"]);
-  assert.ok(fx.rel.warnings.some(w=>w.code==="MISSING_RELATIONSHIP_TARGET"));
+const contractAjv=new Ajv2020({allErrors:true,strict:true,allowUnionTypes:true});
+addFormats(contractAjv);
+for(const ref of [gkbSchema,sdeRequestSchema,sdeResultSchema]) contractAjv.addSchema({$id:ref.$id,type:"object",additionalProperties:true});
+contractAjv.addSchema(contracts);
+
+const referenceAjv=new Ajv2020({allErrors:true,strict:false,allowUnionTypes:true});
+addFormats(referenceAjv);
+for(const ref of [gkbSchema,sdeRequestSchema,sdeResultSchema]) referenceAjv.addSchema(ref);
+
+const validateContract=key=>contractAjv.compile({$ref:contracts.$id+"#/$defs/"+key});
+const validateGkbRecord=referenceAjv.getSchema(gkbSchema.$id);
+const validateSdeRequest=referenceAjv.getSchema(sdeRequestSchema.$id);
+const validateSdeResult=referenceAjv.getSchema(sdeResultSchema.$id);
+function contractOk(key,value){const v=validateContract(key);assert.equal(v(value),true,JSON.stringify(v.errors));}
+function referenceOk(v,value,label){assert.equal(v(value),true,label+": "+referenceAjv.errorsText(v.errors));}
+function getPath(object,dotted){return dotted.split(".").reduce((value,key)=>value!==null&&typeof value==="object"&&Object.hasOwn(value,key)?value[key]:undefined,object);}
+function assertSjiSemantics(slice){
+ const selected=[...slice.selectedFields].sort(),provenance=Object.keys(slice.fieldProvenance).sort();
+ assert.deepEqual(provenance,selected,"every selected field must have exactly one provenance entry");
+ for(const field of selected){const entry=slice.fieldProvenance[field];assert.ok(entry.provenanceRef,field+" must have a provenance reference");if(entry.state!=="MISSING")assert.notEqual(getPath(slice.uap,field),undefined,field+" value/state distinction must be retained");}
+}
+function assertGkbSemantics(result){
+ assert.equal(result.limits.returnedResults,result.claims.length,"returnedResults must equal claims length");
+ for(const item of result.claims){assert.equal(item.claimId,item.record.claimId);referenceOk(validateGkbRecord,item.record,"GKB claim "+item.claimId);}
+}
+function assertRelSemantics(result){
+ const ids=result.claims.map(x=>x.claimId);assert.equal(new Set(ids).size,ids.length,"REL claims must be deduplicated");
+ const byId=new Map(result.claims.map(x=>[x.claimId,x]));
+ for(const item of result.claims){assert.equal(item.claimId,item.record.claimId);referenceOk(validateGkbRecord,item.record,"REL canonical claim "+item.claimId);}
+ const edgeKeys=result.edges.map(e=>[e.fromClaimId,e.toClaimId,e.relationshipType].join("|"));
+ assert.equal(new Set(edgeKeys).size,edgeKeys.length,"REL edges must be deduplicated");
+ for(const edge of result.edges){const source=byId.get(edge.fromClaimId);assert.ok(source,"stored edge source must be returned");assert.ok(source.record.relationships?.some(r=>r.targetClaimId===edge.toClaimId&&r.type===edge.relationshipType),"edge must match stored source-to-target orientation");assert.ok(byId.has(edge.toClaimId)||result.missingTargetIds.includes(edge.toClaimId),"target must be returned or reported missing");}
+}
+function assertBundleSemantics(bundle){
+ assert.deepEqual(bundle.snapshots.gkb,bundle.snapshots.rel,"GKB and REL must use the same canonical snapshot");
+ if(bundle.quality.conflicting.length>0)assert.equal(bundle.quality.status,"conflicting");
+ for(const entry of bundle.evidenceLedger){assert.ok(entry.recordRef);assert.ok(entry.nativeStatus);assert.ok(entry.eligibilityStatus);}
+}
+
+test("pinned upstream schemas compile in compatibility mode and internal contracts compile in strict mode",()=>{
+ for(const s of [gkbSchema,sdeRequestSchema,sdeResultSchema])assert.ok(referenceAjv.getSchema(s.$id),s.$id);
+ for(const k of ["sjiUapSlice","gkbRetrievalResult","relTraversalResult","unifiedContextBundle","sdeDecisionRequestAdapter"])assert.doesNotThrow(()=>validateContract(k));
 });
-test("REL cycle fixture keeps a bounded, deduplicated claim set",()=>{
-  const ids=fx.rel.claims.map(c=>c.claimId);
-  assert.equal(new Set(ids).size,ids.length);
-  assert.equal(fx.rel.edges.length,2);
-  assert.ok(fx.rel.edges.some(e=>e.fromClaimId==="claim:synthetic-uw"&&e.toClaimId==="claim:synthetic-bh-a"));
-  assert.ok(fx.rel.edges.some(e=>e.fromClaimId==="claim:synthetic-bh-a"&&e.toClaimId==="claim:synthetic-uw"));
+test("valid SJI, GKB, REL and Context Bundle fixtures conform to strict contracts",()=>{
+ contractOk("sjiUapSlice",fx.sji);contractOk("gkbRetrievalResult",fx.gkb);contractOk("relTraversalResult",fx.rel);contractOk("unifiedContextBundle",fx.bundle);
 });
-test("malformed module payloads fail schema validation",()=>{
-  const bad=structuredClone(fx.sji);bad.uap=[];assert.equal(validate("sjiUapSlice")(bad),false);
-  const badGkb=structuredClone(fx.gkb);badGkb.producer="SJI";assert.equal(validate("gkbRetrievalResult")(badGkb),false);
+test("every selected SJI field has structured provenance and a retained value/state",()=>{contractOk("sjiUapSlice",fx.sji);assertSjiSemantics(fx.sji);});
+test("SJI rejects missing provenance state, provenance reference and selected-field linkage",()=>{
+ const noState=clone(fx.sji);delete noState.fieldProvenance["research.Damage"].state;assert.equal(validateContract("sjiUapSlice")(noState),false);
+ const noRef=clone(fx.sji);delete noRef.fieldProvenance["research.Damage"].provenanceRef;assert.equal(validateContract("sjiUapSlice")(noRef),false);
+ const mismatch=clone(fx.sji);mismatch.selectedFields.push("labs.missing");contractOk("sjiUapSlice",mismatch);assert.throws(()=>assertSjiSemantics(mismatch),/exactly one provenance entry/);
 });
-test("REL accepts the ten-seed boundary and rejects eleven",()=>{
-  const x=structuredClone(fx.rel);x.seedClaimIds=Array.from({length:10},(_,i)=>"seed:"+i);
-  assert.equal(validate("relTraversalResult")(x),true);
-  x.seedClaimIds.push("seed:11");assert.equal(validate("relTraversalResult")(x),false);
+test("SJI slice excludes raw account data, raw saves and credentials",()=>{for(const k of ["rawAccountData","rawSave","credentials"]){const x=clone(fx.sji);x[k]={synthetic:true};assert.equal(validateContract("sjiUapSlice")(x),false,k);}});
+test("unknown major contract versions fail closed",()=>{for(const [key,name] of [["sjiUapSlice","sji"],["gkbRetrievalResult","gkb"],["relTraversalResult","rel"],["unifiedContextBundle","bundle"]]){const x=clone(fx[name]);x.contractVersion="2.0.0";assert.equal(validateContract(key)(x),false,key);}});
+test("GKB distinguishes no-match, missing-data, dependency-failure and truncation",()=>{
+ const noMatch=clone(fx.gkb);noMatch.status="NO_MATCH";noMatch.claims=[];noMatch.limits.returnedResults=0;noMatch.errors=[];contractOk("gkbRetrievalResult",noMatch);
+ const missing=clone(fx.gkb);missing.status="MISSING_DATA";missing.claims=[];missing.limits.returnedResults=0;missing.missingReferences=["claim:missing"];contractOk("gkbRetrievalResult",missing);
+ const failed=clone(fx.gkb);failed.status="DEPENDENCY_FAILED";failed.claims=[];failed.limits.returnedResults=0;failed.errors=[{code:"DEPENDENCY_UNAVAILABLE",message:"Synthetic dependency failure."}];contractOk("gkbRetrievalResult",failed);
+ const truncated=clone(fx.gkb);truncated.status="TRUNCATED";truncated.limits.truncated=true;truncated.limits.truncationReason="MAX_RESULTS";contractOk("gkbRetrievalResult",truncated);
 });
+test("GKB rejects ambiguous or internally inconsistent outcome states",()=>{
+ const noMatch=clone(fx.gkb);noMatch.status="NO_MATCH";noMatch.errors=[];noMatch.claims=[fx.gkb.claims[0]];assert.equal(validateContract("gkbRetrievalResult")(noMatch),false);
+ const missing=clone(fx.gkb);missing.status="MISSING_DATA";missing.missingReferences=[];assert.equal(validateContract("gkbRetrievalResult")(missing),false);
+ const failed=clone(fx.gkb);failed.status="DEPENDENCY_FAILED";failed.errors=[];assert.equal(validateContract("gkbRetrievalResult")(failed),false);
+ const truncated=clone(fx.gkb);truncated.status="TRUNCATED";truncated.limits.truncated=false;assert.equal(validateContract("gkbRetrievalResult")(truncated),false);
+});
+test("legacy GKB NO_RESULTS and FAILED statuses remain explicit aliases",()=>{
+ const empty=clone(fx.gkb);empty.status="NO_RESULTS";empty.claims=[];empty.limits.returnedResults=0;empty.errors=[];contractOk("gkbRetrievalResult",empty);
+ const failed=clone(fx.gkb);failed.status="FAILED";failed.errors=[{code:"FAILED",message:"Synthetic legacy failure."}];contractOk("gkbRetrievalResult",failed);
+});
+test("GKB canonical records are schema-valid, identity-stable and lossless on serialization",()=>{assertGkbSemantics(fx.gkb);const r=fx.gkb.claims[0].record;assert.deepEqual(JSON.parse(JSON.stringify(r)),r);});
+test("conflict members stay together without a winner",()=>{const g=fx.gkb.conflictGroups[0];assert.deepEqual(new Set(g.claimIds),new Set(fx.gkb.claims.map(c=>c.claimId)));assert.equal(Object.hasOwn(g,"winnerClaimId"),false);});
+test("REL bounds, unique seeds, depth ceiling and maximum claim count are enforced",()=>{
+ const eleven=clone(fx.rel);eleven.seedClaimIds=Array.from({length:11},(_,i)=>"seed:"+i);assert.equal(validateContract("relTraversalResult")(eleven),false);
+ const overDepth=clone(fx.rel);overDepth.limits.maxDepth=4;assert.equal(validateContract("relTraversalResult")(overDepth),false);
+ const overClaims=clone(fx.rel);overClaims.claims=Array.from({length:51},(_,i)=>({...fx.rel.claims[0],claimId:"claim:"+i,record:{...fx.rel.claims[0].record,claimId:"claim:"+i}}));assert.equal(validateContract("relTraversalResult")(overClaims),false);
+ const duplicateSeeds=clone(fx.rel);duplicateSeeds.seedClaimIds.push(duplicateSeeds.seedClaimIds[0]);assert.equal(validateContract("relTraversalResult")(duplicateSeeds),false);
+});
+test("REL graph invariants preserve stored edge direction, unique nodes/edges and missing targets",()=>{
+ assertRelSemantics(fx.rel);assert.deepEqual(fx.rel.missingTargetIds,["claim:synthetic-missing-target"]);
+ const duplicateEdge=clone(fx.rel);duplicateEdge.edges.push(clone(duplicateEdge.edges[0]));assert.throws(()=>assertRelSemantics(duplicateEdge),/edges must be deduplicated/);
+ const duplicateNode=clone(fx.rel);duplicateNode.claims.push(clone(duplicateNode.claims[0]));assert.throws(()=>assertRelSemantics(duplicateNode),/claims must be deduplicated/);
+});
+test("REL NO_MATCH, MISSING_DATA, DEPENDENCY_FAILED and TRUNCATED states are distinct",()=>{
+ const noMatch=clone(fx.rel);noMatch.status="NO_MATCH";noMatch.claims=[];noMatch.edges=[];noMatch.seedClaimIds=["seed:unmatched"];contractOk("relTraversalResult",noMatch);
+ const missing=clone(fx.rel);missing.status="MISSING_DATA";missing.missingTargetIds=["claim:missing"];contractOk("relTraversalResult",missing);
+ const failed=clone(fx.rel);failed.status="DEPENDENCY_FAILED";failed.errors=[{code:"DEPENDENCY_UNAVAILABLE",message:"Synthetic REL failure."}];contractOk("relTraversalResult",failed);
+ const truncated=clone(fx.rel);truncated.status="TRUNCATED";truncated.limits.truncated=true;truncated.limits.truncationReason="MAX_CLAIMS";contractOk("relTraversalResult",truncated);
+});
+test("REL truncation requires an explicit reason",()=>{const x=clone(fx.rel);x.limits.truncated=true;x.limits.truncationReason=null;assert.equal(validateContract("relTraversalResult")(x),false);});
+test("Context Bundle requires quality status and complete evidence-ledger metadata",()=>{
+ assertBundleSemantics(fx.bundle);const noStatus=clone(fx.bundle);delete noStatus.quality.status;assert.equal(validateContract("unifiedContextBundle")(noStatus),false);
+ const noRecord=clone(fx.bundle);delete noRecord.evidenceLedger[0].recordRef;assert.equal(validateContract("unifiedContextBundle")(noRecord),false);
+ const noEligibility=clone(fx.bundle);delete noEligibility.evidenceLedger[0].eligibilityStatus;assert.equal(validateContract("unifiedContextBundle")(noEligibility),false);
+});
+test("GKB and REL snapshot identity must match before bundle acceptance",()=>{
+ const mismatch=clone(fx.bundle);mismatch.snapshots.rel.commitSha="ffffffffffffffffffffffffffffffffffffffff";
+ assert.equal(validateContract("unifiedContextBundle")(mismatch),true,"schema shape cannot compare snapshot identity");
+ assert.throws(()=>assertBundleSemantics(mismatch),/same canonical snapshot/);
+});
+test("partial and conflicting native statuses are never promoted to eligible evidence",()=>{
+ assert.equal(fx.bundle.accountSlice.status,"PARTIAL");assert.equal(fx.bundle.componentStatus.SJI,"PARTIAL");
+ assert.equal(fx.bundle.knowledge.claims[0].record.verificationStatus,"CONFLICTING");
+ const e=fx.bundle.evidenceLedger.find(x=>x.owner==="GKB");assert.equal(e.nativeStatus,"CONFLICTING");assert.equal(e.eligibilityStatus,"UNKNOWN");
+});
+test("unknown, missing, zero, null and empty remain distinct",()=>{
+ assert.equal(fx.sji.uap.research.Damage,"UNKNOWN");assert.equal(fx.sji.uap.workshop.Damage,0);
+ assert.equal(Object.hasOwn(fx.sji.uap.emptyDomain,"emptyValue"),false);assert.equal(fx.sji.snapshot.gameVersion,null);
+});
+test("SDE adapter request is validated against exact pinned v2 request schema",()=>{
+ contractOk("sdeDecisionRequestAdapter",fx.adapter);assert.equal(fx.adapter.contextBundleRequestId,fx.adapter.request.requestId);
+ referenceOk(validateSdeRequest,fx.adapter.request,"SDE Decision Request v2");
+ const invalid=clone(fx.adapter.request);delete invalid.policyVersion;assert.equal(validateSdeRequest(invalid),false);
+});
+test("SDE adapter preserves exact evidence reference and conservative native-status mapping",()=>{
+ const source=fx.adapter.request.evidence.sources[0],entry=fx.bundle.evidenceLedger.find(x=>x.evidenceRef===source.ref);
+ assert.ok(entry);assert.equal(entry.recordRef,source.ref);assert.equal(source.status,"conflicting");
+ assert.equal(entry.nativeStatus,"CONFLICTING");assert.equal(entry.eligibilityStatus,"UNKNOWN");
+});
+test("SDE decision result matches pinned v2 result schema",()=>{referenceOk(validateSdeResult,fx.sdeResult,"SDE Decision Result v2");});
+test("malformed module payloads fail contract validation",()=>{
+ const badSji=clone(fx.sji);badSji.uap=[];assert.equal(validateContract("sjiUapSlice")(badSji),false);
+ const badGkb=clone(fx.gkb);badGkb.producer="SJI";assert.equal(validateContract("gkbRetrievalResult")(badGkb),false);
+});
+test("unknown bundle fields and sourceRecord survive JSON round-trip",()=>{
+ const y=JSON.parse(JSON.stringify(fx.bundle));assert.deepEqual(y.extraUnknownBundleField,fx.bundle.extraUnknownBundleField);
+ assert.deepEqual(y.knowledge.claims[0].record.sourceRecord,fx.gkb.claims[0].record.sourceRecord);
+});
+function clone(x){return JSON.parse(JSON.stringify(x));}

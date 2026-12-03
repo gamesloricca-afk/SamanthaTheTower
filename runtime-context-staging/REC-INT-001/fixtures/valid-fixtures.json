@@ -32,10 +32,22 @@
     ],
     "fieldProvenance": {
       "research.Damage": {
-        "state": "unknown"
+        "state": "UNKNOWN",
+        "provenanceRef": "fixture:sji:001",
+        "observedAt": null,
+        "effectiveAt": null,
+        "valueKind": "UNKNOWN",
+        "unit": null,
+        "conflictRefs": []
       },
       "workshop.Damage": {
-        "state": "known"
+        "state": "PRESENT_VALIDATED",
+        "provenanceRef": "fixture:sji:001",
+        "observedAt": null,
+        "effectiveAt": null,
+        "valueKind": "EXACT",
+        "unit": null,
+        "conflictRefs": []
       }
     },
     "missing": [
@@ -323,25 +335,25 @@
         "repository": "gamesloricca-afk/SamanthaTheTower",
         "branch": "TestAccount",
         "commitSha": "9431621897bfed3cef2c516f6aeff1ce534821bc",
-        "capturedAt": "2026-12-03"
+        "capturedAt": "2026-12-03T09:00:00Z"
       },
       "sji": {
         "repository": "gamesloricca-afk/SamanthaTheTower",
         "branch": "TestAccount",
         "commitSha": "9431621897bfed3cef2c516f6aeff1ce534821bc",
-        "capturedAt": "2026-12-03"
+        "capturedAt": "2026-12-03T09:00:00Z"
       },
       "gkb": {
         "repository": "gamesloricca-afk/SamanthaTheTower",
         "branch": "GKB",
         "commitSha": "e0edb39b562f510e51ba25f79dde5cca84fbf760",
-        "capturedAt": "2026-12-03"
+        "capturedAt": "2026-12-03T09:00:00Z"
       },
       "rel": {
         "repository": "gamesloricca-afk/SamanthaTheTower",
         "branch": "GKB",
         "commitSha": "e0edb39b562f510e51ba25f79dde5cca84fbf760",
-        "capturedAt": "2026-12-03"
+        "capturedAt": "2026-12-03T09:00:00Z"
       }
     },
     "componentStatus": {
@@ -383,10 +395,22 @@
       ],
       "fieldProvenance": {
         "research.Damage": {
-          "state": "unknown"
+          "state": "UNKNOWN",
+          "provenanceRef": "fixture:sji:001",
+          "observedAt": null,
+          "effectiveAt": null,
+          "valueKind": "UNKNOWN",
+          "unit": null,
+          "conflictRefs": []
         },
         "workshop.Damage": {
-          "state": "known"
+          "state": "PRESENT_VALIDATED",
+          "provenanceRef": "fixture:sji:001",
+          "observedAt": null,
+          "effectiveAt": null,
+          "valueKind": "EXACT",
+          "unit": null,
+          "conflictRefs": []
         }
       },
       "missing": [
@@ -643,17 +667,42 @@
       {
         "evidenceRef": "fixture:sji:001",
         "owner": "SJI",
+        "recordRef": "research.Damage",
         "nativeStatus": "PARTIAL",
-        "eligibility": "CONDITIONAL"
+        "eligibilityStatus": "CONDITIONAL",
+        "retrievedAt": null,
+        "observedAt": null,
+        "applicableGameVersion": null,
+        "sourceVersion": "synthetic-1",
+        "sdkVersion": null,
+        "publicationDate": null,
+        "limitations": [
+          "Synthetic account fixture only."
+        ],
+        "conflictRefs": []
       },
       {
         "evidenceRef": "claim:synthetic-bh-a",
         "owner": "GKB",
+        "recordRef": "claim:synthetic-bh-a",
         "nativeStatus": "CONFLICTING",
-        "eligibility": "UNKNOWN"
+        "eligibilityStatus": "UNKNOWN",
+        "retrievedAt": null,
+        "observedAt": null,
+        "applicableGameVersion": null,
+        "sourceVersion": null,
+        "sdkVersion": null,
+        "publicationDate": null,
+        "limitations": [
+          "Conflicting synthetic claim."
+        ],
+        "conflictRefs": [
+          "conflict:synthetic-bh"
+        ]
       }
     ],
     "quality": {
+      "status": "conflicting",
       "missing": [
         "modules.equipped"
       ],
@@ -664,6 +713,9 @@
       "stale": [],
       "conflicting": [
         "conflict:synthetic-bh"
+      ],
+      "warnings": [
+        "Synthetic fixture contains an unresolved conflict."
       ]
     },
     "limitations": [
