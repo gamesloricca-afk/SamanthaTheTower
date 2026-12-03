@@ -143,3 +143,17 @@ Task ID: `P2-REL-AUDIT-2026-12-03`.
 - Immediately before the final audit-log refresh, AUDIT was `ae1b81ad2c533a55efb4300e75e5a80533ae9ee0`, GKB was `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
 - Branches diverged: 114 AUDIT ahead / 2,430 GKB ahead; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`.
 - From the P2 starting AUDIT HEAD, exactly four paths changed; 9 commits ahead / 0 behind. Final ref must be checked after this three-file log refresh.
+
+
+---
+
+## 2026-12-03 — Central recommendation backlog created
+
+- Task ID: `AUDIT-RECOMMENDATION-BACKLOG-2026-12-03`.
+- User approved creating the backlog on branch `AUDIT`.
+- Created `AUDIT/PROJECT-RECOMMENDATION-BACKLOG.md` with 16 initial traceable entries seeded from verified AUDIT reports/checkpoints and MasterPrompt.
+- Includes seven REL implementation recommendations, GKB stale-document/dependency/domain follow-ups, governance PR/branch checks, and planned SJI/SDE/SOP/E2E audit stages.
+- Every item includes status, priority, origin/evidence, owner, dependencies, next action, and approval boundary.
+- Explicitly records that backlog registration is not implementation authorization and that conversation-history coverage is not yet exhaustive.
+- No non-AUDIT branch or implementation artifact changed.
+- Next: use this register as the canonical intake/update point for new recommendations; perform a retrospective capture pass when relevant conversation sources can be verified.
