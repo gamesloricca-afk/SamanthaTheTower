@@ -157,3 +157,10 @@ Task ID: `P2-REL-AUDIT-2026-12-03`.
 - Explicitly records that backlog registration is not implementation authorization and that conversation-history coverage is not yet exhaustive.
 - No non-AUDIT branch or implementation artifact changed.
 - Next: use this register as the canonical intake/update point for new recommendations; perform a retrospective capture pass when relevant conversation sources can be verified.
+
+
+### Backlog validation update
+
+- Recounted 16 entries and corrected the snapshot to 9 PROPOSED, 5 PLANNED, 1 UNDER_REVIEW, and 1 BLOCKED.
+- All 16 entries have stable unique IDs and the required tracking fields. The backlog explicitly records that it is not yet an exhaustive retrospective of every conversation.
+- Backlog initial creation commit: `743cb71a9b019f8dee8563cf757c9c2f87a677f5`; count correction commit: `a12cfdd5c8ae99ccd00a113885a5c7e8ed88116b`.
