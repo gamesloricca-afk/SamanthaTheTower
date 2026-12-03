@@ -32,14 +32,14 @@ Result:
 - File content and blob identity are unchanged.
 - No merge, branch deletion, canonical claim modification, or main modification was performed.
 
-## CI status at checkpoint creation
+## CI validation
 
-The following runs were triggered for GKB commit 1d8827d7b86afe7e197e1cc251b61a1222bf662f and were still in progress at the last observation:
-- GKB Origin and SDK Compatibility Tests: 47059804832
-- GRE Structural Metadata Inventory: 47059804857
-- GKB PR Regression: 47059804883
+All three workflows completed SUCCESS for GKB commit 1d8827d7b86afe7e197e1cc251b61a1222bf662f:
+- GKB Origin and SDK Compatibility Tests: run 47059804832 — SUCCESS
+- GRE Structural Metadata Inventory: run 47059804857 — SUCCESS
+- GKB PR Regression: run 47059804883 — SUCCESS
 
-Do not mark this migration's CI validation complete until these runs have terminal conclusions and the results are checked.
+These results validate the workflow suites at this commit. They do not establish full project integration or Samantha operational acceptance.
 
 ## Known project findings and blockers
 
