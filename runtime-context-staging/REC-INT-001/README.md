@@ -1,6 +1,6 @@
 # REC-INT-001 — Samantha Runtime / Context Assembly Staging
 
-**Status:** STAGING / DOCUMENTATION-ONLY  
+**Status:** STAGING / CONTRACT SCHEMA & SYNTHETIC TESTS — CI VERIFIED / NO LIVE INTEGRATION  
 **Task ID:** `REC-INT-001-STAGING-001`  
 **Created:** 2026-12-03 (WIB; exact operation time not exposed by GitHub connector)  
 **Logical owner:** Samantha Runtime / Context Orchestrator  
@@ -261,7 +261,11 @@ Corrections in this increment:
 
 **Reproducibility boundary:** this increment does not yet use a committed `package-lock.json`. Exact package versions are pinned in `package.json` (including transitive overrides), and the resolved tree is printed/checked in CI. The GitHub-hosted `ubuntu-24.04` image and npm registry availability remain externally managed inputs.
 
-**CI status:** pending CTEST-002 commit and workflow execution. No live module adapter, Runtime, cross-module integration or E2E behavior is included. Samantha remains **NOT OPERATIONAL**.
+**CI final result:** GitHub Actions run `47229433626` completed successfully on commit `95fe8a8871284a088d61ef248e17d14375b4c551`: 24 tests passed, 0 failed. Node.js 24.22.3, AJV 8.17.1, ajv-formats 3.0.1; all direct/transitive versions shown in the workflow dependency tree match the exact pins.
+
+**CI correction history:** run `47228976799` failed on strict AJV conditional-schema declarations; run `47229130062` exposed remaining strictRequired/strictTypes scope declarations. Both issues were corrected. Run `47229212313` passed 24/24 after schema correction. The workflow was then upgraded to Node 24-native immutable action commits and run `47229433626` passed 24/24 again.
+
+No live module adapter, Runtime, cross-module integration or E2E behavior is included. Samantha remains **NOT OPERATIONAL**.
 
 
 **CI correction note (2026-12-04):** the first CTEST-002 run (`47228976799`) failed during strict AJV compilation because conditional `then` schemas omitted explicit array/object types and the raw-account exclusion referenced undeclared property names. This was a schema-authoring issue, not a dependency installation failure. The conditional branches now declare their types explicitly and the excluded raw fields are declared for strictRequired analysis while remaining rejected by the `not` rule. A rerun is pending.
@@ -271,3 +275,13 @@ Corrections in this increment:
 
 
 **Node 24-native action pinning:** the first passing run showed a deprecation warning because the immutable v4 action commits used Node 20 internally. The workflow now pins the Node 24-native immutable commits for `actions/checkout` v5 (`fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`) and `actions/setup-node` v6 (`249970729cb0ef3589644e2896645e5dc5ba9c38`). A final CI rerun is required for this workflow-only change.
+
+
+## 15. CTEST-002 final disposition
+
+- **Task:** `REC-INT-001-CTEST-002` — COMPLETED at staging contract/schema/test correction and CI verification.
+- **Last fully validated implementation commit before this documentation/path-filter refinement:** `95fe8a8871284a088d61ef248e17d14375b4c551` (run `47229433626`, 24/24).
+- **Workflow triggers:** narrowed to schema, fixture, tests, reference snapshots, package manifest and workflow files; README-only edits do not run the suite. Any executable contract/dependency/workflow change still triggers CI.
+- **Immutable actions:** checkout v5 commit `fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`; setup-node v6 commit `249970729cb0ef3589644e2896645e5dc5ba9c38`.
+- **Remaining reproducibility limit:** no committed `package-lock.json`; exact package pins and npm overrides constrain resolution, but npm registry availability and the managed `ubuntu-24.04` runner image remain external inputs.
+- **Boundary:** synthetic contract tests only; no live module adapters, Runtime, integration or E2E acceptance.

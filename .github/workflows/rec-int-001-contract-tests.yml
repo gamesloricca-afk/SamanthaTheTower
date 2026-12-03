@@ -3,7 +3,11 @@ on:
   push:
     branches: [TestAccount]
     paths:
-      - "runtime-context-staging/REC-INT-001/**"
+      - "runtime-context-staging/REC-INT-001/schemas/**"
+      - "runtime-context-staging/REC-INT-001/fixtures/**"
+      - "runtime-context-staging/REC-INT-001/tests/**"
+      - "runtime-context-staging/REC-INT-001/references/**"
+      - "runtime-context-staging/REC-INT-001/package.json"
       - ".github/workflows/rec-int-001-contract-tests.yml"
 permissions:
   contents: read
