@@ -125,6 +125,6 @@ Task ID: `P2-REL-AUDIT-2026-12-03`.
 - Corrected a prior audit statement: current GKB canonical search spreads `...record`; regression tests assert that `sourceRecord` and an unknown top-level field survive. Related GKB documentation still contains stale projection-gap statements. Follow-up documented; no GKB docs changed.
 - No local test suite or end-to-end acceptance was run.
 - Report written: `AUDIT/P2-REL-AUDIT-2026-12-03.md`.
-- Updated checkpoint and this progress record. Changelog update follows.
+- Updated checkpoint, progress, and changelog; all three project records are present on AUDIT.
 - Scope: AUDIT reporting only. No source code, tests, schemas, canonical data, GKB docs, TestAccount REL docs, workflows, runtime, or branch refs changed; no merge.
 - Next stage: P3 SJI audit, then P4 SDE, P5 SOP. Samantha remains NOT OPERATIONAL.
