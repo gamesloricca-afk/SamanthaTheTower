@@ -333,14 +333,15 @@ When work starts or finishes, update the item and the relevant project checkpoin
 ## 8. Current backlog snapshot
 
 - Total registered items: **18**.
-- Proposed: **11**.
+- Proposed: **10**.
+- In progress: **1** (`REC-SDE-002`; standalone core implemented, remaining sensitivity/integration work pending).
 - Planned: **3**.
 - Under review: **1**.
 - Blocked: **1**.
 - Completed: **2** (`REC-SJI-001` and `REC-SDE-001`, audit tasks only).
-- Approved implementation items: **0**.
+- Approved implementation items currently in progress: **1** (`SDE-IMPL-001` standalone scope only; further work requires separate authorization).
 
-This snapshot follows P4. `REC-SDE-001` and `REC-SJI-001` close audit tasks only, not module implementations. SDE implementation is marked P1/URGENT under `REC-SDE-002`; it remains proposed and requires separate explicit implementation authorization. SJI runtime implementation remains proposed under `REC-SJI-002`.
+This snapshot follows SDE-IMPL-001. `REC-SDE-001` and `REC-SJI-001` close audit tasks only, not module implementations. `REC-SDE-002` remains IN_PROGRESS because sensitivity calculation, adapters, integration, and E2E acceptance remain open. SJI runtime implementation remains proposed under `REC-SJI-002`.
 
 ## 9. Operational note
 
@@ -360,7 +361,7 @@ This backlog is a project recommendation register, not proof of Samantha operati
 | Date | Item(s) | Decision | Evidence / scope |
 |---|---|---|---|
 | 2026-12-03 | SDE-IMPL-001 standalone implementation | APPROVED AND EXECUTED | User explicitly authorized schemas, policy, source code, tests, SDE documentation, and commit on branch `SDE`, without merge. Resulting commit `9cba8beac1d938824fe31c2cc65a9c453ce7853c`; standalone workflow run `47105009351` SUCCESS (25 passed, 0 failed, 0 skipped). Scope excludes merge, canonical GKB/SJI changes, Samantha runtime integration, and E2E acceptance. |
-| 2026-12-03 | AUDIT project-record update for SDE-IMPL-001 | APPROVED | User explicitly authorized updates to checkpoint, progress, changelog, and backlog on branch `AUDIT` only. |
+| 2026-12-03 | `AUDIT-SDE-IMPL-RECORD-2026-12-03` — project-record update for SDE-IMPL-001 | APPROVED | User explicitly authorized updates to checkpoint, progress, changelog, and backlog on branch `AUDIT` only. |
 
 ### REC-SDE-002 completion boundary
 
