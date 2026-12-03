@@ -182,3 +182,14 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Standalone core implements versioned schemas, Ajv validation, policy, evaluation/feasibility, abstention, traceability, deterministic tests, and CI. Sensitivity calculation remains unimplemented; no approved weighted scalar ranking exists.
 - Overall SDE remains PARTIAL because upstream adapters, SJI/REL integration, runtime integration, and E2E acceptance are not verified. Samantha remains NOT OPERATIONAL.
 - This AUDIT update is limited to the four project records; no merge, canonical-data change, or non-AUDIT branch write.
+
+
+## 2026-12-03T19:46:06.279+07:00 — P5 SOP and upstream dependency/interface audit
+
+- **Task:** `P5-SOP-DEPENDENCY-INTERFACE-AUDIT-2026-12-03`; read-only audit of SOP v1.7, GKB, SJI, REL prototype, SDE, and cross-module dependencies.
+- **Refs:** AUDIT `38aecf9d29c301051a3f91d3782c51db81d137c2`; SOP `fc7486f07f05e21638c47c100d48b1fa161b307c`; GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760`; SJI `743c73938735d08465c51f4fb20eacb8ca5c842b`; SDE `9cba8beac1d938824fe31c2cc65a9c453ce7853c`; REL prototype `ce3a07e68ae98cf4dd59937bca9777549a25143a`.
+- SOP v1.7 remains draft/unapproved; §5 legacy module ownership conflicts with current MasterPrompt/SJI ownership; human review, approval, controlled publishing, audit-trail procedures and executable conformance tests remain incomplete.
+- GKB retrieval exists but caller contract absent; SJI is documentation-only for executable UAP parsing/validation; REL prototype is below MasterPrompt contract; SDE has no upstream adapters.
+- SDE result contract still forces sensitivity to not-computed. A versioned schema/policy implementation is required for sensitivity analysis.
+- Unified context bundle and runtime owner branch remain unresolved. Upstream integration remains blocked; no merge or E2E test was performed.
+- Status: P5 audit COMPLETE; dependency/interface resolution BLOCKED; Samantha NOT OPERATIONAL.

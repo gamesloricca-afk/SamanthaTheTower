@@ -224,3 +224,46 @@ Task ID: `P2-REL-AUDIT-2026-12-03`.
 - **Integrity boundary:** No GKB/SJI canonical data changed; no other owner branch changed as part of this reporting task; no merge, publishing, runtime integration, or operational declaration.
 - **Next:** continue P5 SOP audit; track SDE sensitivity analysis and upstream adapter/integration/E2E work as separate follow-ups with their own scope and approval. Do not re-run completed standalone work without a specific reason.
 
+
+
+## 2026-12-03T19:46:06.279+07:00 — P5 SOP and upstream dependency/interface audit
+
+
+
+## P5 SOP and upstream dependency/interface audit — 2026-12-03T19:46:06.279+07:00
+
+- **Task ID:** `P5-SOP-DEPENDENCY-INTERFACE-AUDIT-2026-12-03`.
+- **Scope:** read-only audit of SOP, GKB, SJI, REL prototype, SDE contracts, dependencies, and cross-module handoff.
+- **Governing reference:** `AUDIT/MasterPrompt.md`, blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5` (full file read; 21007 characters).
+- **Refs verified:** AUDIT `38aecf9d29c301051a3f91d3782c51db81d137c2`; SOP `fc7486f07f05e21638c47c100d48b1fa161b307c`; GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760`; SJI `743c73938735d08465c51f4fb20eacb8ca5c842b`; SDE `9cba8beac1d938824fe31c2cc65a9c453ce7853c`; REL prototype `gkb/canonical-relationship-traversal` at `ce3a07e68ae98cf4dd59937bca9777549a25143a`. No canonical branch literally named `REL` was found.
+- **Files/components examined:** `SOP/SOP-DA-001_v1.7.md`; GKB retrieval/schema/adapter/runtime docs and implementation; `SJI/SJI_PROTOCOL.md`; REL traversal source/tests; SDE request/result schemas, policy, evaluator, validation, tests, README.
+
+### Verified facts
+
+1. SOP v1.7 is explicitly marked `Draft — Pending Project Owner Review and Approval`; it is not an approved operational SOP.
+2. SOP §5 retains legacy ownership references (PAI, SSD, ESER, PPI, SBD, PER) that conflict or overlap with MasterPrompt GKB/SJI/REL/SDE/SOP ownership. PAI account ownership conflicts with SJI UAP/account ownership; ESER overlaps GKB evidence/provenance. No silent mapping was made.
+3. SOP includes evidence classification, freshness, account verification, conflict handling, G0–G12 workflow, Cross-Gate Controls, confidence/uncertainty, and tournament ISm preservation. Operational procedures for human review, approval gates, controlled publishing, and audit-trail execution are incomplete. No SOP-specific executable conformance suite/CI was verified.
+4. GKB has canonical storage/schema/validation/provenance/adapters/runtime retrieval components, but no verified application-level caller contract establishing integration with SJI, REL, or SDE.
+5. SJI Protocol specifies manual-first/JSON-first/hybrid UAP handling and validation/provenance, but no executable parser, UAP schema, validator, runtime handoff, or test suite was established in the audited branch. Status: documentation-only for inspected protocol capability.
+6. REL exists as a prototype on `gkb/canonical-relationship-traversal`, not a canonical `REL` branch. Prototype supports one seed, outgoing traversal, default depth 1, no configured 50-claim cap, selected-field projections, and no full conflict-group handling. Deduplication, cycle protection, and missing-target reporting are present. MasterPrompt requires 1–10 seeds, incoming/outgoing/both, depth 3 default, 50 claims default, full canonical records, provenance, conflict groups, and missing-target reporting. No CI pass was verified for this prototype during this audit.
+7. SDE standalone implementation is present at `9cba8be...`; it consumes caller-supplied requests and has no GKB/SJI/REL adapters. Current result contract requires `sensitivity.status=not_computed` and `analysis=qualitative_only`; computed sensitivity requires a versioned contract/policy change.
+8. No unified typed context bundle/handoff was verified to assemble SJI UAP + GKB canonical claims + REL traversal into SDE with consistent ownership, provenance, freshness, conflict, and completeness semantics.
+
+### Inference / recommended sequence
+
+- Resolve and approve a versioned context assembly contract before adapter/runtime integration.
+- Proposed dependency order: (U1) SJI UAP schema/runtime; (U2) REL MasterPrompt-conformant contract/traversal; (U3) GKB retrieval caller interface; (U4) unified evidence/context contract; (U5) SDE upstream adapter.
+- Runtime/context-assembly owner branch remains UNKNOWN; do not select one without an explicit ownership decision.
+- SOP v1.8 should reconcile §5 ownership, define human review/approval/controlled publishing/audit trail procedures, and add a conformance matrix before Project Owner approval. Preserve existing ISm requirements.
+
+### Branch divergence / limitations
+
+At comparison snapshot against AUDIT, branches were diverged: SOP 2 ahead / 140 behind; GKB 2,430 ahead / 141 behind; SJI 3 ahead / 140 behind; SDE 41 ahead / 141 behind; REL prototype 634 ahead / 141 behind. Recompute merge bases and diffs before future integration. No merge was attempted. Findings apply to inspected refs; no E2E integration or Samantha operational acceptance was tested.
+
+### Status and next work
+
+- **Status:** P5 audit complete (audit-only); upstream interface resolution BLOCKED pending contract/owner decisions and implementation authorization.
+- **Tests:** no new tests run in this read-only audit; prior SDE standalone CI evidence is separate and does not establish integration.
+- **Approvals needed:** SOP owner review/approval for revised SOP; explicit ownership decision for context assembly; separate scopes for upstream adapters/runtime integration.
+- **Next:** execute separately authorized SDE-SENS-001 on SDE; prepare versioned context/interface design; then seek specific implementation scope. Samantha remains NOT OPERATIONAL.
+

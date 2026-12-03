@@ -367,3 +367,40 @@ This backlog is a project recommendation register, not proof of Samantha operati
 
 - The standalone core portion of the urgent SDE work is implemented and CI-tested. The recommendation remains **IN_PROGRESS**, not COMPLETED, because sensitivity calculation and integration/adapters/E2E remain open.
 - Do not mark SDE fully implemented/verified or Samantha operational based on standalone CI.
+
+
+### REC-SOP-001 — Reconcile SOP ownership and operational governance
+
+- **Category:** Governance / SOP conformance
+- **Priority:** P0
+- **Status:** UNDER_REVIEW
+- **Origin:** `P5-SOP-DEPENDENCY-INTERFACE-AUDIT-2026-12-03`.
+- **Verified evidence:** `SOP/SOP-DA-001_v1.7.md` remains Draft — Pending Project Owner Review and Approval. §5 retains legacy PAI/SSD/ESER/PPI/SBD/PER ownership references inconsistent with or overlapping MasterPrompt GKB/SJI/REL/SDE/SOP. Human review, approval, controlled publishing, audit-trail procedures, and executable conformance tests are incomplete.
+- **Recommendation:** Prepare SOP v1.8 reconciling ownership, define operational review and publication gates, preserve ISm controls, add conformance matrix, then submit to Project Owner. Do not label approved or operational before human approval and validation.
+- **Owner:** SOP branch; project-level status on AUDIT.
+- **Next action:** Draft scoped v1.8 proposal and obtain approval before editing SOP.
+- **Approval boundary:** No SOP branch edit authorized by this item.
+
+### REC-INT-001 — Define unified evidence/context assembly contract
+
+- **Category:** Architecture / interface / integration prerequisite
+- **Priority:** P0
+- **Status:** BLOCKED
+- **Origin:** `P5-SOP-DEPENDENCY-INTERFACE-AUDIT-2026-12-03`.
+- **Evidence:** No verified typed handoff combines SJI UAP, GKB canonical claims, REL traversal and provenance/conflict/freshness/completeness semantics for SDE. Runtime/context-assembly owner branch is unknown. SJI executable parser/validator and MasterPrompt-conformant REL implementation are absent.
+- **Recommendation:** Define a versioned context bundle and module-specific caller contracts; resolve ownership before adapter/runtime implementation.
+- **Proposed dependency order:** SJI UAP runtime → REL contract/traversal → GKB retrieval caller contract → unified context bundle → SDE adapters.
+- **Next action:** Architecture design and owner decision; no implementation until separately authorized.
+- **Approval boundary:** No upstream adapters, runtime integration, or owner-branch change authorized.
+
+### REC-SDE-SENS-001 — Implement evidence-bounded sensitivity analysis
+
+- **Category:** SDE capability / quantitative robustness
+- **Priority:** P1
+- **Status:** APPROVED / IN_PROGRESS
+- **Origin:** P4/SDE implementation boundary and P5 contract audit.
+- **Authorization:** User explicitly approved versioned schema, policy, source, tests, documentation, and commit on branch `SDE`, without merge, on 2026-12-03.
+- **Scope:** One-factor-at-a-time sensitivity for evidence-supported numeric assumptions; low/base/high ranges; same-unit cost reporting; benefit incremental range and break-even threshold where baseline/range support it; deterministic trace; explicit non-computable/abstention states. No numeric weights, scalar ranking, cross-resource conversion, or uncalibrated probabilities.
+- **Dependencies:** Current request/result contract and policy reviewed; no upstream adapter dependency for standalone sensitivity computation.
+- **Next action:** Implement v2 contracts/policy and deterministic calculation/tests; run CI and report exact commit.
+- **Exclusions:** No GKB/SJI/REL adapter, runtime integration, E2E acceptance, merge, or canonical data change.
