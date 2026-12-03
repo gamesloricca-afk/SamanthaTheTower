@@ -12,8 +12,9 @@ The repository-level [README](../README.md) is the project charter. This file de
 
 The architecture documentation is maintained in three complementary files:
 
-- [Machine-readable Architecture Map v1.5.0](GKB-ARCHITECTURE-MAP.json) — repository inventory, ownership, storage, lifecycle, adapters, schemas, validation, branch status, and roadmap.
-- [Human-readable Architecture Reference](ARCHITECTURE-REFERENCE.md) — how the system is organized and how GKB operates.
+- [Machine-readable Architecture Map v1.6.0](GKB-ARCHITECTURE-MAP.json) — current repository inventory, ownership, storage, lifecycle, adapters, schemas, validation, branch status, and roadmap.
+- [Architecture Guide](ARCHITECTURE-GUIDE.md) — concise orientation to GKB structure and operating boundaries.
+- [Architecture Reference](ARCHITECTURE-REFERENCE.md) — detailed technical inventory, implementation behavior, and known limitations.
 - [Integration Contracts](INTEGRATION-CONTRACTS.md) — ownership boundaries, inbound/outbound data contracts, implementation status, and connector acceptance criteria.
 
 The map is complete for the inspected repository snapshot. This does not mean all connectors or all canonical knowledge domains are implemented. Update the map when repository structure, interfaces, or integration status materially changes.
@@ -61,7 +62,7 @@ Imported SDK/GRE information is not automatically Samantha-verified. Structural 
 | Area | Current contents and purpose |
 |---|---|
 | `schema/` | Canonical claim, domain, source-origin, SDK staging, GRE staging, and review-decision schemas |
-| `domains/` | 20-domain registry and a unique-modules catalog; this is not yet a populated canonical knowledge library |
+| `domains/` | 20-domain registry and 5,283 canonical claim files across all 20 domains; `modules-unique.json` remains a separate auxiliary catalog |
 | `sources/` | Source-origin registry and SDK import baseline |
 | `adapter/` | SDK inspection/staging, provenance and compatibility checks, GRE staging/review, evidence search, and controlled-import previews |
 | `staging/` | Persistent SDK snapshots/objects and GRE review workspace |
@@ -87,7 +88,7 @@ The GRE Evidence Navigator and Metadata Explorer are command-line tools and evid
 
 ### Important current limitation
 
-The repository has a domain registry and a small initial set of canonical claim files. It does **not** yet contain a complete set of populated canonical domain claims or a player-facing application interface.
+The inspected GKB tree contains **5,283 canonical claim files across all 20 registered domains**. This is a storage/population count, not proof that every claim is VERIFIED, evidence-complete, current, or equally well supported. GKB also does not provide a complete player-facing application interface.
 
 Controlled import adapters generate non-writing previews. The separate explicit publisher can write approved preview claims into canonical domain files. Staged records and previews are not canonical claims; passing structural checks does not establish that a game mechanic is true.
 
@@ -201,11 +202,11 @@ A historical validation report is not proof that the current branch head has jus
 
 Keep the next work focused:
 
-1. **Canonical storage:** define a simple, consistent file layout for claims by domain and add the first reviewed canonical records.
-2. **Controlled publishing:** add the missing explicit write step after preview, with schema validation, duplicate protection, and a reviewable diff. No automatic approval.
-3. **Search and retrieval:** a read-only CLI now searches canonical claims by text, domain, subject, source, and status, returning provenance and conflict context.
-4. **Source presentation:** improve grouped presentation of two or more differing fan-made reports side by side without choosing a winner.
-5. **Operational checks:** `npm run validate:gkb` now runs every package `test:*` script in one command; CI continues to run the broader regression and compatibility checks.
+1. **Canonical quality and coverage:** assess evidence quality, provenance completeness, version scope, conflicts, and domain coverage across the existing 5,283 claims; do not infer quality from volume.
+2. **Controlled publishing:** the explicit `canonical-publisher.mjs` write boundary is implemented, requires an explicit APPROVE decision, prevents duplicate IDs/overwrites, and is limited to 100 claims per batch. Preserve these gates.
+3. **Search completeness:** the read-only CLI supports structured filters and conflict context, but its projection still omits selected top-level canonical fields and arbitrary unknown fields.
+4. **REL integration:** relationship traversal remains a separate-branch prototype and is not a GKB capability; reconcile it against the MasterPrompt contract before integration.
+5. **Operational checks:** `npm run validate:gkb` runs the package's 49 `test:*` scripts; check current workflow runs before claiming CI validation.
 
 Do not build a dashboard, a new database service, or another metadata subsystem before these basic operations work.
 
@@ -222,7 +223,7 @@ Do not build a dashboard, a new database service, or another metadata subsystem 
 
 ---
 
-**Current focus: turn the existing schemas, source records, staging, and review tools into a small canonical knowledge library that Samantha can search and use.**
+**Current focus: protect and improve the populated canonical knowledge library through provenance/evidence-quality review, complete-record retrieval, and controlled REL integration.**
 
 ### Automated GRE candidate triage
 
