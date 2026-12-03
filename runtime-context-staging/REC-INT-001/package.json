@@ -1,0 +1,17 @@
+{
+  "name": "samantha-rec-int-001-contract-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Isolated contract schemas, synthetic fixtures and tests; not a production Runtime package.",
+  "scripts": {
+    "test": "node --test",
+    "test:contracts": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "ajv": "8.17.1",
+    "ajv-formats": "3.0.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

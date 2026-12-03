@@ -1,0 +1,31 @@
+{
+  "snapshotSetVersion": "1.0.0",
+  "capturedForTestAccountHead": "9431621897bfed3cef2c516f6aeff1ce534821bc",
+  "sources": [
+    {
+      "system": "GKB",
+      "branch": "GKB",
+      "branchHead": "e0edb39b562f510e51ba25f79dde5cca84fbf760",
+      "path": "GKB/schema/claim.schema.json",
+      "blobSha": "cb30a2723a4ade0389456063dfeddaf613c0063c"
+    },
+    {
+      "system": "SDE",
+      "branch": "SDE",
+      "branchHead": "5bae96a6a14469669112735ae25f3eb4a6ab1141",
+      "path": "SDE/contracts/decision-request.v2.schema.json",
+      "blobSha": "b3fc40ff117c2dc4044dc6a0cbcf71732c33774c"
+    },
+    {
+      "system": "SDE",
+      "branch": "SDE",
+      "branchHead": "5bae96a6a14469669112735ae25f3eb4a6ab1141",
+      "path": "SDE/contracts/decision-result.v2.schema.json",
+      "blobSha": "eac104f4fd27df101505b8b2c1720922a6451fb5"
+    }
+  ],
+  "limitations": [
+    "Pinned snapshots only; later owner-branch changes require deliberate refresh.",
+    "Passing tests establishes schema compatibility only, not live integration."
+  ]
+}

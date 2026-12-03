@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://samantha.invalid/sde/contracts/decision-result.v2.schema.json",
+  "title": "SDE Decision Result v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "requestId",
+    "policyVersion",
+    "status",
+    "recommendation",
+    "objective",
+    "inputs",
+    "sources",
+    "accountContext",
+    "alternatives",
+    "costBenefit",
+    "opportunityCost",
+    "riskAndUncertainty",
+    "criteriaAndWeights",
+    "confidence",
+    "reasoning",
+    "conditionsThatCouldChangeRecommendation",
+    "calculationTrace",
+    "limitations",
+    "sensitivity"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "2.0.0"
+    },
+    "requestId": {
+      "type": "string"
+    },
+    "policyVersion": {
+      "type": "string",
+      "const": "2.0.0"
+    },
+    "status": {
+      "enum": [
+        "recommendation",
+        "comparative_only",
+        "abstained",
+        "invalid_input"
+      ]
+    },
+    "recommendation": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "alternativeId": {
+          "type": "string"
+        },
+        "basis": {
+          "enum": [
+            "sole_feasible_option"
+          ]
+        }
+      },
+      "required": [
+        "alternativeId",
+        "basis"
+      ],
+      "additionalProperties": false
+    },
+    "objective": {
+      "type": "string"
+    },
+    "inputs": {
+      "type": "object"
+    },
+    "sources": {
+      "type": "array"
+    },
+    "accountContext": {
+      "type": "object"
+    },
+    "alternatives": {
+      "type": "array"
+    },
+    "costBenefit": {
+      "type": "array"
+    },
+    "opportunityCost": {
+      "type": "array"
+    },
+    "riskAndUncertainty": {
+      "type": "array"
+    },
+    "criteriaAndWeights": {
+      "type": "object",
+      "required": [
+        "criteria",
+        "weighting"
+      ],
+      "properties": {
+        "criteria": {
+          "type": "array",
+          "minItems": 9
+        },
+        "weighting": {
+          "const": "not_configured_no_scalar_score"
+        }
+      }
+    },
+    "confidence": {
+      "enum": [
+        "High",
+        "Moderate",
+        "Low",
+        "Insufficient"
+      ]
+    },
+    "reasoning": {
+      "type": "array"
+    },
+    "conditionsThatCouldChangeRecommendation": {
+      "type": "array"
+    },
+    "calculationTrace": {
+      "type": "array"
+    },
+    "limitations": {
+      "type": "array"
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sensitivity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "method",
+        "analysis",
+        "reason",
+        "assumptions",
+        "summary"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "not_requested",
+            "computed",
+            "not_computable",
+            "not_computed"
+          ]
+        },
+        "method": {
+          "const": "one_factor_at_a_time"
+        },
+        "analysis": {
+          "enum": [
+            "not_computed",
+            "numeric_ranges_no_scalar_score"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "summary": {
+          "type": "object",
+          "required": [
+            "requestedCount",
+            "computedCount",
+            "breakEvenAssumptions",
+            "selectionImpact"
+          ],
+          "properties": {
+            "requestedCount": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "computedCount": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "breakEvenAssumptions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "selectionImpact": {
+              "const": "not_evaluated_no_scalar_score"
+            }
+          },
+          "additionalProperties": true
+        }
+      }
+    }
+  }
+}

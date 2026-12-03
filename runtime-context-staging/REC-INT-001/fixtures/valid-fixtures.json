@@ -1,0 +1,774 @@
+{
+  "sji": {
+    "contractVersion": "1.0.0",
+    "producer": "SJI",
+    "status": "PARTIAL",
+    "accountRef": "acct:synthetic-001",
+    "snapshot": {
+      "sourceKind": "SYNTHETIC_JSON_FIXTURE",
+      "sourceRef": "fixture:sji:001",
+      "gameVersion": null,
+      "sourceVersion": "synthetic-1",
+      "schemaVersion": "unknown",
+      "validatorVersion": "1.2.3",
+      "observedAt": null,
+      "validatedAt": "2026-12-03T09:00:00Z"
+    },
+    "uap": {
+      "research": {
+        "Damage": "UNKNOWN"
+      },
+      "workshop": {
+        "Damage": 0
+      },
+      "emptyDomain": {},
+      "unknownDomain": {
+        "custom": "keep"
+      }
+    },
+    "selectedFields": [
+      "research.Damage",
+      "workshop.Damage"
+    ],
+    "fieldProvenance": {
+      "research.Damage": {
+        "state": "unknown"
+      },
+      "workshop.Damage": {
+        "state": "known"
+      }
+    },
+    "missing": [
+      {
+        "code": "MISSING_FIELD",
+        "path": "modules.equipped",
+        "message": "Synthetic missing field."
+      }
+    ],
+    "unknown": [
+      {
+        "code": "UNKNOWN_GAME_VERSION",
+        "message": "Version unknown."
+      }
+    ],
+    "unsupported": [],
+    "conflicting": []
+  },
+  "gkb": {
+    "contractVersion": "1.0.0",
+    "producer": "GKB",
+    "status": "COMPLETE",
+    "query": {
+      "requestId": "req:synthetic-001",
+      "filters": {
+        "domain": "combat-mechanics"
+      }
+    },
+    "snapshot": {
+      "repository": "gamesloricca-afk/SamanthaTheTower",
+      "branch": "GKB",
+      "commitSha": "e0edb39b562f510e51ba25f79dde5cca84fbf760",
+      "capturedAt": "2026-12-03"
+    },
+    "claims": [
+      {
+        "claimId": "claim:synthetic-bh-a",
+        "record": {
+          "claimId": "claim:synthetic-bh-a",
+          "domain": "combat-mechanics",
+          "subject": "Black Hole size",
+          "claim": "Synthetic report A.",
+          "classification": "OBJECTIVE",
+          "verificationStatus": "CONFLICTING",
+          "applicableGameVersion": null,
+          "provenance": [
+            {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Synthetic A",
+              "sourceReference": "fixture://a",
+              "evidence": "Synthetic only.",
+              "limitations": [
+                "Not live evidence."
+              ]
+            }
+          ],
+          "conflict": {
+            "conflictId": "conflict:synthetic-bh",
+            "relatedClaimIds": [
+              "claim:synthetic-bh-a",
+              "claim:synthetic-bh-b"
+            ],
+            "status": "OPEN"
+          },
+          "sourceRecord": {
+            "synthetic": true,
+            "unknownPayloadField": "preserve"
+          },
+          "unknownTopLevel": {
+            "value": 17
+          }
+        },
+        "retrievalReasons": [
+          "SEARCH_MATCH"
+        ]
+      },
+      {
+        "claimId": "claim:synthetic-bh-b",
+        "record": {
+          "claimId": "claim:synthetic-bh-b",
+          "domain": "combat-mechanics",
+          "subject": "Black Hole size",
+          "claim": "Synthetic report B.",
+          "classification": "OBJECTIVE",
+          "verificationStatus": "CONFLICTING",
+          "applicableGameVersion": null,
+          "provenance": [
+            {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Synthetic B",
+              "sourceReference": "fixture://b",
+              "evidence": "Synthetic only.",
+              "limitations": [
+                "Not live evidence."
+              ]
+            }
+          ],
+          "conflict": {
+            "conflictId": "conflict:synthetic-bh",
+            "relatedClaimIds": [
+              "claim:synthetic-bh-a",
+              "claim:synthetic-bh-b"
+            ],
+            "status": "OPEN"
+          },
+          "sourceRecord": {
+            "synthetic": true
+          }
+        },
+        "retrievalReasons": [
+          "SEARCH_MATCH",
+          "CONFLICT_MEMBER"
+        ]
+      }
+    ],
+    "conflictGroups": [
+      {
+        "conflictId": "conflict:synthetic-bh",
+        "claimIds": [
+          "claim:synthetic-bh-a",
+          "claim:synthetic-bh-b"
+        ],
+        "status": "OPEN",
+        "note": "No winner."
+      }
+    ],
+    "missingReferences": [],
+    "limits": {
+      "maxResults": 50,
+      "returnedResults": 2,
+      "truncated": false
+    },
+    "warnings": [],
+    "errors": []
+  },
+  "rel": {
+    "contractVersion": "1.0.0",
+    "producer": "REL",
+    "status": "PARTIAL",
+    "snapshot": {
+      "repository": "gamesloricca-afk/SamanthaTheTower",
+      "branch": "GKB",
+      "commitSha": "e0edb39b562f510e51ba25f79dde5cca84fbf760",
+      "capturedAt": "2026-12-03"
+    },
+    "seedClaimIds": [
+      "claim:synthetic-bh-a"
+    ],
+    "direction": "incoming",
+    "limits": {
+      "maxDepth": 3,
+      "maxClaims": 50,
+      "truncated": false,
+      "truncationReason": null
+    },
+    "claims": [
+      {
+        "claimId": "claim:synthetic-bh-a",
+        "record": {
+          "claimId": "claim:synthetic-bh-a",
+          "domain": "combat-mechanics",
+          "subject": "Black Hole size",
+          "claim": "Synthetic report A.",
+          "classification": "OBJECTIVE",
+          "verificationStatus": "CONFLICTING",
+          "applicableGameVersion": null,
+          "provenance": [
+            {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Synthetic A",
+              "sourceReference": "fixture://a",
+              "evidence": "Synthetic only.",
+              "limitations": [
+                "Not live evidence."
+              ]
+            }
+          ],
+          "conflict": {
+            "conflictId": "conflict:synthetic-bh",
+            "relatedClaimIds": [
+              "claim:synthetic-bh-a",
+              "claim:synthetic-bh-b"
+            ],
+            "status": "OPEN"
+          },
+          "sourceRecord": {
+            "synthetic": true,
+            "unknownPayloadField": "preserve"
+          },
+          "unknownTopLevel": {
+            "value": 17
+          }
+        },
+        "retrievalReasons": [
+          "SEED"
+        ]
+      },
+      {
+        "claimId": "claim:synthetic-uw",
+        "record": {
+          "claimId": "claim:synthetic-uw",
+          "domain": "ultimate-weapons",
+          "subject": "Synthetic edge source",
+          "claim": "Synthetic source points to BH claim.",
+          "classification": "OBJECTIVE",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "provenance": [
+            {
+              "sourceType": "OTHER",
+              "sourceName": "Synthetic relationship fixture"
+            }
+          ],
+          "relationships": [
+            {
+              "type": "SCALES",
+              "targetClaimId": "claim:synthetic-bh-a",
+              "verificationStatus": "EXTERNAL-UNVERIFIED"
+            }
+          ],
+          "sourceRecord": {
+            "synthetic": true,
+            "unknownField": "retained"
+          }
+        },
+        "retrievalReasons": [
+          "INCOMING_RELATIONSHIP"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "fromClaimId": "claim:synthetic-uw",
+        "toClaimId": "claim:synthetic-bh-a",
+        "relationshipType": "SCALES",
+        "traversalDirection": "INCOMING"
+      }
+    ],
+    "conflictGroups": [
+      {
+        "conflictId": "conflict:synthetic-bh",
+        "claimIds": [
+          "claim:synthetic-bh-a",
+          "claim:synthetic-bh-b"
+        ],
+        "status": "OPEN",
+        "note": "No winner."
+      }
+    ],
+    "missingTargetIds": [],
+    "warnings": [],
+    "errors": []
+  },
+  "bundle": {
+    "contractVersion": "1.0.0",
+    "request": {
+      "requestId": "req:synthetic-001",
+      "intent": "synthetic mixed context contract test",
+      "requiresAccount": true,
+      "requiresKnowledge": true,
+      "requiresRelationships": true
+    },
+    "route": "ALWAYS_GKB",
+    "snapshots": {
+      "runtime": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commitSha": "9431621897bfed3cef2c516f6aeff1ce534821bc",
+        "capturedAt": "2026-12-03"
+      },
+      "sji": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commitSha": "9431621897bfed3cef2c516f6aeff1ce534821bc",
+        "capturedAt": "2026-12-03"
+      },
+      "gkb": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "commitSha": "e0edb39b562f510e51ba25f79dde5cca84fbf760",
+        "capturedAt": "2026-12-03"
+      },
+      "rel": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "commitSha": "e0edb39b562f510e51ba25f79dde5cca84fbf760",
+        "capturedAt": "2026-12-03"
+      }
+    },
+    "componentStatus": {
+      "SJI": "PARTIAL",
+      "GKB": "SUCCESS",
+      "REL": "PARTIAL",
+      "SDE": "NOT_REQUESTED"
+    },
+    "accountSlice": {
+      "contractVersion": "1.0.0",
+      "producer": "SJI",
+      "status": "PARTIAL",
+      "accountRef": "acct:synthetic-001",
+      "snapshot": {
+        "sourceKind": "SYNTHETIC_JSON_FIXTURE",
+        "sourceRef": "fixture:sji:001",
+        "gameVersion": null,
+        "sourceVersion": "synthetic-1",
+        "schemaVersion": "unknown",
+        "validatorVersion": "1.2.3",
+        "observedAt": null,
+        "validatedAt": "2026-12-03T09:00:00Z"
+      },
+      "uap": {
+        "research": {
+          "Damage": "UNKNOWN"
+        },
+        "workshop": {
+          "Damage": 0
+        },
+        "emptyDomain": {},
+        "unknownDomain": {
+          "custom": "keep"
+        }
+      },
+      "selectedFields": [
+        "research.Damage",
+        "workshop.Damage"
+      ],
+      "fieldProvenance": {
+        "research.Damage": {
+          "state": "unknown"
+        },
+        "workshop.Damage": {
+          "state": "known"
+        }
+      },
+      "missing": [
+        {
+          "code": "MISSING_FIELD",
+          "path": "modules.equipped",
+          "message": "Synthetic missing field."
+        }
+      ],
+      "unknown": [
+        {
+          "code": "UNKNOWN_GAME_VERSION",
+          "message": "Version unknown."
+        }
+      ],
+      "unsupported": [],
+      "conflicting": []
+    },
+    "knowledge": {
+      "contractVersion": "1.0.0",
+      "producer": "GKB",
+      "status": "COMPLETE",
+      "query": {
+        "requestId": "req:synthetic-001",
+        "filters": {
+          "domain": "combat-mechanics"
+        }
+      },
+      "snapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "commitSha": "e0edb39b562f510e51ba25f79dde5cca84fbf760",
+        "capturedAt": "2026-12-03"
+      },
+      "claims": [
+        {
+          "claimId": "claim:synthetic-bh-a",
+          "record": {
+            "claimId": "claim:synthetic-bh-a",
+            "domain": "combat-mechanics",
+            "subject": "Black Hole size",
+            "claim": "Synthetic report A.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "CONFLICTING",
+            "applicableGameVersion": null,
+            "provenance": [
+              {
+                "sourceType": "COMMUNITY",
+                "sourceName": "Synthetic A",
+                "sourceReference": "fixture://a",
+                "evidence": "Synthetic only.",
+                "limitations": [
+                  "Not live evidence."
+                ]
+              }
+            ],
+            "conflict": {
+              "conflictId": "conflict:synthetic-bh",
+              "relatedClaimIds": [
+                "claim:synthetic-bh-a",
+                "claim:synthetic-bh-b"
+              ],
+              "status": "OPEN"
+            },
+            "sourceRecord": {
+              "synthetic": true,
+              "unknownPayloadField": "preserve"
+            },
+            "unknownTopLevel": {
+              "value": 17
+            }
+          },
+          "retrievalReasons": [
+            "SEARCH_MATCH"
+          ]
+        },
+        {
+          "claimId": "claim:synthetic-bh-b",
+          "record": {
+            "claimId": "claim:synthetic-bh-b",
+            "domain": "combat-mechanics",
+            "subject": "Black Hole size",
+            "claim": "Synthetic report B.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "CONFLICTING",
+            "applicableGameVersion": null,
+            "provenance": [
+              {
+                "sourceType": "COMMUNITY",
+                "sourceName": "Synthetic B",
+                "sourceReference": "fixture://b",
+                "evidence": "Synthetic only.",
+                "limitations": [
+                  "Not live evidence."
+                ]
+              }
+            ],
+            "conflict": {
+              "conflictId": "conflict:synthetic-bh",
+              "relatedClaimIds": [
+                "claim:synthetic-bh-a",
+                "claim:synthetic-bh-b"
+              ],
+              "status": "OPEN"
+            },
+            "sourceRecord": {
+              "synthetic": true
+            }
+          },
+          "retrievalReasons": [
+            "SEARCH_MATCH",
+            "CONFLICT_MEMBER"
+          ]
+        }
+      ],
+      "conflictGroups": [
+        {
+          "conflictId": "conflict:synthetic-bh",
+          "claimIds": [
+            "claim:synthetic-bh-a",
+            "claim:synthetic-bh-b"
+          ],
+          "status": "OPEN",
+          "note": "No winner."
+        }
+      ],
+      "missingReferences": [],
+      "limits": {
+        "maxResults": 50,
+        "returnedResults": 2,
+        "truncated": false
+      },
+      "warnings": [],
+      "errors": []
+    },
+    "relationships": {
+      "contractVersion": "1.0.0",
+      "producer": "REL",
+      "status": "PARTIAL",
+      "snapshot": {
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "commitSha": "e0edb39b562f510e51ba25f79dde5cca84fbf760",
+        "capturedAt": "2026-12-03"
+      },
+      "seedClaimIds": [
+        "claim:synthetic-bh-a"
+      ],
+      "direction": "incoming",
+      "limits": {
+        "maxDepth": 3,
+        "maxClaims": 50,
+        "truncated": false,
+        "truncationReason": null
+      },
+      "claims": [
+        {
+          "claimId": "claim:synthetic-bh-a",
+          "record": {
+            "claimId": "claim:synthetic-bh-a",
+            "domain": "combat-mechanics",
+            "subject": "Black Hole size",
+            "claim": "Synthetic report A.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "CONFLICTING",
+            "applicableGameVersion": null,
+            "provenance": [
+              {
+                "sourceType": "COMMUNITY",
+                "sourceName": "Synthetic A",
+                "sourceReference": "fixture://a",
+                "evidence": "Synthetic only.",
+                "limitations": [
+                  "Not live evidence."
+                ]
+              }
+            ],
+            "conflict": {
+              "conflictId": "conflict:synthetic-bh",
+              "relatedClaimIds": [
+                "claim:synthetic-bh-a",
+                "claim:synthetic-bh-b"
+              ],
+              "status": "OPEN"
+            },
+            "sourceRecord": {
+              "synthetic": true,
+              "unknownPayloadField": "preserve"
+            },
+            "unknownTopLevel": {
+              "value": 17
+            }
+          },
+          "retrievalReasons": [
+            "SEED"
+          ]
+        },
+        {
+          "claimId": "claim:synthetic-uw",
+          "record": {
+            "claimId": "claim:synthetic-uw",
+            "domain": "ultimate-weapons",
+            "subject": "Synthetic edge source",
+            "claim": "Synthetic source points to BH claim.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "provenance": [
+              {
+                "sourceType": "OTHER",
+                "sourceName": "Synthetic relationship fixture"
+              }
+            ],
+            "relationships": [
+              {
+                "type": "SCALES",
+                "targetClaimId": "claim:synthetic-bh-a",
+                "verificationStatus": "EXTERNAL-UNVERIFIED"
+              }
+            ],
+            "sourceRecord": {
+              "synthetic": true,
+              "unknownField": "retained"
+            }
+          },
+          "retrievalReasons": [
+            "INCOMING_RELATIONSHIP"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "fromClaimId": "claim:synthetic-uw",
+          "toClaimId": "claim:synthetic-bh-a",
+          "relationshipType": "SCALES",
+          "traversalDirection": "INCOMING"
+        }
+      ],
+      "conflictGroups": [
+        {
+          "conflictId": "conflict:synthetic-bh",
+          "claimIds": [
+            "claim:synthetic-bh-a",
+            "claim:synthetic-bh-b"
+          ],
+          "status": "OPEN",
+          "note": "No winner."
+        }
+      ],
+      "missingTargetIds": [],
+      "warnings": [],
+      "errors": []
+    },
+    "evidenceLedger": [
+      {
+        "evidenceRef": "fixture:sji:001",
+        "owner": "SJI",
+        "nativeStatus": "PARTIAL",
+        "eligibility": "CONDITIONAL"
+      },
+      {
+        "evidenceRef": "claim:synthetic-bh-a",
+        "owner": "GKB",
+        "nativeStatus": "CONFLICTING",
+        "eligibility": "UNKNOWN"
+      }
+    ],
+    "quality": {
+      "missing": [
+        "modules.equipped"
+      ],
+      "unknown": [
+        "gameVersion"
+      ],
+      "unsupported": [],
+      "stale": [],
+      "conflicting": [
+        "conflict:synthetic-bh"
+      ]
+    },
+    "limitations": [
+      "Synthetic fixtures only.",
+      "No live module call."
+    ],
+    "extraUnknownBundleField": {
+      "keep": true
+    }
+  },
+  "adapter": {
+    "adapterContractVersion": "1.0.0",
+    "targetContractVersion": "2.0.0",
+    "contextBundleRequestId": "req:synthetic-001",
+    "request": {
+      "schemaVersion": "2.0.0",
+      "requestId": "req:synthetic-001",
+      "policyVersion": "2.0.0",
+      "objective": {
+        "description": "Synthetic schema compatibility only."
+      },
+      "contextStatus": "partial",
+      "accountContext": {
+        "owner": "SJI",
+        "status": "partial",
+        "accountRef": "acct:synthetic-001",
+        "observedAt": null,
+        "facts": [
+          {
+            "field": "research.Damage",
+            "state": "unknown",
+            "value": "UNKNOWN",
+            "unit": null,
+            "provenance": {
+              "ref": "fixture:sji:001",
+              "status": "unverified"
+            }
+          }
+        ]
+      },
+      "alternatives": [
+        {
+          "id": "option-synthetic",
+          "label": "Synthetic option",
+          "constraintChecks": [],
+          "criteria": [],
+          "costs": [],
+          "benefits": [],
+          "risks": []
+        }
+      ],
+      "constraints": [],
+      "evidence": {
+        "status": "conflicting",
+        "confidence": "Insufficient",
+        "sources": [
+          {
+            "ref": "claim:synthetic-bh-a",
+            "owner": "GKB",
+            "status": "conflicting",
+            "retrievedAt": null
+          }
+        ]
+      },
+      "sensitivity": {
+        "enabled": false,
+        "method": "one_factor_at_a_time",
+        "assumptions": []
+      }
+    }
+  },
+  "sdeResult": {
+    "schemaVersion": "2.0.0",
+    "requestId": "req:synthetic-001",
+    "policyVersion": "2.0.0",
+    "status": "abstained",
+    "recommendation": null,
+    "objective": "Synthetic contract test only.",
+    "inputs": {
+      "contextStatus": "partial"
+    },
+    "sources": [],
+    "accountContext": {
+      "owner": "SJI",
+      "status": "partial"
+    },
+    "alternatives": [],
+    "costBenefit": [],
+    "opportunityCost": [],
+    "riskAndUncertainty": [],
+    "criteriaAndWeights": {
+      "criteria": [
+        "account_fit",
+        "objective_fit",
+        "existing_synergy",
+        "resource_cost",
+        "opportunity_cost",
+        "immediate_value",
+        "long_term_value",
+        "reliability",
+        "flexibility"
+      ],
+      "weighting": "not_configured_no_scalar_score"
+    },
+    "confidence": "Insufficient",
+    "reasoning": [
+      "Synthetic fixture abstains."
+    ],
+    "conditionsThatCouldChangeRecommendation": [],
+    "calculationTrace": [],
+    "limitations": [
+      "Synthetic fixture only."
+    ],
+    "sensitivity": {
+      "status": "not_requested",
+      "method": "one_factor_at_a_time",
+      "analysis": "not_computed",
+      "reason": "Not requested.",
+      "assumptions": [],
+      "summary": {
+        "requestedCount": 0,
+        "computedCount": 0,
+        "breakEvenAssumptions": [],
+        "selectionImpact": "not_evaluated_no_scalar_score"
+      }
+    }
+  }
+}

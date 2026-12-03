@@ -1,0 +1,1292 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://samantha.invalid/rec-int-001/contracts.schema.json",
+  "title": "REC-INT-001 Contract Family v1.0.0",
+  "$defs": {
+    "sjiUapSlice": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "contractVersion",
+        "producer",
+        "status",
+        "accountRef",
+        "snapshot",
+        "uap",
+        "selectedFields",
+        "fieldProvenance",
+        "missing",
+        "unknown",
+        "unsupported",
+        "conflicting"
+      ],
+      "properties": {
+        "contractVersion": {
+          "const": "1.0.0"
+        },
+        "producer": {
+          "const": "SJI"
+        },
+        "status": {
+          "enum": [
+            "VALIDATED",
+            "PARTIAL",
+            "INVALID",
+            "UNSUPPORTED",
+            "UNKNOWN"
+          ]
+        },
+        "accountRef": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "snapshot": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "sourceKind",
+            "sourceRef",
+            "gameVersion",
+            "sourceVersion",
+            "schemaVersion",
+            "validatorVersion",
+            "observedAt",
+            "validatedAt"
+          ],
+          "properties": {
+            "sourceKind": {
+              "enum": [
+                "SYNTHETIC_JSON_FIXTURE",
+                "JSON_EXPORT",
+                "MANUAL_UAP",
+                "HYBRID_UAP",
+                "UNKNOWN"
+              ]
+            },
+            "sourceRef": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "gameVersion": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "sourceVersion": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "schemaVersion": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "validatorVersion": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "observedAt": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "validatedAt": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "uap": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "selectedFields": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "fieldProvenance": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "missing": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "minLength": 1
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              },
+              "path": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "unknown": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "minLength": 1
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              },
+              "path": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "unsupported": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "minLength": 1
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              },
+              "path": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "conflicting": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "minLength": 1
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              },
+              "path": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "rawAccountData"
+            ]
+          },
+          {
+            "required": [
+              "rawSave"
+            ]
+          },
+          {
+            "required": [
+              "credentials"
+            ]
+          }
+        ]
+      }
+    },
+    "gkbRetrievalResult": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "contractVersion",
+        "producer",
+        "status",
+        "query",
+        "snapshot",
+        "claims",
+        "conflictGroups",
+        "missingReferences",
+        "limits",
+        "warnings",
+        "errors"
+      ],
+      "properties": {
+        "contractVersion": {
+          "const": "1.0.0"
+        },
+        "producer": {
+          "const": "GKB"
+        },
+        "status": {
+          "enum": [
+            "COMPLETE",
+            "PARTIAL",
+            "NO_RESULTS",
+            "FAILED",
+            "UNSUPPORTED",
+            "STALE"
+          ]
+        },
+        "query": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "requestId"
+          ],
+          "properties": {
+            "requestId": {
+              "type": "string",
+              "minLength": 1
+            },
+            "filters": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          }
+        },
+        "snapshot": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "repository",
+            "branch",
+            "commitSha",
+            "capturedAt"
+          ],
+          "properties": {
+            "repository": {
+              "type": "string",
+              "minLength": 1
+            },
+            "branch": {
+              "type": "string",
+              "minLength": 1
+            },
+            "commitSha": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "capturedAt": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "claimId",
+              "record",
+              "retrievalReasons"
+            ],
+            "properties": {
+              "claimId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record": {
+                "$ref": "https://samantha.invalid/gkb/schema/claim.schema.json"
+              },
+              "retrievalReasons": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "SEARCH_MATCH",
+                    "SEED",
+                    "INCOMING_RELATIONSHIP",
+                    "OUTGOING_RELATIONSHIP",
+                    "CONFLICT_MEMBER"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "conflictGroups": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "conflictId",
+              "claimIds",
+              "status"
+            ],
+            "properties": {
+              "conflictId": {
+                "type": "string"
+              },
+              "claimIds": {
+                "type": "array",
+                "minItems": 2,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "status": {
+                "enum": [
+                  "OPEN",
+                  "UNDER_REVIEW",
+                  "RESOLVED",
+                  "NOT_COMPARABLE"
+                ]
+              },
+              "note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "missingReferences": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "limits": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "maxResults",
+            "returnedResults",
+            "truncated"
+          ],
+          "properties": {
+            "maxResults": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "returnedResults": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "truncated": {
+              "type": "boolean"
+            }
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "minLength": 1
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              },
+              "path": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "minLength": 1
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              },
+              "path": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "NO_RESULTS"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "claims": {
+                "maxItems": 0
+              },
+              "errors": {
+                "maxItems": 0
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "FAILED"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "errors": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "relTraversalResult": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "contractVersion",
+        "producer",
+        "status",
+        "snapshot",
+        "seedClaimIds",
+        "direction",
+        "limits",
+        "claims",
+        "edges",
+        "conflictGroups",
+        "missingTargetIds",
+        "warnings",
+        "errors"
+      ],
+      "properties": {
+        "contractVersion": {
+          "const": "1.0.0"
+        },
+        "producer": {
+          "const": "REL"
+        },
+        "status": {
+          "enum": [
+            "COMPLETE",
+            "PARTIAL",
+            "NO_RESULTS",
+            "FAILED",
+            "UNSUPPORTED"
+          ]
+        },
+        "snapshot": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "repository",
+            "branch",
+            "commitSha",
+            "capturedAt"
+          ],
+          "properties": {
+            "repository": {
+              "type": "string",
+              "minLength": 1
+            },
+            "branch": {
+              "type": "string",
+              "minLength": 1
+            },
+            "commitSha": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "capturedAt": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "seedClaimIds": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 10,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "direction": {
+          "enum": [
+            "incoming",
+            "outgoing",
+            "both"
+          ]
+        },
+        "limits": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "maxDepth",
+            "maxClaims",
+            "truncated"
+          ],
+          "properties": {
+            "maxDepth": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 3
+            },
+            "maxClaims": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50
+            },
+            "truncated": {
+              "type": "boolean"
+            },
+            "truncationReason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "claims": {
+          "type": "array",
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "claimId",
+              "record",
+              "retrievalReasons"
+            ],
+            "properties": {
+              "claimId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record": {
+                "$ref": "https://samantha.invalid/gkb/schema/claim.schema.json"
+              },
+              "retrievalReasons": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "SEED",
+                    "INCOMING_RELATIONSHIP",
+                    "OUTGOING_RELATIONSHIP",
+                    "CONFLICT_MEMBER"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "fromClaimId",
+              "toClaimId",
+              "relationshipType",
+              "traversalDirection"
+            ],
+            "properties": {
+              "fromClaimId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "toClaimId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "relationshipType": {
+                "type": "string",
+                "minLength": 1
+              },
+              "traversalDirection": {
+                "enum": [
+                  "OUTGOING",
+                  "INCOMING"
+                ]
+              }
+            }
+          }
+        },
+        "conflictGroups": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "conflictId",
+              "claimIds",
+              "status"
+            ],
+            "properties": {
+              "conflictId": {
+                "type": "string"
+              },
+              "claimIds": {
+                "type": "array",
+                "minItems": 2,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "status": {
+                "enum": [
+                  "OPEN",
+                  "UNDER_REVIEW",
+                  "RESOLVED",
+                  "NOT_COMPARABLE"
+                ]
+              },
+              "note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "missingTargetIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "minLength": 1
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              },
+              "path": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "minLength": 1
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              },
+              "path": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "NO_RESULTS"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "claims": {
+                "maxItems": 0
+              },
+              "errors": {
+                "maxItems": 0
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "FAILED"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "errors": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "unifiedContextBundle": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "contractVersion",
+        "request",
+        "route",
+        "snapshots",
+        "componentStatus",
+        "accountSlice",
+        "knowledge",
+        "relationships",
+        "evidenceLedger",
+        "quality",
+        "limitations"
+      ],
+      "properties": {
+        "contractVersion": {
+          "const": "1.0.0"
+        },
+        "request": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "requestId",
+            "intent"
+          ],
+          "properties": {
+            "requestId": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intent": {
+              "type": "string",
+              "minLength": 1
+            },
+            "requiresAccount": {
+              "type": "boolean"
+            },
+            "requiresKnowledge": {
+              "type": "boolean"
+            },
+            "requiresRelationships": {
+              "type": "boolean"
+            }
+          }
+        },
+        "route": {
+          "enum": [
+            "ALWAYS_GKB",
+            "CONDITIONAL_GKB",
+            "ACCOUNT_ONLY",
+            "NO_GKB"
+          ]
+        },
+        "snapshots": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "runtime",
+            "sji",
+            "gkb",
+            "rel"
+          ],
+          "properties": {
+            "runtime": {
+              "type": [
+                "object",
+                "null"
+              ]
+            },
+            "sji": {
+              "type": [
+                "object",
+                "null"
+              ]
+            },
+            "gkb": {
+              "type": [
+                "object",
+                "null"
+              ]
+            },
+            "rel": {
+              "type": [
+                "object",
+                "null"
+              ]
+            }
+          }
+        },
+        "componentStatus": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "SJI",
+            "GKB",
+            "REL",
+            "SDE"
+          ],
+          "properties": {
+            "SJI": {
+              "enum": [
+                "NOT_REQUESTED",
+                "SUCCESS",
+                "PARTIAL",
+                "MISSING",
+                "FAILED",
+                "UNSUPPORTED",
+                "STALE",
+                "CONFLICTING"
+              ]
+            },
+            "GKB": {
+              "enum": [
+                "NOT_REQUESTED",
+                "SUCCESS",
+                "PARTIAL",
+                "MISSING",
+                "FAILED",
+                "UNSUPPORTED",
+                "STALE",
+                "CONFLICTING"
+              ]
+            },
+            "REL": {
+              "enum": [
+                "NOT_REQUESTED",
+                "SUCCESS",
+                "PARTIAL",
+                "MISSING",
+                "FAILED",
+                "UNSUPPORTED",
+                "STALE",
+                "CONFLICTING"
+              ]
+            },
+            "SDE": {
+              "enum": [
+                "NOT_REQUESTED",
+                "SUCCESS",
+                "PARTIAL",
+                "MISSING",
+                "FAILED",
+                "UNSUPPORTED",
+                "STALE",
+                "CONFLICTING"
+              ]
+            }
+          }
+        },
+        "accountSlice": {
+          "oneOf": [
+            {
+              "$ref": "https://samantha.invalid/rec-int-001/contracts.schema.json#/$defs/sjiUapSlice"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "knowledge": {
+          "oneOf": [
+            {
+              "$ref": "https://samantha.invalid/rec-int-001/contracts.schema.json#/$defs/gkbRetrievalResult"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relationships": {
+          "oneOf": [
+            {
+              "$ref": "https://samantha.invalid/rec-int-001/contracts.schema.json#/$defs/relTraversalResult"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidenceLedger": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "evidenceRef",
+              "owner",
+              "nativeStatus",
+              "eligibility"
+            ],
+            "properties": {
+              "evidenceRef": {
+                "type": "string",
+                "minLength": 1
+              },
+              "owner": {
+                "enum": [
+                  "SJI",
+                  "GKB",
+                  "REL",
+                  "SDE",
+                  "USER",
+                  "EXTERNAL"
+                ]
+              },
+              "nativeStatus": {
+                "type": "string",
+                "minLength": 1
+              },
+              "eligibility": {
+                "enum": [
+                  "ELIGIBLE",
+                  "INELIGIBLE",
+                  "CONDITIONAL",
+                  "UNKNOWN"
+                ]
+              },
+              "retrievedAt": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "limitations": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "quality": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "missing",
+            "unknown",
+            "unsupported",
+            "stale",
+            "conflicting"
+          ],
+          "properties": {
+            "missing": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "unknown": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "unsupported": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "stale": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "conflicting": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "sdeDecisionRequestAdapter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "adapterContractVersion",
+        "targetContractVersion",
+        "contextBundleRequestId",
+        "request"
+      ],
+      "properties": {
+        "adapterContractVersion": {
+          "const": "1.0.0"
+        },
+        "targetContractVersion": {
+          "const": "2.0.0"
+        },
+        "contextBundleRequestId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "request": {
+          "$ref": "https://samantha.invalid/sde/contracts/decision-request.v2.schema.json"
+        }
+      }
+    },
+    "snapshot": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "repository",
+        "branch",
+        "commitSha",
+        "capturedAt"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string",
+          "minLength": 1
+        },
+        "branch": {
+          "type": "string",
+          "minLength": 1
+        },
+        "commitSha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "capturedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "issue": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "code",
+        "message"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        },
+        "path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "conflictGroup": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "conflictId",
+        "claimIds",
+        "status"
+      ],
+      "properties": {
+        "conflictId": {
+          "type": "string"
+        },
+        "claimIds": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "status": {
+          "enum": [
+            "OPEN",
+            "UNDER_REVIEW",
+            "RESOLVED",
+            "NOT_COMPARABLE"
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "maxDepth",
+        "maxClaims",
+        "truncated"
+      ],
+      "properties": {
+        "maxDepth": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "maxClaims": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        },
+        "truncated": {
+          "type": "boolean"
+        },
+        "truncationReason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

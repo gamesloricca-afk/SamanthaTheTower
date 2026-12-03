@@ -222,3 +222,17 @@ At staging creation:
 ---
 
 **Current disposition:** STAGING ONLY — DOCUMENTATION-ONLY — NOT IMPLEMENTED — NOT INTEGRATED — NOT OPERATIONAL.
+
+
+## 13. Contract-test implementation — increment 1
+
+**Task ID:** `REC-INT-001-CTEST-001`  
+**Status:** committed to staging; CI result pending.
+
+Added JSON Schema contract definitions for SJI UAP Slice v1.0.0, GKB Retrieval Result v1.0.0, REL Traversal Result v1.0.0, Unified Context Bundle v1.0.0, SDE Decision Request Adapter v1.0.0, and shared types. Pinned snapshots of the GKB canonical claim schema and SDE Decision Request/Result v2.0.0 schemas are stored in `references/`; exact owner branch HEADs, paths and blob SHAs are recorded in `source-snapshots.json`.
+
+Synthetic fixtures and executable Node tests cover schema compilation, valid payloads, unsupported versions, raw account/save exclusion, REL seed/depth/result bounds, GKB no-results versus dependency failure, unknown-field/sourceRecord retention, conflict-group preservation without a winner, incoming-edge orientation, GKB/REL snapshot identity, native status retention, and SDE request compatibility.
+
+A staging-only GitHub Actions workflow runs the suite on relevant pushes to `TestAccount`. AJV dependencies are pinned.
+
+**Evidence boundary:** tests validate schemas and semantic expectations using synthetic fixtures and pinned schema snapshots only. They do not invoke live SJI/GKB/REL/SDE adapters, do not prove cross-module integration, and do not establish Runtime or Samantha operational readiness. Owner schema snapshots require deliberate refresh when upstream contracts change.
