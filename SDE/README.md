@@ -1,8 +1,8 @@
 # Strategic Decision Engine (SDE)
 
-**Status:** Implemented candidate; verification is limited to the standalone tests in this branch.  
-**Contract version:** 1.0.0  
-**Runtime:** Node.js >=20, ES Modules, Node built-in test runner. No third-party runtime dependency.
+**Status:** Implemented candidate; verification is limited to standalone tests in this branch.  
+**Active contract version:** 2.0.0 (v1 schemas retained as historical artifacts).  
+**Runtime:** Node.js >=20, ES Modules, Node built-in test runner.
 
 ## Responsibility and boundaries
 
@@ -10,24 +10,32 @@ SDE evaluates strategic alternatives using validated decision inputs. Ownership 
 - **SJI:** player account/save context and validation.
 - **GKB:** canonical universal game knowledge and provenance.
 - **REL:** relationship retrieval; may be absent or partial.
-- **SDE:** feasibility checks, structured comparison, calculation trace, risk/uncertainty handling, and recommendation/abstention.
+- **SDE:** feasibility checks, structured comparison, calculation trace, risk/uncertainty, sensitivity, and recommendation/abstention.
 - **SOP:** evidence, confidence, review, and operational governance.
 
 This implementation consumes a caller-supplied decision request. It does not parse account saves, query GKB, traverse REL, mutate canonical records, publish knowledge, or integrate with the Samantha runtime.
 
-## Safety and scoring policy
+## Safety and evaluation policy
 
-The initial policy intentionally defines **no numeric weights** and no cross-resource exchange rate. The nine framework criteria remain visible as separate dimensions. A scalar score or ranked winner is prohibited until a versioned, owner-approved weighting and normalization policy exists.
+The policy defines no numeric weights, no cross-resource exchange rate, and no scalar ranking. Nine framework criteria remain separate. Missing, unknown, conflicting, stale, and unsupported values are not zero or false. Resource costs retain original units. Benefits require a declared baseline and provenance. The engine abstains when constraints or evidence are insufficient.
 
-Unknown, missing, conflicting, stale, and unsupported values are not zero and are not false. Resource costs retain their original units. Benefits require a declared baseline and provenance. The engine abstains when constraints or evidence are insufficient.
+Confidence labels (High, Moderate, Low, Insufficient) are qualitative, not calibrated probabilities.
 
-Decision confidence uses the SOP categories: `High`, `Moderate`, `Low`, and `Insufficient`. These are supplied qualitative assessments, not calibrated probabilities.
+## Sensitivity analysis (v2)
+
+Optional one-factor-at-a-time analysis accepts caller-supplied low/base/high ranges only for an existing numeric input:
+- `benefit_expected`: must match one known benefit's baseline, expected base, and unit. Output includes low/base/high incremental benefit (expected minus baseline), break-even baseline, and whether the range reaches/crosses it.
+- `cost_amount`: must match one numeric cost amount and unit. Output reports low/base/high and range width in that same unit only.
+
+Ranges must be finite and ordered. Each assumption must include a source reference and caller-declared provenance status `verified` or `supported`. SDE validates the declared envelope and input alignment but does not fetch or independently authenticate source claims. Sensitivity requires complete context, validated account context, and sufficient verified/supported evidence; otherwise it is `not_computable`.
+
+Sensitivity is descriptive robustness analysis only. It does not assign weights, produce utility scores, rank alternatives, convert resources, infer probabilities, or alter feasibility/selection. A passing standalone suite does not establish upstream integration or Samantha operational acceptance.
 
 ## Layout
 
-- `contracts/`: JSON Schema request/result contracts.
+- `contracts/`: versioned JSON Schema request/result contracts; v1 retained, v2 active.
 - `policies/`: versioned evaluation policy.
-- `src/`: standalone validation, feasibility, evaluation, and output logic.
+- `src/`: validation, feasibility, evaluation, and sensitivity logic.
 - `tests/`: unit, contract, and regression tests.
 
 ## Run
@@ -43,8 +51,4 @@ import { evaluateDecision } from "./src/index.mjs";
 const result = evaluateDecision(request);
 ```
 
-The caller must validate and assemble account, knowledge, relationship, and evidence context before invoking SDE. The engine returns a deterministic result for identical JSON input and policy version.
-
-## Status semantics
-
-A passing standalone test suite does not establish SJI/GKB/REL integration, SOP approval, runtime integration, or Samantha operational acceptance.
+The caller must assemble and validate SJI/GKB/REL context before invoking SDE. Identical JSON input and policy version produce deterministic output.
