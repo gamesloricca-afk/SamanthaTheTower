@@ -296,3 +296,13 @@ After all P2 audit-recording commits:
 - MasterPrompt blob remains `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`.
 - Compare from pre-task AUDIT HEAD `475154a3dbaa300059a06ce9ae94064b1b228869` shows exactly four changed paths: P2 report, checkpoint, progress, changelog. Six commits ahead / zero behind; no other paths changed.
 - No GKB, TestAccount, or prototype branch ref changed. No merge.
+
+
+## P2 final post-validation ancestry snapshot — 2026-12-03T08:55:41.102Z
+
+Immediately before this final three-file audit-log refresh:
+- AUDIT HEAD: `ae1b81ad2c533a55efb4300e75e5a80533ae9ee0`.
+- GKB HEAD: `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- AUDIT vs GKB: DIVERGED, 114 ahead / 2,430 behind; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`.
+- Compare from P2 starting AUDIT HEAD `475154a3dbaa300059a06ce9ae94064b1b228869`: exactly four changed paths (P2 report and three project records), 9 commits ahead / 0 behind.
+- The three-file refresh records this snapshot only. Verify the resulting final AUDIT HEAD after the refresh. No GKB/TestAccount/prototype branch change or merge.
