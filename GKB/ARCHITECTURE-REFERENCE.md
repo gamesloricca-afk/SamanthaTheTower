@@ -2,11 +2,11 @@
 
 **Document:** GKB-ARCH-REF  
 **Version:** 1.0.0  
-**Map version:** 1.5.0  
+**Map version:** 1.6.0  
 **Repository:** gamesloricca-afk/SamanthaTheTower  
 **Reference branch:** `GKB`  
-**Inspection snapshot:** 2026-11-29  
-**Status:** Complete for the inspected repository snapshot; integration implementation remains at the statuses shown below.
+**Inspection snapshot:** 2026-12-03  
+**Status:** Reconciled against GKB HEAD `1d8827d7b86afe7e197e1cc251b61a1222bf662f`; integration implementation remains at the statuses shown below. Counts are tree inventory, not test-pass or evidence-quality claims.
 
 ## 1. Purpose and reading rules
 
@@ -41,6 +41,7 @@ Those systems retain ownership of their data. They connect through explicit GKB 
 | GKB | Universal game knowledge and canonical evidence | Central hub and canonical system of record | IMPLEMENTED |
 | TheTowerSDK | Its own game-data, knowledge, mechanics, and supported save-reading package | External pinned input; never a Samantha fork | IMPLEMENTED adapter set |
 | GRE | Source-code/metadata inspection evidence and source snapshots | Inbound evidence and candidate claims through staging/review | IMPLEMENTED adapter path; source workspace is on another branch |
+| REL | Bounded canonical relationship retrieval and traversal | Read-only relationship context over GKB records; must not mutate canonical claims | PROTOTYPE on separate branch; NOT INTEGRATED in GKB |
 | SJI | Account JSON parsing, extraction, validation, and UAP shaping | Account-owned system may read GKB mechanics; account facts stay outside GKB | PARTIAL / DESIGN_ONLY across inspected branches |
 | PAI | Player account profile and account-specific interpretation | Owns account state; may request universal GKB context | PLANNED / NOT_FOUND as a separate implementation in inspected GKB branch |
 | PPI | Player presets and configurations | Owns player configuration; may read GKB mechanics | PLANNED |
@@ -74,7 +75,7 @@ The inspected GKB branch contains these principal areas:
 | `GKB/GOVERNANCE/` | Conflict and source-origin governance |
 | `.github/workflows/` | GKB and GRE CI workflows |
 
-At the inspected tree snapshot there are **51 adapter modules, 15 schema files, 42 test files, 25 validation Markdown documents, and 6 workflows**. These are inventory counts, not test-pass counts.
+At GKB HEAD `1d8827d7b86afe7e197e1cc251b61a1222bf662f`, the complete repository tree contains **56 adapter modules, 15 schema files, 47 entries under `GKB/tests/` (46 executable test files plus one JSON fixture), 28 validation Markdown documents, and 39 workflow files**. Of the workflow filenames, 30 contain `publish`; that naming count is not a claim that all 30 perform a write. The runtime package declares 49 `test:*` scripts. These are inventory counts, not test-pass counts.
 
 ### Canonical domain coverage
 
@@ -101,14 +102,31 @@ The domain registry contains 20 domains:
 19. Game Version History
 20. Experimental and Community Knowledge
 
-The current canonical claim library is still an initial sample: **11 individual claim files across three populated domains**.
+The current canonical claim library contains **5,283 individual claim files across all 20 registered domains**. Counts below are derived from claim-file paths at the inspected GKB HEAD; they do not establish evidence completeness or verification status.
 
 | Canonical domain | Claim files |
 |---|---:|
-| game-fundamentals | 2 |
-| enemies | 5 |
-| economy-and-progression | 4 |
-| Other 17 registered domains | 0 |
+| battle-conditions | 36 |
+| bots | 39 |
+| cards-and-masteries | 171 |
+| combat-mechanics | 72 |
+| economy-and-progression | 63 |
+| enemies | 1407 |
+| experimental-and-community-knowledge | 27 |
+| formulas-and-calculations | 83 |
+| game-fundamentals | 2362 |
+| game-version-history | 11 |
+| guardians | 61 |
+| modules | 266 |
+| perks | 133 |
+| relics | 36 |
+| research | 296 |
+| strategies-and-build-interactions | 13 |
+| ultimate-weapons | 125 |
+| vault | 40 |
+| workshop | 12 |
+| workshop-enhancements | 30 |
+| **Total** | **5,283** |
 
 `GKB/domains/modules-unique.json` is a catalog, not a canonical claim. A registered domain is not automatically a populated or evidence-complete domain.
 
@@ -212,13 +230,13 @@ SOURCE
 | Integrity audit | `canonical-integrity-audit.mjs` | Read-only findings | Automatic repair or conflict resolution |
 | Retrieve | `canonical-search.mjs` | Canonical claims and conflict context | Staging data or an automatically chosen winner |
 
-The canonical publisher accepts supported SDK/GRE preview formats, requires a preserved source record and explicit APPROVE decision, validates schema/domain, prevents duplicate IDs and overwrites, and limits each batch to 25 claims. The publisher is the canonical write boundary.
+The canonical publisher accepts supported SDK/GRE preview formats, requires a preserved source record and explicit APPROVE decision, validates schema/domain, prevents duplicate IDs and overwrites, and limits each batch to 100 claims. The publisher is the canonical write boundary.
 
 Review decision and claim verification status are separate. APPROVE allows a candidate into a controlled preview; it does not mean VERIFIED.
 
 ## 7. Adapter responsibilities
 
-The 51 adapter modules in the inspected branch fall into these functional groups:
+The 56 adapter modules in the inspected branch fall into these functional groups:
 
 1. **SDK compatibility and inspection:** public exports, JSON exports, knowledge/data catalog shapes, mechanics API and function inventory, schema dialect, graph validation, wiki/contributions/charts inspection.
 2. **SDK staging and crosswalk:** claims, assertions, edges, contradictions, domain catalogs, identifier mapping, import manifest, catalog crosswalk, staging integrity, research/workshop and cards/masteries comparisons.
@@ -246,7 +264,7 @@ Findings are reported as ERROR, WARNING, or INFO. The audit does not edit claims
 
 The consolidated runner `npm run validate:gkb` runs the package's declared `test:*` scripts in deterministic order. The GKB PR Regression workflow uses Node 20, installs the pinned runtime dependencies, runs consolidated validation, generates GRE review packets, and executes origin/SDK checks.
 
-**CI baseline verified before this documentation update:** the GKB PR Regression, GRE Structural Metadata Inventory, and GKB Origin/SDK Compatibility workflows passed on pre-update GKB commit `c0bca86859a343abde5893ec65bdab81b083b927`. This is a baseline, not a test result for the documentation commit. Recheck the workflow runs after this map update.
+**Last verified CI baseline before this documentation reconciliation:** on GKB commit `1d8827d7b86afe7e197e1cc251b61a1222bf662f`, GKB PR Regression run `47059804883`, GRE Structural Metadata Inventory run `47059804857`, and GKB Origin and SDK Compatibility run `47059804832` completed SUCCESS. These runs predate the documentation commit described here. No test suite or workflow was run as part of this documentation-only update; current-head CI remains unverified until new runs complete.
 
 ## 9. Current canonical retrieval
 
@@ -265,13 +283,14 @@ Search returns matching claims, full provenance objects, conflict metadata, rela
 
 ### Relationship traversal is not yet integrated
 
-A separate branch, `gkb/canonical-relationship-traversal`, contains a read-only directed relationship traversal module and focused tests. It is **not present in the inspected GKB branch**. The branch implementation currently:
-- Starts from one claim ID.
-- Follows explicitly stored outgoing edges only.
-- Prevents revisiting nodes and reports missing targets/unsupported relationship types.
-- Supports a depth argument from 1 to 10.
+A separate branch, `gkb/canonical-relationship-traversal` (HEAD `ce3a07e68ae98cf4dd59937bca9777549a25143a`), contains a read-only directed relationship traversal module and focused tests. It is **not present in the inspected GKB branch**. Relative to GKB HEAD, the feature branch is diverged (7 commits ahead / 1,797 behind; four changed paths). The branch implementation currently:
+- Accepts one seed claim ID only.
+- Follows explicitly stored outgoing edges only; it does not implement incoming or both-direction lookup.
+- Uses a visited set for cycle protection and reports missing targets/unsupported relationship types.
+- Defaults `maxDepth` to 1 and accepts 1–10.
+- Returns a selected-field projection rather than the complete canonical record.
 
-It does not yet satisfy the full retrieval specification in REL: incoming plus outgoing lookup, multiple seed claims, default maximum depth 3, maximum 50 claims, and complete-record context still need reconciliation. Do not describe it as a GKB-branch capability until deliberately integrated and tested.
+It does not meet the MasterPrompt REL contract: 1–10 seeds, incoming/outgoing/both, default depth 3, maximum 50 claims, complete canonical records and provenance, conflict-group inclusion, and explicit truncation/limit reporting. A design specification exists at `TestAccount:REL/TECHNICAL-SPEC-04-RETRIEVAL-INTEGRATION-CONTRACT.md`; it is not an implementation. Do not describe the branch-only prototype as a GKB capability until deliberately reconciled, integrated, and tested.
 
 ## 10. External dependency and attribution
 
@@ -300,6 +319,7 @@ See [Integration Contracts](INTEGRATION-CONTRACTS.md) for the detailed input/out
 | TheTowerSDK 0.14.1 | Inbound | IMPLEMENTED adapter set |
 | GRE evidence | Inbound | IMPLEMENTED GKB staging/review path; source workspace resides on TestAccount |
 | Samantha retrieval | Outbound | PARTIAL CLI/module; no complete app-level contract |
+| REL | Outbound read-only traversal | PROTOTYPE on separate feature branch; NOT INTEGRATED in GKB |
 | SJI/PAI | Read GKB, keep account data separate | PARTIAL SJI artifacts; no GKB connector |
 | XLSX Reader | Inbound candidate | PARTIAL TestAccount prototype; no GKB adapter |
 | SCII | Inbound candidate | PLANNED / no artifact found |
@@ -311,11 +331,13 @@ See [Integration Contracts](INTEGRATION-CONTRACTS.md) for the detailed input/out
 ## 12. Branch and change-control boundary
 
 The inspected branch heads at the start of this map completion were:
-- `GKB`: `c0bca86859a343abde5893ec65bdab81b083b927`.
-- `TestAccount`: `9aa26fa60145256582d921592db1debbfc8d1d86`.
-- `main`: `92b822bc16bc290d4158ca420e228848f172e248`.
+- `GKB`: `1d8827d7b86afe7e197e1cc251b61a1222bf662f`.
+- `TestAccount`: `d1918c66c4a2d88656800515ef648124816680ec`.
+- `main`: `4cb2c1424cb4689ace1c8d4cba234181b45f7cd3`.
+- `AUDIT`: `44407c3b004c8e1d66342af41fd1c66224544aaa` (required governance/reference branch).
+- `gkb/canonical-relationship-traversal`: `ce3a07e68ae98cf4dd59937bca9777549a25143a` (branch-only prototype).
 
-GitHub comparison reports GKB and TestAccount are heavily diverged: 675 commits are on GKB and not TestAccount; 269 commits are on TestAccount and not GKB. The map update does not merge or reconcile these branches.
+GitHub comparison with GKB as base and TestAccount as head reports 2,424 commits on GKB not in TestAccount and 361 commits on TestAccount not in GKB; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. The branches remain diverged. The map update does not merge or reconcile them.
 
 Other GKB feature branches exist. In particular, relationship traversal is on its own branch and is not integrated into GKB. Keep branch-only code explicitly labelled until reconciled. Do not modify `main` without explicit authorization.
 
@@ -323,7 +345,7 @@ Other GKB feature branches exist. In particular, relationship traversal is on it
 
 The architecture map is complete for the inspected repository snapshot. The implementation roadmap remains open:
 
-1. **Canonical coverage:** grow the 11-claim seed library through small reviewed batches across the 20 domains.
+1. **Canonical quality and coverage:** assess provenance, evidence, version scope, conflicts, and quality across the 5,283 existing claims; do not equate populated storage with complete or verified knowledge.
 2. **Retrieval completeness:** preserve the full canonical claim record in search results, or explicitly version a complete retrieval envelope.
 3. **Relationship retrieval:** reconcile the branch-only traversal with REL limits and incoming/outgoing requirements, then integrate and test.
 4. **Branch reconciliation:** prepare a deliberate file/commit reconciliation plan for GKB and TestAccount; no blind merge.
@@ -333,7 +355,7 @@ The architecture map is complete for the inspected repository snapshot. The impl
 
 ## 14. Definition of map completion
 
-Map v1.5.0 is considered complete when:
+Map v1.6.0 is considered current for the inspected GKB snapshot when:
 - The inspected GKB repository structure and schemas are inventoried.
 - Canonical storage and the staging-to-publish lifecycle are documented.
 - Adapter, validation, runtime, and automation responsibilities are mapped.
