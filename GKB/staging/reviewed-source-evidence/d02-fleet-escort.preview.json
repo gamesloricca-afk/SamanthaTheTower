@@ -1,0 +1,159 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW",
+  "formatVersion": 1,
+  "sourceApprovedCount": 2,
+  "claims": [
+    {
+      "claimId": "CLM-D02-TOWERHUB-ESCORT-001",
+      "domain": "enemies",
+      "subject": "fleet.escortPackSize.towerhub-2026-07-29",
+      "claim": "Tower Hub reports that each Fleet enemy arrives alongside a randomly sized escort pack of approximately 10–14 enemies.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-03",
+      "provenance": [
+        {
+          "sourceType": "COMMUNITY",
+          "sourceName": "Tower Hub — Fleet Enemies",
+          "sourceReference": "https://www.tower-hub.com/wiki/enemy/fleet-enemies",
+          "sourceVersion": "Page last verified 2026-07-29",
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-12-03",
+          "evidence": "The Fleet Enemy Spawns section states that each Fleet arrives alongside a pack of matching escort enemies, with group size appearing as a random roll between 10 and 14.",
+          "limitations": [
+            "Community-maintained page; the range is preserved as Tower Hub's report, not independently verified live-game behavior.",
+            "The page describes an approximate random range, not a fixed escort count."
+          ]
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "Created from an explicitly reviewed external source evidence envelope.",
+        "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+        "Community-maintained page; the range is preserved as Tower Hub's report, not independently verified live-game behavior.",
+        "The page describes an approximate random range, not a fixed escort count."
+      ],
+      "sourceRecord": {
+        "sourceEvidenceEnvelope": {
+          "formatVersion": 1,
+          "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+          "source": {
+            "sourceType": "COMMUNITY",
+            "sourceName": "Tower Hub — Fleet Enemies",
+            "sourceReference": "https://www.tower-hub.com/wiki/enemy/fleet-enemies",
+            "sourceVersion": "Page last verified 2026-07-29",
+            "publicationDate": null,
+            "retrievedAt": "2026-12-03",
+            "evidence": "The Fleet Enemy Spawns section states that each Fleet arrives alongside a pack of matching escort enemies, with group size appearing as a random roll between 10 and 14.",
+            "limitations": [
+              "Community-maintained page; the range is preserved as Tower Hub's report, not independently verified live-game behavior.",
+              "The page describes an approximate random range, not a fixed escort count."
+            ]
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewedAt": "2026-12-03",
+          "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+          "canonical": {
+            "claimId": "CLM-D02-TOWERHUB-ESCORT-001",
+            "domain": "enemies",
+            "subject": "fleet.escortPackSize.towerhub-2026-07-29",
+            "claim": "Tower Hub reports that each Fleet enemy arrives alongside a randomly sized escort pack of approximately 10–14 enemies.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "applicableGameVersion": null,
+            "evidence": "The Fleet Enemy Spawns section states that each Fleet arrives alongside a pack of matching escort enemies, with group size appearing as a random roll between 10 and 14.",
+            "relatedClaims": [],
+            "relationships": [],
+            "limitations": [
+              "Community-maintained page; the range is preserved as Tower Hub's report, not independently verified live-game behavior.",
+              "The page describes an approximate random range, not a fixed escort count."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "claimId": "CLM-D02-TOWERHUB-ESCORT-002",
+      "domain": "enemies",
+      "subject": "fleet.escortCap.towerhub-2026-07-29",
+      "claim": "Tower Hub reports that since v28.3 Fleet escort packs use a separate cap, so a guaranteed Fleet group can raise the total enemy count above the normal limit.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-03",
+      "provenance": [
+        {
+          "sourceType": "COMMUNITY",
+          "sourceName": "Tower Hub — Fleet Enemies",
+          "sourceReference": "https://www.tower-hub.com/wiki/enemy/fleet-enemies",
+          "sourceVersion": "Page last verified 2026-07-29",
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-12-03",
+          "evidence": "The Fleet Enemy Spawns section says escort packs sit under their own separate cap since v28.3 and that the whole group is guaranteed to spawn and can push the total enemy count above the normal limit.",
+          "limitations": [
+            "This source statement concerns escort packs; it does not independently resolve whether the Fleet entity itself consumes a normal-cap slot.",
+            "Community-maintained page; preserved as a source-specific report."
+          ]
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "Created from an explicitly reviewed external source evidence envelope.",
+        "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+        "This source statement concerns escort packs; it does not independently resolve whether the Fleet entity itself consumes a normal-cap slot.",
+        "Community-maintained page; preserved as a source-specific report."
+      ],
+      "sourceRecord": {
+        "sourceEvidenceEnvelope": {
+          "formatVersion": 1,
+          "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+          "source": {
+            "sourceType": "COMMUNITY",
+            "sourceName": "Tower Hub — Fleet Enemies",
+            "sourceReference": "https://www.tower-hub.com/wiki/enemy/fleet-enemies",
+            "sourceVersion": "Page last verified 2026-07-29",
+            "publicationDate": null,
+            "retrievedAt": "2026-12-03",
+            "evidence": "The Fleet Enemy Spawns section says escort packs sit under their own separate cap since v28.3 and that the whole group is guaranteed to spawn and can push the total enemy count above the normal limit.",
+            "limitations": [
+              "This source statement concerns escort packs; it does not independently resolve whether the Fleet entity itself consumes a normal-cap slot.",
+              "Community-maintained page; preserved as a source-specific report."
+            ]
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewedAt": "2026-12-03",
+          "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+          "canonical": {
+            "claimId": "CLM-D02-TOWERHUB-ESCORT-002",
+            "domain": "enemies",
+            "subject": "fleet.escortCap.towerhub-2026-07-29",
+            "claim": "Tower Hub reports that since v28.3 Fleet escort packs use a separate cap, so a guaranteed Fleet group can raise the total enemy count above the normal limit.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "applicableGameVersion": null,
+            "evidence": "The Fleet Enemy Spawns section says escort packs sit under their own separate cap since v28.3 and that the whole group is guaranteed to spawn and can push the total enemy count above the normal limit.",
+            "relatedClaims": [],
+            "relationships": [],
+            "limitations": [
+              "This source statement concerns escort packs; it does not independently resolve whether the Fleet entity itself consumes a normal-cap slot.",
+              "Community-maintained page; preserved as a source-specific report."
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

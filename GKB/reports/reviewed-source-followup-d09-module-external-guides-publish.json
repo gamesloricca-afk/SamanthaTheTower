@@ -1,0 +1,60 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-03T05:01:43.198Z",
+  "previewFormat": "SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW",
+  "summary": {
+    "created": 2,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D09-TOWERSTATS-SLOT8-001",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-TOWERSTATS-SLOT8-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-TOWERSTATS-SLOT8-001",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.subEffectSlot8.unlockLevel.towerstats-2026-11-19",
+        "claim": "Towerstats reports that the eighth module sub-effect slot unlocks at module level 241 and requires an Ancestral module with at least three stars.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "43fb74998bb0fc93fd42422f51aaf1ca4981055e66082b91caee61234cf9f7d8"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 215
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D09-TOWERLOOP-MERGE-001",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-TOWERLOOP-MERGE-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-TOWERLOOP-MERGE-001",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "module.legendaryPlusToMythic.mergeRecipe.towerloop",
+        "claim": "TowerLoop's module merge table states that upgrading a Legendary+ naturally Epic unique module to Mythic consumes one additional Legendary+ module of the same type.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "f39fffec27d76d6b4c420404fc11ce4288f144731ea02449829b911d21aeeb02"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 31
+      }
+    }
+  ]
+}

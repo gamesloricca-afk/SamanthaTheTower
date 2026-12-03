@@ -1,0 +1,60 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-03T05:01:15.816Z",
+  "previewFormat": "SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW",
+  "summary": {
+    "created": 2,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D02-TOWERHUB-ESCORT-001",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-TOWERHUB-ESCORT-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-TOWERHUB-ESCORT-001",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "fleet.escortPackSize.towerhub-2026-07-29",
+        "claim": "Tower Hub reports that each Fleet enemy arrives alongside a randomly sized escort pack of approximately 10–14 enemies.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "807f4a69a8b2fd6603984e33394a41d6645c55de32610625cd8bcce733321161"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 174
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D02-TOWERHUB-ESCORT-002",
+      "domain": "enemies",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/enemies/claims/CLM-D02-TOWERHUB-ESCORT-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D02-TOWERHUB-ESCORT-002",
+        "domainCandidates": [
+          "enemies"
+        ],
+        "subject": "fleet.escortCap.towerhub-2026-07-29",
+        "claim": "Tower Hub reports that since v28.3 Fleet escort packs use a separate cap, so a guaranteed Fleet group can raise the total enemy count above the normal limit.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "enemies": "620955c1e65ef2a53b4d0b02816cb698c0936ca8d383c32b3da8ccf3add0c679"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 24
+      }
+    }
+  ]
+}

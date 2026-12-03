@@ -1,0 +1,60 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-03T05:02:29.097Z",
+  "previewFormat": "SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW",
+  "summary": {
+    "created": 2,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D20-TOWERHUB-ECHO-001",
+      "domain": "experimental-and-community-knowledge",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-TOWERHUB-ECHO-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D20-TOWERHUB-ECHO-001",
+        "domainCandidates": [
+          "experimental-and-community-knowledge"
+        ],
+        "subject": "dissonance.echo.crossTierCarry.towerhub-2026-07-29",
+        "claim": "Tower Hub describes Dissonance Echo as carrying a boost earned on one Tier over to other Tiers, with Echo bonuses stacking across Tiers; it reports a starting Echo of 0.5%.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "experimental-and-community-knowledge": "9332b83963b84e3dba256acef7c55f0db3a67a827c0d21fb3902c07ffdbb3ad9"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 22
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D20-TOWERHUB-BOOST-002",
+      "domain": "experimental-and-community-knowledge",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/experimental-and-community-knowledge/claims/CLM-D20-TOWERHUB-BOOST-002.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D20-TOWERHUB-BOOST-002",
+        "domainCandidates": [
+          "experimental-and-community-knowledge"
+        ],
+        "subject": "dissonance.boost.curveAndCaps.towerhub-2026-07-29",
+        "claim": "Tower Hub reports that Dissonant Boost reaches its cap at Wave 5,000: 5x for Attack, Defense, and Ultimate Weapons, and 3x for Utility; before the cap it describes a curve with exponent 1.75.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "experimental-and-community-knowledge": "698deb9cad7664d32ef58b9859b649638f6fca5199ddbbd4f2a01559bc11b8c2"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 4
+      }
+    }
+  ]
+}

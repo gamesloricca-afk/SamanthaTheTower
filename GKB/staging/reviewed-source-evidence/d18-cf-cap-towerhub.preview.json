@@ -1,0 +1,83 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW",
+  "formatVersion": 1,
+  "sourceApprovedCount": 1,
+  "claims": [
+    {
+      "claimId": "CLM-D18-TOWERHUB-CF-CAP-001",
+      "domain": "strategies-and-build-interactions",
+      "subject": "chronoField.speedReduction.hardCap.towerhub-2026-07-29",
+      "claim": "Tower Hub reports a 90% hard cap for Chrono Field speed reduction, including when Assist Module sub-effect bonuses are stacked.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-03",
+      "provenance": [
+        {
+          "sourceType": "COMMUNITY",
+          "sourceName": "Tower Hub — Sub-Module Effects",
+          "sourceReference": "https://www.tower-hub.com/wiki/module/sub-module-effects",
+          "sourceVersion": "Page last verified 2026-07-29",
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-12-03",
+          "evidence": "The page states Assist Module sub-effect bonuses do not break hard caps and explicitly lists 90% Chrono Field speed reduction among the caps.",
+          "limitations": [
+            "Community-maintained page; the cap is preserved as a source report.",
+            "The statement is scoped to the page's Assist Module sub-effect discussion and does not imply every slow source is otherwise additive."
+          ]
+        }
+      ],
+      "relatedClaims": [],
+      "relationships": [],
+      "limitations": [
+        "Created from an explicitly reviewed external source evidence envelope.",
+        "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+        "Community-maintained page; the cap is preserved as a source report.",
+        "The statement is scoped to the page's Assist Module sub-effect discussion and does not imply every slow source is otherwise additive."
+      ],
+      "sourceRecord": {
+        "sourceEvidenceEnvelope": {
+          "formatVersion": 1,
+          "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+          "source": {
+            "sourceType": "COMMUNITY",
+            "sourceName": "Tower Hub — Sub-Module Effects",
+            "sourceReference": "https://www.tower-hub.com/wiki/module/sub-module-effects",
+            "sourceVersion": "Page last verified 2026-07-29",
+            "publicationDate": null,
+            "retrievedAt": "2026-12-03",
+            "evidence": "The page states Assist Module sub-effect bonuses do not break hard caps and explicitly lists 90% Chrono Field speed reduction among the caps.",
+            "limitations": [
+              "Community-maintained page; the cap is preserved as a source report.",
+              "The statement is scoped to the page's Assist Module sub-effect discussion and does not imply every slow source is otherwise additive."
+            ]
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewedAt": "2026-12-03",
+          "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+          "canonical": {
+            "claimId": "CLM-D18-TOWERHUB-CF-CAP-001",
+            "domain": "strategies-and-build-interactions",
+            "subject": "chronoField.speedReduction.hardCap.towerhub-2026-07-29",
+            "claim": "Tower Hub reports a 90% hard cap for Chrono Field speed reduction, including when Assist Module sub-effect bonuses are stacked.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "EXTERNAL-UNVERIFIED",
+            "applicableGameVersion": null,
+            "evidence": "The page states Assist Module sub-effect bonuses do not break hard caps and explicitly lists 90% Chrono Field speed reduction among the caps.",
+            "relatedClaims": [],
+            "relationships": [],
+            "limitations": [
+              "Community-maintained page; the cap is preserved as a source report.",
+              "The statement is scoped to the page's Assist Module sub-effect discussion and does not imply every slow source is otherwise additive."
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

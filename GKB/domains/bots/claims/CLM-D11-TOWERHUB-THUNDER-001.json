@@ -1,0 +1,72 @@
+{
+  "claimId": "CLM-D11-TOWERHUB-THUNDER-001",
+  "domain": "bots",
+  "subject": "thunderBot.perStatUpgradeLevelCounts.towerhub-2026-07-29",
+  "claim": "Tower Hub reports Thunder Bot upgrade limits of 20 Duration levels, 15 Cooldown levels, 20 Linger levels, and 15 Range levels.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-03",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "Tower Hub — Thunder Bot",
+      "sourceReference": "https://www.tower-hub.com/wiki/bot/thunder-bot",
+      "sourceVersion": "Page last verified 2026-07-29",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-03",
+      "evidence": "The Duration section lists 20 levels; Cooldown lists 15; Linger lists 20; Range lists 15.",
+      "limitations": [
+        "Community-maintained page; limits are preserved as four separate stat-specific values, not a single aggregate level cap."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "Community-maintained page; limits are preserved as four separate stat-specific values, not a single aggregate level cap."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "Tower Hub — Thunder Bot",
+        "sourceReference": "https://www.tower-hub.com/wiki/bot/thunder-bot",
+        "sourceVersion": "Page last verified 2026-07-29",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-03",
+        "evidence": "The Duration section lists 20 levels; Cooldown lists 15; Linger lists 20; Range lists 15.",
+        "limitations": [
+          "Community-maintained page; limits are preserved as four separate stat-specific values, not a single aggregate level cap."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-03",
+      "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+      "canonical": {
+        "claimId": "CLM-D11-TOWERHUB-THUNDER-001",
+        "domain": "bots",
+        "subject": "thunderBot.perStatUpgradeLevelCounts.towerhub-2026-07-29",
+        "claim": "Tower Hub reports Thunder Bot upgrade limits of 20 Duration levels, 15 Cooldown levels, 20 Linger levels, and 15 Range levels.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The Duration section lists 20 levels; Cooldown lists 15; Linger lists 20; Range lists 15.",
+        "relatedClaims": [],
+        "relationships": [],
+        "limitations": [
+          "Community-maintained page; limits are preserved as four separate stat-specific values, not a single aggregate level cap."
+        ]
+      }
+    }
+  }
+}

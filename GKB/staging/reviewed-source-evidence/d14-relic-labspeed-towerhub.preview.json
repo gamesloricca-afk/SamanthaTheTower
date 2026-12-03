@@ -1,0 +1,107 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW",
+  "formatVersion": 1,
+  "sourceApprovedCount": 1,
+  "claims": [
+    {
+      "claimId": "CLM-D14-TOWERHUB-LABSPEED-001",
+      "domain": "relics",
+      "subject": "relic.labSpeed.totalPercent.towerhub-2026-07-29",
+      "claim": "Tower Hub's relic Total Bonuses table reports Lab Speed at 75%.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "CONFLICTING",
+      "applicableGameVersion": null,
+      "lastReviewedAt": "2026-12-03",
+      "provenance": [
+        {
+          "sourceType": "COMMUNITY",
+          "sourceName": "Tower Hub — Relics",
+          "sourceReference": "https://www.tower-hub.com/wiki/system/relics",
+          "sourceVersion": "Page last verified 2026-07-29",
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-12-03",
+          "evidence": "The Relics page's Total Bonuses table lists Lab Speed with a total of 75%.",
+          "limitations": [
+            "This is the Tower Hub total as displayed on its page last verified 2026-07-29.",
+            "The existing SDK 79% and 92% statements remain preserved as separate claims; this claim does not resolve the discrepancy."
+          ]
+        }
+      ],
+      "relatedClaims": [
+        "CLM-D14-SDK-023",
+        "CLM-D14-SDK-025"
+      ],
+      "relationships": [],
+      "limitations": [
+        "Created from an explicitly reviewed external source evidence envelope.",
+        "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+        "This is the Tower Hub total as displayed on its page last verified 2026-07-29.",
+        "The existing SDK 79% and 92% statements remain preserved as separate claims; this claim does not resolve the discrepancy."
+      ],
+      "sourceRecord": {
+        "sourceEvidenceEnvelope": {
+          "formatVersion": 1,
+          "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+          "source": {
+            "sourceType": "COMMUNITY",
+            "sourceName": "Tower Hub — Relics",
+            "sourceReference": "https://www.tower-hub.com/wiki/system/relics",
+            "sourceVersion": "Page last verified 2026-07-29",
+            "publicationDate": null,
+            "retrievedAt": "2026-12-03",
+            "evidence": "The Relics page's Total Bonuses table lists Lab Speed with a total of 75%.",
+            "limitations": [
+              "This is the Tower Hub total as displayed on its page last verified 2026-07-29.",
+              "The existing SDK 79% and 92% statements remain preserved as separate claims; this claim does not resolve the discrepancy."
+            ]
+          }
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewedAt": "2026-12-03",
+          "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+          "canonical": {
+            "claimId": "CLM-D14-TOWERHUB-LABSPEED-001",
+            "domain": "relics",
+            "subject": "relic.labSpeed.totalPercent.towerhub-2026-07-29",
+            "claim": "Tower Hub's relic Total Bonuses table reports Lab Speed at 75%.",
+            "classification": "OBJECTIVE",
+            "verificationStatus": "CONFLICTING",
+            "applicableGameVersion": null,
+            "evidence": "The Relics page's Total Bonuses table lists Lab Speed with a total of 75%.",
+            "relatedClaims": [
+              "CLM-D14-SDK-023",
+              "CLM-D14-SDK-025"
+            ],
+            "relationships": [],
+            "limitations": [
+              "This is the Tower Hub total as displayed on its page last verified 2026-07-29.",
+              "The existing SDK 79% and 92% statements remain preserved as separate claims; this claim does not resolve the discrepancy."
+            ],
+            "conflict": {
+              "conflictId": "GKB-CONFLICT-D14-RELIC-LABSPEED-TOTAL-001",
+              "relatedClaimIds": [
+                "CLM-D14-SDK-023",
+                "CLM-D14-SDK-025"
+              ],
+              "status": "OPEN",
+              "note": "Tower Hub reports 75%; the pinned SDK preserves a community-published 79% total and a code-origin template sum of 92%. All source-specific values remain open; no winner is selected."
+            }
+          }
+        }
+      },
+      "conflict": {
+        "conflictId": "GKB-CONFLICT-D14-RELIC-LABSPEED-TOTAL-001",
+        "relatedClaimIds": [
+          "CLM-D14-SDK-023",
+          "CLM-D14-SDK-025"
+        ],
+        "status": "OPEN",
+        "note": "Tower Hub reports 75%; the pinned SDK preserves a community-published 79% total and a code-origin template sum of 92%. All source-specific values remain open; no winner is selected."
+      }
+    }
+  ]
+}
