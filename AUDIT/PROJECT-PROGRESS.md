@@ -136,3 +136,10 @@ Task ID: `P2-REL-AUDIT-2026-12-03`.
 - AUDIT vs GKB: diverged, 111 ahead / 2,430 behind; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`.
 - TestAccount: `d1918c66c4a2d88656800515ef648124816680ec`; REL prototype: `ce3a07e68ae98cf4dd59937bca9777549a25143a`; MasterPrompt blob unchanged.
 - Compare from the P2 starting AUDIT HEAD shows exactly four changed paths (P2 report and three project records), six commits ahead / zero behind. No GKB/TestAccount/prototype ref changed; no merge.
+
+
+## P2 final post-validation ancestry snapshot — 2026-12-03T08:55:41.102Z
+
+- Immediately before the final audit-log refresh, AUDIT was `ae1b81ad2c533a55efb4300e75e5a80533ae9ee0`, GKB was `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- Branches diverged: 114 AUDIT ahead / 2,430 GKB ahead; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`.
+- From the P2 starting AUDIT HEAD, exactly four paths changed; 9 commits ahead / 0 behind. Final ref must be checked after this three-file log refresh.
