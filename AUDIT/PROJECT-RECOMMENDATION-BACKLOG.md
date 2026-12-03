@@ -268,16 +268,15 @@ Priority is a planning aid, not an approval.
 
 - **Category:** Required module implementation / strategic decision evaluation
 - **Priority:** P1 — URGENT
-- **Status:** PROPOSED
+- **Status:** IN_PROGRESS — standalone core implementation completed; remaining sensitivity and integration work is pending
 - **Origin:** MasterPrompt §§2.4, 4, 6 P4, 7–9; P4 SDE audit `AUDIT/P4-SDE-AUDIT-2026-12-03.md`; explicit user direction on 2026-12-03 that SDE must be completed promptly.
-- **Evidence:** P4 verified that SDE branch `34a6b43f9a1beb07322f695fb740116bd76905b6` contains only README variants and a draft framework; no executable source, formal input/output schema, tests, or runtime integration were found. Framework blob: `40536742b69275c38997d9431a892ab7399ba6d3`. GKB Integration Contracts classifies SDE as `DESIGN_ONLY`. SJI runtime and REL integration are also not verified.
-- **Recommendation:** Treat SDE completion as an urgent P4 project priority. Reconcile the framework with the current MasterPrompt architecture; define versioned input/output contracts; formalize criteria, weights, normalization, hard/soft constraints, missing-data and abstention behavior; define traceable cost/benefit and opportunity-cost calculations; define risk, uncertainty, evidence quality, confidence, and sensitivity; convert scenarios into deterministic fixtures; implement the evaluation core and adapters in stages; add unit, contract, regression, negative, boundary, malformed, stale/conflicting-data, and dependency-failure tests; then verify integration and a reproducible E2E recommendation.
+- **Evidence:** Initial P4 audit found SDE documentation-only at branch HEAD `34a6b43f9a1beb07322f695fb740116bd76905b6`. After separate explicit implementation authorization, SDE-IMPL-001 was implemented at `9cba8beac1d938824fe31c2cc65a9c453ce7853c`. GitHub Actions run `47105009351` succeeded; retrieved logs confirm 25 tests passed, 0 failed, 0 skipped. The SDE branch now contains versioned request/result schemas, Ajv validation, evaluation policy and standalone engine, feasibility checks, trace/abstention behavior, regression fixture, tests, README/framework updates, and CI workflow. AUDIT...SDE remains diverged (41 ahead / 135 behind; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`).
+- **Recommendation:** Preserve the completed standalone core. Close remaining work separately: implement sensitivity calculation; verify upstream GKB/SJI/REL contracts and adapters when those owners provide executable interfaces; then run integration and reproducible E2E acceptance. Do not introduce weighted scalar ranking until a numeric weighting policy is explicitly approved.
 - **Affected owner:** SDE owner branch; upstream dependencies include SJI validated account context, GKB canonical knowledge, REL relationship context, and SOP governance.
 - **Dependencies:** Human-approved input/output contract; evidence-backed account and knowledge interfaces; verified handling of absent/partial SJI or REL context; criteria/weight and calculation policy review. Do not fabricate cross-resource conversions or confidence values.
-- **Next action:** Prepare the detailed SDE implementation proposal, contract drafts, milestone plan, and test matrix for review. Start implementation only after explicit approval for the SDE owner-branch scope.
-- **Approval boundary:** This backlog entry records urgency and recommendation only. It does not authorize edits to SDE, implementation, schema/test creation, integration, publishing, or merge. Separate explicit user approval is required.
-- **Decision history:** 2026-12-03 — user directed that SDE must be completed promptly; urgency recorded as P1/URGENT.
-
+- **Next action:** Continue P5 SOP audit. Track sensitivity calculation and upstream adapter/integration/E2E work as separate follow-ups; do not repeat completed standalone implementation/tests absent a concrete regression or change.
+- **Approval boundary:** User approved SDE-IMPL-001 on branch `SDE`, including schemas, policy, source, tests, documentation, and commit, without merge. That authorization is consumed and does not authorize additional sensitivity work, adapters, runtime integration, publishing, canonical-data changes, or merge. Separate explicit scope/approval is required for further changes.
+- **Decision history:** 2026-12-03 — user directed urgent completion; priority recorded P1/URGENT. User then approved SDE-IMPL-001 standalone implementation on `SDE`; commit `9cba8beac1d938824fe31c2cc65a9c453ce7853c`. User separately approved updates to the four project records on `AUDIT`.
 ### REC-SOP-001 — Perform P5 SOP governance and implementation audit
 
 - **Category:** Governance / operational procedure
@@ -354,3 +353,16 @@ This backlog is a project recommendation register, not proof of Samantha operati
 |---|---|---|---|
 | 2026-12-03 | P4 SDE audit report and AUDIT project-record updates | APPROVED | User explicitly authorized the P4 report and updates to checkpoint, progress, changelog, and backlog on AUDIT only; user additionally directed that SDE must be completed promptly. This does not authorize SDE owner-branch implementation or integration. |
 | 2026-12-03 | REC-SDE-002 | PROPOSED — P1 / URGENT | Priority instruction recorded from user. Implementation, schema/test creation, integration, and merge still require separate explicit approval. |
+
+
+## SDE-IMPL-001 authorization and status update — 2026-12-03
+
+| Date | Item(s) | Decision | Evidence / scope |
+|---|---|---|---|
+| 2026-12-03 | SDE-IMPL-001 standalone implementation | APPROVED AND EXECUTED | User explicitly authorized schemas, policy, source code, tests, SDE documentation, and commit on branch `SDE`, without merge. Resulting commit `9cba8beac1d938824fe31c2cc65a9c453ce7853c`; standalone workflow run `47105009351` SUCCESS (25 passed, 0 failed, 0 skipped). Scope excludes merge, canonical GKB/SJI changes, Samantha runtime integration, and E2E acceptance. |
+| 2026-12-03 | AUDIT project-record update for SDE-IMPL-001 | APPROVED | User explicitly authorized updates to checkpoint, progress, changelog, and backlog on branch `AUDIT` only. |
+
+### REC-SDE-002 completion boundary
+
+- The standalone core portion of the urgent SDE work is implemented and CI-tested. The recommendation remains **IN_PROGRESS**, not COMPLETED, because sensitivity calculation and integration/adapters/E2E remain open.
+- Do not mark SDE fully implemented/verified or Samantha operational based on standalone CI.
