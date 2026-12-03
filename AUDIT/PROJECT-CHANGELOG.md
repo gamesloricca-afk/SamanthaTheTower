@@ -175,6 +175,8 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 
 ## 2026-12-03T19:26:00+07:00 — SDE-IMPL-001 standalone core implementation recorded
 
+- **Task ID:** `AUDIT-SDE-IMPL-RECORD-2026-12-03` (project-record update for `SDE-IMPL-001`).
+
 - SDE owner branch advanced to `9cba8beac1d938824fe31c2cc65a9c453ce7853c`; 17 implementation paths are present in the AUDIT...SDE comparison. Branches remain diverged (41 ahead / 135 behind); no merge.
 - GitHub Actions run `47105009351` / job `sde-tests`: SUCCESS. Retrieved job log confirms 25/25 tests passed, 0 failed, 0 skipped, Node.js 20.20.2.
 - Standalone core implements versioned schemas, Ajv validation, policy, evaluation/feasibility, abstention, traceability, deterministic tests, and CI. Sensitivity calculation remains unimplemented; no approved weighted scalar ranking exists.
