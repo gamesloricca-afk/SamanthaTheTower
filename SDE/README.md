@@ -27,7 +27,7 @@ Optional one-factor-at-a-time analysis accepts caller-supplied low/base/high ran
 - `benefit_expected`: must match one known benefit's baseline, expected base, and unit. Output includes low/base/high incremental benefit (expected minus baseline), break-even baseline, and whether the range reaches/crosses it.
 - `cost_amount`: must match one numeric cost amount and unit. Output reports low/base/high and range width in that same unit only.
 
-Ranges must be finite and ordered. Each assumption must include a source reference and caller-declared provenance status `verified` or `supported`. SDE validates the declared envelope and input alignment but does not fetch or independently authenticate source claims. Sensitivity requires complete context, validated account context, and sufficient verified/supported evidence; otherwise it is `not_computable`.
+Ranges must be finite and ordered. Each assumption must include a source reference and caller-declared provenance status `verified` or `supported`, matching an entry in the request's `evidence.sources` by both reference and status. SDE validates this in-request linkage but does not fetch or independently authenticate source claims. Sensitivity requires complete context, validated account context, and sufficient verified/supported evidence; otherwise it is `not_computable`.
 
 Sensitivity is descriptive robustness analysis only. It does not assign weights, produce utility scores, rank alternatives, convert resources, infer probabilities, or alter feasibility/selection. A passing standalone suite does not establish upstream integration or Samantha operational acceptance.
 
