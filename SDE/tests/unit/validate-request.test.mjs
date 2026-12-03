@@ -29,3 +29,9 @@ test("preserves unknown account fact payloads while validating its envelope", ()
   assert.deepEqual(validateRequest(withUnknown), []);
   assert.deepEqual(withUnknown.accountContext.facts[0].futureField, { raw: "preserve-me" });
 });
+
+test("cost entries require an explicit cost type and provenance slot", () => {
+  const bad = structuredClone(fixture);
+  bad.alternatives[0].costs = [{resource:"Stones",amount:10,unit:"Stones",costType:"direct"}];
+  assert.ok(validateRequest(bad).some(x => x.includes("provenance")));
+});
