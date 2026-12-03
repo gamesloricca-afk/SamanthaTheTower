@@ -143,3 +143,18 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 
 - Recounted the 16 registered items and corrected the status summary to 9 PROPOSED / 5 PLANNED / 1 UNDER_REVIEW / 1 BLOCKED.
 - No scope expansion: changes remain confined to the new backlog and AUDIT project records.
+
+
+---
+
+## 2026-12-03T18:33:11+07:00 — P3 SJI audit, protocol revision, and Sentry report relocation
+
+- **Task:** `P3-SJI-AUDIT-2026-12-03`.
+- **Authorization:** User explicitly approved Sentry report relocation, completion of `SJI_PROTOCOL.md` for manual-first/JSON/hybrid input, and P3 audit reporting.
+- **Sentry report:** Byte-identical destination already existed at `TestAccount-GRE-audit:reports/SENTRY_PROTOCOL_REPORT.md`, blob `3877021e19caa6fa6be69d164020cb14668fade4`. Deleted redundant source `SJI/SENTRY_PROTOCOL_REPORT (1) (1).md`; deletion commit `704f35369e4d4c7a71620d10e51c3527d775655d`. No destination branch commit was needed.
+- **SJI protocol:** Updated `SJI/SJI_PROTOCOL.md`; commit `743c73938735d08465c51f4fb20eacb8ca5c842b`; blob `4dd0643fd03d3299f28a81701e44673529ca30d1`. Defines manual-first discovery, JSON-first analysis, hybrid reconciliation, no-response behavior, provenance, version failures, and acceptance tests.
+- **P3 report:** `AUDIT/P3-SJI-AUDIT-2026-12-03.md`, commit `4338c7c33e3347f49859fc271392d048f00ff4c6`.
+- **Backlog:** `REC-SJI-001` completed for audit only; `REC-SJI-002` added for executable implementation as PROPOSED. Current 17 items: 10 PROPOSED / 4 PLANNED / 1 UNDER_REVIEW / 1 BLOCKED / 1 COMPLETED.
+- **Validation:** Exact destination/source blob match verified; deleted SJI path absent; updated protocol re-fetched and key sections verified. No executable test/CI run.
+- **Scope:** No code, schema, test, fixture, workflow, GKB canonical data, target GRE branch, or runtime changes; no merge or branch operation.
+- **Status:** P3 documentation/audit complete; SJI executable implementation remains missing/unverified; Samantha remains NOT OPERATIONAL.
