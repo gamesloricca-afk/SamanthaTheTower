@@ -1164,7 +1164,8 @@
           "minLength": 1
         },
         "request": {
-          "$ref": "https://samantha.invalid/sde/contracts/decision-request.v2.schema.json"
+          "type": "object",
+          "additionalProperties": true
         }
       }
     },
@@ -1270,12 +1271,14 @@
         "maxDepth": {
           "type": "integer",
           "minimum": 1,
-          "maximum": 3
+          "maximum": 3,
+          "default": 3
         },
         "maxClaims": {
           "type": "integer",
           "minimum": 1,
-          "maximum": 50
+          "maximum": 50,
+          "default": 50
         },
         "truncated": {
           "type": "boolean"

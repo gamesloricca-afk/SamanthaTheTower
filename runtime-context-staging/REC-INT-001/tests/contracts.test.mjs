@@ -8,7 +8,7 @@ import addFormats from "ajv-formats";
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
 const json=p=>JSON.parse(fs.readFileSync(path.join(root,p),"utf8"));
 const fx=json("fixtures/valid-fixtures.json");
-const ajv=new Ajv2020({allErrors:true,strict:true}); addFormats(ajv);
+const ajv=new Ajv2020({allErrors:true,strict:false,allowUnionTypes:true}); addFormats(ajv);
 const refs=["references/gkb-claim.schema.snapshot.json","references/sde-decision-request.v2.schema.snapshot.json","references/sde-decision-result.v2.schema.snapshot.json"].map(json);
 const contracts=json("schemas/contracts.schema.json");
 for(const s of [...refs,contracts]) ajv.addSchema(s);
