@@ -370,3 +370,41 @@ Immediately before this final three-file audit-log refresh:
 - **Validation:** repository refs, full MasterPrompt, SDE tree/framework, GKB integration contract, SJI protocol, commit history/status, and branch compare were re-fetched. No executable SDE tests or CI suite were available or run. No non-AUDIT file or branch changed.
 - **Status:** P4 audit/reporting COMPLETE. SDE implementation remains DOCUMENTATION-ONLY / NOT VERIFIED. Samantha remains NOT OPERATIONAL.
 - **Next:** prepare SDE implementation proposal/contracts/test matrix and seek separate approval for SDE owner-branch work; continue with P5 SOP audit. Keep SDE completion prioritized as urgent.
+
+
+---
+
+## AUDIT-SDE-IMPL-RECORD-2026-12-03 — SDE-IMPL-001 standalone implementation checkpoint
+
+**Recorded:** 2026-12-03T19:26:00+07:00  
+**Authorization:** User approved updates to checkpoint, progress, changelog, and recommendation backlog on `AUDIT` only.  
+**AUDIT HEAD before documentation writes:** `4fdbe857a22c0eb5f1e83ee5e69da78d1ef4fcc4`  
+**SDE HEAD verified:** `9cba8beac1d938824fe31c2cc65a9c453ce7853c`  
+**MasterPrompt blob:** `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5` (read in full).
+
+### Verified activity and evidence
+
+- Task: `SDE-IMPL-001`; SDE standalone core implementation was authorized separately and committed on branch `SDE` as `9cba8beac1d938824fe31c2cc65a9c453ce7853c` (`SDE-IMPL-001: require explicit resource provenance`).
+- AUDIT...SDE compare: diverged, 41 commits ahead / 135 behind; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`; 17 changed paths. No merge.
+- Workflow: `SDE Standalone Tests`, run `47105009351`, job `sde-tests`, SUCCESS. Retrieved logs: Node.js 20.20.2; 25 tests passed, 0 failed, 0 skipped.
+- Standalone deliverables: Draft 2020-12 input/output schemas, Ajv validator, versioned evaluation policy, evaluation/feasibility source, traceable result/abstention behavior, regression fixture, unit/contract tests, README/framework reconciliation, and GitHub Actions workflow.
+- Test coverage verified in logs includes contract/schema validation, unsupported versions, malformed/unknown fields, duplicate IDs, feasibility and unknown constraints, stale/conflicting context, deterministic results, non-mutation, unit preservation, opportunity cost, evidence/provenance-gated incremental benefit, and third-UW abstention.
+
+### Status and limitations
+
+- SDE standalone core: **IMPLEMENTED**; standalone CI: **PASS**.
+- Overall SDE: **PARTIAL**. Sensitivity analysis is not yet calculated. No approved numeric weighting policy exists; no weighted scalar winner is produced.
+- SJI runtime/parser, REL integration, GKB/SJI/REL adapters, Samantha runtime integration, and E2E acceptance are not established by this task.
+- Samantha: **NOT OPERATIONAL**; MasterPrompt §9 end-to-end criteria remain unmet.
+
+### Scope and integrity
+
+- This audit task writes only the four authorized project records on `AUDIT`.
+- No merge, GKB/SJI canonical-data mutation, publishing, Samantha runtime integration, or owner-branch changes are included in this reporting task.
+- The CI result applies only to the standalone SDE test workflow/run; it is not integration or operational evidence.
+
+### Next actions
+
+1. Continue P5 SOP audit under the MasterPrompt sequence.
+2. Track sensitivity calculation and upstream adapter/integration/E2E work as separate follow-ups with explicit scope/approval.
+3. Preserve the completed standalone test evidence and avoid repeating it without a concrete trigger.
