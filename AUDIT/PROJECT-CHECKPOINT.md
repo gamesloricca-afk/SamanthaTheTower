@@ -499,3 +499,18 @@ Immediately before this final three-file audit-log refresh:
 - **Status:** staging contract test suite **IMPLEMENTED — CI VERIFIED**; Runtime remains **NOT IMPLEMENTED / NOT INTEGRATED**; Samantha **NOT OPERATIONAL**.
 - **Next:** Project Owner review of contract semantics; any live adapter/Runtime implementation requires a separate explicit authorization and a fresh dependency/HEAD review.
 - **Detailed report:** `AUDIT/REC-INT-001-CTEST-001-IMPLEMENTATION-REPORT-2026-12-03.md`.
+
+
+## REC-INT-001-CTEST-002 — authorized correction started (2026-12-04T06:31:00+07:00)
+
+- **Task ID:** `REC-INT-001-CTEST-002`.
+- **Authorization:** Project Owner explicitly authorized corrections to `TestAccount/runtime-context-staging/REC-INT-001/`, including schemas, tests, workflow reproducibility, CI validation, and AUDIT reporting; no owner-branch changes, PR, or merge.
+- **Preflight:** re-read full `AUDIT/MasterPrompt.md` (blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`); verified AUDIT HEAD `dcc7ae198f71cb643d9c227253b4ff574bf8846a` and TestAccount HEAD `2bc9cb9ab294bc3f87c1d15819961c471d8a8e94` immediately before this record.
+- **Files reviewed:** CTEST-001 README, contract schema, synthetic fixtures, tests, package configuration, workflow and source snapshot manifest; prior CTEST-001 implementation report and REC-INT-001 design.
+- **Verified review findings:** SDE adapter envelope was validated but the embedded request payload was not actually checked against the pinned SDE v2 request schema; SJI field provenance was unstructured; Context Bundle quality status/evidence metadata were not required; GKB no-match/missing-data/dependency-failure/truncation distinctions were incomplete; REL tests checked synthetic output shape rather than a live traversal algorithm; workflow actions were tag-pinned and npm transitive dependencies were not fully pinned.
+- **Planned correction:** strict internal contract validation separated from compatibility-mode pinned upstream schema validation; explicit SDE v2 request validation; structured SJI field provenance; required Context Bundle quality/evidence metadata; explicit GKB outcome semantics; stronger REL output invariants; exact dependency overrides and immutable action commit references.
+- **Baseline:** TestAccount `2bc9cb9ab294bc3f87c1d15819961c471d8a8e94`; AUDIT `dcc7ae198f71cb643d9c227253b4ff574bf8846a`. Pinned GKB/SDE schema blob SHAs remain as recorded in `references/source-snapshots.json`; owner branches are read-only for this task.
+- **Status:** IN PROGRESS — preflight and review complete; implementation and CI pending.
+- **Validation:** no staging changes or tests have yet been made by CTEST-002 at this checkpoint.
+- **Next:** implement only the authorized TestAccount staging changes, run CI, verify exact changed paths, then append final evidence and commit SHA to AUDIT.
+- **Exclusions:** no live adapters, Runtime, canonical GKB data, SJI/SDE/REL/SOP owner branches, PR, merge, or production integration.
