@@ -125,3 +125,33 @@ Compared each existing temporary branch against GKB HEAD 1d8827d7b86afe7e197e1cc
 The 13 diverged branches still contain unique commit ranges; preserve them pending source/artifact and dependency disposition. The eight behind-only branches have zero branch-only commits relative to current GKB at this comparison time, but do not delete them until PR, workflow, and operational dependencies are conclusively checked. In particular, the historical report identified gkb/evidence-link-checker as a base for PRs #8 and #9; their current disposition remains UNKNOWN because PR search found no matches and direct listing was unavailable.
 
 Combined with the nine newly added branches, the current inventory contains 15 diverged non-core branches and 14 behind-only non-core branches, plus the six long-standing target branches and the required AUDIT branch. No branch action is authorized by this comparison.
+
+## P1 — GKB structural inventory and module implementation snapshot
+
+GKB HEAD inspected: 1d8827d7b86afe7e197e1cc251b61a1222bf662f. Recursive tree was complete (not truncated).
+
+Structural inventory:
+- GKB subtree: 6,342 entries = 6,149 files and 193 directories.
+- Main directories: GOVERNANCE, adapter, domains, reports, runtime, schema, sources, staging, tests, validation.
+- Canonical domain directories: 20.
+- Canonical claim JSON files: 5,283 across all 20 domains.
+- Largest current domains by claim-file count: game-fundamentals 2,362; enemies 1,407; research 296; modules 266; cards-and-masteries 171.
+- Staging: 514 files and 141 directories; reports: 188 files; adapter: 56 files; tests: 47 files; schema: 15 files; validation: 29 files.
+
+Verified documentation drift:
+1. GKB/README.md blob f5d47e5d9d82b42f6434c2b79465ec3d9a3db5ab, line 64, says domains are "not yet a populated canonical knowledge library". This is contradicted by 5,283 canonical claim JSON files across 20 domains.
+2. GKB/ARCHITECTURE-GUIDE.md blob 8ba81cef87a236889b84c1f3cca95327f0d7ac0f records a 2026-11-29 snapshot, old GKB head c0bca86859a343abde5893ec65bdab81b083b927, and 11 claims in 3 domains. It is not linked from GKB/README.md, which links ARCHITECTURE-REFERENCE.md instead.
+3. GKB/ARCHITECTURE-REFERENCE.md blob 209cb20c0c7b50ff3cfdacacf331df8028107c4a records a 2026-11-29 snapshot and still describes 11 claims across 3 domains.
+4. GKB/GKB-ARCHITECTURE-MAP.json blob 7398d74805fb9f2940b573b8e3e410eb468cd980 has snapshot date 2026-11-29, inspected GKB head c0bca86859a343abde5893ec65bdab81b083b927, and canonical claim count 11 across 3 populated domains. It is linked from GKB/README.md and is materially stale against current tree.
+5. GKB/INTEGRATION-CONTRACTS.md blob 4c83ba9a2ed29172fe97faf765542f79090be794 contains system status rows for GKB, SDK, GRE, Samantha runtime, SJI, SDE and SOP-related systems, but no REL row. REL is now a required module in AUDIT/MasterPrompt.md; contract coverage needs reconciliation.
+
+Module evidence snapshot:
+- GKB: canonical claim storage, SDK/GRE staging, publisher, retrieval, schemas and tests exist. Latest GKB CI for the approved move commit passed three workflows. This does not prove end-to-end Samantha operation.
+- SJI branch HEAD f9bd0d888f23308766d7135ed2fe1f1f834c1d2f contains only four root-level documentation files; no implementation source, schemas, or tests were present in its complete tree. SJI_PROTOCOL.md and README are documentation, not operational parser/validator evidence.
+- SDE branch HEAD 34a6b43f9a1beb07322f695fb740116bd76905b6 contains README files and SDE/STRATEGIC_DECISION_FRAMEWORK.md; the framework explicitly says Draft — Pending Owner Approval. No runtime source or tests were present in its complete tree.
+- SOP branch HEAD fc7486f07f05e21638c47c100d48b1fa161b307c contains README files and SOP/SOP-DA-001_v1.7.md; the SOP explicitly says Draft — Pending Project Owner Review and Approval. No executable implementation or tests were present in its complete tree.
+- No branch named REL exists in the current 36-branch inventory. GKB itself contains no relationship/traversal-named files. The separate gkb/canonical-relationship-traversal branch contains GKB/adapter/canonical-relationships.mjs and GKB/tests/canonical-relationships.test.mjs, but it is unmerged and must not be represented as integrated.
+- The unmerged relationship adapter supports one seed claim, outgoing stored directed edges only, default depth 1 (maximum 10), visited-set cycle protection, missing-target reporting, and provenance projection. It does not meet the AUDIT MasterPrompt REL contract: 1–10 seeds, incoming/outgoing/both, default depth 3, max 50 claims, full canonical records, and conflict-group support. Its tests exist, but no current passing CI evidence for that branch was established here.
+- SJI, SDE, and SOP README.md share the same blob SHA 537bc5ed3c054424df1c12c10747bd8f6f3f4c8a across their branches. Treat as shared generic documentation pending content/ownership review, not proof of implementation.
+
+Status: structural inventory complete; dependency/path audit and stale-document remediation plan remain incomplete. No GKB documentation or canonical data was modified in this phase.
