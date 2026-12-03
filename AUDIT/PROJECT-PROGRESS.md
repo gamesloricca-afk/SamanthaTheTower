@@ -12,11 +12,12 @@ Branch: AUDIT
 - Completed the user-approved single-file move in GKB. New GKB HEAD: 1d8827d7b86afe7e197e1cc251b61a1222bf662f. Original blob SHA preserved.
 - Verified destination present, source absent, and file content unchanged.
 
-## In progress
-- CI validation for the GKB move commit:
-  - Run 47059804832 — GKB Origin and SDK Compatibility Tests.
-  - Run 47059804857 — GRE Structural Metadata Inventory.
-  - Run 47059804883 — GKB PR Regression.
+## Completed validation
+- GKB Origin and SDK Compatibility Tests — run 47059804832 — SUCCESS.
+- GRE Structural Metadata Inventory — run 47059804857 — SUCCESS.
+- GKB PR Regression — run 47059804883 — SUCCESS.
+- All three runs tested GKB commit 1d8827d7b86afe7e197e1cc251b61a1222bf662f.
+- This validates these workflows only; it is not end-to-end Samantha acceptance.
 
 ## Blocked / unresolved
 - Current status of historical PR dependencies #8, #9, #18, #19 is UNKNOWN. Search returned no open PR matches, but direct PR listing endpoint returned 404; no conclusion about merge/closure is justified.
