@@ -1,0 +1,29 @@
+name: REC-INT-001 Contract Tests
+on:
+  push:
+    branches: [TestAccount]
+    paths:
+      - "runtime-context-staging/REC-INT-001/**"
+      - ".github/workflows/rec-int-001-contract-tests.yml"
+permissions:
+  contents: read
+jobs:
+  contract-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout staging commit
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - name: Install pinned validation dependencies
+        working-directory: runtime-context-staging/REC-INT-001
+        run: npm install --no-save --package-lock=false --ignore-scripts --no-audit --no-fund ajv@8.17.1 ajv-formats@3.0.1
+      - name: Run contract tests
+        working-directory: runtime-context-staging/REC-INT-001
+        run: npm test
