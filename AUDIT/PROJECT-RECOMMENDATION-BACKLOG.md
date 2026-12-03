@@ -225,18 +225,31 @@ Priority is a planning aid, not an approval.
 - **Next action:** Refresh branch inventory after PR dependency evidence is available.
 - **Approval boundary:** No branch deletion, rename, force update, or merge authorized.
 
-### REC-SJI-001 — Perform P3 SJI implementation and contract audit
+### REC-SJI-001 — Complete P3 SJI contract and implementation-readiness audit
 
 - **Category:** Module audit / account data integrity
 - **Priority:** P1
-- **Status:** PLANNED
+- **Status:** COMPLETED
 - **Origin:** MasterPrompt section 6 P3; P2 report and project checkpoint next-stage plan.
-- **Evidence:** Prior project records identify SJI audit as the next module phase after P2. Current status must be refreshed against the latest SJI owner branch before conclusions.
-- **Recommendation:** Audit UAP manifest, validator, schema/version handling, raw account preservation, unknown fields, unsupported-version status, validation tests, and runtime integration. Distinguish documentation from executable implementation.
+- **Evidence:** `AUDIT/P3-SJI-AUDIT-2026-12-03.md` verifies the SJI owner branch, protocol gaps, absence of executable parser/schema/tests/runtime in the inspected tree, and the authorized protocol revision. SJI protocol blob: `4dd0643fd03d3299f28a81701e44673529ca30d1`; final SJI HEAD at audit close: `743c73938735d08465c51f4fb20eacb8ca5c842b`.
+- **Recommendation:** P3 contract and implementation-readiness audit is complete. Executable SJI implementation remains a separate follow-up and is not implied complete.
 - **Affected owner:** SJI branch; project findings reported on AUDIT.
-- **Dependencies:** Verify current AUDIT and SJI HEAD; inspect current checkpoint and implementation tree.
-- **Next action:** Start P3 read-only audit and record REL-to-SJI dependencies where evidenced.
-- **Approval boundary:** Audit only unless a separate implementation scope is approved.
+- **Dependencies:** None for the audit/report completion. Implementation requires a versioned UAP contract and supported save-schema/version registry.
+- **Next action:** Track executable parser, schema registry, validator, manual/hybrid flow, provenance, isolation, tests, and runtime handoff under `REC-SJI-002`.
+- **Approval boundary:** This completion covers audit and the specifically authorized protocol document edit only; no executable implementation was authorized.
+
+### REC-SJI-002 — Implement SJI account ingestion and hybrid UAP runtime
+
+- **Category:** Module implementation / account data integrity
+- **Priority:** P1
+- **Status:** PROPOSED
+- **Origin:** P3 SJI audit, sections 5–8 and 11–12; updated `SJI/SJI_PROTOCOL.md`.
+- **Evidence:** P3 verified that the SJI branch contains protocol/documentation but no executable parser, validator, UAP schema/manifest, validation tests, or runtime handoff. The updated protocol now defines manual-first, JSON-first, and hybrid behavior, explicit unsupported-version outcomes, provenance, conflict handling, privacy, and acceptance tests.
+- **Recommendation:** Implement a versioned UAP schema and save-version registry; safe JSON parsing and extraction; raw/unknown-field preservation; field-level provenance; manual-first adaptive discovery; JSON/manual reconciliation; account isolation; validation and downstream handoff.
+- **Affected owner:** SJI branch; integration ownership to be verified before runtime wiring.
+- **Dependencies:** UAP schema/manifest, verified supported-save-format evidence, compatibility policy, and downstream context contract.
+- **Next action:** Prepare an implementation design and test matrix against the updated protocol; identify canonical save schemas and version evidence before coding.
+- **Approval boundary:** No parser/runtime/code/schema/test implementation is authorized by this backlog entry. A separate explicit scope approval is required.
 
 ### REC-SDE-001 — Perform P4 SDE contract and implementation audit
 
@@ -284,6 +297,7 @@ Priority is a planning aid, not an approval.
 | 2026-12-03 | Backlog creation | APPROVED | User explicitly instructed creation in the same branch. Authorization covers this backlog and the necessary AUDIT checkpoint/progress/changelog references only. |
 | 2026-12-03 | REC-REL-001–007 | PROPOSED | Recorded from P2 audit recommendations. No implementation approval inferred. |
 | 2026-12-03 | REC-GKB-001–003, REC-GOV-001–002, REC-SJI-001, REC-SDE-001, REC-SOP-001, REC-INT-001 | PROPOSED / PLANNED / BLOCKED as individually labelled | Carried forward from existing AUDIT evidence and MasterPrompt work sequence; no new implementation authorization. |
+| 2026-12-03 | Sentry report relocation, SJI protocol revision, P3 report | APPROVED | User explicitly authorized the Sentry report move to its appropriate owner branch, completion of `SJI_PROTOCOL.md` for manual-first/JSON/hybrid behavior, and P3 audit reporting. Scope excludes executable SJI implementation, GKB canonical changes, merges, and operational acceptance. |
 
 ## 7. Update protocol and minimum entry fields
 
@@ -305,15 +319,15 @@ When work starts or finishes, update the item and the relevant project checkpoin
 
 ## 8. Current backlog snapshot
 
-- Total registered items: **16**.
-- Proposed: **9**.
-- Planned: **5**.
+- Total registered items: **17**.
+- Proposed: **10**.
+- Planned: **4**.
 - Under review: **1**.
 - Blocked: **1**.
+- Completed: **1** (`REC-SJI-001`, audit task only).
 - Approved implementation items: **0**.
-- Completed items in this backlog: **0**.
 
-Counts describe this initial register only. They do not imply that the historical conversation archive has been fully mined.
+This current snapshot follows P3. It does not imply that the historical conversation archive has been fully mined. The SJI runtime implementation remains proposed under `REC-SJI-002`; the completed P3 audit is not implementation completion.
 
 ## 9. Operational note
 
