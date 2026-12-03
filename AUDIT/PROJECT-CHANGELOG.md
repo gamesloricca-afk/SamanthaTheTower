@@ -55,3 +55,17 @@
 ## 2026-12-03 — Final AUDIT ancestry check
 - AUDIT vs GKB: diverged; AUDIT 88 ahead / 2,424 behind; merge base bc9240b70a3d5763dbff05bf85694d16cc09e058; 45 changed paths.
 - AUDIT preserved; no merge performed.
+
+## 2026-12-03 — P1 GKB documentation reconciliation
+
+- **Task:** `P1-GKB-DOC-RECONCILIATION-2026-12-03`; user approved AUDIT project-document writes and documentation-only changes to five GKB files.
+- **AUDIT baseline:** `44407c3b004c8e1d66342af41fd1c66224544aaa`.
+- **GKB baseline / resulting HEAD:** `1d8827d7b86afe7e197e1cc251b61a1222bf662f` → `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- **GKB inventory:** 5,283 claims across 20 domains; 56 adapters; 15 schemas; 47 test-directory entries (46 executable tests + one fixture); 28 validation Markdown; 39 workflows (30 filenames contain publish); 49 test scripts.
+- **Corrections:** README population status; Guide/Reference snapshots, inventory, publisher limit and branch ancestry; architecture map regenerated from tree; REL status added to integration contracts.
+- **REL:** design specification on TestAccount; outgoing-only single-seed prototype and focused test on `gkb/canonical-relationship-traversal`; not integrated in GKB.
+- **Validation:** JSON parse, inventory/path arrays, disjoint adapter groups, publisher limit, REL status, stale factual-value scan, and exact five-path GKB diff passed.
+- **CI at last check:** runs `47068251218` and `47068251255` IN_PROGRESS; run `47068251211` SUCCESS. No local test suite run and no current CI pass claimed for in-progress runs.
+- **Out of scope unchanged:** canonical claims, adapter code, test code, schemas, workflow YAML, runtime, staging, main, merges.
+- **Next:** poll CI; finish remaining P1 dependency/path checks; continue P2 REL and P3–P5 audits.
+
