@@ -46,7 +46,7 @@ AUDIT advanced three documentation commits beyond prior checkpoint baseline `bd6
 
 GKB vs TestAccount (GKB base, TestAccount head): diverged; 2,424 commits are GKB-only and 361 are TestAccount-only; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. No merge was performed.
 
-AUDIT vs GKB after documentation update: diverged; 91 commits ahead / 2,424 behind, merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. Preserve branch separation.
+AUDIT vs final GKB documentation HEAD: diverged; 99 commits ahead / 2,430 behind, merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`, 46 changed paths. Preserve branch separation.
 
 GKB documentation change set: six commits ahead of pre-update GKB HEAD `1d8827d7b86afe7e197e1cc251b61a1222bf662f`, zero behind, and exactly five changed paths (the five approved documentation files). No other path was changed.
 
@@ -181,3 +181,8 @@ After the previous check, all three workflow runs associated with GKB documentat
 
 These workflow results validate the configured workflow jobs for this GKB commit. They do not establish that every individual test in all 49 package scripts ran unless the workflow job evidence shows it, and they do not establish REL integration or Samantha end-to-end operational acceptance. No local test suite was run.
 
+
+
+## 12. Final AUDIT ancestry refresh — 2026-12-03T08:41:56.162Z
+
+After the report/checkpoint/progress/changelog commits, current AUDIT HEAD is `9ee27da109dafec0504d0b8636ba24ddd77c93e4`. Compared with final GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760`, branches remain diverged: AUDIT is 99 commits ahead and 2,430 behind; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`; 46 changed paths. No merge or branch update was performed.
