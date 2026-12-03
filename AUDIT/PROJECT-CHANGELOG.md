@@ -51,3 +51,7 @@
 - Inspected complete SJI, SDE, and SOP branch trees: documentation-only; SDE and SOP documents remain drafts.
 - No REL branch or REL implementation in GKB. Unmerged relationship traversal branch is partial and does not satisfy the MasterPrompt REL contract.
 - Findings and evidence are recorded in PROJECT-CHECKPOINT.md. No GKB docs or canonical data changed.
+
+## 2026-12-03 — Final AUDIT ancestry check
+- AUDIT vs GKB: diverged; AUDIT 88 ahead / 2,424 behind; merge base bc9240b70a3d5763dbff05bf85694d16cc09e058; 45 changed paths.
+- AUDIT preserved; no merge performed.
