@@ -330,3 +330,23 @@ Immediately before this final three-file audit-log refresh:
 - The status snapshot was recounted and corrected: 9 PROPOSED, 5 PLANNED, 1 UNDER_REVIEW, 1 BLOCKED; zero approved implementation items and zero completed items.
 - Initial backlog creation commit: `743cb71a9b019f8dee8563cf757c9c2f87a677f5`; status-count correction commit: `a12cfdd5c8ae99ccd00a113885a5c7e8ed88116b`.
 - Project checkpoint/progress/changelog references were written on AUDIT. Final branch HEAD and exact changed-path comparison are to be confirmed by the post-write verification below.
+
+
+---
+
+## P3 SJI audit and authorized documentation work — 2026-12-03T18:33:11+07:00
+
+- **Task ID:** `P3-SJI-AUDIT-2026-12-03`.
+- **Authorization:** User explicitly authorized (1) relocating the Sentry Protocol Report to the appropriate owner branch, (2) completing `SJI_PROTOCOL.md` for manual-first, JSON-first, and hybrid account input with no-response behavior, and (3) writing the P3 SJI audit report.
+- **MasterPrompt:** Re-read in full; blob SHA `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`.
+- **Starting branch refs:** AUDIT `63a3966589247d17ca350dce74402df1e49aabd5`; SJI `f9bd0d888f23308766d7135ed2fe1f1f834c1d2f`; GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760`; TestAccount `d1918c66c4a2d88656800515ef648124816680ec`; TestAccount-GRE-audit `5400d8aeb965e619f0f8951997f36638c8fe9238`.
+- **SJI audit finding:** The inspected SJI tree was documentation-only: no parser, validator, UAP schema/manifest, test/fixture suite, or runtime integration was found. Prior `SJI_PROTOCOL.md` had conflicting activation/manual-input rules.
+- **Sentry relocation:** Original SJI path `SENTRY_PROTOCOL_REPORT (1) (1).md` had blob SHA `3877021e19caa6fa6be69d164020cb14668fade4`. The byte-identical report already existed at `TestAccount-GRE-audit:reports/SENTRY_PROTOCOL_REPORT.md` with the same SHA. Removed only the redundant misplaced SJI copy; deletion commit `704f35369e4d4c7a71620d10e51c3527d775655d`. Destination branch HEAD was unchanged; source path refetch returned 404 and destination refetch retained the exact blob. No merge.
+- **Branch ancestry:** SJI vs TestAccount-GRE-audit diverged; destination 347 commits ahead / SJI 1 ahead; merge base `66c6659c708160d218ae046735cc9c04bc4388cd`. No branch integration was attempted.
+- **SJI protocol:** Updated `SJI/SJI_PROTOCOL.md`; commit `743c73938735d08465c51f4fb20eacb8ca5c842b`; blob SHA `4dd0643fd03d3299f28a81701e44673529ca30d1`; final inspected SJI HEAD `743c73938735d08465c51f4fb20eacb8ca5c842b`. Protocol now defines normal mode, manual-first adaptive account discovery, JSON-first parsing/validation/initial analysis, both hybrid sequences, no-response/no-nag behavior, UAP states/provenance, unsupported-version outcomes, conflict handling, isolation/privacy, handoff, and acceptance tests.
+- **Audit report:** `AUDIT/P3-SJI-AUDIT-2026-12-03.md`, commit `4338c7c33e3347f49859fc271392d048f00ff4c6`.
+- **Backlog:** `REC-SJI-001` marked COMPLETED for the audit/readiness task only. Added `REC-SJI-002` for executable parser/schema/validator/manual-hybrid runtime implementation as PROPOSED, not approved. Current count: 17 total; 10 PROPOSED, 4 PLANNED, 1 UNDER_REVIEW, 1 BLOCKED, 1 COMPLETED; zero approved implementation items.
+- **Validation:** Re-fetched updated SJI protocol and destination report; verified blob SHAs and key protocol sections; verified removed SJI report path absent. Documentation checks only; no executable tests or CI run.
+- **Scope exclusions:** No parser/runtime, schema, tests, fixtures, GKB canonical data, GKB branch, GRE destination branch, workflow, REL, SDE, SOP, or integration files changed. No merge, branch deletion, force update, or operational acceptance.
+- **Status:** Sentry report relocation COMPLETED; SJI protocol documentation revision COMPLETED; P3 audit COMPLETED; SJI executable implementation MISSING/NOT VERIFIED. Samantha remains NOT OPERATIONAL.
+- **Next:** Define versioned UAP schema and supported save-version registry, then separately authorize and implement parser/validator/hybrid runtime with tests. Continue with P4 SDE audit after P3 checkpoint is recorded.
