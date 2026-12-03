@@ -45,3 +45,10 @@ Compared all nine branches added since the 2026-11-30 retirement audit against G
 - Preserve AUDIT; its unique diff includes domain 11–18 exports, TheTowerData SDK assets, workflows, and project instructions.
 - The integration branch contains 19 changed paths; the SDK extension contains 6. Review unique work before any disposition.
 - Behind-only is not deletion authorization. No branches were changed.
+
+## Historical temporary branch refresh
+- Compared all 21 temporary branches from the 2026-11-30 audit against GKB HEAD 1d8827d7b86afe7e197e1cc251b61a1222bf662f.
+- The same 13 branches remain diverged with unique commit ranges; their current behind counts have grown as GKB advanced.
+- The same 8 branches remain behind-only with zero unique commits relative to current GKB.
+- Combined with new branch comparisons, there are 15 diverged non-core branches and 14 behind-only non-core branches, plus six original target branches and AUDIT.
+- Do not delete branches: PR/dependency status remains inconclusive and the historical PR dependencies have not been verified as resolved.
