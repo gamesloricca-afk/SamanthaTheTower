@@ -69,3 +69,11 @@
 - **Out of scope unchanged:** canonical claims, adapter code, test code, schemas, workflow YAML, runtime, staging, main, merges.
 - **Next:** poll CI; finish remaining P1 dependency/path checks; continue P2 REL and P3–P5 audits.
 
+## 2026-12-03 — GKB documentation CI completion
+
+- GKB HEAD: `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- GKB PR Regression run `47068251218`: SUCCESS.
+- GKB Origin and SDK Compatibility Tests run `47068251255`: SUCCESS.
+- GRE Structural Metadata Inventory run `47068251211`: SUCCESS.
+- These workflow results validate the configured workflows for this commit only; they do not establish end-to-end Samantha acceptance or REL integration. No local test suite was run.
+
