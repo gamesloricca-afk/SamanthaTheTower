@@ -80,7 +80,7 @@ Comparison base: GKB HEAD 1d8827d7b86afe7e197e1cc251b61a1222bf662f. Counts below
 
 | Branch | Status | Ahead | Behind | Merge base | Disposition |
 |---|---:|---:|---:|---|---|
-| AUDIT | diverged | 79 | 2,424 | bc9240b70a3d5763dbff05bf85694d16cc09e058 | Preserve; required governance branch with unique audit instructions, domain source data, TheTowerData SDK preservation material, and workflows |
+| AUDIT | diverged | 88 | 2,424 | bc9240b70a3d5763dbff05bf85694d16cc09e058 | Preserve; required governance branch with unique audit instructions, domain source data, TheTowerData SDK preservation material, and workflows |
 | gkb/audit-validation-20261202 | behind | 0 | 166 | b8f35ecab21d7e4e0f3fa792f7ca38bdc25fa7a6 | No unique commits relative to GKB at comparison time; retirement candidate only after dependency/PR checks |
 | gkb/duplicate-subject-audit | behind | 0 | 1,065 | 340c42c1e78d37616abfc069925b87e8a4e84d7b | No unique commits relative to GKB at comparison time; retirement candidate only after dependency/PR checks |
 | gkb/enemy-subject-duplicate-review | behind | 0 | 1,061 | 1a71c532b30e5aed6d5a7af1d481fcb654348f8b | No unique commits relative to GKB at comparison time; retirement candidate only after dependency/PR checks |
@@ -155,3 +155,7 @@ Module evidence snapshot:
 - SJI, SDE, and SOP README.md share the same blob SHA 537bc5ed3c054424df1c12c10747bd8f6f3f4c8a across their branches. Treat as shared generic documentation pending content/ownership review, not proof of implementation.
 
 Status: structural inventory complete; dependency/path audit and stale-document remediation plan remain incomplete. No GKB documentation or canonical data was modified in this phase.
+
+## Latest AUDIT ancestry refresh
+
+After the project checkpoint/progress/changelog updates, AUDIT HEAD is bd60fb76965229730803984e40f018ccd608caf4. A fresh compare against GKB HEAD 1d8827d7b86afe7e197e1cc251b61a1222bf662f reports diverged, 88 commits ahead, 2,424 behind, merge base bc9240b70a3d5763dbff05bf85694d16cc09e058, and 45 changed paths. Preserve AUDIT; do not merge it into GKB.
