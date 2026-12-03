@@ -158,3 +158,16 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - **Validation:** Exact destination/source blob match verified; deleted SJI path absent; updated protocol re-fetched and key sections verified. No executable test/CI run.
 - **Scope:** No code, schema, test, fixture, workflow, GKB canonical data, target GRE branch, or runtime changes; no merge or branch operation.
 - **Status:** P3 documentation/audit complete; SJI executable implementation remains missing/unverified; Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-03 — P4 SDE audit and urgent implementation priority
+
+- **Task:** `P4-SDE-AUDIT-2026-12-03`; report `AUDIT/P4-SDE-AUDIT-2026-12-03.md`.
+- Re-read MasterPrompt and refreshed AUDIT baseline; inspected SDE branch/tree/framework, commit history/status, branch ancestry, GKB integration contract, and SJI protocol.
+- Verified SDE is documentation-only/draft with no executable engine, formal input/output schema, tests, or runtime integration. Formal criteria weights, normalization, cost/benefit model, uncertainty/confidence/risk model, and abstention rules remain missing.
+- GKB contract classifies SDE as `DESIGN_ONLY`; SJI runtime and REL integration are not verified.
+- User explicitly directed that SDE must be completed promptly. Recorded `REC-SDE-002` as P1/URGENT, while preserving the approval boundary: urgency does not authorize SDE owner-branch changes.
+- Marked `REC-SDE-001` complete for audit only; added urgent implementation recommendation `REC-SDE-002`. Updated AUDIT checkpoint and progress.
+- Commits: report `50a822dcfd76cc6c902da9aa70d7431cdff385d8`; backlog `1f354866e006d6e2c0bf99930649c9707e8a6616`; checkpoint `f1fabff8a9c9b11387c3ebd3b54ac82b8619358f`; progress `0e1f449bccea95eae7a0eaa33ce3f520974ca0bd`.
+- No SDE or other non-AUDIT branch, code, schema, test, workflow, integration, or canonical data was modified. No merge or test execution claimed.
+- Status: P4 audit complete; SDE implementation not complete; Samantha remains NOT OPERATIONAL. Next: prepare SDE implementation proposal under separate approval and continue P5 SOP audit.
