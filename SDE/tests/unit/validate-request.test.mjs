@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import { validateRequest } from "../../src/index.mjs";
-import fixture from "../fixtures/third-uw-request.json" with { type:"json" };
+const fixture = JSON.parse(fs.readFileSync(new URL("../fixtures/third-uw-request.json", import.meta.url), "utf8"));
 
 test("accepts a structurally valid supported request", () => assert.deepEqual(validateRequest(fixture), []));
 test("rejects unsupported schema and policy versions", () => {
