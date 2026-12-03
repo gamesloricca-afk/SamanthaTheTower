@@ -108,3 +108,23 @@ Compared all nine branches added since the 2026-11-30 retirement audit against G
 ## Final branch comparison clarification — 2026-12-03T08:44:44.496Z
 
 Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD `d1918c66c4a2d88656800515ef648124816680ec`: diverged, GKB-only 2,430 commits / TestAccount-only 361 commits; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. The Architecture Map's 2,424 / 361 comparison is tied to its explicitly recorded pre-documentation GKB snapshot `1d8827d7b86afe7e197e1cc251b61a1222bf662f`; it is not the final post-doc branch comparison.
+
+
+---
+
+## P2 — REL audit completed (2026-12-03T08:55:41.102Z)
+
+Task ID: `P2-REL-AUDIT-2026-12-03`.
+
+- Re-read MasterPrompt and inspected REL design documents on TestAccount, the relationship prototype and focused test on `gkb/canonical-relationship-traversal`, and canonical search implementation/tests on GKB.
+- Baselines: AUDIT `475154a3dbaa300059a06ce9ae94064b1b228869`; GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760`; TestAccount `d1918c66c4a2d88656800515ef648124816680ec`; prototype `ce3a07e68ae98cf4dd59937bca9777549a25143a`.
+- Prototype vs GKB: diverged, 7 ahead / 1,803 behind, merge base `63587c37ef31e250ec5532c25177a39691c9f565`; four changed paths. No merge.
+- REL-01–14 assessed. Prototype has outgoing directed traversal, depth guard, visited-set dedup/cycle protection, missing-target reporting, and focused tests. It lacks multi-seed, incoming/both, max-50 claim bound, conflict-group expansion, complete-record nodes, and truncation metadata. Its depth default/range (1 / 1–10) conflicts with the MasterPrompt contract (default/max 3).
+- REL-12 is only partially verified: SUPERSEDED records are not filtered by loader, but no explicit superseded test was inspected.
+- Prototype CI run `46175793764` completed SUCCESS; this does not demonstrate missing acceptance criteria or GKB integration.
+- Corrected a prior audit statement: current GKB canonical search spreads `...record`; regression tests assert that `sourceRecord` and an unknown top-level field survive. Related GKB documentation still contains stale projection-gap statements. Follow-up documented; no GKB docs changed.
+- No local test suite or end-to-end acceptance was run.
+- Report written: `AUDIT/P2-REL-AUDIT-2026-12-03.md`.
+- Updated checkpoint and this progress record. Changelog update follows.
+- Scope: AUDIT reporting only. No source code, tests, schemas, canonical data, GKB docs, TestAccount REL docs, workflows, runtime, or branch refs changed; no merge.
+- Next stage: P3 SJI audit, then P4 SDE, P5 SOP. Samantha remains NOT OPERATIONAL.
