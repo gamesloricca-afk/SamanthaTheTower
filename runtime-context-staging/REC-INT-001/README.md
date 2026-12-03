@@ -227,7 +227,7 @@ At staging creation:
 ## 13. Contract-test implementation — increment 1
 
 **Task ID:** `REC-INT-001-CTEST-001`  
-**Status:** committed to staging; CI result pending.
+**Status:** staging contract implementation committed; latest schema/test CI run passed 18/18 tests (run `47131263967`, commit `ef388fb1f57b8ade6966791a598d50c04437aff4`).
 
 Added JSON Schema contract definitions for SJI UAP Slice v1.0.0, GKB Retrieval Result v1.0.0, REL Traversal Result v1.0.0, Unified Context Bundle v1.0.0, SDE Decision Request Adapter v1.0.0, and shared types. Pinned snapshots of the GKB canonical claim schema and SDE Decision Request/Result v2.0.0 schemas are stored in `references/`; exact owner branch HEADs, paths and blob SHAs are recorded in `source-snapshots.json`.
 
@@ -239,3 +239,6 @@ A staging-only GitHub Actions workflow runs the suite on relevant pushes to `Tes
 
 
 **CI correction note:** the first workflow attempt exposed AJV strict-mode incompatibilities with the pinned owner schema snapshots. The test harness was adjusted to compile the external schemas in compatibility mode and to validate the SDE request independently against the pinned v2 schema. The initial failure is retained in the audit trail; the corrected run is the acceptance evidence.
+
+
+**Final CI evidence:** GitHub Actions run `47131263967` completed successfully on 2026-12-03; 18 tests passed, 0 failed. The tests cover schema compilation, positive/negative/boundary payloads, unknown major versions, malformed payloads, account-data exclusion, REL limits/missing targets/cycle-safe deduplicated representation, provenance/status retention, snapshot consistency, and SDE v2 schema compatibility. This remains synthetic contract validation, not live integration.
