@@ -93,3 +93,35 @@ Comparison base: GKB HEAD 1d8827d7b86afe7e197e1cc251b61a1222bf662f. Counts below
 The AUDIT comparison contains 45 changed paths, including top-level domain 11–18 JSON/Markdown exports, TheTowerData SDK preservation assets, workflow files, and the project audit files. The integration branch comparison contains 19 changed paths. The SDK catalog extension contains 6 changed paths. These unique commit ranges must not be discarded or merged without separate review and approval.
 
 No branch was deleted, merged, renamed, or force-updated by these comparisons.
+
+## Refresh of the 21 branches from the 2026-11-30 retirement audit
+
+Compared each existing temporary branch against GKB HEAD 1d8827d7b86afe7e197e1cc251b61a1222bf662f. Compare orientation: GKB is base, named branch is head.
+
+| Branch | Status | Ahead | Behind | Changed paths |
+|---|---:|---:|---:|---:|
+| TestAccount-GRE-audit | diverged | 348 | 2,424 | 300 |
+| gkb/canonical-integrity-audit | diverged | 11 | 1,780 | 4 |
+| gkb/canonical-relationship-traversal | diverged | 7 | 1,797 | 4 |
+| gkb/canonical-search-enhancements | diverged | 7 | 1,778 | 3 |
+| gkb/evidence-navigator-improvements | diverged | 12 | 1,779 | 6 |
+| gkb/full-gre-source-import-2026-11-29 | diverged | 21 | 1,705 | 21 |
+| gkb/gre-candidate-ci | diverged | 1 | 1,848 | 1 |
+| gkb/gre-review-provenance | diverged | 3 | 1,781 | 3 |
+| gkb/hybrid-review-automation | diverged | 5 | 1,849 | 5 |
+| gkb/knowledge-coverage-report | diverged | 6 | 1,791 | 5 |
+| gkb/xd-01-cross-domain-candidates | diverged | 4 | 1,604 | 3 |
+| gre-xd-candidate-integration-2026-11-29 | diverged | 15 | 1,604 | 14 |
+| phase3-completion | diverged | 23 | 2,087 | 28 |
+| gkb/architecture-map-2026-11-29 | behind | 0 | 1,759 | 0 |
+| gkb/canonical-source-provenance-management | behind | 0 | 1,769 | 0 |
+| gkb/evidence-link-checker | behind | 0 | 1,782 | 0 |
+| gkb/initial-knowledge-seed-2026-11-29 | behind | 0 | 1,762 | 0 |
+| gkb/review-batch1-followups-2026-11-29 | behind | 0 | 1,755 | 0 |
+| gkb/run-candidate-triage-in-ci-2 | behind | 0 | 1,842 | 0 |
+| gre-gkb-integration-design | behind | 0 | 1,935 | 0 |
+| gre-gkb-reconciled | behind | 0 | 1,921 | 0 |
+
+The 13 diverged branches still contain unique commit ranges; preserve them pending source/artifact and dependency disposition. The eight behind-only branches have zero branch-only commits relative to current GKB at this comparison time, but do not delete them until PR, workflow, and operational dependencies are conclusively checked. In particular, the historical report identified gkb/evidence-link-checker as a base for PRs #8 and #9; their current disposition remains UNKNOWN because PR search found no matches and direct listing was unavailable.
+
+Combined with the nine newly added branches, the current inventory contains 15 diverged non-core branches and 14 behind-only non-core branches, plus the six long-standing target branches and the required AUDIT branch. No branch action is authorized by this comparison.
