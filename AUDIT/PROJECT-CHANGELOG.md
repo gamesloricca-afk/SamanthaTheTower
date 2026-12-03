@@ -238,7 +238,7 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - **AUDIT HEAD before this reporting update:** `04c567074a5abd6f13ab3d8feebc0f28bc3f8a2f`.
 - **TestAccount HEAD before staging write:** `d1918c66c4a2d88656800515ef648124816680ec`.
 - **Staging artifact:** `TestAccount/runtime-context-staging/REC-INT-001/README.md`; created and re-fetched; content matched the intended document. Staging commit: `9431621897bfed3cef2c516f6aeff1ce534821bc`. TestAccount HEAD after write: `9431621897bfed3cef2c516f6aeff1ce534821bc`.
-- **Maintainer decision:** Project Owner is the Accountable Human Maintainer for Samantha Runtime / Context Orchestrator (user decision, 2026-12-03).
+- **Maintainer decision:** **ASSIGNED — Project Owner** is the Accountable Human Maintainer for Samantha Runtime / Context Orchestrator (user decision, 2026-12-03).
 - **Staging decision:** use existing `TestAccount` branch as a non-production staging area. The previous candidate `runtime/context-assembly` is not used for this staging task and was not created. This does not decide or create a future production/owner implementation branch.
 - **README scope:** purpose, logical ownership, included/excluded work, proposed versioned contract family, Context Bundle requirements, SJI/GKB/REL/SDE boundaries, runtime flow, test/acceptance matrix, known blockers, provenance, exit criteria and non-operational status.
 - **Changes intentionally excluded:** no module code/schema/test/adapter, canonical GKB data, raw account/save data, SJI implementation, REL owner branch, SDE implementation, SOP governance, workflow, PR, merge or publishing was changed.
