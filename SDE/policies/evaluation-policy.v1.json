@@ -1,0 +1,43 @@
+{
+  "policyVersion": "1.0.0",
+  "status": "initial_conservative_policy",
+  "selectionMode": "multidimensional_no_scalar_ranking",
+  "numericWeights": null,
+  "normalization": null,
+  "crossResourceConversion": "prohibited_without_approved_evidence",
+  "criteria": [
+    {"id":"account_fit","label":"Account Fit","direction":"contextual","weight":null},
+    {"id":"objective_fit","label":"Objective Fit","direction":"maximize_fit","weight":null},
+    {"id":"existing_synergy","label":"Existing Synergy","direction":"contextual","weight":null},
+    {"id":"resource_cost","label":"Resource Cost","direction":"minimize_cost_without_unit_mixing","weight":null},
+    {"id":"opportunity_cost","label":"Opportunity Cost","direction":"minimize_displacement_cost","weight":null},
+    {"id":"immediate_value","label":"Immediate Value","direction":"maximize_value","weight":null},
+    {"id":"long_term_value","label":"Long-Term Value","direction":"maximize_value","weight":null},
+    {"id":"reliability","label":"Reliability","direction":"maximize_evidence_support","weight":null},
+    {"id":"flexibility","label":"Flexibility","direction":"contextual","weight":null}
+  ],
+  "confidenceCategories": ["High","Moderate","Low","Insufficient"],
+  "abstentionConditions": [
+    "invalid_or_unsupported_contract_version",
+    "missing_objective",
+    "no_alternatives",
+    "unknown_or_conflicting_hard_constraint",
+    "no_feasible_alternative",
+    "incomplete_or_conflicting_material_context",
+    "insufficient_evidence_for_selection"
+  ],
+  "fieldSemantics": {
+    "missing": "not supplied; never interpret as zero",
+    "unknown": "explicitly not known; never interpret as false",
+    "conflicting": "unresolved competing values; preserve and do not silently select",
+    "stale": "historical or freshness-unverified; do not treat as current",
+    "unsupported": "outside supported contract or evidence boundary"
+  },
+  "calculationRules": [
+    "Keep each resource amount in its original unit.",
+    "Compare benefits only against an explicit baseline and declared formula.",
+    "Do not infer benefit values from qualitative labels.",
+    "Do not calculate probabilities without calibrated source data.",
+    "Do not emit scalar scores or ranked alternatives without a separately approved policy version."
+  ]
+}
