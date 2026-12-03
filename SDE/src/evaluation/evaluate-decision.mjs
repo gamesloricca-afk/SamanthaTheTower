@@ -9,7 +9,15 @@ const CRITERIA = [
 
 export function evaluateDecision(request) {
   const errors = validateRequest(request);
-  if (errors.length) return { schemaVersion:"1.0.0", requestId:request?.requestId ?? null, policyVersion:request?.policyVersion ?? null, status:"invalid_input", errors };
+  if (errors.length) return {
+    schemaVersion:"1.0.0", requestId:String(request?.requestId ?? "unknown"), policyVersion:String(request?.policyVersion ?? "unknown"),
+    status:"invalid_input", recommendation:null, objective:String(request?.objective?.description ?? ""),
+    inputs:{}, sources:[], accountContext:{}, alternatives:[], costBenefit:[], opportunityCost:[], riskAndUncertainty:[],
+    criteriaAndWeights:{criteria:CRITERIA.map(([id,label])=>({id,label})),weighting:"not_configured_no_scalar_score"},
+    confidence:"Insufficient", reasoning:["Input validation failed; no decision was evaluated."],
+    conditionsThatCouldChangeRecommendation:["Supply a request conforming to the supported input schema and policy version."],
+    calculationTrace:[{step:"input_validation",result:"failed",errors}], limitations:["No recommendation was produced from invalid input."], errors
+  };
   const evaluated = request.alternatives.map(alt => {
     const feasibility = checkFeasibility(alt, request.constraints);
     const criteria = CRITERIA.map(([id,label]) => {
