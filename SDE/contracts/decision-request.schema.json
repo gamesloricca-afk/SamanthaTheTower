@@ -4,84 +4,497 @@
   "title": "SDE Decision Request",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schemaVersion", "requestId", "policyVersion", "objective", "contextStatus", "accountContext", "alternatives", "constraints", "evidence"],
+  "required": [
+    "schemaVersion",
+    "requestId",
+    "policyVersion",
+    "objective",
+    "contextStatus",
+    "accountContext",
+    "alternatives",
+    "constraints",
+    "evidence"
+  ],
   "properties": {
-    "schemaVersion": { "const": "1.0.0" },
-    "requestId": { "type": "string", "minLength": 1 },
-    "policyVersion": { "const": "1.0.0" },
-    "objective": { "type": "object", "additionalProperties": false, "required": ["description"], "properties": {
-      "description": { "type": "string", "minLength": 1 },
-      "timeHorizon": { "type": ["string", "null"] },
-      "priorityContext": { "type": "array", "items": { "type": "string" } }
-    }},
-    "contextStatus": { "enum": ["complete", "partial", "missing", "conflicting", "unsupported", "stale"] },
-    "accountContext": { "type": "object", "additionalProperties": true, "required": ["owner", "status"], "properties": {
-      "owner": { "const": "SJI" },
-      "status": { "enum": ["validated", "partial", "missing", "conflicting", "unsupported", "stale"] },
-      "accountRef": { "type": ["string", "null"] },
-      "observedAt": { "type": ["string", "null"], "format": "date-time" },
-      "facts": { "type": "array", "items": { "type": "object", "required": ["field", "state"], "properties": {
-        "field": { "type": "string" },
-        "state": { "enum": ["known", "unknown", "missing", "conflicting", "stale", "unsupported"] },
-        "value": {},
-        "unit": { "type": ["string", "null"] },
-        "provenance": { "type": ["object", "null"] }
-      }}}
-    }},
-    "alternatives": { "type": "array", "minItems": 1, "items": { "type": "object", "additionalProperties": false, "required": ["id", "label", "constraintChecks", "criteria", "costs", "benefits", "risks"], "properties": {
-      "id": { "type": "string", "minLength": 1 },
-      "label": { "type": "string", "minLength": 1 },
-      "constraintChecks": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["constraintId", "status"], "properties": {
-        "constraintId": { "type": "string" },
-        "status": { "enum": ["pass", "fail", "unknown", "conflicting", "unsupported"] },
-        "evidenceRef": { "type": ["string", "null"] },
-        "note": { "type": ["string", "null"] }
-      }}},
-      "criteria": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["criterionId", "assessment"], "properties": {
-        "criterionId": { "enum": ["account_fit", "objective_fit", "existing_synergy", "resource_cost", "opportunity_cost", "immediate_value", "long_term_value", "reliability", "flexibility"] },
-        "assessment": { "enum": ["positive", "neutral", "negative", "unknown", "conflicting", "unsupported"] },
-        "detail": { "type": ["string", "null"] },
-        "value": {},
-        "unit": { "type": ["string", "null"] },
-        "evidenceRef": { "type": ["string", "null"] }
-      }}},
-      "costs": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["resource", "amount", "unit"], "properties": {
-        "resource": { "type": "string" },
-        "amount": { "type": ["number", "string", "null"] },
-        "unit": { "type": "string" },
-        "timeHorizon": { "type": ["string", "null"] },
-        "provenance": { "type": ["object", "null"] }
-      }}},
-      "benefits": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["metric", "state"], "properties": {
-        "metric": { "type": "string" },
-        "state": { "enum": ["known", "unknown", "conflicting", "unsupported"] },
-        "baseline": {},
-        "expected": {},
-        "unit": { "type": ["string", "null"] },
-        "formula": { "type": ["string", "null"] },
-        "provenance": { "type": ["object", "null"] }
-      }}},
-      "risks": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["description", "severity"], "properties": {
-        "description": { "type": "string" },
-        "severity": { "enum": ["low", "moderate", "high", "unknown"] },
-        "likelihood": { "enum": ["low", "moderate", "high", "unknown"] },
-        "evidenceRef": { "type": ["string", "null"] }
-      }}}
-    }}},
-    "constraints": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["id", "description", "hard"], "properties": {
-      "id": { "type": "string" },
-      "description": { "type": "string" },
-      "hard": { "type": "boolean" }
-    }}},
-    "evidence": { "type": "object", "additionalProperties": false, "required": ["status", "confidence", "sources"], "properties": {
-      "status": { "enum": ["verified", "supported", "source_reported", "unverified", "conflicting"] },
-      "confidence": { "enum": ["High", "Moderate", "Low", "Insufficient"] },
-      "sources": { "type": "array", "items": { "type": "object", "required": ["ref", "owner", "status"], "properties": {
-        "ref": { "type": "string" },
-        "owner": { "enum": ["GKB", "SJI", "REL", "external", "user"] },
-        "status": { "enum": ["verified", "supported", "source_reported", "unverified", "conflicting", "stale", "unsupported"] },
-        "retrievedAt": { "type": ["string", "null"], "format": "date-time" }
-      }}}
-    }}
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "requestId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policyVersion": {
+      "const": "1.0.0"
+    },
+    "objective": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "description"
+      ],
+      "properties": {
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timeHorizon": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "priorityContext": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "contextStatus": {
+      "enum": [
+        "complete",
+        "partial",
+        "missing",
+        "conflicting",
+        "unsupported",
+        "stale"
+      ]
+    },
+    "accountContext": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "owner",
+        "status"
+      ],
+      "properties": {
+        "owner": {
+          "const": "SJI"
+        },
+        "status": {
+          "enum": [
+            "validated",
+            "partial",
+            "missing",
+            "conflicting",
+            "unsupported",
+            "stale"
+          ]
+        },
+        "accountRef": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "observedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "field",
+              "state"
+            ],
+            "properties": {
+              "field": {
+                "type": "string"
+              },
+              "state": {
+                "enum": [
+                  "known",
+                  "unknown",
+                  "missing",
+                  "conflicting",
+                  "stale",
+                  "unsupported"
+                ]
+              },
+              "value": {},
+              "unit": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "provenance": {
+                "type": [
+                  "object",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "alternatives": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label",
+          "constraintChecks",
+          "criteria",
+          "costs",
+          "benefits",
+          "risks"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "constraintChecks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "constraintId",
+                "status"
+              ],
+              "properties": {
+                "constraintId": {
+                  "type": "string"
+                },
+                "status": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown",
+                    "conflicting",
+                    "unsupported"
+                  ]
+                },
+                "evidenceRef": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "note": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            }
+          },
+          "criteria": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "criterionId",
+                "assessment"
+              ],
+              "properties": {
+                "criterionId": {
+                  "enum": [
+                    "account_fit",
+                    "objective_fit",
+                    "existing_synergy",
+                    "resource_cost",
+                    "opportunity_cost",
+                    "immediate_value",
+                    "long_term_value",
+                    "reliability",
+                    "flexibility"
+                  ]
+                },
+                "assessment": {
+                  "enum": [
+                    "positive",
+                    "neutral",
+                    "negative",
+                    "unknown",
+                    "conflicting",
+                    "unsupported"
+                  ]
+                },
+                "detail": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "value": {},
+                "unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "evidenceRef": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            }
+          },
+          "costs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "resource",
+                "amount",
+                "unit"
+              ],
+              "properties": {
+                "resource": {
+                  "type": "string"
+                },
+                "amount": {
+                  "type": [
+                    "number",
+                    "string",
+                    "null"
+                  ]
+                },
+                "unit": {
+                  "type": "string"
+                },
+                "timeHorizon": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "provenance": {
+                  "type": [
+                    "object",
+                    "null"
+                  ]
+                },
+                "costType": {
+                  "enum": [
+                    "direct",
+                    "opportunity"
+                  ]
+                }
+              }
+            }
+          },
+          "benefits": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "metric",
+                "state"
+              ],
+              "properties": {
+                "metric": {
+                  "type": "string"
+                },
+                "state": {
+                  "enum": [
+                    "known",
+                    "unknown",
+                    "conflicting",
+                    "unsupported"
+                  ]
+                },
+                "baseline": {},
+                "expected": {},
+                "unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "formula": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "provenance": {
+                  "type": [
+                    "object",
+                    "null"
+                  ]
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "state": {
+                        "const": "known"
+                      }
+                    },
+                    "required": [
+                      "state"
+                    ]
+                  },
+                  "then": {
+                    "required": [
+                      "baseline",
+                      "expected",
+                      "unit"
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "risks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "description",
+                "severity"
+              ],
+              "properties": {
+                "description": {
+                  "type": "string"
+                },
+                "severity": {
+                  "enum": [
+                    "low",
+                    "moderate",
+                    "high",
+                    "unknown"
+                  ]
+                },
+                "likelihood": {
+                  "enum": [
+                    "low",
+                    "moderate",
+                    "high",
+                    "unknown"
+                  ]
+                },
+                "evidenceRef": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "description",
+          "hard"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "hard": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "confidence",
+        "sources"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "verified",
+            "supported",
+            "source_reported",
+            "unverified",
+            "conflicting"
+          ]
+        },
+        "confidence": {
+          "enum": [
+            "High",
+            "Moderate",
+            "Low",
+            "Insufficient"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "ref",
+              "owner",
+              "status"
+            ],
+            "properties": {
+              "ref": {
+                "type": "string"
+              },
+              "owner": {
+                "enum": [
+                  "GKB",
+                  "SJI",
+                  "REL",
+                  "external",
+                  "user"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "verified",
+                  "supported",
+                  "source_reported",
+                  "unverified",
+                  "conflicting",
+                  "stale",
+                  "unsupported"
+                ]
+              },
+              "retrievedAt": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date-time"
+              }
+            }
+          }
+        }
+      }
+    }
   }
 }
