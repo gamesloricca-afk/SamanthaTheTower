@@ -268,3 +268,6 @@ Corrections in this increment:
 
 
 **Second CI correction note (2026-12-04):** run `47229130062` identified two remaining strict-mode authoring issues: strictRequired checks excluded-property names within each `not` branch, and conditional `if` schemas need an explicit object type for nested `limits`. Both are now declared at the exact schema scopes. CI rerun pending.
+
+
+**Node 24-native action pinning:** the first passing run showed a deprecation warning because the immutable v4 action commits used Node 20 internally. The workflow now pins the Node 24-native immutable commits for `actions/checkout` v5 (`fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`) and `actions/setup-node` v6 (`249970729cb0ef3589644e2896645e5dc5ba9c38`). A final CI rerun is required for this workflow-only change.
