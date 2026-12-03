@@ -73,3 +73,23 @@ At the post-move refresh:
 - No branch was deleted or modified by this inventory.
 - Current PR search returned no matching PRs. The direct PR listing endpoint remained unavailable (404), so PR disposition is UNKNOWN; do not infer that historical PRs #8, #9, #18, and #19 were merged or closed.
 - Current heads: AUDIT 85561ff239913eaedb51a7842ee90785df103ad8; main 4cb2c1424cb4689ace1c8d4cba234181b45f7cd3; GKB 1d8827d7b86afe7e197e1cc251b61a1222bf662f.
+
+## Comparison of nine branches added since the historical retirement audit
+
+Comparison base: GKB HEAD 1d8827d7b86afe7e197e1cc251b61a1222bf662f. Counts below follow the compare API orientation with GKB as base and the named branch as head.
+
+| Branch | Status | Ahead | Behind | Merge base | Disposition |
+|---|---:|---:|---:|---|---|
+| AUDIT | diverged | 79 | 2,424 | bc9240b70a3d5763dbff05bf85694d16cc09e058 | Preserve; required governance branch with unique audit instructions, domain source data, TheTowerData SDK preservation material, and workflows |
+| gkb/audit-validation-20261202 | behind | 0 | 166 | b8f35ecab21d7e4e0f3fa792f7ca38bdc25fa7a6 | No unique commits relative to GKB at comparison time; retirement candidate only after dependency/PR checks |
+| gkb/duplicate-subject-audit | behind | 0 | 1,065 | 340c42c1e78d37616abfc069925b87e8a4e84d7b | No unique commits relative to GKB at comparison time; retirement candidate only after dependency/PR checks |
+| gkb/enemy-subject-duplicate-review | behind | 0 | 1,061 | 1a71c532b30e5aed6d5a7af1d481fcb654348f8b | No unique commits relative to GKB at comparison time; retirement candidate only after dependency/PR checks |
+| gkb/game-fundamentals-coin-bonus-provenance | behind | 0 | 1,013 | 613770880ac9f251f0f5dff9808330b39b9fed23 | No unique commits relative to GKB at comparison time; retirement candidate only after dependency/PR checks |
+| gkb/pre-ingestion-duplicate-guard | behind | 0 | 1,023 | 75fad7b14d51b9927d693740f3ccd9fe192c43a8 | No unique commits relative to GKB at comparison time; retirement candidate only after dependency/PR checks |
+| gkb/run-canonical-integrity-audit | behind | 0 | 1,063 | 7af33dd5ed88b6d632b438a0afb5a87e75192ccd | No unique commits relative to GKB at comparison time; retirement candidate only after dependency/PR checks |
+| integration/gre-sdk-gkb-pipeline | diverged | 51 | 1,012 | aa05bcaaf4e4898e5c95d1c6615a3d533e28d0d3 | Preserve pending review; unique ingestion workflow, adapters, integration contracts, crosswalk, tests, and registry changes |
+| sdk-catalog-ingestion-extension | diverged | 10 | 451 | 93e555572cf12414e10d40455ca9d998f7eb9a8f | Preserve pending review; unique controlled-import/normalizer changes, workflow, package, and tests |
+
+The AUDIT comparison contains 45 changed paths, including top-level domain 11–18 JSON/Markdown exports, TheTowerData SDK preservation assets, workflow files, and the project audit files. The integration branch comparison contains 19 changed paths. The SDK catalog extension contains 6 changed paths. These unique commit ranges must not be discarded or merged without separate review and approval.
+
+No branch was deleted, merged, renamed, or force-updated by these comparisons.
