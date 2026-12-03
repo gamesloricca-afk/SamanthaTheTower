@@ -137,3 +137,9 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Status and approval boundaries are explicit; recommendation registration does not authorize implementation.
 - Coverage is qualified: this is not yet a complete retrospective of all prior conversations.
 - No changes to non-AUDIT branches, code, tests, schemas, workflows, canonical data, or integration state.
+
+
+### Backlog validation correction
+
+- Recounted the 16 registered items and corrected the status summary to 9 PROPOSED / 5 PLANNED / 1 UNDER_REVIEW / 1 BLOCKED.
+- No scope expansion: changes remain confined to the new backlog and AUDIT project records.
