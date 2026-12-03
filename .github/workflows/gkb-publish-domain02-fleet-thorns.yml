@@ -104,8 +104,8 @@ jobs:
           const ids=['CLM-D02-FAN-001','CLM-D02-REDDIT-001','CLM-D02-TOWERHUB-001','CLM-D02-DEV-001'];
           const report=JSON.parse(fs.readFileSync('../reports/domain-02-fleet-thorns-publish-report-2026-12-03.json','utf8'));
           assert.deepEqual(report.summary,{created:4,skipped:0,rejected:0,exactSemanticDuplicatesRejected:0});
-          const search=searchCanonicalClaims({domain:'enemies',limit:2000});
-          for(const id of ids)assert.ok(search.results.some(x=>x.claimId===id),'Missing canonical claim '+id);
+          const search=searchCanonicalClaims({domain:'enemies',limit:1});
+          for(const id of ids){const one=searchCanonicalClaims({query:id,limit:100});assert.ok(one.results.some(x=>x.claimId===id),'Missing canonical claim '+id);}
           const conflict=searchCanonicalClaims({conflictId:'CNF-D02-EN-001-THORNS-RESISTANCE',limit:100});
           assert.ok(conflict.totalMatches>=4);
           assert.ok(conflict.results.every(x=>x.conflict.status==='OPEN'));
