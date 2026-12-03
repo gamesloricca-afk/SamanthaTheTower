@@ -44,7 +44,7 @@ Not authorized and not changed: canonical claim files, source registries, schema
 
 AUDIT advanced three documentation commits beyond prior checkpoint baseline `bd60fb76965229730803984e40f018ccd608caf4`; compare reported 3 ahead / 0 behind and only the three project audit files changed. AUDIT remains the required governance/reference branch.
 
-GKB vs TestAccount (GKB base, TestAccount head): diverged; 2,424 commits are GKB-only and 361 are TestAccount-only; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. No merge was performed.
+GKB vs TestAccount at final documentation HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` (GKB base, TestAccount head): diverged; 2,430 commits are GKB-only and 361 are TestAccount-only; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. The architecture-map inventory comparison is intentionally snapshotted at pre-documentation GKB HEAD `1d8827d7b86afe7e197e1cc251b61a1222bf662f` and therefore records 2,424 / 361. No merge was performed.
 
 AUDIT vs final GKB documentation HEAD at pre-close snapshot `55cb4a335ef37049614d858e7d244ddd6d1d94ac`: diverged; 103 commits ahead / 2,430 behind, merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`, 46 changed paths. This final audit-log update is one commit across four AUDIT files; recheck the resulting HEAD after commit.
 
@@ -186,3 +186,7 @@ These workflow results validate the configured workflow jobs for this GKB commit
 ## 12. Final AUDIT ancestry refresh — 2026-12-03T08:42:59.061Z
 
 Immediately before this final audit-log commit, AUDIT HEAD was `55cb4a335ef37049614d858e7d244ddd6d1d94ac`. Compared with GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760`, branches were diverged: AUDIT 103 commits ahead / 2,430 behind; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`; 46 changed paths. This final documentation commit advances AUDIT by one commit and changes only the four project audit documents. No merge or branch update was performed.
+
+## 13. Final GKB/TestAccount ancestry refresh — 2026-12-03T08:44:44.496Z
+
+Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` compared with TestAccount HEAD `d1918c66c4a2d88656800515ef648124816680ec`: diverged; GKB 2,430 commits ahead / TestAccount 361 commits ahead; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. The JSON map records the pre-documentation GKB baseline, so its 2,424 / 361 counts are a correct historical snapshot. No merge.

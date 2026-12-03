@@ -222,3 +222,8 @@ Current AUDIT HEAD: `9ee27da109dafec0504d0b8636ba24ddd77c93e4`. Compared with GK
 ## Pre-close ancestry snapshot — 2026-12-03T08:42:59.061Z
 
 Immediately before this final single-commit update, AUDIT HEAD was `55cb4a335ef37049614d858e7d244ddd6d1d94ac`. Compared with GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760`: diverged, 103 ahead / 2,430 behind; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`; 46 changed paths. This update writes only the four AUDIT documentation files in one commit; verify final HEAD after commit.
+
+
+## Final branch comparison clarification — 2026-12-03T08:44:44.496Z
+
+Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD `d1918c66c4a2d88656800515ef648124816680ec`: diverged, GKB-only 2,430 commits / TestAccount-only 361 commits; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. The Architecture Map's 2,424 / 361 comparison is tied to its explicitly recorded pre-documentation GKB snapshot `1d8827d7b86afe7e197e1cc251b61a1222bf662f`; it is not the final post-doc branch comparison.

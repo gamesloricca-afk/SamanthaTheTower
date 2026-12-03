@@ -103,3 +103,8 @@ Compared all nine branches added since the 2026-11-30 retirement audit against G
 - GKB: `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
 - Comparison: diverged; AUDIT 103 ahead / 2,430 behind; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`; 46 changed paths.
 - One final commit updates only the four audit documents; verify the resulting HEAD after commit.
+
+
+## Final branch comparison clarification — 2026-12-03T08:44:44.496Z
+
+Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD `d1918c66c4a2d88656800515ef648124816680ec`: diverged, GKB-only 2,430 commits / TestAccount-only 361 commits; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. The Architecture Map's 2,424 / 361 comparison is tied to its explicitly recorded pre-documentation GKB snapshot `1d8827d7b86afe7e197e1cc251b61a1222bf662f`; it is not the final post-doc branch comparison.
