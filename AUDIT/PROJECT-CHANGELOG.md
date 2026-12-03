@@ -19,3 +19,11 @@
 - GRE Structural Metadata Inventory: run 47059804857 — SUCCESS.
 - GKB PR Regression: run 47059804883 — SUCCESS.
 - Scope: these workflow results validate the moved-report commit only; they do not establish full module integration or operational acceptance.
+
+## 2026-12-03 — Branch inventory and PR-state refresh
+
+- Current branch count: 36; the historical 2026-11-30 audit listed 27.
+- All 27 historical branches remain present; nine additional names are recorded in PROJECT-CHECKPOINT.md.
+- AUDIT must be preserved as a required governance/reference branch; the historical six-branch retention set is stale.
+- Current PR search returned no matches; direct PR listing returned 404. Historical PR disposition remains UNKNOWN.
+- No branch was deleted, merged, or modified during this inventory.
