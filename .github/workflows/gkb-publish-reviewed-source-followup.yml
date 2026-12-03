@@ -96,8 +96,8 @@ jobs:
             execFileSync('npm', ['run','test:canonical-integrity-audit'], {stdio:'inherit'});
             const audit = auditCanonicalIntegrity();
             assert.equal(audit.summary.errors, 0, JSON.stringify(audit.findings.filter(x => x.severity === 'ERROR'), null, 2));
-            const search = searchCanonicalClaims({domain:item.domainId, limit:1000});
             for (const claim of claims) {
+              const search = searchCanonicalClaims({domain:item.domainId, query:claim.claimId, limit:10});
               assert.ok(search.results.some(result => result.claimId === claim.claimId),
                 'Published claim missing from canonical retrieval: ' + claim.claimId);
             }
@@ -109,7 +109,7 @@ jobs:
               status:'PUBLISHED_VALIDATED',
               created:report.summary.created,
               integrityErrors:audit.summary.errors,
-              canonicalDomainClaims:search.totalMatches
+              canonicalDomainClaims:searchCanonicalClaims({domain:item.domainId,limit:1}).totalMatches
             }));
           }
           NODE
