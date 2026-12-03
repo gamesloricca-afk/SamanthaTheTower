@@ -12,7 +12,7 @@
 
 Establish a separate project-level component named **Samantha Runtime / Context Orchestrator** as the logical owner of intent routing, cross-module orchestration, context assembly, cross-module validation, SDE request adaptation, request trace/replay, and response orchestration.
 
-This is a proposed logical ownership assignment, not a claim that a runtime exists. Repository inspection found no existing runtime/context-assembly implementation or runtime-named branch. The accountable human maintainer, implementation branch, and safe branch base are therefore **UNKNOWN / UNASSIGNED** and require Project Owner appointment. Candidate branch name `runtime/context-assembly` is only a proposal; it was not created.
+At initial design drafting, no Runtime implementation or runtime-named branch was found, and the human maintainer/implementation branch were unresolved. This was a design-time status only and is superseded by the Project Owner decision recorded below: Project Owner is assigned as Accountable Human Maintainer, and `TestAccount/runtime-context-staging/REC-INT-001/` is selected as the non-production staging location. This does not claim that Runtime exists or approve a production implementation branch.
 
 | Component | Data/logic ownership | Interface responsibility | Explicit non-ownership |
 |---|---|---|---|
@@ -24,7 +24,7 @@ This is a proposed logical ownership assignment, not a claim that a runtime exis
 | SOP | Operational evidence, freshness, review, approval, conflict and audit governance | Policy constraints for runtime | Runtime implementation or mechanics ownership |
 | Project Owner | Human governance and architecture approval | Appoint runtime maintainer/branch/base; accept contract and implementation scope | Implicit delegation of approval to a module |
 
-**Decision:** runtime/context assembly belongs to a distinct Samantha Runtime component, not GKB/SJI/REL/SDE. The logical owner is established in this design; the accountable human maintainer and branch remain unresolved and must be explicitly appointed. Project Owner retains final architecture, governance and implementation approval.
+**Decision:** runtime/context assembly belongs to a distinct Samantha Runtime component, not GKB/SJI/REL/SDE. The logical owner is accepted. Project Owner is assigned as Accountable Human Maintainer. The approved staging location for this task is `TestAccount/runtime-context-staging/REC-INT-001/`; a production implementation branch remains undecided. Project Owner retains final architecture, governance and implementation approval.
 
 ## 2. Verified baseline and evidence
 
@@ -262,7 +262,7 @@ No contract is IMPLEMENTED/VERIFIED until schemas and executable tests pass on i
 - Design v1.0.0: **ACCEPTED by Project Owner** (2026-12-03).
 - Logical owner Samantha Runtime / Context Orchestrator: **ACCEPTED** as a distinct project-level component.
 - Accountable human maintainer: **ASSIGNED — Project Owner** (2026-12-03).
-- Staging branch: **`TestAccount`**, folder `runtime-context-staging/REC-INT-001/`, created from pre-write HEAD `${testHead}`. This is staging only, not a production Runtime branch. The earlier `runtime/context-assembly` proposal is not used for this staging task and remains uncreated.
+- Staging branch: **`TestAccount`**, folder `runtime-context-staging/REC-INT-001/`, created from pre-write HEAD `d1918c66c4a2d88656800515ef648124816680ec`. This is staging only, not a production Runtime branch. The earlier `runtime/context-assembly` proposal is not used for this staging task and remains uncreated.
 - `REC-INT-001`: **DESIGN ACCEPTED — STAGING DOCUMENTED — IMPLEMENTATION NOT AUTHORIZED**. Project Owner is assigned as human maintainer; staging is on `TestAccount`. Production implementation branch and integration scope remain undecided.
 - Implementation authorization: **NOT GRANTED**. Design/ownership acceptance does not authorize schemas, code, tests, adapters, runtime, branch creation, PR, merge, SOP changes or canonical-data changes.
 - No module code/schema/test/adapter, runtime, branch, PR, merge, SOP or canonical-data change was performed.
@@ -292,7 +292,7 @@ No contract is IMPLEMENTED/VERIFIED until schemas and executable tests pass on i
 - **AUDIT HEAD before this reporting update:** `04c567074a5abd6f13ab3d8feebc0f28bc3f8a2f`.
 - **TestAccount HEAD before staging write:** `d1918c66c4a2d88656800515ef648124816680ec`.
 - **Staging artifact:** `TestAccount/runtime-context-staging/REC-INT-001/README.md`; created and re-fetched; content matched the intended document. Staging commit: `9431621897bfed3cef2c516f6aeff1ce534821bc`. TestAccount HEAD after write: `9431621897bfed3cef2c516f6aeff1ce534821bc`.
-- **Maintainer decision:** Project Owner is the Accountable Human Maintainer for Samantha Runtime / Context Orchestrator (user decision, 2026-12-03).
+- **Maintainer decision:** **ASSIGNED — Project Owner** is the Accountable Human Maintainer for Samantha Runtime / Context Orchestrator (user decision, 2026-12-03).
 - **Staging decision:** use existing `TestAccount` branch as a non-production staging area. The previous candidate `runtime/context-assembly` is not used for this staging task and was not created. This does not decide or create a future production/owner implementation branch.
 - **README scope:** purpose, logical ownership, included/excluded work, proposed versioned contract family, Context Bundle requirements, SJI/GKB/REL/SDE boundaries, runtime flow, test/acceptance matrix, known blockers, provenance, exit criteria and non-operational status.
 - **Changes intentionally excluded:** no module code/schema/test/adapter, canonical GKB data, raw account/save data, SJI implementation, REL owner branch, SDE implementation, SOP governance, workflow, PR, merge or publishing was changed.
@@ -301,3 +301,14 @@ No contract is IMPLEMENTED/VERIFIED until schemas and executable tests pass on i
 - **Status:** staging folder created; documentation-only; implementation not authorized; no integration evidence. Samantha remains **NOT OPERATIONAL**.
 - **Next:** if approved separately, define test fixtures and contract/schema implementation scope; recheck module HEADs/dependencies first. Keep all live module integration and E2E claims blocked until reproducible evidence exists.
 - **Timestamp note:** GitHub connector did not expose an exact operation clock time; date and timezone are recorded without inventing a minute/second value.
+
+
+## 11. Current governance status — superseding design-time open items
+
+The following decisions supersede the unresolved maintainer/branch statements in the original design draft and the earlier historical decision record:
+
+- **Accountable Human Maintainer:** ASSIGNED — Project Owner (2026-12-03).
+- **Staging branch/location:** `TestAccount/runtime-context-staging/REC-INT-001/`, created from TestAccount pre-write HEAD `d1918c66c4a2d88656800515ef648124816680ec`.
+- **Production Runtime branch:** NOT SELECTED. The former candidate `runtime/context-assembly` was not created and is not the staging branch.
+- **Implementation authorization:** NOT GRANTED. Only the documentation staging folder and the specified AUDIT reporting records were authorized.
+- **Current REC-INT-001 disposition:** DESIGN ACCEPTED — STAGING DOCUMENTED — IMPLEMENTATION NOT AUTHORIZED. Samantha remains NOT OPERATIONAL.
