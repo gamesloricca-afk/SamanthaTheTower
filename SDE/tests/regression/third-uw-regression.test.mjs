@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import { evaluateDecision } from "../../src/index.mjs";
-import fixture from "../fixtures/third-uw-request.json" with { type:"json" };
+const fixture = JSON.parse(fs.readFileSync(new URL("../fixtures/third-uw-request.json", import.meta.url), "utf8"));
 
 test("GT plus BH third-UW scenario does not assume unsupported mechanics or rank SM/PS/ILM", () => {
   const result=evaluateDecision(fixture);
