@@ -27,3 +27,24 @@ test("GKB and REL use the same immutable canonical snapshot",()=>{assert.equal(f
 test("partial and conflicting native statuses are not promoted",()=>{assert.equal(fx.bundle.accountSlice.status,"PARTIAL");assert.equal(fx.bundle.componentStatus.SJI,"PARTIAL");assert.equal(fx.bundle.knowledge.claims[0].record.verificationStatus,"CONFLICTING");assert.equal(fx.bundle.evidenceLedger[1].nativeStatus,"CONFLICTING");assert.equal(fx.bundle.evidenceLedger[1].eligibility,"UNKNOWN");});
 test("unknown bundle fields and unknown/zero/null/absent values remain distinct",()=>{const y=JSON.parse(JSON.stringify(fx.bundle));assert.deepEqual(y.extraUnknownBundleField,fx.bundle.extraUnknownBundleField);assert.equal(fx.sji.uap.research.Damage,"UNKNOWN");assert.equal(fx.sji.uap.workshop.Damage,0);assert.equal(Object.hasOwn(fx.sji.uap.emptyDomain,"emptyValue"),false);assert.equal(fx.sji.snapshot.gameVersion,null);});
 test("SDE adapter retains request identity and exact evidence ref/status",()=>{const r=fx.adapter.request;assert.equal(r.contextStatus,"partial");assert.equal(r.accountContext.status,"partial");assert.equal(r.evidence.status,"conflicting");assert.equal(r.evidence.sources[0].ref,fx.gkb.claims[0].claimId);assert.equal(r.evidence.sources[0].status,"conflicting");});
+
+test("REL output reports missing relationship targets explicitly",()=>{
+  assert.deepEqual(fx.rel.missingTargetIds,["claim:synthetic-missing-target"]);
+  assert.ok(fx.rel.warnings.some(w=>w.code==="MISSING_RELATIONSHIP_TARGET"));
+});
+test("REL cycle fixture keeps a bounded, deduplicated claim set",()=>{
+  const ids=fx.rel.claims.map(c=>c.claimId);
+  assert.equal(new Set(ids).size,ids.length);
+  assert.equal(fx.rel.edges.length,2);
+  assert.ok(fx.rel.edges.some(e=>e.fromClaimId==="claim:synthetic-uw"&&e.toClaimId==="claim:synthetic-bh-a"));
+  assert.ok(fx.rel.edges.some(e=>e.fromClaimId==="claim:synthetic-bh-a"&&e.toClaimId==="claim:synthetic-uw"));
+});
+test("malformed module payloads fail schema validation",()=>{
+  const bad=structuredClone(fx.sji);bad.uap=[];assert.equal(validate("sjiUapSlice")(bad),false);
+  const badGkb=structuredClone(fx.gkb);badGkb.producer="SJI";assert.equal(validate("gkbRetrievalResult")(badGkb),false);
+});
+test("REL accepts the ten-seed boundary and rejects eleven",()=>{
+  const x=structuredClone(fx.rel);x.seedClaimIds=Array.from({length:10},(_,i)=>"seed:"+i);
+  assert.equal(validate("relTraversalResult")(x),true);
+  x.seedClaimIds.push("seed:11");assert.equal(validate("relTraversalResult")(x),false);
+});
