@@ -119,3 +119,10 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Final P2 audit-recording diff from starting AUDIT HEAD `475154a3dbaa300059a06ce9ae94064b1b228869`: exactly four paths (P2 report, checkpoint, progress, changelog); six commits ahead / zero behind.
 - AUDIT vs GKB at ancestry check: diverged, 111 AUDIT-only / 2,430 GKB-only; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`.
 - GKB, TestAccount, and REL prototype branch heads unchanged. No merge or ref update.
+
+
+## 2026-12-03T08:55:41.102Z — P2 final post-validation ancestry snapshot
+
+- Immediately before this three-file audit-log refresh, AUDIT `ae1b81ad2c533a55efb4300e75e5a80533ae9ee0` vs GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760`: diverged, 114 / 2,430; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`.
+- P2 starting AUDIT HEAD `475154a3dbaa300059a06ce9ae94064b1b228869` to this snapshot: exactly four changed paths, 9 commits ahead / 0 behind.
+- Verify final AUDIT ref after this log update; no non-AUDIT branch was changed.
