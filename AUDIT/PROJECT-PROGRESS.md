@@ -183,3 +183,17 @@ Task ID: `P2-REL-AUDIT-2026-12-03`.
 - No GKB canonical data, GKB branch, TestAccount-GRE-audit branch, schemas, tests, workflows, runtime, REL/SDE/SOP, or merges were changed.
 - **Current result:** P3 audit and authorized documentation work complete. SJI remains DOCUMENTATION-ONLY / NOT VERIFIED pending schema, parser, validator, tests, isolation, and runtime handoff.
 - **Next:** P4 SDE audit; SJI executable work requires separate approval. Samantha remains NOT OPERATIONAL.
+
+
+## P4 — SDE audit completed; implementation elevated to urgent priority — 2026-12-03
+
+- **Task:** `P4-SDE-AUDIT-2026-12-03`; report: `AUDIT/P4-SDE-AUDIT-2026-12-03.md`.
+- **Verified refs:** AUDIT baseline `276aad79feb3f2767c39b88eb6eb9ae5f3faaa11`; SDE HEAD `34a6b43f9a1beb07322f695fb740116bd76905b6`; SDE framework blob `40536742b69275c38997d9431a892ab7399ba6d3`; GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760`; SJI `743c73938735d08465c51f4fb20eacb8ca5c842b`.
+- **Finding:** SDE is documentation-only/draft. No executable engine, formal input/output schema, test suite, or runtime integration was found. Criteria are qualitative; weights, normalization, formal cost/benefit and opportunity-cost calculations, risk/uncertainty/confidence models, and abstention behavior are not defined as executable contracts.
+- **Dependencies:** SJI runtime and REL integration remain unverified; GKB Integration Contracts marks SDE `DESIGN_ONLY`. SDE must not claim upstream data or E2E capability before verification.
+- **User direction:** SDE must be completed promptly. Recorded as P1/URGENT in `REC-SDE-002`; this is a priority directive, not approval to edit the SDE branch or begin implementation.
+- **Completed:** P4 read-only investigation and AUDIT report; backlog item `REC-SDE-001` closed for audit only; `REC-SDE-002` added as proposed urgent implementation work.
+- **Not completed:** SDE implementation, contracts, schemas, tests, integration, and E2E validation.
+- **Validation:** Full MasterPrompt and relevant SDE/GKB/SJI artifacts re-fetched; SDE complete tree and branch ancestry checked. No SDE tests/CI run; no non-AUDIT branch changed.
+- **Commits:** P4 report `50a822dcfd76cc6c902da9aa70d7431cdff385d8`; backlog `1f354866e006d6e2c0bf99930649c9707e8a6616`; checkpoint `f1fabff8a9c9b11387c3ebd3b54ac82b8619358f`.
+- **Next:** prepare SDE implementation plan and contract/test proposals for separate approval; proceed to P5 SOP audit. Samantha remains NOT OPERATIONAL.
