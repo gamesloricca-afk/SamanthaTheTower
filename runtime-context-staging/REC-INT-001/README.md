@@ -1,0 +1,224 @@
+# REC-INT-001 — Samantha Runtime / Context Assembly Staging
+
+**Status:** STAGING / DOCUMENTATION-ONLY  
+**Task ID:** `REC-INT-001-STAGING-001`  
+**Created:** 2026-12-03 (WIB; exact operation time not exposed by GitHub connector)  
+**Logical owner:** Samantha Runtime / Context Orchestrator  
+**Accountable human maintainer:** Project Owner  
+**Staging branch:** `TestAccount`  
+**Staging base HEAD before this file was added:** `d1918c66c4a2d88656800515ef648124816680ec`  
+**Governance reference:** `AUDIT` branch, `AUDIT/MasterPrompt.md` blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`
+
+---
+
+## 1. Purpose
+
+This folder is an isolated, non-production staging area for preparing and testing the design of Samantha's project-level **Runtime / Context Orchestrator**. It records the accepted REC-INT-001 design and provides a controlled location for subsequent contract and test work when separately authorized.
+
+This is a staging location on the existing `TestAccount` branch. It does **not** create or designate a production/runtime owner branch, and it does not change the ownership of GKB, SJI, REL, SDE, or SOP.
+
+## 2. Governance and source of truth
+
+Apply the current `AUDIT/AUDIT/MasterPrompt.md` requirements from branch `AUDIT`. In a conflict, the current MasterPrompt takes precedence over legacy documentation on `TestAccount`.
+
+The accepted logical boundaries are:
+
+| Component | Ownership |
+|---|---|
+| Samantha Runtime / Context Orchestrator | Intent routing, orchestration, context assembly, cross-module contract/version/freshness/conflict checks, SDE request adaptation, trace/replay and response orchestration |
+| GKB | Universal canonical game knowledge, claims, provenance, evidence and conflict records |
+| SJI | Player save/account data, parsing/validation and Unified Account Profile (UAP) |
+| REL | Bounded relationship traversal over GKB identities; does not own canonical claim content |
+| SDE | Decision evaluation using caller-supplied, validated request context |
+| SOP | Governance, evidence/review/approval and operational procedures |
+| Project Owner / Human Maintainer | Accountable human technical maintenance and final project-level approvals |
+
+The Project Owner has accepted the REC-INT-001 design and appointed the Project Owner as Accountable Human Maintainer. The decision to stage this work on `TestAccount` is explicit for this staging task.
+
+## 3. Scope of this staging area
+
+### Included
+
+- Design and interface-contract review.
+- Draft contract schemas and examples, if separately authorized.
+- Context Bundle validation/test fixtures, if separately authorized.
+- Runtime orchestration test planning.
+- Mock/stub-based contract tests that do not claim live module integration.
+- Documentation of test results, assumptions, unknowns, conflicts, blockers and provenance.
+- Trace/replay design that excludes credentials and personal identifiers.
+
+### Excluded
+
+- Production Runtime implementation or deployment.
+- Changes to GKB canonical claims, source registries, staging/publishing queues or publisher.
+- Changes to SJI raw account/save data or account records.
+- Changes to REL canonical relationships or owner-branch implementation.
+- Changes to SDE owner-branch implementation or policies.
+- SOP governance changes or approval.
+- Cross-branch merge, cherry-pick, branch creation, PR or publishing.
+- Any claim that the modules are integrated or Samantha is operational.
+
+No player save JSON, account credentials, tokens, or direct personal identifiers should be copied into this folder. Use synthetic/minimized fixtures only.
+
+## 4. Proposed contract family
+
+The design proposes independently versioned contracts; these are design targets, not evidence that schemas or executable adapters already exist.
+
+| Contract | Proposed initial version | Producer → consumer |
+|---|---:|---|
+| SJI UAP Slice | 1.0.0 | SJI → Runtime |
+| GKB Retrieval Result | 1.0.0 | GKB → Runtime |
+| REL Traversal Result | 1.0.0 | REL → Runtime |
+| Unified Context Bundle | 1.0.0 | Runtime → SDE adapter |
+| SDE Decision Request Adapter | 1.0.0 | Runtime → SDE v2.0.0 |
+| SDE Decision Result | 2.0.0 | SDE → Runtime |
+
+Each payload must identify its contract/schema version. Unknown major versions must fail explicitly. Unknown fields must be preserved or reported, not silently discarded. Native module statuses and provenance must remain traceable.
+
+## 5. Context Bundle design requirements
+
+The proposed bundle is a transport envelope assembled by Runtime. It is not a replacement for module-owned records.
+
+It should include:
+
+- Request identity, intent, objective and required-module routing.
+- Runtime/policy version and each module contract version.
+- Module snapshot identities (branch/commit or equivalent immutable source snapshot).
+- Component status for SJI, GKB and REL, including not-requested, success, partial, missing, conflicting, stale, unsupported and failed states as applicable.
+- Evidence ledger with owner, record reference, native status, eligibility mapping, retrieval/observation timestamps, applicable game version, source/SDK versions, conflicts and limitations.
+- Explicit quality, missing/unknown/unsupported/stale/conflicting lists.
+- Correlation ID and bounded trace metadata.
+
+Preserve these distinctions: missing vs unknown vs zero vs empty; invalid vs unsupported; user-reported vs validated; observedAt vs retrievedAt; source version vs game version vs SDK version vs contract version.
+
+### Data ownership and privacy
+
+- Raw save/account JSON remains owned by SJI.
+- Runtime receives only the minimum relevant UAP field slice.
+- Account references are opaque and request/account scoped.
+- No credentials, tokens, or direct personal identifiers in bundle traces or audit documentation.
+- GKB/REL retrieval is read-only from Runtime; no route to canonical publisher.
+
+## 6. Module-specific contract expectations
+
+### SJI
+
+- Supports manual-first, JSON-first and hybrid account input paths under one logical UAP.
+- Preserves raw source, unknown fields, per-field provenance, validation state, timestamps, game/save schema version and conflicts.
+- Structural validation of account fields must not be represented as proof of a game mechanic.
+- Unknown or unsupported versions remain explicit; no guessed compatibility.
+
+### GKB
+
+- Retrieval must return canonical claims only, not staging/review candidates or unpublished previews.
+- Return full canonical records, including `sourceRecord`, provenance, conflict/supersession metadata and unknown top-level fields, or a separately versioned lossless projection with declared preservation guarantees.
+- Distinguish no match, missing data, dependency failure and truncation.
+- Runtime access is read-only.
+
+### REL
+
+- 1–10 unique seed claim IDs.
+- Direction: `incoming`, `outgoing`, `both`; no inferred reverse edges.
+- Default depth 3; maximum 50 claims by default, with bounded configuration.
+- Deterministic deduplication and cycle protection.
+- Preserve edge direction, provenance, canonical node identity and conflict groups.
+- Report missing targets, unsupported relationships and truncation.
+- Never rewrite GKB claims or their statuses.
+
+### SDE adapter
+
+- Convert the validated Context Bundle into the existing SDE Decision Request v2.0.0; do not pass the bundle directly as an SDE request.
+- Preserve source/evidence references and allowed provenance statuses exactly.
+- Do not fabricate objectives, alternatives, costs, benefits, account facts or confidence.
+- Incomplete or insufficient context must lead to explicit abstention/non-computable output where required by SDE policy.
+
+## 7. Runtime responsibilities and logical flow
+
+Proposed transport-neutral operations:
+
+1. `routeRequest(request)`
+2. `getAccountSlice(request, selection)` — conditional SJI call.
+3. `retrieveKnowledge(request, filters)` — read-only GKB call.
+4. `traverseRelationships(seedClaimIds, options)` — conditional REL call.
+5. `assembleContext(moduleResults, request)`
+6. `buildSdeRequest(contextBundle, alternatives, policy)`
+7. `evaluateDecision(sdeRequest)`
+8. `renderRecommendation(result, contextBundle)`
+
+Logical flow:
+
+```text
+Player request
+ -> Runtime intent routing
+ -> SJI (conditional) / GKB (as required) / REL (conditional)
+ -> contract, version, snapshot, freshness, provenance and conflict validation
+ -> Unified Context Bundle
+ -> SDE v2 adapter
+ -> SDE result validation
+ -> traceable response with limitations
+```
+
+A module must not be reported as invoked unless its call succeeded. A timeout or dependency error must never be converted into an empty-success response. Material dependencies fail closed; limited responses are permitted only when they do not rely on missing context and disclose limitations.
+
+## 8. Test plan and acceptance gates
+
+| Test layer | Required coverage |
+|---|---|
+| Schema/contract | Valid payloads, missing required fields, malformed payloads, unknown fields, unsupported major versions |
+| Routing | Mechanics-only request skips SJI; account-specific request invokes SJI; REL is conditional |
+| SJI boundary | Valid, partial, invalid, unsupported, unknown version, manual/JSON/hybrid, unknown fields, account isolation, conflict |
+| GKB boundary | Canonical-only, full/lossless records, provenance, pagination, conflict groups, stale/game-version filters, no-match vs failure |
+| REL boundary | 1/10/11 seeds, all directions, depth boundaries, 50/51 results, cycles, duplicate edges, missing targets, unsupported relations, truncation |
+| Mapping | Native statuses retained; no promotion of user-reported/unverified evidence; SJI validation is not mechanic verification; exact SDE evidence ref/status linkage |
+| Assembly | Snapshot mismatch, observation vs retrieval times, partial modules, material conflicts, deterministic output |
+| SDE adapter | Valid SDE v2 request, abstention for incomplete context, no fabricated inputs, sensitivity provenance match |
+| Failure/security | Timeout, unavailable dependency, malformed response, retry exhaustion, resource limits, unsupported version, authorization failure; no secrets in traces |
+| E2E (future gate) | One real request through routing, SJI, GKB, REL, validation, bundle, SDE, traced response and reproducibility |
+
+Mocks/stubs can establish boundary/contract behavior only. They cannot establish live integration. No contract is `IMPLEMENTED`/`VERIFIED` until executable tests run against intended implementations and the required end-to-end scenario is reproducible.
+
+## 9. Known dependencies and blockers at staging start
+
+- GKB branch `GKB` contains canonical retrieval capability, but the caller contract and lossless projection requirements remain to be reconciled and verified.
+- SJI branch `SJI` contains a detailed protocol; that document explicitly does not prove an executable parser, validator, schema registry or runtime handoff.
+- REL prototype on `gkb/canonical-relationship-traversal` is below the MasterPrompt traversal contract (single seed/outgoing-only/default depth 1/selected-field projection in the reviewed implementation).
+- SDE branch `SDE` has standalone v2 contracts and tests, but its README states it does not query GKB, parse saves, traverse REL or integrate with Runtime.
+- SOP v1.7 remains Draft — Pending Project Owner Review and Approval; legacy module ownership text requires reconciliation with MasterPrompt.
+- Module branches are divergent. This staging area does not merge or reconcile those branches.
+
+These are starting blockers, not a claim that no later work can change them. Recheck exact HEADs before any subsequent implementation or integration task.
+
+## 10. Status, branch provenance and change boundaries
+
+At staging creation:
+
+- `TestAccount` HEAD before write: `d1918c66c4a2d88656800515ef648124816680ec`.
+- `AUDIT` HEAD before reporting update: `04c567074a5abd6f13ab3d8feebc0f28bc3f8a2f`.
+- MasterPrompt blob: `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`.
+- This folder is documentation-only staging. It does not change module ownership or designate a production Runtime branch.
+- The earlier proposal `runtime/context-assembly` is not used for this staging task. No such branch is created by this task.
+- Implementation, integration, publishing, PR and merge remain outside this scope and require separate explicit authorization.
+
+## 11. Exit criteria for leaving staging
+
+1. Project Owner approves a concrete implementation scope and target owner branch separately.
+2. Each module's actual current contract and implementation is rechecked at immutable SHAs.
+3. Runtime contracts and validators are specified with compatibility/version policy.
+4. Dependency and snapshot consistency rules are demonstrable.
+5. Contract tests cover positive, negative, boundary, unknown-field, failure and provenance cases.
+6. Human review accepts the test evidence and unresolved risks.
+7. A separate implementation authorization is recorded before code/schema/test/adapter changes.
+8. End-to-end acceptance remains a separate gate; staging completion does not imply Samantha is operational.
+
+## 12. Evidence classification
+
+- **Verified Fact:** branch names/HEADs and file contents recorded in the associated AUDIT report at the time of inspection.
+- **Source Claim:** module responsibilities and contract expectations described in MasterPrompt and the accepted REC-INT-001 design.
+- **Inference:** an isolated staging folder on `TestAccount` is suitable for documentation/test preparation without changing canonical module ownership.
+- **Unknown:** future implementation branch, runtime deployment target, production maintainer workflow and live E2E readiness.
+- **Conflict:** legacy `TestAccount/README.md` module names/ownership differ from the current MasterPrompt; MasterPrompt governs for this task.
+- **Unsupported:** any claim that the staged contracts are implemented, modules are integrated, or Samantha is operational.
+
+---
+
+**Current disposition:** STAGING ONLY — DOCUMENTATION-ONLY — NOT IMPLEMENTED — NOT INTEGRATED — NOT OPERATIONAL.
