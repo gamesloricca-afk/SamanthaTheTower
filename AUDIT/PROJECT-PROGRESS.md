@@ -95,3 +95,11 @@ Compared all nine branches added since the 2026-11-30 retirement audit against G
 - GKB HEAD: `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
 - Branch comparison: diverged; AUDIT 99 ahead / 2,430 behind; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`; 46 changed paths.
 - No merge; preserve both branches.
+
+
+## Pre-close ancestry snapshot — 2026-12-03T08:42:59.061Z
+
+- AUDIT before final audit-log commit: `55cb4a335ef37049614d858e7d244ddd6d1d94ac`.
+- GKB: `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- Comparison: diverged; AUDIT 103 ahead / 2,430 behind; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`; 46 changed paths.
+- One final commit updates only the four audit documents; verify the resulting HEAD after commit.
