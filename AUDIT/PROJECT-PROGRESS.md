@@ -291,3 +291,18 @@ At comparison snapshot against AUDIT, branches were diverged: SOP 2 ahead / 140 
 - No merge or integration was performed. Samantha remains NOT OPERATIONAL.
 
 **Next action:** prepare a versioned GKB/SJI/REL-to-SDE context/interface contract and establish runtime ownership; obtain separate approval before implementation.
+
+
+## REC-INT-001 — unified context contract and runtime ownership design (2026-12-03T13:09:04.623Z)
+
+**Verified refs:** AUDIT `b0ef4508487deeba9b9f92924d94e3af42019e2b`; GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760`; SJI `743c73938735d08465c51f4fb20eacb8ca5c842b`; REL prototype `ce3a07e68ae98cf4dd59937bca9777549a25143a`; SDE `5bae96a6a14469669112735ae25f3eb4a6ab1141`; SOP `fc7486f07f05e21638c47c100d48b1fa161b307c`. MasterPrompt re-read in full (blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`).
+
+**Design outcome:** propose separate project-level Samantha Runtime / Context Orchestrator for intent routing, orchestration, context assembly, validation gates, SDE adapter and response trace. GKB/SJI/REL/SDE retain domain ownership. Human maintainer, branch and base are UNKNOWN; no runtime branch found. Candidate `runtime/context-assembly` not created.
+
+**Contract outcome:** independent SemVer contracts for SJI UAP slice, GKB retrieval, REL traversal, Context Bundle v1.0.0, SDE adapter v1.0.0 targeting SDE request v2.0.0. Preserve native statuses, provenance, versions, account isolation, conflicts, unknown fields, snapshot identity and failure semantics. Bundle is not passed directly to SDE.
+
+**Blockers:** no executable SJI UAP/parser/schema runtime verified; REL prototype below MasterPrompt requirements; GKB retrieval omits some canonical top-level fields and has no complete app caller contract; SDE has no upstream adapters. Legacy PAI ownership references conflict with MasterPrompt.
+
+**Status:** design prepared for Project Owner review; `REC-INT-001` remains BLOCKED pending acceptance and human maintainer/branch/base decision. No owner-branch code/schema/tests/adapters/branch/PR/merge changes.
+
+**Next:** Project Owner decision, then separate implementation authorization. Samantha remains NOT OPERATIONAL.

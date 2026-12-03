@@ -438,3 +438,16 @@ Immediately before this final three-file audit-log refresh:
 - **Status:** SDE-SENS-001 COMPLETED / standalone CI VERIFIED. No merge, GKB/SJI/REL adapter, runtime integration, canonical data change, or E2E test was performed.
 - **Remaining:** REC-SDE-002 stays IN_PROGRESS for upstream adapters/integration/E2E. REC-INT-001 remains BLOCKED pending context contract and runtime owner. Samantha remains NOT OPERATIONAL under MasterPrompt §9.
 - **Next:** define and approve the versioned unified context/interface contract and resolve runtime ownership before requesting any integration implementation scope.
+
+
+## REC-INT-001 design prepared — 2026-12-03T13:09:04.623Z
+
+- **Task:** `REC-INT-001-DESIGN-001`; design-only, no implementation.
+- **AUDIT HEAD before report:** `b0ef4508487deeba9b9f92924d94e3af42019e2b`; MasterPrompt blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5` read in full.
+- **Refs:** GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760`; SJI `743c73938735d08465c51f4fb20eacb8ca5c842b`; REL prototype `ce3a07e68ae98cf4dd59937bca9777549a25143a`; SDE `5bae96a6a14469669112735ae25f3eb4a6ab1141`; SOP `fc7486f07f05e21638c47c100d48b1fa161b307c`.
+- **Artifact:** `AUDIT/REC-INT-001-UNIFIED-CONTEXT-CONTRACT-DESIGN-2026-12-03.md`, proposal v1.0.0.
+- **Ownership proposal:** separate project-level Samantha Runtime / Context Orchestrator. Human maintainer, branch and base are UNKNOWN; candidate `runtime/context-assembly` not created.
+- **Contract:** independent SemVer SJI UAP, GKB retrieval, REL traversal, Context Bundle v1.0.0, SDE adapter v1.0.0 targeting SDE v2.0.0.
+- **Blockers:** SJI executable UAP/parser/schema runtime absent; REL prototype below MasterPrompt contract; GKB projection omits canonical top-level fields and caller contract incomplete; SDE has no upstream adapters; legacy ownership docs conflict with MasterPrompt.
+- **Status:** design prepared; `REC-INT-001` remains BLOCKED pending Project Owner acceptance and maintainer/branch/base appointment. No implementation/merge.
+- **Next:** Project Owner review; implementation requires separate authorization. Samantha NOT OPERATIONAL.

@@ -204,3 +204,13 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - **Correction history:** first implementation CI failed because the result contract did not permit the explicit `not_computed` state. The schema was corrected; later hardening requires each sensitivity provenance ref/status to match the request evidence manifest. Subsequent CI runs succeeded; final run 23 passed all 33 tests.
 - **Scope boundary:** no upstream adapter, runtime integration, GKB/SJI/REL change, canonical data mutation, merge, or E2E acceptance.
 - **Status:** `SDE-SENS-001` COMPLETED / standalone CI VERIFIED. `REC-SDE-002` remains IN_PROGRESS for integration/adapters/E2E; Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-03T13:09:04.623Z — REC-INT-001 unified context/interface design prepared
+
+- Prepared `AUDIT/REC-INT-001-UNIFIED-CONTEXT-CONTRACT-DESIGN-2026-12-03.md` v1.0.0 proposal.
+- Proposed project-level Samantha Runtime / Context Orchestrator ownership; human maintainer, branch and base remain unknown. Candidate branch not created.
+- Defined independent versioned SJI/GKB/REL/Context Bundle/SDE adapter contracts, evidence/status mapping, provenance/freshness/snapshot consistency, privacy, failure semantics, SDE v2 mapping, acceptance matrix and implementation sequence.
+- Verified blockers: SJI executable runtime/schema absent; REL prototype below MasterPrompt contract; GKB retrieval projection not lossless and caller contract incomplete; SDE has no upstream adapters. Legacy ownership claims conflict with MasterPrompt.
+- Status: design prepared for Project Owner review; `REC-INT-001` remains BLOCKED pending acceptance and runtime maintainer/branch/base decision. No implementation, branch creation, PR, merge, canonical change or owner-branch edit.
+- Samantha remains NOT OPERATIONAL; no E2E acceptance evidence.

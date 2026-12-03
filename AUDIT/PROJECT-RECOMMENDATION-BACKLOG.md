@@ -334,7 +334,7 @@ When work starts or finishes, update the item and the relevant project checkpoin
 
 - Total registered items: **19**.
 - Proposed: **10**.
-- In progress: **1** (`REC-SDE-002`; standalone core implemented, remaining sensitivity/integration work pending).
+- In progress: **1** (`REC-SDE-002`; standalone core and sensitivity complete, upstream adapters/integration/E2E pending).
 - Planned: **3**.
 - Under review: **1**.
 - Blocked: **1**.
@@ -385,13 +385,14 @@ This backlog is a project recommendation register, not proof of Samantha operati
 
 - **Category:** Architecture / interface / integration prerequisite
 - **Priority:** P0
-- **Status:** BLOCKED
-- **Origin:** `P5-SOP-DEPENDENCY-INTERFACE-AUDIT-2026-12-03`.
-- **Evidence:** No verified typed handoff combines SJI UAP, GKB canonical claims, REL traversal and provenance/conflict/freshness/completeness semantics for SDE. Runtime/context-assembly owner branch is unknown. SJI executable parser/validator and MasterPrompt-conformant REL implementation are absent.
-- **Recommendation:** Define a versioned context bundle and module-specific caller contracts; resolve ownership before adapter/runtime implementation.
-- **Proposed dependency order:** SJI UAP runtime → REL contract/traversal → GKB retrieval caller contract → unified context bundle → SDE adapters.
-- **Next action:** Architecture design and owner decision; no implementation until separately authorized.
-- **Approval boundary:** No upstream adapters, runtime integration, or owner-branch change authorized.
+- **Status:** BLOCKED — design prepared; Project Owner decisions pending
+- **Origin:** `P5-SOP-DEPENDENCY-INTERFACE-AUDIT-2026-12-03`; design `AUDIT/REC-INT-001-UNIFIED-CONTEXT-CONTRACT-DESIGN-2026-12-03.md`.
+- **Evidence:** Design v1.0.0 proposes independent module contracts and Context Bundle v1.0.0. Verified gaps remain: no executable SJI UAP/parser/schema runtime; REL prototype fails MasterPrompt multi-seed/direction/depth/result-limit/full-record requirements; GKB retrieval projection omits some canonical top-level fields and application caller contract is incomplete; SDE has no upstream adapters. No existing runtime branch/maintainer identified.
+- **Ownership proposal:** Separate project-level `Samantha Runtime / Context Orchestrator` owns routing, orchestration, context assembly, validation gates, SDE adapter and response trace. GKB/SJI/REL/SDE retain their data/logic ownership. Accountable human maintainer, branch and base commit remain UNKNOWN pending Project Owner appointment and ancestry review.
+- **Recommendation:** Accept/revise the design, appoint the runtime maintainer, and approve a dedicated runtime branch/base. Proposed branch name `runtime/context-assembly` is not created and is not an existing branch.
+- **Proposed dependency order:** SJI UAP schema/runtime; REL conformant traversal; GKB lossless read-only retrieval contract; Context Bundle validators/status mapping; runtime orchestration and SDE adapter; integration/E2E.
+- **Next action:** Project Owner review of design and ownership decisions. Implementation must be separately authorized after acceptance.
+- **Approval boundary:** This design/reporting task does not authorize code, schemas, tests, adapters, branch creation, PR, merge, SOP edits, canonical data changes or runtime integration.
 
 ### REC-SDE-SENS-001 — Implement evidence-bounded sensitivity analysis
 
