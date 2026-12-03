@@ -27,3 +27,11 @@
 - AUDIT must be preserved as a required governance/reference branch; the historical six-branch retention set is stale.
 - Current PR search returned no matches; direct PR listing returned 404. Historical PR disposition remains UNKNOWN.
 - No branch was deleted, merged, or modified during this inventory.
+
+## 2026-12-03 — Comparison of newly discovered branches
+
+- Compared all nine branch names absent from the 2026-11-30 inventory against GKB HEAD 1d8827d7b86afe7e197e1cc251b61a1222bf662f.
+- Diverged branches requiring preservation/review: AUDIT (79 unique commits), integration/gre-sdk-gkb-pipeline (51), sdk-catalog-ingestion-extension (10).
+- Six additional branches are behind-only with zero unique commits relative to GKB at comparison time; these are candidates for later retirement only after dependency and PR checks.
+- Full counts, merge bases, and dispositions are recorded in PROJECT-CHECKPOINT.md.
+- No branch was deleted, merged, renamed, or force-updated.
