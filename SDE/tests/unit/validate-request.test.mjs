@@ -7,8 +7,9 @@ const fixture = JSON.parse(fs.readFileSync(new URL("../fixtures/third-uw-request
 test("accepts a structurally valid supported request", () => assert.deepEqual(validateRequest(fixture), []));
 test("rejects unsupported schema and policy versions", () => {
   const bad = structuredClone(fixture); bad.schemaVersion = "9.0.0"; bad.policyVersion = "9.0.0";
-  assert.ok(validateRequest(bad).some(x => x.includes("unsupported schemaVersion")));
-  assert.ok(validateRequest(bad).some(x => x.includes("unsupported policyVersion")));
+  const errors = validateRequest(bad);
+  assert.ok(errors.some(x => x.includes("/schemaVersion")));
+  assert.ok(errors.some(x => x.includes("/policyVersion")));
 });
 test("rejects duplicate alternative identifiers", () => {
   const bad = structuredClone(fixture); bad.alternatives[1].id = "SM";
@@ -16,5 +17,15 @@ test("rejects duplicate alternative identifiers", () => {
 });
 test("rejects missing objective", () => {
   const bad = structuredClone(fixture); bad.objective.description = "";
-  assert.ok(validateRequest(bad).some(x => x.includes("objective.description")));
+  assert.ok(validateRequest(bad).some(x => x.includes("/objective/description")));
+});
+test("rejects undeclared request fields", () => {
+  const bad = structuredClone(fixture); bad.unexpected = true;
+  assert.ok(validateRequest(bad).some(x => x.includes("must NOT have additional properties")));
+});
+test("preserves unknown account fact payloads while validating its envelope", () => {
+  const withUnknown = structuredClone(fixture);
+  withUnknown.accountContext.facts[0].futureField = { raw: "preserve-me" };
+  assert.deepEqual(validateRequest(withUnknown), []);
+  assert.deepEqual(withUnknown.accountContext.facts[0].futureField, { raw: "preserve-me" });
 });
