@@ -227,7 +227,14 @@
           },
           "unknownTopLevel": {
             "value": 17
-          }
+          },
+          "relationships": [
+            {
+              "type": "GATES",
+              "targetClaimId": "claim:synthetic-uw",
+              "verificationStatus": "EXTERNAL-UNVERIFIED"
+            }
+          ]
         },
         "retrievalReasons": [
           "SEED"
@@ -271,6 +278,12 @@
         "toClaimId": "claim:synthetic-bh-a",
         "relationshipType": "SCALES",
         "traversalDirection": "INCOMING"
+      },
+      {
+        "fromClaimId": "claim:synthetic-bh-a",
+        "toClaimId": "claim:synthetic-uw",
+        "relationshipType": "GATES",
+        "traversalDirection": "OUTGOING"
       }
     ],
     "conflictGroups": [
@@ -284,8 +297,15 @@
         "note": "No winner."
       }
     ],
-    "missingTargetIds": [],
-    "warnings": [],
+    "missingTargetIds": [
+      "claim:synthetic-missing-target"
+    ],
+    "warnings": [
+      {
+        "code": "MISSING_RELATIONSHIP_TARGET",
+        "message": "Synthetic target intentionally absent."
+      }
+    ],
     "errors": []
   },
   "bundle": {
