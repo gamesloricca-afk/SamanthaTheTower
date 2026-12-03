@@ -47,6 +47,7 @@ A successful parse, schema validation, triage result, or APPROVE decision is not
 | TheTowerSDK 0.14.1 | Upstream SDK | Inbound | IMPLEMENTED adapter set | External dependency, not a fork; staged and reviewed before canonical publication |
 | GRE | GRE evidence workspace | Inbound | IMPLEMENTED GKB staging/review path; source workspace is on TestAccount | Source snapshots and candidate claims; static metadata is not proof of live behavior |
 | Samantha runtime | Samantha | Outbound read | PARTIAL | Canonical CLI/module exists; full application-level caller contract is not established |
+| REL | Samantha | Outbound read-only relationship retrieval | PROTOTYPE / NOT INTEGRATED in GKB | A single-seed outgoing-only traversal prototype and focused test exist on `gkb/canonical-relationship-traversal`; it is not a GKB-branch capability and does not satisfy the MasterPrompt contract |
 | SJI | Samantha | Outbound GKB context; account data stays local | PARTIAL artifacts; no GKB connector | SJI owns JSON parsing and Unified Account Profile |
 | PAI | Samantha | Outbound GKB context | PLANNED / no separate implementation verified | Owns player account profile and account-specific facts |
 | XLSX Reader | Samantha | Inbound candidate | PARTIAL TestAccount prototype; no GKB adapter | Workbook/sheet/cell/formula provenance required |
@@ -168,8 +169,16 @@ Current GKB capability is a read-only Node.js CLI/module. It supports query, dom
 Current gaps:
 - Search omits some top-level canonical fields, including `sourceRecord`, `legacyEvidenceStatus`, `supersedesClaimIds`, and arbitrary unknown top-level fields.
 - Relationship traversal exists only on a separate feature branch, not the inspected GKB branch.
-- The relationship prototype is outgoing-only and does not yet meet all REL limits or incoming/outgoing requirements.
+- The prototype at `gkb/canonical-relationship-traversal` HEAD `ce3a07e68ae98cf4dd59937bca9777549a25143a` accepts one seed, follows outgoing edges only, defaults to depth 1 (maximum 10), and returns a selected-field projection. Its focused test is also branch-only.
+- The prototype does not satisfy the MasterPrompt REL contract: 1–10 seed claims; `incoming`, `outgoing`, and `both`; default depth 3; maximum 50 claims; deduplication and cycle protection; complete canonical records and provenance; conflict-group inclusion; and missing-target/limit reporting.
+- A separate design specification exists on `TestAccount` at `REL/TECHNICAL-SPEC-04-RETRIEVAL-INTEGRATION-CONTRACT.md`; it is documentation, not an implementation.
 - A complete application-level Samantha caller contract is not established.
+
+### REL contract boundary
+
+REL owns read-only relationship retrieval and traversal; GKB remains the owner of canonical claim records. REL must not rewrite, normalize, publish, or change verification status on canonical claims. The request contract must accept 1–10 unique seed claim IDs, direction `incoming|outgoing|both`, default depth 3, and a maximum of 50 claims. Traversal must be bounded, deduplicated, cycle-safe, preserve stored edge direction, include applicable provenance and conflict groups, return complete canonical records (including unknown fields), and report missing targets and truncation/limit conditions. No reverse edge may be inferred.
+
+**Current implementation status:** PROTOTYPE / NOT INTEGRATED. Do not expose the feature-branch code as an available GKB or Samantha runtime capability.
 
 Required caller envelope:
 - Request ID and selected route.
