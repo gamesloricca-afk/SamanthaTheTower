@@ -52,3 +52,12 @@ Compared all nine branches added since the 2026-11-30 retirement audit against G
 - The same 8 branches remain behind-only with zero unique commits relative to current GKB.
 - Combined with new branch comparisons, there are 15 diverged non-core branches and 14 behind-only non-core branches, plus six original target branches and AUDIT.
 - Do not delete branches: PR/dependency status remains inconclusive and the historical PR dependencies have not been verified as resolved.
+
+## P1 GKB structural inventory — partial completion
+- GKB tree: 6,342 entries (6,149 files, 193 directories), complete/non-truncated.
+- 20 canonical domain directories contain 5,283 canonical claim JSON files.
+- Identified stale GKB README and architecture documentation: README says knowledge library is not populated; architecture guide/reference/map still use 2026-11-29 snapshot and 11 claims/3 domains.
+- Integration contracts do not include REL despite REL being required by current MasterPrompt.
+- SJI, SDE and SOP branches contain documentation only in their inspected complete trees; SDE and SOP documents are drafts pending owner approval.
+- No REL branch or REL implementation files exist in GKB. An unmerged relationship traversal branch exists but does not satisfy the full REL contract.
+- No GKB docs or canonical data changed; remediation needs scoped approval.
