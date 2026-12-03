@@ -40,7 +40,14 @@ export function evaluateDecision(request) {
     recommendation = { alternativeId:feasible[0].id, basis:"sole_feasible_option" };
   } else if (request.evidence.confidence === "Insufficient" || unresolvedContext || hardUnresolved) status = "abstained";
   const allCosts = evaluated.flatMap(a => a.costs.map(c => ({ alternativeId:a.id, ...c })));
-  const allBenefits = evaluated.flatMap(a => a.benefits.map(b => ({ alternativeId:a.id, ...b })));
+  const allBenefits = evaluated.flatMap(a => a.benefits.map(b => {
+    let incremental = { status:"not_calculated", reason:"A numeric baseline, expected value, unit, explicit formula, and provenance are required." };
+    if (b.state === "known" && typeof b.baseline === "number" && typeof b.expected === "number" &&
+        typeof b.unit === "string" && typeof b.formula === "string" && b.provenance && typeof b.provenance === "object") {
+      incremental = { status:"calculated", value:b.expected-b.baseline, unit:b.unit, formula:b.formula, provenance:b.provenance };
+    }
+    return { alternativeId:a.id, ...b, incremental };
+  }));
   const allRisks = evaluated.flatMap(a => a.risks.map(r => ({ alternativeId:a.id, ...r })));
   const reasons = status === "recommendation" ? ["Only one alternative satisfies all declared hard constraints; no weighted score was used."] :
     status === "abstained" ? ["A safe recommendation cannot be made from the supplied feasibility, context, or evidence state."] :
@@ -53,12 +60,19 @@ export function evaluateDecision(request) {
     sources:request.evidence.sources, accountContext:request.accountContext, alternatives:evaluated,
     costBenefit:allBenefits, opportunityCost:allCosts.filter(c=>c.costType === "opportunity"),
     riskAndUncertainty:allRisks,
+    sensitivity:{
+      status:"not_computed",
+      analysis:"qualitative_only",
+      reason:"No approved numeric weighting, normalization, or calibrated probability model exists.",
+      drivers:evaluated.flatMap(a=>a.criteria.filter(c=>["unknown","conflicting","unsupported"].includes(c.assessment)).map(c=>({alternativeId:a.id,criterionId:c.criterionId,state:c.assessment})))
+    },
     criteriaAndWeights:{criteria:CRITERIA.map(([id,label])=>({id,label})), weighting:"not_configured_no_scalar_score"},
     confidence:status==="abstained" ? "Insufficient" : request.evidence.confidence,
     reasoning:reasons, conditionsThatCouldChangeRecommendation:conditions,
     calculationTrace:[
       {step:"input_validation",result:"passed",detail:"Request structure and supported versions validated."},
       {step:"hard_constraints",result:evaluated.map(a=>({alternativeId:a.id,status:a.feasibility.status,checks:a.feasibility.checks}))},
+      {step:"incremental_benefits",result:allBenefits.map(b=>({alternativeId:b.alternativeId,metric:b.metric,incremental:b.incremental}))},
       {step:"scoring",result:"not_performed",detail:"No approved numeric weights, normalization, or cross-resource conversion exists."},
       {step:"selection",result:status,detail:"Recommendation is permitted only for a sole feasible option with complete context and sufficient evidence."}
     ],
