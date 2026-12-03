@@ -227,3 +227,59 @@ Immediately before this final single-commit update, AUDIT HEAD was `55cb4a335ef3
 ## Final branch comparison clarification — 2026-12-03T08:44:44.496Z
 
 Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD `d1918c66c4a2d88656800515ef648124816680ec`: diverged, GKB-only 2,430 commits / TestAccount-only 361 commits; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. The Architecture Map's 2,424 / 361 comparison is tied to its explicitly recorded pre-documentation GKB snapshot `1d8827d7b86afe7e197e1cc251b61a1222bf662f`; it is not the final post-doc branch comparison.
+
+
+---
+
+## P2 — REL retrieval and relationship traversal audit (2026-12-03T08:55:41.102Z)
+
+Task ID: `P2-REL-AUDIT-2026-12-03`  
+Status: audit investigation COMPLETE; implementation NOT COMPLETE; GKB integration NOT DONE.
+
+Verified baselines:
+- AUDIT before P2 report: `475154a3dbaa300059a06ce9ae94064b1b228869`.
+- GKB: `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- TestAccount: `d1918c66c4a2d88656800515ef648124816680ec`.
+- REL prototype: `ce3a07e68ae98cf4dd59937bca9777549a25143a`.
+- MasterPrompt blob: `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`.
+
+Branch comparison (GKB base, prototype head): DIVERGED, 7 ahead / 1,803 behind; merge base `63587c37ef31e250ec5532c25177a39691c9f565`; four changed paths (README, relationship adapter, package.json, focused test). No merge or ref update.
+
+Inspected:
+- MasterPrompt REL contract.
+- TestAccount REL README and Technical Specification 04.
+- Prototype relationship adapter, focused test, package scripts, validation runner, and passing CI job.
+- GKB canonical search adapter/test, integration contracts, README, Architecture Reference, and Architecture Map.
+
+REL-01–14 outcome:
+- Implemented in prototype: stored directed-edge handling without inferred reverse edges, node deduplication, cycle protection, missing-target reporting, canonical-claims-only source scope, and no winner selection.
+- Partial/missing: bounded BFS has no total claim bound; single seed only; outgoing only; no conflict expansion; no truncation metadata.
+- Contract mismatch: prototype default depth 1 and accepts 1–10, whereas MasterPrompt contract and REL design require default depth 3 and maximum depth 3.
+- REL-11 incomplete: prototype emits selected-field nodes, not complete canonical records.
+- REL-12 partially evidenced: loader does not filter SUPERSEDED records and retains verification status, but no explicit superseded regression test was inspected.
+- Malformed JSON/required-field errors abort traversal rather than becoming structured per-record results.
+
+Important corrected finding:
+- Current GKB canonical search uses `...record` and regression tests assert preservation of `sourceRecord` and an unknown top-level field. Therefore old GKB README / Integration Contracts / Architecture Reference / Architecture Map statements that canonical search omits these fields are stale against current implementation and tests.
+- This does not repair the prototype's selected-field REL projection. REL-11 remains unmet by the prototype.
+- Documentation correction is recorded as follow-up only; no GKB documentation was changed in P2.
+
+CI evidence:
+- Prototype workflow run `46175793764`, Samantha - GKB PR Regression, head `ce3a07e68ae98cf4dd59937bca9777549a25143a`: completed SUCCESS.
+- Focused test covers outgoing traversal, depth, filters, missing target, cycle, unknown seed, invalid depth.
+- This CI does not prove missing contract requirements or GKB integration. No local suite or end-to-end acceptance was run.
+
+Recommended remaining implementation sequence:
+1. Reconcile Technical Specification 04 / REL-02 with MasterPrompt (depth default 3, max depth 3, max 50 claims including seeds).
+2. Preserve complete records using GKB canonical search or a safe canonical loader.
+3. Add 1–10 unique seeds.
+4. Add incoming/outgoing/both without synthesizing reverse edges.
+5. Enforce 50-claim bound, deduplication, cycle protection, and truncation metadata.
+6. Include relevant conflict-group members without winner selection.
+7. Add boundary, malformed-record, unknown-field, missing-target, conflict, SUPERSEDED, cycle, duplicate, large-result, and read-only tests.
+
+No code, test, schema, canonical claim, GKB documentation, TestAccount REL document, workflow, runtime, or branch ref was modified. No merge was performed.
+
+Report: `AUDIT/P2-REL-AUDIT-2026-12-03.md`  
+Next: P3 SJI audit, then P4 SDE, then P5 SOP.  
+Samantha remains **NOT OPERATIONAL**; no end-to-end acceptance evidence exists.
