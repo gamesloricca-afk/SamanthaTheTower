@@ -1,0 +1,64 @@
+# PROJECT-CHECKPOINT
+
+Updated: 2026-12-03T07:40:03Z
+Repository: https://github.com/gamesloricca-afk/SamanthaTheTower
+Audit branch: AUDIT
+MasterPrompt: AUDIT/MasterPrompt.md
+MasterPrompt blob SHA: 0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5
+
+## Current verified baseline
+
+- AUDIT HEAD at task start: 4cb2c1424cb4689ace1c8d4cba234181b45f7cd3.
+- main HEAD at task start: 4cb2c1424cb4689ace1c8d4cba234181b45f7cd3.
+- GKB HEAD before the approved report move: 70608ded76002d3098899989c107b6c0d768be95.
+- GKB tree inspected: 6,390 entries; not truncated.
+- No PROJECT-CHECKPOINT.md, PROJECT-PROGRESS.md, or PROJECT-CHANGELOG.md was found in the inspected AUDIT/GKB trees or earlier filename/history checks. This checkpoint is created after that search; it does not replace a known existing checkpoint.
+- Repository default branch is main. GKB and main are divergent; do not merge them without a separate audit and approval.
+- AUDIT and main pointed to the same SHA at the start of this task. This update advances AUDIT only; main is not to be updated as part of this task.
+
+## Completed activity
+
+Task ID: GKB-MOVE-RETIREMENT-AUDIT-2026-12-03
+
+User-approved scope: move exactly one historical report from:
+GKB/operations/BRANCH-RETIREMENT-AUDIT-2026-11-30.md
+to:
+GKB/reports/history/BRANCH-RETIREMENT-AUDIT-2026-11-30.md
+
+Result:
+- GKB commit: 1d8827d7b86afe7e197e1cc251b61a1222bf662f
+- Original blob SHA preserved: 3877c73e2e4abb2050695963cd1d92d4ccaad9ae
+- Destination exists and source path is absent at the new GKB HEAD.
+- File content and blob identity are unchanged.
+- No merge, branch deletion, canonical claim modification, or main modification was performed.
+
+## CI status at checkpoint creation
+
+The following runs were triggered for GKB commit 1d8827d7b86afe7e197e1cc251b61a1222bf662f and were still in progress at the last observation:
+- GKB Origin and SDK Compatibility Tests: 47059804832
+- GRE Structural Metadata Inventory: 47059804857
+- GKB PR Regression: 47059804883
+
+Do not mark this migration's CI validation complete until these runs have terminal conclusions and the results are checked.
+
+## Known project findings and blockers
+
+- The historical branch-retirement report describes a 2026-11-30 snapshot, including 4 PR dependencies at that time. Current PR state was not conclusively established: current PR search returned no matches, while the direct PR listing endpoint was unavailable. Treat current PR disposition as UNKNOWN, not closed or merged.
+- The historical report's branch inventory and retirement recommendations are not a current branch-retirement authorization.
+- Domain 01 checkpoint: closed for its reviewed ingestion pass with documented evidence gaps; not a full revalidation of every legacy record.
+- Domain 11 checkpoint: NOT CLOSED; corrected SDK source-node mapping and review/publishing work remain.
+- Domain 16 checkpoint: closed for its ingestion pass with two exact-duplicate assertions deferred.
+- Domain 19 checkpoint: closed for its ingestion pass with one mislabelled aggregate assertion deferred.
+- GKB latest pre-move CI run 47039761798 completed SUCCESS at SHA 70608ded76002d3098899989c107b6c0d768be95. This does not validate the new move commit.
+
+## Next actions
+
+1. Check terminal results for all three CI runs at the new GKB HEAD.
+2. Record their conclusions in this checkpoint and PROJECT-PROGRESS.md.
+3. Continue P0/P1 audit from the first unverified item; do not repeat the completed move.
+4. Reconcile current branch and PR state before any branch-retirement action.
+5. Keep all project-level audit updates on branch AUDIT.
+
+## Scope limitations
+
+This checkpoint records a focused resumption and one approved report move. It is not a complete P0 baseline, GKB dependency audit, module implementation audit, or end-to-end operational acceptance.
