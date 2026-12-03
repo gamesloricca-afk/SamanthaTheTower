@@ -3,7 +3,7 @@
 Project: Samantha — The Tower  
 Module: Strategic Decision Engine (SDE)  
 Document ID: SDE-FRAMEWORK-002  
-Version: 2.0.0  
+Version: 2.1.0  
 Date: 2026-12-03  
 Status: Implemented candidate; policy and owner governance approval remain separate.
 
@@ -93,3 +93,10 @@ This standalone implementation consumes a versioned decision request. It does no
 Any future numeric weighting, normalization, resource conversion, confidence calibration, or expanded integration requires a new policy version, explicit definitions and provenance, positive/negative/boundary/conflict/stale/dependency-failure tests, review against MasterPrompt and SOP, and Project Owner approval where required.
 
 **Status note:** implementation files and standalone tests are supplied on the SDE branch. This does not mean SOP approval, upstream integration, end-to-end acceptance, or Samantha operational status.
+
+
+## 11. Sensitivity analysis — contract v2
+
+SDE supports optional one-factor-at-a-time analysis of source-supported numeric assumptions. Each range must target an existing numeric input in one alternative, preserve its unit and base value, and supply finite ordered low/base/high values. Benefit analysis reports incremental benefit ranges and the break-even baseline; cost analysis reports range width only in the original unit. Provenance status must be caller-declared `verified` or `supported`; SDE validates the declared contract but does not independently retrieve or authenticate upstream evidence.
+
+Sensitivity requires complete context, validated account context, and sufficient evidence. Otherwise it returns a non-computable state. Sensitivity does not create numeric weights, utility, scalar scores, ranking, probabilities, cross-resource conversion, or changes to feasibility/selection. Request/result schemas and policy v2 define this capability; v1 schema artifacts remain available.
