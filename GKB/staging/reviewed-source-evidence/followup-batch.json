@@ -1,0 +1,606 @@
+{
+  "format": "SAMANTHA_GKB_REVIEWED_SOURCE_FOLLOWUP_BATCH",
+  "formatVersion": 1,
+  "batches": [
+    {
+      "domainNumber": 2,
+      "domainId": "enemies",
+      "key": "d02-fleet-escort",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Tower Hub — Fleet Enemies",
+              "sourceReference": "https://www.tower-hub.com/wiki/enemy/fleet-enemies",
+              "sourceVersion": "Page last verified 2026-07-29",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-03",
+              "evidence": "The Fleet Enemy Spawns section states that each Fleet arrives alongside a pack of matching escort enemies, with group size appearing as a random roll between 10 and 14.",
+              "limitations": [
+                "Community-maintained page; the range is preserved as Tower Hub's report, not independently verified live-game behavior.",
+                "The page describes an approximate random range, not a fixed escort count."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-03",
+            "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+            "canonical": {
+              "claimId": "CLM-D02-TOWERHUB-ESCORT-001",
+              "domain": "enemies",
+              "subject": "fleet.escortPackSize.towerhub-2026-07-29",
+              "claim": "Tower Hub reports that each Fleet enemy arrives alongside a randomly sized escort pack of approximately 10–14 enemies.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Fleet Enemy Spawns section states that each Fleet arrives alongside a pack of matching escort enemies, with group size appearing as a random roll between 10 and 14.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Community-maintained page; the range is preserved as Tower Hub's report, not independently verified live-game behavior.",
+                "The page describes an approximate random range, not a fixed escort count."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Tower Hub — Fleet Enemies",
+              "sourceReference": "https://www.tower-hub.com/wiki/enemy/fleet-enemies",
+              "sourceVersion": "Page last verified 2026-07-29",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-03",
+              "evidence": "The Fleet Enemy Spawns section says escort packs sit under their own separate cap since v28.3 and that the whole group is guaranteed to spawn and can push the total enemy count above the normal limit.",
+              "limitations": [
+                "This source statement concerns escort packs; it does not independently resolve whether the Fleet entity itself consumes a normal-cap slot.",
+                "Community-maintained page; preserved as a source-specific report."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-03",
+            "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+            "canonical": {
+              "claimId": "CLM-D02-TOWERHUB-ESCORT-002",
+              "domain": "enemies",
+              "subject": "fleet.escortCap.towerhub-2026-07-29",
+              "claim": "Tower Hub reports that since v28.3 Fleet escort packs use a separate cap, so a guaranteed Fleet group can raise the total enemy count above the normal limit.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Fleet Enemy Spawns section says escort packs sit under their own separate cap since v28.3 and that the whole group is guaranteed to spawn and can push the total enemy count above the normal limit.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "This source statement concerns escort packs; it does not independently resolve whether the Fleet entity itself consumes a normal-cap slot.",
+                "Community-maintained page; preserved as a source-specific report."
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "domainNumber": 3,
+      "domainId": "battle-conditions",
+      "key": "d03-official-v28",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "OFFICIAL",
+              "sourceName": "Tech Tree Games — v28.0.0 Patch Notes",
+              "sourceReference": "https://techtreegames.zendesk.com/hc/en-us/articles/50090926690715-v28-0-0-Patch-Notes-2026-04-07",
+              "sourceVersion": "v28.0.0",
+              "publicationDate": "2026-05-08",
+              "retrievedAt": "2026-12-03",
+              "evidence": "The official v28.0.0 patch notes state Dissonance unlocks at Tier 4 Wave 90; at Tier 17 Wave 60 four Dissonant Echo labs unlock, one for each workshop type; and unlocking Dissonance grants a starting 0.5% Echo boost.",
+              "limitations": [
+                "VERIFIED applies to the content of the official v28.0.0 patch notes and that historical version scope; it does not assert that no later version changed the mechanic."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-03",
+            "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+            "canonical": {
+              "claimId": "CLM-D03-OFFICIAL-DISSONANCE-001",
+              "domain": "battle-conditions",
+              "subject": "dissonance.unlock-and-echo-labs.official-v28.0.0",
+              "claim": "Tech Tree Games' v28.0.0 patch notes state that Dissonance unlocks at Tier 4 Wave 90; four Dissonant Echo labs unlock at Tier 17 Wave 60, and unlocking Dissonance grants a starting 0.5% Echo boost.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "VERIFIED",
+              "applicableGameVersion": "v28.0.0",
+              "evidence": "The official v28.0.0 patch notes state Dissonance unlocks at Tier 4 Wave 90; at Tier 17 Wave 60 four Dissonant Echo labs unlock, one for each workshop type; and unlocking Dissonance grants a starting 0.5% Echo boost.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "VERIFIED applies to the content of the official v28.0.0 patch notes and that historical version scope; it does not assert that no later version changed the mechanic."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "OFFICIAL",
+              "sourceName": "Tech Tree Games — v28.0.0 Patch Notes",
+              "sourceReference": "https://techtreegames.zendesk.com/hc/en-us/articles/50090926690715-v28-0-0-Patch-Notes-2026-04-07",
+              "sourceVersion": "v28.0.0",
+              "publicationDate": "2026-05-08",
+              "retrievedAt": "2026-12-03",
+              "evidence": "The official notes say clearing Wave 4500 on any Tier reveals the Overheat button and describe four tournament-only conditions: Damage Decay, Health Decay, More Fleets, and More Elites.",
+              "limitations": [
+                "VERIFIED applies to the content of the official v28.0.0 patch notes and that historical version scope; it does not assert that no later version changed the mechanic."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-03",
+            "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+            "canonical": {
+              "claimId": "CLM-D03-OFFICIAL-OVERHEAT-001",
+              "domain": "battle-conditions",
+              "subject": "overheat.panel-and-tournament-conditions.official-v28.0.0",
+              "claim": "Tech Tree Games' v28.0.0 patch notes state that the Overheat panel appears after clearing Wave 4500 on any Tier; tournament runs add Damage Decay, Health Decay, More Fleets, and More Elites conditions.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "VERIFIED",
+              "applicableGameVersion": "v28.0.0",
+              "evidence": "The official notes say clearing Wave 4500 on any Tier reveals the Overheat button and describe four tournament-only conditions: Damage Decay, Health Decay, More Fleets, and More Elites.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "VERIFIED applies to the content of the official v28.0.0 patch notes and that historical version scope; it does not assert that no later version changed the mechanic."
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "domainNumber": 7,
+      "domainId": "workshop-enhancements",
+      "key": "d07-towerhub-enhancement-unlock",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Tower Hub — Workshop Upgrades",
+              "sourceReference": "https://www.tower-hub.com/wiki/workshop/workshop-upgrades",
+              "sourceVersion": "Page last verified 2026-07-29",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-03",
+              "evidence": "The Workshop Enhancement Unlock section says the feature becomes available at Tier 12 Wave 60 and requires completion of the Workshop Enhancement lab research.",
+              "limitations": [
+                "Community-maintained page; preserved as a source report rather than independent verification of current live-game behavior."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-03",
+            "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+            "canonical": {
+              "claimId": "CLM-D07-TOWERHUB-UNLOCK-001",
+              "domain": "workshop-enhancements",
+              "subject": "workshopEnhancement.unlock.towerhub-2026-07-29",
+              "claim": "Tower Hub reports that Workshop Enhancements unlock at Tier 12 Wave 60 after completing the Workshop Enhancement lab research.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Workshop Enhancement Unlock section says the feature becomes available at Tier 12 Wave 60 and requires completion of the Workshop Enhancement lab research.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Community-maintained page; preserved as a source report rather than independent verification of current live-game behavior."
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "domainNumber": 9,
+      "domainId": "modules",
+      "key": "d09-module-external-guides",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Towerstats — The Tower Modules: Substats, Assist & Uniques",
+              "sourceReference": "https://towerstats.org/guide/modules/",
+              "sourceVersion": "Updated 2026-11-19",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-03",
+              "evidence": "The page's sub-effect slot summary lists the eighth slot at level 241, and its explanatory text says the level-241 unlock requires Ancestral 3 stars.",
+              "limitations": [
+                "Community-maintained guide; this is a distinct Towerstats source statement alongside the SDK's separate code and community-guide positions.",
+                "The source is preserved without selecting a winning slot-level interpretation."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-03",
+            "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERSTATS-SLOT8-001",
+              "domain": "modules",
+              "subject": "module.subEffectSlot8.unlockLevel.towerstats-2026-11-19",
+              "claim": "Towerstats reports that the eighth module sub-effect slot unlocks at module level 241 and requires an Ancestral module with at least three stars.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The page's sub-effect slot summary lists the eighth slot at level 241, and its explanatory text says the level-241 unlock requires Ancestral 3 stars.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Community-maintained guide; this is a distinct Towerstats source statement alongside the SDK's separate code and community-guide positions.",
+                "The source is preserved without selecting a winning slot-level interpretation."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "TowerLoop — The Tower Modules: Every Unique Effect and Substat",
+              "sourceReference": "https://tower-loop.com/the-tower/modules/",
+              "sourceVersion": "Modules guide; retrieved 2026-12-03",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-03",
+              "evidence": "The merge recipe table lists Legendary+ as the base, one Legendary+ same-type module as additional material, and Mythic as the result, restricted to a naturally Epic unique base.",
+              "limitations": [
+                "Community-maintained guide; claim records the recipe as presented by TowerLoop, not an independent live-game test.",
+                "This source position is retained separately from the SDK community-guide alternative."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-03",
+            "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERLOOP-MERGE-001",
+              "domain": "modules",
+              "subject": "module.legendaryPlusToMythic.mergeRecipe.towerloop",
+              "claim": "TowerLoop's module merge table states that upgrading a Legendary+ naturally Epic unique module to Mythic consumes one additional Legendary+ module of the same type.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The merge recipe table lists Legendary+ as the base, one Legendary+ same-type module as additional material, and Mythic as the result, restricted to a naturally Epic unique base.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Community-maintained guide; claim records the recipe as presented by TowerLoop, not an independent live-game test.",
+                "This source position is retained separately from the SDK community-guide alternative."
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "domainNumber": 11,
+      "domainId": "bots",
+      "key": "d11-thunderbot-towerhub",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Tower Hub — Thunder Bot",
+              "sourceReference": "https://www.tower-hub.com/wiki/bot/thunder-bot",
+              "sourceVersion": "Page last verified 2026-07-29",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-03",
+              "evidence": "The Duration section lists 20 levels; Cooldown lists 15; Linger lists 20; Range lists 15.",
+              "limitations": [
+                "Community-maintained page; limits are preserved as four separate stat-specific values, not a single aggregate level cap."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-03",
+            "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+            "canonical": {
+              "claimId": "CLM-D11-TOWERHUB-THUNDER-001",
+              "domain": "bots",
+              "subject": "thunderBot.perStatUpgradeLevelCounts.towerhub-2026-07-29",
+              "claim": "Tower Hub reports Thunder Bot upgrade limits of 20 Duration levels, 15 Cooldown levels, 20 Linger levels, and 15 Range levels.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Duration section lists 20 levels; Cooldown lists 15; Linger lists 20; Range lists 15.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Community-maintained page; limits are preserved as four separate stat-specific values, not a single aggregate level cap."
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "domainNumber": 14,
+      "domainId": "relics",
+      "key": "d14-relic-labspeed-towerhub",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Tower Hub — Relics",
+              "sourceReference": "https://www.tower-hub.com/wiki/system/relics",
+              "sourceVersion": "Page last verified 2026-07-29",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-03",
+              "evidence": "The Relics page's Total Bonuses table lists Lab Speed with a total of 75%.",
+              "limitations": [
+                "This is the Tower Hub total as displayed on its page last verified 2026-07-29.",
+                "The existing SDK 79% and 92% statements remain preserved as separate claims; this claim does not resolve the discrepancy."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-03",
+            "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+            "canonical": {
+              "claimId": "CLM-D14-TOWERHUB-LABSPEED-001",
+              "domain": "relics",
+              "subject": "relic.labSpeed.totalPercent.towerhub-2026-07-29",
+              "claim": "Tower Hub's relic Total Bonuses table reports Lab Speed at 75%.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "CONFLICTING",
+              "applicableGameVersion": null,
+              "evidence": "The Relics page's Total Bonuses table lists Lab Speed with a total of 75%.",
+              "relatedClaims": [
+                "CLM-D14-SDK-023",
+                "CLM-D14-SDK-025"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This is the Tower Hub total as displayed on its page last verified 2026-07-29.",
+                "The existing SDK 79% and 92% statements remain preserved as separate claims; this claim does not resolve the discrepancy."
+              ],
+              "conflict": {
+                "conflictId": "GKB-CONFLICT-D14-RELIC-LABSPEED-TOTAL-001",
+                "relatedClaimIds": [
+                  "CLM-D14-SDK-023",
+                  "CLM-D14-SDK-025"
+                ],
+                "status": "OPEN",
+                "note": "Tower Hub reports 75%; the pinned SDK preserves a community-published 79% total and a code-origin template sum of 92%. All source-specific values remain open; no winner is selected."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "domainNumber": 17,
+      "domainId": "formulas-and-calculations",
+      "key": "d17-protector-thorns-gamevault",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Game Vault — Thorn Damage",
+              "sourceReference": "https://the-tower-idle-tower-defense.game-vault.net/wiki/Thorn_Damage",
+              "sourceVersion": "Page retrieved 2026-12-03",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-03",
+              "evidence": "The Thorn Damage page states: Protectors reduce thorn damage by 60% to all enemies in range.",
+              "limitations": [
+                "Community-maintained wiki; preserved as a source-specific statement, not independent live-game verification.",
+                "The SDK's separate Protector Thorns model and wiki-origin assertions remain in the knowledge base; no source is selected as the winner."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-03",
+            "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+            "canonical": {
+              "claimId": "CLM-D17-GAMEVAULT-PROTECTOR-001",
+              "domain": "formulas-and-calculations",
+              "subject": "protector.thornsDamageReduction.gamevault",
+              "claim": "The Game Vault Thorn Damage page reports that Protectors reduce thorn damage by 60% to all enemies in range.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Thorn Damage page states: Protectors reduce thorn damage by 60% to all enemies in range.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Community-maintained wiki; preserved as a source-specific statement, not independent live-game verification.",
+                "The SDK's separate Protector Thorns model and wiki-origin assertions remain in the knowledge base; no source is selected as the winner."
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "domainNumber": 18,
+      "domainId": "strategies-and-build-interactions",
+      "key": "d18-cf-cap-towerhub",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Tower Hub — Sub-Module Effects",
+              "sourceReference": "https://www.tower-hub.com/wiki/module/sub-module-effects",
+              "sourceVersion": "Page last verified 2026-07-29",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-03",
+              "evidence": "The page states Assist Module sub-effect bonuses do not break hard caps and explicitly lists 90% Chrono Field speed reduction among the caps.",
+              "limitations": [
+                "Community-maintained page; the cap is preserved as a source report.",
+                "The statement is scoped to the page's Assist Module sub-effect discussion and does not imply every slow source is otherwise additive."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-03",
+            "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+            "canonical": {
+              "claimId": "CLM-D18-TOWERHUB-CF-CAP-001",
+              "domain": "strategies-and-build-interactions",
+              "subject": "chronoField.speedReduction.hardCap.towerhub-2026-07-29",
+              "claim": "Tower Hub reports a 90% hard cap for Chrono Field speed reduction, including when Assist Module sub-effect bonuses are stacked.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The page states Assist Module sub-effect bonuses do not break hard caps and explicitly lists 90% Chrono Field speed reduction among the caps.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Community-maintained page; the cap is preserved as a source report.",
+                "The statement is scoped to the page's Assist Module sub-effect discussion and does not imply every slow source is otherwise additive."
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "domainNumber": 20,
+      "domainId": "experimental-and-community-knowledge",
+      "key": "d20-dissonance-towerhub",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Tower Hub — Dissonance",
+              "sourceReference": "https://www.tower-hub.com/wiki/system/dissonance",
+              "sourceVersion": "Page last verified 2026-07-29",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-03",
+              "evidence": "The Echo section says the boost earned on one Tier carries over to others, the bonus stacks across Tiers, and it begins at 0.5%.",
+              "limitations": [
+                "Community-maintained page; retained as Tower Hub's wording.",
+                "The SDK summary's 'lower tiers' and detailed 'all other tiers' descriptions remain separate source statements; this claim does not silently rewrite either."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-03",
+            "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+            "canonical": {
+              "claimId": "CLM-D20-TOWERHUB-ECHO-001",
+              "domain": "experimental-and-community-knowledge",
+              "subject": "dissonance.echo.crossTierCarry.towerhub-2026-07-29",
+              "claim": "Tower Hub describes Dissonance Echo as carrying a boost earned on one Tier over to other Tiers, with Echo bonuses stacking across Tiers; it reports a starting Echo of 0.5%.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Echo section says the boost earned on one Tier carries over to others, the bonus stacks across Tiers, and it begins at 0.5%.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Community-maintained page; retained as Tower Hub's wording.",
+                "The SDK summary's 'lower tiers' and detailed 'all other tiers' descriptions remain separate source statements; this claim does not silently rewrite either."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Tower Hub — Dissonance",
+              "sourceReference": "https://www.tower-hub.com/wiki/system/dissonance",
+              "sourceVersion": "Page last verified 2026-07-29",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-03",
+              "evidence": "The Dissonant Boost section lists the Wave 5,000 caps for the four categories and gives the pre-cap expression with exponent 1.75.",
+              "limitations": [
+                "Community-maintained page; retained as Tower Hub's formula statement.",
+                "This claim does not assert that the SDK implementation is the live-game implementation."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-03",
+            "note": "NEW_CANDIDATE — preserve this source's statement independently; do not select a winner or infer beyond its stated scope.",
+            "canonical": {
+              "claimId": "CLM-D20-TOWERHUB-BOOST-002",
+              "domain": "experimental-and-community-knowledge",
+              "subject": "dissonance.boost.curveAndCaps.towerhub-2026-07-29",
+              "claim": "Tower Hub reports that Dissonant Boost reaches its cap at Wave 5,000: 5x for Attack, Defense, and Ultimate Weapons, and 3x for Utility; before the cap it describes a curve with exponent 1.75.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Dissonant Boost section lists the Wave 5,000 caps for the four categories and gives the pre-cap expression with exponent 1.75.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Community-maintained page; retained as Tower Hub's formula statement.",
+                "This claim does not assert that the SDK implementation is the live-game implementation."
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
