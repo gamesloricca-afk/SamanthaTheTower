@@ -83,3 +83,20 @@ test("known benefit requires a baseline, expected value, and unit", () => {
   request.alternatives[0].benefits = [{metric:"damage",state:"known"}];
   assert.equal(evaluateDecision(request).status,"invalid_input");
 });
+
+test("incremental benefit is calculated only with explicit formula and provenance", () => {
+  const request = structuredClone(fixture);
+  request.alternatives[0].benefits = [{
+    metric:"coins_per_hour",state:"known",baseline:100,expected:125,unit:"M/hour",
+    formula:"expected - baseline",provenance:{ref:"GKB:claim:example"}
+  }];
+  const result = evaluateDecision(request);
+  assert.deepEqual(result.costBenefit[0].incremental,{status:"calculated",value:25,unit:"M/hour",formula:"expected - baseline",provenance:{ref:"GKB:claim:example"}});
+  assert.equal(result.sensitivity.status,"not_computed");
+});
+test("benefit without formula or provenance is not numerically calculated", () => {
+  const request = structuredClone(fixture);
+  request.alternatives[0].benefits = [{metric:"damage",state:"known",baseline:100,expected:150,unit:"damage"}];
+  const result = evaluateDecision(request);
+  assert.equal(result.costBenefit[0].incremental.status,"not_calculated");
+});
