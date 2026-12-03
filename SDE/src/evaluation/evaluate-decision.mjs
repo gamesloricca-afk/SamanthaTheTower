@@ -14,6 +14,7 @@ export function evaluateDecision(request) {
     status:"invalid_input", recommendation:null, objective:String(request?.objective?.description ?? ""),
     inputs:{}, sources:[], accountContext:{}, alternatives:[], costBenefit:[], opportunityCost:[], riskAndUncertainty:[],
     criteriaAndWeights:{criteria:CRITERIA.map(([id,label])=>({id,label})),weighting:"not_configured_no_scalar_score"},
+    sensitivity:{status:"not_computed",analysis:"qualitative_only",reason:"Input validation failed; no sensitivity analysis was evaluated.",drivers:[]},
     confidence:"Insufficient", reasoning:["Input validation failed; no decision was evaluated."],
     conditionsThatCouldChangeRecommendation:["Supply a request conforming to the supported input schema and policy version."],
     calculationTrace:[{step:"input_validation",result:"failed",errors}], limitations:["No recommendation was produced from invalid input."], errors
