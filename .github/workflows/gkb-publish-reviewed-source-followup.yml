@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   publish:
-    if: "\${{ github.event_name == 'push' && github.event.head_commit.message == 'authorize(GKB): publish reviewed source follow-up batch' }}"
+    if: "${{ github.event_name == 'push' && github.event.head_commit.message == 'authorize(GKB): publish reviewed source follow-up batch' }}"
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
