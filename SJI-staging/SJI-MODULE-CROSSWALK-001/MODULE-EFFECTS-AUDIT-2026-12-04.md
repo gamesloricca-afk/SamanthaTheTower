@@ -81,3 +81,4 @@ This repository audit record intentionally excludes player-specific module ident
 3. Add synthetic tests for exactly eight entries, short/long arrays, Effect ID 0 at every position, unknown IDs, category mismatch, and positional lock pairing.
 4. Compare output with pinned TowerSDK 0.14.1 decoder/extractor behavior using synthetic fixtures.
 5. Only after evidence, update validation status. Do not claim ChatGPT upload runtime or complete SDK parity.
+undefined
