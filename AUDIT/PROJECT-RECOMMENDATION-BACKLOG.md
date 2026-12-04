@@ -86,14 +86,14 @@ Priority is a planning aid, not an approval.
 
 - **Category:** Architecture / dependency integrity / migration planning
 - **Priority:** P0
-- **Status:** IN_PROGRESS — Phase 1 static dependency/path audit complete; final migration register and external-consumer scan remain open.
+- **Status:** IN_PROGRESS — Phase 1 static dependency/path audit and Phase 2 seven-branch consumer scan complete; final migration register awaits Owner disposition.
 - **Origin:** PROJECT-CHECKPOINT.md and PROJECT-PROGRESS.md P0/P1 unfinished-work records.
-- **Evidence:** `AUDIT/REC-GKB-002-DEPENDENCY-PATH-AUDIT-2026-12-04.md`. Current GKB tree has 6,192 entries; architecture-map path arrays match current adapters/schemas/tests/workflows/claims. All 49 package test entry paths and workflow npm script references resolve. Current-head CI run 47068251218 reports 49/49 tests passed and a 5,283-claim canonical audit with 0 errors, 0 unresolved references, 0 domain/storage mapping errors, and 0 storage-layout errors; 7,447 warnings and 5,025 informational findings remain.
-- **Recommendation:** Preserve current GKB paths; no broad migration is justified. Resolve root README case collision and the unmapped `GKB2/README.MD` purpose, refresh stale snapshot metadata and implementation-plan documentation, then produce a per-path migration register only where an approved target exists.
+- **Evidence:** `AUDIT/REC-GKB-002-DEPENDENCY-PATH-AUDIT-2026-12-04.md`. Current GKB tree inventory matches the architecture-map path arrays. All 49 package test entry paths and workflow npm script references resolve. Current-head GKB CI run 47068251218 passed 49/49 tests and canonical integrity audit reported 0 errors / 0 unresolved references across 5,283 claims, with 7,447 warnings and 5,025 informational findings. Seven branches were scanned; main and TestAccount have direct GKB path consumers. TestAccount REL run 47246206622 passed 17 unit and 4 integration tests against pinned GKB HEAD.
+- **Recommendation:** Preserve current GKB paths; no broad migration is justified. Before any move, resolve the root README case collision, GKB2 artifact purpose, branch-local Domain 17 staging ownership, and stale architecture/implementation-plan documentation.
 - **Affected owner:** GKB, with project-level findings reported on AUDIT.
-- **Dependencies:** Complete read-only consumer scan across other relevant branches and obtain Owner decisions for any rename/move/removal.
-- **Next action:** Continue external-branch/consumer scan; prepare the final old-path/new-path/blob-SHA/dependency register. Do not move or delete files.
-- **Approval boundary:** Audit and planning only. Any GKB file move, rename, deletion, or content edit requires separate explicit scope approval.
+- **Dependencies:** Owner disposition for branch-local staging and path anomalies; final consumer-aware path register.
+- **Next action:** Prepare final per-path migration register after Owner decisions. Do not move, rename, copy, publish, or delete files.
+- **Approval boundary:** Audit and planning only. Any GKB or non-AUDIT file move, rename, deletion, copy, publication, or content edit requires separate explicit scope approval.
 
 
 ### REC-GKB-003 — Resolve Domain 11 closure status
