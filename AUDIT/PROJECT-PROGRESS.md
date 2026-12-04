@@ -864,3 +864,13 @@ Post-validation refresh observed TestAccount HEAD 9e48740aa5e0ba52a1fff2b5a018e7
 - P1: decision-driving evidence provenance is not uniformly linked to evidence.sources; Low-confidence recommendation policy needs Owner/SOP decision; GKB DESIGN_ONLY status is stale; SJI authority conflict remains open.
 - Acceptance ACT-01..ACT-10 are specified in the report. Use private anonymized or synthetic account context; do not use genuine public player saves.
 - No code tests run for this documentation-only update. No non-AUDIT branch or implementation artifact changed.
+
+
+## 2026-12-04 — SDE-PROV-HARDENING-001 — read-only provenance audit
+
+- Re-read MasterPrompt and refreshed AUDIT/SDE HEADs. AUDIT pre-write HEAD `4bf312114aa9351d5c9ac50f293c869b4975358e`; SDE HEAD `5628d8c901474064938a82d481e4ba6a6716f3cb`.
+- Inspected SDE v2 request schema, policy, validator, evaluator, feasibility, sensitivity, exported API, fixture, unit tests, package and workflow.
+- Confirmed sensitivity-only manifest lookup; criteria, hard-constraint checks, costs, known benefits, known account facts and risks lack equivalent manifest resolution. Existing evaluator test accepts an unregistered benefit provenance ref and calculates incremental benefit.
+- Confirmed evidence source refs are not unique-constrained; sensitivity uses first-match lookup. Current SDE HEAD differs from successful CI-tested commit only by root README deletion; CI run 47110378466 remains relevant to unchanged code/schema/test paths (33 passed).
+- Created detailed report and PV-01..PV-14 negative/positive test matrix. No source tests executed from ChatGPT and no SDE or other owner branch changed.
+- **Next:** Owner review and separate explicit authorization for exact SDE code/schema/test changes. Low-confidence recommendation policy remains separate.
