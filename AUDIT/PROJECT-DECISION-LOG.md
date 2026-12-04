@@ -259,3 +259,43 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **Scope:** documentation-only on AUDIT. No implementation, provider provisioning, branch change, permission/configuration change, real account data transfer, or deployment.
 - **Status:** DESIGN DRAFT RECORDED / IMPLEMENTATION NOT AUTHORIZED.
 - **Design:** `AUDIT/SJI-BACKEND-TECHNICAL-DESIGN-2026-12-04.md`.
+
+
+## SJI-CLIENT-STORAGE-DECISION-2026-12-04 — Client-owned account repository option
+
+- **Date:** 2026-12-04 (WIB; exact connector operation time is not exposed).
+- **Repository / branch:** `gamesloricca-afk/SamanthaTheTower` / `AUDIT`.
+- **Preflight AUDIT HEAD:** `1965c205f7abb205bb59d74b219239b009a193dc`.
+- **Governing source:** `AUDIT/MasterPrompt.md`, blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`, read in full during preflight.
+- **Authorization:** Project Owner explicitly authorized documentation and architecture-decision updates on AUDIT only. No implementation or non-AUDIT changes.
+- **Decision status:** **ACCEPTED — OPTIONAL CLIENT-MANAGED STORAGE PATH; IMPLEMENTATION NOT AUTHORIZED**.
+
+### Owner decision
+
+1. A Client with GitHub may store that Client's own raw account JSON, UAP, and account-linked provenance/validation history in a separate repository owned and controlled by that Client.
+2. That repository must be private and access-controlled, and separate from official Samantha GitHub. It must not be another Client's repository, a public/shared repository, or a shared Project.
+3. Official Samantha files remain Owner-controlled. Samantha Clients are read-only consumers of official Samantha files; only the Owner may modify them.
+4. Samantha's access to a Client-owned account repository is read-only by default. A write-back requires supported connector capability, repository permissions, and a separate explicit authorization for the exact write scope.
+5. A Client without GitHub, or who does not want to register/use it, may use files in that Client's own private ChatGPT environment. This is a contextual file option, not a guaranteed durable database or automated backup.
+6. Account data remains SJI/player-owned and must never be promoted into GKB or written to official Samantha GitHub.
+
+### Supersession and conflict resolution
+
+- This decision supersedes the prior blanket rule in `SJI-TENANT-ISOLATION-ARCHITECTURE-2026-12-04.md` that a personal Git repository is not an acceptable account-data store.
+- The earlier controls remain for official Samantha repositories, public/shared repositories, other Clients' repositories, and cross-user data mixing.
+- The centralized SJI backend remains a separate future managed-storage option; this decision does not implement or replace it.
+
+### Evidence classification
+
+- **Verified fact:** preflight fetched the current AUDIT branch HEAD and the named MasterPrompt, decision log, checkpoint, progress, changelog, SJI architecture decision, and SJI backend design files.
+- **User-declared decision:** optional Client-owned private GitHub account storage is allowed; private ChatGPT environment is the fallback for Clients without GitHub.
+- **Design constraint:** official Samantha repository remains Owner-controlled; Client read-only; user account data stays outside GKB.
+- **Unknown:** exact GitHub connector access in each Client's ChatGPT session, ability to access a particular private repo, and whether any supported write path exists.
+- **Unsupported:** automatic sync, permanent retention, tenant-aware SJI backend, or operational integration.
+
+### Scope and validation
+
+- **Files authorized:** MasterPrompt, SJI tenant-isolation architecture, SJI backend technical design, decision log, checkpoint, progress, and changelog on AUDIT only.
+- **Excluded:** SJI implementation, all non-AUDIT branches, GKB canonical data, account data, credentials, GitHub App/permissions, Project settings, hosting, deployment, PR, and merge.
+- **Tests/CI:** not applicable; documentation-only. Content consistency and exact changed paths must be verified after writes.
+- **Next:** future implementation proposal, if desired, must separately assess private repository connector access, least-privilege authorization, data lifecycle/deletion, and SJI integration tests.
