@@ -44,3 +44,12 @@ Run `npm test` and `npm run validate:players` under Node.js 20+. Record actual c
 - 7 of 8 tests passed; the declaration-correction test failed because its JSON-observation assertion used reference equality for an array value.
 - Corrected that assertion to deep equality in the test file only. No parser or player-save file was modified.
 - A subsequent workflow run is required to establish the corrected native test result.
+
+
+## Native CI success checkpoint — 2026-12-04
+- GitHub Actions run [47284932145](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47284932145) completed with conclusion `success`.
+- Runtime: Node.js 20.20.2.
+- `npm test`: 8 tests passed, 0 failed.
+- `npm run validate:players`: all four existing fixture files validated with `VALID_WITH_WARNINGS`, zero structural errors, 437 root fields and 38 array contracts each.
+- Remaining visible limitations: schema registry is not independently verified (`SCHEMA_REGISTRY_NOT_VERIFIED`); cross-reference validation remains unimplemented (`crossRefs=0`). These are explicit limitations, not passing checks.
+- Player JSON files were read in place and were not modified or copied.
