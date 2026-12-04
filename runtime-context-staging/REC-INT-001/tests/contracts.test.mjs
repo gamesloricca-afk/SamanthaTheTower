@@ -143,8 +143,12 @@ test("SDE v3 requires provenance for known account facts while preserving unknow
  known.accountContext.facts[0].provenance={ref:"fixture:sji:001",status:"supported"};
  referenceOk(validateSdeRequestV3,known,"Synthetic known fact with provenance");
 });
-test("SDE adapter preserves exact evidence reference and conservative native-status mapping",()=>{
- const source=fx.adapter.request.evidence.sources[0],entry=fx.bundle.evidenceLedger.find(x=>x.evidenceRef===source.ref);
+test("SDE adapter registers SJI provenance and preserves conservative GKB evidence mapping",()=>{
+ const fact=fx.adapter.request.accountContext.facts[0];
+ const accountSource=fx.adapter.request.evidence.sources.find(x=>x.ref===fact.provenance.ref);
+ assert.ok(accountSource,"SJI account-fact provenance must resolve in the request evidence manifest");
+ assert.equal(accountSource.owner,"SJI");assert.equal(accountSource.status,"unverified");assert.equal(fact.provenance.status,accountSource.status);
+ const source=fx.adapter.request.evidence.sources.find(x=>x.ref==="claim:synthetic-bh-a"),entry=fx.bundle.evidenceLedger.find(x=>x.evidenceRef===source.ref);
  assert.ok(entry);assert.equal(entry.recordRef,source.ref);assert.equal(source.status,"conflicting");
  assert.equal(entry.nativeStatus,"CONFLICTING");assert.equal(entry.eligibilityStatus,"UNKNOWN");
 });
