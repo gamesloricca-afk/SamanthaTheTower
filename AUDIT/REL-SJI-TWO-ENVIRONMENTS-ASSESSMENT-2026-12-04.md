@@ -157,3 +157,33 @@ No separate `AUDIT/PROJECT-BACKLOG.md` exists at the checked path; pending items
 - **Tests/CI for this AUDIT documentation update:** not applicable; no executable code, schema, or workflow is changed. Existing CI results above are historical evidence for their exact TestAccount commits only.
 - **Required post-write validation:** re-fetch every changed AUDIT file, compare pre-write and final AUDIT refs, confirm all changed paths are under `AUDIT/`, and verify final HEAD.
 - **Operational status:** Samantha remains NOT OPERATIONAL under MasterPrompt end-to-end acceptance criteria.
+
+
+## 8. Addendum — Python parser and four-fixture parity validation (2026-12-04)
+
+### 8.1 Verified CI evidence
+
+- TestAccount workflow: [47363126625](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47363126625) — SUCCESS.
+- Exact TestAccount commit tested: `fac1f8f32d79cc507245081ce8662989a30f33f1`.
+- Python 3.12.16 regression suite: 14/14 passed, including huge-integer coercion and recursive type-aware Boolean/Number comparison.
+- TowerSDK `thetowersdk@0.14.1` oracle: normalized-root parity and Battle History live-list parity passed for the synthetic fixture and all four existing player-save fixtures.
+- The four existing fixtures were processed read-only by the CI runner. Oracle files were temporary runner files; logs contained generic pass/fail output only. No raw JSON, player values, identifiers, or warning text were emitted or uploaded.
+- The workflow did not modify the fixtures.
+
+### 8.2 Evidence limits
+
+This establishes structural/root normalization parity and Battle History live-list parity for those exact files and SDK version. It does **not** establish:
+- full typed parity for Workshop, Modules, Cards, Labs, Perks, or Relics;
+- semantic correctness for every extracted gameplay field or current game-version compatibility;
+- a TowerSDK runtime inside ChatGPT or a live upload-to-Samantha handoff;
+- safety of publishing the four genuine player-save fixtures.
+
+The earlier statement that the four fixture contents had not been inspected remains accurate as a human content/privacy review. Automated CI parsing has now occurred; this must not be described as a privacy audit or semantic review.
+
+### 8.3 Governance and architecture
+
+- This one-time read-only CI use was explicitly authorized by the Project Owner in the conversation on 2026-12-04.
+- The SJI staging README and tracking files record the narrow exception and require separate authorization for future use of those fixtures.
+- GitHub Actions remains CI only, not a player-facing runtime or ingestion service. The controlling ChatGPT + GitHub two-environment architecture is unchanged.
+- The public-repository exposure concern for genuine player-save fixtures remains OPEN / URGENT. This validation did not remove, relocate, sanitize, or otherwise remediate those files. Any such remediation requires separate explicit authorization.
+- Samantha remains NOT OPERATIONAL under the end-to-end acceptance criteria.
