@@ -51,5 +51,5 @@ The base `build_report()` does not call `extract_modules()`, so typed Module Eff
 - Numeric coercion now catches Python integer-to-float overflow and returns the SDK-compatible non-finite/null outcome rather than raising.
 - Added a type-aware JSON oracle comparator in parity_compare.py; Boolean and Number are no longer conflated, while finite integer/decimal JSON values compare as JavaScript Number values.
 - Updated parity_test.py to use the comparator for normalized root and Battle History comparisons.
-- Regression tests for the comparator and huge-integer coercion were added to the existing Modules test suite. They have NOT been executed in this session.
+- Regression tests for the comparator and huge-integer coercion are maintained in tests/test_parity_compare.py and tests/test_parser.py. GitHub Actions run 47362510718 executed 14 synthetic tests successfully and passed the pinned TowerSDK 0.14.1 normalized-root and Battle History parity checks.
 - This remains a partial reader. No typed-domain expansion, report integration, workflow change, or runtime integration was made.
