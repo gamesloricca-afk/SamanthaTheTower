@@ -3,6 +3,8 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import {validateRequest,evaluateDecision} from "../../src/index.mjs";
 const fixture=JSON.parse(fs.readFileSync(new URL("../fixtures/third-uw-request.json",import.meta.url),"utf8"));
+fixture.schemaVersion="3.0.0";
+fixture.accountContext.facts[0].provenance={ref:"fixture:SJI:account",owner:"SJI",status:"verified"};
 const src=(ref,owner="GKB",status="verified")=>({ref,owner,status});
 function validAllPaths(){
  const r=structuredClone(fixture);
