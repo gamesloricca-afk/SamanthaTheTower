@@ -109,6 +109,16 @@ def _safe_integer(raw: Any) -> int | None:
     return int(raw)
 
 
+def _coerced_safe_integer(raw: Any) -> int | None:
+    """Match Number.isSafeInteger(coerceSaveNumber(raw)) for migrated branches."""
+    number = coerce_save_number(raw)
+    if number is None or not math.isfinite(number) or not number.is_integer():
+        return None
+    if number < -(2**53 - 1) or number > (2**53 - 1):
+        return None
+    return int(number)
+
+
 def _boolean(raw: Any) -> bool:
     if isinstance(raw, bool):
         return raw
@@ -208,23 +218,25 @@ def _migrated_primary_level(root: dict[str, Any], slot_index: int, item_level: i
     levels = root.get("slotLevels")
     if not isinstance(levels, list) or slot_index >= len(levels):
         return item_level
-    level = _safe_integer(levels[slot_index])
-    if level is None or level < 0:
-        return item_level
-    if "hasMigratedModuleLevelsToSlots" not in root and level <= 0:
-        return item_level
-    return level
+    if "hasMigratedModuleLevelsToSlots" not in root:
+        level = _safe_integer(levels[slot_index])
+        if level is None or level <= 0:
+            return item_level
+        return level
+    level = _coerced_safe_integer(levels[slot_index])
+    return level if level is not None and level >= 0 else item_level
 
 
 def _migrated_assist_level(root: dict[str, Any], slot: dict[str, Any], item_level: int | float | None) -> int | None:
     if "hasMigratedModuleLevelsToSlots" in root and not _boolean(root["hasMigratedModuleLevelsToSlots"]):
         return item_level
-    level = _safe_integer(slot.get("level"))
-    if level is None or level < 0:
-        return item_level
-    if "hasMigratedModuleLevelsToSlots" not in root and level <= 0:
-        return item_level
-    return level
+    if "hasMigratedModuleLevelsToSlots" not in root:
+        level = _safe_integer(slot.get("level"))
+        if level is None or level <= 0:
+            return item_level
+        return level
+    level = _coerced_safe_integer(slot.get("level"))
+    return level if level is not None and level >= 0 else item_level
 
 
 def _slot_record(raw: Any, *, slot_key: str, role: str, category: str,
