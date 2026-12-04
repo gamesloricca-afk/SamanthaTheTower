@@ -11,4 +11,9 @@
 - Added synthetic unit-test source.
 - Added project README, progress, checkpoint, and changelog.
 - No player-save fixture, CI workflow, other branch, backend, API, server, database, or runtime integration was changed.
-- Test execution remains pending; no SDK parity claim is made.
+- Added `sdk-oracle.mjs` and `parity_test.py` using an in-memory synthetic save root and the pinned SDK installation already managed by SJI-PYTHON-PARSER-001.
+- Extended the existing `sji-python-parser-001.yml` workflow path filter and test steps to execute the report tests and TowerSDK oracle comparison.
+- Initial CI run 47385607692 exposed an SDK module-resolution issue; the import was corrected to resolve from the existing parser package installation.
+- Final GitHub Actions run 47385734096 completed SUCCESS: 6/6 unit tests passed and Labs/Workshop report assertions matched TowerSDK 0.14.1 synthetic output.
+- A separate SJI Staging Tests run 47385734145 completed SUCCESS; its existing-player-save validation step was skipped.
+- No player-save fixture was used. Actual-save parity, ChatGPT upload runtime, and end-to-end Samantha operation remain unverified.
