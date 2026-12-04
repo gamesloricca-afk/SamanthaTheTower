@@ -4,8 +4,9 @@
   "type": "module",
   "scripts": {
     "test": "npm run test:unit",
-    "test:unit": "node --test relationship-traversal.test.mjs rel-runtime-caller.test.mjs",
-    "test:integration": "node --test relationship-gkb-integration.mjs"
+    "test:unit": "node --test relationship-traversal.test.mjs rel-runtime-caller.test.mjs runtime-api.test.mjs runtime-bootstrap.test.mjs",
+    "test:integration": "node --test relationship-gkb-integration.mjs",
+    "start": "node runtime-server.mjs"
   },
   "engines": {
     "node": ">=20"
