@@ -602,3 +602,10 @@ Added `AUDIT/REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04.md` and updated the 
 - Recorded current branch baselines and SDE standalone CI evidence; clarified that current SDE implementation is not integrated with SJI/GKB/REL and cannot be executed by ChatGPT through repository read access.
 - Recorded provenance-hardening and Low-confidence governance findings, stale GKB SDE status, unresolved SJI input-authority conflict, and ACT-01..ACT-10 acceptance scenarios.
 - Documentation-only AUDIT update. No SDE/GKB/SJI/REL/TestAccount code, schema, tests, fixtures, workflows, canonical/account data, branch, PR or merge changed. No code tests run.
+
+### SDE-IRA-001 — post-write verification
+
+- Pre-write AUDIT HEAD: `acd6b64cf9efbd4d92b286ac257c44784532dd4b`.
+- Reporting HEAD after the five authorized paths: `6b62e526a2ae6d70b4b9295e801bca4a5203b9fb`.
+- Compare: 5 commits ahead / 0 behind; exactly `AUDIT/SDE-INTEGRATION-READINESS-AUDIT-2026-12-04.md`, `AUDIT/PROJECT-CHECKPOINT.md`, `AUDIT/PROJECT-PROGRESS.md`, `AUDIT/PROJECT-CHANGELOG.md`, and `AUDIT/PROJECT-RECOMMENDATION-BACKLOG.md` changed.
+- All five files re-fetched successfully. Documentation-only; no code tests run; no non-AUDIT files or branches changed.
