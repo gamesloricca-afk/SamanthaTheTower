@@ -524,3 +524,13 @@ The Project Owner explicitly authorized alignment of README documentation across
 - **Preservation:** v2 request schema snapshot and v2 compatibility fixture retained; policyVersion 2.0.0 and Decision Result v2.0.0 unchanged. No genuine player JSON or canonical GKB data touched.
 - **Status:** COMPLETED / CI VERIFIED. Static synthetic contract validation only; live handoff and Samantha operational acceptance remain NOT VERIFIED.
 - **Detailed report:** `AUDIT/REC-INT-001-V3-STAGING-MIGRATION-2026-12-04.md`.
+
+
+## 2026-12-04 — REC-INT-001 v3 migration — semantic provenance correction
+
+- **Finding after first successful CI:** SDE v3 semantic validation requires a supplied account-fact provenance ref to resolve in `request.evidence.sources`; the synthetic fixture's `fixture:sji:001` ref was initially missing there.
+- **Correction authorized within migration scope:** register the existing ref as `owner=SJI`, `status=unverified`, with no change to the account fact's UNKNOWN state/value.
+- **Regression:** assert manifest resolution and matching SJI owner/status; preserve GKB conflicting-source checks.
+- **Final TestAccount HEAD:** `8b700a6d8d81bc5d3ad477015827c725269f8ce7`.
+- **Final CI:** run `47374126356`, SUCCESS, 26/26; supersedes earlier run `47373404656` as final acceptance evidence.
+- **Status:** REC-INT-001 v3 migration COMPLETED / CI VERIFIED, limited to synthetic contract fixtures. No live handoff or Samantha operational acceptance is implied.
