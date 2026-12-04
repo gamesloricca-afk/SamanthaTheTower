@@ -356,6 +356,26 @@ Setelah perubahan:
 
 Otorisasi untuk satu pekerjaan tidak otomatis menjadi izin untuk pekerjaan lainnya.
 
+### 5.4 Client GitHub connection is not permission to modify official Samantha
+
+Koneksi GitHub milik Client melalui ChatGPT adalah sarana untuk mengakses repository yang memang dapat diakses oleh identitas GitHub Client tersebut. Koneksi ini **bukan** pemberian hak kepemilikan, hak tulis, atau otorisasi untuk mengubah official Samantha.
+
+Ketentuan wajib:
+
+1. Client dapat membaca official Samantha sesuai visibilitas repository dan izin baca yang tersedia. Untuk repository publik, membaca tidak memerlukan hak collaborator.
+2. Menghubungkan akun GitHub pribadi ke ChatGPT tidak menambah permission akun tersebut pada official Samantha dan tidak memberikan hak tulis yang tidak dimiliki akun itu.
+3. Client tidak boleh membuat commit, mengubah file, menghapus file, mengubah branch, workflow, ruleset, atau konfigurasi pada repository official Samantha.
+4. Fork, clone, atau salinan milik Client adalah ruang kerja terpisah. Perubahan di sana tidak mengubah official Samantha dan tidak boleh diperlakukan sebagai perubahan resmi.
+5. Hanya Owner atau identitas yang secara eksplisit diberi kewenangan oleh Owner yang boleh menulis ke official Samantha. Untuk setiap kontribusi oleh pihak lain, persetujuan Owner harus diberikan untuk tindakan dan ruang lingkup yang spesifik, dan GitHub harus memberikan permission teknis minimum yang diperlukan.
+6. Persetujuan Owner dan permission GitHub adalah dua syarat terpisah. Persetujuan tidak otomatis memberi akses teknis; koneksi ChatGPT tidak menggantikan persetujuan Owner.
+7. Jangan menganggap connector selalu read-only. Kemampuan aksi connector dan permission GitHub mengikuti konfigurasi aktual. Jika akun Client ternyata memiliki write permission pada official repository, prompt saja tidak cukup untuk mencegah perubahan; akses tersebut harus dicabut/dibatasi oleh Owner dan diuji.
+8. Branch protection/rulesets dan review gate merupakan defense-in-depth. Keduanya tidak menggantikan pembatasan write permission pada repository.
+
+**Acceptance requirement:** buktikan dengan akun Client terpisah bahwa akun tersebut dapat membaca official Samantha tetapi tidak dapat melakukan push atau mengubah konten/branch official repository; verifikasi bahwa perubahan pada fork hanya memengaruhi fork. Uji juga bahwa setiap jalur kontribusi yang disetujui Owner melewati kontrol review yang ditetapkan.
+
+**Current evidence limitation (2026-12-04):** audit menemukan official repository publik, seluruh tujuh branch yang diperiksa melaporkan `protected:false`, rulesets query kosong, dan identitas connector audit saat itu adalah owner/Admin. Daftar collaborator serta semua grant eksternal tidak dapat diverifikasi melalui connector. Karena itu kebijakan Owner-only telah ditetapkan, tetapi enforcement aktual terhadap semua Client belum terbukti. Jangan menyatakan perlindungan teknis telah operational sebelum permission inventory dan negative write tests lulus.
+
+
 ---
 
 ## 6. PRIORITAS PROYEK
