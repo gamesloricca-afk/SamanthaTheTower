@@ -29,3 +29,11 @@
 ## Follow-up audit note — 2026-12-04
 
 The separate `SJI-MODULE-CROSSWALK-001` decoder is not imported by this base reader. The latest static audit also reports that `build_report()` does not call `extract_modules()`, so the CLI report does not expose typed Module Effects. The reported `_enum_number()` fractional coercion and `_boolean()` numeric-to-false conversion are validation risks; they have not been demonstrated as runtime failures in this documentation-only update. See the crosswalk audit note for the remaining output contract and test matrix.
+
+
+## 2026-12-04 — Expanded static audit and negative-test plan
+
+- Added a code-level audit of enum/Boolean coercion, malformed Effect ID fallback, lock conversion, catalog dictionary overwrite, metadata validation, primary/Assist slot diagnostics, migrated levels, and BOM handling.
+- Added `NEGATIVE-TEST-MATRIX-2026-12-04.md` with prioritized synthetic cases and expected safety behavior.
+- Distinguished documented module catalog shape (53 rows, 52 named, empty index 0, absent index 49) from effect catalog metadata (331 rows); no assumption of contiguous effect IDs is made.
+- No implementation or test source changed; no tests were executed. SDK parity is not claimed.
