@@ -16,9 +16,11 @@ A Python implementation of the public TowerSDK Tool Export JSON ingestion contra
 - Synthetic tests and parity comparison with pinned SDK for normalized root and Battle History list.
 
 ## Compatibility boundary
-This is a **partial compatibility reader**, not a full port of the seven typed TowerSDK extractors. Workshop, Modules, Cards, Labs, Perks, Relics, and Battle History groups (except Battle History list lookup) are raw source observations, not catalog-backed SDK outputs. Module identity/effect decoding, lab/relic/card catalogs, workshop stat mapping, and complete SDK warning semantics are not implemented.
+This file is a **partial compatibility reader**, not a full port of the seven typed TowerSDK extractors. Workshop, Modules, Cards, Labs, Perks, Relics, and Battle History groups (except Battle History list lookup) are raw source observations, not catalog-backed SDK outputs. In particular, this file does not decode Module Effects: it does not map Effect IDs to names, rarity, benefit values, or positional lock state.
 
-Status labels: `typedExtractorParity=NOT_IMPLEMENTED`, `gameVersionCompatibility=UNVERIFIED`, `sourceAuthority=SUPPORTING_ONLY`, `decisionAuthority=PLAYER_DECLARATION`.
+A separate typed Modules implementation exists at `../SJI-MODULE-CROSSWALK-001/module_extractor.py` and uses `module_effect_catalog.json`. That separate crosswalk is not imported by this base reader. Its implementation and remaining gaps are documented in [Module Effects Audit Findings](../SJI-MODULE-CROSSWALK-001/MODULE-EFFECTS-AUDIT-2026-12-04.md). The crosswalk resolves known effect labels/category/rarity/benefit/cluster and lock state, but exact eight-slot validation, explicit decoded empty-slot records, display-value formatting, target-substat IDs, and SDK parity remain pending.
+
+Status labels for this reader: `typedExtractorParity=NOT_IMPLEMENTED`, `gameVersionCompatibility=UNVERIFIED`, `sourceAuthority=SUPPORTING_ONLY`, `decisionAuthority=PLAYER_DECLARATION`.
 
 ## Run
 ```bash
