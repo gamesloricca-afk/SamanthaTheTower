@@ -191,3 +191,12 @@ Documentation only; no tests executed.
 - [ ] Port canonical displayValue formatter.
 - [ ] Execute regression tests and pinned SDK oracle validation.
 - Validation remains NOT RUN; full parity remains NOT PROVEN.
+
+
+## 2026-12-05 — Labs + Workshop report contract
+
+- Added `SJI-LABS-WORKSHOP-REPORT-001` under TestAccount/SJI-staging.
+- Labs reporting includes catalog-provided research names/categories, progress, active queue, summary counts, warnings, and raw/display spend values.
+- Workshop reporting distinguishes optional raw active save fields (`activeRaw`), the SDK-resolved `active` snapshot, and stored presets. TowerSDK 0.14.1 may fall back to the selected preset when active arrays contain no positive levels; without `activeRaw`, the report labels this ambiguity explicitly.
+- Added active-versus-preset difference reporting and the Owner-approved Tower suffix formatter through `aj`.
+- Synthetic tests are authored but not executed. No player saves, workflows, or other branches were changed. SDK parity and ChatGPT upload runtime remain unverified.
