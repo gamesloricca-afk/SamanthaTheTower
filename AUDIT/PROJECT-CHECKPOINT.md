@@ -901,3 +901,12 @@ The final scan observed independent Owner-authored commits on TestAccount (`9fc8
 - **Validation:** current-head Origin/SDK Compatibility run `47276367223` SUCCESS. Full regression run `47068251218` was on prior GKB head and passed 49/49; no new full regression/integrity audit run.
 - **Next:** REC-GKB-002 closed. REC-GKB-001 remains pending approval. Keep Domain 17 source conflicts unresolved and presented side by side. Documentation freshness and GKB2 purpose remain separate open items.
 - **Report:** `AUDIT/REC-GKB-002-FINAL-MIGRATION-REGISTER-2026-12-04.md`.
+
+
+### REC-GKB-002-PHASE-3 — post-write verification and closure
+
+- **Pre-checkpoint-closeout AUDIT HEAD:** `59dffb5cea3a155e81d54746a68a54a17b7c2b80`.
+- **Final register:** `AUDIT/REC-GKB-002-FINAL-MIGRATION-REGISTER-2026-12-04.md`, verified blob `9326a268781415e030117a4d8d0824076d4898c8`; report creation commit `1fb69ac67b5775a93d2616748d909e8b5ac054bb`.
+- **Updated tracking:** REC-GKB-002 phase audit, project progress, checkpoint, decision log and changelog were fetched back successfully after writes. Verified final register reports zero path moves; REC-GKB-001 remains pending.
+- **Current GKB HEAD at verification:** `415de816ba6576ff4477ffdc97abfe77b5e3bd97`; no GKB write made by Phase 3. Current AUDIT pre-checkpoint HEAD above. Main HEAD observed at `efc88e7bd00cd358ac5fc3f524734351ab90de6a`; its GKB2 placeholder removal is a separate commit and was not authored by this task.
+- **Status:** REC-GKB-002 COMPLETE — final migration register and audit tracking written; no migration performed. REC-GKB-001 remains PENDING OWNER APPROVAL. No Domain 17 conflict resolution performed.
