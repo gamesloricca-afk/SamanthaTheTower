@@ -66,3 +66,13 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - The older SDK graph/export compatibility validator still reports 17 passed, 1 failed, and 1 warning due to an origin/schema mismatch (`game` is observed but absent from the schema enum). That legacy check is advisory and did not block the new fixture runtime test; its failure is not represented as a pass.
 - **Evidence boundary:** TowerSDK has now genuinely executed against these four repository fixtures in GitHub Actions. This does not provide a TowerSDK runtime inside ChatGPT, does not prove the live upload-to-Samantha flow, does not establish semantic correctness of extracted game data, and does not change Player-Declared Authority.
 - No fixture, player JSON, parser, or other branch was modified. No new branch or folder was created.
+
+
+## 2026-12-04 — SJI-BROWSER-TEST-003 checkpoint
+
+- **Status:** IMPLEMENTED — CI IN PROGRESS.
+- **Branch:** `TestAccount`; **folder:** `SJI-staging/SJI-BROWSER-TEST-003/`.
+- **Authorization:** Project Owner approval for direct public browser decoder API compatibility test.
+- **SDK:** `thetowersdk@0.14.1`; upstream source commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+- **CI run:** [47320642377](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47320642377). Dependency install and browser-target bundle build passed; Chromium installation/test pending at checkpoint.
+- **Boundaries:** no fork, upstream modification, ChatGPT upload integration, backend/MCP/storage, personal save data, or changes outside TestAccount.
