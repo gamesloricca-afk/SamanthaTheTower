@@ -195,7 +195,7 @@ def extract_modules(root: dict[str, Any]) -> dict[str, Any] | None:
                 warnings.append(f"Unknown module infoIndex {item['infoIndex']} in primary {category}.")
             if item["identity"] and item["mappedCategory"] != category:
                 warnings.append(f"infoIndex {item['infoIndex']} ({item['moduleName']}) category "
-                                f"{item['category']} does not match expected primary {category}.")
+                                f"{item['mappedCategory']} does not match expected primary {category}.")
             equipped.append(item)
     else:
         warnings.append("moduleEquipped array missing from save.")
@@ -217,9 +217,9 @@ def extract_modules(root: dict[str, Any]) -> dict[str, Any] | None:
             item["level"] = _migrated_assist_level(root, raw, item["level"])
             if item["infoIndex"] is not None and item["identity"] is None:
                 warnings.append(f"Unknown module infoIndex {item['infoIndex']} in assist {category}.")
-            if item["identity"] and item["category"] != category:
+            if item["identity"] and item["mappedCategory"] != category:
                 warnings.append(f"infoIndex {item['infoIndex']} ({item['moduleName']}) category "
-                                f"{item['category']} does not match assist type {category}.")
+                                f"{item['mappedCategory']} does not match assist type {category}.")
             raw_upgrade = _enum_number(raw.get("uniqueEffectEfficiencyLevel"))
             if raw_upgrade is not None and 0 <= raw_upgrade <= 3:
                 item["assistUniqueEffectUpgradeLevel"] = raw_upgrade
