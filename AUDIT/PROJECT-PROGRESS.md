@@ -670,3 +670,14 @@ At AUDIT preflight HEAD `04f1fef8bd2d31049a39c30e514c34d1b996fc84`, inspected al
 ### REC-GKB-003 — final branch-head refresh
 
 A final scan after the AUDIT tracking commits observed unrelated Owner-authored movement on TestAccount (`9fc8583e1ae4983278da80d3bd765f288e448b25`, SJI-STAGING-001 local validation note) and main (`272b183fdf7f40b17d26cf5d089c712dc81b0d0a`, SJI-STAGING-001 exact-source validation note). No writes were made by REC-GKB-003 to either branch; root README/GKB2 path inventory is unchanged. Final AUDIT HEAD: `ab70230f9eeeb678b603e617400bf905afad8496`. See the REC-GKB-003 report addendum.
+
+
+### REC-GKB-002 Phase 3 — final migration register (2026-12-04)
+
+- **Status:** COMPLETE — final identity-preserving register recorded; zero path moves or renames.
+- AUDIT preflight HEAD: `5c0a050989afa0b04af3fbfe9d2012612f061613`; GKB inspected HEAD: `415de816ba6576ff4477ffdc97abfe77b5e3bd97`.
+- Current GKB tree: 6,191 files repository-wide; 6,149 under GKB; complete recursive tree. Architecture map path arrays all resolve (56 adapters, 15 schemas, 46 test code files, 1 fixture, 39 workflows, 28 validation Markdown files, 5,283 canonical claims).
+- Final register preserves every existing GKB path; zero migrations, canonical edits, merges or GKB writes. Current GKB delta from Phase 1 baseline is only deletion of exact duplicate root `readme.md`.
+- Main origin workflow and TestAccount REL pinned sparse-checkout consumers remain compatible. Domain 17 batches 05/06/07 stay branch-local; all 55 approved IDs already exist in canonical formulas domain.
+- Report: `AUDIT/REC-GKB-002-FINAL-MIGRATION-REGISTER-2026-12-04.md`.
+- Open separately: architecture snapshot metadata and implementation-plan documentation debt; REC-GKB-001 still awaits approval; GKB2 non-empty artifact remains on GKB/AUDIT; full D17 payload equality and current-head full GKB regression not run.
