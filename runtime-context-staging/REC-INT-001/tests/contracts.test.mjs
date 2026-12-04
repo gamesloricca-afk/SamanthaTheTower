@@ -11,21 +11,23 @@ const json=p=>JSON.parse(fs.readFileSync(path.join(root,p),"utf8"));
 const fx=json("fixtures/valid-fixtures.json");
 const contracts=json("schemas/contracts.schema.json");
 const gkbSchema=json("references/gkb-claim.schema.snapshot.json");
-const sdeRequestSchema=json("references/sde-decision-request.v2.schema.snapshot.json");
+const sdeRequestV2Schema=json("references/sde-decision-request.v2.schema.snapshot.json");
+const sdeRequestV3Schema=json("references/sde-decision-request.v3.schema.snapshot.json");
 const sdeResultSchema=json("references/sde-decision-result.v2.schema.snapshot.json");
 
 const contractAjv=new Ajv2020({allErrors:true,strict:true,allowUnionTypes:true});
 addFormats(contractAjv);
-for(const ref of [gkbSchema,sdeRequestSchema,sdeResultSchema]) contractAjv.addSchema({$id:ref.$id,type:"object",additionalProperties:true});
+for(const ref of [gkbSchema,sdeRequestV2Schema,sdeRequestV3Schema,sdeResultSchema]) contractAjv.addSchema({$id:ref.$id,type:"object",additionalProperties:true});
 contractAjv.addSchema(contracts);
 
 const referenceAjv=new Ajv2020({allErrors:true,strict:false,allowUnionTypes:true});
 addFormats(referenceAjv);
-for(const ref of [gkbSchema,sdeRequestSchema,sdeResultSchema]) referenceAjv.addSchema(ref);
+for(const ref of [gkbSchema,sdeRequestV2Schema,sdeRequestV3Schema,sdeResultSchema]) referenceAjv.addSchema(ref);
 
 const validateContract=key=>contractAjv.compile({$ref:contracts.$id+"#/$defs/"+key});
 const validateGkbRecord=referenceAjv.getSchema(gkbSchema.$id);
-const validateSdeRequest=referenceAjv.getSchema(sdeRequestSchema.$id);
+const validateSdeRequestV2=referenceAjv.getSchema(sdeRequestV2Schema.$id);
+const validateSdeRequestV3=referenceAjv.getSchema(sdeRequestV3Schema.$id);
 const validateSdeResult=referenceAjv.getSchema(sdeResultSchema.$id);
 function contractOk(key,value){const v=validateContract(key);assert.equal(v(value),true,JSON.stringify(v.errors));}
 function referenceOk(v,value,label){assert.equal(v(value),true,label+": "+referenceAjv.errorsText(v.errors));}
@@ -54,7 +56,7 @@ function assertBundleSemantics(bundle){
 }
 
 test("pinned upstream schemas compile in compatibility mode and internal contracts compile in strict mode",()=>{
- for(const s of [gkbSchema,sdeRequestSchema,sdeResultSchema])assert.ok(referenceAjv.getSchema(s.$id),s.$id);
+ for(const s of [gkbSchema,sdeRequestV2Schema,sdeRequestV3Schema,sdeResultSchema])assert.ok(referenceAjv.getSchema(s.$id),s.$id);
  for(const k of ["sjiUapSlice","gkbRetrievalResult","relTraversalResult","unifiedContextBundle","sdeDecisionRequestAdapter"])assert.doesNotThrow(()=>validateContract(k));
 });
 test("valid SJI, GKB, REL and Context Bundle fixtures conform to strict contracts",()=>{
@@ -123,10 +125,23 @@ test("unknown, missing, zero, null and empty remain distinct",()=>{
  assert.equal(fx.sji.uap.research.Damage,"UNKNOWN");assert.equal(fx.sji.uap.workshop.Damage,0);
  assert.equal(Object.hasOwn(fx.sji.uap.emptyDomain,"emptyValue"),false);assert.equal(fx.sji.snapshot.gameVersion,null);
 });
-test("SDE adapter request is validated against exact pinned v2 request schema",()=>{
- contractOk("sdeDecisionRequestAdapter",fx.adapter);assert.equal(fx.adapter.contextBundleRequestId,fx.adapter.request.requestId);
- referenceOk(validateSdeRequest,fx.adapter.request,"SDE Decision Request v2");
- const invalid=clone(fx.adapter.request);delete invalid.policyVersion;assert.equal(validateSdeRequest(invalid),false);
+test("SDE adapter targets current v3 request contract and rejects mismatched versions",()=>{
+ contractOk("sdeDecisionRequestAdapter",fx.adapter);assert.equal(fx.adapter.targetContractVersion,"3.0.0");assert.equal(fx.adapter.contextBundleRequestId,fx.adapter.request.requestId);
+ referenceOk(validateSdeRequestV3,fx.adapter.request,"SDE Decision Request v3");
+ const missingPolicy=clone(fx.adapter.request);delete missingPolicy.policyVersion;assert.equal(validateSdeRequestV3(missingPolicy),false);
+ const wrongVersion=clone(fx.adapter.request);wrongVersion.schemaVersion="2.0.0";assert.equal(validateSdeRequestV3(wrongVersion),false);
+});
+test("SDE v2 request remains a pinned historical compatibility contract",()=>{
+ const legacy=fx.adapterV2Compatibility.request;assert.equal(legacy.schemaVersion,"2.0.0");
+ referenceOk(validateSdeRequestV2,legacy,"Historical SDE Decision Request v2");
+ const wrongVersion=clone(legacy);wrongVersion.schemaVersion="3.0.0";assert.equal(validateSdeRequestV2(wrongVersion),false);
+});
+test("SDE v3 requires provenance for known account facts while preserving unknown states",()=>{
+ assert.equal(fx.adapter.request.accountContext.facts[0].state,"unknown");
+ const known=clone(fx.adapter.request);known.accountContext.facts[0].state="known";known.accountContext.facts[0].value="synthetic-known-value";delete known.accountContext.facts[0].provenance;
+ assert.equal(validateSdeRequestV3(known),false);
+ known.accountContext.facts[0].provenance={ref:"fixture:sji:001",status:"supported"};
+ referenceOk(validateSdeRequestV3,known,"Synthetic known fact with provenance");
 });
 test("SDE adapter preserves exact evidence reference and conservative native-status mapping",()=>{
  const source=fx.adapter.request.evidence.sources[0],entry=fx.bundle.evidenceLedger.find(x=>x.evidenceRef===source.ref);
