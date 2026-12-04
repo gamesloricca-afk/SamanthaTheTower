@@ -19,7 +19,8 @@ Implement a Python typed Modules extractor alongside the existing partial Tool E
 - Unity List live-item truncation through the existing read_save_list_items helper.
 - Inventory classification aligned to SDK isOwnedModuleSaveItem eligibility: known identity, valid rarity, and positive level or at least one positive effect.
 - Raw inventory preservation and explicit skip reasons, rather than silently losing rows.
-- Effects and lock flags retained as typed arrays. Effect-label decoding is explicitly pending; no effect names are guessed.
+- 331 module effect IDs crosswalked from the pinned SDK asset table to effect labels, categories, rarity tiers, benefit values and cluster indices. Lock flags are joined by slot index.
+- Effect display-value formatting and full target-substat ID parity remain pending; unknown IDs remain explicit and are never guessed.
 - Warnings for unknown module indices, slot/category mismatch, missing arrays, and unsupported data.
 
 ## Important SDK crosswalk findings
