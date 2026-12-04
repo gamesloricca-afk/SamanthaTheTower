@@ -89,3 +89,13 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - [x] Added synthetic regression cases for the above and the type-aware oracle comparator.
 - [ ] Run the updated synthetic suite and identical-input TowerSDK 0.14.1 oracle tests.
 - Validation: code and tests updated; no tests executed and no parity claim.
+
+## 2026-12-04 — Module Effects output follow-up
+
+- [x] Added known-effect rarityValue, moduleType, benefitType, and targetSubstatId metadata.
+- [x] Added SDK unknown-effect fallback label/tier/default values and explicit decode status.
+- [x] Added synthetic regression cases for known metadata and unknown effects.
+- [ ] Port and verify the pinned SDK canonical displayValue formatter and source chart.
+- [ ] Run synthetic tests and SDK oracle checks.
+- Decision recorded: base build_report() remains raw-only; typed Modules extraction stays a separate API.
+- Validation: tests NOT RUN; output parity remains incomplete until displayValue and oracle comparisons are complete.
