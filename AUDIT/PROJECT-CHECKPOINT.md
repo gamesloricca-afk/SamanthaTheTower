@@ -1258,3 +1258,17 @@ Owner authorization received for README alignment across all seven branches and 
 - **Status:** README UPDATE COMPLETED / VERIFIED; REC-INT-001 v3 STAGING MIGRATION NOT PERFORMED / OUTSTANDING.
 - **Detailed report:** `AUDIT/REC-INT-001-README-VERSION-ALIGNMENT-2026-12-04.md`.
 - **Next:** obtain separate scope approval for v3 staging migration and, if desired, separate SDE README alignment.
+
+
+## 2026-12-04 — REC-INT-001-V3-STAGING-MIGRATION-002 — completed and CI verified
+
+- **Owner authorization:** explicit approval to migrate REC-INT-001 staging to SDE request v3 while retaining v2 historical compatibility.
+- **Pre-change heads:** AUDIT `c1a136e7a935171a2b5fff859db9c55fa6a924ef`; TestAccount `34ad638ca403f09bb05e4977a0be97f671ce8f1a`; SDE `c702bb0d5b95042449bcc51c898b9131afc025f1`.
+- **Final TestAccount HEAD:** `3da458725a3360b6681b079bf81e52a67aef5994`.
+- **Changed paths:** exactly six REC-INT-001 files: README, synthetic fixture, v3 schema snapshot, source snapshot manifest, adapter contract schema and contract tests. No other TestAccount path changed.
+- **CI:** GitHub Actions run `47373404656` SUCCESS on exact final HEAD; 26/26 tests passed, 0 failures/skips. Job `145182067997`. Node 24.22.3, npm 11.19.1; install, dependency tree verification and npm test all passed.
+- **V2 preservation:** v2 request snapshot unchanged at blob `b3fc40ff117c2dc4044dc6a0cbcf71732c33774c`; v2 request compatibility fixture retained and validated. Decision Result v2 snapshot unchanged at `eac104f4fd27df101505b8b2c1720922a6451fb5`; policyVersion remains 2.0.0.
+- **V3 integrity:** new v3 snapshot blob `e93081c5ec6973de0d701423c0aec621a56293f5`, byte-identical to SDE owner schema at SDE HEAD `c702bb0d5b95042449bcc51c898b9131afc025f1`.
+- **Data integrity:** synthetic `research.Damage` remains UNKNOWN; GKB conflict remains OPEN; no genuine player JSON, canonical GKB or other module data changed.
+- **Status:** REC-INT-001 V3 STAGING MIGRATION COMPLETED / CI VERIFIED. Static synthetic contract tests only; no live module handoff or Samantha operational acceptance.
+- **Detailed report:** `AUDIT/REC-INT-001-V3-STAGING-MIGRATION-2026-12-04.md`.
