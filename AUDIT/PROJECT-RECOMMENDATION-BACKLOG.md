@@ -678,3 +678,17 @@ This status update supersedes the earlier migration-pending and authorization-bl
 - **Final TestAccount HEAD:** `8b700a6d8d81bc5d3ad477015827c725269f8ce7`.
 - **Final CI acceptance:** run `47374126356`, SUCCESS, 26/26 passed on the exact final HEAD. This supersedes run `47373404656` listed in the earlier closeout above.
 - Six REC-INT-001 paths only; live producer/handoff remains NOT VERIFIED and Samantha remains NOT OPERATIONAL.
+
+
+## SDE-README-V3-ALIGNMENT-001 — superseding status (2026-12-04)
+
+| Item | Updated status | Evidence / next gate |
+|---|---|---|
+| SDE README active-v2 wording conflict | CLOSED — DOCUMENTATION ALIGNED | SDE commit `db9b0c3824fab7d65005085da2f4637d7d262ddd`; request v3 active, request v2 compatibility, result v2 and policy v2 current; exactly one README path changed |
+| Live request producer construction | OPEN / NOT VERIFIED | No end-to-end producer/handoff evidence established by this documentation task |
+| ChatGPT-native SJI/GKB/REL-to-SDE handoff | OPEN / NOT VERIFIED | Must be demonstrated within ChatGPT + GitHub only; no third environment |
+| Samantha operational acceptance | NOT ESTABLISHED | MasterPrompt end-to-end acceptance criteria remain unmet |
+
+This update supersedes prior backlog statements that the SDE README still requires a separate alignment. Historical entries are retained as records of the prior state.
+
+Detailed report: `AUDIT/SDE-README-V3-ALIGNMENT-2026-12-04.md`.
