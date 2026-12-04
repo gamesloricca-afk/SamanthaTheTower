@@ -45,3 +45,9 @@ jobs:
       - name: Compare Python Module Effects with TowerSDK 0.14.1
         working-directory: SJI-staging/SJI-MODULE-CROSSWALK-001
         run: python module-effects-parity.py fixtures/module-effects-synthetic.json "$RUNNER_TEMP/module-effects-oracle.json"
+      - name: One-time Module Effects parity check — tr3.json
+        if: github.event_name == 'push' && github.event.head_commit.message == 'SJI: one-time Module Effects parity test for tr3.json'
+        working-directory: SJI-staging/SJI-MODULE-CROSSWALK-001
+        run: |
+          node module-effects-oracle.mjs fixtures/player-saves/tr3.json "$RUNNER_TEMP/module-effects-player-oracle.json"
+          python module-effects-parity.py fixtures/player-saves/tr3.json "$RUNNER_TEMP/module-effects-player-oracle.json"
