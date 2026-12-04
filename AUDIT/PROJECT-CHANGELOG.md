@@ -479,3 +479,11 @@ Added `AUDIT/REC-GKB-002-DEPENDENCY-PATH-AUDIT-2026-12-04.md`. Reconciled the cu
 ## 2026-12-04 — REC-GKB-002 Phase 2 cross-branch consumer scan
 
 Enumerated all seven branches and identified the main origin-schema workflow and TestAccount REL staging tests as direct GKB path consumers. TestAccount REL run `47246206622` passed 17 unit and 4 integration tests against pinned GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760`. Found three Domain 17 staged batches shared by main/AUDIT but absent from GKB, a root README case collision, and GKB2 artifact case divergence. No non-AUDIT files changed. Updated the REC-GKB-002 report and migration dispositions; final register awaits Owner decisions.
+
+
+## 2026-12-04 — REC-GKB-003 cross-branch cleanup and Domain 17 reconciliation
+
+- Added `AUDIT/REC-GKB-003-CROSS-BRANCH-README-GKB2-DOMAIN17-RECONCILIATION-2026-12-04.md` with seven-branch HEAD/path/blob inventory, cleanup record, Domain 17 batch 05/06/07 ID reconciliation, conflict disposition, and validation limitations.
+- Removed byte-identical lowercase `readme.md` copies from GKB, SDE, SJI, and SOP; verified all seven branch trees after writes. Kept main/AUDIT README variants because their contents differ. Kept non-empty GKB2 artifacts on main/AUDIT/GKB.
+- No Domain 17 claims republished: the 55 approved IDs in the union of batches 05/06/07 already exist in canonical GKB Domain 17. Existing Thorns 30%/60% conflict remains open, both claims retained.
+- No GKB canonical content, tests, CI, migration, merge, or deployment changed. Full payload comparison and GKB CI/tests remain not run.
