@@ -1,6 +1,8 @@
 
 # TheTowerData Reports
 
+> Staging copy of the report guidance. These reports document repository-side preservation/import/validation activity only; they do not establish a Samantha runtime, ChatGPT code execution, or live-game behavior.
+
 This directory stores preservation, import, and validation reports.
 
 Each report should identify:
