@@ -113,3 +113,27 @@ The catalog snapshots currently declare 53 module rows (52 named; empty index 0;
 See [Negative Test Matrix](NEGATIVE-TEST-MATRIX-2026-12-04.md) for named synthetic cases, priorities, proposed expected behavior, and SDK-oracle gates.
 
 **Status:** static review and test design only. No tests executed; no implementation changed; no SDK parity claim.
+
+## 12. Direct comparison against pinned SDK — additional findings (2026-12-04)
+
+**Compared source files:** pinned TowerSDK 0.14.1 `src/save/modules/read.ts` and `src/save/modules/decode.ts`, against this folder's `module_extractor.py`. This section distinguishes actual save-reader behavior differences from behavior belonging to a separate preview/substat decoder.
+
+### A. Confirmed behavior differences
+
+1. **Numeric coercion / flooring — high.** SDK `readSaveModuleItem()` applies `coerceSaveNumber()` directly to `infoIndex`, `level`, `effects`, `rerollCounter`, and `shardsSpent`; `readSaveEnumValue()` also returns the coerced number. The Python extractor routes several of these values through `_enum_number()`, which applies `math.floor()`. Therefore fractional numeric inputs can produce a different value in Python than in the SDK. This is a parity difference, not an instruction to reject all fractional values: the pinned SDK's own coercion is permissive. Preserve this distinction in tests and documentation.
+2. **Assist `uniqueEffectEfficiencyLevel` — high.** SDK `decodeAssistUniqueEffectLevel()` accepts only a JavaScript value with `typeof raw === 'number'`, `Number.isInteger(raw)`, and range 0–3. Python currently calls `_enum_number()` first, so fractional values may be floored and numeric strings / wrapped enum forms may be accepted through `coerce_save_number()`. This is a direct behavior mismatch.
+3. **Migrated slot level integral decimal — medium.** When the migration flag is absent, SDK requires a JavaScript number, safe integer, and positive value. JSON number `10.0` is represented as a JS number and passes `Number.isSafeInteger(10.0)`; Python's `json.loads` represents `10.0` as `float`, and the current `isinstance(raw_level, int)` guard rejects it, causing fallback to item level. This is a cross-language representation edge case. The migrated branch also uses SDK `Number.isSafeInteger()` after coercion; Python currently floors before its range check, so the exact safe-integer semantics are not equivalent.
+
+### B. Findings that are not save-decoder parity defects
+
+4. **Duplicate substat labels.** SDK `decodeModuleSubstats()` detects repeated labels while constructing an eight-slot preview array. The save-specific path `decodeModuleSaveEffect()` decodes one effect at a time and does not perform per-module duplicate detection. Therefore the absence of duplicate-label detection in Python's save extractor is an optional validation enhancement, not a demonstrated mismatch with the equivalent save-decoder function.
+5. **Eight-slot cap.** SDK `decodeModuleSubstats()` limits preview decoding to the first eight positions. However, SDK `readSaveModuleItem()` itself maps the complete `effects` array, and `decodeModuleSaveEffect()` is a single-effect decoder. Python's `_decode_effects()` iterating the complete array is therefore not a direct mismatch with the SDK save reader. A separate eight-slot shape policy may still be useful, but must be labelled as a Samantha validation contract, not SDK parity.
+6. **Unknown effect presentation.** SDK `decodeSingleEffectId()` returns a readable label `Unknown Effect {id}`, tier `Unknown`, zero/default numeric metadata, and an error. Python currently returns `label: null`, `rarity: null`, and an error. This is a real output/diagnostic difference. It affects readability, not the underlying raw effect ID. Whether to reproduce the SDK fallback exactly or use a richer Samantha diagnostic is a design decision.
+
+### C. Recommended disposition
+
+- Treat items 1 and 2 as the first parity-correction targets; item 3 as a compatibility edge case.
+- Keep duplicate detection and an eight-slot validation rule as optional Samantha safeguards unless the selected SDK function contract explicitly requires them.
+- Record unknown-effect presentation as a diagnostic-output parity gap.
+- Do not infer stricter rejection rules from the fact that a value looks malformed: SDK save ingestion itself uses permissive numeric coercion for several fields.
+- No code or tests were changed or executed in this audit update.
