@@ -25,6 +25,8 @@ class ParserTests(unittest.TestCase):
  def test_number_coercion(self):
   self.assertEqual(coerce_save_number(True),1); self.assertEqual(coerce_save_number({"value__":"4"}),4)
   self.assertEqual(coerce_save_number({"mantissa":12,"exponent":2}),1200); self.assertIsNone(coerce_save_number("x"))
+ def test_huge_integer_coercion_is_safe(self):
+  self.assertIsNone(coerce_save_number(10**10000))
  def test_unity_list_size(self):
   value={"_items":[{"wave":1},{"wave":2},{"wave":999}],"_size":2}
   self.assertEqual(read_save_list_items(value),[{"wave":1},{"wave":2}])
