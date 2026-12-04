@@ -3,8 +3,25 @@
 > **Architecture boundary (2026-12-04):** SDE is the strategic-decision owner branch. The source implementation and its tests are repository artifacts; GitHub CI evidence does not prove ChatGPT can execute the module. Samantha's user-facing analysis must use only capabilities actually available inside ChatGPT + GitHub.
 
 **Status:** Implemented candidate; verification is limited to standalone tests in this branch.  
-**Active contract version:** 2.0.0 (v1 schemas retained as historical artifacts).  
+**Active request contract:** Decision Request v3.0.0; v2.0.0 is retained as a historical compatibility contract.  
+**Active result contract:** Decision Result v2.0.0.  
+**Active evaluation policy:** policyVersion 2.0.0.  
 **Execution boundary:** Standalone Node.js implementation artifact; repository CI/standalone tests only. It is not invoked by ChatGPT and is not a deployed Samantha runtime.
+
+## Contract versioning
+
+The three version identifiers have separate responsibilities and must not be inferred from one another:
+
+| Contract / policy | Current identity | Disposition |
+|---|---|---|
+| Decision Request | schemaVersion: 3.0.0 | Active request contract; includes the hardened provenance requirements |
+| Decision Request | schemaVersion: 2.0.0 | Historical compatibility contract; retained with its v2-specific validation/evaluation path |
+| Decision Result | schemaVersion: 2.0.0 | Current result contract; unchanged by the request-contract major-version change |
+| Evaluation Policy | policyVersion: 2.0.0 | Current evaluation policy; unchanged by the request-contract major-version change |
+
+The v3 request schema is contracts/decision-request.v3.schema.json; the v2 request schema remains contracts/decision-request.v2.schema.json. Request validation dispatches by schemaVersion to the corresponding version-specific validator. Unsupported or missing request versions are rejected; the supported policy version remains independently validated as 2.0.0.
+
+A request-schema version change does not automatically change the result schema or evaluation policy. Update those identifiers only when their own contract or semantics materially change, with separate compatibility analysis and approval.
 
 ## Responsibility and boundaries
 
@@ -23,34 +40,30 @@ The policy defines no numeric weights, no cross-resource exchange rate, and no s
 
 Confidence labels (High, Moderate, Low, Insufficient) are qualitative, not calibrated probabilities.
 
-## Sensitivity analysis (v2)
+## Sensitivity analysis (policy v2.0.0)
 
 Optional one-factor-at-a-time analysis accepts caller-supplied low/base/high ranges only for an existing numeric input:
-- `benefit_expected`: must match one known benefit's baseline, expected base, and unit. Output includes low/base/high incremental benefit (expected minus baseline), break-even baseline, and whether the range reaches/crosses it.
-- `cost_amount`: must match one numeric cost amount and unit. Output reports low/base/high and range width in that same unit only.
+- benefit_expected: must match one known benefit's baseline, expected base, and unit. Output includes low/base/high incremental benefit (expected minus baseline), break-even baseline, and whether the range reaches/crosses it.
+- cost_amount: must match one numeric cost amount and unit. Output reports low/base/high and range width in that same unit only.
 
-Ranges must be finite and ordered. Each assumption must include a source reference and caller-declared provenance status `verified` or `supported`, matching an entry in the request's `evidence.sources` by both reference and status. SDE validates this in-request linkage but does not fetch or independently authenticate source claims. Sensitivity requires complete context, validated account context, and sufficient verified/supported evidence; otherwise it is `not_computable`.
+Ranges must be finite and ordered. Each assumption must include a source reference and caller-declared provenance status verified or supported, matching an entry in the request's evidence.sources by both reference and status. SDE validates this in-request linkage but does not fetch or independently authenticate source claims. Sensitivity requires complete context, validated account context, and sufficient verified/supported evidence; otherwise it is not_computable.
 
 Sensitivity is descriptive robustness analysis only. It does not assign weights, produce utility scores, rank alternatives, convert resources, infer probabilities, or alter feasibility/selection. A passing standalone suite does not establish upstream integration or Samantha operational acceptance.
 
 ## Layout
 
-- `contracts/`: versioned JSON Schema request/result contracts; v1 retained, v2 active.
-- `policies/`: versioned evaluation policy.
-- `src/`: validation, feasibility, evaluation, and sensitivity logic.
-- `tests/`: unit, contract, and regression tests.
+- contracts/: versioned JSON Schema request/result contracts; request v3 is active, request v2 is historical compatibility, and Decision Result v2 remains current.
+- policies/: versioned evaluation policy; policyVersion 2.0.0 is current.
+- src/: validation, feasibility, evaluation, and sensitivity logic.
+- tests/: unit, contract, and regression tests.
 
 ## Run
 
-```sh
-npm test
-```
+    npm test
 
 ## API
 
-```js
-import { evaluateDecision } from "./src/index.mjs";
-const result = evaluateDecision(request);
-```
+    import { evaluateDecision } from "./src/index.mjs";
+    const result = evaluateDecision(request);
 
 The caller must assemble and validate SJI/GKB/REL context before invoking SDE. Identical JSON input and policy version produce deterministic output.
