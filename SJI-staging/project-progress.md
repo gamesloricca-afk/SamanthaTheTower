@@ -200,3 +200,12 @@ Documentation only; no tests executed.
 - Workshop reporting distinguishes optional raw active save fields (`activeRaw`), the SDK-resolved `active` snapshot, and stored presets. TowerSDK 0.14.1 may fall back to the selected preset when active arrays contain no positive levels; without `activeRaw`, the report labels this ambiguity explicitly.
 - Added active-versus-preset difference reporting and the Owner-approved Tower suffix formatter through `aj`.
 - Synthetic tests are authored but not executed. No player saves, workflows, or other branches were changed. SDK parity and ChatGPT upload runtime remain unverified.
+
+
+## 2026-12-05 — Labs + Workshop report validation completed
+
+- Report-layer synthetic unit tests: 6/6 passed.
+- TowerSDK 0.14.1 executed the public Labs and Workshop readers against an in-memory synthetic save root; report-contract parity assertions passed.
+- GitHub Actions run 47385734096: SUCCESS. The first run 47385607692 failed at module resolution only; the script was corrected and the subsequent run passed.
+- The separate SJI Staging Tests run 47385734145 also passed; its existing-player-save validation step was SKIPPED.
+- The Python base reader remains raw-observation-only for Labs/Workshop. Integration requires a separate adapter design; full real-save parity and ChatGPT upload runtime remain unverified.
