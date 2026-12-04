@@ -73,14 +73,14 @@ Priority is a planning aid, not an approval.
 
 - **Category:** Documentation correctness / evidence reconciliation
 - **Priority:** P1
-- **Status:** PROPOSED
-- **Origin:** P2 REL audit, section 4; GKB README, Integration Contracts, Architecture Reference, Architecture Map findings.
-- **Evidence:** P2 audit verified that current canonical search uses `...record` and tests assert preservation of `sourceRecord` and an unknown top-level field, while several documentation statements still describe a projection gap.
-- **Recommendation:** Reconcile contradictory GKB documentation against the inspected implementation and regression tests. Preserve qualifications: retrieval projection may add `file` and normalize optional fields; current tests do not prove every possible nested unknown-field case.
-- **Affected owner:** GKB documentation; report status remains tracked on AUDIT.
-- **Dependencies:** Re-open current GKB HEAD and exact files before editing; verify whether documentation has changed since P2.
-- **Next action:** Perform a focused documentation/source recheck and prepare a scoped correction proposal.
-- **Approval boundary:** No GKB edit is authorized by this backlog entry.
+- **Status:** UNDER_REVIEW — focused recheck complete; correction proposal prepared; no GKB edit authorized.
+- **Origin:** P2 REL audit, section 4; `AUDIT/REC-GKB-001-CANONICAL-SEARCH-DOC-RECONCILIATION-2026-12-04.md`.
+- **Evidence:** At GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760`, `canonical-search.mjs` uses `...record`; tests assert preservation of `sourceRecord`, nested unknown source data, and an unknown top-level field. Three documentation passages still state these are omitted. Dedicated assertions for `legacyEvidenceStatus` and `supersedesClaimIds` are absent.
+- **Recommendation:** Correct only the three stale documentation passages. Consider a separate narrow regression-test addition for the two named fields.
+- **Affected owner:** GKB documentation/tests; project status tracked on AUDIT.
+- **Dependencies:** Project Owner approval for the exact GKB documentation/test scope.
+- **Next action:** Await Owner decision; do not modify GKB until approved.
+- **Approval boundary:** No GKB edit, test change, or implementation is authorized by this backlog entry.
 
 ### REC-GKB-002 — Complete GKB dependency/path audit and migration map
 
