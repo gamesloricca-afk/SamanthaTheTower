@@ -360,3 +360,11 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Added integration coverage for the revision-aware caller using the actual pinned GKB canonical-search module and synthetic canonical fixture records.
 - TestAccount diff from preflight contains exactly six REL staging paths. GKB HEAD remains `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
 - Node reference caller and freshness policy are CI verified; direct ChatGPT/GitHub plugin execution remains blocked/unverified because the connector surface does not demonstrate Node execution or filesystem mounting.
+
+## 2026-12-04 — Samantha GPT action surface assessment
+
+- Verified GPT Actions as a supported bridge to an externally hosted REST API using OpenAPI and authentication.
+- Recorded Apps-versus-Actions mutual exclusion as a critical compatibility check for Samantha's GitHub connection.
+- Confirmed the current session cannot inspect the private Samantha GPT Builder configuration; no evidence that an action is already configured.
+- No GPT configuration, TestAccount, GKB, or external runtime service was changed/deployed.
+- Full assessment: `AUDIT/GPT-REL-ACTION-SURFACE-ASSESSMENT-2026-12-04.md`.
