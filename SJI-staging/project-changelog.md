@@ -15,3 +15,13 @@
 ## Validation
 
 Pending execution of the staging test suite. Do not mark this work verified until the test command and resulting evidence are recorded.
+
+## 2026-12-04 — Validation and hardening
+
+- Restricted manual/hybrid field paths to canonical UAP data domains; reserved metadata namespaces and prototype-pollution segments are rejected.
+- Corrected schema detection so version markers alone cannot qualify as a recognized save schema.
+- Added negative tests for unsupported schema and reserved metadata writes.
+- Local Node.js v22.16.0 test harness: 12 passed / 0 failed using a reduced manifest projection.
+- Exact committed parser source and full 437-field schema snapshot passed five grouped in-memory validation checks; the synthetic fixture had zero structural errors among present fields.
+- GitHub Actions CI was not run. No workflow outside this task folder was changed.
+- Remaining: execute `npm test` directly from the committed folder in Node 20+; review results before any future runtime handoff.
