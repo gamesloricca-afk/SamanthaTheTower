@@ -101,3 +101,19 @@ Official Samantha files remain Owner-controlled and Client-read-only. Samantha a
 - **Status:** DESIGN DECISION RECORDED / DOCUMENTATION ONLY.
 - **Tests:** no code or runtime changed; no CI or automated tests applicable or run.
 - **Next:** separately assess official repository license, GitHub collaborator/app permissions, ChatGPT Project sharing controls, runtime read-only access, and SJI tenant isolation. Each implementation/configuration change requires its own scoped authorization.
+
+
+### 5.6 Client GitHub connection is for access, not modification rights
+
+A Client may connect the Client's own GitHub account to ChatGPT to make repository reading easier. That connection does not grant ownership, write permission, or approval to modify the official Samantha repository.
+
+- The connector acts within the access available to the connected GitHub identity; it does not elevate that identity's repository permissions.
+- A Client may read the public official repository, but must not commit, push, edit, delete, change branches, workflows, rulesets, or settings in official Samantha.
+- Changes made in a Client-owned fork/clone remain in that separate copy and do not modify official Samantha.
+- Only the Owner, or a specifically Owner-authorized identity, may write to official Samantha. Any exceptional contribution requires both explicit Owner approval for the exact scope and the necessary GitHub permission. These are independent requirements.
+- A GitHub connector must not be assumed to be inherently read-only: connector actions and GitHub repository permissions depend on the actual configuration. If a Client identity has write permission, prompt wording alone cannot enforce the Owner-only boundary.
+- Owner-controlled repository permissions must deny ordinary Clients write access. Branch protection and review rules are additional safeguards, not substitutes for removing unauthorized write access.
+
+**Acceptance tests:** a separate Client identity can read official Samantha but receives a GitHub denial when attempting to push or modify official content; a change to the Client's fork does not change the official repository; Owner-approved contributions pass through the designated review/approval route.
+
+**Evidence status:** as of the 2026-12-04 audit, the official repository was public, all seven inspected branches reported `protected:false`, the rulesets query was empty, the active audit connector identity was owner/Admin, and the full collaborator/external-grant inventory was unavailable. Therefore the Owner-only rule is an accepted governance requirement, but universal technical enforcement remains **UNVERIFIED**.
