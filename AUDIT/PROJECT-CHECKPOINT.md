@@ -926,3 +926,16 @@ The final scan observed independent Owner-authored commits on TestAccount (`9fc8
 - REC-GKB-002 audit report, progress, checkpoint, and changelog re-fetched after updates. The addendum records latest observed main HEAD `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0`; only root `writingtest.md` was removed in that independent commit, with no GKB path change.
 - GKB remains at `415de816ba6576ff4477ffdc97abfe77b5e3bd97`; no GKB write or migration was performed. Main still has distinct README variants and no GKB2. GKB2 remains non-empty on GKB/AUDIT.
 - **Closure:** REC-GKB-002 COMPLETE; zero migrations. REC-GKB-001 PENDING OWNER APPROVAL. Domain 17 conflicts remain unresolved and source-specific.
+
+
+
+
+### REC-GKB-001 — Owner-approved documentation correction (2026-12-04)
+
+- Owner explicitly approved only the three canonical-search documentation corrections identified in `AUDIT/REC-GKB-001-CANONICAL-SEARCH-DOC-RECONCILIATION-2026-12-04.md`.
+- GKB pre-write HEAD: `415de816ba6576ff4477ffdc97abfe77b5e3bd97`; final documentation HEAD: `e4197b3f04f34b5b347d15d292399f63cdd1e550`.
+- Exactly three paths changed: `GKB/README.md`, `GKB/INTEGRATION-CONTRACTS.md`, `GKB/ARCHITECTURE-REFERENCE.md`. Branch compare: 3 commits ahead, 0 behind, exactly these three paths.
+- Corrected the stale statement that canonical search omits `sourceRecord` and unknown top-level fields. Documents now describe shallow `...record` preservation, selected defaults/file path, existing test coverage, and the absence of a deep-clone/immutability guarantee.
+- No implementation, tests, schemas, canonical claims, source conflicts, workflows, folder structure, merge, PR, or deployment changed. Suggested additional assertions for `legacyEvidenceStatus` and `supersedesClaimIds` remain outside the approved scope.
+- CI runs `47279736928`, `47279736930`, and `47279736999` were triggered on the final GKB HEAD; results were pending at checkpoint entry.
+- Domain 17 source conflicts remain open; no source winner was selected.
