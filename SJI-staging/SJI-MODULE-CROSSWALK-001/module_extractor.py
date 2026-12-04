@@ -43,13 +43,25 @@ def _load_effect_catalog() -> dict[int, dict[str, Any]]:
 MODULE_EFFECT_CATALOG = _load_effect_catalog()
 
 
-def _enum_number(raw: Any) -> int | None:
-    if isinstance(raw, dict) and "value__" in raw:
-        raw = raw["value__"]
+def _enum_number(raw: Any) -> int | float | None:
+    """Read the SDK-coerced number without flooring fractional values."""
     number = coerce_save_number(raw)
     if number is None or not math.isfinite(number):
         return None
-    return math.floor(number)
+    return int(number) if number.is_integer() else number
+
+
+def _safe_integer(raw: Any) -> int | None:
+    """Match JavaScript Number.isSafeInteger for raw JSON numeric values."""
+    if isinstance(raw, bool) or not isinstance(raw, (int, float)):
+        return None
+    if isinstance(raw, float) and not math.isfinite(raw):
+        return None
+    if raw < -(2**53 - 1) or raw > (2**53 - 1):
+        return None
+    if isinstance(raw, float) and not raw.is_integer():
+        return None
+    return int(raw)
 
 
 def _boolean(raw: Any) -> bool:
@@ -65,7 +77,7 @@ def _rarity(raw: Any) -> tuple[int | None, str | None]:
     return enum, RARITIES[enum - 1]
 
 
-def _decode_effects(effects: list[int], locks: list[bool], category: str | None) -> list[dict[str, Any]]:
+def _decode_effects(effects: list[int | float | None], locks: list[bool], category: str | None) -> list[dict[str, Any]]:
     decoded: list[dict[str, Any]] = []
     for slot_index, effect_id in enumerate(effects):
         if effect_id == 0:
@@ -95,7 +107,7 @@ def _read_item(raw: Any) -> dict[str, Any]:
     info_index = _enum_number(raw.get("infoIndex"))
     rarity_enum, rarity_label = _rarity(raw.get("currentRarity"))
     effects_raw = raw.get("effects")
-    effects = [(_enum_number(value) or 0) for value in effects_raw] if isinstance(effects_raw, list) else []
+    effects = [_enum_number(value) for value in effects_raw] if isinstance(effects_raw, list) else []
     locks_raw = raw.get("effectLocked")
     locks = [_boolean(value) for value in locks_raw] if isinstance(locks_raw, list) else []
     identity = MODULE_CATALOG.get(info_index) if info_index is not None else None
@@ -123,29 +135,29 @@ def _read_item(raw: Any) -> dict[str, Any]:
     }
 
 
-def _migrated_primary_level(root: dict[str, Any], slot_index: int, item_level: int | None) -> int | None:
+def _migrated_primary_level(root: dict[str, Any], slot_index: int, item_level: int | float | None) -> int | None:
     if "hasMigratedModuleLevelsToSlots" in root and not _boolean(root["hasMigratedModuleLevelsToSlots"]):
         return item_level
     levels = root.get("slotLevels")
     if not isinstance(levels, list) or slot_index >= len(levels):
         return item_level
-    raw_level = levels[slot_index]
-    if "hasMigratedModuleLevelsToSlots" not in root:
-        if not isinstance(raw_level, int) or isinstance(raw_level, bool) or raw_level <= 0:
-            return item_level
-    level = _enum_number(raw_level)
-    return level if level is not None and level >= 0 else item_level
+    level = _safe_integer(levels[slot_index])
+    if level is None or level < 0:
+        return item_level
+    if "hasMigratedModuleLevelsToSlots" not in root and level <= 0:
+        return item_level
+    return level
 
 
-def _migrated_assist_level(root: dict[str, Any], slot: dict[str, Any], item_level: int | None) -> int | None:
+def _migrated_assist_level(root: dict[str, Any], slot: dict[str, Any], item_level: int | float | None) -> int | None:
     if "hasMigratedModuleLevelsToSlots" in root and not _boolean(root["hasMigratedModuleLevelsToSlots"]):
         return item_level
-    raw_level = slot.get("level")
-    if "hasMigratedModuleLevelsToSlots" not in root:
-        if not isinstance(raw_level, int) or isinstance(raw_level, bool) or raw_level <= 0:
-            return item_level
-    level = _enum_number(raw_level)
-    return level if level is not None and level >= 0 else item_level
+    level = _safe_integer(slot.get("level"))
+    if level is None or level < 0:
+        return item_level
+    if "hasMigratedModuleLevelsToSlots" not in root and level <= 0:
+        return item_level
+    return level
 
 
 def _slot_record(raw: Any, *, slot_key: str, role: str, category: str,
@@ -221,14 +233,16 @@ def extract_modules(root: dict[str, Any]) -> dict[str, Any] | None:
             if item["identity"] and item["mappedCategory"] != category:
                 warnings.append(f"infoIndex {item['infoIndex']} ({item['moduleName']}) category "
                                 f"{item['mappedCategory']} does not match assist type {category}.")
-            raw_upgrade = _enum_number(raw.get("uniqueEffectEfficiencyLevel"))
-            if raw_upgrade is not None and 0 <= raw_upgrade <= 3:
-                item["assistUniqueEffectUpgradeLevel"] = raw_upgrade
+            raw_upgrade = raw.get("uniqueEffectEfficiencyLevel")
+            # SDK decodeAssistUniqueEffectLevel accepts only a JS Number integer 0..3.
+            upgrade = _safe_integer(raw_upgrade)
+            if upgrade is not None and 0 <= upgrade <= 3:
+                item["assistUniqueEffectUpgradeLevel"] = upgrade
                 ladder = ("Epic", "Legendary", "Mythic", "Ancestral")
-                item["assistSlotUniqueRarity"] = ladder[raw_upgrade]
+                item["assistSlotUniqueRarity"] = ladder[upgrade]
                 if item["rarity"] and item["rarity"].split(" ")[0] in ladder:
                     module_rung = ladder.index(item["rarity"].split(" ")[0])
-                    item["effectiveUniqueRarity"] = ladder[min(raw_upgrade, module_rung)]
+                    item["effectiveUniqueRarity"] = ladder[min(upgrade, module_rung)]
             equipped.append(item)
     else:
         warnings.append("assistModuleSlots array missing from save.")
