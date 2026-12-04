@@ -6,6 +6,7 @@ import path from 'node:path';
 import { searchCanonicalClaims } from '../../gkb-source/GKB/adapter/canonical-search.mjs';
 import { createCanonicalGkbProvider } from './gkb-canonical-provider.mjs';
 import { traverseRelationships } from './relationship-traversal.mjs';
+import { createRelRuntimeCaller } from './rel-runtime-caller.mjs';
 
 const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'samantha-rel-gkb-integration-'));
 const domainsRoot = path.join(temporary, 'domains');
@@ -163,4 +164,33 @@ test('GKB canonical records are not mutated by provider or REL traversal', async
   });
   const after = [a, b, c, d, x].map(item => fs.readFileSync(item.file, 'utf8'));
   assert.deepEqual(after, before);
+});
+
+
+test('revision-aware runtime caller invokes REL through the actual GKB canonical-search module', async () => {
+  const gkbRevision = 'e0edb39b562f510e51ba25f79dde5cca84fbf760';
+  const caller = createRelRuntimeCaller({
+    getCurrentGkbRevision: async () => gkbRevision,
+    loadGkbRuntime: async ({ revision }) => ({
+      revision,
+      searchCanonicalClaims,
+      domainsRoot
+    }),
+    maxSnapshotAgeMs: 60_000,
+    pageSize: 2
+  });
+
+  const response = await caller.invoke({
+    seedClaimIds: ['REL-INT-A'],
+    direction: 'both',
+    maxDepth: 2
+  });
+
+  assert.equal(response.format, 'SAMANTHA_REL_RUNTIME_RESPONSE');
+  assert.equal(response.runtime.gkbRevision, gkbRevision);
+  assert.equal(response.runtime.refreshReason, 'INITIAL_LOAD');
+  assert.equal(response.runtime.providerSnapshot.totalCanonicalClaims, 5);
+  assert.ok(response.result.claims.some(record => record.claimId === 'REL-INT-B'));
+  assert.equal(response.result.claims.some(record =>
+    record.claimId === 'REL-STAGED-NOT-CANONICAL'), false);
 });
