@@ -950,3 +950,15 @@ Owner authorization received for README alignment across all seven branches and 
 - `policyVersion` remains a separate assessment and is not automatically raised to 3.0.0.
 - This is a versioning decision only. No SDE schema, validator, policy, fixture, test, producer, or non-AUDIT branch change is authorized by it.
 - Next: prepare a bounded implementation proposal and seek separate authorization. Keep all work within ChatGPT + GitHub only.
+
+
+## 2026-12-04 — SDE-V3-PLAN-006 — implementation plan ready; authorization pending
+
+- Refreshed AUDIT/SDE/TestAccount HEADs and re-read full MasterPrompt. AUDIT unchanged at `780b45e...`; SDE `edfeb45c...`; TestAccount `6c464b2...`.
+- Compared SDE from pre-hardening baseline `5bae96a...` to current: 7 commits ahead, 12 paths. Compared TestAccount from `5ddf731...` to current: 13 commits ahead, 9 SJI staging/parser paths; REC-INT-001 untouched.
+- Verified v2 identity drift: current SDE schema/validator/evaluator/feasibility include provenance hardening under v2.0.0, while REC-INT-001 pins the earlier pre-hardening v2 schema. Restoring only the schema would not preserve v2 evaluation semantics.
+- Prepared `AUDIT/SDE-V3-IMPLEMENTATION-PLAN-2026-12-04.md`: recommends freezing v2 schema + validation/evaluation behavior at `5bae96a...`, introducing v3 with hardened behavior, keeping policyVersion 2.0.0 and result v2.0.0, and migrating only synthetic REC-INT-001 fixtures/snapshots/tests.
+- Verified current SDE workflow path filter covers `SDE/**`; REC-INT-001 workflow covers its schemas/fixtures/tests/references. No workflow edit is currently required.
+- No Node/AJV source execution by ChatGPT; no tests run in this planning task. Prior CTEST-002 24/24 remains pinned-v2-snapshot-only; SDE CI 47358699283 is standalone SDE CI.
+- No non-AUDIT files or branches changed. No genuine player-save JSON opened or used.
+- **Status:** PLAN READY / WAITING FOR V2 BASELINE CONFIRMATION AND SEPARATE IMPLEMENTATION AUTHORIZATION. Samantha NOT OPERATIONAL.
