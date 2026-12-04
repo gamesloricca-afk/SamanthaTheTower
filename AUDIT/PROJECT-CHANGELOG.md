@@ -548,3 +548,14 @@ Owner approval received for exactly three documentation passages on GKB. Updated
 ## 2026-12-04 — REC-GKB-001A canonical-search regression assertions
 
 Owner approved a separate test-only follow-up. Added fixture values and exact preservation assertions for `legacyEvidenceStatus` and `supersedesClaimIds` in `GKB/tests/canonical-search.test.mjs`. Exactly one path changed (5 additions, 1 deletion). Focused `test:canonical-search` and all 49 declared `test:*` scripts passed; GRE inventory, GKB origin/SDK compatibility, and GKB PR regression workflows succeeded on the final GKB HEAD. Existing 70 SDK origin-enum mismatches remain disclosed; no canonical data or Domain 17 conflict was modified.
+
+
+### REL-RUNTIME-API-001 — authenticated REL runtime API staging (2026-12-04)
+
+- Added authenticated POST /v1/rel/traverse and minimal GET /v1/health service.
+- Added pinned GKB revision resolver and exact-SHA detached worktree loader with repository-origin verification and cleanup.
+- Added API/bootstrap unit tests and runtime process entrypoint; updated REL package scripts and staging documentation.
+- Updated REL CI GKB pin to 370a6787a59e64b268652eaf836f643152d56ada.
+- CI 47284690991 SUCCESS: 31 unit tests and 4 GKB integration tests passed.
+- No deployment, ChatGPT connector configuration, GKB write, SJI integration, or production configuration.
+- Full report: AUDIT/REL-RUNTIME-API-001-STAGING-IMPLEMENTATION-2026-12-04.md.
