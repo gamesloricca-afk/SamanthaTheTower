@@ -775,3 +775,17 @@ Main advanced to `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0` after register creat
 - **CI triggered on exact GKB HEAD:** `47280764562` GRE Structural Metadata Inventory; `47280764478` GKB Origin and SDK Compatibility Tests; `47280764568` GKB PR Regression. All were IN_PROGRESS at this progress update.
 - **Status:** TEST CHANGE APPLIED / DIFF VERIFIED / CI PENDING.
 - **Next:** inspect job logs and terminal conclusions; verify final GKB/AUDIT refs and record exact validation outcomes.
+
+
+
+
+## REC-GKB-001A — terminal validation (2026-12-04)
+
+- **GKB final HEAD:** `370a6787a59e64b268652eaf836f643152d56ada`.
+- **Changed path:** `GKB/tests/canonical-search.test.mjs` only; blob `3701ab188c1cdabd0102ee663a5b11e37ea4f111`.
+- **Diff:** 1 commit ahead / 0 behind; 5 additions, 1 deletion; exactly one authorized path.
+- **Test evidence:** CI regression job `144865518624` reports `test:canonical-search` PASSED and all 49 declared `test:*` scripts PASSED (49 passed, 0 failed).
+- **Workflow conclusions:** `47280764562` GRE Structural Metadata Inventory SUCCESS; `47280764478` GKB Origin and SDK Compatibility SUCCESS; `47280764568` GKB PR Regression SUCCESS. All target the final GKB HEAD.
+- **Compatibility note:** SDK origin schema still reports 70 origin-enum mismatches; `otherErrorCount=0`, `expectedOriginConflictsOnly=true`. Workflow success must not be represented as zero schema mismatches.
+- **Scope integrity:** no implementation, schema, canonical claims, documentation, workflow, staging or conflict record changed. Domain 17 conflicts remain open and no source winner was selected.
+- **Status:** COMPLETE / TESTS PASSED / CI SUCCESS WITH KNOWN ORIGIN-ENUM CONDITION.
