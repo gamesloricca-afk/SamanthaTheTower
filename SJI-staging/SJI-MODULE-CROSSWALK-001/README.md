@@ -120,3 +120,7 @@ See [Negative Test Matrix](NEGATIVE-TEST-MATRIX-2026-12-04.md), section 11, for 
 - Module empty index 0 and documented missing index 49 metadata are checked explicitly; the absent index is not filled or inferred.
 - Synthetic tests were added for duplicate IDs, invalid Boolean-as-integer schema values, and the 331-row effect catalog count.
 - Tests have NOT been executed; these guards are source changes, not validated runtime results.
+
+## 2026-12-04 — SDK normalization correction
+
+A closer read of the pinned SDK save reader confirms that each Effects entry is normalized as coerceSaveNumber(value) ?? 0. The Python extractor now matches that normalized Effects array while also retaining the original input as effectsRaw. This preserves malformed source evidence without diverging from the SDK's normalized save-reader result. The earlier staging note that malformed values should remain null in the normalized effects array is superseded.
