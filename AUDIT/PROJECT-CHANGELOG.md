@@ -740,3 +740,12 @@ Owner authorization received for README alignment across all seven branches and 
 - Updated REC-INT-001 README section 17 to document the registration.
 - Final TestAccount HEAD: `8b700a6d8d81bc5d3ad477015827c725269f8ce7`.
 - Final CI run `47374126356`: SUCCESS, 26/26 passed. This is the final acceptance run and supersedes run `47373404656`.
+
+
+## 2026-12-04 — SDE-README-V3-ALIGNMENT-001
+
+- Updated `SDE/README.md` to align with the implemented request v3 contract and preserve explicit v2 request compatibility.
+- Separated request, result, and evaluation-policy version identities: request v3 active; request v2 historical compatibility; result v2 and policy v2 remain current.
+- Commit `db9b0c3824fab7d65005085da2f4637d7d262ddd`; README blob `f1033bfd5b78cac34886db2f1e14e0c24f14d1b8`.
+- Post-write comparison confirms exactly one SDE path changed. Documentation-only; no tests/CI rerun and no source/schema/policy/result/data changes.
+- Full audit report: `AUDIT/SDE-README-V3-ALIGNMENT-2026-12-04.md`.
