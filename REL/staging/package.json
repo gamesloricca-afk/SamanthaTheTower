@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "test": "npm run test:unit",
-    "test:unit": "node --test relationship-traversal.test.mjs",
+    "test:unit": "node --test relationship-traversal.test.mjs rel-runtime-caller.test.mjs",
     "test:integration": "node --test relationship-gkb-integration.mjs"
   },
   "engines": {
