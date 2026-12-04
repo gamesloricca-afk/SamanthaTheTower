@@ -103,3 +103,12 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - Display-value formatting, target-substat IDs, array-shape diagnostics, and SDK oracle parity remain pending.
 - Proposed output contract is stored at `SJI-MODULE-CROSSWALK-001/MODULE-EFFECTS-AUDIT-2026-12-04.md`.
 - No player-specific module/effect values, parser code, tests, or workflows were added or changed in this documentation update.
+
+
+## 2026-12-04 — Module Effects follow-up checkpoint
+
+- Current scope remains documentation-only; no code or tests were changed.
+- Existing typed decoder: `module_extractor.py` plus the 331-row effect catalog. Base reader and CLI report do not yet expose its typed result because `build_report()` does not call `extract_modules()`.
+- Static-audit risks recorded: fractional enum coercion in `_enum_number()`; malformed numeric lock values can be normalized to false by `_boolean()`.
+- Next gated sequence: (1) define strict eight-slot/lock-array contract, (2) preserve explicit empty positions, (3) add malformed-input diagnostics, (4) establish displayValue and targetSubstatId from canonical SDK evidence, (5) propose CLI integration, (6) add synthetic regression tests, (7) compare against TowerSDK 0.14.1.
+- All implementation, test additions, and integration remain pending separate explicit authorization. Test execution and SDK parity are NOT RUN / NOT VERIFIED.
