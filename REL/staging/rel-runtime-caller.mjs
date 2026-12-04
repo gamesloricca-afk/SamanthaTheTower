@@ -83,7 +83,13 @@ export function createRelRuntimeCaller({
       : expired ? 'TTL_EXPIRED' : null;
 
     if (!reason) return activeSnapshot;
-    if (refreshPromise) return refreshPromise;
+    if (refreshPromise) {
+      const pending = await refreshPromise;
+      if (pending.revision.toLowerCase() !== revision.toLowerCase()) {
+        return ensureSnapshot({ revision, forceRefresh, checkedAtMs });
+      }
+      return pending;
+    }
 
     refreshPromise = buildSnapshot(revision, reason)
       .then(snapshot => {
@@ -126,7 +132,8 @@ export function createRelRuntimeCaller({
           snapshotLoadedAt: snapshot.loadedAt,
           snapshotAgeMs: Math.max(0, completedAtMs - snapshot.loadedAtMs),
           maxSnapshotAgeMs,
-          freshness: 'REVISION_CHECKED_AND_WITHIN_POLICY',
+          freshness: 'REVISION_CHECKED_AT_INVOCATION',
+          snapshotWithinTtlAtSelection: true,
           refreshReason: snapshot.refreshReason,
           providerSnapshot: snapshot.providerInfo
         },
