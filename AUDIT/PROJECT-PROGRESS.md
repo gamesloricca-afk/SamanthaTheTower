@@ -1005,3 +1005,13 @@ Owner authorization received for README alignment across all seven branches and 
 - No genuine player JSON, canonical GKB, SJI/REL/SDE implementation, policy/result schema or workflow changed.
 - Live SJI/GKB/REL-to-SDE handoff and ChatGPT-native Node execution remain unverified; Samantha remains NOT OPERATIONAL.
 - Detailed report: `AUDIT/REC-INT-001-V3-STAGING-MIGRATION-2026-12-04.md`.
+
+
+### REC-INT-001 v3 migration — final semantic-validation closeout
+
+- A post-pass comparison with the actual SDE v3 semantic validator identified a missing SJI source registration for `fixture:sji:001`.
+- Registered the existing synthetic ref as `owner=SJI`, `status=unverified`, and added a regression assertion for ref resolution and status/owner consistency. The fact remains UNKNOWN.
+- Final TestAccount HEAD: `8b700a6d8d81bc5d3ad477015827c725269f8ce7`.
+- Final CI run `47374126356`: SUCCESS, exact final HEAD, 26/26 passed, 0 failures/skips. Supersedes the earlier successful schema-only pass `47373404656`.
+- Scope remains six REC-INT-001 paths only; no player JSON, canonical GKB, SJI/REL/SDE implementation, policy/result schema or workflow changed.
+- Samantha remains NOT OPERATIONAL; no live producer or end-to-end handoff is proven.
