@@ -686,3 +686,18 @@ A final scan after the AUDIT tracking commits observed unrelated Owner-authored 
 ### REC-GKB-002 — latest main branch movement observed
 
 Main advanced to `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0` after register creation. Its commit deletes only root `writingtest.md`; GKB paths were not changed. Current main tree is complete, retains distinct `README.md` and `readme.md`, and has no GKB2. This is independent Owner activity; REC-GKB-002 made no main write.
+
+
+## REC-GKB-001-EXECUTION-2026-12-04 — Owner approval and pre-write authorization
+
+- **Date:** 2026-12-04 WIB; exact connector operation time is not exposed.
+- **User approval:** Owner explicitly approved the scoped correction of the three canonical-search documentation passages identified in REC-GKB-001. This approval does not include the suggested test additions, implementation changes, schema changes, canonical data, or conflict resolution.
+- **Repository:** `gamesloricca-afk/SamanthaTheTower`; reporting branch `AUDIT`; pre-write HEAD `f9e6cb2d63e3d09cd5b0de9bef8e826fd895844a`.
+- **Governing source:** `AUDIT/MasterPrompt.md`, blob `543aac32dd9230e81cbbd82a262a315026ffa152`, 816 lines, re-fetched and read in full.
+- **Target branch:** `GKB`, current HEAD `415de816ba6576ff4477ffdc97abfe77b5e3bd97`.
+- **Authorized paths only:** `GKB/README.md`, `GKB/INTEGRATION-CONTRACTS.md`, `GKB/ARCHITECTURE-REFERENCE.md`.
+- **Verified basis:** `canonical-search.mjs` uses `...record`; existing tests assert preservation of `sourceRecord`, nested unknown source data, and unknown top-level `sdkCustomField`. The three named documentation passages incorrectly state that these fields are omitted.
+- **Change boundary:** replace only the three stale passages with accurate shallow-copy behavior and its limits. Keep REL traversal prototype/integration findings unchanged. No test changes; proposed extra assertions for `legacyEvidenceStatus` and `supersedesClaimIds` remain outside this approval.
+- **Validation plan:** re-fetch all three files; verify exact changed paths and no unrelated diff; inspect resulting text against implementation/tests; run focused canonical-search test if runtime/test execution is available. No claim of full regression unless actually run.
+- **Status:** APPROVED / EXECUTION IN PROGRESS. No GKB write had been made at this progress update.
+- **Next:** apply the three documentation-only replacements, verify each resulting blob and branch diff, then update checkpoint, decision log, changelog, and REC-GKB-001 report on AUDIT.
