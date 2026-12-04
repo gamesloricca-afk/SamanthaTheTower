@@ -28,10 +28,10 @@
 - [ ] Execute synthetic tests in an authorized Python runtime.
 - [ ] Compare output against TowerSDK 0.14.1 on synthetic fixtures using the SDK as oracle.
 - [ ] Verify actual-save typed output in an authorized runtime without storing player data or reports in GitHub.
-- [ ] Implement SDK-equivalent display-value formatting and target-substat IDs from canonical substat data.
-- [ ] Preserve explicit empty positions in decoded output and validate eight Effects/eight lock positions.
+- [x] Implemented SDK-equivalent display-value formatting and target-substat IDs from canonical substat data.
+- [x] Preserve eight decoded preview positions, explicit empty positions, and report Effects/EffectLocked array-shape diagnostics.
 - [ ] Verify exact warning parity and edge cases against SDK implementation.
-- [ ] Update README/status after test evidence exists.
+- [x] Updated README/status to distinguish implementation from pending execution evidence.
 
 ## Boundaries
 
