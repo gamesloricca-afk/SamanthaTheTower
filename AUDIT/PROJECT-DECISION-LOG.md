@@ -564,3 +564,13 @@ The Project Owner explicitly authorized alignment of README documentation across
 - **Write scope:** new operating-mode/UAP design; MasterPrompt operating rules; distribution UX alignment; historical backend proposal supersession marker; AUDIT decision, progress, changelog, and checkpoint records.
 - **Explicit exclusions:** no TestAccount, GKB, SJI, SDE, SOP, or other non-AUDIT branch writes; no code, schema, fixture, workflow, player JSON, canonical GKB data, PR, merge, deployment, or runtime change.
 - **Validation boundary:** documentation alignment only. Upload-to-SDK handoff, native UAP field validation, prompt startup, public-search fallback, and GitHub negative-write tests remain end-to-end acceptance items. Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-05 — UAP-OUTPUT-PRESENTATION-001 — Owner authorization and contract decision
+
+- **Decision:** APPROVED. The UAP output contract is to be documented on branch AUDIT before the next player JSON re-read.
+- **Scope:** human-readable label resolution, mapping confidence/status, TestAccount/GRE source provenance, raw/display separation, Indonesian numeric formatting, units/suffixes, precision, field states, report sections, coverage, and derived-value traceability.
+- **Label authority:** reuse existing GRE documentation in TestAccount; do not create duplicate label catalogues. Entries explicitly marked `Candidate decoded constants` remain `DECODED_CANDIDATE` unless independently verified.
+- **Data integrity:** raw values/types remain preserved; source-formatted game suffix strings are not silently rewritten; no guessed units, scales, conversions, or labels.
+- **Architecture:** documentation only on AUDIT. No third runtime, no TestAccount/GKB/SJI/SDE writes, no parser/adapter/schema/fixture/workflow/player JSON/canonical GKB changes.
+- **Acceptance:** contract documentation does not prove implementation conformance. Add UO-11 golden-output validation and keep end-to-end reading/SDK handoff gates open.
