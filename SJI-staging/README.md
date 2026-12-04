@@ -26,6 +26,7 @@ The approved target flow for player save uploads is:
 | **Current approved ChatGPT-native and SDK ingestion design** | [SJI ChatGPT-Native Operational Design](SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md) |
 | **Authorized browser bundle prototype** | [SJI Browser Bundle Prototype 001](SJI-BROWSER-BUNDLE-001/README.md) |
 | **Real Chromium browser verification** | [SJI Browser Test 002](SJI-BROWSER-TEST-002/README.md) |
+| **Direct upstream browser decoder API test** | [SJI Browser Test 003](SJI-BROWSER-TEST-003/README.md) |
 | Current progress and workstream status | [Project Progress](project-progress.md) |
 | Latest checkpoint and next actions | [Project Checkpoint](project-checkpoint.md) |
 | Change history | [Project Changelog](project-changelog.md) |
@@ -65,3 +66,12 @@ Successful syntax parsing, structural checks, synthetic tests, or CI do not esta
 - The older SDK graph/export compatibility validator still reports 17 passed, 1 failed, and 1 warning due to an origin/schema mismatch (`game` is observed but absent from the schema enum). That legacy check is advisory and did not block the new fixture runtime test; its failure is not represented as a pass.
 - **Evidence boundary:** TowerSDK has now genuinely executed against these four repository fixtures in GitHub Actions. This does not provide a TowerSDK runtime inside ChatGPT, does not prove the live upload-to-Samantha flow, does not establish semantic correctness of extracted game data, and does not change Player-Declared Authority.
 - No fixture, player JSON, parser, or other branch was modified. No new branch or folder was created.
+
+
+## 2026-12-04 — Direct public browser decoder API test 003
+
+- Added an authorized synthetic-only compatibility test for public `thetowersdk/save-decoder` and `thetowersdk/save` entry points.
+- Pins `thetowersdk@0.14.1`, builds for `platform: browser`, checks external imports, and exercises the public decoder in Chromium.
+- Compares `decodeSaveFile`, `decodeInflatedSave`, and `readToolExportJson`, plus seven extractor outputs.
+- CI execution is pending; this is not evidence of a passing test or ChatGPT upload runtime.
+- No fork, backend, API, MCP server, database, object storage, personal save data, or branch outside TestAccount was added.
