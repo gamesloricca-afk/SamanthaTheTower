@@ -81,7 +81,7 @@ The source branch and commit must be captured for the actual reading event. Do n
 - Use the exact documented label spelling and capitalization where available.
 - Keep the raw key/identifier available in the field details or audit table.
 - For a verified mapping, the concise user-facing line may show the label first.
-- For a candidate mapping, show both candidate label and raw identifier, e.g. `Module Rarity: Ancestral 2 (candidate; raw ID 11)`.
+- For a candidate mapping, show both candidate label and raw identifier, e.g. `Module Rarity: Ancestral2 (candidate; raw ID 11)`.
 - For an unmapped value, show `Unmapped identifier: 103`; do not invent a friendly name.
 - Do not confuse a type/category label with a runtime behavior claim. GRE metadata names alone are not proof of runtime behavior.
 
@@ -218,10 +218,10 @@ A concise UAP need not print every metadata attribute inline, but the informatio
 
 These are format examples only, not player facts or approved mappings.
 
-**Verified label**
-- Research Category: Attack
-- Raw field: `research.category = 1`
-- Mapping status: `VERIFIED` (only if the actual source establishes this status)
+**Verified label (generic example; not a claim about a specific GRE mapping)**
+- Example Field: Example Label
+- Raw field: `example.field = 1`
+- Mapping status: `VERIFIED` only when the actual source independently establishes this exact mapping
 
 **Candidate decoded label**
 - Module Rarity: Ancestral 2
