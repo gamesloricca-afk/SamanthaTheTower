@@ -718,3 +718,16 @@ Owner authorization received for README alignment across all seven branches and 
 - Commit: `34ad638ca403f09bb05e4977a0be97f671ce8f1a`; README blob: `d1cc29a77185fa636020e0f18d5e57f96803e1b1`.
 - README-only change; no contract/test CI rerun required by the existing path filter. No code, schema, fixture, workflow, player data or canonical GKB change.
 - Audit report: `AUDIT/REC-INT-001-README-VERSION-ALIGNMENT-2026-12-04.md`.
+
+
+## 2026-12-04 — REC-INT-001 v3 staging migration
+
+- Updated REC-INT-001 adapter contract target and embedded request reference to SDE Decision Request v3.0.0.
+- Migrated the synthetic adapter fixture to v3 and preserved its exact v2 request in a separate historical compatibility fixture.
+- Added v3 schema snapshot and source manifest entry; preserved the historical v2 request snapshot and Decision Result v2 snapshot.
+- Added regression tests for v3 target validation, v2 compatibility, version mismatch rejection and v3 provenance requirements.
+- Updated REC-INT-001 README with final migration status.
+- TestAccount final commit: `3da458725a3360b6681b079bf81e52a67aef5994`; six changed paths only.
+- CI run `47373404656`: SUCCESS, 26/26 passed.
+- Audit report: `AUDIT/REC-INT-001-V3-STAGING-MIGRATION-2026-12-04.md`.
+- Scope boundary: no live module integration or operational acceptance is established.
