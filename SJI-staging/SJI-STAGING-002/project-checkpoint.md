@@ -53,3 +53,12 @@ Run `npm test` and `npm run validate:players` under Node.js 20+. Record actual c
 - `npm run validate:players`: all four existing fixture files validated with `VALID_WITH_WARNINGS`, zero structural errors, 437 root fields and 38 array contracts each.
 - Remaining visible limitations: schema registry is not independently verified (`SCHEMA_REGISTRY_NOT_VERIFIED`); cross-reference validation remains unimplemented (`crossRefs=0`). These are explicit limitations, not passing checks.
 - Player JSON files were read in place and were not modified or copied.
+
+
+## Implementation checkpoint — TowerSDK and cross references
+- Implemented the adapter as a sidecar only; no TowerSDK runtime dependency was added and no direct SDK execution against personal saves is claimed.
+- Adapter accepts only SDK 0.14.1 extracts, maps module fields to an SJI-shaped derived representation, marks the game-version tuple unverified, and labels all SDK values supporting-only.
+- Cross-reference validation now increments the check counter for each evaluated relationship. Implemented checks include GUID uniqueness, module preset GUID advisory resolution, available preset index bounds, assigned card-slot IDs, profile relic IDs, completed labs, perks, and banned perks.
+- Workshop/Cards/Bots global preset target arrays and Bot preset target arrays are not consistently represented as known root collections in the current manifest snapshot. Those cases emit explicit warnings and are not range-checked by guessed assumptions.
+- Existing JSON parsing, raw-source retention, and Player-Declared Authority semantics remain unchanged.
+- Awaiting native Node.js 20 GitHub Actions execution of the expanded suite.
