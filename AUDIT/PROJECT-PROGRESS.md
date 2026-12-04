@@ -815,3 +815,8 @@ Main advanced to `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0` after register creat
 - Status: STAGING IMPLEMENTED / CI VERIFIED; deployment and ChatGPT Project invocation NOT VERIFIED.
 - Next: secure staging hosting and read-only mirror sync require separate approval; then test an approved MCP/App connector from the existing ChatGPT Project.
 - Report: AUDIT/REL-RUNTIME-API-001-STAGING-IMPLEMENTATION-2026-12-04.md.
+
+
+### REL-RUNTIME-API-001 — independent branch refresh note
+
+Post-validation refresh observed TestAccount HEAD 9e48740aa5e0ba52a1fff2b5a018e77d99a5f323. The 11-commit compare from REL-tested HEAD f5cf9d634a7186cf348a94d511f77db4b6625ea3 contains only SJI-staging paths and its workflow; no REL path changed. SJI workflow 47284932145 was PENDING at observation time and was not part of this task. REL CI remains SUCCESS on the exact tested SHA. Full addendum is in AUDIT/REL-RUNTIME-API-001-STAGING-IMPLEMENTATION-2026-12-04.md.
