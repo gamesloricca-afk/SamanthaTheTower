@@ -23,3 +23,11 @@ Production backend, authentication, database persistence, tenant isolation, live
 - [x] Add explicit discrepancy status/provenance and correction history for changed declarations.
 - [x] Add regression tests for disagreement, JSON-absent fields, and updated declarations.
 - [ ] Run the expanded suite under native Node.js 20+; no native execution claim until verified.
+
+
+## GitHub Actions CI update
+- [x] Obtain explicit authorization for a workflow file outside SJI-staging.
+- [x] Add `.github/workflows/sji-staging-tests.yml` on TestAccount.
+- [x] Configure Node.js 20 and run `npm test` plus `npm run validate:players`.
+- [x] Keep output aggregate-only; no raw player data is emitted by the validation runner.
+- [ ] Observe the first workflow run and record its actual conclusion.
