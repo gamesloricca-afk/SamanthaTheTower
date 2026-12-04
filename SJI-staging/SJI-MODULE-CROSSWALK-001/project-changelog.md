@@ -67,3 +67,9 @@ The separate `SJI-MODULE-CROSSWALK-001` decoder is not imported by this base rea
 - Added duplicate-key rejection and schema/type validation for both pinned catalogs.
 - Added SDK version and declared row-count guards, including explicit module empty/missing-index metadata checks.
 - Added synthetic regression cases; not executed.
+
+## 2026-12-04 — Effect normalization parity correction
+
+- Reconciled against pinned read.ts: malformed/non-coercible Effects entries normalize to 0 in the SDK save reader.
+- Python normalized effects now mirror null-to-zero behavior and preserve the original array separately as effectsRaw.
+- Updated regression expectations accordingly; tests not executed.
