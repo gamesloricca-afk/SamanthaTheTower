@@ -142,3 +142,7 @@ If implementation is desired, separately inspect the actual ChatGPT/Git plugin c
 - **Source discrepancy:** GKB integration/architecture docs say canonical search omits sourceRecord and unknown top-level fields; code `projectResult(...){...record,...}` and GKB tests assert those fields are retained. Classified stale documentation. GKB remains unchanged; reconcile only under a separately authorized GKB documentation task.
 - **Status:** module-level GKB↔REL integration VERIFIED against pinned source; runtime integration and E2E remain unverified.
 - **Report:** `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
+
+### Follow-up — TestAccount branch-preservation anchor observed
+
+After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e172fdf9e4894370e867ac71782` to archive-anchor `527b9e8811d6e55b49737956e78c460a7e396e3a`. Its first parent is the tested commit; the only tree change is the branch-preservation manifest. All REL and workflow blobs remain unchanged. This archive-anchor operation was not part of the REL task and is recorded as an observed repository event, not as a REL merge. CI evidence remains run `47244929842` on the parent code commit; no rerun on the manifest-only anchor is claimed.
