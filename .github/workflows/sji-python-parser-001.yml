@@ -46,8 +46,28 @@ jobs:
         working-directory: SJI-staging/SJI-MODULE-CROSSWALK-001
         run: python module-effects-parity.py fixtures/module-effects-synthetic.json "$RUNNER_TEMP/module-effects-oracle.json"
       - name: One-time Module Effects parity check — tr3.json
-        if: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, 'one-time Module Effects parity test for tr3.json') }}
         working-directory: SJI-staging/SJI-MODULE-CROSSWALK-001
         run: |
-          node module-effects-oracle.mjs fixtures/player-saves/tr3.json "$RUNNER_TEMP/module-effects-player-oracle.json"
-          python module-effects-parity.py fixtures/player-saves/tr3.json "$RUNNER_TEMP/module-effects-player-oracle.json"
+          python - <<'PY'
+          import json
+          import os
+          import subprocess
+          from pathlib import Path
+
+          event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
+          message = event.get("head_commit", {}).get("message", "")
+          expected = "SJI: one-time Module Effects parity test for tr3.json"
+          if os.environ.get("GITHUB_EVENT_NAME") != "push" or message != expected:
+              print("SKIPPED: one-time player-save check not requested by this commit.")
+          else:
+              subprocess.run(
+                  ["node", "module-effects-oracle.mjs", "fixtures/player-saves/tr3.json",
+                   os.path.join(os.environ["RUNNER_TEMP"], "module-effects-player-oracle.json")],
+                  check=True,
+              )
+              subprocess.run(
+                  ["python", "module-effects-parity.py", "fixtures/player-saves/tr3.json",
+                   os.path.join(os.environ["RUNNER_TEMP"], "module-effects-player-oracle.json")],
+                  check=True,
+              )
+          PY
