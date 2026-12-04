@@ -1,6 +1,6 @@
 # REL Staging — Relationship Traversal
 
-**Status:** STAGING / PARTIAL — traversal core and contract tests exist; live GKB provider integration is not yet verified.
+**Status:** STAGING / PARTIAL — traversal, pinned-revision runtime caller, authenticated HTTP API, and local CI contract tests are implemented; deployment and ChatGPT connector invocation are not verified.
 
 ## Scope and ownership
 
@@ -36,10 +36,7 @@ Each method may be asynchronous and must be read-only. The provider must not ret
 
 ## Integration limitation
 
-At the inspected baseline, `TestAccount` does not contain the GKB implementation. The current GKB canonical-search adapter on branch `GKB` preserves full records, but it does not expose the exact three provider methods above as a ready-made REL interface. Therefore:
-- the REL core and provider contract can be tested here using synthetic providers;
-- a live GKB-backed provider adapter remains a separate integration task;
-- no end-to-end GKB↔REL integration is claimed by this staging package.
+At the original baseline, TestAccount did not contain the GKB implementation. The current gkb-canonical-provider.mjs adapts the GKB canonical-search function through an injected, read-only provider interface. The CI integration test imports the actual GKB canonical-search module from a pinned GKB source SHA and exercises it with synthetic canonical fixture records. This is module-level integration evidence, not a live production checkout or full-corpus runtime benchmark.
 
 ## Validation
 
@@ -124,3 +121,51 @@ const response = await relCaller.invoke({
 The two host functions above are integration dependencies, not supplied GitHub plugin operations. The repository does not yet contain a real GitHub-backed checkout loader or a verified ChatGPT plugin execution bridge.
 
 See `CHATGPT-GITHUB-PLUGIN-RUNTIME-CONTRACT.md` for the explicit boundary: the Node.js caller is testable in a Node-capable host, but ordinary ChatGPT GitHub file/search access does not itself prove Node module execution, filesystem mounting, or persistent in-memory state across turns. Therefore direct ChatGPT/GitHub plugin runtime integration remains NOT VERIFIED.
+
+
+## Authenticated HTTP runtime API — staging
+
+The staging HTTP service exposes only two routes:
+
+- GET /v1/health — minimal process health; no secrets or canonical data.
+- POST /v1/rel/traverse — authenticated read-only REL traversal.
+
+The traversal endpoint requires Authorization: Bearer <token> and Content-Type: application/json. The request accepts only:
+
+- seedClaimIds — 1–10 unique non-empty strings, each at most 256 characters.
+- direction — incoming, outgoing, or both (default both).
+- maxDepth — integer 1–3 (default 3).
+- maxClaims — integer from seed count to 50 (default 50).
+- forceRefresh — boolean (default false).
+
+Unknown fields are rejected. In particular, this API does not accept account data, arbitrary paths, repository names, shell commands, or GKB write operations. A successful response contains the REL result plus the GKB revision and snapshot freshness metadata. Runtime failures return a generic 503 response; internal exception details are not returned to the caller.
+
+### Local staging configuration
+
+Required environment variables:
+
+- SAMANTHA_REL_API_TOKEN — random secret with at least 32 UTF-8 bytes.
+- SAMANTHA_GKB_GIT_DIR — path to a local clone of the official Samantha repository.
+
+Optional:
+
+- GITHUB_READ_TOKEN — read-only GitHub token to reduce unauthenticated API rate-limit exposure.
+- SAMANTHA_GKB_SNAPSHOT_TTL_MS — positive snapshot TTL in milliseconds; default 300000 (5 minutes).
+- SAMANTHA_RUNTIME_HOST — bind address; default 127.0.0.1.
+- SAMANTHA_RUNTIME_PORT or platform PORT — port; default 8787.
+
+Start locally with npm start.
+
+The resolver checks the official repository's GKB branch HEAD through the GitHub API on every REL invocation. The loader then requires that exact commit to exist in the configured local Git clone, verifies the clone's origin URL, creates a detached worktree at the exact SHA, imports GKB/adapter/canonical-search.mjs, and loads the canonical snapshot from GKB/domains. The temporary worktree is removed after the provider has materialized the complete read-only snapshot.
+
+**Important freshness/deployment boundary:** the service does not run git fetch or mutate repository refs. The operator/deployment process must keep the local clone's object database current and fetch the GKB branch using an appropriately restricted read-only credential. If the resolved SHA is absent locally, the service fails closed; it does not fall back to an older snapshot.
+
+### Security and deployment boundary
+
+- Bind to loopback/private networking and place the service behind an HTTPS reverse proxy or managed HTTPS ingress before any remote use.
+- Keep SAMANTHA_REL_API_TOKEN and GITHUB_READ_TOKEN in the deployment secret manager, never in Git, fixtures, logs, or ChatGPT instructions.
+- Apply platform-level TLS, ingress allowlisting, request timeouts, secret rotation, monitoring, and distributed rate limiting before production.
+- The included rate limiter is process-local and is not a substitute for gateway-level controls.
+- No production deployment, persistent cross-process cache, SJI account storage, SDE, or ChatGPT Project connector is included in this staging change.
+
+The HTTP API is a backend execution surface. ChatGPT will not call it merely because this code exists in GitHub; a supported ChatGPT connector/MCP integration and an authenticated connection must be configured and tested separately.
