@@ -9,3 +9,10 @@
 - Added run instructions and acceptance boundaries.
 - No SDE source, policy, schema, owner branch, existing workflow, or other branch was modified.
 - Execution is pending; no PASS claim is made.
+
+## 2026-12-05 — Execution attempt and blocker recorded
+- Confirmed Node.js v22.16.0 and Git 2.47.3 are available in the isolated execution container.
+- Attempted to clone the exact SDE branch for local execution; the operation failed before transfer because github.com could not be resolved.
+- Confirmed the existing REC-INT-001 CI workflow does not watch this task folder.
+- Added `reports/execution-attempt-2026-12-05.md` with the evidence and next step.
+- Updated status to BLOCKED / NOT RUN. No evaluator parity PASS is claimed.
