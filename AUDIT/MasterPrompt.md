@@ -89,6 +89,16 @@ Aturan:
 - Jangan menghapus unknown fields.
 - Simpan provenance dan status validasi setiap data yang digunakan.
 
+#### SJI account-data storage options — Owner decision (2026-12-04)
+
+- Official Samantha files and repositories remain Owner-controlled. Samantha Clients are read-only consumers of official Samantha instructions, schemas, policies, and GKB content. Only the Owner may modify official Samantha files.
+- A Client who has GitHub may choose to store that Client's own raw account JSON, UAP, and account-linked provenance/validation records in a separate repository owned and controlled by that Client. The repository must be separate from the official Samantha repository and must not be treated as official Samantha source or GKB canonical knowledge.
+- The Client-owned account repository should be private, access-controlled, and limited to the Client and explicitly authorized integrations. Public repositories, shared repositories, another Client's repository, and official Samantha repositories are not permitted account-data destinations. Credentials, access tokens, and encryption secrets must never be committed.
+- Samantha's access to a Client-owned repository is read-only by default. Any write-back requires a supported connector permission and a separate explicit user authorization for the exact write scope. A GitHub connection does not itself prove that Samantha can read, write, or synchronize that repository.
+- A Client without GitHub, or who does not want to use it, may keep and upload account files in that Client's own private ChatGPT environment (for example, a private Project or conversation files), subject to product behavior and user controls. This is a contextual file option, not a guaranteed durable database or automated backup.
+- These are optional user-managed storage paths. They do not establish a centralized SJI backend, automated synchronization, permanent retention, tenant-aware runtime, or operational integration. Such capabilities require separate implementation and end-to-end validation.
+- Account data remains SJI/player-owned and must never be promoted into GKB. Preserve source bytes, version history, provenance, unknown fields, and validation outcomes; disclose storage and retention limitations to the Client.
+
 ### 2.3 REL — Relationship Engine Layer
 
 REL bertanggung jawab mengambil dan menelusuri hubungan antarentitas dan klaim canonical.
