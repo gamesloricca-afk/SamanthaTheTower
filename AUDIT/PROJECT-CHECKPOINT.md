@@ -611,3 +611,16 @@ Immediately before this final three-file audit-log refresh:
 - CI run `47244929842` passed on `d8a47aa...`; evidence applies to unchanged REL code/workflow blobs, but was not rerun on the manifest-only archive-anchor commit.
 - This migration commit was not created as part of REL work. Its manifest states branch tips are preserved as history, not merged into the active tree.
 - Full REL integration report addendum: `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
+
+
+### Branch consolidation checkpoint — 2026-12-04
+
+- **Task ID:** `BRANCH-CONSOLIDATION-TESTACCOUNT-2026-12-04`.
+- **Status:** PRESERVATION COMPLETED; selective file review completed; manual branch retirement pending.
+- **TestAccount:** archive-anchor `527b9e8811d6e55b49737956e78c460a7e396e3a`; latest manifest-review HEAD `eb172a97505521cdb3755949e91fd0bb140945e4`.
+- **Preserved:** 29 non-target branch HEADs as additional parents of the archive-anchor; exact branch names/SHAs are in `TestAccount/MIGRATION/BRANCH-PRESERVATION-MANIFEST-2026-12-04.md`.
+- **Selective review:** no source files copied. `TestAccount-GRE-audit` had 0 new paths and 2 differing blobs, both older/subset content; 22 `gkb/*` branches and 6 GKB/SDK pipeline branches remain under GKB ownership.
+- **CI boundary:** REL integration CI run `47244929842` passed on parent code commit `d8a47aa...` (10 unit + 3 integration). No CI rerun is claimed for manifest-only commits.
+- **Unknown:** PR/automation references to retiring branches; connector PR collection was unavailable.
+- **Next:** user manually deletes 29 non-target refs; then re-fetch and verify exactly 7 target branches remain.
+- **Full report:** `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
