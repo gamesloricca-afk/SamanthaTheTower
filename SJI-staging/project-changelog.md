@@ -94,3 +94,11 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Added the prioritized synthetic negative-test matrix in the existing `SJI-MODULE-CROSSWALK-001` folder.
 - Updated progress/checkpoint records to distinguish static findings and authored test design from executed tests.
 - No code, tests, fixtures, catalogs, workflows, or other branches changed. No tests were run.
+
+## 2026-12-04 — Consolidated Python ↔ TowerSDK parity audit capture
+
+- Added the dedicated `SJI-SDK-PARITY-AUDIT-001/` audit folder and consolidated findings register.
+- Captured parity comparator type-safety, numeric overflow/coercion, incomplete typed-domain coverage, Module Effects output parity, adapter mapping, catalog integrity, and inventory ownership validation.
+- Combined new findings with earlier static comparison findings and retained the distinction between save-reader parity and preview-only decoder behavior.
+- Updated the SJI staging navigation/progress/checkpoint records to point to the consolidated audit.
+- Documentation only. No code, test source, fixture, catalog, workflow, or other branch changed. No tests were run; no full SDK parity claim is made.
