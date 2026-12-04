@@ -293,6 +293,7 @@ def _read_item(raw: Any) -> dict[str, Any]:
         "effects": effects,
         "effectsRaw": list(effects_raw) if isinstance(effects_raw, list) else [],
         "effectLocked": locks,
+        "effectLockedRaw": list(locks_raw) if isinstance(locks_raw, list) else [],
         "decodedEffects": _decode_effects(effects, locks, category),
         "guid": raw.get("guid") if isinstance(raw.get("guid"), str) and raw["guid"].strip() else None,
         "rerollCounter": _enum_number(raw.get("rerollCounter")),
@@ -338,6 +339,23 @@ def _slot_record(raw: Any, *, slot_key: str, role: str, category: str,
     level = (_migrated_primary_level(root, slot_index, item["level"])
              if role == "primary" and slot_index is not None else item["level"])
     item["decodedEffects"] = _decode_effects(item["effects"], item["effectLocked"], category)
+    effects_length = len(item["effectsRaw"])
+    locks_raw = item.get("effectLockedRaw", [])
+    locks_length = len(locks_raw)
+    slot_warnings = []
+    if effects_length != 8:
+        slot_warnings.append(f"Effects array has {effects_length} entries; expected 8.")
+    if locks_length != 8:
+        slot_warnings.append(f"EffectLocked array has {locks_length} entries; expected 8.")
+    item["effectSlotDiagnostics"] = {
+        "expectedSlots": 8, "effectsLength": effects_length, "effectLockedLength": locks_length,
+        "effectsShapeValid": effects_length == 8, "effectLockedShapeValid": locks_length == 8,
+        "lockInputValidity": [
+            isinstance(value, bool) or (coerce_save_number(value) in (0.0, 1.0))
+            for value in locks_raw[:8]
+        ],
+    }
+    item["effectSlotWarnings"] = slot_warnings
     return {
         "slotKey": slot_key, "role": role, "category": category,
         "mappedCategory": item["category"],
@@ -382,6 +400,7 @@ def extract_modules(root: dict[str, Any]) -> dict[str, Any] | None:
                 warnings.append(f"infoIndex {item['infoIndex']} ({item['moduleName']}) category "
                                 f"{item['mappedCategory']} does not match expected primary {category}.")
             equipped.append(item)
+            warnings.extend(f"{item['slotKey']}: {warning}" for warning in item.get("effectSlotWarnings", []))
     else:
         warnings.append("moduleEquipped array missing from save.")
 
@@ -416,6 +435,7 @@ def extract_modules(root: dict[str, Any]) -> dict[str, Any] | None:
                     module_rung = ladder.index(item["rarity"].split(" ")[0])
                     item["effectiveUniqueRarity"] = ladder[min(upgrade, module_rung)]
             equipped.append(item)
+            warnings.extend(f"{item['slotKey']}: {warning}" for warning in item.get("effectSlotWarnings", []))
     else:
         warnings.append("assistModuleSlots array missing from save.")
 
