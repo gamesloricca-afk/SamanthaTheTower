@@ -530,3 +530,14 @@ This is an architecture constraint, not blanket authorization to modify module-o
 **Readiness disposition:** SDE core is standalone implemented and CI verified; SJI/GKB/REL integration and end-to-end player decision execution remain unverified. ChatGPT-native evaluation is a manual reasoning capability, not execution of the SDE Node.js source. Samantha remains NOT OPERATIONAL.
 
 **Reference:** AUDIT/SDE-INTEGRATION-READINESS-AUDIT-2026-12-04.md.
+
+
+## SDE-PROV-HARDENING-001 — assessment update (2026-12-04)
+
+| Priority | Item | Updated status | Evidence / gate |
+|---|---|---|---|
+| P1 | SDE provenance registration across criteria, hard constraints, costs, known benefits, known account facts and risks | AUDIT CONFIRMED / REMEDIATION PROPOSED / NOT AUTHORIZED | See `AUDIT/SDE-PROVENANCE-HARDENING-AUDIT-2026-12-04.md`; requires separate explicit SDE implementation approval and PV-01..PV-14 tests |
+| P1 | Unique evidence manifest refs and common resolver | REMEDIATION PROPOSED / NOT AUTHORIZED | Reject duplicate/blank refs; enforce exact ref, eligible status and owner compatibility |
+| P1 | Low-confidence recommendation policy | OWNER/SOP DECISION REQUIRED — UNCHANGED | Separate governance decision; not part of provenance patch |
+
+No SDE source/schema/test/fixture/workflow change was authorized or performed by this audit. Samantha remains NOT OPERATIONAL.
