@@ -745,3 +745,19 @@ Immediately before this final three-file audit-log refresh:
 - **Status:** DESIGN DRAFT RECORDED / IMPLEMENTATION NOT AUTHORIZED.
 - **Tests/CI:** not run; documentation-only design.
 - **Next:** Owner review of section 13 in `AUDIT/SJI-BACKEND-TECHNICAL-DESIGN-2026-12-04.md`; only then prepare a separate implementation proposal and request explicit authorization.
+
+
+## SJI-CLIENT-STORAGE-DECISION-2026-12-04 — current architecture checkpoint
+
+- **Date:** 2026-12-04 (WIB; exact connector operation time is not exposed).
+- **Repository / branch:** `gamesloricca-afk/SamanthaTheTower` / `AUDIT`.
+- **Preflight AUDIT HEAD:** `1965c205f7abb205bb59d74b219239b009a193dc`.
+- **MasterPrompt:** read in full; blob SHA `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`.
+- **Decision:** Client-owned private GitHub repositories are an approved optional storage path for each Client's own raw JSON/UAP and account-linked records. Clients without GitHub may use files in their own private ChatGPT environment as contextual storage.
+- **Official-source boundary:** official Samantha files remain Owner-controlled and Client-read-only. Client account data must not enter official Samantha GitHub or GKB.
+- **Access boundary:** Samantha read-only by default for Client-owned repositories; any write-back requires supported connector capability, repository permission, and separate explicit authorization.
+- **Superseded policy:** prior blanket prohibition on personal Git repositories for account data is superseded. Prohibitions on public/shared repositories, other Clients' repositories, official Samantha repositories, and cross-user mixing remain.
+- **Files updated by this task:** MasterPrompt, SJI tenant-isolation architecture, SJI backend technical design, decision log, checkpoint, progress, and changelog.
+- **Implementation status:** no SJI code, schema, backend, connector, GitHub App, credentials, storage provisioning, synchronization, Project settings, or non-AUDIT branch changed. No tests/CI run.
+- **Status:** OWNER DECISION RECORDED / AUDIT DOCUMENTATION UPDATE IN PROGRESS; post-write verification pending.
+- **Next:** verify all seven updated files, exact changed paths, and final AUDIT HEAD; then record verified commit SHA and final status.
