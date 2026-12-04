@@ -1,0 +1,51 @@
+# SJI-MODULE-CROSSWALK-001 — Modules typed crosswalk
+
+**Status:** IMPLEMENTED — static review complete; execution validation pending  
+**Branch:** TestAccount  
+**SDK reference:** TowerSDK 0.14.1, upstream commit 9a95672578fa064d71ddd54fad2ce5027a310b3a  
+**Authorization:** Project Owner approved typed Modules extractor and crosswalk on 2026-12-04.
+
+## Purpose
+
+Implement a Python typed Modules extractor alongside the existing partial Tool Export reader. This is an independent compatibility implementation based on inspected public TowerSDK 0.14.1 source. It is not the official SDK and is not claimed to be exact runtime parity.
+
+## Implemented
+
+- 52 named module identity rows from the pinned SDK MODULE_INFO_CATALOG (indices 1–48 and 50–53); index 0 is the empty slot and index 49 is absent from the inspected catalog.
+- Primary equipped slots in fixed Cannon, Armor, Generator, Core order.
+- Assist slots by enum type 0–3, with assist unique-effect upgrade level decoded separately.
+- Module rarity enum mapping (1-based, zero means no rarity).
+- Primary and assist slot-level migration behavior using hasMigratedModuleLevelsToSlots and slotLevels.
+- Unity List live-item truncation through the existing read_save_list_items helper.
+- Inventory classification aligned to SDK isOwnedModuleSaveItem eligibility: known identity, valid rarity, and positive level or at least one positive effect.
+- Raw inventory preservation and explicit skip reasons, rather than silently losing rows.
+- Effects and lock flags retained as typed arrays. Effect-label decoding is explicitly pending; no effect names are guessed.
+- Warnings for unknown module indices, slot/category mismatch, missing arrays, and unsupported data.
+
+## Important SDK crosswalk findings
+
+The inspected SDK source contains 52 named catalog rows, not merely 24. The 24 tracked identities are a narrower display/import subset used elsewhere; they are not the entire identity catalog. findModuleInfoIdentity() resolves rows from the full catalog.
+
+The pinned SDK reader accepts moduleEquipped as a four-element array and effectLocked as a Boolean array. This differs from the separate save-format documentation snapshot, so the implementation source is the basis for this extractor's shape handling. The discrepancy is recorded, not silently reconciled.
+
+## Run
+
+From this directory:
+
+    python -m unittest discover -s tests -v
+
+The module imports tower_sdk_compat.py from sibling SJI-PYTHON-PARSER-001; keep both folders under SJI-staging.
+
+## Validation boundary
+
+No Python runtime was available to this assistant for executing the tests in this work session. Tests are authored but NOT RUN here. Do not report parity or successful execution until CI or an authorized runtime runs them.
+
+No actual player JSON is included. Use synthetic fixtures only. No backend, server, API, database, object storage, MCP service, workflow changes, or ChatGPT runtime integration is introduced. GitHub Actions remains CI only. Player-Declared Authority remains unchanged.
+
+## Source references
+
+- https://github.com/gamesloricca-afk/SamanthaTheTower/blob/TestAccount/TheTowerData/upstream/thetowersdk/0.14.1/src/save/modules/read.ts
+- https://github.com/gamesloricca-afk/SamanthaTheTower/blob/TestAccount/TheTowerData/upstream/thetowersdk/0.14.1/src/save/modules/types.ts
+- https://github.com/gamesloricca-afk/SamanthaTheTower/blob/TestAccount/TheTowerData/upstream/thetowersdk/0.14.1/src/data/modules/info.data.ts
+- https://github.com/gamesloricca-afk/SamanthaTheTower/blob/TestAccount/TheTowerData/upstream/thetowersdk/0.14.1/src/data/modules/levels.ts
+- https://github.com/gamesloricca-afk/SamanthaTheTower/blob/TestAccount/TheTowerData/upstream/thetowersdk/0.14.1/src/save/access/values.ts
