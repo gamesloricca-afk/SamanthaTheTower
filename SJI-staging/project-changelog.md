@@ -86,3 +86,11 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Additional reported gaps: `build_report()` does not call `extract_modules()`, so the base parser CLI output does not contain decoded Module Effects.
 - Reported base-reader helper risks: `_enum_number()` uses `math.floor()` and may accept fractional malformed values; `_boolean()` converts numeric values other than 1 to false, which may conceal invalid lock inputs.
 - These are static-audit findings only. No code/test execution was performed as part of this update.
+
+
+## 2026-12-04 — Expanded SJI validation audit
+
+- Updated the crosswalk audit with additional static findings: malformed Effect IDs may collapse to 0; Boolean values can enter enum coercion; fractional enums/levels are floored; malformed lock values can become false; catalog duplicate keys can overwrite; metadata/field validation is absent; Assist duplicates and short primary arrays lack dedicated diagnostics; and string BOM handling differs from bytes.
+- Added the prioritized synthetic negative-test matrix in the existing `SJI-MODULE-CROSSWALK-001` folder.
+- Updated progress/checkpoint records to distinguish static findings and authored test design from executed tests.
+- No code, tests, fixtures, catalogs, workflows, or other branches changed. No tests were run.
