@@ -374,13 +374,13 @@ This backlog is a project recommendation register, not proof of Samantha operati
 
 - **Category:** Governance / SOP conformance
 - **Priority:** P0
-- **Status:** UNDER_REVIEW
+- **Status:** IN_PROGRESS — v1.8 review candidate published; formal approval pending
 - **Origin:** `P5-SOP-DEPENDENCY-INTERFACE-AUDIT-2026-12-03`.
-- **Verified evidence:** `SOP/SOP-DA-001_v1.7.md` remains Draft — Pending Project Owner Review and Approval. §5 retains legacy PAI/SSD/ESER/PPI/SBD/PER ownership references inconsistent with or overlapping MasterPrompt GKB/SJI/REL/SDE/SOP. Human review, approval, controlled publishing, audit-trail procedures, and executable conformance tests are incomplete.
-- **Recommendation:** Prepare SOP v1.8 reconciling ownership, define operational review and publication gates, preserve ISm controls, add conformance matrix, then submit to Project Owner. Do not label approved or operational before human approval and validation.
+- **Verified evidence:** `SOP/SOP-DA-001_v1.7.md` is retained as historical draft. `SOP/SOP-DA-001_v1.8.md` is now published as a review candidate and aligns §5 to GKB/SJI/SDE/SOP/TestAccount/AUDIT, with `main` as integration-only. It preserves G0–G12, five Cross-Gate Controls, and Tournament ISm. Formal approval and conformance validation remain pending.
+- **Recommendation:** Review the v1.8 candidate for ownership and confidence-policy correctness. Do not label approved or operational before explicit human approval and any required validation. The separate README/SOP documentation authorization does not authorize code, runtime, or workflow implementation.
 - **Owner:** SOP branch; project-level status on AUDIT.
-- **Next action:** Draft scoped v1.8 proposal and obtain approval before editing SOP.
-- **Approval boundary:** No SOP branch edit authorized by this item.
+- **Next action:** Project Owner review of `SOP/SOP-DA-001_v1.8.md`; obtain explicit approval before changing its approval status.
+- **Approval boundary:** This backlog item did not itself authorize a SOP edit. A separate Owner authorization on 2026-12-04 covers publishing the v1.8 review candidate and README alignment only.
 
 ### REC-INT-001 — Define unified evidence/context assembly contract
 
@@ -553,3 +553,14 @@ No SDE source/schema/test/fixture/workflow change was authorized or performed by
 | P1 | Low-confidence recommendation policy | OWNER/SOP DECISION REQUIRED — UNCHANGED | Separate governance decision; not changed in this patch |
 
 SDE provenance hardening is implemented and CI verified as a standalone module. It is not integrated with SJI/GKB/REL; Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-04 — Owner authorization: cross-branch README alignment and SOP v1.8 review candidate
+
+- **Authorization:** Project Owner explicitly authorized README alignment across `main`, `AUDIT`, `GKB`, `SDE`, `SJI`, `SOP`, and `TestAccount`, and confirmed that the authorization includes both the repository-wide README alignment and the SOP v1.8 update.
+- **Completed documentation scope:** refreshed each branch-root `README.md`; aligned the legacy lowercase root README paths on `main` and `AUDIT); updated GKB/SDE ownership and execution-boundary notes; clarified GKB2 as an unresolved legacy directory; aligned TheTowerData preservation notes; clarified GRE/REL as methods or capabilities rather than branches/services; corrected REL's stale depth guidance and marked the old depth-1 entry superseded; clarified SJI's ChatGPT-native operating path and parser limitations; reinterpreted REC-INT-001 orchestration as ChatGPT-native logical coordination.
+- **SOP scope:** created `SOP/SOP-DA-001_v1.8.md` as a new review candidate, preserving v1.7 unchanged. Low confidence may support a provisional direction with explicit assumptions and verification before significant resource commitment; player acceptance does not increase confidence. Insufficient confidence does not support a directional recommendation.
+- **Preserved boundaries:** no new branch or folder; no code, schema, canonical GKB data, player account data, workflow, API, server, deployment, PR, or merge changes. Third-party upstream TheTowerSDK README files remain verbatim to preserve upstream provenance. Small GRE part-marker readme.txt files were not rewritten.
+- **Validation boundary:** documentation-only. No automated tests or CI were run. Post-write re-fetch and exact path/blob verification are pending this closeout.
+- **Current SOP status:** Draft — Pending Project Owner Review and Approval. Publication is not formal approval.
+- **AUDIT HEAD before this project-record update:** `684a4ceb3f405f24b61eac51b45d56be5dc9a0cb`.
