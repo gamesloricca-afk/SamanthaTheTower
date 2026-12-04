@@ -581,7 +581,7 @@ SDE provenance hardening is implemented and CI verified as a standalone module. 
 
 | Priority | Item | Status | Gate / evidence |
 |---|---|---|---|
-| P1 | Decide versioning for breaking SDE provenance requirements while v2 identifiers remain 2.0.0 | OWNER DECISION REQUIRED | Do not silently redefine v2.0.0; consider a new major contract identity/version |
+| P1 | Decide versioning for breaking SDE provenance requirements while v2 identifiers remain 2.0.0 | APPROVED — decision-request.v3 / schemaVersion 3.0.0 | Owner approved new major contract identity; preserve v2.0.0 unchanged as historical/compatibility contract. Assess policyVersion independently. Implementation still requires separate authorization. |
 | P1 | Inventory actual request producers and distinguish them from synthetic fixture builders | PARTIAL — reviewed repository paths inventoried; live producer NOT VERIFIED | No executable producer found in reviewed SDE/TestAccount/SJI/REL/main paths; GKB adapter scan was path-scoped. ChatGPT-native producer is a design responsibility only; see `AUDIT/SDE-PRODUCER-INVENTORY-2026-12-04.md`. External/private/manual producers remain UNKNOWN. |
 | P1 | Migrate REC-INT-001 synthetic unknown SJI fact provenance | BLOCKED / NOT AUTHORIZED | Register the reference as SJI-owned with matching unverified status; preserve fact state unknown |
 | P1 | Add current-SDE schema + semantic-validator regression gate | BLOCKED / NOT AUTHORIZED | Current validator must be tested separately from historical pinned-snapshot compatibility |
@@ -599,3 +599,12 @@ No non-AUDIT implementation is authorized by this record. Samantha remains NOT O
 - **Producer classification:** SDE consumes caller-supplied request; REC-INT-001 uses a static synthetic fixture and contract tests; SJI adapter emits SJI-side data from a pre-produced SDK extract; REL staging callers are REL-specific; ChatGPT-native request assembly is the intended logical producer but has no verified ACT handoff.
 - **Current status:** PARTIAL / REPOSITORY SCAN COMPLETE FOR REVIEWED SCOPE; LIVE PRODUCER UNKNOWN / NOT VERIFIED. The scan does not prove absence of external, private, manual, or unreviewed producers.
 - **Remaining gates:** Owner decision on contract versioning; Owner clarification whether ChatGPT-native request construction is the sole intended producer; separate authorization before fixture/test/schema changes or current-validator regression implementation.
+
+
+### SDE-CONTRACT-VERSION-DECISION-005 — Owner decision recorded
+
+- **Approved:** introduce `decision-request.v3` with `schemaVersion: 3.0.0` for breaking provenance requirements.
+- **Preserve:** v2.0.0 and its existing contract identity as historical/compatibility contract; do not redefine it in place.
+- **Separate:** evaluate `policyVersion` based on actual evaluation-policy semantic changes; no automatic version bump.
+- **Not authorized:** schema/validator/policy implementation, fixture migration, producer/adapters, tests, workflow or any non-AUDIT change.
+- **Next:** prepare a bounded implementation proposal and request separate Owner authorization.
