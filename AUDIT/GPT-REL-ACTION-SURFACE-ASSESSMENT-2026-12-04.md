@@ -162,3 +162,12 @@ If the GPT uses Apps (including a GitHub App) and cannot use Actions simultaneou
 - **Samantha:** NOT OPERATIONAL.
 
 Next step: owner supplies a redacted Configure-page view/export so the actual Apps-versus-Actions state can be established before selecting the integration route.
+
+
+## 10. Owner clarification — product model and superseded screenshot request (2026-12-04)
+
+The Owner clarified that this decision had already been made: Samantha is a ChatGPT-based assistant used through normal chat in a ChatGPT Project, not a standalone application. The earlier request in section 8 for a GPT Builder Configure-page screenshot is withdrawn and must not be repeated as a prerequisite.
+
+This clarification does not establish that a Project can already invoke an arbitrary external API. The remaining engineering work is to expose the backend through a supported connector/MCP integration, configure authentication, and verify a real call from the existing ChatGPT Project. The connector path and account/workspace eligibility remain unverified until tested; they are not a reason to reopen the agreed product model.
+
+The subsequent REL Runtime API staging implementation is recorded in AUDIT/REL-RUNTIME-API-001-STAGING-IMPLEMENTATION-2026-12-04.md. That implementation is not deployed and does not itself connect the ChatGPT Project.
