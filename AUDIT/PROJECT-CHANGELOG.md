@@ -675,3 +675,10 @@ Owner authorization received for README alignment across all seven branches and 
 - No executable SDE request producer was identified in the reviewed paths. REC-INT-001 tests a static synthetic request; SDE consumes caller-supplied input. ChatGPT-native request assembly remains an intended logical role without verified end-to-end handoff.
 - Preserved the current-SDE provenance mismatch finding and the distinction between historical CTEST-002 snapshot success and current validator compatibility.
 - AUDIT-only reporting. No non-AUDIT implementation, schema, fixture, test, workflow, canonical/player data, PR, merge or deployment changed. No Node/AJV execution or code tests run.
+
+
+## 2026-12-04 — Owner decision: SDE request contract v3.0.0
+
+- Recorded Owner approval to introduce `decision-request.v3` with `schemaVersion: 3.0.0` for breaking provenance requirements.
+- Preserve v2 as historical/compatibility contract; do not silently redefine v2.0.0. Evaluate `policyVersion` independently.
+- Approval is limited to the versioning direction. No non-AUDIT implementation or tests were authorized or changed.
