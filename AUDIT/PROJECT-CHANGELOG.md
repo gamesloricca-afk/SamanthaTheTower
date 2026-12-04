@@ -559,3 +559,10 @@ Owner approved a separate test-only follow-up. Added fixture values and exact pr
 - CI 47284690991 SUCCESS: 31 unit tests and 4 GKB integration tests passed.
 - No deployment, ChatGPT connector configuration, GKB write, SJI integration, or production configuration.
 - Full report: AUDIT/REL-RUNTIME-API-001-STAGING-IMPLEMENTATION-2026-12-04.md.
+
+
+### REL-RUNTIME-API-001 — post-validation refresh (2026-12-04)
+
+- TestAccount subsequently advanced from REL-tested SHA f5cf9d634a7186cf348a94d511f77db4b6625ea3 to 9e48740aa5e0ba52a1fff2b5a018e77d99a5f323 through SJI-staging-only changes.
+- No REL paths changed; SJI workflow 47284932145 was pending when observed.
+- REL CI evidence remains attached to f5cf9d634a7186cf348a94d511f77db4b6625ea3.
