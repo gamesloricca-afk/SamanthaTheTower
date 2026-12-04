@@ -157,3 +157,10 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - [x] Corrected the Armor mismatch fixture to use the Armor primary slot index.
 - [x] Normalized numeric unknown-effect labels/errors to JavaScript Number string formatting.
 - [ ] Rerun all tests and the TowerSDK oracle comparison; no parity PASS yet.
+
+
+### Third CI correction — 2026-12-04
+
+- [x] 27/28 tests passed in workflow 47367529711; one test errored because the category-mismatch assertion read primary slot 0 instead of slot 1.
+- [x] Corrected the test to read the Armor record at index 1; the empty Cannon placeholder preserves primary array order.
+- [ ] Rerun the suite and SDK oracle; no parity PASS yet.
