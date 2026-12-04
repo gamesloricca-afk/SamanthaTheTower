@@ -121,3 +121,16 @@ Earlier intermediate workflow runs were cancelled by the configured concurrency 
 - No TestAccount files outside REL staging and its dedicated REL workflow were changed in this task.
 - No merge, PR, publishing, deployment, or runtime configuration change.
 - Samantha is not declared operational.
+
+## 10. Post-integration branch-preservation commit observed
+
+After the successful CI run, a new commit appeared on `TestAccount`:
+- **Latest TestAccount HEAD:** `527b9e8811d6e55b49737956e78c460a7e396e3a`
+- **Commit:** `chore(migration): preserve non-target branch histories`
+- **Parent 1:** tested REL commit `d8a47aa0cbe39e172fdf9e4894370e867ac71782`
+- **Manifest:** `MIGRATION/BRANCH-PRESERVATION-MANIFEST-2026-12-04.md`, blob `72368b5d68313189bf623017e596a707b200a1fc`.
+- The compare from tested commit `d8a47aa...` to the new HEAD reports only one changed path: the migration manifest. REL provider, integration test, package, README and workflow blobs were re-fetched at the latest HEAD and remain identical to the tested blobs.
+- The anchor commit includes the tested TestAccount commit as first parent plus additional preserved source-branch tips. The manifest states that source histories are preserved as reachable Git history and are not merged into the active tree. This task did not create or modify that migration commit.
+- **CI boundary:** run `47244929842` passed on `d8a47aa...`, immediately before the archive-anchor commit. Because the later commit changes only the migration manifest and leaves all REL/CI file blobs unchanged, the successful test evidence applies to the exact same REL code/workflow content. A workflow was not triggered by the manifest-only change due the workflow path filter.
+- Current GKB HEAD remains `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- No source branch was deleted by this REL task; no merge into GKB or canonical data modification occurred.
