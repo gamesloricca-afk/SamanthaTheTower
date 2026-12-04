@@ -501,3 +501,8 @@ Final scan recorded unrelated Owner-authored SJI-STAGING-001 validation-note com
 - Verified current GKB tree and architecture-map path arrays; recorded main and TestAccount external path consumers and their compatibility constraints.
 - Recorded branch-local Domain 17 staging disposition, remaining GKB2 artifacts, README case-collision and documentation freshness debt.
 - REC-GKB-002 closed. REC-GKB-001 remains pending Owner approval; Domain 17 conflicts remain source-specific and unresolved.
+
+
+### REC-GKB-002 — main branch refresh addendum
+
+Main advanced after the register to `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0`, deleting only root `writingtest.md`. This is unrelated to GKB migration; no GKB path or canonical record changed. No main write was made by this task.
