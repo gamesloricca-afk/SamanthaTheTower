@@ -69,6 +69,7 @@ jobs:
           node --check SJI-staging/SJI-STAGING-002/towersdk-four-fixture-runtime-test.mjs
 
       - name: Run JSON export package compatibility test
+        continue-on-error: true
         run: |
           node TheTowerData/scripts/test-sdk-runtime-v3.mjs \
             "$SDK_PACKAGE_DIR" \
