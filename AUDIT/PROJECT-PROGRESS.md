@@ -882,3 +882,9 @@ Post-validation refresh observed TestAccount HEAD 9e48740aa5e0ba52a1fff2b5a018e7
 - Added common manifest ref validation and applied provenance checks to known SJI facts, decision-bearing criteria, hard constraint pass/fail checks, costs, known benefits and asserted risks. Feasibility and incremental calculation fail closed without eligible registered refs.
 - Added PV-01..PV-14 synthetic tests. Final CI run `47353403277` SUCCESS: 49/49. Intermediate failed CI runs and corrections are recorded in the implementation report.
 - No other module branch, canonical/player data, workflow, PR or merge changed. Contract version remains 2.0.0 with stricter requirements; request-producer migration/version review is a pre-integration gate. Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-04 — Cross-branch README alignment and SOP v1.8 review candidate
+
+Owner authorization received for README alignment across all seven branches and publication of the SOP v1.8 review candidate. Root READMEs now reflect the six functional branches (GKB, SDE, SJI, SOP, TestAccount, AUDIT) and `main` as integration/mainline only. Local documentation was aligned where it described obsolete module ownership or implied a separate runtime/backend. GRE is described as a method; REL as a capability; Context Assembly as ChatGPT-native logical coordination. Third-party TheTowerSDK upstream README files were preserved verbatim. No new branch or folder, code, schema, canonical/player data, workflow, API, server, deployment, PR, or merge was changed. SOP v1.8 is a Draft review candidate; v1.7 remains unchanged. Documentation-only; no code tests/CI run.
+
