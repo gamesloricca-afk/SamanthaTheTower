@@ -225,3 +225,18 @@ The base reader remains raw-observation-only for Modules. GitHub Actions remains
 The final documented TestAccount HEAD `0b26fcebdc04e4474848e399e25fb447938bc71f` was checked by both existing SJI workflows:
 - [SJI - Python TowerSDK Compatibility Reader 001, run 47367885743](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47367885743) — SUCCESS; parser synthetic tests, Module crosswalk synthetic tests, SDK oracle generation, and Module Effects comparison all succeeded.
 - [SJI Staging Tests, run 47367885738](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47367885738) — SUCCESS; Module Effects test/oracle steps succeeded; player-save validation step SKIPPED.
+
+
+### 9.5 Authorized one-time actual player-save Module Effects check — tr3.json
+
+A separate, explicit project-owner authorization was received on 2026-12-04 to compare one existing player-save fixture, `TestAccount/fixtures/player-saves/tr3.json`, against the pinned TowerSDK 0.14.1 Module Effects preview decoder.
+
+- [SJI Python TowerSDK Compatibility Reader 001, run 47370315531](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47370315531) — **SUCCESS**.
+- The existing 28-test Python Module crosswalk suite passed; synthetic parser and synthetic Module Effects checks also passed.
+- The SDK oracle was generated from tr3.json and the Python typed Module Effects output matched `decodeModuleSubstats()` for all primary/Assist slots detected in this input.
+- The source fixture was read-only and not modified. The oracle JSON was written to the runner temporary directory only and was not uploaded as an artifact. Logs contain aggregate pass/fail output and slot keys only; no raw player values, identifiers, or effects were emitted.
+- The temporary one-time workflow hook was removed after the successful run. No other player-save fixture was processed by this authorization.
+
+**Assessment correction:** actual-save Module Effects *preview* parity is now verified for tr3.json only. This does not establish full `readModulesFromSaveRoot()` / save-reader parity, all typed Modules fields, parity for any other player save, game-version compatibility, or ChatGPT upload-to-Python runtime. The base reader remains raw-observation-only for Modules; GitHub Actions remains CI only. Samantha remains **NOT OPERATIONAL** under end-to-end acceptance criteria.
+
+The earlier statement that no further player-save use was authorized applied to the previous synthetic-only approval. This separate authorization is limited to the single tr3.json test described here.
