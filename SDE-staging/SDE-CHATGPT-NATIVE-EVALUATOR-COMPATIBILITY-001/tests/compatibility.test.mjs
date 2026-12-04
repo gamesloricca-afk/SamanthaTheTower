@@ -2,27 +2,21 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
-import { pathToFileURL } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { createHash } from "node:crypto";
 
-const here = path.dirname(new URL(import.meta.url).pathname);
+const here = path.dirname(fileURLToPath(import.meta.url));
 const readJson = (name) => JSON.parse(fs.readFileSync(path.join(here, "..", "fixtures", name), "utf8"));
 const manifest = readJson("../evaluator-source-manifest.json");
 const request = readJson("sde-v3-request.json");
 const expected = readJson("chatgpt-native-projection.json");
 const sourceRoot = process.env.SDE_SOURCE_DIR;
 
-function sha1(file) {
-  // Git blob SHA-1: "blob <byte length>\\0<bytes>"
-  const { createHash } = awaitImportCrypto;
-  const bytes = fs.readFileSync(file);
-  return createHash("sha1").update(`blob ${bytes.length}\\0`).update(bytes).digest("hex");
+async function loadApi() {
+  assert.ok(sourceRoot, "Set SDE_SOURCE_DIR to the SDE package directory from the SDE branch worktree");
+  return import(pathToFileURL(path.join(sourceRoot, "src", "index.mjs")).href);
 }
-import { createHash } from "node:crypto";
-const awaitImportCrypto = { createHash };
 
-function projectValidation(errors) {
-  return errors;
-}
 function projectResult(result) {
   const alternatives = result.alternatives ?? [];
   const criteria = alternatives.flatMap(a => a.criteria ?? []);
@@ -59,35 +53,34 @@ test("load exact SDE source and verify immutable source blob identities", async 
     const relative = item.path.replace(/^SDE\//, "");
     const full = path.join(sourceRoot, relative);
     assert.ok(fs.existsSync(full), `missing source file: ${full}`);
-    const actual = createHash("sha1").update(`blob ${fs.statSync(full).size}\\0`).update(fs.readFileSync(full)).digest("hex");
+    const bytes = fs.readFileSync(full);
+    const actual = createHash("sha1").update(`blob ${bytes.length}\0`).update(bytes).digest("hex");
     assert.equal(actual, item.blobSha, `source SHA mismatch: ${item.path}`);
   }
-  const api = await import(pathToFileURL(path.join(sourceRoot, "src", "index.mjs")).href);
+  const api = await loadApi();
   assert.equal(typeof api.validateRequest, "function");
   assert.equal(typeof api.evaluateDecision, "function");
 });
 
 test("actual SDE validator matches ChatGPT-native validation result", async () => {
-  const api = await import(pathToFileURL(path.join(sourceRoot, "src", "index.mjs")).href);
-  assert.deepEqual(projectValidation(api.validateRequest(request)), expected.validationErrors);
+  const api = await loadApi();
+  assert.deepEqual(api.validateRequest(request), expected.validationErrors);
 });
 
 test("actual SDE evaluator matches ChatGPT-native semantic projection", async () => {
-  const api = await import(pathToFileURL(path.join(sourceRoot, "src", "index.mjs")).href);
-  const actual = api.evaluateDecision(request);
-  assert.deepEqual(projectResult(actual), expected.result);
+  const api = await loadApi();
+  assert.deepEqual(projectResult(api.evaluateDecision(request)), expected.result);
 });
 
 test("unknown account fact may retain unverified SJI provenance without becoming eligible evidence", async () => {
-  const api = await import(pathToFileURL(path.join(sourceRoot, "src", "index.mjs")).href);
-  const errors = api.validateRequest(request);
-  assert.deepEqual(errors, []);
+  const api = await loadApi();
+  assert.deepEqual(api.validateRequest(request), []);
   assert.equal(request.accountContext.facts[0].state, "unknown");
   assert.equal(request.accountContext.facts[0].provenance.status, "unverified");
 });
 
 test("known account fact with unverified SJI provenance is rejected", async () => {
-  const api = await import(pathToFileURL(path.join(sourceRoot, "src", "index.mjs")).href);
+  const api = await loadApi();
   const altered = structuredClone(request);
   altered.accountContext.facts[0].state = "known";
   altered.accountContext.facts[0].value = 0;
@@ -95,14 +88,14 @@ test("known account fact with unverified SJI provenance is rejected", async () =
 });
 
 test("duplicate evidence references are rejected", async () => {
-  const api = await import(pathToFileURL(path.join(sourceRoot, "src", "index.mjs")).href);
+  const api = await loadApi();
   const altered = structuredClone(request);
   altered.evidence.sources.push(structuredClone(altered.evidence.sources[0]));
   assert.ok(api.validateRequest(altered).some(x => x.includes("duplicates registered ref")));
 });
 
 test("unsupported request schema version is rejected by the real dispatcher", async () => {
-  const api = await import(pathToFileURL(path.join(sourceRoot, "src", "index.mjs")).href);
+  const api = await loadApi();
   const altered = { ...request, schemaVersion: "99.0.0" };
   const result = api.evaluateDecision(altered);
   assert.equal(result.status, "invalid_input");
