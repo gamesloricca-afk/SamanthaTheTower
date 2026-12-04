@@ -78,11 +78,14 @@ def _load_effect_catalog() -> dict[int, dict[str, Any]]:
     indexed = _index_catalog_rows(
         payload, rows_key="effects", id_key="effectId",
         required={"effectId": int, "category": str, "rarity": str, "benefit": float,
-                  "benefitType": int, "clusterIndex": int, "label": str, "clusterCategory": str},
+                  "benefitType": int, "clusterIndex": int, "label": str},
         declared_count_key="effectRows",
     )
     if payload.get("sdkVersion") != SDK_VERSION or len(indexed) != 331:
         raise ValueError("Module effect catalog SDK version/row metadata drift")
+    if any(row.get("clusterCategory") is not None and not isinstance(row.get("clusterCategory"), str)
+           for row in indexed.values()):
+        raise ValueError("Module effect catalog clusterCategory must be a string or null")
     return indexed
 
 
