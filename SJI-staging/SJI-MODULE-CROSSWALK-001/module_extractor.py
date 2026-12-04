@@ -99,13 +99,15 @@ def _load_substat_chart() -> dict[str, Any]:
     if not isinstance(rows, list) or len(rows) != 73:
         raise ValueError("Module substat chart row metadata drift")
     indexed: dict[tuple[str, str], dict[str, Any]] = {}
+    canonical_categories = {"Cannon", "Defense", "Generator", "Core"}
     for row in rows:
-        if not isinstance(row, dict) or not isinstance(row.get("label"), str) or not isinstance(row.get("valuesByRarity"), dict):
+        if (not isinstance(row, dict) or row.get("category") not in canonical_categories
+                or not isinstance(row.get("label"), str) or not isinstance(row.get("valuesByRarity"), dict)):
             raise ValueError("Module substat chart row has invalid shape")
         for rarity, value in row["valuesByRarity"].items():
             if rarity not in payload.get("baseRarities", []) or not isinstance(value, str):
                 raise ValueError("Module substat chart rarity/value is invalid")
-        key = (row["label"], "global")
+        key = (row["category"], row["label"])
         if key in indexed:
             raise ValueError(f"Duplicate substat chart label: {row['label']}")
         indexed[key] = row
@@ -141,7 +143,7 @@ def _format_effect_display_value(label: str, category: str, tier: str, benefit_v
         values = {"Epic": "+1", "Legendary": "+2", "Mythic": "+3", "Ancestral": "+4"}
         if tier in values:
             return values[tier]
-    definition = MODULE_SUBSTAT_CHART["rows"].get((canonical_label, "global"))
+    definition = MODULE_SUBSTAT_CHART["rows"].get((canonical_category, canonical_label))
     if definition is None:
         return f"+{benefit_value}" if benefit_value else None
     values = definition["valuesByRarity"]
