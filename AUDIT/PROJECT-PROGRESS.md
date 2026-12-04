@@ -746,3 +746,19 @@ Main advanced to `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0` after register creat
 - No additional source/test/schema/canonical changes. Domain 17 conflicts remain open and unranked.
 - **Status:** REC-GKB-001 COMPLETE.
 - **AUDIT pre-closeout HEAD:** `9aa341b1e873f93a263e3a549fe63d23c26872c3`.
+
+
+
+
+## REC-GKB-001A — Owner authorization and pre-write test scope (2026-12-04)
+
+- **Owner instruction:** following completion of REC-GKB-001 documentation correction, Owner said “Oke, lanjutkan” in response to the explicit next-step proposal to add two regression assertions for `legacyEvidenceStatus` and `supersedesClaimIds`. Treated as approval for this narrow test-only task.
+- **Repository:** `gamesloricca-afk/SamanthaTheTower`.
+- **Governing branch:** `AUDIT`; pre-write HEAD `8c1b17b598eae4ba57e117c8ce62f79910d6a727`. MasterPrompt re-fetched from AUDIT, blob `543aac32dd9230e81cbbd82a262a315026ffa152`, 816 lines.
+- **Target branch:** `GKB`; pre-write HEAD `e4197b3f04f34b5b347d15d292399f63cdd1e550`.
+- **Inspected paths:** `GKB/tests/canonical-search.test.mjs` (blob `ea43b112682b1f3eca010cfb5fe2b4f70ca5c1ab`), `GKB/adapter/canonical-search.mjs` (blob `436cb179086626db8b92ce774cedf64d9c82f4cc`), `GKB/schema/claim.schema.json` (blob `cb30a2723a4ade0389456063dfeddaf613c0063c`), and `GKB/runtime/package.json`.
+- **Verified basis:** the claim schema defines `legacyEvidenceStatus` as string|null and `supersedesClaimIds` as an array of strings; the adapter projects records using `...record`. The existing canonical-search fixture does not yet include dedicated assertions for these two fields.
+- **Authorized scope:** add representative fixture values and exact-value preservation assertions for these two fields in `GKB/tests/canonical-search.test.mjs` only.
+- **Explicit exclusions:** no implementation changes, no schema changes, no canonical claim changes, no documentation changes, no workflow changes, no Domain 17 conflict resolution, no path migration, no merge or PR.
+- **Validation plan:** inspect exact diff; run the focused `test:canonical-search` workflow and the repository GKB validation CI if triggered; record results and any existing warnings accurately.
+- **Status:** APPROVED / PREFLIGHT COMPLETE / READY TO WRITE.
