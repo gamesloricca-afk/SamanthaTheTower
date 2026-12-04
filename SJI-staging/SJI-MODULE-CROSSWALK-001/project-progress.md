@@ -45,3 +45,20 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - `_enum_number()` fractional coercion and `_boolean()` permissive numeric conversion are recorded as input-validation risks.
 - No code or tests changed. Synthetic test execution and SDK oracle parity remain NOT RUN.
 - Implementation requires separate explicit authorization; this checkpoint does not authorize code changes.
+
+
+## 2026-12-04 — Expanded static audit and negative-test matrix
+
+- [x] Inspected current `module_extractor.py`, both catalog loaders, catalog metadata, and base `tower_sdk_compat.py` statically.
+- [x] Recorded malformed Effect ID → 0 fallback, Boolean-as-enum coercion, fractional flooring, and malformed lock → false behavior as code-level risks.
+- [x] Recorded duplicate catalog-key overwrite, missing metadata/domain validation, duplicate Assist category gap, and missing short-primary-slot count warning.
+- [x] Recorded migrated fractional level risk and str/bytes BOM handling difference.
+- [x] Authored named negative cases in `NEGATIVE-TEST-MATRIX-2026-12-04.md`.
+- [ ] Implement strict coercion and explicit malformed-value diagnostics.
+- [ ] Validate four primary slots, Assist category uniqueness, eight effect/lock positions, and stable positional output.
+- [ ] Validate catalog keys, metadata counts, required fields, and pinned-source ID coverage.
+- [ ] Resolve BOM handling parity for string and bytes input.
+- [ ] Separately authorize and design base report integration with `extract_modules()`.
+- [ ] Execute synthetic negative tests and compare SDK-dependent behavior with TowerSDK 0.14.1.
+
+**Evidence:** source review only. No tests were run and no implementation code was changed.
