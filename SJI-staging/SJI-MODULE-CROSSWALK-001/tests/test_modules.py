@@ -88,6 +88,32 @@ class ModuleExtractorTests(unittest.TestCase):
         self.assertTrue(any("does not match expected primary Armor" in w for w in result["warnings"]))
         self.assertTrue(any("does not match assist type Armor" in w for w in result["warnings"]))
 
+    def test_effect_output_includes_sdk_metadata_and_target_id(self):
+        root = {"moduleEquipped": [
+            {"infoIndex": 1, "currentRarity": 1, "effects": [6], "effectLocked": [True]}
+        ], "assistModuleSlots": [], "inventory": []}
+        effect = extract_modules(root)["equipped"][0]["decodedEffects"][0]
+        self.assertEqual(effect["label"], "Attack Speed")
+        self.assertEqual(effect["targetSubstatId"], "cannon-attack-speed")
+        self.assertEqual(effect["moduleType"], 0)
+        self.assertEqual(effect["benefitType"], 1)
+        self.assertEqual(effect["rarityValue"], 10)
+        self.assertIsNone(effect["displayValue"])
+        self.assertEqual(effect["decodeStatus"], "KNOWN_EFFECT_DISPLAY_PENDING")
+
+    def test_unknown_effect_uses_sdk_fallback_diagnostics(self):
+        root = {"moduleEquipped": [
+            {"infoIndex": 1, "currentRarity": 1, "effects": [999], "effectLocked": [False]}
+        ], "assistModuleSlots": [], "inventory": []}
+        effect = extract_modules(root)["equipped"][0]["decodedEffects"][0]
+        self.assertEqual(effect["label"], "Unknown Effect 999")
+        self.assertEqual(effect["rarity"], "Unknown")
+        self.assertEqual(effect["rarityValue"], 0)
+        self.assertEqual(effect["clusterIndex"], -1)
+        self.assertEqual(effect["benefitValue"], 0)
+        self.assertIsNone(effect["targetSubstatId"])
+        self.assertEqual(effect["decodeStatus"], "UNKNOWN_EFFECT_ID")
+
     def test_effect_category_mismatch_is_explicit(self):
         root = {"moduleEquipped": [
                     {"infoIndex": 17, "currentRarity": 10, "effects": [6], "effectLocked": [False]}
