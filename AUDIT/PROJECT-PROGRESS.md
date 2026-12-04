@@ -929,3 +929,15 @@ Owner authorization received for README alignment across all seven branches and 
 - **AUDIT branch:** Reconciled `REC-SOP-001` in `AUDIT/PROJECT-RECOMMENDATION-BACKLOG.md` to APPROVED and replaced its stale review-candidate next steps with conformance tracking.
 - **Historical-record treatment:** Earlier entries describing v1.8 as Draft/pending approval are retained as contemporaneous pre-approval history; this addendum supersedes those statements for current status.
 - **Scope:** Documentation/status alignment only. No new branch or folder; no code, schema, runtime, workflow, canonical data, player data, or implementation changes. SOP approval does not assert that every described capability is implemented or operational.
+
+
+## 2026-12-04 — SDE-PRODUCER-INVENTORY-004 — read-only inventory
+
+- Re-read full MasterPrompt and refreshed AUDIT, SDE, TestAccount, GKB, SJI, SOP and main HEADs.
+- Inspected the complete SDE tree, complete SJI/SOP trees, REC-INT-001 staging artifacts, relevant SJI/REL staging code paths, and GKB adapter/path inventory.
+- No executable SDE request producer was identified in the reviewed paths. SDE is a caller-supplied request consumer; CTEST-002 validates a static fixture rather than constructing it. ChatGPT-native request assembly is the intended logical path, but no ACT-01..ACT-10 end-to-end handoff is verified.
+- Current SDE CI run `47358699283` is SUCCESS on exact SDE HEAD. CTEST-002 run `47229614306` remains a historical-snapshot-only result (24/24); current compatibility is not validated.
+- Static compatibility finding remains: synthetic unknown SJI fact references `fixture:sji:001`, absent from the request evidence manifest. Preserve state `unknown`; do not invent a value.
+- No Node/AJV execution, code test, non-AUDIT write, player-save inspection, canonical change, PR or merge. Detailed report: `AUDIT/SDE-PRODUCER-INVENTORY-2026-12-04.md`.
+- **Status:** repository scan partial-complete; live producer UNKNOWN / NOT VERIFIED; versioning decision remains Owner-required; implementation gates remain unauthorized. Samantha NOT OPERATIONAL.
+- **Next:** Owner clarification of ChatGPT-native producer intent and contract versioning; then seek a separate narrowly scoped implementation approval if required.
