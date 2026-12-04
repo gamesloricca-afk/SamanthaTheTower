@@ -1310,3 +1310,18 @@ Owner authorization received for README alignment across all seven branches and 
 - Audit report: `AUDIT/SDE-CHATGPT-NATIVE-HANDOFF-READINESS-AUDIT-2026-12-04.md`.
 - **Owner decision required:** whether ChatGPT-native reasoning that follows SDE v3 contracts/policy counts as the logical SDE execution role, with Node.js SDE remaining CI/reference implementation. If actual Node execution is required inside ChatGPT, current inspected capability is unsupported; do not introduce a third environment.
 - Samantha remains NOT OPERATIONAL. Next: obtain the Owner's explicit decision, then prepare a bounded ChatGPT-native playbook and synthetic conversational acceptance test.
+
+
+## 2026-12-05 — SAMANTHA-USER-OPERATING-MODES-001 — current checkpoint
+
+- **Recorded:** 2026-12-05 WIB; exact minute not captured.
+- **Pre-write AUDIT HEAD:** efa7e0e02cddc6ff77e4660324ff469cdca53a64.
+- **AUDIT content commits:** design 854dec3f021c024818d344769045d0280c0a0900; MasterPrompt 942133ea5ff8cb57b79db7cb5a31408decb7e311; UX 9036b36a6434f39f8425053fd4ffbe4feb573430; backend supersession marker fd61d8f1a957f1271501887f4be476defae65606. Tracking-record commits are appended in the same task after this checkpoint entry was prepared.
+- **AUDIT diff at content closeout:** exactly four paths changed, 4 commits ahead / 0 behind the pre-write HEAD. No non-AUDIT branch was written.
+- **Current branch baselines before tracking-record commits:** AUDIT fd61d8f1a957f1271501887f4be476defae65606; TestAccount 43d917067ec93295636e01a696d1a47a2a871108; GKB 71790b472e5865f2a81cb91318d3296202613d2b; SJI cc87bc078dc250b456cddef898664c8b34db5eb0; SDE db9b0c3824fab7d65005085da2f4637d7d262ddd.
+- **TestAccount delta:** 14 commits ahead of inspected HEAD d9d3f45db9b04d701c631acd8fdc6ce8711d1662, nine paths limited to SJI Labs/Workshop adapter and workflow. Latest run 47388264984 (SJI Staging Tests) SUCCESS. Earlier run 47387146658 failed on a Labs/Workshop synthetic test step; this failure remains in history and root cause was not investigated in this AUDIT-only task.
+- **Current design:** AUDIT/SAMANTHA-USER-OPERATING-MODES-AND-JSON-TO-UAP-DESIGN-2026-12-05.md is the detailed operating design; MasterPrompt section 2.5 is the controlling summary. The older SJI backend proposal is retained but explicitly superseded.
+- **Verified policy:** prompt starts Samantha; GitHub is optional; public search is fallback when supplied/official links are insufficient; each Samantha may choose native JSON interpretation if SDK unavailable; successful full or partial JSON analysis normally produces UAP; field-level provenance/validation and Player-Declared Authority are preserved; UAP remains SJI/player data.
+- **Unknown / not verified:** actual uploaded-file SDK execution and result handoff into ChatGPT; end-to-end native UAP acceptance; all prompt startup/public-search/negative GitHub-write tests; durable cross-session account persistence.
+- **Next:** run UO-01..UO-10 acceptance scenarios in ChatGPT using synthetic/non-sensitive data; investigate TestAccount adapter CI failure separately if authorized; update evidence without claiming runtime capability prematurely.
+- **Status:** documentation alignment completed; end-to-end acceptance pending; Samantha NOT OPERATIONAL.
