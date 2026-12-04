@@ -14,3 +14,13 @@
 - Explicitly corrected the scope of preview-only duplicate-label/eight-position behavior so it is not mislabeled as save-reader parity.
 - Classified findings by evidence state and kept all unverified cases pending oracle validation.
 - Documentation only: no parser, extractor, adapter, catalog, fixture, test source, workflow, or other branch changed. No tests were run. No player-specific data was stored.
+
+## 2026-12-04 — Function-level Python vs TowerSDK audit addendum
+
+- Appended detailed function matrix and concrete mismatch examples for numeric flooring, rarity mapping, Effects, primary/Assist migration, Assist type, and Assist upgrade.
+- Added strict Assist upgrade input matrix and safe-integer migration cases.
+- Distinguished SDK save-effect, save-substats, and preview-substats APIs; corrected Effect ID 0 omission as non-mismatch for save-substats.
+- Recorded reported positive catalog comparison (52/52 modules, 331/331 effects, 74/74 clusters), with independent revalidation explicitly pending.
+- Corrected prior classifications: `_boolean()` reported aligned; Unity List live-size handling aligned/nearly aligned; inventory eligibility aligned on normal inputs only.
+- Added type-aware comparator, huge integer overflow, BOM normalization, and Module Extractor CI coverage findings.
+- No code, tests, fixtures, catalog, adapter, or workflow changed. No tests were run. No implementation authorization is implied.
