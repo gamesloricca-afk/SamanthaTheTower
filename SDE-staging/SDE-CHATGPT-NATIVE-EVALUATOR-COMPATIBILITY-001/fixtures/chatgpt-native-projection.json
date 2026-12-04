@@ -1,0 +1,49 @@
+{
+  "validationErrors": [],
+  "result": {
+    "schemaVersion": "2.0.0",
+    "requestId": "req:synthetic-001",
+    "policyVersion": "2.0.0",
+    "status": "abstained",
+    "recommendation": null,
+    "objective": "Synthetic schema compatibility only.",
+    "contextStatus": "partial",
+    "alternativeIds": [
+      "option-synthetic"
+    ],
+    "constraintCount": 0,
+    "alternativeFeasibility": [
+      {
+        "alternativeId": "option-synthetic",
+        "status": "feasible"
+      }
+    ],
+    "criteriaAssessmentCounts": {
+      "unknown": 9,
+      "conflicting": 0,
+      "unsupported": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "costBenefitCount": 0,
+    "opportunityCostCount": 0,
+    "riskCount": 0,
+    "weighting": "not_configured_no_scalar_score",
+    "sensitivityStatus": "not_computed",
+    "sensitivityAnalysis": "not_computed",
+    "confidence": "Insufficient",
+    "reasoning": [
+      "A safe recommendation cannot be made from the supplied feasibility, context, or evidence state."
+    ],
+    "traceSteps": [
+      "input_validation",
+      "hard_constraints",
+      "incremental_benefits",
+      "sensitivity_analysis",
+      "scoring",
+      "selection"
+    ],
+    "limitationsCount": 5
+  }
+}
