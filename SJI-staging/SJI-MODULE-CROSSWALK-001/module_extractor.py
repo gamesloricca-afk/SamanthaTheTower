@@ -212,6 +212,15 @@ def _rarity(raw: Any) -> tuple[int | float | None, str | None]:
     return enum, RARITIES[enum - 1]
 
 
+def _js_number_string(value: Any) -> str:
+    if isinstance(value, bool):
+        return "true" if value else "false"
+    if isinstance(value, (int, float)) and math.isfinite(float(value)):
+        number = float(value)
+        return str(int(number)) if number.is_integer() else format(number, ".15g")
+    return str(value)
+
+
 def _target_substat_id(category: str, label: str) -> str:
     """Mirror TowerSDK ids.ts targetSubstatIdForLabel slug construction."""
     slug = re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-") or "substat"
@@ -254,7 +263,7 @@ def _decode_effects(effects: list[int | float | None], locks: list[bool], catego
                 effect_key = int(numeric_id)
         row = MODULE_EFFECT_CATALOG.get(effect_key) if effect_key is not None else None
         if row is None:
-            label = f"Unknown Effect {effect_id}"
+            label = f"Unknown Effect {_js_number_string(effect_id)}"
             duplicate_error = f"Duplicate substat '{label}' on this module" if label in seen_labels else None
             seen_labels.add(label)
             decoded[slot_index] = {
@@ -270,7 +279,7 @@ def _decode_effects(effects: list[int | float | None], locks: list[bool], catego
             continue
         error = None
         if row["category"] and category and row["category"] != category:
-            error = f"Effect {effect_id} belongs to {row['category']}, not {category}"
+            error = f"Effect {_js_number_string(effect_id)} belongs to {row['category']}, not {category}"
         label = row["label"]
         tier = row["rarity"]
         display = _format_effect_display_value(label, category, tier, row["benefit"]) if category else None
