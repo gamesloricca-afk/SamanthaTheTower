@@ -77,26 +77,48 @@ def _rarity(raw: Any) -> tuple[int | float | None, str | None]:
     return enum, RARITIES[enum - 1]
 
 
+def _target_substat_id(category: str, label: str) -> str:
+    """Mirror TowerSDK ids.ts targetSubstatIdForLabel slug construction."""
+    slug = re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-") or "substat"
+    return f"{category.lower()}-{slug}"
+
+
 def _decode_effects(effects: list[int | float | None], locks: list[bool], category: str | None) -> list[dict[str, Any]]:
     decoded: list[dict[str, Any]] = []
+    module_types = {"Cannon": 0, "Armor": 1, "Generator": 2, "Core": 3}
+    rarity_values = {"Common": 1, "Rare": 2, "Epic": 4, "Legendary": 6, "Mythic": 8, "Ancestral": 10}
     for slot_index, effect_id in enumerate(effects):
         if effect_id == 0:
             continue
         row = MODULE_EFFECT_CATALOG.get(effect_id)
         locked = locks[slot_index] if slot_index < len(locks) else None
         if row is None:
-            decoded.append({"slotIndex": slot_index, "effectId": effect_id, "label": None,
-                            "rarity": None, "locked": locked,
-                            "error": "Effect ID not in pinned SDK effect catalog"})
+            decoded.append({
+                "slotIndex": slot_index, "effectId": effect_id,
+                "label": f"Unknown Effect {effect_id}", "rarity": "Unknown",
+                "rarityValue": 0, "moduleType": 0, "benefitType": 0,
+                "clusterIndex": -1, "benefitValue": 0, "displayValue": None,
+                "targetSubstatId": None, "locked": locked,
+                "category": None, "error": "Effect ID not in module effects table",
+                "decodeStatus": "UNKNOWN_EFFECT_ID",
+            })
             continue
         error = None
         if row["category"] and category and row["category"] != category:
             error = f"Effect {effect_id} belongs to {row['category']}, not {category}"
+        label = row["label"]
         decoded.append({
-            "slotIndex": slot_index, "effectId": effect_id, "label": row["label"],
-            "rarity": row["rarity"], "locked": locked,
+            "slotIndex": slot_index, "effectId": effect_id, "label": label,
+            "rarity": row["rarity"], "rarityValue": rarity_values.get(row["rarity"], 0),
+            "moduleType": module_types.get(row["category"], 0),
+            "benefitType": row["benefitType"],
             "clusterIndex": row["clusterIndex"], "benefitValue": row["benefit"],
-            "category": row["category"], "error": error,
+            # SDK displayValue depends on its canonical substat chart. Keep null
+            # rather than inventing a unit/format until that chart is ported.
+            "displayValue": None,
+            "targetSubstatId": _target_substat_id(category, label) if category else None,
+            "locked": locked, "category": row["category"], "error": error,
+            "decodeStatus": "KNOWN_EFFECT_DISPLAY_PENDING",
         })
     return decoded
 
