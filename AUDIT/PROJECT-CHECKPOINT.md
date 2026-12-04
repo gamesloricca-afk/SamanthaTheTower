@@ -1090,3 +1090,11 @@ No separate `AUDIT/PROJECT-BACKLOG.md` exists at the checked path; pending work 
 - **Scope:** only AUDIT report/checkpoint/progress/changelog/recommendation backlog were authorized. No module-owner branch, code, schema, test, fixture, workflow, canonical data or account data changed.
 - **Validation:** documentation-only; no code tests run. Post-write re-fetch/diff verification is recorded in the task closeout after all reporting files are updated.
 - **Next:** Owner/SOP decision on Low confidence; separately authorize provenance hardening; separately authorize GKB status documentation reconciliation; run ChatGPT-native acceptance scenarios using safe fixtures. Samantha remains NOT OPERATIONAL.
+
+### SDE-IRA-001 — post-write verification
+
+- Report blob: `5bfa5277aa4a24343a1cbe436707f99c40fb41b3`.
+- Initial reporting commit: `3c65abc9a418719e8e28fb108a95df1190844fd0`; subsequent tracking commits: checkpoint `8fe5b08da7a826a2d408eaed50999787ba256d42`, progress `2baf877d72a1d7d581fc8b4fc4a84d5364fc851d`, changelog `e62b33a9352059b20ab02e4dce71c85d769f6975`, backlog `6b62e526a2ae6d70b4b9295e801bca4a5203b9fb`.
+- Compare from pre-write AUDIT HEAD `acd6b64cf9efbd4d92b286ac257c44784532dd4b` to reporting HEAD `6b62e526a2ae6d70b4b9295e801bca4a5203b9fb`: 5 commits ahead / 0 behind; exactly five intended paths (one new report and four tracking files), all under AUDIT.
+- All five paths were re-fetched from AUDIT and checked for the SDE-IRA-001 record. No code tests were run because changes are documentation-only.
+- No non-AUDIT branch, code, schema, tests, fixtures, workflow, canonical data, account data, PR or merge was changed.
