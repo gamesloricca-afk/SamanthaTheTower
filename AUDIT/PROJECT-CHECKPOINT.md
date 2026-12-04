@@ -1075,3 +1075,18 @@ The final scan observed independent Owner-authored commits on TestAccount (`9fc8
 6. Keep SJI implementation in TestAccount staging; no promotion/merge authorized.
 
 No separate `AUDIT/PROJECT-BACKLOG.md` exists at the checked path; pending work is recorded here and in the assessment report. No code, fixture, schema, canonical data, SJI branch, TestAccount branch, non-AUDIT branch, workflow, permissions, connector settings, hosting, deployment, PR, or merge was changed by this task.
+
+## 2026-12-04 — SDE-IRA-001 — SDE Integration Readiness Audit
+
+- **Status:** AUDIT COMPLETE / PARTIAL READINESS / INTEGRATION BLOCKED.
+- **Report:** AUDIT/SDE-INTEGRATION-READINESS-AUDIT-2026-12-04.md.
+- **Pre-write AUDIT HEAD:** acd6b64cf9efbd4d92b286ac257c44784532dd4b; controlling MasterPrompt blob 13baf42d6679127b06f9f94e4ccd41e96bb5fae7 re-read in full.
+- **Fresh branch baselines:** SDE 5628d8c901474064938a82d481e4ba6a6716f3cb; GKB 370a6787a59e64b268652eaf836f643152d56ada; SJI cfebd473875a680b94a1164e8cd8b40531ae9c58; TestAccount 97c05712e1aba07a9698fe5e47a9030e49417445.
+- **SDE verification:** v2 request/result schemas and standalone implementation are present. CI run 47110378466 passed 33 tests on 5bae96a6a14469669112735ae25f3eb4a6ab1141; current SDE is one commit ahead, only deleting root readme.md, with no implementation/schema/test paths changed.
+- **Integration result:** no live SJI/GKB/REL handoff; ChatGPT cannot execute the Node/AJV source modules merely through GitHub read access. GitHub Actions is CI, not an interactive player runtime. ChatGPT-native manual evaluation is possible but must not be called SDE source execution.
+- **P1 findings:** provenance registration is incomplete for criteria/constraints/costs/benefits; Low confidence can pass the current recommendation gate; GKB integration docs still call SDE DESIGN_ONLY; SJI manual-vs-JSON authority conflict remains open.
+- **Privacy:** do not use the four genuine player JSON saves in public TestAccount fixtures for acceptance testing. Use private anonymized or synthetic fixtures.
+- **Acceptance suite:** ACT-01 through ACT-10 recorded in the report, including UW choice, Lab-vs-Workshop, module-vs-reroll, conflicting account input, stale/truncated evidence, sensitivity, sole-feasible recommendation, provenance failure, snapshot mismatch and unsupported save fields.
+- **Scope:** only AUDIT report/checkpoint/progress/changelog/recommendation backlog were authorized. No module-owner branch, code, schema, test, fixture, workflow, canonical data or account data changed.
+- **Validation:** documentation-only; no code tests run. Post-write re-fetch/diff verification is recorded in the task closeout after all reporting files are updated.
+- **Next:** Owner/SOP decision on Low confidence; separately authorize provenance hardening; separately authorize GKB status documentation reconciliation; run ChatGPT-native acceptance scenarios using safe fixtures. Samantha remains NOT OPERATIONAL.
