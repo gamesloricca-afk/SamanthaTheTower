@@ -454,3 +454,8 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Owner decision and supersession of the earlier blanket personal-Git prohibition are recorded. Official Samantha remains Owner-controlled/Client-read-only; Client-owned private GitHub is optional for each Client's own account data; private ChatGPT files remain the no-Git fallback.
 - No code, schema, account data, connector, permission, Project setting, non-AUDIT branch, tests/CI, PR, merge, or deployment changed.
 - **Status:** DOCUMENTATION TASK COMPLETE; no SJI implementation or operational acceptance implied.
+
+
+## 2026-12-04 — Client GitHub connector / official Samantha write boundary
+
+Task `SAM-GITHUB-CONNECTOR-OWNER-BOUNDARY-2026-12-04`: documented that a Client's personal GitHub connection to ChatGPT is for accessing repositories available to that identity and does not grant permission or approval to modify official Samantha. Clients remain read-only consumers; fork/clone changes stay separate. Official writes require Owner authority or explicit scoped Owner authorization plus the necessary GitHub permission. Recorded that connector capabilities may include writes and prompt-only rules are insufficient if a Client identity has write permission. Added acceptance tests and documented the current enforcement gap (public repository, branches unprotected, no rulesets, collaborator/external grants unknown). AUDIT documentation-only; no permission, connector, code, runtime, Project setting, or non-AUDIT change; no CI/tests run.
