@@ -993,3 +993,20 @@ The final scan observed independent Owner-authored commits on TestAccount (`9fc8
 - CI on final HEAD: GRE inventory, GKB origin/SDK compatibility, and GKB PR regression all SUCCESS. `test:canonical-search` PASSED and all 49 `test:*` scripts PASSED.
 - SDK origin-schema remains a known condition: 70 origin-enum mismatches, other error count 0, expected-origin-conflicts-only true. Do not describe it as schema-clean.
 - No implementation/schema/canonical data/documentation/workflow/conflict change. Domain 17 conflicts remain open.
+
+
+### REL-RUNTIME-API-001 — authenticated runtime API staging (2026-12-04)
+
+- Owner authorization: “Oke, lanjutkan” for the specific initial Runtime API implementation on staging, including REL endpoint, authentication, contract, and tests. No deployment or ChatGPT connector configuration was authorized.
+- Preflight: AUDIT HEAD ad73c377fcd2a1ba7570c59a05f9fbf1845a561e; MasterPrompt blob 543aac32dd9230e81cbbd82a262a315026ffa152 (read in full); TestAccount HEAD a2141d966b6aa72519bf137b32e19dbb22cd7696; GKB HEAD 370a6787a59e64b268652eaf836f643152d56ada.
+- TestAccount final HEAD at validation: f5cf9d634a7186cf348a94d511f77db4b6625ea3. Ten task paths changed under REL/staging plus .github/workflows/rel-staging-tests.yml. Compare also shows one separate SJI test-report commit/path; it was not edited by this task.
+- Implemented authenticated POST /v1/rel/traverse and minimal GET /v1/health; strict request schema and traversal bounds; 32-byte minimum bearer token; generic failure response; body limit; process-local rate limit; no account-data or GKB-write route.
+- Added fixed official-repository GKB HEAD resolver, local mirror origin verification, full-SHA check, detached worktree loader at exact SHA, canonical-search module import, and cleanup after snapshot materialization. Missing/mismatched source fails closed.
+- Updated REL workflow pin from e0edb39b562f510e51ba25f79dde5cca84fbf760 to current GKB HEAD 370a6787a59e64b268652eaf836f643152d56ada. GKB compare lists documentation/test/root README changes only; canonical-search adapter and canonical domain paths were not changed in that interval.
+- CI run 47284690991 / job 144878421528: SUCCESS. Unit tests 31/31 passed; GKB integration tests 4/4 passed. Exact TestAccount commit f5cf9d634a7186cf348a94d511f77db4b6625ea3; Node 24.22.3.
+- Verified: staging API contract and bootstrap unit tests; pinned GKB module integration with synthetic canonical fixture records.
+- Not verified: live GitHub API + deployment mirror as one end-to-end transaction, full-corpus performance, hosting/HTTPS/secrets, ChatGPT Project connector invocation, SJI/SDE integration.
+- Product model: Samantha remains ChatGPT Project-based and chat-driven, not a standalone app. Prior screenshot request is withdrawn; connector compatibility remains a technical unknown, not a product-model decision.
+- Status: STAGING IMPLEMENTED / CI VERIFIED. Deployment NOT STARTED. ChatGPT connector NOT CONFIGURED. Samantha NOT OPERATIONAL.
+- Next: separately authorize/provision staging host and HTTPS ingress; establish restricted read-only GKB mirror refresh; deploy and smoke-test; then configure and verify a supported connector from the existing ChatGPT Project.
+- Full evidence: AUDIT/REL-RUNTIME-API-001-STAGING-IMPLEMENTATION-2026-12-04.md.
