@@ -63,3 +63,61 @@ Before implementation, identify and approve the actual Samantha runtime surface 
 
 ---
 
+
+## AUDIT-REPO-FIRST-EXT-SEARCH-2026-12-04 — ChatGPT repository-first fallback clarification
+
+- **Date:** 2026-12-04 (WIB; exact operation time is not exposed by the GitHub connector).
+- **Repository / reporting branch:** `gamesloricca-afk/SamanthaTheTower` / `AUDIT`.
+- **Pre-write AUDIT HEAD:** `d66a885fb907b3a2fd17b0abe8eaac1e4592d263`.
+- **Governing instruction:** `AUDIT/MasterPrompt.md`, blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`, re-read completely in numbered line ranges 1–850.
+- **Related prior decision:** `AUDIT-EXT-SEARCH-ARCH-DECISION-2026-12-04`.
+- **Authorization:** Project Owner requested re-checking AUDIT and updating the audit records with this clarified scheme. Scope is AUDIT documentation only.
+
+### 1. Clarified human decision
+
+Samantha is designed to work inside the **ChatGPT environment**, with the Git/GitHub plugin as the foundation for repository access. The design target is not a standalone Samantha application or an independently operated OpenAI API runtime.
+
+The previous decision's open question between a ChatGPT-hosted environment and a standalone API/runtime is resolved by this clarification. This records the user's intended target environment; it is not evidence that every required tool is already enabled or operational in a deployed Samantha configuration.
+
+### 2. Simplified query flow
+
+**Repository First → External Search if Missing → Answer**
+
+1. A user question arrives.
+2. Samantha checks the connected knowledge repository (including GKB content as appropriate).
+3. If relevant information is present and sufficient for the question, Samantha answers from the repository.
+4. If information is absent or only partially available, Samantha automatically searches external sources:
+   - Use ChatGPT's ordinary web-search/browsing capability for normal websites.
+   - Use Git/GitHub repository search and reading for information hosted in Git repositories.
+5. Samantha combines only the evidence needed to answer and identifies/cites the sources used.
+6. If external retrieval fails or evidence remains insufficient, Samantha says so rather than guessing.
+
+A repository result counts as sufficient only when it is relevant and adequate for the actual question. If the user explicitly asks for current/latest information, or the repository evidence is stale or contradicted, external search is required to verify freshness.
+
+### 3. Meaning and limits of "crawl"
+
+For this design, "crawl external websites" means search for, open, and read relevant publicly accessible pages using ChatGPT's available web capabilities. It does not require building a separate crawler, scraper, web index, or external-search engine. Git access applies to Git-hosted repositories; ordinary websites should be handled through web search/browsing. Access controls must not be bypassed.
+
+### 4. Boundaries retained
+
+- GKB remains unchanged: no new feature, schema, adapter, storage, workflow, or documentation is added there.
+- REL remains a repository relationship retrieval/traversal component; it is not turned into a web crawler.
+- External results may support the current answer, with source attribution, but are not automatically written into GKB or any canonical repository.
+- No per-search user confirmation is required for ordinary external fallback.
+- No code, configuration, plugin, ChatGPT GPT settings, or runtime integration was changed by this documentation task.
+- No claim is made that Samantha's deployed configuration has already passed an end-to-end repository-to-web fallback test.
+
+### 5. Classification and status
+
+- **User-declared design decision:** ChatGPT is Samantha's target working environment; Git/GitHub plugin is the repository-access foundation.
+- **User-declared query policy:** check repository first; if absent or incomplete, search externally automatically.
+- **Design interpretation:** ChatGPT web search for normal websites; Git/GitHub access for Git-hosted sources.
+- **Verified repository fact:** pre-write AUDIT HEAD and the referenced audit files were fetched from branch AUDIT; MasterPrompt was read in full.
+- **Unknown / not verified:** exact ChatGPT configuration of Samantha, enabled tool availability in the intended GPT/session, and end-to-end operational behavior.
+- **Status:** DESIGN CLARIFICATION ACCEPTED / AUDIT DOCUMENTATION ONLY; implementation and operational acceptance remain unverified.
+
+### 6. Next step
+
+If implementation is desired, separately inspect the actual ChatGPT/Git plugin configuration and verify that repository access and web search are available to Samantha; then propose and obtain authorization for a narrowly scoped configuration or instruction change. Do not modify GKB or build a separate search engine.
+
+---
