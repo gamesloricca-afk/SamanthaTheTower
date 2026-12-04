@@ -30,7 +30,7 @@ class ModuleExtractorTests(unittest.TestCase):
                          ["primary:Cannon", "primary:Armor", "primary:Generator", "primary:Core"])
         self.assertEqual(result["equipped"][0]["moduleName"], "Energy Cannon")
         self.assertEqual(result["equipped"][1]["rarity"], "Ancestral")
-        self.assertEqual(result["equipped"][0]["effectLocked"], [True, False])
+        self.assertEqual(result["equipped"][0]["effectLocked"], [True, False])\n        self.assertEqual(result["equipped"][0]["decodedEffects"][0]["label"], "Attack Speed")\n        self.assertEqual(result["equipped"][0]["decodedEffects"][0]["rarity"], "Ancestral")\n        self.assertTrue(result["equipped"][0]["decodedEffects"][0]["locked"])
 
     def test_assist_type_and_unique_effect_ladder(self):
         root = {"moduleEquipped": [], "inventory": [], "assistModuleSlots": [
@@ -82,6 +82,15 @@ class ModuleExtractorTests(unittest.TestCase):
         self.assertTrue(any("Unknown module infoIndex 999" in w for w in result["warnings"]))
         self.assertTrue(any("does not match expected primary Armor" in w for w in result["warnings"]))
         self.assertTrue(any("does not match assist type Armor" in w for w in result["warnings"]))
+
+    def test_effect_category_mismatch_is_explicit(self):
+        root = {"moduleEquipped": [
+                    {"infoIndex": 17, "currentRarity": 10, "effects": [6], "effectLocked": [False]}
+                ], "assistModuleSlots": [], "inventory": []}
+        effect = extract_modules(root)["equipped"][0]["decodedEffects"][0]
+        self.assertEqual(effect["label"], "Attack Speed")
+        self.assertEqual(effect["category"], "Cannon")
+        self.assertIn("belongs to Cannon, not Armor", effect["error"])
 
     def test_rarity_enum_is_one_based_and_zero_is_none(self):
         root = {"moduleEquipped": [{"infoIndex": 1, "currentRarity": 1}],
