@@ -758,3 +758,13 @@ Owner authorization received for README alignment across all seven branches and 
 - Reconciled current SJI, GKB and REL capability boundaries against the two-environment architecture.
 - AUDIT report only; no non-AUDIT file/code/schema/fixture/workflow changes; no tests or CI run.
 - Owner decision required on whether policy-following ChatGPT-native reasoning is the logical SDE execution role.
+
+
+## 2026-12-05 — SAMANTHA-USER-OPERATING-MODES-001 — AUDIT documentation alignment
+
+- Added the controlling user operating modes and JSON-to-UAP design document.
+- Added MasterPrompt section 2.5 for prompt-started operation, no-GitHub/public-search fallback, GitHub-connected Client boundaries, JSON ingestion, per-Samantha native interpretation choice, automatic UAP output after successful full/partial analysis, field-level provenance, Player-Declared Authority, and capability truthfulness.
+- Aligned distribution UX architecture with the same operating rules and acceptance boundaries.
+- Marked SJI-BACKEND-TECHNICAL-DESIGN-2026-12-04.md as SUPERSEDED / HISTORICAL DESIGN because its hosted backend/API/database/object-storage topology conflicts with the controlling ChatGPT + GitHub-only architecture. File retained; no history deleted.
+- Commits: design 854dec3f021c024818d344769045d0280c0a0900; MasterPrompt 942133ea5ff8cb57b79db7cb5a31408decb7e311; UX 9036b36a6434f39f8425053fd4ffbe4feb573430; supersession marker fd61d8f1a957f1271501887f4be476defae65606.
+- Scope: AUDIT documentation only. No other branch, code, schema, fixture, workflow, account JSON, canonical GKB data, PR, merge, deployment, or runtime changed. No code CI rerun; end-to-end acceptance remains open.
