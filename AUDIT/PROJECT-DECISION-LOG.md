@@ -486,3 +486,11 @@ The Project Owner explicitly authorized alignment of README documentation across
 - **Authorized work:** preserve v2 schema + validator/evaluator/feasibility behavior; introduce v3 request schema and explicit version dispatch; retain policyVersion 2.0.0 and v2 result contract; add regression tests; migrate only synthetic REC-INT-001 request fixture, retain v2 snapshot, add v3 schema snapshot and update contract tests; run existing CI workflows.
 - **Exclusions:** no GKB, SJI, REL, SOP, policy file/semantics, result schema, genuine player JSON, unrelated TestAccount paths, server/API/runtime/deployment, PR, merge or publishing.
 - **Audit log:** `AUDIT/SDE-V3-IMPLEMENTATION-EXECUTION-2026-12-04.md`.
+
+
+## 2026-12-04 — SDE-V3-IMPLEMENTATION-EXECUTION-007 — implementation evidence
+
+- SDE v2/v3 implementation is complete within approved scope. V2 compatibility baseline is the approved pre-hardening commit `5bae96a...`; v3 has distinct schema identity/version. PolicyVersion 2.0.0 and Decision Result v2.0.0 remain unchanged.
+- SDE CI run `47367574892` passed 52/52 on exact SDE HEAD `c702bb0...`. Run `47367429693` was an intermediate 51/52 failure, corrected by explicit policy-version error reporting for unsupported schema versions.
+- TestAccount implementation is not yet authorized for one necessary extra path: `runtime-context-staging/REC-INT-001/schemas/contracts.schema.json` hardcodes adapter target v2. Updating it is needed for a coherent v3 adapter fixture. No TestAccount files have been changed.
+- This is a scope clarification request, not an assumption of expanded authorization.
