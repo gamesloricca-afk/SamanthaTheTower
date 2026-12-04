@@ -37,3 +37,10 @@ Upstream behavior reference: [TheTowerSDK pinned source](https://github.com/TmRx
 ## Module Effects report-path clarification
 
 The typed decoder is maintained separately in `../SJI-MODULE-CROSSWALK-001/module_extractor.py`. The latest static audit reports that the base reader's `build_report()` does not invoke `extract_modules()`; therefore, running this CLI does not currently emit the crosswalk's typed Module Effects output. The helper coercion risks in `_enum_number()` and `_boolean()` are documented in the crosswalk audit note. No code, test, or CLI integration was changed here.
+
+
+## Expanded Module Effects audit — 2026-12-04
+
+Static inspection found additional risks in the separate typed crosswalk and base parser: malformed Effect IDs can be collapsed to 0; Boolean values can be accepted as enum numbers; fractional enum and migrated-level values are floored; malformed lock values can become false; duplicate catalog keys can overwrite earlier rows; catalog metadata and required fields are not validated; Assist category duplicates are not diagnosed; short primary slot arrays lack a dedicated count warning; and BOM-prefixed str input is not normalized like bytes input.
+
+The base `build_report()` does not call `extract_modules()`, so typed Module Effects remain outside its CLI report. See the crosswalk audit and negative-test matrix for details. This is documentation/test-design status only; no parser, extractor, or test code was changed or executed.
