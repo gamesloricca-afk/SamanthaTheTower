@@ -557,3 +557,7 @@ Synthetic test cases now cover fractional module identity/rarity/effect/level/As
 - New source and synthetic test cases have NOT been executed.
 - No SDK oracle comparison was run after these changes.
 - Full Module Effects output parity remains NOT PROVEN until canonical displayValue parity and oracle cases are validated.
+
+## 10. Correction to malformed Effect normalization classification
+
+A deeper re-read of pinned TowerSDK 0.14.1 read.ts confirms that save-reader Effects are mapped as coerceSaveNumber(effect) ?? 0. Therefore, normalizing a non-coercible Effect to zero is SDK behavior, not a Python-vs-SDK mismatch. The Python crosswalk now mirrors that normalized array and separately preserves the original source array in effectsRaw for diagnostics. Any prior statement that null-preserving normalized Effects was required for SDK parity is superseded. This does not establish parity for every malformed lock/Effect edge case; those still require oracle validation.
