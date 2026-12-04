@@ -121,3 +121,13 @@ For this design, "crawl external websites" means search for, open, and read rele
 If implementation is desired, separately inspect the actual ChatGPT/Git plugin configuration and verify that repository access and web search are available to Samantha; then propose and obtain authorization for a narrowly scoped configuration or instruction change. Do not modify GKB or build a separate search engine.
 
 ---
+
+## 2026-12-04 — REL Staging target branch decision
+
+- **Task ID:** `REL-STAGING-TESTACCOUNT-2026-12-04`
+- **Decision:** REL Staging implementation is to be tracked directly on branch `TestAccount`, as explicitly directed by the Project Owner. This supersedes the earlier proposal to create `rel/relationship-traversal`.
+- **Implementation boundary:** REL staging code/tests/workflow may be added to `TestAccount`; GKB remains canonical data owner and is consumed only through a read-only provider contract.
+- **Traversal defaults:** MasterPrompt section 2.3 governs: default depth 3 (hard max 3), default max 50 claims including seeds. Older depth-1 wording in Technical Specification 04 / REL README is stale and not authoritative.
+- **Restrictions:** no GKB branch changes, canonical claim mutation/publication, merge, PR, or deployment.
+- **Evidence:** implementation report `AUDIT/REL-STAGING-IMPLEMENTATION-2026-12-04.md`; TestAccount final recorded HEAD `d4a8f57ecb75580fee8a4e1c8c69cb232dd749a6`.
+- **Status:** decision applied to staging; live GKB adapter and E2E integration remain unverified.
