@@ -969,3 +969,16 @@ The final scan observed independent Owner-authored commits on TestAccount (`9fc8
 - No additional source/test/schema/canonical changes. Domain 17 conflicts remain open and unranked.
 - **Status:** REC-GKB-001 COMPLETE.
 - **AUDIT pre-closeout HEAD:** `9aa341b1e873f93a263e3a549fe63d23c26872c3`.
+
+
+
+
+### REC-GKB-001A — canonical-search field preservation regression tests (2026-12-04)
+
+- Owner separately authorized a narrow follow-up test change for `legacyEvidenceStatus` and `supersedesClaimIds`; this is distinct from the prior three-document approval.
+- GKB pre-write HEAD: `e4197b3f04f34b5b347d15d292399f63cdd1e550`; final HEAD: `370a6787a59e64b268652eaf836f643152d56ada`.
+- Exactly one file changed: `GKB/tests/canonical-search.test.mjs`; fixture values and exact preservation assertions added for both fields.
+- Compare: 1 commit ahead / 0 behind; 5 additions, 1 deletion; no other paths.
+- CI on final HEAD: GRE inventory, GKB origin/SDK compatibility, and GKB PR regression all SUCCESS. `test:canonical-search` PASSED and all 49 `test:*` scripts PASSED.
+- SDK origin-schema remains a known condition: 70 origin-enum mismatches, other error count 0, expected-origin-conflicts-only true. Do not describe it as schema-clean.
+- No implementation/schema/canonical data/documentation/workflow/conflict change. Domain 17 conflicts remain open.
