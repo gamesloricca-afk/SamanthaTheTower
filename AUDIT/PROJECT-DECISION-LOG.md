@@ -217,3 +217,18 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **Scope:** AUDIT documentation only. No code, runtime, hosting, permission, GPT/Project configuration, canonical data, or other branch changed.
 - **Status:** DESIGN DECISION RECORDED / DOCUMENTATION ONLY; implementation and operational acceptance remain unverified.
 - **Report:** `AUDIT/SAMANTHA-DISTRIBUTION-UX-ARCHITECTURE-2026-12-04.md`.
+
+
+## 2026-12-04 — Distribution security/readiness audit: findings and pending owner decisions
+
+- **Task ID:** `SAM-DIST-SECURITY-READINESS-AUDIT-2026-12-04`.
+- **Audit result:** PARTIAL READINESS; implementation gates remain open.
+- **Verified:** official repository is public; all seven current branches report `protected:false`; repository rulesets query returned empty; current GitHub connector identity is the repository owner with Admin permission; no root repository LICENSE/COPYING/NOTICE file was found.
+- **License conflict:** TestAccount vendors TheTowerSDK under its own MIT license and NOTICE, which identifies third-party MIT/ISC material plus Effective Paths and private-repository-derived material whose licensing/permission terms are not fully established. Do not apply a blanket repository license until a path-level rights review is complete.
+- **Project finding:** OpenAI shared Projects support Chat and Edit roles; Chat is the Reader-like role, while Edit can change instructions/files and invite others. Shared Project content is visible to members, so it is not an SJI tenant boundary.
+- **Runtime finding:** current GitHub connector is owner/Admin. It must not be reused as Samantha's runtime identity. TestAccount REL caller has injected host dependencies; live GitHub read-only loader and direct ChatGPT runtime remain unverified.
+- **SJI finding:** SJI protocol requires isolation; TestAccount has UAP validator and manifest, but no tenant-aware authentication, persistence, storage, or isolation enforcement was found in inspected artifacts.
+- **Pending owner decisions:** license/rights inventory; branch protection/rulesets; shared Project versus per-user private Project distribution; runtime read-only identity; SJI tenant-isolated storage architecture.
+- **No changes:** no license, permission, collaborator, branch rule, token, runtime, hosting, Project setting, SJI data, or non-AUDIT source change was made.
+- **Report:** `AUDIT/SAMANTHA-DISTRIBUTION-SECURITY-READINESS-AUDIT-2026-12-04.md`.
+- **Status:** AUDIT COMPLETE / IMPLEMENTATION GATES OPEN; no implementation approval inferred from this assessment.
