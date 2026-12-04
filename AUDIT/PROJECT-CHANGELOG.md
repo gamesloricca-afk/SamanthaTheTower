@@ -699,3 +699,12 @@ Owner authorization received for README alignment across all seven branches and 
 - Added `AUDIT/SDE-V3-IMPLEMENTATION-EXECUTION-2026-12-04.md` with current branch heads, source blobs, scope, exclusions and validation boundaries.
 - Re-read MasterPrompt; refreshed TestAccount head and confirmed its recent changes do not touch REC-INT-001.
 - Implementation is now authorized within the exact plan. No implementation outcome is claimed in this preflight entry.
+
+
+## 2026-12-04 — SDE-V3-IMPLEMENTATION-EXECUTION-007 — SDE implementation milestone
+
+- Added distinct SDE request v3 schema and explicit v2/v3 validation/evaluation dispatch.
+- Restored v2 request schema exactly to pre-hardening baseline and isolated v2 validation/feasibility/evaluation behavior.
+- Updated SDE contract/regression tests to separate v2 compatibility from v3 provenance hardening.
+- SDE CI run `47367574892` passed 52/52. Earlier consolidated run `47367429693` failed 51/52; one wrapper error-reporting defect was corrected.
+- TestAccount migration has not started because its adapter envelope schema hardcodes target contract v2. Additional explicit authorization is requested for that one file before v3 fixture migration.
