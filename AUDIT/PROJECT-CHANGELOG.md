@@ -506,3 +506,10 @@ Final scan recorded unrelated Owner-authored SJI-STAGING-001 validation-note com
 ### REC-GKB-002 — main branch refresh addendum
 
 Main advanced after the register to `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0`, deleting only root `writingtest.md`. This is unrelated to GKB migration; no GKB path or canonical record changed. No main write was made by this task.
+
+
+
+
+## 2026-12-04 — REC-GKB-001 canonical-search documentation corrections
+
+Owner approval received for exactly three documentation passages on GKB. Updated `GKB/README.md`, `GKB/INTEGRATION-CONTRACTS.md`, and `GKB/ARCHITECTURE-REFERENCE.md` to describe the verified shallow object-spread behavior of canonical search and its limits. The final GKB compare contains exactly these three paths (3 commits ahead / 0 behind); all three files were re-fetched. No code, test, schema, canonical claim, workflow, or conflict was changed. Suggested extra assertions for `legacyEvidenceStatus` and `supersedesClaimIds` remain out of scope. CI runs `47279736928`, `47279736930`, and `47279736999` were pending at entry; closure is pending their results.
