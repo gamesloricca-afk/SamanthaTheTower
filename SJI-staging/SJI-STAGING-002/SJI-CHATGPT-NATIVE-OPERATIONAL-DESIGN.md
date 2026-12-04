@@ -215,14 +215,81 @@ Kelulusan skenario ini hanya membuktikan perilaku interaksi yang diuji. Ini tida
 
 ## 9. Urutan pekerjaan berikutnya
 
-1. Review desain ini terhadap MasterPrompt SJI dan keputusan arsitektur AUDIT.
-2. Minta persetujuan terpisah sebelum mengubah README, changelog, checkpoint, atau progress yang sudah ada.
-3. Setelah desain diterima, jalankan skenario sintetis SJI-CHAT-001 sampai SJI-CHAT-010 di ChatGPT.
-4. Catat hasil uji dan batasannya di dokumentasi staging setelah ada otorisasi.
+1. Jadikan alur SDK → konteks kerja Samantha → validasi → analisis sebagai target operasional SJI.
+2. Pastikan tersedia cara yang benar-benar dapat mengeksekusi TowerSDK 0.14.1 dalam batas arsitektur dua lingkungan.
+3. Jika runtime SDK belum tersedia, tandai proses sebagai terblokir pada tahap SDK; jangan menyebut pembacaan manual atau parser lain sebagai hasil SDK.
+4. Setelah jalur eksekusi tersedia, uji dengan data sintetis dan catat hasil agregat tanpa data pemain.
 5. Ajukan permintaan tertulis sebelum pekerjaan yang memerlukan kemampuan di luar batas dua lingkungan.
 
 ## 10. Pernyataan status
 
-Dokumen ini adalah rancangan operasional untuk review. Dokumen ini tidak mengubah kode, tidak menambah runtime, tidak membuat backend, dan tidak menyatakan SJI telah terintegrasi atau siap produksi.
+Dokumen ini adalah rancangan operasional yang telah diperbarui berdasarkan persetujuan alur SDK. Persetujuan ini mengesahkan desain, bukan implementasi runtime. Dokumen ini tidak mengubah kode, tidak menambah runtime, tidak membuat backend, dan tidak menyatakan SJI telah terintegrasi atau siap produksi.
 
 Setiap implementasi lanjutan harus tetap berada di branch `TestAccount`, dalam lingkup folder SJI yang telah ada, dan menunggu otorisasi eksplisit sesuai aturan proyek.
+
+## 11. Pembaruan desain yang disetujui — SDK ingestion flow
+
+### 11.1 Prinsip tanggung jawab
+
+- **TowerSDK** menjadi parser/ingestion pilihan untuk membaca dan mengekstrak save JSON pemain.
+- **Samantha** menerima hasil ekstraksi sebagai konteks akun pemain, melakukan pemeriksaan kelengkapan/provenance, menjaga Player-Declared Authority, dan menjalankan analisis.
+- **Player-Declared Authority tetap menjadi otoritas keputusan.** Nilai hasil SDK adalah observasi dari file, bukan pengganti deklarasi pemain.
+- Data akun individual tidak boleh dipindahkan atau digeneralisasi menjadi GKB.
+- File JSON pribadi tidak boleh disimpan di GitHub, workflow log, artefak CI, atau dokumen proyek.
+
+### 11.2 Alur operasional target
+
+1. **Upload** — pemain mengunggah save JSON dalam percakapan ChatGPT.
+2. **SDK ingestion** — TowerSDK membaca JSON, memeriksa struktur yang didukung, menormalisasi field sesuai perilaku SDK, dan mengekstrak representasi data.
+3. **Extraction report** — Samantha mencatat status parsing, versi SDK yang benar-benar digunakan, tuple versi game dari file, bagian yang berhasil/tidak berhasil dibaca, field tidak dikenal, dan warning. Jangan mengklaim cakupan penuh jika SDK hanya membaca sebagian.
+4. **Samantha working context** — hasil ekstraksi yang diperlukan disimpan sebagai konteks kerja akun di percakapan aktif. Simpan representasi terstruktur/ringkasan minimum yang diperlukan untuk analisis, bukan menyalin raw JSON ke GitHub.
+5. **Validation and reconciliation** — Samantha memeriksa konsistensi hasil, membedakan nilai JSON/SDK dari deklarasi pemain, dan menampilkan discrepancy tanpa mengadili sumber faktualnya. Deklarasi terbaru pemain tetap menjadi nilai keputusan.
+6. **Analysis** — analisis dan rekomendasi baru dilakukan setelah status ingestion dan batas data diketahui. Kesimpulan yang bergantung pada field yang tidak terbaca harus ditandai belum dapat dipastikan.
+
+### 11.3 SDK execution gate — larangan klaim palsu
+
+Kode SDK yang tersimpan di GitHub tidak otomatis dapat dieksekusi oleh ChatGPT. Karena itu:
+
+- Status `SDK_EXECUTED` hanya boleh digunakan bila runtime benar-benar menjalankan parser SDK terhadap file yang diunggah dan hasil eksekusinya tersedia.
+- Jika runtime SDK tidak tersedia, gunakan status `BLOCKED_SDK_RUNTIME_UNAVAILABLE`. Jangan mengganti diam-diam dengan `JSON.parse`, Python, parser SJI lama, atau inspeksi manual lalu menyebutnya hasil SDK.
+- Analisis manual sebagai observasi sementara hanya boleh dilakukan setelah batasan dijelaskan dan pengguna menyetujuinya; statusnya harus tetap dibedakan dari hasil SDK.
+- Kegagalan SDK, versi yang tidak didukung, atau ekstraksi parsial harus dilaporkan apa adanya. Jangan mengisi nilai yang hilang dengan tebakan.
+
+### 11.4 Penyimpanan dan batas persistensi
+
+- “Disimpan oleh Samantha” dalam arsitektur saat ini berarti dipertahankan sebagai konteks kerja akun di percakapan ChatGPT yang sedang berlangsung.
+- Ini bukan database akun, backend, object storage, atau jaminan persistensi lintas percakapan/sesi.
+- Jika konteks percakapan tidak lagi tersedia, Samantha harus meminta file atau deklarasi yang diperlukan kembali; jangan mengklaim masih memiliki data.
+- Hanya informasi minimum yang diperlukan untuk tujuan analisis yang perlu dipertahankan dalam konteks kerja.
+- Data pemain tetap terpisah dari pengetahuan universal GKB.
+
+### 11.5 Provenance minimum untuk hasil ekstraksi
+
+Setiap ringkasan/field yang digunakan dalam analisis harus dapat dibedakan berdasarkan sumbernya, sekurang-kurangnya:
+
+| Atribut | Makna |
+|---|---|
+| `source` | `TOWER_SDK_JSON`, `PLAYER_DECLARATION`, atau sumber lain yang dinyatakan |
+| `sdkVersion` | Versi SDK yang benar-benar dieksekusi; kosong/tidak diketahui bila tidak dieksekusi |
+| `gameVersionTuple` | Tuple versi dari file, bukan bukti kompatibilitas dengan sendirinya |
+| `extractionStatus` | Berhasil, parsial, gagal, atau terblokir |
+| `fieldStatus` | Terbaca, tidak dikenal, hilang, tidak didukung, atau belum diverifikasi |
+| `decisionSource` | Tetap `PLAYER_DECLARATION` jika pemain telah mendeklarasikan nilai |
+
+Field tidak dikenal harus dipertahankan bila SDK memang mempertahankannya, dan tetap diberi label belum ditafsirkan. Jangan menganggap field yang dipertahankan otomatis sudah dimengerti secara semantik.
+
+### 11.6 Acceptance criteria tambahan
+
+- Tidak ada klaim SDK parsing tanpa eksekusi SDK yang dapat dibuktikan.
+- Field yang tidak dikenal/tidak terbaca tidak dihapus diam-diam atau diisi dengan tebakan.
+- Hasil ekstraksi dipisahkan dari deklarasi pemain dan provenance-nya tetap terlihat.
+- Deklarasi terbaru pemain tetap menjadi nilai keputusan ketika berbeda dari JSON.
+- Konteks akun hanya digunakan untuk akun tersebut dan tidak masuk GKB.
+- Penyimpanan hanya diklaim sebagai konteks percakapan aktif; tidak ada janji persistensi lintas sesi.
+- Analisis menunjukkan keterbatasan data yang dapat memengaruhi kesimpulan.
+
+### 11.7 Status implementasi
+
+`APPROVED_DESIGN_PENDING_RUNTIME`
+
+Alur ini telah disetujui sebagai desain. Eksekusi TowerSDK langsung di ChatGPT, handoff hasil SDK ke konteks kerja Samantha, dan pengujian end-to-end belum dibuktikan. Adapter SDK yang ada tetap merupakan sidecar staging dan bukan bukti bahwa alur upload ChatGPT sudah menjalankan SDK.
