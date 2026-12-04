@@ -232,3 +232,16 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **No changes:** no license, permission, collaborator, branch rule, token, runtime, hosting, Project setting, SJI data, or non-AUDIT source change was made.
 - **Report:** `AUDIT/SAMANTHA-DISTRIBUTION-SECURITY-READINESS-AUDIT-2026-12-04.md`.
 - **Status:** AUDIT COMPLETE / IMPLEMENTATION GATES OPEN; no implementation approval inferred from this assessment.
+
+
+## 2026-12-04 — SJI tenant-isolation and account-data ownership decision
+
+- **Task ID:** `SJI-TENANT-ISOLATION-ARCH-DECISION-2026-12-04`.
+- **Owner decision:** SJI software (source code, schemas, validators, manifests, tests, configuration templates) belongs in Git according to repository ownership. Raw account/save JSON, validated UAP instances, account-linked provenance/validation history, and derived account values must be stored outside Git in private per-user SJI storage.
+- **Clarification:** a Developer's personal Git repository is for modifying code, not for storing real player account data. Player account data must not be committed to official Git, personal Developer Git, public issues, or shared ChatGPT Projects.
+- **Security requirements:** authenticated principal-to-tenant binding; server-side authorization for every operation; tenant-scoped storage; separate raw/UAP/provenance/derived data; encryption; retention/export/correction/deletion; cross-tenant negative tests; session-boundary tests; minimal audit logging.
+- **Related approved design directions:** per-user private ChatGPT Projects as default broad-distribution context; dedicated read-only GitHub App for ordinary end-user runtime; branch protection/rulesets for the seven permanent branches. These approvals establish target architecture, not implementation authorization.
+- **License:** not selected. Complete file/path-level rights and provenance inventory before applying any repository-wide or file-level license.
+- **Scope:** AUDIT documentation only under explicit user authorization. No backend implementation, storage provider selection, other-branch change, GitHub permission/ruleset change, App creation, Project setting change, license change, or deployment.
+- **Status:** DECISION RECORDED / IMPLEMENTATION GATES OPEN.
+- **Detailed design:** `AUDIT/SJI-TENANT-ISOLATION-ARCHITECTURE-2026-12-04.md`.
