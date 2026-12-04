@@ -31,3 +31,10 @@
 - Implemented numeric, Assist upgrade, migration safe-integer, malformed-effect, huge-integer, BOM, and type-aware comparator corrections in existing SJI staging code.
 - Added synthetic regression coverage; no tests were executed in this session.
 - No workflow, player data, runtime integration, or other branch changed.
+
+## 2026-12-04 — Effects output and catalog safeguards
+
+- Extended known/unknown Module Effects output with SDK metadata and fallback behavior.
+- Added catalog duplicate/schema/version/count guards and synthetic regression cases.
+- Recorded the decision to keep base build_report() raw-only.
+- Exact displayValue formatter and validation remain pending; no test execution or full parity claim.
