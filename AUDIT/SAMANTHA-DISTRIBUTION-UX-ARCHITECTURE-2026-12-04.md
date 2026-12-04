@@ -1,0 +1,98 @@
+# Samantha Distribution & User Experience Architecture
+
+- **Task ID:** `SAM-DIST-UX-ARCH-2026-12-04`
+- **Date:** 2026-12-04 (WIB; exact time not captured by the Git operation)
+- **Repository:** `gamesloricca-afk/SamanthaTheTower`
+- **Target branch:** `AUDIT`
+- **Preflight reference:** latest verifiable AUDIT commit `34c1383a1dfb5ccf55e294ce42cb9398249bc82d`; comparison from previously recorded `87be39b4b39e30532c5899051ff269c28908b7f6` reports 10 commits ahead / 0 behind.
+- **MasterPrompt:** `AUDIT/MasterPrompt.md`, blob SHA `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`, fetched and read in full (786 lines; sections 1–16).
+- **Scope:** document the accepted distribution, ownership, and user-experience principles in AUDIT only. No code, runtime, hosting, permissions, GPT/Project settings, canonical data, or non-AUDIT branch changes.
+
+## 1. Decision summary
+
+Samantha is designed as a **read-first product**. Most ChatGPT users are ordinary end users who want to ask questions and consume knowledge; they should not need to understand or operate Git, GitHub, branches, commits, forks, package installation, API configuration, or Samantha's internal modules.
+
+Git ownership and development are optional paths for users who explicitly want to customize or extend Samantha.
+
+## 2. User classes and access model
+
+| User class | Primary purpose | Repository model |
+|---|---|---|
+| Samantha Reader | Ask questions and consume Samantha's knowledge | No personal Git repository required; Samantha's configured runtime/source access reads the official source |
+| Samantha Developer | Customize or extend Samantha | Must work in a Git repository they own/control, created by fork or by downloading/cloning the repository |
+| Samantha Owner | Maintain and govern the official Samantha source | Retains owner/admin control over the official repository |
+
+A Reader must not be required to create a GitHub account, fork, clone, download, or understand the repository merely to use Samantha. This is a product requirement; actual ChatGPT sharing permissions and runtime access still need separate verification.
+
+## 3. Official source and write boundaries
+
+1. The official Samantha repository is the owner-governed source of truth for the official distribution.
+2. Samantha's runtime and ordinary readers consume official repository content through read-only access.
+3. Runtime credentials, if required, must use least privilege and must not expose write permissions or owner credentials.
+4. Ordinary users cannot write to the official repository through Samantha.
+5. The repository owner retains full control and manages official changes.
+6. An official contribution from a developer's fork is not automatic: it requires owner review and approval before being accepted.
+7. A user's modifications remain in that user's repository and do not silently alter the official source or other users' instances.
+
+**Audit consequence:** a read-only runtime cannot automatically push audit reports or progress updates into the official `AUDIT` branch. It may prepare a report or patch for the owner to review and commit. Never claim an AUDIT update was recorded unless a Git write and subsequent verification actually succeeded.
+
+## 4. Developer path
+
+A user who intentionally wants to modify Samantha must create or control their own repository by either:
+
+- Forking the official repository (supports an upstream relationship and deliberate synchronization); or
+- Downloading/cloning the repository into a separately owned repository (a standalone copy requires a deliberate update process).
+
+The developer owns the resulting changes and is responsible for their version's configuration, maintenance, and compatibility. A fork or download does not grant permission to redistribute content beyond the applicable repository license. The official repository should state clear license terms for use, modification, and redistribution.
+
+## 5. UX principles
+
+### 5.1 Read-first / no Git requirement
+The default journey is: open ChatGPT, start Samantha in the intended configured environment, and ask a question. Do not put Git setup or repository operations in the normal onboarding path.
+
+### 5.2 Complexity belongs to Samantha
+Internal retrieval, provenance checks, freshness, caching, relationship traversal, validation, and module orchestration should be handled by Samantha's architecture. Expose only the information and choices users need.
+
+### 5.3 Graceful failure
+If the repository, runtime, or a required dependency cannot be reached, or evidence is incomplete/stale/conflicting, Samantha must clearly state the limitation and avoid presenting unsupported answers as verified facts.
+
+### 5.4 Optional advanced path
+Expose repository customization as an optional developer path, not as a prerequisite for ordinary use.
+
+### 5.5 Separate ownership of user data
+Player/account data remains under SJI ownership and must be stored and access-controlled separately from official universal GKB knowledge and from each user's personal code/configuration repository. A read-only Git policy does not itself provide tenant isolation or secure account-data storage.
+
+## 6. Architecture boundaries and unresolved items
+
+- **Verified project governance:** MasterPrompt assigns GKB ownership of universal canonical knowledge and SJI ownership of player/account data; repository operations use READ-ONLY by default and require explicit controlled-write authorization.
+- **Accepted design:** reader-first product; separate Reader, Developer, and Owner paths; official runtime read-only; developer changes live in user-owned repositories.
+- **Not verified:** actual ChatGPT Project sharing/edit permissions, the exact official GitHub collaborator/organization permission configuration, deployed runtime credentials, private-repository access model, per-user SJI storage/tenant isolation, and end-to-end Reader onboarding.
+- **Not implemented:** no permission changes, deployment, plugin/App connection, GPT/Project setting changes, code changes, or runtime integration were made by this task.
+- **License gate:** official license terms must be checked or established before recommending redistribution or public forks as legally unrestricted.
+
+## 7. Acceptance criteria for a future implementation
+
+1. A Reader can use Samantha without creating or managing a Git repository.
+2. Runtime can retrieve required official knowledge with read-only credentials and cannot write to official Git.
+3. A Reader cannot modify official source through the normal Samantha experience.
+4. A Developer can fork or create a personal repository and customize it without affecting the official repository.
+5. Official updates are accepted only through owner-controlled review and approval.
+6. SJI/account data is isolated from GKB and from other users' account data.
+7. Retrieval failures and insufficient evidence produce explicit, safe explanations.
+8. Documentation and onboarding clearly distinguish Reader, Developer, and Owner capabilities.
+9. Repository license and redistribution terms are explicit.
+10. End-to-end tests prove the above before the distribution model is called operational.
+
+## 8. Classification
+
+- **Verified Fact:** MasterPrompt content and the referenced AUDIT governance documents were fetched from branch `AUDIT`; the current recorded module ownership and controlled-write rules are documented there.
+- **User Decision:** the normal user is a Reader; users who want to modify Samantha must use their own Git repository, via fork or download/clone.
+- **Design Interpretation:** Git operations should be invisible to ordinary users; complexity is handled by Samantha.
+- **Unknown:** actual ChatGPT permissions, deployment, access-control enforcement, and user-data isolation.
+- **Unsupported:** any claim that this distribution architecture is already implemented or operational.
+
+## 9. Status and next work
+
+- **Status:** DESIGN DECISION RECORDED / DOCUMENTATION ONLY.
+- **Tests:** no code or runtime changed; no CI or automated tests applicable or run.
+- **Next:** separately assess official repository license, GitHub collaborator/app permissions, ChatGPT Project sharing controls, runtime read-only access, and SJI tenant isolation. Each implementation/configuration change requires its own scoped authorization.
