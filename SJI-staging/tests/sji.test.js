@@ -95,3 +95,18 @@ test("enforces input size limit", () => {
   assert.equal(result.status,STATUS.INVALID);
   assert.ok(result.report.errors.some(x=>x.code==="INPUT_TOO_LARGE"));
 });
+
+test("returns UNSUPPORTED_SCHEMA when version matches but no manifest fields match", () => {
+  const payload = { ExportVersion: 1, VersionNumber: 1262, DataVersion: 32, unrelated: true };
+  const result = parseAccountJson(JSON.stringify(payload), { manifest, registry });
+  assert.equal(result.status, STATUS.UNSUPPORTED_SCHEMA);
+});
+
+test("rejects writes into reserved UAP metadata namespaces", () => {
+  assert.throws(() => createManualUap({
+    "validation_report.status": { value: "VALID" }
+  }), /unsafe/i);
+  assert.throws(() => createManualUap({
+    "provenance.injected": { value: "not allowed" }
+  }), /unsafe/i);
+});
