@@ -331,3 +331,16 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - Domain 17 batches 05/06/07 remain in branch-local staging; 55 approved unique IDs already exist in canonical formulas domain. No republish or overwrite; source conflicts remain open without a winner.
 - REC-GKB-001 remains PENDING OWNER APPROVAL. No changes made to its three GKB documentation targets.
 - Final register: `AUDIT/REC-GKB-002-FINAL-MIGRATION-REGISTER-2026-12-04.md`.
+
+
+
+
+## 2026-12-04 — REC-GKB-001 Owner approval and scoped execution
+
+- **Owner decision:** approve the three documentation-only corrections in REC-GKB-001 on GKB: `GKB/README.md`, `GKB/INTEGRATION-CONTRACTS.md`, and `GKB/ARCHITECTURE-REFERENCE.md`.
+- **Approved correction:** replace stale statements claiming canonical search omits `sourceRecord` and unknown top-level fields with the verified shallow-spread behavior, the selected defaults/file-path addition, existing test coverage, and limitations.
+- **Explicit exclusions:** no source-code, test, schema, canonical-claim, workflow, folder, or cross-branch changes. The proposed additional assertions for `legacyEvidenceStatus` and `supersedesClaimIds` are not approved by this decision. No Domain 17 conflict may be resolved or ranked under this approval.
+- **Evidence:** implementation `canonical-search.mjs` uses `...record`; existing tests assert preservation of `sourceRecord`, nested unknown source data, and unknown top-level `sdkCustomField`.
+- **Execution:** GKB pre-write HEAD `415de816ba6576ff4477ffdc97abfe77b5e3bd97`; final HEAD `e4197b3f04f34b5b347d15d292399f63cdd1e550`; exactly three authorized paths changed.
+- **Validation:** files re-fetched and compare verified. CI runs `47279736928`, `47279736930`, and `47279736999` were pending at the time of this entry.
+- **Status:** APPROVED; documentation applied; final CI closure pending.
