@@ -35,7 +35,6 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Linked the detailed design in `SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md`.
 - Documentation-only navigation update; no new folder, branch, parser code, fixtures, or player data changed.
 
-
 ## 2026-12-04 — TowerSDK runtime executed against four existing fixtures
 
 - GitHub Actions run [47302212749](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47302212749) completed with overall conclusion `success`.
@@ -48,7 +47,6 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - **Evidence boundary:** TowerSDK has now genuinely executed against these four repository fixtures in GitHub Actions. This does not provide a TowerSDK runtime inside ChatGPT, does not prove the live upload-to-Samantha flow, does not establish semantic correctness of extracted game data, and does not change Player-Declared Authority.
 - No fixture, player JSON, parser, or other branch was modified. No new branch or folder was created.
 
-
 ## 2026-12-04 — SJI-BROWSER-TEST-003 authorized implementation
 
 - Added a focused test folder under existing `TestAccount/SJI-staging/`.
@@ -56,7 +54,6 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Added browser-target ESM bundling, decoder/extractor parity checks, synthetic-only Chromium harness, and dedicated workflow.
 - Initial CI run 47320642377: dependency installation and browser-target bundle build passed; Chromium install and browser tests were still running at this checkpoint.
 - No fork, upstream modification, backend/API/MCP/storage, personal save data, new branch, or other-branch change.
-
 
 ## 2026-12-04 — SJI-BROWSER-TEST-003 validation completed
 
@@ -66,7 +63,6 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - First run 47320642377 failed because the test page omitted two parity helpers from its exposed browser object; corrected in the test harness. This did not indicate an SDK defect.
 - No fork or upstream change was needed. ChatGPT upload integration remains untested.
 
-
 ## 2026-12-04 — SJI-PYTHON-PARSER-001 initial implementation
 
 - Added authorized folder `SJI-PYTHON-PARSER-001` under TestAccount/SJI-staging.
@@ -74,3 +70,11 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Full typed parity for the seven extractors is not implemented; no full SDK equivalence claim.
 - Synthetic fixtures only. Personal-looking repository save fixtures were not read or used.
 - No backend, server, MCP, database, object storage, new branch, or other-branch changes. Initial validation pending.
+
+## 2026-12-04 — Module Effects audit findings captured
+
+- Recorded that the base Python reader preserves raw Module observations but does not decode Module Effects.
+- Distinguished it from the separate typed Modules crosswalk, which already contains a 331-row effect catalog and partial label/rarity/benefit/lock decoding.
+- Captured remaining gaps: exact eight-position validation, explicit decoded empty-slot records, array-shape diagnostics, SDK-equivalent display formatting, target-substat IDs, and SDK oracle parity.
+- Added a proposed per-slot output contract and linked audit note under `SJI-MODULE-CROSSWALK-001/`.
+- Player-specific module/effect values were deliberately excluded. Documentation only; no code, test, workflow, or player save data changed.
