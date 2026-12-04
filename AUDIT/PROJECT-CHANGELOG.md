@@ -609,3 +609,10 @@ Added `AUDIT/REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04.md` and updated the 
 - Reporting HEAD after the five authorized paths: `6b62e526a2ae6d70b4b9295e801bca4a5203b9fb`.
 - Compare: 5 commits ahead / 0 behind; exactly `AUDIT/SDE-INTEGRATION-READINESS-AUDIT-2026-12-04.md`, `AUDIT/PROJECT-CHECKPOINT.md`, `AUDIT/PROJECT-PROGRESS.md`, `AUDIT/PROJECT-CHANGELOG.md`, and `AUDIT/PROJECT-RECOMMENDATION-BACKLOG.md` changed.
 - All five files re-fetched successfully. Documentation-only; no code tests run; no non-AUDIT files or branches changed.
+
+
+## 2026-12-04 — SDE-PROV-HARDENING-001 — provenance audit report
+
+- Added `AUDIT/SDE-PROVENANCE-HARDENING-AUDIT-2026-12-04.md` with source-level findings, provenance coverage matrix, minimum remediation proposal and PV-01..PV-14 test matrix.
+- Confirmed P1 gap: only sensitivity assumptions are checked against `evidence.sources`; an existing unit test expects incremental benefit calculation from an unregistered provenance ref.
+- AUDIT-only documentation update. No SDE or other owner-branch implementation, schema, tests, fixtures, workflows, canonical/player data, PR or merge changed. No code tests run.
