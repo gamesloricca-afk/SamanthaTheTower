@@ -70,9 +70,9 @@ def _boolean(raw: Any) -> bool:
     return coerce_save_number(raw) == 1
 
 
-def _rarity(raw: Any) -> tuple[int | None, str | None]:
+def _rarity(raw: Any) -> tuple[int | float | None, str | None]:
     enum = _enum_number(raw)
-    if enum is None or enum <= 0 or enum > len(RARITIES):
+    if enum is None or not isinstance(enum, int) or enum <= 0 or enum > len(RARITIES):
         return enum, None
     return enum, RARITIES[enum - 1]
 
