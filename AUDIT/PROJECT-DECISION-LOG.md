@@ -413,3 +413,18 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **Operational status:** this decision does not declare any module or Samantha operational. Capability-by-capability end-to-end verification is still required using only ChatGPT and GitHub.
 - **Scope authorized:** documentation alignment within `AUDIT/` only, including MasterPrompt, project tracking/governance, architecture and distribution documents, and affected runtime/backend assessment reports. No code, schema, canonical GKB, SJI account data, non-AUDIT branch, hosting, deployment, connector/GPT configuration, permission, PR, or merge changes.
 - **Validation requirement:** verify every changed path, blob SHA, final AUDIT HEAD, and documentation consistency. Historical technical evidence must not be rewritten as though the earlier work never happened.
+
+
+## 2026-12-04 — SAM-REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04
+
+- **Record type:** audit assessment; no new Owner policy decision inferred.
+- **Authorization:** Owner approved this report-only update on branch `AUDIT`; no implementation or non-AUDIT modification.
+- **Verified baseline:** AUDIT `c0c8db696f82b73cec8e3a70c5c431ea30b545ab`; TestAccount `831b4429fcfe6c5f37a343be4b655cefad2aa977`; GKB `370a6787a59e64b268652eaf836f643152d56ada`; SJI `cfebd473875a680b94a1164e8cd8b40531ae9c58`.
+- **REL disposition:** staging implementation and CI evidence retained at exact tested SHA; ChatGPT-native module invocation and full-corpus traversal are not established under the controlling ChatGPT + GitHub-only architecture.
+- **SJI disposition:** staging implementation/structural CI evidence retained; semantic validation and ChatGPT-native operational scenarios incomplete.
+- **Open policy conflict:** protocol section 6.2 requires explicit user confirmation that a manual value is a newer correction before it supersedes JSON; current parser and new draft make the latest declaration authoritative without that confirmation. No winner selected.
+- **Open privacy classification:** repository is public; four player-save fixture files exist. Their authenticity/classification is UNKNOWN because contents were not inspected. Existing README statements conflict. No cleanup action approved or performed.
+- **New TestAccount design document:** `SJI-staging/SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md` is a draft only; no approval or promotion decision is inferred.
+- **Pending Owner input:** classify fixtures; decide SJI manual/JSON authority rule. Any code, fixture, protocol, non-AUDIT, or promotion changes require separate explicit scope approval.
+- **Report:** `AUDIT/REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04.md`.
+- **Status:** assessment recorded; no operational acceptance declared.
