@@ -134,3 +134,12 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Added non-authoritative active-versus-preset difference reporting and the approved Tower suffix formatter through `aj`.
 - Added synthetic test source and per-workstream README/progress/checkpoint/changelog records.
 - Tests have not yet been executed; no parity or runtime claim is made. No player save, workflow, or other branch changed.
+
+
+## 2026-12-05 — Labs + Workshop synthetic validation
+
+- Recorded successful report-layer validation using TowerSDK 0.14.1 public Labs and Workshop readers with an in-memory synthetic root.
+- GitHub Actions run 47385734096 passed 6/6 report-contract tests and all synthetic oracle assertions.
+- The first run exposed an SDK module-resolution issue; the oracle script was corrected to resolve the dependency from the existing parser package installation.
+- Separate SJI Staging Tests run 47385734145 succeeded; existing-player-save validation was skipped.
+- Real player saves, parser integration, and ChatGPT upload runtime were not tested.
