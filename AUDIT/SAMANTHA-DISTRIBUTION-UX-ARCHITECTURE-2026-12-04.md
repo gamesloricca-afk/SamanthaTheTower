@@ -60,7 +60,12 @@ If the repository, runtime, or a required dependency cannot be reached, or evide
 Expose repository customization as an optional developer path, not as a prerequisite for ordinary use.
 
 ### 5.5 Separate ownership of user data
-Player/account data remains under SJI ownership and must be stored and access-controlled separately from official universal GKB knowledge and from each user's personal code/configuration repository. A read-only Git policy does not itself provide tenant isolation or secure account-data storage.
+Player/account data remains under SJI/player ownership and must be separate from official universal GKB knowledge and official Samantha files. The Owner has approved two optional user-managed paths:
+
+- A Client with GitHub may store that Client's own raw JSON/UAP and account-linked records in a separate private GitHub repository owned and controlled by that Client. This is not official Samantha source or GKB and must not be shared with other Clients.
+- A Client without GitHub, or who does not want to use it, may use files in that Client's own private ChatGPT environment as a contextual fallback. This is not a guaranteed durable database or backup.
+
+Official Samantha files remain Owner-controlled and Client-read-only. Samantha access to a Client-owned repository is read-only by default; write-back requires supported connector capability, repository permission, and separate explicit authorization. Neither option proves automated sync, permanent retention, or tenant-aware SJI runtime integration. Account data must never be written to official Samantha GitHub or GKB.
 
 ## 6. Architecture boundaries and unresolved items
 
