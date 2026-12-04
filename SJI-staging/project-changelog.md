@@ -47,3 +47,12 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - The older SDK graph/export compatibility validator still reports 17 passed, 1 failed, and 1 warning due to an origin/schema mismatch (`game` is observed but absent from the schema enum). That legacy check is advisory and did not block the new fixture runtime test; its failure is not represented as a pass.
 - **Evidence boundary:** TowerSDK has now genuinely executed against these four repository fixtures in GitHub Actions. This does not provide a TowerSDK runtime inside ChatGPT, does not prove the live upload-to-Samantha flow, does not establish semantic correctness of extracted game data, and does not change Player-Declared Authority.
 - No fixture, player JSON, parser, or other branch was modified. No new branch or folder was created.
+
+
+## 2026-12-04 — SJI-BROWSER-TEST-003 authorized implementation
+
+- Added a focused test folder under existing `TestAccount/SJI-staging/`.
+- Tests public imports from `thetowersdk/save-decoder` and `thetowersdk/save` at exact version 0.14.1.
+- Added browser-target ESM bundling, decoder/extractor parity checks, synthetic-only Chromium harness, and dedicated workflow.
+- Initial CI run 47320642377: dependency installation and browser-target bundle build passed; Chromium install and browser tests were still running at this checkpoint.
+- No fork, upstream modification, backend/API/MCP/storage, personal save data, new branch, or other-branch change.
