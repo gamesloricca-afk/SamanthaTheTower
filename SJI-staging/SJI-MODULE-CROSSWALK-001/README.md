@@ -62,3 +62,19 @@ No actual player JSON is included. Use synthetic fixtures only. No backend, serv
 - https://github.com/gamesloricca-afk/SamanthaTheTower/blob/TestAccount/TheTowerData/upstream/thetowersdk/0.14.1/src/data/modules/info.data.ts
 - https://github.com/gamesloricca-afk/SamanthaTheTower/blob/TestAccount/TheTowerData/upstream/thetowersdk/0.14.1/src/data/modules/levels.ts
 - https://github.com/gamesloricca-afk/SamanthaTheTower/blob/TestAccount/TheTowerData/upstream/thetowersdk/0.14.1/src/save/access/values.ts
+
+
+## 2026-12-04 — Module Effects follow-up audit
+
+- [x] Clarified existing typed decoder versus raw-only base reader.
+- [x] Recorded that `build_report()` does not invoke `extract_modules()`; typed effects are not present in base CLI report.
+- [x] Recorded enum/boolean coercion risks from static review.
+- [x] Expanded pending test matrix: exactly eight entries; short/long effect and lock arrays; ID 0 in every position; malformed IDs; non-boolean lock values; stable positional output.
+- [ ] Enforce and diagnose exactly eight effect positions and lock positions.
+- [ ] Emit explicit empty-slot records without shifting positions.
+- [ ] Add per-slot diagnostics for missing/malformed lock entries and malformed IDs.
+- [ ] Establish SDK-equivalent display formatting and target-substat IDs.
+- [ ] Decide and implement approved integration of `extract_modules()` into the report path.
+- [ ] Execute synthetic tests and compare with TowerSDK 0.14.1 oracle.
+
+**Status:** audit documentation updated; implementation and test execution remain pending. No parity claim.
