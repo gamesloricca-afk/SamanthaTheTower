@@ -4,9 +4,9 @@
 <input id="export-file" type="file" accept="application/json">
 <pre id="result" data-state="idle">Waiting for synthetic file.</pre>
 <script type="module">
-import { decodeWithPublicBrowserApi, extractAll, EXTRACTOR_NAMES, SDK_VERSION }
+import { decodeWithPublicBrowserApi, decodeWithPublicInflatedApi, decodeWithPublicJsonReader, extractAll, EXTRACTOR_NAMES, SDK_VERSION }
   from "./sji-sdk-public-api.mjs";
-window.SJI_PUBLIC_API_TEST = { decodeWithPublicBrowserApi, extractAll, EXTRACTOR_NAMES, SDK_VERSION };
+window.SJI_PUBLIC_API_TEST = { decodeWithPublicBrowserApi, decodeWithPublicInflatedApi, decodeWithPublicJsonReader, extractAll, EXTRACTOR_NAMES, SDK_VERSION };
 const result = document.querySelector("#result");
 document.querySelector("#export-file").addEventListener("change", async event => {
   const file = event.target.files?.[0]; if (!file) return;
