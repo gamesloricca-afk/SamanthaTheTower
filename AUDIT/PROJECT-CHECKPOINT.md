@@ -917,3 +917,12 @@ The final scan observed independent Owner-authored commits on TestAccount (`9fc8
 - Latest main HEAD observed after register creation: `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0`; commit removes only root `writingtest.md`. No GKB paths changed and no main write was made by this task.
 - Main tree scan: complete, 41 files, root `README.md` and `readme.md` remain distinct, GKB2 absent.
 - REC-GKB-002 remains COMPLETE; no GKB migration or canonical modification.
+
+
+### REC-GKB-002 — final post-register branch refresh
+
+- **Pre-checkpoint-closeout AUDIT HEAD:** `bbd6644c33054dc9aa736abee9c65821f8f52008`.
+- Final register re-fetched after its addendum: `AUDIT/REC-GKB-002-FINAL-MIGRATION-REGISTER-2026-12-04.md`, blob `9c9da8f04d2a840e99480cee5de5e542de5eca1a`.
+- REC-GKB-002 audit report, progress, checkpoint, and changelog re-fetched after updates. The addendum records latest observed main HEAD `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0`; only root `writingtest.md` was removed in that independent commit, with no GKB path change.
+- GKB remains at `415de816ba6576ff4477ffdc97abfe77b5e3bd97`; no GKB write or migration was performed. Main still has distinct README variants and no GKB2. GKB2 remains non-empty on GKB/AUDIT.
+- **Closure:** REC-GKB-002 COMPLETE; zero migrations. REC-GKB-001 PENDING OWNER APPROVAL. Domain 17 conflicts remain unresolved and source-specific.
