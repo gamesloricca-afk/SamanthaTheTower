@@ -51,3 +51,42 @@ npm test
 
 GitHub Actions workflow: `.github/workflows/rel-staging-tests.yml` (branch `TestAccount`).
 
+## GKB-backed provider adapter
+
+`gkb-canonical-provider.mjs` adapts the actual GKB canonical-search function to the REL read-only provider contract. It does not copy GKB source into this branch and does not expose any write operation.
+
+Create the provider by injecting the canonical search function from the GKB owner branch:
+
+```js
+import { searchCanonicalClaims } from '<GKB owner branch>/GKB/adapter/canonical-search.mjs';
+import { createCanonicalGkbProvider } from './gkb-canonical-provider.mjs';
+
+const provider = createCanonicalGkbProvider({
+  searchCanonicalClaims,
+  domainsRoot: '<GKB owner branch>/GKB/domains',
+  pageSize: 1000
+});
+```
+
+The adapter:
+- Loads a bounded, in-memory snapshot by paging through the GKB canonical-search result envelope (maximum page size 1,000)
+- Rejects inconsistent pagination, duplicate claim IDs, malformed result envelopes, and corpus-count changes during snapshot loading
+- Implements exact ID lookup, stored-edge incoming lookup, and conflict-group lookup
+- Preserves complete records, provenance, `sourceRecord`, and unknown top-level fields returned by GKB
+- Excludes staging/review/preview records because the GKB canonical-search module reads canonical domain claim files only
+- Returns cloned records and exposes no canonical write API
+
+The snapshot is cached per provider instance. Create a new provider instance to load a fresh canonical snapshot. A corpus change during a paginated load causes a fail-closed error; the caller must create a new provider and retry.
+
+### Integration validation
+
+The integration test imports the actual GKB canonical-search source from the pinned owner-branch snapshot:
+
+`e0edb39b562f510e51ba25f79dde5cca84fbf760`
+
+The GitHub Actions workflow checks out only the two required GKB adapter files into a separate `gkb-source/` path with credentials disabled, then runs:
+- `npm run test:unit` — REL traversal unit/contract tests
+- `npm run test:integration` — actual GKB canonical-search + REL provider + traversal tests
+
+This is an executable module-level integration test against a pinned GKB snapshot. It does not merge branches, change GKB, or prove production ChatGPT runtime integration. When the GKB owner branch changes, update the pinned SHA only after a fresh GKB contract review and corresponding integration validation.
+
