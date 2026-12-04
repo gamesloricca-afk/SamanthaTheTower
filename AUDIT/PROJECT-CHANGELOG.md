@@ -474,3 +474,8 @@ Focused read-only recheck at GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760`
 ## 2026-12-04 — REC-GKB-002 Phase 1 static dependency/path audit
 
 Added `AUDIT/REC-GKB-002-DEPENDENCY-PATH-AUDIT-2026-12-04.md`. Reconciled the current GKB tree against the architecture-map path inventory; inspected adapter, schema, test, runtime, package, workflow, staging, report, and canonical cross-record dependencies. Current-head GKB PR Regression run `47068251218` passed all 49 package tests; canonical integrity audit reported 0 errors and 0 unresolved references across 5,283 claims, alongside 7,447 warnings and 5,025 informational findings. Identified a root README case-only duplicate, an unmapped `GKB2/README.MD` artifact, and stale documentation metadata/baseline. No GKB changes or migrations performed. External-consumer scan and final migration register remain open.
+
+
+## 2026-12-04 — REC-GKB-002 Phase 2 cross-branch consumer scan
+
+Enumerated all seven branches and identified the main origin-schema workflow and TestAccount REL staging tests as direct GKB path consumers. TestAccount REL run `47246206622` passed 17 unit and 4 integration tests against pinned GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760`. Found three Domain 17 staged batches shared by main/AUDIT but absent from GKB, a root README case collision, and GKB2 artifact case divergence. No non-AUDIT files changed. Updated the REC-GKB-002 report and migration dispositions; final register awaits Owner decisions.
