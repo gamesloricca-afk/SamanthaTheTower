@@ -23,7 +23,7 @@ jobs:
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           repository: ${{ github.repository }}
-          ref: e0edb39b562f510e51ba25f79dde5cca84fbf760
+          ref: 370a6787a59e64b268652eaf836f643152d56ada
           path: gkb-source
           sparse-checkout: |
             GKB/adapter/canonical-search.mjs
