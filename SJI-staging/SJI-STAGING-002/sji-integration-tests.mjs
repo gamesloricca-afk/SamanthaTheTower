@@ -91,7 +91,7 @@ test("latest player declaration replaces the prior decision value and records co
   const first = mergeHybrid(parsed, { [path]: { value: 200 } });
   const second = mergeHybrid(first, { [path]: { value: 250, observedAt: "2026-12-04T00:05:00.000Z" } });
   assert.equal(path.split(".").reduce((node, key) => node[key], second.uap), 250);
-  assert.equal(second.uap.provenance[path].jsonObservedValue, leaf.value);
+  assert.deepEqual(second.uap.provenance[path].jsonObservedValue, leaf.value);
   assert.equal(second.uap.provenance[path].playerDeclaredValue, 250);
   assert.equal(second.uap.correction_history.length, 1);
   assert.equal(second.uap.correction_history[0].previousPlayerDeclaration, 200);
