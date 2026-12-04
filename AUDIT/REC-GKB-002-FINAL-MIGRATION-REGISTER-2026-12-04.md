@@ -142,3 +142,8 @@ The batch-local counts remain: batch 05 = 25 assertions / 24 approved / 1 deferr
 - **REC-GKB-001:** remains PENDING OWNER APPROVAL.
 - **Domain 17 conflicts:** remain source-specific and unresolved; no source selected as winner.
 - **REC-GKB-002 status:** COMPLETE — final migration register recorded; zero path migrations recommended or performed.
+
+
+## 9. Post-register main branch movement observed during closeout
+
+After the register was written, a fresh branch check observed main advancing from `efc88e7bd00cd358ac5fc3f524734351ab90de6a` to `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0`. The new commit `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0` is titled `Remove temporary writing-test artifact from main` and deletes only root `writingtest.md`. Its recursive tree is complete (`truncated=false`), has 41 files, and still contains root `README.md` and `readme.md`; no GKB2 path is present. This is unrelated to REC-GKB-002 and no write was made to main by this task. The branch-head table in section 2 is the preflight snapshot; this addendum records the later observed head.
