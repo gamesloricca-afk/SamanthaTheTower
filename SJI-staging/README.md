@@ -25,6 +25,7 @@ The approved target flow for player save uploads is:
 |---|---|
 | **Current approved ChatGPT-native and SDK ingestion design** | [SJI ChatGPT-Native Operational Design](SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md) |
 | **Authorized browser bundle prototype** | [SJI Browser Bundle Prototype 001](SJI-BROWSER-BUNDLE-001/README.md) |
+| **Real Chromium browser verification** | [SJI Browser Test 002](SJI-BROWSER-TEST-002/README.md) |
 | Current progress and workstream status | [Project Progress](project-progress.md) |
 | Latest checkpoint and next actions | [Project Checkpoint](project-checkpoint.md) |
 | Change history | [Project Changelog](project-changelog.md) |

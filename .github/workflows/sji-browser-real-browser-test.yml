@@ -1,0 +1,65 @@
+name: SJI - Real Browser Test 002
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - TestAccount
+    paths:
+      - ".github/workflows/sji-browser-real-browser-test.yml"
+      - "SJI-staging/SJI-BROWSER-TEST-002/**"
+      - "SJI-staging/SJI-BROWSER-BUNDLE-001/**"
+
+permissions:
+  contents: read
+
+jobs:
+  chromium-browser-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout TestAccount
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          package-manager-cache: false
+
+      - name: Install pinned TowerSDK bundle dependencies
+        working-directory: SJI-staging/SJI-BROWSER-BUNDLE-001
+        run: npm install --ignore-scripts --no-audit --no-fund --package-lock=false
+
+      - name: Build browser ESM bundle
+        working-directory: SJI-staging/SJI-BROWSER-BUNDLE-001
+        run: node build-browser-bundle.mjs "$RUNNER_TEMP/sji-real-browser-bundle"
+
+      - name: Install Playwright test dependency
+        working-directory: SJI-staging/SJI-BROWSER-TEST-002
+        run: npm install --ignore-scripts --no-audit --no-fund --package-lock=false
+
+      - name: Install Chromium
+        working-directory: SJI-staging/SJI-BROWSER-TEST-002
+        run: npx playwright install --with-deps chromium
+
+      - name: Prepare local browser test page
+        run: cp SJI-staging/SJI-BROWSER-TEST-002/browser-test.html "$RUNNER_TEMP/sji-real-browser-bundle/browser-test.html"
+
+      - name: Run real Chromium browser tests
+        working-directory: SJI-staging/SJI-BROWSER-TEST-002
+        env:
+          BUNDLE_DIR: ${{ runner.temp }}/sji-real-browser-bundle
+          TEST_REPORT_DIR: ${{ runner.temp }}/sji-real-browser-bundle
+        run: node browser-test.mjs
+
+      - name: Upload synthetic-only browser test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: SJI-real-browser-test-002
+          path: ${{ runner.temp }}/sji-real-browser-bundle/
+          if-no-files-found: warn
+          retention-days: 14

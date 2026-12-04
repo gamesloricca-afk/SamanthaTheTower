@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SJI Browser Test 002</title>
+</head>
+<body>
+  <main>
+    <h1>SJI Browser Test 002</h1>
+    <p>Choose a synthetic official-export JSON fixture. The page displays a sanitized execution summary only.</p>
+    <label for="export-file">Synthetic export JSON</label>
+    <input id="export-file" type="file" accept="application/json,.json">
+    <output id="result" data-state="idle" aria-live="polite">Waiting for a test file.</output>
+  </main>
+  <script type="module">
+    import {
+      readSjiBrowserExport,
+      EXTRACTOR_NAMES
+    } from "./sji-towersdk-browser.mjs";
+
+    window.SJI_TEST_API = { readSjiBrowserExport, EXTRACTOR_NAMES };
+
+    const input = document.querySelector("#export-file");
+    const output = document.querySelector("#result");
+
+    input.addEventListener("change", async () => {
+      const file = input.files?.[0];
+      if (!file) return;
+
+      output.dataset.state = "processing";
+      output.textContent = "Processing locally…";
+
+      try {
+        const parsed = await readSjiBrowserExport(file);
+        const kinds = Object.fromEntries(
+          Object.entries(parsed.extracts).map(([name, value]) => [
+            name,
+            value === null ? "null" : Array.isArray(value) ? "array" : typeof value
+          ])
+        );
+
+        const summary = {
+          status: "PASSED",
+          sdkVersion: parsed.sdk.version,
+          sourceFormat: parsed.source.format,
+          extractorNames: Object.keys(parsed.extracts),
+          extractorKinds: kinds,
+          compatibilityStatus: parsed.compatibilityStatus,
+          sourceAuthority: parsed.sourceAuthority
+        };
+
+        output.dataset.state = "passed";
+        output.textContent = JSON.stringify(summary);
+      } catch (error) {
+        output.dataset.state = "rejected";
+        output.textContent = JSON.stringify({
+          status: "REJECTED",
+          errorType: error?.name ?? "Error"
+        });
+      }
+    });
+  </script>
+</body>
+</html>
