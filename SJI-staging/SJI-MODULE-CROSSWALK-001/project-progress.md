@@ -79,3 +79,13 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - [ ] Execute synthetic parity tests against pinned TowerSDK 0.14.1.
 
 **Evidence:** direct static source comparison only. No tests executed; no implementation changed.
+
+## 2026-12-04 — Authorized P0 parity corrections
+
+- [x] Removed floor-based conversion from _enum_number(); fractional SDK-coerced numbers are preserved rather than mapped to the preceding integer.
+- [x] Applied strict raw-number/integer/range validation to Assist unique-effect upgrade level.
+- [x] Applied safe-integer and migration-flag fallback semantics to primary and Assist slot levels.
+- [x] Prevented malformed Effect values from collapsing to empty ID 0 and made inventory eligibility robust to invalid observations.
+- [x] Added synthetic regression cases for the above and the type-aware oracle comparator.
+- [ ] Run the updated synthetic suite and identical-input TowerSDK 0.14.1 oracle tests.
+- Validation: code and tests updated; no tests executed and no parity claim.
