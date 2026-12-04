@@ -53,3 +53,19 @@ The execution environment could not resolve `github.com` (DNS/network unavailabl
 Implemented in the staging parser and added regression tests. The new behavior makes the latest player declaration the UAP decision value, retains the JSON observation separately in provenance, emits `PLAYER_DECLARED_JSON_DISCREPANCY` when values differ, and records later declaration changes in `correction_history`. A player declaration also populates fields absent from JSON.
 
 Three regression cases were added for (1) conflicting JSON/player values, (2) player-only fields absent from JSON, and (3) subsequent player declaration updates. These tests have been added but **have not yet been executed under native Node.js**. Existing baseline results in the earlier section remain isolated-harness results and do not validate this new implementation.
+
+
+## Player-Declared Authority isolated regression verification
+
+The exact committed parser source was executed in an isolated V8 harness using the committed manifest and registry, with a minimal UTF-8 byte-length compatibility shim. The four existing player save files were read in place and not copied into the staging package. No player values were included in the output.
+
+| Fixture | Parser status | Structural errors | Root fields | Player-authority assertions |
+|---|---:|---:|---:|---:|
+| loricca | VALID_WITH_WARNINGS | 0 | 437 | 6/6 PASS |
+| tom | VALID_WITH_WARNINGS | 0 | 437 | 6/6 PASS |
+| tr3 | VALID_WITH_WARNINGS | 0 | 437 | 6/6 PASS |
+| vxibes | VALID_WITH_WARNINGS | 0 | 437 | 6/6 PASS |
+
+**Isolated harness result: 24/24 assertions passed, 0 failed.** Assertions covered player declaration precedence, preservation of the JSON observation, explicit discrepancy reporting, latest declaration selection, correction history, and a player-declared field absent from JSON.
+
+This is an isolated V8 harness result, **not** a native Node.js `npm test` execution and not a GitHub Actions CI result. Native Node.js 20+ execution remains outstanding. The registry still reports structural-only support and cross-reference validation remains unimplemented.
