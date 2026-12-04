@@ -361,3 +361,16 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **No canonical or source-conflict changes:** Domain 17 source claims/conflicts remain untouched and unresolved; no winner selected.
 - **Status:** REC-GKB-001 DOCUMENTATION CORRECTION COMPLETE; CI SUCCESS WITH THE ABOVE RECORDED EXISTING WARNINGS/ORIGIN CONFLICT CONDITION.
 - **AUDIT pre-closure HEAD:** `e0e2a7bc5c59e8151df233cb581ab79e710f4df1`.
+
+
+
+
+### REC-GKB-001 — terminal closure refresh
+
+- The REC-GKB-001 report header and follow-up section were reconciled after execution so the original pre-approval proposal is clearly distinguished from the completed approved change.
+- Final GKB HEAD remains `e4197b3f04f34b5b347d15d292399f63cdd1e550`; exact three-file compare remains unchanged.
+- CI terminal results: GRE Structural Metadata Inventory SUCCESS (`47279736928`); GKB Origin and SDK Compatibility SUCCESS (`47279736930`); GKB PR Regression SUCCESS (`47279736999`). Consolidated validation: 49/49 tests passed.
+- Integrity audit: 5,283 claims; 0 errors; 7,447 warnings; 5,025 informational findings. SDK origin-schema report separately records 70 expected origin-enum conflicts; this condition remains unresolved and is not hidden by the successful workflow conclusion.
+- No additional source/test/schema/canonical changes. Domain 17 conflicts remain open and unranked.
+- **Status:** REC-GKB-001 COMPLETE.
+- **AUDIT pre-closeout HEAD:** `9aa341b1e873f93a263e3a549fe63d23c26872c3`.
