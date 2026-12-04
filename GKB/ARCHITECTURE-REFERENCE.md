@@ -279,7 +279,7 @@ Supported filters:
 
 Search returns matching claims, full provenance objects, conflict metadata, related claims, relationships, limitations, and canonical file path. It also groups conflict claims so other source statements remain visible even when they did not match the current filter/page. It does not rank sources or select a winner.
 
-**Known projection gap:** the current result projection does not return every top-level field permitted by the canonical schema. In particular, `sourceRecord`, `legacyEvidenceStatus`, `supersedesClaimIds`, and arbitrary unknown top-level fields are not included. Full provenance objects are returned, including unknown provenance fields. This means the current search interface does not yet satisfy the full-record preservation requirement in REL-11.
+**Record projection behavior:** `canonical-search.mjs` constructs each result with a shallow object spread (`...record`), preserving enumerable top-level fields stored on the canonical record, including `sourceRecord` and unknown top-level properties. It then applies defaults to selected optional fields and adds the canonical relative file path. The existing canonical-search tests explicitly verify preservation of `sourceRecord`, nested unknown source data, and an unknown top-level field. This is a shallow copy, not a deep-clone or immutability guarantee. Dedicated field-specific regression assertions for `legacyEvidenceStatus` and `supersedesClaimIds` are not present; their retention follows from the spread behavior but has not been separately asserted in the inspected test file.
 
 ### Relationship traversal is not yet integrated
 
