@@ -464,3 +464,8 @@ Task `SAM-GITHUB-CONNECTOR-OWNER-BOUNDARY-2026-12-04`: documented that a Client'
 ## 2026-12-04 — SAM-GITHUB-CONNECTOR-OWNER-BOUNDARY-2026-12-04 post-write verification
 
 All seven intended AUDIT paths were re-fetched. The preflight-to-pre-closure comparison showed exactly seven commits ahead, zero behind, and exactly the seven authorized paths changed. Documentation now distinguishes Client GitHub connection from technical write permission and Owner approval. Technical enforcement remains unverified because repository ACL inventory is incomplete and inspected branches are unprotected. No permission, connector, code, runtime, Project setting, or non-AUDIT changes; no tests/CI run.
+
+
+## 2026-12-04 — REC-GKB-001 canonical-search documentation recheck
+
+Focused read-only recheck at GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` confirmed that `canonical-search.mjs` uses `...record` and the existing test verifies preservation of `sourceRecord`, nested unknown source data, and an unknown top-level field. Three GKB documentation passages still claim these fields are omitted. A scoped correction proposal is recorded in `AUDIT/REC-GKB-001-CANONICAL-SEARCH-DOC-RECONCILIATION-2026-12-04.md`. No GKB files or tests were changed; no tests/CI were run. Awaiting explicit Owner approval before GKB edits.
