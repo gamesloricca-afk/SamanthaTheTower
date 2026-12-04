@@ -35,3 +35,12 @@
 - Where the manifest names a target collection that is not represented by a known root array, the validator reports an explicit unavailable-target warning rather than guessing an index range.
 - Added synthetic regression coverage for adapter mapping, unsupported SDK versions, cross-reference errors, and warning-only unresolved module preset references.
 - Native CI verification is pending; no test pass is claimed until GitHub Actions completes.
+
+
+## 2026-12-04 — Expanded native CI passed
+- Corrected the escaped-newline syntax defect in the regression test source; no parser logic or player fixture was changed for that correction.
+- GitHub Actions run [47291256176](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47291256176) completed successfully on Node.js 20.20.2.
+- Native integration suite: **10 passed, 0 failed**.
+- Aggregate validation runner: all four existing player saves returned `VALID_WITH_WARNINGS`, with zero structural errors, 437 root fields and 38 array contracts each.
+- Cross-reference checks executed: 2,309 / 1,614 / 2,918 / 1,073 across the four fixtures respectively. Warnings explicitly identify unavailable global/current preset target collections; schema registry remains `SCHEMA_REGISTRY_NOT_VERIFIED`.
+- The run confirms this staging test suite and implemented checks only. It does not verify TowerSDK/game tuple compatibility, complete preset-index coverage, registry authenticity, production readiness, runtime integration, or tenant isolation.
