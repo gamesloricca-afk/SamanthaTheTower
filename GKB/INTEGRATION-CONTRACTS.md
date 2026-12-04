@@ -166,8 +166,9 @@ SCII output is a candidate staging envelope, never an automatic canonical claim.
 
 Current GKB capability is a read-only Node.js CLI/module. It supports query, domain, subject, source, status, classification, game-version, conflict ID, relationship type, related claim ID, limit, and offset filters. Search returns full provenance objects and grouped conflict context.
 
+**Record preservation:** `canonical-search.mjs` constructs each result with a shallow object spread (`...record`), preserving enumerable top-level fields stored on the canonical record, including `sourceRecord` and unknown top-level properties. It then applies defaults to selected optional fields and adds the canonical relative file path. Existing tests explicitly cover `sourceRecord`, nested unknown source data, and an unknown top-level field. This is a shallow copy, not a deep-clone or immutability guarantee; dedicated field-specific regression assertions for `legacyEvidenceStatus` and `supersedesClaimIds` are not present.
+
 Current gaps:
-- Search omits some top-level canonical fields, including `sourceRecord`, `legacyEvidenceStatus`, `supersedesClaimIds`, and arbitrary unknown top-level fields.
 - Relationship traversal exists only on a separate feature branch, not the inspected GKB branch.
 - The prototype at `gkb/canonical-relationship-traversal` HEAD `ce3a07e68ae98cf4dd59937bca9777549a25143a` accepts one seed, follows outgoing edges only, defaults to depth 1 (maximum 10), and returns a selected-field projection. Its focused test is also branch-only.
 - The prototype does not satisfy the MasterPrompt REL contract: 1–10 seed claims; `incoming`, `outgoing`, and `both`; default depth 3; maximum 50 claims; deduplication and cycle protection; complete canonical records and provenance; conflict-group inclusion; and missing-target/limit reporting.
