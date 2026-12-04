@@ -61,3 +61,6 @@ jobs:
       - name: Labs and Workshop adapter synthetic unit tests
         working-directory: SJI-staging/SJI-LABS-WORKSHOP-ADAPTER-001
         run: python -m unittest discover -s . -p 'test_*.py' -v
+      - name: Run TowerSDK oracle through SJI Labs and Workshop adapter
+        working-directory: SJI-staging/SJI-LABS-WORKSHOP-ADAPTER-001
+        run: python adapter_integration_test.py "$RUNNER_TEMP/labs-workshop-sdk-oracle.json"
