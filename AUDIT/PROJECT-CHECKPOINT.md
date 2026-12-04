@@ -771,3 +771,14 @@ Immediately before this final three-file audit-log refresh:
 - **Content review:** confirmed Client-owned private GitHub option, private ChatGPT fallback, Owner-only official-file modification, Client read-only official access, and no GKB publication. The earlier blanket personal-Git prohibition is explicitly superseded.
 - **Validation:** all seven files re-fetched successfully. Documentation consistency check passed. No code tests/CI run because no executable artifacts changed.
 - **Status:** DOCUMENTATION WRITES VERIFIED; final tracking-record update follows. No non-AUDIT branch or implementation changed.
+
+
+### SJI-CLIENT-STORAGE-DECISION-2026-12-04 — consistency alignment addendum
+
+- **Pre-alignment AUDIT HEAD:** `97734c54e42a7a7a6490d65ce471d2ceb421e29d` (verified from branch ref before this tracking update).
+- During final consistency review, two related AUDIT documents were found to retain the superseded blanket personal-Git prohibition / earlier storage model. They were aligned under the same documentation-only authorization:
+  - `AUDIT/SAMANTHA-DISTRIBUTION-SECURITY-READINESS-AUDIT-2026-12-04.md`
+  - `AUDIT/SAMANTHA-DISTRIBUTION-UX-ARCHITECTURE-2026-12-04.md`
+- These are historical/reporting documents; the security report now explicitly preserves its original audit evidence while appending the later Owner decision as a superseding addendum.
+- **Total intended paths for this task:** nine AUDIT documentation files (the original seven plus these two consistency updates). No non-AUDIT paths changed.
+- **Status:** consistency alignment written; final nine-path compare and re-fetch verification pending.
