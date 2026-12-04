@@ -55,3 +55,14 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 - Recorded `build_report()` / `extract_modules()` integration gap and helper coercion risks in `_enum_number()` and `_boolean()`.
 - Expanded the pending validation matrix to cover exact eight-position shape, short/long arrays, zero IDs at every position, malformed IDs, non-boolean lock values, and positional preservation.
 - No code, tests, fixtures, workflows, or player data changed. Tests and SDK parity were not run.
+
+
+## 2026-12-04 — Expanded validation checkpoint
+
+- **Scope completed:** static audit documentation and named negative-test design only.
+- **New record:** `NEGATIVE-TEST-MATRIX-2026-12-04.md` in this existing task folder.
+- **High-priority risks:** invalid Effect IDs collapse to 0; Boolean enum values can become 0/1; fractional enum/level values are floored; invalid lock values become false.
+- **Medium-priority risks:** duplicate catalog keys overwrite silently; catalog metadata/field domains are not validated; duplicate Assist categories are not detected; fewer than four primary slots lack a dedicated count warning; BOM behavior differs between str and bytes.
+- **Integration boundary:** base `build_report()` remains raw-observation-only and does not call `extract_modules()`.
+- **Not done:** no parser/extractor code, test source, fixture, catalog, workflow, or other branch was changed. No tests were executed. SDK oracle parity remains unverified.
+- **Next gate:** obtain separate implementation authorization after reviewing the matrix and confirming SDK-oracle expectations.
