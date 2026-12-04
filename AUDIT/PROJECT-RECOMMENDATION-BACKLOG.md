@@ -86,14 +86,15 @@ Priority is a planning aid, not an approval.
 
 - **Category:** Architecture / dependency integrity / migration planning
 - **Priority:** P0
-- **Status:** PLANNED
+- **Status:** IN_PROGRESS — Phase 1 static dependency/path audit complete; final migration register and external-consumer scan remain open.
 - **Origin:** PROJECT-CHECKPOINT.md and PROJECT-PROGRESS.md P0/P1 unfinished-work records.
-- **Evidence:** Prior records explicitly state that GKB dependency/path audit and stale-document remediation planning remain incomplete.
-- **Recommendation:** Map references and dependencies across adapters, schemas, tests, workflows, package scripts, cross-record references, documentation, and runtime; then produce a path migration map before any migration.
+- **Evidence:** `AUDIT/REC-GKB-002-DEPENDENCY-PATH-AUDIT-2026-12-04.md`. Current GKB tree has 6,192 entries; architecture-map path arrays match current adapters/schemas/tests/workflows/claims. All 49 package test entry paths and workflow npm script references resolve. Current-head CI run 47068251218 reports 49/49 tests passed and a 5,283-claim canonical audit with 0 errors, 0 unresolved references, 0 domain/storage mapping errors, and 0 storage-layout errors; 7,447 warnings and 5,025 informational findings remain.
+- **Recommendation:** Preserve current GKB paths; no broad migration is justified. Resolve root README case collision and the unmapped `GKB2/README.MD` purpose, refresh stale snapshot metadata and implementation-plan documentation, then produce a per-path migration register only where an approved target exists.
 - **Affected owner:** GKB, with project-level findings reported on AUDIT.
-- **Dependencies:** Re-verify current GKB HEAD and existing migration artifacts; inventory all relevant path consumers.
-- **Next action:** Resume from the first unverified dependency/path-audit item; do not repeat already verified inventory without a reason.
-- **Approval boundary:** Audit/planning and any later file moves or edits must follow their own explicit scope approval.
+- **Dependencies:** Complete read-only consumer scan across other relevant branches and obtain Owner decisions for any rename/move/removal.
+- **Next action:** Continue external-branch/consumer scan; prepare the final old-path/new-path/blob-SHA/dependency register. Do not move or delete files.
+- **Approval boundary:** Audit and planning only. Any GKB file move, rename, deletion, or content edit requires separate explicit scope approval.
+
 
 ### REC-GKB-003 — Resolve Domain 11 closure status
 
