@@ -203,6 +203,7 @@ class ModuleExtractorTests(unittest.TestCase):
         self.assertEqual(primary_level(10.8), 7)
         self.assertEqual(primary_level(2**53), 7)
         self.assertEqual(primary_level(10.8, True), 7)
+        self.assertEqual(primary_level("10", True), 10)
         self.assertEqual(primary_level(10, False), 7)
 
     def test_assist_migration_uses_javascript_safe_integer_semantics(self):
@@ -219,6 +220,7 @@ class ModuleExtractorTests(unittest.TestCase):
         self.assertEqual(assist_level(10.8), 7)
         self.assertEqual(assist_level(2**53), 7)
         self.assertEqual(assist_level(10.8, True), 7)
+        self.assertEqual(assist_level("10", True), 10)
         self.assertEqual(assist_level(10, False), 7)
 
     def test_huge_integer_coercion_is_safe(self):
