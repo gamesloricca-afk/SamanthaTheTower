@@ -1098,3 +1098,15 @@ No separate `AUDIT/PROJECT-BACKLOG.md` exists at the checked path; pending work 
 - Compare from pre-write AUDIT HEAD `acd6b64cf9efbd4d92b286ac257c44784532dd4b` to reporting HEAD `6b62e526a2ae6d70b4b9295e801bca4a5203b9fb`: 5 commits ahead / 0 behind; exactly five intended paths (one new report and four tracking files), all under AUDIT.
 - All five paths were re-fetched from AUDIT and checked for the SDE-IRA-001 record. No code tests were run because changes are documentation-only.
 - No non-AUDIT branch, code, schema, tests, fixtures, workflow, canonical data, account data, PR or merge was changed.
+
+
+## SDE-PROV-HARDENING-001 — read-only audit completed (2026-12-04)
+
+- **Task:** inspect provenance validation across SDE v2 and prepare minimum remediation/negative-test proposal.
+- **Pre-write AUDIT HEAD:** `4bf312114aa9351d5c9ac50f293c869b4975358e`; MasterPrompt blob `13baf42d6679127b06f9f94e4ccd41e96bb5fae7` re-read.
+- **SDE HEAD:** `5628d8c901474064938a82d481e4ba6a6716f3cb`; successful CI run `47110378466` (33/33) is on `5bae96a6a14469669112735ae25f3eb4a6ab1141`. Current SDE is 1 commit ahead; compare confirms only root `readme.md` deletion, executable/schema/test paths unchanged.
+- **Verified P1 finding:** sensitivity provenance is explicitly resolved against `evidence.sources`; criteria refs, hard-constraint check refs, costs, known benefits, known account facts and risks are not equivalently resolved. `evaluate-decision.mjs` L19 calculates a known benefit if provenance is any object; existing test L87-L95 explicitly expects calculation with an unregistered `GKB:claim:example` ref. Source manifest ref uniqueness is not enforced.
+- **Report:** `AUDIT/SDE-PROVENANCE-HARDENING-AUDIT-2026-12-04.md`.
+- **Proposal:** shared unique evidence index/resolver; require registered refs for decision-bearing facts, assessments, pass/fail checks, costs, known benefits and asserted risks; enforce source status/owner compatibility; block calculation absent validated provenance; add PV-01..PV-14 tests.
+- **Scope:** read-only SDE audit. No SDE/GKB/SJI/REL/TestAccount code, schema, tests, fixture, workflow, canonical data, account data, branch, PR or merge changed. No code tests executed in ChatGPT.
+- **Status:** audit complete; remediation ready for Owner review; SDE implementation NOT AUTHORIZED. Low-confidence policy remains a separate Owner/SOP decision. Samantha NOT OPERATIONAL.
