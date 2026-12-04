@@ -34,6 +34,8 @@ def format_tower_number(value: Any, decimals: int = 3) -> str | None:
     if not number.is_finite():
         return None
     magnitude = abs(number)
+    if magnitude >= Decimal(10**66):
+        return format(number.normalize(), "E")
     if magnitude < 1000:
         return _plain_decimal(number, decimals)
     chosen = None
