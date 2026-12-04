@@ -73,3 +73,10 @@ The separate `SJI-MODULE-CROSSWALK-001` decoder is not imported by this base rea
 - Reconciled against pinned read.ts: malformed/non-coercible Effects entries normalize to 0 in the SDK save reader.
 - Python normalized effects now mirror null-to-zero behavior and preserve the original array separately as effectsRaw.
 - Updated regression expectations accordingly; tests not executed.
+
+## 2026-12-04 — SDK behavior refinements
+
+- Matched migration flag-specific coercion order and added string-coercion regression inputs.
+- Matched save-substat unknown-effect tier/rarity fallback and targetSubstatId generation.
+- Matched SDK Effects null-to-zero normalization while retaining raw Effects source values.
+- Test sources updated; not executed.
