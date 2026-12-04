@@ -134,13 +134,14 @@ class ModuleExtractorTests(unittest.TestCase):
         self.assertEqual(effect["targetSubstatId"], "cannon-unknown-effect-999")
         self.assertEqual(effect["decodeStatus"], "UNKNOWN_EFFECT_ID")
 
-    def test_effect_category_mismatch_is_explicit(self):
+    def test_effect_category_mismatch_uses_slot_category_chart_fallback(self):
         root = {"moduleEquipped": [
-                    {"infoIndex": 17, "currentRarity": 10, "effects": [6], "effectLocked": [False]}
+                    {"infoIndex": 17, "currentRarity": 10, "effects": [25], "effectLocked": [False]}
                 ], "assistModuleSlots": [], "inventory": []}
         effect = extract_modules(root)["equipped"][0]["decodedEffects"][0]
-        self.assertEqual(effect["label"], "Attack Speed")
+        self.assertEqual(effect["label"], "Damage / Meter")
         self.assertEqual(effect["category"], "Cannon")
+        self.assertEqual(effect["displayValue"], "+0.005")
         self.assertIn("belongs to Cannon, not Armor", effect["error"])
 
     def test_rarity_enum_is_one_based_and_zero_is_none(self):
