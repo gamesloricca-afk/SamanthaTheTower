@@ -8,7 +8,7 @@
 | SDK behavior reference | REVIEWED | TowerSDK 0.14.1 Labs and Workshop readers inspected |
 | Labs report contract | IMPLEMENTED | Named research rows, queue, progress, counts, warnings |
 | Workshop report contract | IMPLEMENTED | Active snapshot and saved presets kept separate |
-| Active/preset discrepancy report | IMPLEMENTED | Reports differences; does not merge or choose authority |
+| Active/preset discrepancy report | IMPLEMENTED | Reports differences; accepts `activeRaw`; keeps SDK-resolved active output distinct |
 | Tower number formatting | IMPLEMENTED | Approved K…aj suffixes; raw values retained |
 | Synthetic tests | AUTHORED | Not yet executed |
 | SDK oracle parity | NOT TESTED | Requires authorized Node/TowerSDK execution |
