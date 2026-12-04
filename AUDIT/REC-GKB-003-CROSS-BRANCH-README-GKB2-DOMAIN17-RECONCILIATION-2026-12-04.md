@@ -130,3 +130,12 @@ The TestAccount HEAD differed from the earlier inventory SHA during the scan; no
 - **Not performed:** no deletion on main/AUDIT where README contents differ; no GKB2 deletion; no new canonical publication because all approved IDs already exist; no overwrite or conflict resolution.
 - **Open:** determine the intended purpose/owner of GKB2 if its non-empty artifact is still to be removed; optionally perform field-by-field payload comparison of the 55 historical batch candidates against canonical records if exact historical equivalence is required.
 - **Next:** preserve the current GKB folder structure. Continue REC-GKB-002 final migration register only after the remaining ownership/path decisions; keep REC-GKB-001 separate and pending approval.
+
+
+## 8. Post-verification branch movement (observed 2026-12-04)
+
+After the post-cleanup scan, a subsequent fresh scan showed additional owner-authored branch movement unrelated to REC-GKB-003:
+- `TestAccount` HEAD is `9fc8583e1ae4983278da80d3bd765f288e448b25`, commit message `SJI-STAGING-001: record local validation evidence`; diff adds a validation note to `SJI-staging/README.md`.
+- `main` HEAD is `272b183fdf7f40b17d26cf5d089c712dc81b0d0a`, commit message `SJI-STAGING-001: record exact-source contract validation`; diff adds `SJI-staging/README.md`.
+- Neither commit is part of REC-GKB-003; no write was issued by this task to main or TestAccount. Their current root README/GKB2 path inventory remains unchanged in the final scan.
+- Final AUDIT HEAD after the REC-GKB-003 report and tracking updates: `ab70230f9eeeb678b603e617400bf905afad8496`.
