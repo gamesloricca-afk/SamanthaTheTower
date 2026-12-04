@@ -1,0 +1,21 @@
+{
+  "name": "sji-browser-bundle-prototype-001",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TestAccount-only browser bundle prototype for TowerSDK 0.14.1",
+  "scripts": {
+    "build": "node build-browser-bundle.mjs",
+    "test": "node browser-bundle-smoke-test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "thetowersdk": "0.14.1",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

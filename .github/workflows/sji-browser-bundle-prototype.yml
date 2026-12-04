@@ -1,0 +1,57 @@
+name: SJI - TowerSDK Browser Bundle Prototype
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - TestAccount
+    paths:
+      - ".github/workflows/sji-browser-bundle-prototype.yml"
+      - "SJI-staging/SJI-BROWSER-BUNDLE-001/**"
+
+permissions:
+  contents: read
+
+jobs:
+  browser-bundle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout TestAccount
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          package-manager-cache: false
+
+      - name: Verify runtime
+        run: |
+          node --version
+          npm --version
+
+      - name: Install exact prototype dependencies
+        working-directory: SJI-staging/SJI-BROWSER-BUNDLE-001
+        run: npm install --ignore-scripts --no-audit --no-fund --package-lock=false
+
+      - name: Build browser ESM bundle
+        working-directory: SJI-staging/SJI-BROWSER-BUNDLE-001
+        run: node build-browser-bundle.mjs "$RUNNER_TEMP/sji-browser-bundle"
+
+      - name: Run synthetic browser-bundle smoke test
+        working-directory: SJI-staging/SJI-BROWSER-BUNDLE-001
+        env:
+          BUNDLE_PATH: ${{ runner.temp }}/sji-browser-bundle/sji-towersdk-browser.mjs
+        run: npm test
+
+      - name: Upload bundle and notices
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: SJI-TowerSDK-browser-bundle-0.14.1
+          path: ${{ runner.temp }}/sji-browser-bundle/
+          if-no-files-found: warn
+          retention-days: 14
