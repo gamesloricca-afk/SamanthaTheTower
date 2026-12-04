@@ -602,3 +602,12 @@ Immediately before this final three-file audit-log refresh:
 - **Documentation conflict:** GKB Integration Contracts §8 and Architecture Reference state projection omissions contradicted by actual GKB source and tests at pinned SHA. GKB left untouched; follow-up requires separate authorization.
 - **Restrictions preserved:** GKB branch and canonical data unchanged; no merge, PR, deployment, or runtime configuration changes.
 - **Full report:** `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
+
+### TestAccount branch-preservation anchor observed after REL integration
+
+- **Latest TestAccount HEAD:** `527b9e8811d6e55b49737956e78c460a7e396e3a`, commit `chore(migration): preserve non-target branch histories`.
+- **Parent 1:** REL integration-tested commit `d8a47aa0cbe39e172fdf9e4894370e867ac71782`.
+- Compare from `d8a47aa...` to latest HEAD reports only `MIGRATION/BRANCH-PRESERVATION-MANIFEST-2026-12-04.md` changed. REL provider, integration test, package, README and workflow blobs are unchanged and were re-fetched at latest HEAD.
+- CI run `47244929842` passed on `d8a47aa...`; evidence applies to unchanged REL code/workflow blobs, but was not rerun on the manifest-only archive-anchor commit.
+- This migration commit was not created as part of REL work. Its manifest states branch tips are preserved as history, not merged into the active tree.
+- Full REL integration report addendum: `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
