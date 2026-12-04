@@ -176,3 +176,15 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **Scope:** in-memory synthetic root only; no player-save fixture used.
 - **Integration:** not yet connected to the Python base reader because that reader exposes raw observations rather than typed Labs/Workshop SDK outputs. A separate adapter design is the next step.
 - **Not proven:** actual-save Labs/Workshop parity, ChatGPT upload runtime, full Samantha operation.
+
+
+## 2026-12-05 — ChatGPT upload runtime checkpoint
+
+- **Task:** SJI-CHATGPT-UPLOAD-RUNTIME-001
+- **Branch/folder:** TestAccount / SJI-staging/SJI-CHATGPT-UPLOAD-RUNTIME-001/
+- **Authorization:** Project Owner approval, 2026-12-05
+- **Status:** Current-session Python synthetic file probe verified; actual attachment handoff untested; TowerSDK execution blocked.
+- **Evidence:** Python 3.13.5 in current ChatGPT session; temporary synthetic JSON read succeeded; 10/10 probe tests passed.
+- **Privacy:** Aggregate-only result; no raw values persisted; temporary file removed.
+- **Not proven:** actual user-uploaded attachment mount, Node/browser runtime for TowerSDK, automatic repository-code execution, or end-to-end Samantha upload operation.
+- **Next:** Owner supplies a synthetic Tool Export JSON as an actual ChatGPT attachment for read-only handoff test. Do not use player save data for that test.
