@@ -511,3 +511,19 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - **Status:** branch-ref cleanup COMPLETE; seven-branch target inventory VERIFIED; preservation reachability VERIFIED 29/29.
 - **Outstanding:** PR head/base references, workflow triggers, deployment configuration, and external automation references remain UNKNOWN; no new CI was run for branch deletion.
 - **Report:** `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
+
+
+## 2026-12-04 — Samantha distribution and reader-first UX decision
+
+**Task ID:** `SAM-DIST-UX-ARCH-2026-12-04`  
+**Status:** DESIGN DECISION RECORDED / DOCUMENTATION ONLY
+
+- Recorded three user classes: Reader (default, no personal Git required), Developer (owns a fork or downloaded/cloned repository), and Owner (controls official source).
+- Normal user journey must not require Git setup, GitHub account, fork, clone, or repository maintenance.
+- Official repository is owner-governed; runtime and Readers consume it read-only. Developer modifications stay in personal repositories; upstream contributions require owner review.
+- Added UX requirements: read-first, hide internal complexity, graceful failure, optional developer path.
+- Reaffirmed SJI account data must be isolated from universal GKB and from other users' data.
+- Read-only runtime cannot automatically write audit progress to official AUDIT; it may prepare a report/patch for owner review. Do not claim an AUDIT update unless verified in Git.
+- Unknown/unverified: actual ChatGPT sharing/edit permissions, GitHub collaborator permissions, runtime credential scope, private repo access, SJI tenant isolation, and end-to-end onboarding.
+- No implementation, permission, runtime, deployment, GPT/Project setting, canonical data, or non-AUDIT branch changes. No tests/CI run because this was documentation-only.
+- Full decision and acceptance criteria: `AUDIT/SAMANTHA-DISTRIBUTION-UX-ARCHITECTURE-2026-12-04.md`.
