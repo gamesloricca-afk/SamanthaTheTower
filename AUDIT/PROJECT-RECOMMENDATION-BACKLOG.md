@@ -515,3 +515,18 @@ Backlog interpretation from this point forward:
 6. If a requested capability cannot be achieved inside ChatGPT + GitHub, mark it BLOCKED/UNSUPPORTED with evidence and offer a supported manual or ChatGPT-native path. Do not add a third environment.
 
 This is an architecture constraint, not blanket authorization to modify module-owner branches. Code/schema/canonical data and non-AUDIT work still require separate explicit approval.
+
+## SDE-IRA-001 — follow-up recommendations (2026-12-04)
+
+| Priority | Item | Status | Scope / gate |
+|---|---|---|---|
+| P1 | Harden SDE provenance registration for criteria, constraints, costs and benefits; reject empty/dangling/mismatched refs | PROPOSED / NOT AUTHORIZED | SDE owner-branch change; requires separate explicit scope approval and negative tests |
+| P1 | Decide whether Low confidence may produce a recommendation | OWNER/SOP DECISION REQUIRED | Governance decision; do not silently change evaluator policy |
+| P1 | Preserve native SJI/GKB/REL statuses, source snapshot SHAs and Context Bundle identity through SDE request mapping | OPEN / NOT INTEGRATED | Contract mapping proposal; no live adapter currently verified |
+| P1 | Run ChatGPT-native ACT-01..ACT-10 acceptance scenarios | NOT RUN | Use private anonymized or synthetic fixtures; never use genuine public player saves |
+| P1 | Reconcile GKB integration status row from DESIGN_ONLY to STANDALONE_IMPLEMENTED / CI_VERIFIED / NOT_INTEGRATED | PROPOSED / NOT AUTHORIZED | GKB documentation-only change requires separate authorization |
+| P1 | Resolve SJI manual-vs-JSON authority conflict | OWNER DECISION REQUIRED | Keep conflicting values side-by-side until approved policy exists |
+
+**Readiness disposition:** SDE core is standalone implemented and CI verified; SJI/GKB/REL integration and end-to-end player decision execution remain unverified. ChatGPT-native evaluation is a manual reasoning capability, not execution of the SDE Node.js source. Samantha remains NOT OPERATIONAL.
+
+**Reference:** AUDIT/SDE-INTEGRATION-READINESS-AUDIT-2026-12-04.md.
