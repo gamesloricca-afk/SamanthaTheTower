@@ -191,3 +191,17 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **Candidate design:** a narrowly scoped HTTPS middleware API invokes the existing Node REL caller, resolving GKB SHA, loading immutable GKB revision, enforcing freshness, and returning claims/provenance. This remains design only.
 - **Status:** platform bridge verified in principle; Samantha-specific configuration unknown; no GPT/repository module changes or deployment.
 - **Report:** `AUDIT/GPT-REL-ACTION-SURFACE-ASSESSMENT-2026-12-04.md`.
+
+
+---
+
+## BRANCH-CONSOLIDATION-TESTACCOUNT-2026-12-04 — post-deletion decision record
+
+- **Date:** 2026-12-04.
+- **Decision/authorization:** user executed the previously approved manual retirement of the 29 non-target refs because the GitHub connector did not expose a branch-delete action.
+- **Verified outcome:** GitHub branch search returns exactly the seven intended permanent refs (`main`, `GKB`, `AUDIT`, `SDE`, `SJI`, `SOP`, `TestAccount`).
+- **Preservation:** TestAccount manifest remains readable; archive anchor `527b9e8811d6e55b49737956e78c460a7e396e3a` is an ancestor of current TestAccount HEAD; all 29 source tip SHAs are individually verified reachable from the anchor.
+- **Decision status:** branch retirement accepted as COMPLETE; target branch inventory VERIFIED.
+- **Not decided / unknown:** PR references, workflow/deployment references, and external automation dependencies have not been conclusively audited. No further deletion or cleanup is authorized by this record.
+- **No implication:** deletion does not mean source code was merged or integrated; no new CI or operational acceptance is claimed.
+- **Evidence report:** `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
