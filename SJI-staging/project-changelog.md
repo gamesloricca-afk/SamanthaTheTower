@@ -25,3 +25,12 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Exact committed parser source and full 437-field schema snapshot passed five grouped in-memory validation checks; the synthetic fixture had zero structural errors among present fields.
 - GitHub Actions CI was not run. No workflow outside this task folder was changed.
 - Remaining: execute `npm test` directly from the committed folder in Node 20+; review results before any future runtime handoff.
+
+## 2026-12-04 — Root navigation and SDK ingestion direction
+
+- Updated the root SJI README as the single entry point so the current operational direction, architecture boundaries, readiness caveats, and links are visible without searching subfolders.
+- Recorded the approved target flow: player JSON upload → TowerSDK ingestion/extraction → Samantha active-conversation working context → validation/reconciliation → analysis.
+- Clarified that the SDK runtime is not yet proven to execute directly during ChatGPT upload. Do not claim SDK execution without evidence.
+- Reaffirmed Player-Declared Authority, GKB isolation, and no personal save JSON in GitHub.
+- Linked the detailed design in `SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md`.
+- Documentation-only navigation update; no new folder, branch, parser code, fixtures, or player data changed.
