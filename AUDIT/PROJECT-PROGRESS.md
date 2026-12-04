@@ -440,3 +440,14 @@ See `AUDIT/REL-STAGING-IMPLEMENTATION-2026-12-04.md` for full evidence and next 
 ### REL Staging CI verification — 2026-12-04
 
 Latest `TestAccount` HEAD `d4a8f57ecb75580fee8a4e1c8c69cb232dd749a6` passed the REL Staging Contract Tests workflow: run `47244019573`, job `rel-tests`, conclusion `success`. Staging test automation is VERIFIED PASS. This does not establish live GKB provider integration or E2E behavior; those remain pending. See `AUDIT/REL-STAGING-IMPLEMENTATION-2026-12-04.md`.
+
+## 2026-12-04 — REL ↔ GKB read-only provider completed
+
+**Task ID:** `REL-GKB-READONLY-INTEGRATION-2026-12-04`  
+**Status:** IMPLEMENTED / CI VERIFIED (module-level integration); runtime/E2E remain unverified.
+
+Added `REL/staging/gkb-canonical-provider.mjs` and actual-GKB integration tests on TestAccount. Workflow checks out GKB adapter source at pinned SHA `e0edb39b562f510e51ba25f79dde5cca84fbf760` read-only. CI run `47244929842` succeeded: 10 unit tests and 3 integration tests passed. No GKB files/data changed.
+
+Important audit discrepancy: GKB integration/architecture docs claim canonical search omits sourceRecord/unknown top-level fields, but the current adapter spreads `...record` and GKB tests assert those fields survive. Treat the documentation statement as stale; GKB was not edited.
+
+Remaining: establish a real runtime caller and run SJI/Context/SDE end-to-end; benchmark full corpus; define snapshot refresh lifecycle. See `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
