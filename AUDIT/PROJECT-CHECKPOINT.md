@@ -1067,7 +1067,7 @@ The final scan observed independent Owner-authored commits on TestAccount (`9fc8
 
 ### Open blockers
 
-1. **P0 privacy/data classification:** four `TestAccount/fixtures/player-saves/` files exist in a public repository (earlier inventory approximately 2,028,142 bytes). Whether synthetic, anonymized, or genuine is UNKNOWN. README statements conflict. No fixture content was opened, and no fixture was changed. Await Owner classification.
+1. **P0 privacy/data exposure CONFIRMED BY OWNER:** four genuine player account JSON saves are present under `TestAccount/fixtures/player-saves/` in the public repository and are used to test SJI reading. This is a user-provided Source Claim; contents were not opened. The SJI-staging README statement that no real player save/account data is used is inaccurate for these fixtures or has an unclear scope. No fixture was changed. Containment/remediation requires separate explicit authorization.
 2. **P1 authority conflict:** `SJI/SJI_PROTOCOL.md` section 6.2 requires explicit confirmation before a manual value is treated as a newer correction to JSON; staging `mergeHybrid()` and the new draft automatically make the latest player declaration authoritative. Await Owner decision or separate scoped protocol/implementation alignment approval.
 3. **P1 REL ChatGPT-native design:** define bounded manual retrieval using only actual ChatGPT/GitHub capabilities; do not claim full corpus traversal.
 4. **P1 SJI ChatGPT scenarios:** synthetic manual conversation tests from the draft have not yet been run in ChatGPT.
