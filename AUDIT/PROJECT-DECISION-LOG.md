@@ -504,3 +504,12 @@ The Project Owner explicitly authorized alignment of README documentation across
 - **Implementation:** commit `34ad638ca403f09bb05e4977a0be97f671ce8f1a`; README blob `d1cc29a77185fa636020e0f18d5e57f96803e1b1`.
 - **Status:** README alignment completed and re-fetched. REC-INT-001 v3 staging migration remains outstanding and requires its own bounded scope confirmation; SDE README v2-active wording is a separate documentation issue.
 - **Audit report:** `AUDIT/REC-INT-001-README-VERSION-ALIGNMENT-2026-12-04.md`.
+
+ 
+## 2026-12-04 — Owner authorization: REC-INT-001 v3 staging migration
+
+- **Decision:** APPROVED. Project Owner explicitly authorized proceeding with the recommended REC-INT-001 v3 staging migration, retaining v2 historical compatibility.
+- **Authorized scope:** on TestAccount, update the REC-INT-001 adapter contract schema, synthetic fixture, pinned v3 schema snapshot, source snapshot manifest, contract tests, and README migration status; run the existing REC-INT-001 CI workflow. Preserve the existing v2 schema snapshot and explicit v2 compatibility regression coverage.
+- **Version invariants:** request v3.0.0 is the current target; request v2.0.0 remains historical compatibility; policyVersion 2.0.0 and Decision Result v2.0.0 remain unchanged; adapter envelope remains version 1.0.0.
+- **Excluded:** SDE owner branch implementation/README, policy/result schema changes, GKB canonical data, SJI/REL/SOP, genuine player JSON, other TestAccount paths, new workflow unless a necessary trigger gap is demonstrated, PR, merge, publishing, server/API/runtime.
+- **Audit report:** `AUDIT/REC-INT-001-V3-STAGING-MIGRATION-2026-12-04.md`.
