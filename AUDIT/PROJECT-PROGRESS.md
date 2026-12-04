@@ -992,3 +992,16 @@ Owner authorization received for README alignment across all seven branches and 
 - SDE CI run `47367574892` completed successfully on `c702bb0d5b95042449bcc51c898b9131afc025f1`; execution report records 52/52 tests.
 - Outstanding: bounded REC-INT-001 v3 staging migration; separate SDE README documentation conflict (still says v2 active).
 - Detailed report: `AUDIT/REC-INT-001-README-VERSION-ALIGNMENT-2026-12-04.md`.
+
+
+## 2026-12-04 — REC-INT-001-V3-STAGING-MIGRATION-002
+
+- Completed authorized TestAccount staging migration: adapter contract and current synthetic request now target SDE v3.0.0.
+- Preserved the original v2 request as a distinct compatibility fixture and retained the exact v2 schema snapshot and result-v2 snapshot.
+- Added byte-identical v3 request schema snapshot and source manifest pin; updated tests for v3, v2 compatibility, version mismatch and v3 known-fact provenance.
+- Updated REC-INT-001 README: historical pre-migration status remains documented; section 17 records completed v3 migration.
+- Final TestAccount HEAD: `3da458725a3360b6681b079bf81e52a67aef5994`; exactly six changed paths from prior HEAD `34ad638ca403f09bb05e4977a0be97f671ce8f1a`.
+- CI run `47373404656` SUCCESS on exact final HEAD; 26/26 passed, 0 failed/skipped.
+- No genuine player JSON, canonical GKB, SJI/REL/SDE implementation, policy/result schema or workflow changed.
+- Live SJI/GKB/REL-to-SDE handoff and ChatGPT-native Node execution remain unverified; Samantha remains NOT OPERATIONAL.
+- Detailed report: `AUDIT/REC-INT-001-V3-STAGING-MIGRATION-2026-12-04.md`.
