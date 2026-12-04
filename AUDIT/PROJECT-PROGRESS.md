@@ -543,3 +543,18 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - SJI protocol specifies account isolation; TestAccount has UAP validator and manifest but no tenant-aware auth, storage, persistence, or cross-user enforcement in inspected artifacts.
 - No code, permissions, token, license, branch rules, hosting, ChatGPT settings, canonical data, or non-AUDIT branches changed. No CI/tests run for this read-only audit.
 - Detailed findings, evidence, external references, and owner decision gates: `AUDIT/SAMANTHA-DISTRIBUTION-SECURITY-READINESS-AUDIT-2026-12-04.md`.
+
+
+## SJI-TENANT-ISOLATION-ARCH-DECISION-2026-12-04 — SJI tenant-isolation architecture decision
+
+**Status:** OWNER DECISION RECORDED / AUDIT DOCUMENTATION COMPLETE / IMPLEMENTATION NOT AUTHORIZED
+
+- Recorded the distinction between SJI software artifacts (source, schemas, validators, manifests, tests, configuration templates) stored in Git according to ownership, and per-player data (raw JSON, validated UAP, provenance/validation history, derived values) stored outside Git in private tenant-isolated SJI storage.
+- Explicitly clarified that a Developer's personal Git repository is for code customization, not for storing real account exports.
+- Defined required controls: authenticated principal-to-tenant binding, server-side authorization for every operation, tenant-scoped storage, separation of raw/UAP/provenance/derived data, encryption, retention/export/correction/deletion, no account data in shared Projects/Git/logs, cross-tenant negative tests, and session-boundary tests.
+- Recorded related owner-approved design directions: per-user private ChatGPT Projects as default broad-distribution context; dedicated read-only GitHub App for ordinary end-user runtime; branch protection for seven permanent branches. No implementation or configuration was performed for these decisions.
+- License selection remains pending a file/path-level rights inventory.
+- **Evidence:** MasterPrompt full read at blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`; pre-write AUDIT HEAD `1211a49f2616e8581c48a851cbd24dec169a3622`; prior distribution security audit report and existing SJI artifacts as cited therein.
+- **Validation:** documentation consistency review only; no tests/CI run.
+- **Next:** prepare a separate backend design proposal and obtain a new implementation authorization.
+- **Design:** `AUDIT/SJI-TENANT-ISOLATION-ARCHITECTURE-2026-12-04.md`.
