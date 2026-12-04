@@ -51,3 +51,8 @@
 - Full typed extractor parity for Workshop, Modules, Cards, Labs, Perks, and Relics.
 - Module Effects display formatting and full slot/empty-slot parity.
 - ChatGPT upload-to-Python execution/handoff and game-version semantic compatibility remain unverified.
+
+
+## 2026-12-04 — Sibling Module Effects crosswalk status
+
+The separate SJI-MODULE-CROSSWALK-001 task now contains the typed eight-position Module Effects preview, canonical display formatter, and synthetic SDK oracle harness. Its tests/oracle are authored but execution is pending. This base parser remains raw-observation-only for Modules; no automatic integration or ChatGPT runtime handoff has been added.
