@@ -762,3 +762,16 @@ Main advanced to `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0` after register creat
 - **Explicit exclusions:** no implementation changes, no schema changes, no canonical claim changes, no documentation changes, no workflow changes, no Domain 17 conflict resolution, no path migration, no merge or PR.
 - **Validation plan:** inspect exact diff; run the focused `test:canonical-search` workflow and the repository GKB validation CI if triggered; record results and any existing warnings accurately.
 - **Status:** APPROVED / PREFLIGHT COMPLETE / READY TO WRITE.
+
+
+
+
+## REC-GKB-001A — test-only change applied; CI running (2026-12-04)
+
+- **GKB write:** `GKB/tests/canonical-search.test.mjs` updated with representative schema-valid values for `legacyEvidenceStatus` and `supersedesClaimIds`, plus exact-value assertions after canonical search.
+- **Before:** GKB HEAD `e4197b3f04f34b5b347d15d292399f63cdd1e550`; test blob `ea43b112682b1f3eca010cfb5fe2b4f70ca5c1ab`.
+- **After:** GKB HEAD / commit `370a6787a59e64b268652eaf836f643152d56ada`; test blob `3701ab188c1cdabd0102ee663a5b11e37ea4f111`.
+- **Diff verification:** exactly one path changed, 1 commit ahead / 0 behind; 5 additions and 1 deletion. No implementation, schema, canonical record, documentation, workflow, or other path changed.
+- **CI triggered on exact GKB HEAD:** `47280764562` GRE Structural Metadata Inventory; `47280764478` GKB Origin and SDK Compatibility Tests; `47280764568` GKB PR Regression. All were IN_PROGRESS at this progress update.
+- **Status:** TEST CHANGE APPLIED / DIFF VERIFIED / CI PENDING.
+- **Next:** inspect job logs and terminal conclusions; verify final GKB/AUDIT refs and record exact validation outcomes.
