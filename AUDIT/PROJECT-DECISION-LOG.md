@@ -295,7 +295,7 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 
 ### Scope and validation
 
-- **Files authorized:** MasterPrompt, SJI tenant-isolation architecture, SJI backend technical design, decision log, checkpoint, progress, and changelog on AUDIT only.
+- **Files authorized:** MasterPrompt, SJI tenant-isolation architecture, SJI backend technical design, Samantha distribution security/readiness audit, Samantha distribution UX architecture, decision log, checkpoint, progress, and changelog on AUDIT only. The two distribution documents were additionally aligned to remove stale contradictory storage wording.
 - **Excluded:** SJI implementation, all non-AUDIT branches, GKB canonical data, account data, credentials, GitHub App/permissions, Project settings, hosting, deployment, PR, and merge.
 - **Tests/CI:** not applicable; documentation-only. Content consistency and exact changed paths must be verified after writes.
 - **Next:** future implementation proposal, if desired, must separately assess private repository connector access, least-privilege authorization, data lifecycle/deletion, and SJI integration tests.
