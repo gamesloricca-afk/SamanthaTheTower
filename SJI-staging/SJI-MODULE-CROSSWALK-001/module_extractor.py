@@ -230,6 +230,7 @@ def _decode_effects(effects: list[int | float | None], locks: list[bool], catego
         return locks[index], True
     module_types = {"Cannon": 0, "Armor": 1, "Generator": 2, "Core": 3}
     rarity_values = {"Common": 1, "Rare": 2, "Epic": 4, "Legendary": 6, "Mythic": 8, "Ancestral": 10}
+    seen_labels: set[str] = set()
     for slot_index in range(min(len(effects), 8)):
         effect_id = effects[slot_index]
         locked, lock_valid = lock_state(slot_index)
@@ -251,6 +252,8 @@ def _decode_effects(effects: list[int | float | None], locks: list[bool], catego
         row = MODULE_EFFECT_CATALOG.get(effect_key) if effect_key is not None else None
         if row is None:
             label = f"Unknown Effect {effect_id}"
+            duplicate_error = f"Duplicate substat '{label}' on this module" if label in seen_labels else None
+            seen_labels.add(label)
             decoded[slot_index] = {
                 "slotIndex": slot_index, "effectId": effect_id, "isEmpty": False,
                 "label": label, "tier": "Unknown", "rarity": "Common",
@@ -258,7 +261,7 @@ def _decode_effects(effects: list[int | float | None], locks: list[bool], catego
                 "clusterIndex": -1, "benefitValue": 0, "displayValue": None,
                 "targetSubstatId": _target_substat_id(category, label) if category else None,
                 "locked": locked, "lockInputValid": lock_valid, "category": None,
-                "error": "Effect ID not in module effects table",
+                "error": "Effect ID not in module effects table" + (f"; {duplicate_error}" if duplicate_error else ""),
                 "decodeStatus": "UNKNOWN_EFFECT_ID",
             }
             continue
@@ -268,6 +271,11 @@ def _decode_effects(effects: list[int | float | None], locks: list[bool], catego
         label = row["label"]
         tier = row["rarity"]
         display = _format_effect_display_value(label, category, tier, row["benefit"]) if category else None
+        if label in seen_labels:
+            duplicate_error = f"Duplicate substat '{label}' on this module"
+            error = f"{error}; {duplicate_error}" if error else duplicate_error
+        else:
+            seen_labels.add(label)
         decoded[slot_index] = {
             "slotIndex": slot_index, "effectId": effect_id, "isEmpty": False,
             "label": label, "tier": tier, "rarity": tier,
