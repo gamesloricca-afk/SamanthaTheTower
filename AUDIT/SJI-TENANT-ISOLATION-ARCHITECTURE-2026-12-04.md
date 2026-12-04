@@ -12,13 +12,12 @@
 
 SJI has two distinct categories of assets and they must not be conflated:
 
-1. **SJI software and technical definitions** — source code, schemas, validators, manifests, configuration templates, tests, and non-user-specific documentation. These belong in Git according to repository ownership:
-   - Official Samantha source may contain owner-controlled SJI code/schema and shared implementation.
-   - A Developer's modifications belong in that Developer's own fork or downloaded/cloned repository.
-   - Git is a software/version-control home, not the storage location for player account records.
-2. **Player-specific account data** — raw account/save JSON, parsed or validated UAP instances, provenance and validation history tied to an account, and derived account values. These belong in a separate private SJI data service/storage boundary, scoped to the individual authenticated user/tenant. They must not be committed to official Git, a Developer's source Git, public issues, or a shared ChatGPT Project.
+1. **SJI software and technical definitions** — source code, schemas, validators, manifests, configuration templates, tests, and non-user-specific documentation. Official Samantha source remains Owner-controlled; only the Owner may edit official Samantha files. A Developer's code modifications belong in that Developer's own fork or downloaded/cloned repository.
+2. **Player-specific account data** — raw account/save JSON, parsed or validated UAP instances, provenance and validation history tied to an account, and derived account values. These remain owned by the individual player and under SJI data ownership. The Owner has approved two optional user-managed storage paths:
+   - **Client-owned GitHub:** a Client with GitHub may store that Client's own account data in a separate repository owned and controlled by that Client. It must be separate from official Samantha GitHub, private, access-controlled, and not shared with other Clients. It is not official Samantha source, GKB canonical knowledge, or a central SJI backend.
+   - **Private ChatGPT environment:** a Client who has no GitHub or does not want to use it may keep/upload files in that Client's own private ChatGPT environment (such as a private Project or conversation files), subject to product behavior and user controls. This is contextual file storage, not a guaranteed durable database or backup.
 
-**Owner decision:** SJI code/schema may live in Git; raw and processed per-player data must live outside Git in private, tenant-isolated SJI storage. A user's personal Git repository is not a substitute for private account-data storage.
+**Superseding Owner decision (2026-12-04):** Client-owned private GitHub repositories are permitted as an optional storage location for that Client's own raw JSON/UAP and account-linked records. This supersedes the earlier blanket prohibition on personal Git repositories for account data. The prohibition remains for official Samantha repositories, another Client's repository, public/shared repositories, and Developer repositories not owned/controlled by the account's player. Official Samantha files remain Owner-only; Client access to official files is read-only. Samantha access to a Client-owned account repository is read-only by default; write-back requires supported permissions and a separate explicit authorization. Neither GitHub nor ChatGPT Project storage proves automated sync, durable retention, or operational SJI integration.
 
 ## 2. Data classification and ownership
 
@@ -27,14 +26,16 @@ SJI has two distinct categories of assets and they must not be conflated:
 | SJI source code | SJI module / repository owner | Official Git; Developer-owned fork/clone for personal modifications | Treating a fork as official without review |
 | SJI schemas, manifests, validator definitions | SJI module / repository owner | Git with versioning and review | Embedding player-specific values in shared schemas |
 | Tests and synthetic fixtures | SJI module | Git, provided fixtures are synthetic or safely de-identified | Real account exports or secrets in fixtures |
-| Raw account/save JSON | Individual player / SJI data boundary | Private per-user SJI storage, encrypted and access-controlled | Official/personal Git, shared Project, public issue, ordinary shared logs |
-| Validated UAP instance | Individual player / SJI data boundary | Private per-user SJI storage | GKB canonical records or another user's context |
-| Provenance, validation history, source/version metadata tied to an account | Individual player / SJI data boundary | Private per-user SJI storage, tenant-scoped | Cross-tenant shared history or canonical GKB publication |
-| Derived account values and account-specific analysis state | Individual player / SJI data boundary | Private per-user SJI storage or private per-user session context under an approved design | Universal GKB, shared Project, another user's recommendation context |
+| Raw account/save JSON | Individual player / SJI data boundary | Client-owned private GitHub repository OR private per-user SJI storage; private ChatGPT files as a contextual fallback | Official Samantha Git, another Client's repo, public/shared repo or Project, public issue, ordinary shared logs |
+| Validated UAP instance | Individual player / SJI data boundary | Client-owned private GitHub repository OR private per-user SJI storage; private ChatGPT files as a contextual fallback | GKB canonical records or another user's context |
+| Provenance, validation history, source/version metadata tied to an account | Individual player / SJI data boundary | Same Client-owned private repository or private per-user SJI storage, tenant-scoped | Cross-tenant shared history or canonical GKB publication |
+| Derived account values and account-specific analysis state | Individual player / SJI data boundary | Same Client-owned private repository, private per-user SJI storage, or private per-user session context | Universal GKB, shared Project, another user's recommendation context |
 
 GKB remains the owner of universal canonical game knowledge. SJI may consume GKB knowledge but must not publish player-specific account values into GKB.
 
-## 3. Required tenant security controls before persistent storage
+## 3. Required security controls before persistent storage
+
+The following controls apply to a centralized SJI service. For Client-owned GitHub storage, the Client controls the repository and must keep it private, grant access only to trusted identities, avoid committing credentials/secrets, and understand that Git commit history and repository backups may complicate complete erasure. A GitHub repository is user-managed storage, not a substitute for server-enforced tenant authorization.
 
 The future implementation must provide, at minimum:
 
@@ -53,7 +54,7 @@ These are architecture requirements, not a claim that any control is currently i
 
 ## 4. ChatGPT Project boundary
 
-The approved distribution direction is **per-user private ChatGPT Projects as the default** for broad distribution. A shared Project is not a tenant-isolation boundary because members can see shared Project content. Therefore:
+The approved distribution direction supports **two optional user-managed paths**: a Client-owned private GitHub repository for Clients who choose GitHub, or a private ChatGPT environment for Clients who do not. A per-user private ChatGPT Project remains a contextual fallback, not a durable database. A shared Project is not a tenant-isolation boundary because members can see shared Project content. Therefore:
 - Do not put multiple users' account JSON/UAP in one shared Project.
 - A per-user private Project may hold manually supplied context for that user, subject to ChatGPT product behavior and user controls.
 - A private Project is not equivalent to a durable SJI backend, authenticated tenant database, or server-side authorization layer.
@@ -75,13 +76,13 @@ The approved distribution direction is **per-user private ChatGPT Projects as th
 - The prior audit found that shared ChatGPT Projects expose shared chats/files/instructions to members; they are not a per-user SJI boundary.
 
 ### User-declared decisions
-- SJI software/schema/validator/configuration belongs in Git according to ownership; raw and processed player-specific account data belongs in private per-user SJI storage outside Git.
+- Official Samantha files are Owner-controlled and Client-read-only. A Client may optionally store that Client's own raw JSON/UAP and account-linked records in a separate Client-owned private GitHub repository; this supersedes the prior blanket prohibition on personal Git storage. A private ChatGPT environment remains the fallback for Clients without GitHub.
 - Per-user private ChatGPT Projects are the default broad-distribution context.
 - A read-only GitHub App is the target identity for ordinary end-user runtime.
 - Branch protection for the seven permanent branches is an approved design direction.
 
 ### Inference / design interpretation
-- A personal Developer repository is suitable for code customization, not for storing real player account exports.
+- A Client-owned private account repository is permitted for that Client's own account data; a Developer fork/repository is not an account-data destination unless it is also owned and controlled by that player and kept separate/private.
 - Per-user private Projects improve manual context separation but do not replace backend tenant authorization.
 
 ### Unknown
@@ -108,8 +109,19 @@ Do not store real account data until the controls are implemented and independen
 
 ## 8. Scope and validation record
 
-- **Files changed:** AUDIT architecture decision document, project checkpoint, progress, changelog, decision log, and distribution security/readiness audit addendum.
-- **Files not changed:** `MasterPrompt.md`, GKB, SJI, SDE, SOP, TestAccount, main, runtime source, schemas, account data, Project settings, GitHub permissions, branch rules, license, hosting, or deployment.
+- **Files changed in the original decision:** AUDIT architecture decision document, project checkpoint, progress, changelog, decision log, and distribution security/readiness audit addendum. This addendum supersedes the original storage-location decision.
+- **Files not changed by this addendum:** GKB, SJI, SDE, SOP, TestAccount, main, runtime source, schemas, account data, Project settings, GitHub permissions, branch rules, license, hosting, or deployment. MasterPrompt and project tracking records are updated separately under the current authorization.
 - **Tests/CI:** not run; documentation-only change.
 - **Status:** OWNER DECISION RECORDED / AUDIT DOCUMENTATION COMPLETE / IMPLEMENTATION NOT AUTHORIZED.
 - **Next:** separately design and authorize SJI backend implementation after selecting identity, storage, encryption, and lifecycle controls.
+
+
+## 9. Superseding Owner decision addendum — Client-managed account storage (2026-12-04)
+
+- **Task ID:** `SJI-CLIENT-STORAGE-DECISION-2026-12-04`.
+- **Decision:** permit each Client to store that Client's own raw JSON, UAP, and account-linked provenance/validation history in a separate Client-owned private GitHub repository. A Client without GitHub may use files in that Client's private ChatGPT environment as a contextual fallback.
+- **Official-source boundary:** official Samantha repository and files remain Owner-controlled; Client is read-only. Client account data must never be stored in official Samantha GitHub or published into GKB.
+- **Access boundary:** Samantha reads Client-owned account repositories read-only by default. Any write-back requires a supported connector capability, repository permission, and a separate explicit authorization for the exact write action. No automatic write/sync is implied.
+- **Security caveat:** private GitHub is user-managed versioned storage, not a purpose-built tenant database. Repository privacy, least privilege, credential hygiene, backup/history retention, and deletion limitations must be considered. Do not commit tokens or secrets.
+- **Supersession:** this decision replaces the earlier statement that a personal Git repository is categorically not an acceptable account-data store. Prohibitions on official Samantha Git, public/shared repositories, other Clients' repositories, and cross-user data mixing remain.
+- **Implementation status:** documentation decision only. No SJI runtime, GitHub App, credential, integration, storage provisioning, or synchronization was implemented or tested.
