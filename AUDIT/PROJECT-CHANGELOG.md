@@ -624,3 +624,9 @@ Added `AUDIT/REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04.md` and updated the 
 - Final SDE HEAD: `1840e38282fa4b1a1fc40048fcf4156b75917d75`; final CI run `47353403277` SUCCESS (49 passed, 0 failed, 0 skipped).
 - Intermediate CI failures and corrective commits are retained in branch history and disclosed in the closeout report.
 - No GKB/SJI/REL/TestAccount, workflow, canonical/player data, PR or merge changed. SDE remains standalone/not integrated. Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-04 — Cross-branch README alignment and SOP v1.8 review candidate
+
+Owner authorization received for README alignment across all seven branches and publication of the SOP v1.8 review candidate. Root READMEs now reflect the six functional branches (GKB, SDE, SJI, SOP, TestAccount, AUDIT) and `main` as integration/mainline only. Local documentation was aligned where it described obsolete module ownership or implied a separate runtime/backend. GRE is described as a method; REL as a capability; Context Assembly as ChatGPT-native logical coordination. Third-party TheTowerSDK upstream README files were preserved verbatim. No new branch or folder, code, schema, canonical/player data, workflow, API, server, deployment, PR, or merge was changed. SOP v1.8 is a Draft review candidate; v1.7 remains unchanged. Documentation-only; no code tests/CI run.
+
