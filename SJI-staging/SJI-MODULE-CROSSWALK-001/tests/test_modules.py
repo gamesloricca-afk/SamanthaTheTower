@@ -313,7 +313,7 @@ class ModuleExtractorTests(unittest.TestCase):
              "effects": [6, 0, 6], "effectLocked": [False, False, True]}
         ], "assistModuleSlots": [], "inventory": []}
         slots = extract_modules(root)["equipped"][0]["decodedEffects"]
-        self.assertIsNone(slots[1] if slots[1] is None else None)
+        self.assertTrue(slots[1]["isEmpty"])
         self.assertEqual(slots[2]["label"], "Attack Speed")
         self.assertEqual(slots[2]["error"], "Duplicate substat 'Attack Speed' on this module")
 
