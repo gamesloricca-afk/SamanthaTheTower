@@ -1,6 +1,6 @@
 # SJI Browser Test 002 — Real Browser Verification
 
-**Status:** authorized implementation; CI result pending  
+**Status:** real Chromium verification PASSED; ChatGPT runtime unverified  
 **Branch:** TestAccount  
 **Prototype under test:** SJI-BROWSER-BUNDLE-001  
 **SDK:** thetowersdk 0.14.1  
@@ -38,6 +38,15 @@ BUNDLE_DIR=/tmp/sji-browser-test-bundle node browser-test.mjs
 ~~~
 
 The workflow performs these steps in a clean GitHub Actions runner and uploads a synthetic-only test report plus bundle and notices.
+
+## Real-browser CI result — 2026-12-04
+
+- GitHub Actions run [47316096324](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47316096324) completed with conclusion SUCCESS.
+- Playwright launched headless Chromium and loaded the bundle through the local static HTML page using a file URL.
+- Browser file input and all seven SDK extractors completed without uncaught exceptions.
+- The synthetic fixture produced: Workshop object, Modules null, Cards object, Labs object, Perks object, Relics object, and Battle History array. The Modules null is expected for this minimal synthetic input because it contains no module inventory records; it is not a parser exception.
+- Malformed JSON, unsupported binary/private-save input, configured size limit, and uncaught browser page errors: all checks PASSED.
+- Artifact [SJI-real-browser-test-002](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47316096324) (ID 15829714674; 989,048 bytes; 14-day retention) contains the bundle, build report, notices, and synthetic-only test report.
 
 ## Evidence limits
 

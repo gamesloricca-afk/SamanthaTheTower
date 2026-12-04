@@ -2,7 +2,7 @@
 
 ## Current status
 
-**Harness, browser test, and CI workflow authored; first Chromium execution pending.**
+**Real Chromium execution passed in GitHub Actions. ChatGPT upload/runtime remains untested.**
 
 | Workstream | Status | Notes |
 |---|---|---|
@@ -14,11 +14,19 @@
 | Invalid JSON test | AUTHORED | Browser rejection assertion |
 | Unsupported binary test | AUTHORED | Browser rejection assertion |
 | Size-limit test | AUTHORED | Browser File API |
-| Privacy-safe test report | AUTHORED | No save root or extractor values rendered |
-| GitHub Actions workflow | AUTHORED | CI only |
-| Real Chromium execution | PENDING | Awaiting first workflow run |
+| Privacy-safe test report | PASSED | Artifact 15829714674; synthetic-only, sanitized summary |
+| GitHub Actions workflow | PASSED | Run 47316096324; CI only |
+| Real Chromium execution | PASSED | Run 47316096324; headless Chromium via Playwright |
 | ChatGPT upload runtime | NOT TESTED / OUT OF SCOPE | Separate future authorization required |
 | Semantic/game-version compatibility | UNVERIFIED | Separate SJI validation gate |
+
+## CI evidence — 2026-12-04
+
+- Run 47316096324: SUCCESS.
+- Chromium loaded and executed the ESM bundle via the local static HTML test page.
+- All seven extractors ran. Return kinds on the minimal synthetic fixture: Workshop object, Modules null (no module inventory in the fixture), Cards object, Labs object, Perks object, Relics object, Battle History array.
+- Invalid JSON, unsupported binary/private-save input, size limit, and no uncaught browser errors: PASSED.
+- Artifact 15829714674: 989,048 bytes, 14-day retention.
 
 ## Next actions
 

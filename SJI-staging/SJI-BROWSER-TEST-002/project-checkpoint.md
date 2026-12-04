@@ -1,7 +1,7 @@
 # SJI Browser Test 002 — Project Checkpoint
 
 - **Task:** SJI-BROWSER-TEST-002
-- **Status:** IMPLEMENTED IN SOURCE — CHROMIUM CI PENDING
+- **Status:** REAL CHROMIUM TEST PASSED — CHATGPT RUNTIME UNVERIFIED
 - **Branch:** TestAccount
 - **Folder:** SJI-staging/SJI-BROWSER-TEST-002
 - **Authorization:** Project Owner approval received on 2026-12-04 ("Oke")
@@ -29,6 +29,15 @@ Run the existing browser-target bundle in real Chromium using synthetic JSON onl
 - TowerSDK fork or source modifications.
 - Semantic/game-version compatibility validation.
 - Changes to any branch other than TestAccount.
+
+## CI verification — 2026-12-04
+
+- Run: [47316096324](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47316096324) — SUCCESS.
+- Chromium loaded the browser ESM bundle from a local file URL.
+- Browser file input exercised all seven extractors without uncaught exceptions.
+- Synthetic return kinds: Workshop object; Modules null (expected for fixture without module inventory); Cards object; Labs object; Perks object; Relics object; Battle History array.
+- Malformed JSON, unsupported binary/private-save input, size limit, and no uncaught browser errors: all PASSED.
+- Artifact: SJI-real-browser-test-002, ID 15829714674, 989,048 bytes, 14-day retention.
 
 ## Acceptance gate
 
