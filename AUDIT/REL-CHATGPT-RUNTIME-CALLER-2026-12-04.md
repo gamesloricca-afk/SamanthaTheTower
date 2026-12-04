@@ -134,3 +134,15 @@ If the target GPT has only GitHub search/read actions, this Node module cannot b
 - REL Node reference caller: IMPLEMENTED; CI validation of the latest integration extension pending at report creation.
 - ChatGPT/GitHub plugin direct caller: NOT VERIFIED / BLOCKED.
 - Samantha remains **NOT OPERATIONAL** under MasterPrompt end-to-end acceptance criteria.
+
+## 10. Final CI and post-write verification — 2026-12-04
+
+- Second workflow run: `47246206622`, job `144750001636`, conclusion **SUCCESS**.
+- Exact TestAccount code commit checked out: `0d884be1f02536ebfd01dbf5d3093fb734335526`.
+- Exact pinned GKB source checked out: `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- Node/npm: Node `24.22.3`, npm `11.19.1`.
+- Unit suite: **17 passed / 0 failed / 0 skipped**.
+- GKB integration suite: **4 passed / 0 failed / 0 skipped**. The fourth test confirms the revision-aware caller invokes REL through the actual GKB canonical-search module with synthetic canonical fixture records.
+- This validates the Node reference caller and module integration in CI. It does not validate a live GitHub HEAD resolver/checkout loader, direct ChatGPT plugin execution, persistent cross-turn state, or full-corpus performance.
+- TestAccount compare from preflight HEAD `eb172a97505521cdb3755949e91fd0bb140945e4` to final HEAD `0d884be1f02536ebfd01dbf5d3093fb734335526` is recorded separately after post-write ref verification; the implementation changes are confined to REL staging files.
+- Direct ChatGPT/GitHub plugin invocation remains **NOT VERIFIED / BLOCKED**; no production configuration surface was changed.
