@@ -368,3 +368,13 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Confirmed the current session cannot inspect the private Samantha GPT Builder configuration; no evidence that an action is already configured.
 - No GPT configuration, TestAccount, GKB, or external runtime service was changed/deployed.
 - Full assessment: `AUDIT/GPT-REL-ACTION-SURFACE-ASSESSMENT-2026-12-04.md`.
+
+
+## 2026-12-04 — Branch retirement post-verification
+
+- User removed the 29 approved non-target branch refs via PowerShell; all 29 DELETE requests reported success.
+- Fresh GitHub branch inventory contains exactly seven permanent branches: `main`, `GKB`, `AUDIT`, `SDE`, `SJI`, `SOP`, `TestAccount`.
+- The TestAccount preservation manifest remains accessible. Archive anchor `527b9e8811d6e55b49737956e78c460a7e396e3a) remains reachable from TestAccount HEAD, and all 29 source tips were individually verified reachable from that anchor.
+- No source files, canonical GKB data, SJI account data, merge state, or CI configuration were changed by branch deletion.
+- PR/workflow/deployment/external references remain unknown; no new CI was run.
+- Detailed report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
