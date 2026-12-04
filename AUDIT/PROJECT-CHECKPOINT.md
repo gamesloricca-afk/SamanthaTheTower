@@ -566,3 +566,16 @@ Immediately before this final three-file audit-log refresh:
 - **Scope of this update:** AUDIT documentation only. No GKB, REL, SJI, SDE, SOP, TestAccount, ChatGPT configuration, plugin configuration, code, tests, CI, PR, merge, or deployment changes.
 - **Status:** design clarification accepted and recorded; implementation, tool configuration, and end-to-end operation remain **UNVERIFIED / NOT IMPLEMENTED**. Samantha remains **NOT OPERATIONAL** pending MasterPrompt acceptance evidence.
 - **Next:** inspect the actual intended ChatGPT/Git plugin configuration if implementation is requested; verify repository access and web-search availability within Samantha's configuration before claiming the fallback works end-to-end.
+
+## REL Staging checkpoint — 2026-12-04
+
+- **Task ID:** `REL-STAGING-TESTACCOUNT-2026-12-04`
+- **Status:** PARTIAL.
+- **Implementation branch:** `TestAccount`; latest HEAD at checkpoint: `d4a8f57ecb75580fee8a4e1c8c69cb232dd749a6`.
+- **Reporting branch:** `AUDIT`; implementation report commit: `ee297df0b35aba7d453e4ad65ae27dad984ed6a8`.
+- **Completed:** REL staging BFS core; multi-seed and incoming/outgoing/both; depth 3 default and max 3; max 50 claims including seeds; dedup/cycle protection; full record cloning; conflict-group inclusion without winner selection; missing/malformed/truncation reporting; test suite; isolated package; dedicated CI workflow; staging README.
+- **CI evidence:** run `47243828685` on initial implementation commit `cbf69e3474198b09ee50ae96f3cadd36b8263850` completed successfully. Follow-up run `47243980405` was in progress when checked; latest README commit triggered another run. Verify latest-head CI before closing validation.
+- **Integration boundary:** `TestAccount` has no GKB directory. Current GKB canonical search is on separate branch `GKB`; no ready-made adapter implementing REL provider methods was verified. Synthetic provider tests do not prove live integration.
+- **Restrictions preserved:** GKB unchanged; no canonical writes/publishing; no merge, PR, or deployment.
+- **Next:** verify latest CI; then design/implement GKB-backed read-only provider after confirming API compatibility; add integration tests; reconcile stale depth-default documentation under separate controlled scope.
+- **Report:** `AUDIT/REL-STAGING-IMPLEMENTATION-2026-12-04.md`.
