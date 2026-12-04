@@ -1337,3 +1337,7 @@ Owner authorization received for README alignment across all seven branches and 
 - **Validation boundary:** documentation update only. No parser, adapter, schema, fixture, workflow, player JSON, canonical GKB, or other branch changed. No code CI rerun. Current parser/adapter conformance is not established.
 - **Next:** validate UO-11 using synthetic/non-sensitive cases, then read the player's JSON once under the new contract and document full/partial coverage, mapping gaps, and reader limitations.
 - **Status:** contract documentation recorded; implementation and end-to-end acceptance remain unverified; Samantha remains NOT OPERATIONAL.
+
+
+- **Post-review correction:** the contract's illustrative verified mapping is explicitly generic (not a claim about a specific GRE identifier); the candidate module-rarity example now preserves the exact GRE spelling `Ancestral2`.
+- **Final documentation commits:** contract example correction `249b8cd337d99417cfa3227f29f5966fb25fbe2a`; design status alignment `be9abb39c9a15ca06ad103e724da70607bf59b50`.
