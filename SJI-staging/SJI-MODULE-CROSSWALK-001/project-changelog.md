@@ -141,3 +141,14 @@ The SJI staging workflow run 47365102313 included the existing Validate existing
 - Verified eight positional slots, empty positions, duplicate-label diagnostics, unknown ID fallback, category mismatch, and canonical display values.
 - Existing player-save validation step was SKIPPED; this task used only the synthetic fixture.
 - Disposition: **SYNTHETIC PREVIEW PARITY PASS**. Actual-save parity, full save-reader parity, runtime integration, and game-version compatibility remain unverified.
+
+
+## 2026-12-04 — One-time tr3.json actual-save parity
+
+- Used the single explicitly authorized player-save fixture `fixtures/player-saves/tr3.json`, read-only.
+- Workflow [47370315531](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47370315531) succeeded.
+- TowerSDK 0.14.1 `decodeModuleSubstats()` oracle matched the Python typed Module Effects output for all detected primary/Assist slots in the selected input.
+- 28 crosswalk unit tests and the existing synthetic parser/Module Effects checks passed.
+- No raw player values, identifiers, or effect data were printed or uploaded; oracle JSON remained in runner temporary storage.
+- Removed the one-time workflow hook after the successful run.
+- Result is limited to Module Effects preview parity for tr3.json; it does not establish full save-reader parity, other-save compatibility, game-version compatibility, or ChatGPT runtime.
