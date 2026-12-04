@@ -1,0 +1,241 @@
+"""Typed, conservative Modules extraction aligned to TowerSDK 0.14.1 source."""
+from __future__ import annotations
+
+import json
+import math
+from pathlib import Path
+from typing import Any
+
+from tower_sdk_compat import coerce_save_number, read_save_list_items
+
+SDK_VERSION = "0.14.1"
+CATEGORIES = ("Cannon", "Armor", "Generator", "Core")
+RARITIES = (
+    "Common", "Rare", "Rare +", "Epic", "Epic +", "Legendary",
+    "Legendary +", "Mythic", "Mythic +", "Ancestral", "Ancestral 1",
+    "Ancestral 2", "Ancestral 3", "Ancestral 4", "Ancestral 5",
+)
+ASSIST_TYPE_TO_CATEGORY = {0: "Cannon", 1: "Armor", 2: "Generator", 3: "Core"}
+ASSIST_SLOT_KEYS = {0: "assist:Cannon", 1: "assist:Armor", 2: "assist:Generator", 3: "assist:Core"}
+PRIMARY_SLOT_KEYS = tuple(f"primary:{category}" for category in CATEGORIES)
+
+
+def _load_catalog() -> dict[int, dict[str, Any]]:
+    path = Path(__file__).with_name("module_catalog.json")
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    return {int(row["infoIndex"]): row for row in payload["modules"]}
+
+
+MODULE_CATALOG = _load_catalog()
+
+
+def _enum_number(raw: Any) -> int | None:
+    if isinstance(raw, dict) and "value__" in raw:
+        raw = raw["value__"]
+    number = coerce_save_number(raw)
+    if number is None or not math.isfinite(number):
+        return None
+    return math.floor(number)
+
+
+def _boolean(raw: Any) -> bool:
+    if isinstance(raw, bool):
+        return raw
+    return coerce_save_number(raw) == 1
+
+
+def _rarity(raw: Any) -> tuple[int | None, str | None]:
+    enum = _enum_number(raw)
+    if enum is None or enum <= 0 or enum > len(RARITIES):
+        return enum, None
+    return enum, RARITIES[enum - 1]
+
+
+def _read_item(raw: Any) -> dict[str, Any]:
+    if not isinstance(raw, dict):
+        raw = {}
+    info_index = _enum_number(raw.get("infoIndex"))
+    rarity_enum, rarity_label = _rarity(raw.get("currentRarity"))
+    effects_raw = raw.get("effects")
+    effects = [(_enum_number(value) or 0) for value in effects_raw] if isinstance(effects_raw, list) else []
+    locks_raw = raw.get("effectLocked")
+    locks = [_boolean(value) for value in locks_raw] if isinstance(locks_raw, list) else []
+    identity = MODULE_CATALOG.get(info_index) if info_index is not None else None
+    return {
+        "infoIndex": info_index,
+        "identity": identity,
+        "category": identity["category"] if identity else None,
+        "moduleName": identity["name"] if identity else None,
+        "initials": identity["initials"] if identity else None,
+        "level": _enum_number(raw.get("level")),
+        "rarityEnum": rarity_enum,
+        "rarity": rarity_label,
+        "effects": effects,
+        "effectLocked": locks,
+        "guid": raw.get("guid") if isinstance(raw.get("guid"), str) and raw["guid"].strip() else None,
+        "rerollCounter": _enum_number(raw.get("rerollCounter")),
+        "shardsSpent": _enum_number(raw.get("shardsSpent")),
+        # The upstream SDK warns that Int64 values can lose precision after save decoding.
+        "coinsSpent": raw.get("coinsSpent"),
+        "isNew": _boolean(raw.get("isNew")),
+        "favorite": _boolean(raw.get("favorite")),
+    }
+
+
+def _migrated_primary_level(root: dict[str, Any], slot_index: int, item_level: int | None) -> int | None:
+    if "hasMigratedModuleLevelsToSlots" in root and not _boolean(root["hasMigratedModuleLevelsToSlots"]):
+        return item_level
+    levels = root.get("slotLevels")
+    if not isinstance(levels, list) or slot_index >= len(levels):
+        return item_level
+    raw_level = levels[slot_index]
+    if "hasMigratedModuleLevelsToSlots" not in root:
+        if not isinstance(raw_level, int) or isinstance(raw_level, bool) or raw_level <= 0:
+            return item_level
+    level = _enum_number(raw_level)
+    return level if level is not None and level >= 0 else item_level
+
+
+def _migrated_assist_level(root: dict[str, Any], slot: dict[str, Any], item_level: int | None) -> int | None:
+    if "hasMigratedModuleLevelsToSlots" in root and not _boolean(root["hasMigratedModuleLevelsToSlots"]):
+        return item_level
+    raw_level = slot.get("level")
+    if "hasMigratedModuleLevelsToSlots" not in root:
+        if not isinstance(raw_level, int) or isinstance(raw_level, bool) or raw_level <= 0:
+            return item_level
+    level = _enum_number(raw_level)
+    return level if level is not None and level >= 0 else item_level
+
+
+def _slot_record(raw: Any, *, slot_key: str, role: str, category: str,
+                 root: dict[str, Any], slot_index: int | None = None) -> dict[str, Any]:
+    item = _read_item(raw)
+    level = (_migrated_primary_level(root, slot_index, item["level"])
+             if role == "primary" and slot_index is not None else item["level"])
+    return {
+        "slotKey": slot_key, "role": role, "category": category,
+        "level": level, **{key: value for key, value in item.items() if key != "level"},
+        "assistUniqueEffectUpgradeLevel": None,
+        "assistSlotUniqueRarity": None,
+        "effectiveUniqueRarity": None,
+    }
+
+
+def extract_modules(root: dict[str, Any]) -> dict[str, Any] | None:
+    """Return typed Modules observations, preserving unknown inventory rows and warnings."""
+    if not isinstance(root, dict):
+        return None
+    warnings: list[str] = []
+    shards = {
+        "cannon": coerce_save_number(root.get("moduleCannonShards")),
+        "armor": coerce_save_number(root.get("moduleArmorShards")),
+        "generator": coerce_save_number(root.get("moduleGeneratorShards")),
+        "core": coerce_save_number(root.get("moduleCoreShards")),
+        "rerollCurrency": coerce_save_number(root.get("moduleRerollCurrency")),
+        "tickets": coerce_save_number(root.get("moduleTickets")),
+        "autoShatter": _boolean(root.get("moduleAutoShatter")),
+        "autoShatterRare": _boolean(root.get("moduleAutoShatterRare")),
+    }
+    equipped: list[dict[str, Any]] = []
+
+    primary = root.get("moduleEquipped")
+    if isinstance(primary, list):
+        for index, raw in enumerate(primary):
+            if index >= len(CATEGORIES):
+                warnings.append(f"moduleEquipped[{index}] has no mapped primary slot.")
+                continue
+            category = CATEGORIES[index]
+            item = _slot_record(raw, slot_key=PRIMARY_SLOT_KEYS[index], role="primary",
+                                category=category, root=root, slot_index=index)
+            if item["infoIndex"] is not None and item["identity"] is None:
+                warnings.append(f"Unknown module infoIndex {item['infoIndex']} in primary {category}.")
+            if item["identity"] and item["category"] != category:
+                warnings.append(f"infoIndex {item['infoIndex']} ({item['moduleName']}) category "
+                                f"{item['category']} does not match expected primary {category}.")
+            equipped.append(item)
+    else:
+        warnings.append("moduleEquipped array missing from save.")
+
+    assists = root.get("assistModuleSlots")
+    if isinstance(assists, list):
+        for index, raw in enumerate(assists):
+            if not isinstance(raw, dict):
+                warnings.append(f"assistModuleSlots[{index}] is not an object.")
+                continue
+            type_value = _enum_number(raw.get("type"))
+            category = ASSIST_TYPE_TO_CATEGORY.get(type_value)
+            slot_key = ASSIST_SLOT_KEYS.get(type_value)
+            if category is None or slot_key is None:
+                warnings.append(f"assistModuleSlots[{index}] has unknown type {type_value}.")
+                continue
+            item = _slot_record(raw.get("equippedModule"), slot_key=slot_key, role="assist",
+                                category=category, root=root)
+            item["level"] = _migrated_assist_level(root, raw, item["level"])
+            if item["infoIndex"] is not None and item["identity"] is None:
+                warnings.append(f"Unknown module infoIndex {item['infoIndex']} in assist {category}.")
+            if item["identity"] and item["category"] != category:
+                warnings.append(f"infoIndex {item['infoIndex']} ({item['moduleName']}) category "
+                                f"{item['category']} does not match assist type {category}.")
+            raw_upgrade = _enum_number(raw.get("uniqueEffectEfficiencyLevel"))
+            if raw_upgrade is not None and 0 <= raw_upgrade <= 3:
+                item["assistUniqueEffectUpgradeLevel"] = raw_upgrade
+                ladder = ("Epic", "Legendary", "Mythic", "Ancestral")
+                item["assistSlotUniqueRarity"] = ladder[raw_upgrade]
+                if item["rarity"] and item["rarity"].split(" ")[0] in ladder:
+                    module_rung = ladder.index(item["rarity"].split(" ")[0])
+                    item["effectiveUniqueRarity"] = ladder[min(raw_upgrade, module_rung)]
+            equipped.append(item)
+    else:
+        warnings.append("assistModuleSlots array missing from save.")
+
+    inventory_raw = read_save_list_items(root.get("inventory"))
+    inventory_observations: list[dict[str, Any]] = []
+    inventory: list[dict[str, Any]] = []
+    skipped_unknown = 0
+    for record_index, raw in enumerate(inventory_raw):
+        item = _read_item(raw)
+        known = item["identity"] is not None and item["category"] is not None
+        owned = known and item["rarity"] is not None and (
+            (item["level"] or 0) > 0 or any(effect > 0 for effect in item["effects"])
+        )
+        reason = None
+        if not known:
+            reason = "UNKNOWN_INFO_INDEX_OR_IDENTITY"
+            if item["infoIndex"] is not None and item["infoIndex"] > 0:
+                skipped_unknown += 1
+        elif item["rarity"] is None:
+            reason = "RARITY_MISSING_OR_UNSUPPORTED"
+        elif not owned:
+            reason = "DOES_NOT_MEET_SDK_OWNED_ITEM_FILTER"
+        inventory_observations.append({
+            "recordIndex": record_index, **item,
+            "sdkOwnedItemEligible": bool(owned), "classificationReason": reason
+        })
+        if owned:
+            inventory.append({"recordIndex": record_index, **item})
+    if skipped_unknown:
+        warnings.append(f"Skipped {skipped_unknown} inventory modules with unknown infoIndex.")
+
+    has_data = bool(equipped or inventory or any(
+        shards[key] is not None for key in ("cannon", "armor", "generator", "core")
+    ))
+    if not has_data:
+        return None
+    if any(item["infoIndex"] is not None and item["infoIndex"] > 0 and
+           not (item["level"] is not None and item["level"] > 0) for item in equipped) or (
+           inventory and not any(item["infoIndex"] is not None and item["infoIndex"] > 0 and
+                                 item["level"] is not None and item["level"] > 0 for item in equipped)):
+        warnings.append("This file does not include all current module slot levels. Existing module progress "
+                        "will be kept for missing levels.")
+    return {
+        "sdkReference": {"version": SDK_VERSION, "sourceCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"},
+        "status": {"typedExtraction": "PYTHON_TYPED_MODULES_COMPAT_EXTRACTOR",
+                   "effectLabelDecoding": "NOT_IMPLEMENTED",
+                   "gameVersionCompatibility": "UNVERIFIED",
+                   "sourceAuthority": "SUPPORTING_ONLY",
+                   "decisionAuthority": "PLAYER_DECLARATION"},
+        "shards": shards, "equipped": equipped, "inventory": inventory,
+        "inventoryObservations": inventory_observations, "warnings": warnings,
+        "catalogCoverage": {"namedModuleIdentities": len(MODULE_CATALOG),
+                            "catalogRowsIncludingEmpty": 53, "knownMissingIndices": [49]},
+    }
