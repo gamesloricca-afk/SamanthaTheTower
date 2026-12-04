@@ -150,10 +150,11 @@ def _decode_effects(effects: list[int | float | None], locks: list[bool], catego
         if row is None:
             decoded.append({
                 "slotIndex": slot_index, "effectId": effect_id,
-                "label": f"Unknown Effect {effect_id}", "rarity": "Unknown",
+                "label": f"Unknown Effect {effect_id}", "tier": "Unknown", "rarity": "Common",
                 "rarityValue": 0, "moduleType": 0, "benefitType": 0,
                 "clusterIndex": -1, "benefitValue": 0, "displayValue": None,
-                "targetSubstatId": None, "locked": locked,
+                "targetSubstatId": _target_substat_id(category, f"Unknown Effect {effect_id}") if category else None,
+                "locked": locked,
                 "category": None, "error": "Effect ID not in module effects table",
                 "decodeStatus": "UNKNOWN_EFFECT_ID",
             })
@@ -164,7 +165,7 @@ def _decode_effects(effects: list[int | float | None], locks: list[bool], catego
         label = row["label"]
         decoded.append({
             "slotIndex": slot_index, "effectId": effect_id, "label": label,
-            "rarity": row["rarity"], "rarityValue": rarity_values.get(row["rarity"], 0),
+            "tier": row["rarity"], "rarity": row["rarity"], "rarityValue": rarity_values.get(row["rarity"], 0),
             "moduleType": module_types.get(row["category"], 0),
             "benefitType": row["benefitType"],
             "clusterIndex": row["clusterIndex"], "benefitValue": row["benefit"],
