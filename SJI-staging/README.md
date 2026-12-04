@@ -38,3 +38,7 @@ The parser returns protocol statuses: `VALID`, `VALID_WITH_WARNINGS`, `PARTIALLY
 ## Source provenance
 
 The schema snapshot was derived from `TestAccount/schemas/Samantha_UAP_Manifest.json` blob `e893bb3cd3ea1084cbd02381154620a88b6a9aa9`, manifest version `1.0.0-draft`. Its evidence status is retained; fixture file names and player save contents are intentionally excluded.
+
+## Validation note (2026-12-04)
+
+A local Node.js v22.16.0 harness reported 12 passed / 0 failed using a reduced manifest projection. Separately, the exact committed parser source was exercised against the complete 437-field committed schema snapshot and synthetic fixture: five grouped checks passed and no present-field structural errors were found. GitHub Actions CI was not run. Run `npm test` from this folder in Node 20+ for a direct repository-folder execution before treating the test suite as independently verified.
