@@ -882,3 +882,8 @@ Immediately before this final three-file audit-log refresh:
 - Post-write branch HEADs: GKB `415de816ba6576ff4477ffdc97abfe77b5e3bd97`; SDE `5628d8c901474064938a82d481e4ba6a6716f3cb`; SJI `cfebd473875a680b94a1164e8cd8b40531ae9c58`; SOP `9a95db591c213fa87c9e2903ba6ac4844831fbd5`. AUDIT report commit `bb59a37ebb1ec61205ecaf2a943684bccec9c9f5`.
 - **Status:** cleanup verified; GKB2 retained; no new D17 publication required. Full 55-record payload comparison and GKB CI/tests were not run. See REC-GKB-003 report.
 - **Next:** preserve GKB structure; proceed to final REC-GKB-002 migration register with remaining decisions/limitations explicit. REC-GKB-001 remains pending.
+
+
+### REC-GKB-003 — branch movement observed after cleanup verification
+
+The final scan observed independent Owner-authored commits on TestAccount (`9fc8583e1ae4983278da80d3bd765f288e448b25`, SJI-STAGING-001 local validation note) and main (`272b183fdf7f40b17d26cf5d089c712dc81b0d0a`, SJI-STAGING-001 exact-source validation note). Neither branch was written by REC-GKB-003; root README/GKB2 path findings remained unchanged. Final AUDIT HEAD is `ab70230f9eeeb678b603e617400bf905afad8496`.
