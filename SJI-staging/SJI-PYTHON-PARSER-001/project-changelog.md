@@ -37,3 +37,10 @@
 ## Remaining limits
 
 Full typed parity for Workshop, Modules, Cards, Labs, Perks, and Relics is not implemented. The seven domain outputs remain raw observations (Battle History list lookup is the only typed helper parity tested). ChatGPT upload-to-Python runtime/handoff and game-version semantic compatibility remain unverified.
+
+
+## 2026-12-04 — Sibling Module Effects crosswalk status correction
+
+- Recorded that the separate SJI-MODULE-CROSSWALK-001 task now implements the eight-position preview decoder, explicit empty slots, canonical display formatter, and synthetic TowerSDK oracle harness.
+- Clarified that this base reader remains raw-only for Module observations and has no implicit typed extractor integration.
+- Test execution and ChatGPT upload runtime remain pending/unverified.
