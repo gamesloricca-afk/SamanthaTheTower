@@ -623,3 +623,16 @@ No non-AUDIT implementation is authorized by this record. Samantha remains NOT O
 Detailed bounded plan: `AUDIT/SDE-V3-IMPLEMENTATION-PLAN-2026-12-04.md`.
 
 No non-AUDIT implementation is authorized by this plan. Samantha remains NOT OPERATIONAL.
+
+
+### SDE-V3-IMPLEMENTATION-EXECUTION-007 — Owner authorization recorded (2026-12-04)
+
+| Item | Status | Evidence / boundary |
+|---|---|---|
+| Confirm v2.0.0 baseline | APPROVED | SDE pre-hardening commit `5bae96a6a14469669112735ae25f3eb4a6ab1141` |
+| Implement SDE v2/v3 contracts and dispatch | AUTHORIZED / IN PROGRESS | Exact files and tests in approved plan |
+| Migrate synthetic REC-INT-001 fixture and pin v3 schema | AUTHORIZED / PENDING SDE final blob | Keep v2 snapshot; retain unknown SJI fact; register SJI unverified source |
+| Run SDE + REC-INT-001 CI | AUTHORIZED / PENDING IMPLEMENTATION | Existing workflows and path filters |
+| Policy/result changes | OUT OF SCOPE | Keep policyVersion 2.0.0 and result contract v2.0.0 |
+| Other modules / genuine player data | OUT OF SCOPE | No GKB/SJI/REL/SOP changes or player-save access |
+
