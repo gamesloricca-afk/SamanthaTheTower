@@ -145,3 +145,13 @@ The controlling detailed design is AUDIT/SAMANTHA-USER-OPERATING-MODES-AND-JSON-
 - No server, backend, REST host, database, object storage, or third runtime is introduced.
 
 **Acceptance status:** design requirements recorded; prompt startup, public-search fallback, upload-to-SDK handoff, native UAP field validation, and GitHub negative-write behavior remain subject to end-to-end tests. No operational acceptance is implied.
+
+
+### 12. UAP presentation contract (2026-12-05)
+
+The mandatory UAP presentation rules are defined in `AUDIT/UAP-OUTPUT-PRESENTATION-CONTRACT-2026-12-05.md` and apply to the user-facing account report:
+
+- Reuse existing TestAccount/GRE labels with explicit mapping status and source provenance; do not duplicate the catalogue or present decoded candidates as verified.
+- Present readable labels and Indonesian-locale numeric formatting while preserving raw values, source strings, units, and field states.
+- Show only sections supported by inspected data and disclose reader method, coverage, warnings, and unmapped identifiers.
+- This is a report contract, not proof that the current reader or adapter implements it. UAP output conformance requires separate validation.
