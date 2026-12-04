@@ -1,0 +1,37 @@
+name: SJI - Python TowerSDK Compatibility Reader 001
+on:
+  workflow_dispatch:
+  push:
+    branches: [TestAccount]
+    paths:
+      - ".github/workflows/sji-python-parser-001.yml"
+      - "SJI-staging/SJI-PYTHON-PARSER-001/**"
+permissions:
+  contents: read
+jobs:
+  python-sdk-parity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - name: Install pinned TowerSDK oracle
+        working-directory: SJI-staging/SJI-PYTHON-PARSER-001
+        run: npm install --ignore-scripts --no-audit --no-fund --package-lock=false
+      - name: Python synthetic unit tests
+        working-directory: SJI-staging/SJI-PYTHON-PARSER-001
+        run: python -m unittest discover -s tests -v
+      - name: Generate sanitized synthetic SDK oracle
+        working-directory: SJI-staging/SJI-PYTHON-PARSER-001
+        run: node sdk-oracle.mjs fixtures/synthetic-tool-export.json "$RUNNER_TEMP/sdk-oracle.json"
+      - name: Compare Python and SDK behavior
+        working-directory: SJI-staging/SJI-PYTHON-PARSER-001
+        run: python parity_test.py fixtures/synthetic-tool-export.json "$RUNNER_TEMP/sdk-oracle.json"

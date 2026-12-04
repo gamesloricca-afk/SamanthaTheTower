@@ -26,7 +26,7 @@ The approved target flow for player save uploads is:
 | **Current approved ChatGPT-native and SDK ingestion design** | [SJI ChatGPT-Native Operational Design](SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md) |
 | **Authorized browser bundle prototype** | [SJI Browser Bundle Prototype 001](SJI-BROWSER-BUNDLE-001/README.md) |
 | **Real Chromium browser verification** | [SJI Browser Test 002](SJI-BROWSER-TEST-002/README.md) |
-| **Direct upstream browser decoder API test** | [SJI Browser Test 003](SJI-BROWSER-TEST-003/README.md) |
+| **Direct upstream browser decoder API test** | [SJI Browser Test 003](SJI-BROWSER-TEST-003/README.md) |\n| **Python TowerSDK-compatible JSON reader prototype** | [SJI Python Parser 001](SJI-PYTHON-PARSER-001/README.md) |
 | Current progress and workstream status | [Project Progress](project-progress.md) |
 | Latest checkpoint and next actions | [Project Checkpoint](project-checkpoint.md) |
 | Change history | [Project Changelog](project-changelog.md) |
@@ -84,3 +84,4 @@ Successful syntax parsing, structural checks, synthetic tests, or CI do not esta
 - Decoder root parity and all seven extractor outputs matched on synthetic data; malformed and unsupported binary/private-save inputs were rejected.
 - Artifact `SJI-browser-public-api-test-003`, ID `15833810494`.
 - This confirms the upstream browser decoder is usable in the tested browser build; it does not confirm ChatGPT upload runtime or semantic game-version compatibility. No fork is required for the tested browser-decoding need.
+\n\n## 2026-12-04 — SJI-PYTHON-PARSER-001 initial implementation\n\n- Authorized Python compatibility-reader prototype added under this existing TestAccount staging area.\n- Mirrors the public TowerSDK 0.14.1 Tool Export JSON ingestion contract and records raw observations for seven account domains.\n- Typed parity for all seven SDK extractors is not implemented; raw observations must not be described as SDK extraction.\n- Synthetic-only tests and pinned SDK-oracle parity CI added; validation pending.\n- No personal player save data used. GitHub Actions remains CI only; ChatGPT upload runtime is not proven.\n
