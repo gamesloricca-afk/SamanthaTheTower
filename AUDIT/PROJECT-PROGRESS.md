@@ -839,3 +839,17 @@ Post-validation refresh observed TestAccount HEAD 9e48740aa5e0ba52a1fff2b5a018e7
 - **Git compare:** from pre-write HEAD `7b7e140708c8bba92d12023e672abfcf4a43aecd`, 28 changed paths (27 modified + 1 added), all inside AUDIT.
 - **Validation:** recursive AUDIT tree verified at 28 files; Git compare verified 27 modified files plus 1 new decision file; key governing files were re-fetched. No code tests/CI run (documentation-only).
 - **Scope integrity:** no code, schema, canonical knowledge, player account data, non-AUDIT branch, connector/GPT settings, permissions, hosting, deployment, PR, or merge changes.
+
+
+## 2026-12-04 — SAM-REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04
+
+- **Authorization:** Owner approved report-only updates on AUDIT; no implementation or non-AUDIT writes.
+- **Pre-write branch baselines:** AUDIT `c0c8db696f82b73cec8e3a70c5c431ea30b545ab`; TestAccount `831b4429fcfe6c5f37a343be4b655cefad2aa977`; GKB `370a6787a59e64b268652eaf836f643152d56ada`; SJI `cfebd473875a680b94a1164e8cd8b40531ae9c58`.
+- Re-read full MasterPrompt (blob `13baf42d6679127b06f9f94e4ccd41e96bb5fae7`) and refreshed project checkpoint, progress, changelog, decision log, REL reports, SJI protocol, parser, registry, test report, and current branch comparisons.
+- TestAccount has one new commit since prior audit baseline; only new file is the 228-line SJI ChatGPT-native operational design draft. It is not an approved implementation.
+- REL: staging implementation and CI verified on exact tested SHA `f5cf9d634a7186cf348a94d511f77db4b6625ea3`; workflow `47284690991` passed 31 unit + 4 integration tests. No later REL path changes. ChatGPT execution and full-corpus traversal remain unsupported/unverified.
+- SJI: staging structural validation only. Workflow `47291399309` job rechecked SUCCESS; expanded test report records 10 tests and 4 fixture structural results with warnings. Semantic compatibility and ChatGPT-native interaction tests remain incomplete.
+- Recorded two unresolved SJI conflicts: (1) protocol requires explicit confirmation for a newer manual correction while parser and draft automatically prioritize the latest declaration; (2) staging README says no real player saves are used, while SJI-STAGING-002 README describes existing saves as sensitive inputs. Four fixture contents were not opened; their classification remains UNKNOWN.
+- **Report:** `AUDIT/REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04.md`.
+- **Status:** report and tracking update in progress; documentation-only validation required. Samantha remains NOT OPERATIONAL.
+- **Next:** obtain Owner classification of the four public fixtures; obtain Owner disposition for the manual/JSON authority conflict; design and run synthetic ChatGPT-native REL/SJI scenarios within the two-environment boundary.
