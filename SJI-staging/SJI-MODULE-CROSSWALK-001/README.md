@@ -124,3 +124,7 @@ See [Negative Test Matrix](NEGATIVE-TEST-MATRIX-2026-12-04.md), section 11, for 
 ## 2026-12-04 — SDK normalization correction
 
 A closer read of the pinned SDK save reader confirms that each Effects entry is normalized as coerceSaveNumber(value) ?? 0. The Python extractor now matches that normalized Effects array while also retaining the original input as effectsRaw. This preserves malformed source evidence without diverging from the SDK's normalized save-reader result. The earlier staging note that malformed values should remain null in the normalized effects array is superseded.
+
+## 2026-12-04 — Unknown-effect save API nuance
+
+The pinned SDK distinguishes the lower-level single-effect decoder from the save-substat projection. The lower-level tier is Unknown, while decodeModuleSaveEffect() normalizes that tier through asRarity() to Common. decodeModuleSaveSubstats() also generates a targetSubstatId from the fallback label. The Python decoded record now preserves both tier=Unknown and rarity=Common, and generates the same category-prefixed fallback slug when the module category is known. This supersedes the earlier note that unknown-effect rarity should be "Unknown" in the save-substat output.
