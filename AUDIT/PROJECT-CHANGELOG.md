@@ -487,3 +487,8 @@ Enumerated all seven branches and identified the main origin-schema workflow and
 - Removed byte-identical lowercase `readme.md` copies from GKB, SDE, SJI, and SOP; verified all seven branch trees after writes. Kept main/AUDIT README variants because their contents differ. Kept non-empty GKB2 artifacts on main/AUDIT/GKB.
 - No Domain 17 claims republished: the 55 approved IDs in the union of batches 05/06/07 already exist in canonical GKB Domain 17. Existing Thorns 30%/60% conflict remains open, both claims retained.
 - No GKB canonical content, tests, CI, migration, merge, or deployment changed. Full payload comparison and GKB CI/tests remain not run.
+
+
+### REC-GKB-003 — final branch-head refresh
+
+Final scan recorded unrelated Owner-authored SJI-STAGING-001 validation-note commits on TestAccount (`9fc8583e1ae4983278da80d3bd765f288e448b25`) and main (`272b183fdf7f40b17d26cf5d089c712dc81b0d0a`). REC-GKB-003 did not write either branch; root README/GKB2 inventory remained unchanged. Final AUDIT HEAD: `ab70230f9eeeb678b603e617400bf905afad8496`.
