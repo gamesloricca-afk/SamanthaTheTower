@@ -44,3 +44,16 @@ Production backend, authentication, database persistence, tenant isolation, live
 - [x] Run validation command against all four existing player fixtures: zero structural errors.
 - [ ] Verify schema registry against authoritative runtime/export evidence.
 - [ ] Implement cross-reference validation after receiving an authoritative UAP field-relationship specification.
+
+
+## Current progress — TowerSDK compatibility and cross references
+- [x] Add version-gated TowerSDK 0.14.1 sidecar adapter in the existing SJI-STAGING-002 folder.
+- [x] Preserve SDK output as supporting-only derived data; do not merge it into player decision values.
+- [x] Keep SDK/game export tuple compatibility explicitly unverified.
+- [x] Implement available manifest cross-reference checks and accurate check counting.
+- [x] Emit warnings when preset target collections are not represented and cannot be safely bounded.
+- [x] Add synthetic adapter and cross-reference regression tests.
+- [ ] Confirm expanded test suite and four-fixture structural validation through GitHub Actions.
+- [ ] Obtain authoritative root collection definitions for Workshop/Cards/Bots preset target ranges before completing those index checks.
+
+Scope remains staging-only. Production runtime integration, tenant isolation, persistence, and semantic/gameplay validation remain out of scope.
