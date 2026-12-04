@@ -1,6 +1,6 @@
 # SJI-PYTHON-PARSER-001 — Project Progress
 
-**Current status:** P0 parity corrections validated against synthetic tests and pinned TowerSDK oracle. Full typed extractor parity and ChatGPT upload runtime remain incomplete.
+**Current status:** P0 parity corrections and four-fixture TowerSDK oracle comparison validated. Full typed extractor parity and ChatGPT upload runtime remain incomplete.
 
 | Workstream | Status | Notes |
 |---|---|---|
@@ -16,24 +16,24 @@
 | Type-aware parity comparator | PASS | Recursive; Boolean distinct from Number |
 | Seven domain observations | IMPLEMENTED — RAW ONLY | Not typed SDK extractor outputs |
 | Python unit tests | PASS | 14/14; Python 3.12.16 |
-| SDK oracle parity | PASS | Normalized root + Battle History live list |
+| SDK oracle parity — synthetic | PASS | Normalized root + Battle History live list |
+| SDK oracle parity — four existing fixtures | PASS | 4/4; root + Battle History live list |
 | ChatGPT upload runtime | NOT TESTED | Code must be made available to active Python session |
 | Full typed extractor parity | NOT IMPLEMENTED | Catalog-heavy behavior remains |
 | Game-version compatibility | UNVERIFIED | Not inferred from parse success |
 
 ## Latest validation — 2026-12-04
 
-- Workflow [47362510718](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47362510718): SUCCESS.
+- Workflow [47363126625](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47363126625): SUCCESS.
 - Python synthetic unit tests: 14 passed, 0 failed.
-- New tests cover huge integer coercion, Boolean-vs-Number separation, integer/decimal JS Number comparison, recursive nested structures, and non-finite/oversized numbers.
-- Pinned thetowersdk 0.14.1 installed successfully.
-- Normalized root parity against SDK readToolExportJson: PASS.
-- Battle History live-list parity against SDK findBattleHistoryItems: PASS.
-- Workflow used only fixtures/synthetic-tool-export.json; no player-save fixture was accessed and no player data was emitted.
+- TowerSDK 0.14.1 oracle parity passed for the synthetic fixture and all four explicitly authorized existing fixtures.
+- For each of the four existing fixtures: normalized root parity PASS; Battle History live-list parity PASS.
+- The run used temporary runner files only. No raw JSON, player values, identifiers, or warning text were printed or uploaded.
+- No repository fixture was modified.
 
 ## Guardrails
-- Synthetic data only. Do not read/use files in fixtures/player-saves/.
-- No raw player data in repository, CI logs, or artifacts.
+- One-time Project Owner authorization (2026-12-04) covers read-only parity validation against the four existing fixtures in fixtures/player-saves/; future use requires separate authorization.
+- No raw player data in repository additions, CI logs, or artifacts.
 - Player-Declared Authority remains decision authority.
 - GitHub Actions is CI only, not Samantha runtime.
 - Raw observations must not be called typed SDK extraction.
@@ -44,7 +44,8 @@
 - [x] Normalized leading BOM handling for string input.
 - [x] Added recursive type-aware JSON oracle comparison and wired it into the parity runner.
 - [x] Added regression tests for huge integers and Boolean-vs-Number comparison.
-- [x] Executed all regression tests and pinned SDK oracle checks successfully in GitHub Actions run 47362510718.
+- [x] Executed all 14 regression tests and pinned SDK oracle checks successfully.
+- [x] Compared the parser with TowerSDK 0.14.1 against all four authorized existing fixtures.
 
 ## Remaining work
 - Full typed extractor parity for Workshop, Modules, Cards, Labs, Perks, and Relics.
