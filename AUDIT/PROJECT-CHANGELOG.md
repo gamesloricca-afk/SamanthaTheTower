@@ -429,3 +429,11 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Updated MasterPrompt, SJI tenant-isolation architecture, SJI backend technical design, decision log, checkpoint, progress, and changelog on AUDIT only.
 - No code, schema, account data, credentials, connector configuration, GitHub permissions, Project settings, tests/CI, non-AUDIT branch, PR, merge, or deployment changed.
 - **Status:** documentation decision recorded; post-write verification pending.
+
+
+### SJI-CLIENT-STORAGE-DECISION-2026-12-04 — post-write verification
+
+- Re-fetched all seven authorized documentation files successfully.
+- Compare from preflight AUDIT HEAD `1965c205f7abb205bb59d74b219239b009a193dc` to post-write HEAD `908e3a34c62a2f04f5e0d6714c83b01d9f960427`: exactly 7 commits ahead / 0 behind and exactly the 7 intended paths changed.
+- Confirmed the policy wording consistently records Client-owned private GitHub as optional, private ChatGPT files as fallback, official Samantha files as Owner-controlled/Client-read-only, and account data excluded from official Samantha GitHub and GKB.
+- Documentation consistency check passed; no tests/CI applicable. No implementation or non-AUDIT branch changed.
