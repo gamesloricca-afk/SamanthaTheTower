@@ -326,3 +326,10 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Documented provider pagination, read-only behavior, complete record preservation, conflict and incoming lookup, and snapshot caching.
 - Logged stale GKB documentation statements about canonical-search field projection; GKB remains unchanged.
 - Full audit: `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
+
+### REL integration follow-up — branch preservation anchor
+
+- Observed TestAccount archive-anchor commit `527b9e8811d6e55b49737956e78c460a7e396e3a` after REL CI.
+- Parent 1 is tested REL commit `d8a47aa...`; compare shows only migration manifest added, with all REL and workflow blobs unchanged.
+- CI run `47244929842` passed on parent code commit. Manifest-only anchor did not trigger workflow path filter; no claim of a CI rerun on the anchor commit.
+- Details recorded in `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
