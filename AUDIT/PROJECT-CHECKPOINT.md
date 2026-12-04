@@ -1325,3 +1325,15 @@ Owner authorization received for README alignment across all seven branches and 
 - **Unknown / not verified:** actual uploaded-file SDK execution and result handoff into ChatGPT; end-to-end native UAP acceptance; all prompt startup/public-search/negative GitHub-write tests; durable cross-session account persistence.
 - **Next:** run UO-01..UO-10 acceptance scenarios in ChatGPT using synthetic/non-sensitive data; investigate TestAccount adapter CI failure separately if authorized; update evidence without claiming runtime capability prematurely.
 - **Status:** documentation alignment completed; end-to-end acceptance pending; Samantha NOT OPERATIONAL.
+
+
+## 2026-12-05 — UAP-OUTPUT-PRESENTATION-001 — contract checkpoint
+
+- **Authorization:** Owner instruction “Oke, perbaiki kontraknya” authorizes the bounded UAP output-contract documentation update on AUDIT only.
+- **Pre-write AUDIT HEAD:** `eb791e42b098287c14eff66e4da4f55e21a9fe58`; branch comparison confirmed identical (0 ahead / 0 behind) before this task.
+- **TestAccount HEAD:** `30ebbda6e38b57b8b4c72b46776c3c773cf7c2a5`; branch comparison confirmed identical to the previously recorded baseline. Existing GRE label docs were re-fetched; no TestAccount write was made.
+- **Contract:** `AUDIT/UAP-OUTPUT-PRESENTATION-CONTRACT-2026-12-05.md` defines label mapping status/provenance, raw/display separation, id-ID numeric formatting, source suffix preservation, units/precision, field-state display, dynamic sections, coverage, and derived-value traceability.
+- **Governance:** MasterPrompt section 2.5, JSON-to-UAP design, distribution UX, decision log, progress, and changelog were aligned. UO-11 added for golden-output validation.
+- **Validation boundary:** documentation update only. No parser, adapter, schema, fixture, workflow, player JSON, canonical GKB, or other branch changed. No code CI rerun. Current parser/adapter conformance is not established.
+- **Next:** validate UO-11 using synthetic/non-sensitive cases, then read the player's JSON once under the new contract and document full/partial coverage, mapping gaps, and reader limitations.
+- **Status:** contract documentation recorded; implementation and end-to-end acceptance remain unverified; Samantha remains NOT OPERATIONAL.
