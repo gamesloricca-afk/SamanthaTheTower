@@ -231,7 +231,12 @@ def _decode_effects(effects: list[int | float | None], locks: list[bool], catego
                 "decodeStatus": "EMPTY_SLOT",
             }
             continue
-        row = MODULE_EFFECT_CATALOG.get(effect_id) if isinstance(effect_id, int) and not isinstance(effect_id, bool) else None
+        effect_key = None
+        if isinstance(effect_id, (int, float)) and not isinstance(effect_id, bool):
+            numeric_id = float(effect_id)
+            if math.isfinite(numeric_id) and numeric_id.is_integer():
+                effect_key = int(numeric_id)
+        row = MODULE_EFFECT_CATALOG.get(effect_key) if effect_key is not None else None
         if row is None:
             label = f"Unknown Effect {effect_id}"
             decoded[slot_index] = {
