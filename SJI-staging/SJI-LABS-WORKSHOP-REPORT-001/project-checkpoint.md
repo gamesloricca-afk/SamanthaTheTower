@@ -11,6 +11,13 @@
 - Active-versus-preset difference report. If raw active fields are absent, the report warns that SDK active output may include the SDK's selected-preset fallback.
 - Tower-number formatting using the approved suffix list through aj, preserving raw numeric fields.
 
+## Validation completed
+
+- 6/6 Python unit tests passed.
+- TowerSDK 0.14.1 Labs and Workshop readers executed on an in-memory synthetic root.
+- Labs output shape/name/queue and Workshop preset fallback/report comparison assertions passed.
+- GitHub Actions run 47385734096: SUCCESS.
+
 ## Not proven
 - Python tests have not yet been executed.
 - No native TowerSDK execution or oracle parity has been performed by this task.
