@@ -321,3 +321,13 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - D17 batch 05/06/07 approved-ID union (55 IDs) already exists in canonical GKB Domain 17. No republish or overwrite. Existing Thorns conflict 30% (code) vs 60% (wiki) remains open; both source claims retained, no winner selected.
 - Report: `AUDIT/REC-GKB-003-CROSS-BRANCH-README-GKB2-DOMAIN17-RECONCILIATION-2026-12-04.md`.
 - Limitations: full field-by-field comparison of all 55 staged payloads to canonical payloads was not run; GKB CI/tests were not run. No GKB canonical record changed.
+
+
+## 2026-12-04 — REC-GKB-002 final migration register decision
+
+- Owner directed completion of the final migration register while preserving the current GKB structure and avoiding cosmetic moves.
+- Decision recorded: identity mapping for every GKB path family; zero path migrations, renames, canonical edits or merges. Keep canonical claims, registries, schemas, sources, adapters, tests, runtime, staging, reports, validation, governance and workflows in their existing locations.
+- Main origin workflow and TestAccount REL pinned GKB consumer dependencies are documented; no consumer path needs updating because no GKB internal path moved.
+- Domain 17 batches 05/06/07 remain in branch-local staging; 55 approved unique IDs already exist in canonical formulas domain. No republish or overwrite; source conflicts remain open without a winner.
+- REC-GKB-001 remains PENDING OWNER APPROVAL. No changes made to its three GKB documentation targets.
+- Final register: `AUDIT/REC-GKB-002-FINAL-MIGRATION-REGISTER-2026-12-04.md`.
