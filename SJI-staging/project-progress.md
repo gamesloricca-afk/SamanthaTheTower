@@ -149,3 +149,15 @@ The proposed output contract and requirement matrix are in `SJI-MODULE-CROSSWALK
 - Recorded high-priority coercion risks and medium-priority slot/catalog/BOM validation gaps in `SJI-MODULE-CROSSWALK-001/MODULE-EFFECTS-AUDIT-2026-12-04.md`.
 - Added the named negative-test matrix at `SJI-MODULE-CROSSWALK-001/NEGATIVE-TEST-MATRIX-2026-12-04.md`.
 - Tests remain PLANNED / NOT RUN. Implementation and SDK oracle parity remain pending separate authorization/evidence.
+
+## 2026-12-04 — Consolidated Python ↔ TowerSDK parity audit
+
+- [x] Added `SJI-SDK-PARITY-AUDIT-001/` as a dedicated audit-record folder under the existing TestAccount SJI staging area.
+- [x] Consolidated the comparator Boolean/Number false-positive risk and huge-integer overflow risk.
+- [x] Recorded the partial raw-observation coverage of the Python base reader versus the broader TowerSDK typed extractor domains.
+- [x] Recorded Module Effects output omissions, unknown-effect fallback differences, adapter mapping omissions, catalog validation requirements, and inventory ownership parity cases.
+- [x] Preserved earlier findings for numeric flooring, Assist upgrade validation, migration-level representation, malformed IDs/locks, slot/array diagnostics, BOM and duplicate JSON keys.
+- [ ] Execute targeted Python-vs-SDK oracle comparisons after the audit is complete and a separate execution scope is approved.
+- [ ] Do not expand typed extraction until the comparator and Modules parity are reliable.
+
+**Evidence boundary:** documentation capture only; no tests were run and no code, adapter, catalog, fixture, or workflow changed. Full SDK parity remains NOT PROVEN.
