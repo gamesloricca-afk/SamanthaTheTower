@@ -133,3 +133,11 @@ Artifact: `SJI-browser-public-api-test-003`, ID `15833810494`.
 | ChatGPT upload runtime | NOT TESTED | Separate operational gate remains |
 
 The proposed output contract and requirement matrix are in `SJI-MODULE-CROSSWALK-001/MODULE-EFFECTS-AUDIT-2026-12-04.md`. Player-specific values are not stored in this repository.
+
+
+## 2026-12-04 — Module Effects audit follow-up
+
+- The separate typed crosswalk is an existing partial decoder; it is not integrated into `tower_sdk_compat.py` or its `build_report()` CLI output.
+- The latest static audit additionally flags `_enum_number()` fractional coercion via `math.floor()` and permissive numeric-to-boolean conversion in `_boolean()`. Treat these as validation/diagnostic risks, not verified runtime failures.
+- Exact eight-position preservation, ID 0 empty-slot records, malformed/short/long array diagnostics, display formatting, target-substat IDs, CLI integration, and SDK oracle parity remain open.
+- No implementation or tests were changed or executed. No player-specific data was added.
