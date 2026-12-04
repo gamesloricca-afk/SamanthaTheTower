@@ -652,3 +652,20 @@ No non-AUDIT implementation is authorized by this plan. Samantha remains NOT OPE
 | Policy v2 / result v2 preservation | VERIFIED UNCHANGED | No policy or result schema files changed |
 | Genuine player JSON | NOT TOUCHED | No player-save files opened, copied, modified or used |
 
+
+
+## 2026-12-04 — REC-INT-001 / SDE v3 staging migration closeout
+
+This status update supersedes the earlier migration-pending and authorization-blocked entries below. Those entries are retained as historical records of the state before the Owner's subsequent authorization.
+
+| Item | Current status | Evidence / boundary |
+|---|---|---|
+| SDE request v3.0.0 target for REC-INT-001 | COMPLETE / CI VERIFIED | TestAccount HEAD `3da458725a3360b6681b079bf81e52a67aef5994`; adapter schema and fixture target v3 |
+| SDE request v2.0.0 compatibility | PRESERVED / REGRESSION VERIFIED | Historical v2 request fixture and unchanged pinned v2 schema blob `b3fc40ff117c2dc4044dc6a0cbcf71732c33774c` |
+| SDE Decision Result v2.0.0 and policyVersion 2.0.0 | PRESERVED / VERIFIED | Result snapshot `eac104f4fd27df101505b8b2c1720922a6451fb5`; policyVersion unchanged |
+| V3 schema provenance | VERIFIED | Snapshot blob `e93081c5ec6973de0d701423c0aec621a56293f5`, byte-identical to SDE HEAD `c702bb0d5b95042449bcc51c898b9131afc025f1` |
+| REC-INT-001 synthetic contract suite | COMPLETE / CI VERIFIED | Run `47373404656`, exact final TestAccount HEAD, 26/26 passed |
+| Live producer / SJI-GKB-REL-to-SDE handoff | NOT VERIFIED | Static fixture tests do not establish a live producer or ChatGPT-native handoff |
+| Samantha operational acceptance | NOT ESTABLISHED | Requires end-to-end evidence within ChatGPT + GitHub only |
+
+**Remaining separate documentation issue:** `SDE/README.md` still has v2-active wording, identified in the prior README alignment audit. It was not changed by the REC-INT-001 migration authorization. A separate documentation scope is required if that conflict is to be resolved.
