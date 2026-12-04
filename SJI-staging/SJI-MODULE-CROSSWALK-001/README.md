@@ -111,3 +111,12 @@ See [Negative Test Matrix](NEGATIVE-TEST-MATRIX-2026-12-04.md), section 11, for 
 - The exact SDK `displayValue` formatter is NOT yet ported. It depends on the pinned canonical substat value chart and category aliases; the Python field is intentionally null and marked `KNOWN_EFFECT_DISPLAY_PENDING` rather than inventing a display string.
 - Added synthetic regression cases for known metadata and unknown-effect fallback. Tests have NOT been executed.
 - Decision: keep `build_report()` as the base reader's raw-observation report. The typed Modules crosswalk remains a separate explicit API; implicit report integration would blur the documented partial-reader boundary. This does not prevent a future separately authorized opt-in report adapter.
+
+## 2026-12-04 — Catalog integrity safeguards
+
+- Catalog loading now rejects duplicate IDs rather than silently overwriting an earlier row.
+- Required row fields and primitive types are validated, including explicit rejection of Boolean values where an integer ID is required.
+- Declared module/effect row counts and pinned SDK version metadata are checked at load time.
+- Module empty index 0 and documented missing index 49 metadata are checked explicitly; the absent index is not filled or inferred.
+- Synthetic tests were added for duplicate IDs, invalid Boolean-as-integer schema values, and the 331-row effect catalog count.
+- Tests have NOT been executed; these guards are source changes, not validated runtime results.
