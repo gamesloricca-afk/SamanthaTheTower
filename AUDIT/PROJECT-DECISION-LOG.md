@@ -374,3 +374,14 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - No additional source/test/schema/canonical changes. Domain 17 conflicts remain open and unranked.
 - **Status:** REC-GKB-001 COMPLETE.
 - **AUDIT pre-closeout HEAD:** `9aa341b1e873f93a263e3a549fe63d23c26872c3`.
+
+
+## 2026-12-04 — REC-GKB-001A follow-up approval
+
+- Owner separately approved a test-only follow-up adding regression assertions for `legacyEvidenceStatus` and `supersedesClaimIds` in `GKB/tests/canonical-search.test.mjs`. This is a new authorization after the original REC-GKB-001 documentation approval; the original exclusions remain accurate for that earlier task.
+- Approved scope: schema-valid representative fixture values and exact preservation assertions for both fields, including array order.
+- Exclusions: no source implementation, schema, canonical record, documentation, workflow, Domain 17 conflict, staging, merge, or PR changes.
+- Evidence: claim schema defines expected field types; canonical search returns `...record`; regression assertions verify both values survive retrieval.
+- Execution: pre-write GKB HEAD `e4197b3f04f34b5b347d15d292399f63cdd1e550`; final GKB HEAD `370a6787a59e64b268652eaf836f643152d56ada`; exactly one test file changed.
+- Validation: `test:canonical-search` PASSED; 49/49 declared test scripts PASSED; all three triggered workflows SUCCESS. Known 70 origin-enum schema mismatches remain disclosed.
+- Status: APPROVED AND COMPLETED.
