@@ -33,3 +33,4 @@ No save file or output is persisted by the CLI; JSON report goes to stdout.
 Synthetic fixtures only. Do not use the personal-looking files in `fixtures/player-saves/`. No backend, API, server, MCP, database, object storage, or third environment. GitHub Actions is CI only, not Samantha runtime.
 
 Upstream behavior reference: [TheTowerSDK pinned source](https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a). Independent Python implementation; see THIRD-PARTY-NOTICES.md.
+undefined
