@@ -171,3 +171,13 @@ The proposed output contract and requirement matrix are in `SJI-MODULE-CROSSWALK
 - [ ] Await further audit closure and separate authorization before code, test, or workflow changes.
 
 Documentation only; no tests executed.
+
+## 2026-12-04 — Authorized SJI P0 correction batch
+
+- [x] Corrected Python Modules fractional-number flooring, Assist upgrade strict validation, and primary/Assist migration safe-integer behavior.
+- [x] Hardened huge integer coercion and string BOM normalization.
+- [x] Added recursive type-aware oracle comparison and wired the parity runner.
+- [x] Added synthetic regression cases in the existing Module Crosswalk tests.
+- [ ] Execute regression tests and pinned SDK oracle validation in an authorized runtime.
+- **Current validation status:** changes authored; tests NOT RUN; full SDK parity NOT PROVEN.
+- **Scope:** existing TestAccount/SJI-staging folders only. No workflow, player data, runtime, or other branch changes.
