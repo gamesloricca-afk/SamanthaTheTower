@@ -1,5 +1,8 @@
 # REL — Relationship & Retrieval Recommendation Register
 
+> **Architecture alignment (2026-12-04):** REL is a logical relationship/retrieval capability, not a seventh function, separate branch, hosted service, or API runtime. This register is staged on `TestAccount`. The accepted ChatGPT + GitHub architecture supersedes any earlier proposal that assumes a standalone REL service. PAI responsibilities are consolidated into SJI.
+
+
 **Repository:** `gamesloricca-afk/SamanthaTheTower`  
 **Branch:** `TestAccount`  
 **Status:** Recorded design recommendations; implementation is not implied.  
@@ -13,7 +16,21 @@ REL is the lightweight design register for relationship retrieval, request routi
 2. Preserve source attribution and applicable game-version information.
 3. Fan-made sources may disagree. Display their claims and sources side by side; do not rank sources or select a winner.
 4. A recorded recommendation is not proof that the feature exists or has been implemented.
-5. Keep universal GKB knowledge separate from account-specific SJI/PAI information and player experiments.
+5. Keep universal GKB knowledge separate from account-specific SJI information and player experiments. PAI/PPI labels are legacy responsibilities consolidated into SJI.
+
+## Current controlling traversal contract
+
+The accepted MasterPrompt contract takes precedence over historical register entries:
+
+- 1–10 unique seed claim IDs.
+- Directions: `incoming`, `outgoing`, and `both`; never synthesize reverse edges.
+- Default traversal depth 3, maximum depth 3.
+- Default maximum 50 claims, including seeds.
+- Deterministic deduplication and cycle protection.
+- Preserve complete canonical records, provenance, conflicts, and unknown fields.
+- Read canonical GKB records only; no writes or verification-status changes.
+
+The older REL-02 depth-1 recommendation is retained above as history and is superseded by this controlling contract. This contract is a specification, not proof that a ChatGPT-callable REL runtime exists.
 
 ## Recommendation register
 
@@ -22,7 +39,7 @@ REL is the lightweight design register for relationship retrieval, request routi
 | ID | Recommendation | State |
 |---|---|---|
 | REL-01 | Use bounded breadth-first search (BFS) to retrieve claims connected to seed claims. | SPECIFIED |
-| REL-02 | Use relationship depth 1 by default; allow a configurable maximum depth of 3. | SPECIFIED |
+| REL-02 | Historical baseline: relationship depth 1 by default; configurable maximum depth 3. | SUPERSEDED by the controlling MasterPrompt contract (2026-12-04) |
 | REL-03 | Limit one retrieval result to 50 claims total, including seed claims. | SPECIFIED |
 | REL-04 | Limit one request to 10 seed claims. | SPECIFIED |
 | REL-05 | Support outgoing and incoming relationship lookup. | SPECIFIED |
@@ -42,7 +59,7 @@ REL is the lightweight design register for relationship retrieval, request routi
 |---|---|---|
 | REL-15 | Use a small router with four routes: `ALWAYS_GKB`, `CONDITIONAL_GKB`, `ACCOUNT_ONLY`, and `NO_GKB`. | SPECIFIED |
 | REL-16 | Route mechanics, formulas, game systems, and game-version questions to GKB. | SPECIFIED |
-| REL-17 | Route account inspection to SJI/PAI; consult GKB only when universal game mechanics are needed to interpret account data. | SPECIFIED |
+| REL-17 | Route account inspection to SJI (including consolidated PAI responsibilities); consult GKB only when universal game mechanics are needed to interpret account data. | SPECIFIED |
 | REL-18 | For mixed questions, retrieve from each relevant system independently and keep the source lanes distinguishable. | SPECIFIED |
 | REL-19 | Reuse conversation context only when it contains the complete claim, claim ID, provenance, verification status, applicable game version, and relevant limitations/relationships. | SPECIFIED |
 | REL-20 | Re-run canonical retrieval when context contains only a summary, partial quote, conclusion, or lacks traceable provenance. | SPECIFIED |
