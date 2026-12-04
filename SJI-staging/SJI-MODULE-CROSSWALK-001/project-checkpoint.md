@@ -107,3 +107,17 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 - Unknown effect save-substat output preserves tier Unknown but projects rarity Common through the SDK asRarity fallback; targetSubstatId is generated from the fallback label.
 - Normalized Effects now follow SDK coerceSaveNumber(value) ?? 0, with effectsRaw retaining original input.
 - Tests added/updated but NOT RUN; no oracle validation yet.
+
+
+## 2026-12-04 — Module Effects parity implementation checkpoint
+
+- Added module_substat_chart.json, 73 canonical labels/value charts pinned to SDK 0.14.1 source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+- _format_effect_display_value() ports the SDK canonical display formatter, including category mapping, Rend Armor Mult alias, Death Wave - Quantity special values, exact tier lookup, nearest canonical value fallback, and raw benefit fallback.
+- _decode_effects() now returns eight positional preview slots. Effect ID 0 is represented as an explicit EMPTY_SLOT record; missing trailing positions remain None; unknown IDs preserve their ID and SDK fallback metadata.
+- Raw Effects and EffectLocked arrays remain preserved. Module records include expected/observed array lengths, shape flags, per-position lock-input validity, and warnings for non-eight lengths. Extra effect IDs remain in raw source arrays; preview decoding follows the SDK eight-slot cap.
+- Integer-valued float Effect IDs now resolve to the same numeric catalog key as SDK JavaScript Numbers.
+- Added synthetic fixture and module-effects-oracle.mjs using SDK decodeModuleSubstats(), plus module-effects-parity.py to compare eight positions and SDK fields.
+- Added regression tests; execution and SDK oracle comparison are pending.
+- No real player-save fixture was used for this task. No new branch/folder or other-branch changes.
+- The existing SJI Staging Tests workflow was updated so player-save validation runs only when a push explicitly adds/modifies files under fixtures/player-saves/. A prior SJI staging workflow run (47365102313) included the player-save validation step despite this task being synthetic-only; this was unintended. The step summary reports aggregate validation success, but its logs were not inspected in this task.
+- **Current status:** implementation/test authoring complete; CI execution pending. Do not mark Module Effects parity PASS until a successful workflow run is observed.
