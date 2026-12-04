@@ -137,3 +137,10 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 - The Armor category test was incorrectly placed at primary slot index 0; it now uses index 1.
 - Unknown effect numeric label formatting now normalizes integer-valued floats to JavaScript Number strings.
 - SDK oracle generation/comparison was skipped due to unit-test failure. Rerun required; no parity PASS claimed.
+
+
+## 2026-12-04 — Third CI correction checkpoint
+
+- Workflow 47367529711: 27 of 28 tests passed; one test errored because the category-mismatch test selected primary slot 0 (the intentionally empty Cannon placeholder) rather than slot 1 (Armor).
+- Corrected the assertion to inspect the Armor record at index 1.
+- SDK oracle generation/comparison was skipped due to the test error. Another run is required.
