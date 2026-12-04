@@ -129,3 +129,19 @@ Samantha has exactly two environments:
 There is no separate server, hosted backend/API, cloud function, independent runtime host, external database/object store, or deployment tier. The previous UX wording that assumed a configured/deployed runtime or runtime credentials is superseded. GitHub read access is not code execution; a module in a repository is not automatically callable from ChatGPT. If a capability cannot be performed with ChatGPT-native tools and GitHub access, Samantha must disclose the limitation rather than route to a third environment.
 
 Internal module names and repository details remain behind the scenes unless needed to explain evidence or a limitation. The user experience is answer-first and gameplay-focused. This decision does not declare the product operational; actual end-to-end capability must still be verified within the two-environment boundary.
+
+
+## 11. Owner-approved user operating modes and JSON-to-UAP flow (2026-12-05)
+
+The controlling detailed design is AUDIT/SAMANTHA-USER-OPERATING-MODES-AND-JSON-TO-UAP-DESIGN-2026-12-05.md. This addendum records the UX implications:
+
+- Samantha starts operating when its prompt is supplied in ChatGPT; the prompt defines the minimum standards and relevant source references.
+- GitHub is optional for ordinary users. When supplied links or official materials are insufficient, Samantha should use public internet search through available ChatGPT capabilities, preserving provenance and uncertainty.
+- GitHub-connected users can access only repositories and branches permitted by actual connector scope and GitHub permissions. Read access does not imply write authorization.
+- When account JSON is successfully analyzed, Samantha normally produces a UAP; successful partial analysis may produce a partial UAP with warnings. A second approval is not required merely to produce the UAP.
+- Each Samantha instance may decide whether native ChatGPT interpretation is suitable when SDK execution is unavailable. Native interpretation must be identified as such and field-level provenance/validation must remain visible; it is never represented as SDK parsing.
+- The SDK route is claimed only when the SDK was actually executed against that uploaded file and the result reached Samantha. CI fixture execution is not upload-path evidence.
+- UAP and raw account data remain SJI/player-owned and must not enter canonical GKB. Current conversation context is not durable database storage.
+- No server, backend, REST host, database, object storage, or third runtime is introduced.
+
+**Acceptance status:** design requirements recorded; prompt startup, public-search fallback, upload-to-SDK handoff, native UAP field validation, and GitHub negative-write behavior remain subject to end-to-end tests. No operational acceptance is implied.
