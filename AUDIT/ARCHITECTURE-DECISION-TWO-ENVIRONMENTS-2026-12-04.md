@@ -102,3 +102,16 @@ A capability may be described as implemented/operational only when demonstrated 
 ## 10. Governing precedence
 
 This decision is subordinate only to a later explicit Project Owner decision. It supersedes earlier AUDIT recommendations and design assumptions that require a third environment. All future Samantha architecture proposals, backlog entries, implementation scopes, and operational reports must cite or comply with this decision. Do not ask the Project Owner again whether Samantha should use a server; the answer is no unless the Owner explicitly changes this decision.
+
+
+## 11. Post-write verification
+
+- **Pre-write AUDIT HEAD:** `7b7e140708c8bba92d12023e672abfcf4a43aecd`.
+- **Commits:** `bb5c6214e1c65f332c1ea68548dcb6bdb6f63197` and `9f4e41d27f3577540a72f1660adbe45bbc189a4d`.
+- **Final AUDIT HEAD:** `9f4e41d27f3577540a72f1660adbe45bbc189a4d`.
+- **Git compare:** 2 commits ahead, 0 behind, 28 changed paths; all are under `AUDIT/` (27 original files modified and this decision file added).
+- **Tree verification:** recursive AUDIT tree contains 28 files and was not truncated.
+- **File verification:** MasterPrompt, decision log, checkpoint, progress, changelog, backlog, and affected runtime/backend reports were re-fetched after commit. The final compare enumerated all 28 changed paths.
+- **Tests/CI:** not run because this was a documentation-only change; no executable code, schema, or workflow changed.
+- **Scope validation:** no code, schema, canonical GKB record, player account data, non-AUDIT branch, permissions, connector/GPT settings, hosting, deployment, PR, or merge changed.
+- **Result:** documentation alignment COMPLETE. This decision does not declare Samantha or any module operational.

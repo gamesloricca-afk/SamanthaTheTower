@@ -577,3 +577,15 @@ Owner approved a separate test-only follow-up. Added fixture values and exact pr
 - GitHub source access does not prove Node.js execution inside ChatGPT. Use only demonstrated ChatGPT-native and GitHub capabilities; disclose unsupported operations.
 - User experience remains simple: ask a gameplay question and receive accurate, contextual answers, calculations, analysis, and practical guidance.
 - Documentation alignment was authorized on AUDIT only. No code, schema, canonical data, non-AUDIT branch, configuration, hosting, or deployment change is part of this decision.
+
+
+## 2026-12-04 — SAM-ARCH-TWO-ENVIRONMENTS-2026-12-04 — final closeout
+
+- **Owner decision:** ChatGPT + GitHub only; no third environment, server, hosted backend/API, cloud function, independent runtime, managed database/object store, or deployment tier.
+- **Documentation scope:** all 27 files present under AUDIT at pre-write inventory were aligned; new file `AUDIT/ARCHITECTURE-DECISION-TWO-ENVIRONMENTS-2026-12-04.md` added. Historical audit evidence was retained and annotated rather than rewritten as though prior work had not occurred.
+- **Commits:** `bb5c6214e1c65f332c1ea68548dcb6bdb6f63197`; `9f4e41d27f3577540a72f1660adbe45bbc189a4d`.
+- **Final AUDIT HEAD:** `9f4e41d27f3577540a72f1660adbe45bbc189a4d`.
+- **Verification:** compare from pre-write HEAD `7b7e140708c8bba92d12023e672abfcf4a43aecd` reports 2 commits ahead, 0 behind, 28 changed paths (27 modified + 1 added); recursive AUDIT tree contains 28 files and is not truncated. All changed paths are in AUDIT.
+- **Tests:** no CI/tests run; documentation-only changes did not alter executable code, schema, or workflows. Key files were re-fetched and content markers verified.
+- **No changes:** code, schema, GKB canonical data, SJI account data, non-AUDIT branches, permissions, connector/GPT settings, hosting, deployment, PR, or merge.
+- **Status:** DOCUMENTATION ALIGNMENT COMPLETE. Samantha is not thereby declared operational.
