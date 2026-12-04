@@ -32,3 +32,10 @@
 ## Next
 1. Extend typed extractor parity only within an explicitly approved scope, prioritizing documented field mappings and SDK-oracle tests.
 2. Separately assess how the parser source can be made available to an active ChatGPT Python session; GitHub does not auto-load it.
+
+## 2026-12-04 — Parity correction checkpoint
+
+- Changes: numeric overflow now returns null safely; leading BOM is normalized for string and byte inputs; parity_compare.py performs recursive type-aware comparison with JavaScript Number semantics; parity_test.py uses it for root and Battle History oracle comparisons.
+- Regression coverage: new comparator and overflow assertions were added to the existing Modules test file.
+- Not validated: tests and SDK oracle were NOT RUN after these changes. Existing historical CI run records are unchanged and do not validate this commit.
+- Scope exclusions: no workflow, branch, player data, typed-domain integration, or ChatGPT runtime changes.
