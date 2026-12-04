@@ -19,18 +19,20 @@
 - No player data was used in the workflow.
 - SJI staging regression workflow run [47323129311](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47323129311) — SUCCESS.
 
-## 2026-12-04 — Authorized parity correction and regression validation
+## 2026-12-04 — Authorized P0 corrections and four-fixture parity validation
 
 - Hardened coerce_save_number() for integers too large to convert to a finite Python float.
 - Normalized leading UTF-8 BOM in string input.
 - Added recursive type-aware oracle comparison so Python Boolean values cannot compare equal to numeric 0/1; finite JSON integer/decimal values use JavaScript Number comparison semantics.
 - Wired the comparator into normalized-root and Battle History oracle checks.
 - Added explicit synthetic regression tests for huge integer coercion, Boolean-vs-Number separation, integer/decimal comparison, recursive nested structures, and non-finite/oversized values.
-- GitHub Actions run [47362510718](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47362510718) — **SUCCESS**.
-- Python 3.12.16: **14 tests passed, 0 failed**.
-- Pinned TowerSDK 0.14.1 oracle installation — PASS.
-- Normalized root parity — PASS; Battle History live-list parity — PASS.
-- Workflow used only the synthetic fixture; no player-save data was accessed or emitted.
+- GitHub Actions run [47362510718](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47362510718) — 14/14 synthetic tests and synthetic SDK parity SUCCESS.
+- Project Owner then explicitly authorized read-only comparison against the four existing TestAccount player-save fixtures; the workflow was extended without creating a new folder or branch.
+- GitHub Actions run [47363126625](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47363126625) — **SUCCESS**.
+- TowerSDK 0.14.1 and Python parser normalized-root parity: 4/4 existing fixtures PASS.
+- Battle History live-list parity: 4/4 existing fixtures PASS.
+- Logs contain generic pass/fail status only; no raw JSON, player values, identifiers, or warning text were printed or uploaded.
+- Existing fixture files were read-only and not modified.
 
 ## Remaining limits
 
