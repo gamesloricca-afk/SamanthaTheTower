@@ -1,0 +1,48 @@
+{
+  "taskId": "SDE-CHATGPT-NATIVE-EVALUATOR-COMPATIBILITY-001",
+  "sourceRepository": "gamesloricca-afk/SamanthaTheTower",
+  "sourceBranch": "SDE",
+  "sourceHead": "db9b0c3824fab7d65005085da2f4637d7d262ddd",
+  "capturedAt": "2026-12-05",
+  "sourceFiles": [
+    {
+      "path": "SDE/src/index.mjs",
+      "blobSha": "5e112b1220b61153cd0c17957492a24a33581d9a"
+    },
+    {
+      "path": "SDE/src/evaluation/evaluate-decision.mjs",
+      "blobSha": "931a529f6ba208f01a274086179e07f32fd20c6c"
+    },
+    {
+      "path": "SDE/src/evaluation/evaluate-decision-v3.mjs",
+      "blobSha": "51d39b5b3baa0405675b8890d94749286f694097"
+    },
+    {
+      "path": "SDE/src/validation/validate-request.mjs",
+      "blobSha": "5d5b91a97383015853591a55792cede27cd1b9d9"
+    },
+    {
+      "path": "SDE/src/validation/validate-request-v3.mjs",
+      "blobSha": "998c465ae3847e28c1c5a3824614ef93120df610"
+    },
+    {
+      "path": "SDE/src/validation/evidence-manifest.mjs",
+      "blobSha": "c811bdfa95fdc25e55f0b699a95b1beb81ce9065"
+    },
+    {
+      "path": "SDE/src/feasibility/check-feasibility.mjs",
+      "blobSha": "ed8d3f57fddf965214665dca05720ecf01ce5a7e"
+    },
+    {
+      "path": "SDE/src/sensitivity/analyze-sensitivity.mjs",
+      "blobSha": "d7f0b85fb1aa0e8441065dfb23d1370bec810e62"
+    },
+    {
+      "path": "SDE/contracts/decision-request.v3.schema.json",
+      "blobSha": "e93081c5ec6973de0d701423c0aec621a56293f5"
+    }
+  ],
+  "executionBoundary": "The source is imported from a separate local worktree of the SDE branch. This staging folder does not vendor, modify, or emulate evaluator source.",
+  "testFixtureOrigin": "REC-INT-001 synthetic adapter request, minimized without player data.",
+  "executionStatus": "NOT_RUN_IN_THIS_ENVIRONMENT"
+}
