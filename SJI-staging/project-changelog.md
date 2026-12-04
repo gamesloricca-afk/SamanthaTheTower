@@ -56,3 +56,12 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Added browser-target ESM bundling, decoder/extractor parity checks, synthetic-only Chromium harness, and dedicated workflow.
 - Initial CI run 47320642377: dependency installation and browser-target bundle build passed; Chromium install and browser tests were still running at this checkpoint.
 - No fork, upstream modification, backend/API/MCP/storage, personal save data, new branch, or other-branch change.
+
+
+## 2026-12-04 — SJI-BROWSER-TEST-003 validation completed
+
+- GitHub Actions run [47320848430](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47320848430) succeeded.
+- Public decoder and extractor subpaths bundled for browser; Chromium checks passed, including decoder/root parity, seven-extractor parity, malformed/binary rejection, and zero uncaught page errors.
+- Artifact `SJI-browser-public-api-test-003`, ID `15833810494`.
+- First run 47320642377 failed because the test page omitted two parity helpers from its exposed browser object; corrected in the test harness. This did not indicate an SDK defect.
+- No fork or upstream change was needed. ChatGPT upload integration remains untested.
