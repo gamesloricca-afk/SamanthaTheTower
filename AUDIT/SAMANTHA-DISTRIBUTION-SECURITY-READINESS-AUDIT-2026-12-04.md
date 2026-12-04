@@ -352,3 +352,45 @@ The Project Owner subsequently approved an optional Client-managed GitHub storag
 - Private GitHub is user-managed versioned storage, not a central tenant database. Privacy, least privilege, credential hygiene, commit history, backups, retention, and deletion limitations remain relevant.
 - **Implementation status:** no connector integration, automated synchronization, SJI backend, GitHub App, credential, or permission change was implemented or tested. Existing findings that tenant-aware SJI runtime/storage are not implemented or verified remain valid.
 
+
+
+## Superseding Owner clarification — Client GitHub connector boundary (2026-12-04)
+
+**Task ID:** `SAM-GITHUB-CONNECTOR-OWNER-BOUNDARY-2026-12-04`.
+
+The Owner clarified that two separate concepts must not be conflated:
+
+1. **Client GitHub connection through ChatGPT:** a convenience mechanism that lets ChatGPT access repositories available to the Client's connected GitHub identity, subject to connector capability and GitHub permissions.
+2. **Authorization to modify official Samantha:** a separate Owner-controlled governance decision. Connecting a personal GitHub account does not grant permission or approval to change official Samantha.
+
+### Accepted policy
+
+- A Client's GitHub connection does not elevate GitHub permissions and does not itself grant write access to the official Samantha repository.
+- Clients are readers of official Samantha. They must not modify official files, branches, workflows, rulesets, or repository settings.
+- A Client fork/clone is a separate repository/copy; changes there do not modify the official source.
+- Official writes are limited to the Owner or an identity specifically authorized by the Owner. An exceptional external contribution requires both explicit Owner approval for the exact action/scope and the corresponding GitHub permission. Approval and technical permission are independent controls.
+- Do not claim that every GitHub connector is inherently read-only. A connector may expose write-capable actions; actual effective access is constrained by the connected identity's GitHub permissions and connector configuration. If a Client has been granted write access, prompt instructions alone cannot guarantee prevention.
+- Owner must keep ordinary Client identities out of write-capable collaborator/team/app grants. Branch protection and required review are defense-in-depth, not a replacement for correct repository ACLs.
+
+### Verified facts and limitations at this audit baseline
+
+- The official repository is public, so reading does not require a collaborator grant.
+- The branch API reported `protected:false` for all seven inspected branches; the rulesets query returned an empty list.
+- The active connector identity used for the audit was `gamesloricca-afk` with Admin permission; it is not evidence of a Client runtime identity.
+- The collaborator roster and all external write grants could not be enumerated through the available connector surface.
+- Therefore the Owner-only rule is a documented governance requirement, but the claim that every possible Client identity is technically unable to write is **not yet verified**. A separate permission inventory and negative write test are required.
+
+### Required acceptance tests
+
+1. Connect a separate ordinary Client GitHub identity to ChatGPT.
+2. Confirm that it can read the public official Samantha repository.
+3. Attempt a non-destructive or controlled test write against an isolated test target under the same permission model; confirm GitHub denies write access to official Samantha. Do not test by risking a production file.
+4. Confirm a Client can write to its own fork, and that the official repository remains unchanged.
+5. Confirm Owner-approved contributions follow the Owner-designated review and approval process.
+6. Verify repository collaborators, teams, deploy keys, GitHub Apps, and other external grants before declaring enforcement complete.
+
+### Scope and status
+
+- This addendum records the Owner clarification and the technical distinction; it does not change GitHub permissions, collaborators, branch protection, rulesets, connector configuration, code, runtime, or deployment.
+- **Status:** GOVERNANCE RULE RECORDED / TECHNICAL ENFORCEMENT UNVERIFIED.
+- **Next:** separately authorize and perform a read-only permission inventory and a controlled negative-write acceptance test. Any permission or branch-rule remediation requires its own explicit scope authorization.
