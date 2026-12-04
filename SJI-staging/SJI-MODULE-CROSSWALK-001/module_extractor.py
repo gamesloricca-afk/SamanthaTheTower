@@ -215,21 +215,31 @@ def _target_substat_id(category: str, label: str) -> str:
     return f"{category.lower()}-{slug}"
 
 
-def _decode_effects(effects: list[int | float | None], locks: list[bool], category: str | None) -> list[dict[str, Any] | None]:
-    """Mirror TowerSDK decodeModuleSubstats: stable eight-position output with null empties."""
+def _decode_effects(effects: list[int | float | None], locks: list[bool], category: str | None,
+                    locks_raw: list[Any] | None = None) -> list[dict[str, Any] | None]:
+    """Mirror TowerSDK decodeModuleSubstats with explicit Samantha lock-input diagnostics."""
     decoded: list[dict[str, Any] | None] = [None] * 8
+
+    def lock_state(index: int) -> tuple[bool | None, bool]:
+        if not isinstance(locks_raw, list) or index >= len(locks_raw):
+            return None, False
+        raw_lock = locks_raw[index]
+        valid = isinstance(raw_lock, bool) or coerce_save_number(raw_lock) in (0.0, 1.0)
+        if not valid or index >= len(locks):
+            return None, False
+        return locks[index], True
     module_types = {"Cannon": 0, "Armor": 1, "Generator": 2, "Core": 3}
     rarity_values = {"Common": 1, "Rare": 2, "Epic": 4, "Legendary": 6, "Mythic": 8, "Ancestral": 10}
     for slot_index in range(min(len(effects), 8)):
         effect_id = effects[slot_index]
-        locked = locks[slot_index] if slot_index < len(locks) else None
+        locked, lock_valid = lock_state(slot_index)
         if effect_id == 0:
             decoded[slot_index] = {
                 "slotIndex": slot_index, "effectId": 0, "isEmpty": True,
                 "label": None, "tier": None, "rarity": None, "rarityValue": None,
                 "moduleType": None, "benefitType": None, "clusterIndex": None,
                 "benefitValue": None, "displayValue": None, "targetSubstatId": None,
-                "locked": locked, "category": None, "error": None,
+                "locked": locked, "lockInputValid": lock_valid, "category": None, "error": None,
                 "decodeStatus": "EMPTY_SLOT",
             }
             continue
@@ -247,7 +257,7 @@ def _decode_effects(effects: list[int | float | None], locks: list[bool], catego
                 "rarityValue": 0, "moduleType": 0, "benefitType": 0,
                 "clusterIndex": -1, "benefitValue": 0, "displayValue": None,
                 "targetSubstatId": _target_substat_id(category, label) if category else None,
-                "locked": locked, "category": None,
+                "locked": locked, "lockInputValid": lock_valid, "category": None,
                 "error": "Effect ID not in module effects table",
                 "decodeStatus": "UNKNOWN_EFFECT_ID",
             }
@@ -267,7 +277,7 @@ def _decode_effects(effects: list[int | float | None], locks: list[bool], catego
             "clusterIndex": row["clusterIndex"], "benefitValue": row["benefit"],
             "displayValue": display,
             "targetSubstatId": _target_substat_id(category, label) if category else None,
-            "locked": locked, "category": row["category"], "error": error,
+            "locked": locked, "lockInputValid": lock_valid, "category": row["category"], "error": error,
             "decodeStatus": "DECODED",
         }
     return decoded
@@ -301,7 +311,7 @@ def _read_item(raw: Any) -> dict[str, Any]:
         "effectsRaw": list(effects_raw) if isinstance(effects_raw, list) else [],
         "effectLocked": locks,
         "effectLockedRaw": list(locks_raw) if isinstance(locks_raw, list) else [],
-        "decodedEffects": _decode_effects(effects, locks, category),
+        "decodedEffects": _decode_effects(effects, locks, category, list(locks_raw) if isinstance(locks_raw, list) else []),
         "guid": raw.get("guid") if isinstance(raw.get("guid"), str) and raw["guid"].strip() else None,
         "rerollCounter": _enum_number(raw.get("rerollCounter")),
         "shardsSpent": _enum_number(raw.get("shardsSpent")),
@@ -345,7 +355,7 @@ def _slot_record(raw: Any, *, slot_key: str, role: str, category: str,
     item = _read_item(raw)
     level = (_migrated_primary_level(root, slot_index, item["level"])
              if role == "primary" and slot_index is not None else item["level"])
-    item["decodedEffects"] = _decode_effects(item["effects"], item["effectLocked"], category)
+    item["decodedEffects"] = _decode_effects(item["effects"], item["effectLocked"], category, item.get("effectLockedRaw", []))
     effects_length = len(item["effectsRaw"])
     locks_raw = item.get("effectLockedRaw", [])
     locks_length = len(locks_raw)
