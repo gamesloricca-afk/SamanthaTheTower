@@ -386,3 +386,16 @@ At comparison snapshot against AUDIT, branches were diverged: SOP 2 ahead / 140 
 - **Evidence boundary:** all 24 tests use synthetic fixtures and pinned schema snapshots. REL checks validate returned graph invariants, not the live traversal algorithm. No live SJI/GKB/REL/SDE adapters, Runtime orchestration, cross-module integration, E2E or production deployment were executed.
 - **Status:** CTEST-002 COMPLETED — STAGING CONTRACT CORRECTIONS CI VERIFIED. Samantha remains **NOT OPERATIONAL**.
 - **Next:** Project Owner review of the corrected contract semantics; any live adapter/Runtime work requires its own implementation scope and explicit authorization.
+
+
+## AUDIT-EXT-SEARCH-ARCH-DECISION-2026-12-04 — external research architecture decision (2026-12-04)
+
+- **Task:** record Project Owner decision on automatic external research fallback.
+- **Authorization:** AUDIT-only decision log, checkpoint, and progress update.
+- **Verified pre-write ref:** AUDIT `610643a6f558621c21d70bba6f1e9a2a1d2da1e7`; MasterPrompt blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`.
+- **Decision:** external search is automatic when GKB is insufficient; no per-search user permission prompt for ordinary lookups.
+- **Boundary:** GKB remains unchanged. External findings are session answer evidence only unless a separate, governed knowledge-contribution process is approved; no automatic canonical publishing.
+- **Design:** reuse hosted search in the selected runtime rather than build a separate search engine. Add only the orchestration responsibilities needed for routing, citations/provenance, evidence evaluation, conflicts, fail-safe errors, untrusted content handling, and operational limits.
+- **Important distinction:** ChatGPT's product web-search capability does not itself prove an independent Samantha runtime has callable search access. OpenAI documents a Responses API `web_search` tool; actual Samantha availability remains unknown until runtime selection and configuration are verified.
+- **Status:** DECISION ACCEPTED / DOCUMENTATION UPDATE; no implementation started or authorized.
+- **Next:** verify the intended runtime surface and tool entitlement/configuration; separately scope and authorize any implementation.
