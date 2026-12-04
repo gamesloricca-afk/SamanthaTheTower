@@ -459,3 +459,8 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 ## 2026-12-04 — Client GitHub connector / official Samantha write boundary
 
 Task `SAM-GITHUB-CONNECTOR-OWNER-BOUNDARY-2026-12-04`: documented that a Client's personal GitHub connection to ChatGPT is for accessing repositories available to that identity and does not grant permission or approval to modify official Samantha. Clients remain read-only consumers; fork/clone changes stay separate. Official writes require Owner authority or explicit scoped Owner authorization plus the necessary GitHub permission. Recorded that connector capabilities may include writes and prompt-only rules are insufficient if a Client identity has write permission. Added acceptance tests and documented the current enforcement gap (public repository, branches unprotected, no rulesets, collaborator/external grants unknown). AUDIT documentation-only; no permission, connector, code, runtime, Project setting, or non-AUDIT change; no CI/tests run.
+
+
+## 2026-12-04 — SAM-GITHUB-CONNECTOR-OWNER-BOUNDARY-2026-12-04 post-write verification
+
+All seven intended AUDIT paths were re-fetched. The preflight-to-pre-closure comparison showed exactly seven commits ahead, zero behind, and exactly the seven authorized paths changed. Documentation now distinguishes Client GitHub connection from technical write permission and Owner approval. Technical enforcement remains unverified because repository ACL inventory is incomplete and inspected branches are unprotected. No permission, connector, code, runtime, Project setting, or non-AUDIT changes; no tests/CI run.
