@@ -97,16 +97,15 @@ No local execution result is claimed. GitHub Actions success is the available CI
 2. **GKB API compatibility — NOT VERIFIED.** Required methods are `getClaimsByIds`, `findIncomingClaims`, and `getConflictGroupMembers`; a GKB adapter must implement these against canonical storage only.
 3. **Stale documentation — OPEN.** Technical Specification 04 and REL README default-depth wording should be reconciled with MasterPrompt through a separate controlled documentation change.
 4. **End-to-end integration — NOT TESTED.** Synthetic provider tests do not prove GKB-to-REL runtime integration.
-5. **CI latest-head result — PENDING at report preparation.** Recheck workflow after all staging commits.
+5. **CI latest-head result — VERIFIED PASS.** Workflow run `47244019573` completed successfully on the latest TestAccount HEAD `d4a8f57ecb75580fee8a4e1c8c69cb232dd749a6`.
 
 ## 9. Next actions
 
-1. Verify CI result for latest `TestAccount` HEAD.
-2. If CI fails, inspect logs and correct only REL staging scope, then rerun.
-3. Design and implement a GKB-backed read-only provider adapter after confirming its canonical API contract; do not modify GKB without separate authorization.
-4. Add contract tests using an actual GKB adapter when available.
-5. Reconcile stale default-depth wording in REL documentation only with explicit controlled scope.
-6. Update this report and project checkpoint after each completed stage.
+1. CI for latest `TestAccount` HEAD is verified PASS (run `47244019573`).
+2. Design and implement a GKB-backed read-only provider adapter after confirming its canonical API contract; do not modify GKB without separate authorization.
+3. Add contract tests using an actual GKB adapter when available.
+4. Reconcile stale default-depth wording in REL documentation only with explicit controlled scope.
+5. Update this report and project checkpoint after each completed stage.
 
 ## 10. Non-actions
 
@@ -115,3 +114,14 @@ No local execution result is claimed. GitHub Actions success is the available CI
 - No merge, pull request, or deployment.
 - No changes to `TestAccount` outside the REL staging files and REL CI workflow listed above.
 - No claim that Samantha or REL is operational.
+
+
+## 11. Post-report verification — latest CI
+
+- **Verification time:** 2026-12-04T01:31Z (08:31 WIB).
+- **TestAccount HEAD:** `d4a8f57ecb75580fee8a4e1c8c69cb232dd749a6`.
+- **Workflow:** REL Staging Contract Tests.
+- **Run:** `47244019573`, run number 3.
+- **Job:** `rel-tests`, conclusion `success`.
+- **Trigger:** push of the staging README commit at the latest TestAccount HEAD.
+- **Result:** workflow passed on the latest HEAD; this verifies the staging test command completed successfully in CI. It does not verify live GKB integration.
