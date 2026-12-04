@@ -176,3 +176,17 @@ No old-path/new-path move is proposed for canonical data. The final register sho
 - **Completed:** current-tree inventory reconciliation; adapter/test/runtime/package/workflow dependency inspection; schema and workflow path checks; canonical cross-record/storage audit evidence review; seven-branch consumer scan; main and TestAccount external GKB path dependencies identified.
 - **Partial/open:** Owner disposition for the root case-collision, GKB2 artifact, and main/AUDIT-only Domain 17 staged batches; documentation freshness reconciliation.
 - **Next:** prepare the final per-path register after those ownership decisions. Keep all GKB paths unchanged until a specific migration scope and approval exist.
+
+
+## REC-GKB-002-PHASE-3-2026-12-04 — final identity-preserving migration register
+
+- **AUDIT preflight HEAD:** `5c0a050989afa0b04af3fbfe9d2012612f061613`; **GKB inspected HEAD:** `415de816ba6576ff4477ffdc97abfe77b5e3bd97`.
+- Current GKB recursive tree is complete: 6,191 blobs repository-wide, 6,149 under GKB, 197 directory entries. Architecture-map path arrays resolve completely: 56 adapters, 15 schemas, 46 executable tests, 1 fixture, 39 workflows, 28 validation Markdown files, and 5,283 canonical claim files.
+- GKB compare from prior Phase 1 head `e0edb39b562f510e51ba25f79dde5cca84fbf760` to current HEAD is 1 ahead / 0 behind; the only changed path is deletion of byte-identical root `readme.md`. No GKB internal path or dependency changed.
+- Owner disposition: preserve the current GKB structure. Final register records identity mappings (old path = current path) for canonical domains, registries, schemas, sources, adapters, tests, runtime, staging, reports, validation, governance, workflows and architecture docs. **Zero moves, renames, canonical edits or merges.**
+- External consumers remain path-compatible: main origin workflow consumes GKB runtime/origin adapters; TestAccount REL staging pins old GKB commit `e0edb39b562f510e51ba25f79dde5cca84fbf760` and sparse-checks out canonical-search/source-comparison-view. The only subsequent GKB change is unrelated README removal.
+- Domain 17 batches 05/06/07 remain branch-local on main/AUDIT; 55 approved unique IDs already exist in canonical formulas domain. No copy or republish. Full field-by-field payload comparison was not run.
+- Current main no longer has GKB2 after independent commit `efc88e7bd00cd358ac5fc3f524734351ab90de6a`; non-empty GKB2 README artifacts remain on GKB and AUDIT and are not moved/deleted. Root README variants on main/AUDIT differ and remain.
+- Current-head GKB Origin/SDK Compatibility run `47276367223` succeeded. Full GKB Regression `47068251218` passed 49/49 tests on prior head `e0edb39b562f510e51ba25f79dde5cca84fbf760`; no new regression or integrity audit was run for this documentation-only register task.
+- Report: `AUDIT/REC-GKB-002-FINAL-MIGRATION-REGISTER-2026-12-04.md`.
+- **Status:** REC-GKB-002 COMPLETE — final register recorded; no migration required/performed. REC-GKB-001 remains pending Owner approval; Domain 17 conflicts remain source-specific and unresolved.
