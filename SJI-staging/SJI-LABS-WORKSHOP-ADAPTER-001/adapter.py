@@ -6,6 +6,12 @@ into typed extraction results. Its caller must supply the direct SDK result obje
 from __future__ import annotations
 
 from typing import Any
+from pathlib import Path
+import sys
+
+REPORT_DIR = Path(__file__).resolve().parent.parent / "SJI-LABS-WORKSHOP-REPORT-001"
+if str(REPORT_DIR) not in sys.path:
+    sys.path.insert(0, str(REPORT_DIR))
 
 from report_contract import build_labs_report, build_workshop_report, compare_active_to_selected_preset
 
