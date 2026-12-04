@@ -112,3 +112,12 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - Static-audit risks recorded: fractional enum coercion in `_enum_number()`; malformed numeric lock values can be normalized to false by `_boolean()`.
 - Next gated sequence: (1) define strict eight-slot/lock-array contract, (2) preserve explicit empty positions, (3) add malformed-input diagnostics, (4) establish displayValue and targetSubstatId from canonical SDK evidence, (5) propose CLI integration, (6) add synthetic regression tests, (7) compare against TowerSDK 0.14.1.
 - All implementation, test additions, and integration remain pending separate explicit authorization. Test execution and SDK parity are NOT RUN / NOT VERIFIED.
+
+
+## 2026-12-04 — SJI validation audit checkpoint
+
+- The latest authorized increment updated audit documentation and authored a negative-test matrix inside the existing `SJI-MODULE-CROSSWALK-001` folder on TestAccount.
+- No new folder or branch was created.
+- No parser/extractor source, test source, fixture, catalog, or workflow was changed.
+- No tests were executed; no SDK parity or live runtime claim is made.
+- The next implementation step requires separate explicit authorization after the test matrix and SDK-oracle expectations are reviewed.
