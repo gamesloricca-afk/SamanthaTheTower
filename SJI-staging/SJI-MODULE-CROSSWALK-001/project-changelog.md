@@ -130,3 +130,14 @@ The SJI staging workflow run 47365102313 included the existing Validate existing
 - Workflow 47367529711 ran 28 tests; 27 passed and one errored.
 - The category-mismatch test now correctly reads the second primary record (Armor); its placeholder Cannon slot at index 0 is intentionally retained to preserve the SDK's positional slot mapping.
 - The test suite is ready for another run. The SDK oracle generation/comparison was skipped after this unit-test error; no parity PASS is claimed.
+
+
+## 2026-12-04 — Synthetic Module Effects parity PASS
+
+- Workflow [47367687993](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47367687993) completed SUCCESS.
+- Module crosswalk unit tests: **28/28 passed**.
+- Pinned TowerSDK 0.14.1 oracle generation succeeded.
+- Python output matched SDK decodeModuleSubstats() for all synthetic primary and Assist slots.
+- Verified eight positional slots, empty positions, duplicate-label diagnostics, unknown ID fallback, category mismatch, and canonical display values.
+- Existing player-save validation step was SKIPPED; this task used only the synthetic fixture.
+- Disposition: **SYNTHETIC PREVIEW PARITY PASS**. Actual-save parity, full save-reader parity, runtime integration, and game-version compatibility remain unverified.
