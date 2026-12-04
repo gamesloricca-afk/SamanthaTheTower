@@ -26,3 +26,13 @@
 - No tenant identity or storage mechanism is implemented.
 - Duplicate JSON object keys cannot be detected by the native JSON parser.
 - Nested unknown-field enumeration is not exhaustive.
+
+## Validation update — 2026-12-04
+
+- Node.js local test execution: 12 tests passed / 0 failed on Node v22.16.0 using a local harness with a reduced manifest projection.
+- Separate in-memory execution of the exact committed parser source against the complete committed 437-root-field manifest snapshot and synthetic fixture passed five grouped checks: extraction/type mapping, unknown-field preservation, parse/schema/version outcomes, manual/hybrid conflict behavior, and unsafe-path/input-size/module-GUID guards.
+- The complete synthetic fixture produced 0 present-field structural errors against the committed manifest snapshot.
+- GitHub Actions CI was not run; no workflow outside this task folder was modified or added.
+- Final verification still requires running `npm test` against the committed folder in a Node 20+ environment.
+
+**Evidence classification:** implementation authored; local and in-memory checks passed; CI and runtime integration unverified.
