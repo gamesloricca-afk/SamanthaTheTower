@@ -53,3 +53,11 @@ The separate `SJI-MODULE-CROSSWALK-001` decoder is not imported by this base rea
 - Preserved malformed Effect observations rather than collapsing them to empty ID 0; hardened inventory eligibility against invalid values.
 - Added regression cases covering numeric values, Assist upgrades, both migration paths, overflow, and comparator typing.
 - Tests and SDK oracle checks were not executed; parity remains unproven.
+
+## 2026-12-04 — Module Effects output follow-up
+
+- Added SDK-aligned known-effect metadata and targetSubstatId generation.
+- Added SDK-style unknown-effect fallback values and diagnostic status.
+- Added synthetic tests for known metadata and unknown IDs; not executed.
+- Left displayValue pending until canonical formatter/chart is ported.
+- Recorded the architectural decision to keep base build_report() raw-only and typed Modules extraction separate.
