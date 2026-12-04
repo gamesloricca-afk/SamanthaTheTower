@@ -149,3 +149,11 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - [x] Updated catalog validation to accept string-or-null for this optional field while retaining required-field validation.
 - [x] Added a regression assertion for the pinned SDK row.
 - [ ] Rerun the workflow; the first run failed before executing the unit suite, so test execution remains pending.
+
+
+### Second CI correction — 2026-12-04
+
+- [x] 28-test suite executed; 26 passed, 2 failed.
+- [x] Corrected the Armor mismatch fixture to use the Armor primary slot index.
+- [x] Normalized numeric unknown-effect labels/errors to JavaScript Number string formatting.
+- [ ] Rerun all tests and the TowerSDK oracle comparison; no parity PASS yet.
