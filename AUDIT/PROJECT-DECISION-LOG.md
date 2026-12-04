@@ -311,3 +311,13 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **Evidence limitation:** at the preflight baseline, the repository was public, all seven inspected branches were unprotected, rulesets query was empty, audit connector identity was owner/Admin, and collaborator/external-grant inventory was unavailable. Universal technical enforcement is therefore UNVERIFIED.
 - **Acceptance tests:** separate Client identity can read but cannot write official Samantha; Client fork writes do not affect official source; Owner-approved contributions pass through the designated review route; collaborator/team/App/deploy-key grants are inventoried.
 - **Scope:** documentation-only updates on AUDIT. No permissions, collaborators, branch rules, connector configuration, code, runtime, Project settings, non-AUDIT branch, PR, merge, or deployment changed. No tests/CI run; runtime acceptance tests remain pending.
+
+
+## 2026-12-04 — REC-GKB-003 Owner disposition and execution record
+
+- Owner instructed a complete seven-branch scan for GKB2 and duplicate README files, with deletion limited to safe empty/duplicate items; Owner also instructed that D17 batches 05/06/07 be published only if genuinely unique and not already represented in another domain, and clarified that Samantha must present source claims rather than select a winner.
+- Exact duplicate README blobs were identified on GKB/SDE/SJI/SOP. Lowercase `readme.md` copies were deleted; uppercase `README.md` retained. No README was deleted on main/AUDIT because their contents differ.
+- GKB2 was not deleted: each instance contains a non-empty 4-byte README.MD artifact. Deletion condition was not met.
+- D17 batch 05/06/07 approved-ID union (55 IDs) already exists in canonical GKB Domain 17. No republish or overwrite. Existing Thorns conflict 30% (code) vs 60% (wiki) remains open; both source claims retained, no winner selected.
+- Report: `AUDIT/REC-GKB-003-CROSS-BRANCH-README-GKB2-DOMAIN17-RECONCILIATION-2026-12-04.md`.
+- Limitations: full field-by-field comparison of all 55 staged payloads to canonical payloads was not run; GKB CI/tests were not run. No GKB canonical record changed.
