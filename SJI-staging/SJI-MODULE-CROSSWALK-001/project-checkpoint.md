@@ -144,3 +144,14 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 - Workflow 47367529711: 27 of 28 tests passed; one test errored because the category-mismatch test selected primary slot 0 (the intentionally empty Cannon placeholder) rather than slot 1 (Armor).
 - Corrected the assertion to inspect the Armor record at index 1.
 - SDK oracle generation/comparison was skipped due to the test error. Another run is required.
+
+
+## Final synthetic parity checkpoint — 2026-12-04
+
+- **Workflow:** [47367687993](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47367687993) — SUCCESS.
+- **Unit tests:** 28 passed, 0 failed.
+- **TowerSDK oracle:** pinned thetowersdk 0.14.1, decodeModuleSubstats() — generated successfully.
+- **Parity:** PASS for all synthetic primary/Assist slots.
+- **Coverage:** eight positional outputs, empty Effect ID 0 slots, null trailing positions, duplicate-label diagnostics, unknown IDs, category mismatch, canonical displayValue chart and numeric fallback.
+- **Player-save validation step:** SKIPPED.
+- **Scope:** synthetic preview-decoder parity only. No real player-save comparison, complete SDK save-reader parity, ChatGPT upload runtime, or game-version compatibility claim.
