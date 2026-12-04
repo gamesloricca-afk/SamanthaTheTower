@@ -543,3 +543,8 @@ Owner approval received for exactly three documentation passages on GKB. Updated
 - No additional source/test/schema/canonical changes. Domain 17 conflicts remain open and unranked.
 - **Status:** REC-GKB-001 COMPLETE.
 - **AUDIT pre-closeout HEAD:** `9aa341b1e873f93a263e3a549fe63d23c26872c3`.
+
+
+## 2026-12-04 — REC-GKB-001A canonical-search regression assertions
+
+Owner approved a separate test-only follow-up. Added fixture values and exact preservation assertions for `legacyEvidenceStatus` and `supersedesClaimIds` in `GKB/tests/canonical-search.test.mjs`. Exactly one path changed (5 additions, 1 deletion). Focused `test:canonical-search` and all 49 declared `test:*` scripts passed; GRE inventory, GKB origin/SDK compatibility, and GKB PR regression workflows succeeded on the final GKB HEAD. Existing 70 SDK origin-enum mismatches remain disclosed; no canonical data or Domain 17 conflict was modified.
