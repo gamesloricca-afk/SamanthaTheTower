@@ -137,3 +137,8 @@ Synthetic-only test assets and an SDK oracle comparator have been added:
 The comparator targets TowerSDK 0.14.1 decodeModuleSubstats() preview semantics, not a claim that the SDK save reader itself imposes an eight-entry cap. The base tower_sdk_compat.py CLI report remains raw-observation-only and is not implicitly integrated with this crosswalk.
 
 **Validation status:** tests and oracle comparison are authored and wired into the existing TestAccount SJI staging workflow, but execution is still pending. No player-save fixtures were used for this Module Effects task. ChatGPT upload runtime and game-version compatibility remain unverified.
+
+
+## CI correction note — 2026-12-04
+
+The first workflow attempt (47367043849) failed at catalog import because one pinned SDK row has clusterCategory=null for Unknown Stat 0. The validator now accepts that optional null while keeping the remaining required fields strict, and a regression assertion was added. The unit suite and oracle comparison were skipped in the failed attempt; a fresh run is required.
