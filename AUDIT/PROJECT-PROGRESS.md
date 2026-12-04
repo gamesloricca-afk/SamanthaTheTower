@@ -399,3 +399,18 @@ At comparison snapshot against AUDIT, branches were diverged: SOP 2 ahead / 140 
 - **Important distinction:** ChatGPT's product web-search capability does not itself prove an independent Samantha runtime has callable search access. OpenAI documents a Responses API `web_search` tool; actual Samantha availability remains unknown until runtime selection and configuration are verified.
 - **Status:** DECISION ACCEPTED / DOCUMENTATION UPDATE; no implementation started or authorized.
 - **Next:** verify the intended runtime surface and tool entitlement/configuration; separately scope and authorize any implementation.
+
+
+## AUDIT-REPO-FIRST-EXT-SEARCH-2026-12-04 — design clarification recorded
+
+- **Date:** 2026-12-04 (WIB; exact operation time not exposed by GitHub connector).
+- **Task:** re-check AUDIT instructions and record the simplified repository-first / external-search fallback.
+- **Pre-write AUDIT HEAD:** `d66a885fb907b3a2fd17b0abe8eaac1e4592d263`; MasterPrompt blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5` was read completely.
+- **User clarification:** Samantha targets the ChatGPT environment and uses the Git/GitHub plugin as its repository-access foundation, not a standalone Samantha API runtime.
+- **Accepted flow:** repository/GKB first; answer from repository when relevant and sufficient; if missing or partial, automatically use ChatGPT web search/browsing for ordinary websites or Git/GitHub search/read for Git-hosted repositories; cite the evidence used.
+- **Limits:** repository evidence must be checked for adequacy and freshness; no guessing when external search fails; no separate crawler/search engine; no per-search confirmation for ordinary fallback.
+- **Governance:** GKB remains unchanged; REL remains repository relationship traversal; external findings are answer-time evidence only and are not automatically promoted into GKB.
+- **Files:** decision log, checkpoint, progress, and changelog on AUDIT only. No implementation/configuration or non-AUDIT branch changes.
+- **Validation:** documentation-only; no code tests or CI applicable. Post-write re-fetch and changed-path verification pending.
+- **Status:** design clarification recorded in progress; tool availability in the actual Samantha configuration and end-to-end operation remain unverified. Samantha remains **NOT OPERATIONAL**.
+- **Next:** if implementation is requested, inspect actual ChatGPT GPT/plugin settings and verify repository + web-search capability before proposing a scoped configuration change.
