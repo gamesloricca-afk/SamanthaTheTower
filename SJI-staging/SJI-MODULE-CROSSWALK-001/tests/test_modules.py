@@ -261,7 +261,8 @@ class ModuleExtractorTests(unittest.TestCase):
              "effects": [6, 0, 7, 0, 0, 0, 0, 0, 123],
              "effectLocked": [True, "not-a-lock"]}
         ], "assistModuleSlots": [], "inventory": []}
-        module = extract_modules(root)["equipped"][0]
+        result = extract_modules(root)
+        module = result["equipped"][0]
         diagnostics = module["effectSlotDiagnostics"]
         self.assertEqual(diagnostics["effectsLength"], 9)
         self.assertEqual(diagnostics["effectLockedLength"], 2)
@@ -271,7 +272,7 @@ class ModuleExtractorTests(unittest.TestCase):
         self.assertEqual(len(module["decodedEffects"]), 8)
         self.assertTrue(any("Effects array has 9 entries" in w for w in module["effectSlotWarnings"]))
         self.assertTrue(any("EffectLocked array has 2 entries" in w for w in module["effectSlotWarnings"]))
-        self.assertTrue(any("Effects array has 9 entries" in w for w in module["warnings"]) if "warnings" in module else True)
+        self.assertTrue(any("Effects array has 9 entries" in w for w in result["warnings"]))
 
     def test_empty_effect_array_still_returns_eight_empty_positions(self):
         root = {"moduleEquipped": [
@@ -289,6 +290,17 @@ class ModuleExtractorTests(unittest.TestCase):
         effect = extract_modules(root)["equipped"][0]["decodedEffects"][0]
         self.assertEqual(effect["displayValue"], "+2%")
         self.assertEqual(effect["decodeStatus"], "DECODED")
+
+
+
+    def test_integer_valued_float_effect_id_matches_sdk_numeric_key(self):
+        root = {"moduleEquipped": [
+            {"infoIndex": 1, "currentRarity": 1, "effects": [6.0], "effectLocked": [False]}
+        ], "assistModuleSlots": [], "inventory": []}
+        effect = extract_modules(root)["equipped"][0]["decodedEffects"][0]
+        self.assertEqual(effect["label"], "Attack Speed")
+        self.assertEqual(effect["displayValue"], "+5")
+        self.assertEqual(effect["effectId"], 6.0)
 
 
 
