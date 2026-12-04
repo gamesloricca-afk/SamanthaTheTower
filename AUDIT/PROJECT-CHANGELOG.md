@@ -317,3 +317,12 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 
 - Verified latest `TestAccount` HEAD `d4a8f57ecb75580fee8a4e1c8c69cb232dd749a6` with REL workflow run `47244019573`: **success**.
 - Staging CI status changed from pending to VERIFIED PASS; live GKB integration remains unverified.
+
+## 2026-12-04 — REL read-only GKB provider integration
+
+- Added REL staging adapter over injected GKB canonical search; no GKB code was copied or changed.
+- Added real-module integration tests, separate unit/integration commands, and CI checkout of the pinned GKB adapter source at `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- CI run `47244929842`: 10 unit tests + 3 GKB integration tests passed.
+- Documented provider pagination, read-only behavior, complete record preservation, conflict and incoming lookup, and snapshot caching.
+- Logged stale GKB documentation statements about canonical-search field projection; GKB remains unchanged.
+- Full audit: `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
