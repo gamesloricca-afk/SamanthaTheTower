@@ -682,3 +682,12 @@ Owner authorization received for README alignment across all seven branches and 
 - Recorded Owner approval to introduce `decision-request.v3` with `schemaVersion: 3.0.0` for breaking provenance requirements.
 - Preserve v2 as historical/compatibility contract; do not silently redefine v2.0.0. Evaluate `policyVersion` independently.
 - Approval is limited to the versioning direction. No non-AUDIT implementation or tests were authorized or changed.
+
+
+## 2026-12-04 — SDE-V3-PLAN-006 — bounded implementation plan
+
+- Added `AUDIT/SDE-V3-IMPLEMENTATION-PLAN-2026-12-04.md` after refreshing branch heads and reviewing the SDE v2 schema, validator, evaluator, feasibility logic, policy versions, REC-INT-001 fixture/tests/snapshots and workflows.
+- Recorded the compatibility conflict: current v2.0.0 artifacts contain provenance-hardening changes, while the pinned REC-INT-001 v2 snapshot represents the pre-hardening contract. Proposed preserving v2 schema and behavior at SDE baseline `5bae96a...` and moving hardened behavior to v3.
+- Proposed keeping `policyVersion: 2.0.0`, retaining the v2 result contract, migrating only synthetic REC-INT-001 data, and separating source CI from ChatGPT-native ACT acceptance.
+- AUDIT-only documentation. No SDE/TestAccount implementation, tests, workflow, player/canonical data, PR, merge or deployment changed. No Node/AJV execution by ChatGPT.
+- **Status:** plan ready; separate Owner confirmation and implementation authorization required.
