@@ -220,9 +220,9 @@ def _decode_effects(effects: list[int | float | None], locks: list[bool], catego
     """Mirror TowerSDK decodeModuleSubstats with explicit Samantha lock-input diagnostics."""
     decoded: list[dict[str, Any] | None] = [None] * 8
 
-    def lock_state(index: int) -> tuple[bool | None, bool]:
+    def lock_state(index: int) -> tuple[bool | None, bool | None]:
         if not isinstance(locks_raw, list) or index >= len(locks_raw):
-            return None, False
+            return None, None
         raw_lock = locks_raw[index]
         valid = isinstance(raw_lock, bool) or coerce_save_number(raw_lock) in (0.0, 1.0)
         if not valid or index >= len(locks):
@@ -376,8 +376,9 @@ def _slot_record(raw: Any, *, slot_key: str, role: str, category: str,
         "expectedSlots": 8, "effectsLength": effects_length, "effectLockedLength": locks_length,
         "effectsShapeValid": effects_length == 8, "effectLockedShapeValid": locks_length == 8,
         "lockInputValidity": [
-            isinstance(value, bool) or (coerce_save_number(value) in (0.0, 1.0))
-            for value in locks_raw[:8]
+            (isinstance(locks_raw[index], bool) or coerce_save_number(locks_raw[index]) in (0.0, 1.0))
+            if index < locks_length else None
+            for index in range(8)
         ],
     }
     item["effectSlotWarnings"] = slot_warnings
