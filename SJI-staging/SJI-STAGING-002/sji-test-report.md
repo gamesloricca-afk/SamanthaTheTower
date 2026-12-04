@@ -103,3 +103,27 @@ The corrected workflow completed successfully on Node.js 20.20.2. The native `np
 | vxibes | VALID_WITH_WARNINGS | 0 | 437 | 38 | 60 |
 
 Each fixture retains the warning `SCHEMA_REGISTRY_NOT_VERIFIED`. Each also reports `crossRefs=0`; cross-reference validation is not implemented and must not be inferred from the successful structural checks. The successful run confirms the current package test suite and current structural validation path only; it does not establish production readiness, runtime integration, tenant isolation, or registry authenticity. No player-save content was printed, copied, or modified.
+
+
+## TowerSDK compatibility and cross-reference implementation — 2026-12-04
+
+The authorized Stage 1/2 implementation is now present on TestAccount.
+
+### TowerSDK adapter
+- Added `sji-sdk-adapter.mjs` for TowerSDK 0.14.1 module-extract normalization.
+- Output is a supporting-only sidecar, not a replacement for the original JSON projection or player declarations.
+- The adapter marks the SDK/game export tuple relationship as `UNVERIFIED_GAME_VERSION`; the current export tuple has not been proven compatible with this SDK snapshot.
+- SDK warnings and skipped-unknown-inventory signals are retained as warnings. No SDK runtime dependency or automatic extraction path was introduced.
+
+### Cross-reference validator
+- Module GUID uniqueness: enforced as an error across inventory, equipped, and non-null assist-equipped records.
+- Module preset GUID resolution: advisory warning only, with completeness caveat.
+- Global preset indexes: validated only when the target root collection is explicitly known; otherwise an unavailable-target warning is emitted.
+- Current global/module/guardian/bot preset indexes: validated where the target collection exists; otherwise warning-only.
+- Assigned card slots: IDs checked only where the corresponding AssignedBool is true.
+- ProfileRelics, CompletedLabs, PerksPicked, and BannedPerksIndex: range/type checks implemented from manifest rules.
+
+### Test status
+Synthetic tests were added for adapter conversion, unsupported SDK versions, GUID duplication, preset bounds, assigned card references, relic/lab/perk references, and warning-only module preset resolution. **Native CI execution is pending.** The previous 8/8 CI result predates these additions and must not be treated as validation of this expanded implementation.
+
+No player-save values are reproduced in this report. Existing fixtures remain read in place only.
