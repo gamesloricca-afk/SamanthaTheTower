@@ -26,8 +26,8 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 
 - Base `tower_sdk_compat.py`: no typed Module Effects decoding; raw arrays only.
 - Separate `module_extractor.py`: partial catalog-backed decoding exists.
-- Effect ID 0 is retained in raw arrays but omitted from the decoded list; explicit empty-slot output remains pending.
-- Exactly-eight shape validation, malformed/short/extra array diagnostics, display formatting, target-substat IDs, and SDK oracle parity remain pending.
+- SUPERSEDED: decoded preview now emits explicit Effect ID 0 empty-slot records; raw source arrays remain preserved.
+- SUPERSEDED: eight-position preview, shape diagnostics, canonical display formatting, and target-substat IDs are implemented. Synthetic SDK oracle parity execution remains pending.
 - Proposed output contract: `MODULE-EFFECTS-AUDIT-2026-12-04.md`.
 
 ## Validation status
