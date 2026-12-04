@@ -93,3 +93,10 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 - displayValue remains null with KNOWN_EFFECT_DISPLAY_PENDING because the canonical chart formatter is not yet ported; no approximate value is presented as SDK parity.
 - build_report() remains intentionally raw-only; typed extraction remains separately callable.
 - Regression tests were added but NOT RUN. Full effect output parity is NOT PROVEN.
+
+## 2026-12-04 — Catalog integrity checkpoint
+
+- Module and effect catalog loaders now validate duplicate IDs, required fields, value types, declared row counts, and SDK version.
+- Module metadata preserves 52 named rows, empty index 0, and known missing index 49.
+- Synthetic validation tests were added but NOT RUN. The catalog JSON data itself was not modified.
+- SDK catalog drift remains unverified by executed comparison.
