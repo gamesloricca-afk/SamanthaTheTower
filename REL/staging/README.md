@@ -1,6 +1,8 @@
 # REL Staging — Relationship Traversal
 
-**Status:** STAGING / PARTIAL — traversal, pinned-revision runtime caller, authenticated HTTP API, and local CI contract tests are implemented; deployment and ChatGPT connector invocation are not verified.
+> **Controlling architecture decision (AUDIT, 2026-12-04):** REL is a logical capability, not a hosted service. The Node.js caller and authenticated HTTP API described below are historical/experimental staging artifacts only. They are **not approved deployment targets** and must not be started, hosted, exposed, or used to create a third Samantha environment. GitHub Actions is CI only. ChatGPT coordinates using only capabilities and data actually available in the current session.
+
+**Status:** HISTORICAL STAGING ARTIFACTS — traversal/caller/API source and CI tests exist in this branch; no service deployment or ChatGPT runtime invocation is approved or verified.
 
 ## Scope and ownership
 
@@ -123,7 +125,9 @@ The two host functions above are integration dependencies, not supplied GitHub p
 See `CHATGPT-GITHUB-PLUGIN-RUNTIME-CONTRACT.md` for the explicit boundary: the Node.js caller is testable in a Node-capable host, but ordinary ChatGPT GitHub file/search access does not itself prove Node module execution, filesystem mounting, or persistent in-memory state across turns. Therefore direct ChatGPT/GitHub plugin runtime integration remains NOT VERIFIED.
 
 
-## Authenticated HTTP runtime API — staging
+## Historical authenticated HTTP API artifact — NOT APPROVED FOR DEPLOYMENT
+
+The following API implementation notes are retained only to document prior experimental work. They do not authorize a backend, endpoint, server, hosting, deployment, credentials, or ChatGPT connector.
 
 The staging HTTP service exposes only two routes:
 
@@ -160,12 +164,14 @@ The resolver checks the official repository's GKB branch HEAD through the GitHub
 
 **Important freshness/deployment boundary:** the service does not run git fetch or mutate repository refs. The operator/deployment process must keep the local clone's object database current and fetch the GKB branch using an appropriately restricted read-only credential. If the resolved SHA is absent locally, the service fails closed; it does not fall back to an older snapshot.
 
-### Security and deployment boundary
+### Historical security notes — not a deployment guide
+
+The deployment-oriented notes below are superseded by the controlling two-environment architecture and must not be used to deploy this service.
 
 - Bind to loopback/private networking and place the service behind an HTTPS reverse proxy or managed HTTPS ingress before any remote use.
-- Keep SAMANTHA_REL_API_TOKEN and GITHUB_READ_TOKEN in the deployment secret manager, never in Git, fixtures, logs, or ChatGPT instructions.
+- Historical note only: do not provision a deployment secret manager or deploy these credentials. Never place tokens in Git, fixtures, logs, or ChatGPT instructions.
 - Apply platform-level TLS, ingress allowlisting, request timeouts, secret rotation, monitoring, and distributed rate limiting before production.
 - The included rate limiter is process-local and is not a substitute for gateway-level controls.
 - No production deployment, persistent cross-process cache, SJI account storage, SDE, or ChatGPT Project connector is included in this staging change.
 
-The HTTP API is a backend execution surface. ChatGPT will not call it merely because this code exists in GitHub; a supported ChatGPT connector/MCP integration and an authenticated connection must be configured and tested separately.
+This API is a historical backend execution artifact and is outside the accepted architecture. Do not configure a ChatGPT connector/MCP integration or an authenticated endpoint for it. No hosted service or third environment is permitted.
