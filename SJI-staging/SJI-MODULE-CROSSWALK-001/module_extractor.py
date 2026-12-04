@@ -86,7 +86,81 @@ def _load_effect_catalog() -> dict[int, dict[str, Any]]:
     return indexed
 
 
+
 MODULE_EFFECT_CATALOG = _load_effect_catalog()
+
+
+def _load_substat_chart() -> dict[str, Any]:
+    path = Path(__file__).with_name("module_substat_chart.json")
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    if payload.get("sdkVersion") != SDK_VERSION or payload.get("sdkSourceCommit") != "9a95672578fa064d71ddd54fad2ce5027a310b3a":
+        raise ValueError("Module substat chart SDK version/source metadata drift")
+    rows = payload.get("rows")
+    if not isinstance(rows, list) or len(rows) != 73:
+        raise ValueError("Module substat chart row metadata drift")
+    indexed: dict[tuple[str, str], dict[str, Any]] = {}
+    for row in rows:
+        if not isinstance(row, dict) or not isinstance(row.get("label"), str) or not isinstance(row.get("valuesByRarity"), dict):
+            raise ValueError("Module substat chart row has invalid shape")
+        for rarity, value in row["valuesByRarity"].items():
+            if rarity not in payload.get("baseRarities", []) or not isinstance(value, str):
+                raise ValueError("Module substat chart rarity/value is invalid")
+        key = (row["label"], "global")
+        if key in indexed:
+            raise ValueError(f"Duplicate substat chart label: {row['label']}")
+        indexed[key] = row
+    return {"metadata": payload, "rows": indexed}
+
+
+MODULE_SUBSTAT_CHART = _load_substat_chart()
+
+
+def _parse_canonical_value(raw: str) -> float | None:
+    cleaned = raw.strip()
+    for suffix in ("%", "x", "s", "m", "°"):
+        if cleaned.endswith(suffix):
+            cleaned = cleaned[:-len(suffix)]
+            break
+    if cleaned.startswith("+"):
+        cleaned = cleaned[1:]
+    match = re.search(r"-?\\d+(?:\\.\\d+)?", cleaned)
+    if not match:
+        return None
+    try:
+        value = float(match.group(0))
+    except ValueError:
+        return None
+    return value if math.isfinite(value) else None
+
+
+def _format_effect_display_value(label: str, category: str, tier: str, benefit_value: int | float) -> str | None:
+    metadata = MODULE_SUBSTAT_CHART["metadata"]
+    canonical_category = metadata["categoryMap"].get(category)
+    canonical_label = metadata.get("labelAliases", {}).get(label, label)
+    if canonical_label == "Death Wave - Quantity":
+        values = {"Epic": "+1", "Legendary": "+2", "Mythic": "+3", "Ancestral": "+4"}
+        if tier in values:
+            return values[tier]
+    definition = MODULE_SUBSTAT_CHART["rows"].get((canonical_label, "global"))
+    if definition is None:
+        return f"+{benefit_value}" if benefit_value else None
+    values = definition["valuesByRarity"]
+    if tier in metadata["baseRarities"] and values.get(tier):
+        return values[tier]
+    if not benefit_value:
+        return None
+    best = None
+    for rarity in metadata["baseRarities"]:
+        canonical = values.get(rarity)
+        if not canonical:
+            continue
+        parsed = _parse_canonical_value(canonical)
+        if parsed is None:
+            continue
+        delta = abs(abs(float(benefit_value)) - abs(parsed))
+        if best is None or delta < best[0]:
+            best = (delta, canonical)
+    return best[1] if best else f"+{benefit_value}"
 
 
 def _enum_number(raw: Any) -> int | float | None:
@@ -139,44 +213,56 @@ def _target_substat_id(category: str, label: str) -> str:
     return f"{category.lower()}-{slug}"
 
 
-def _decode_effects(effects: list[int | float | None], locks: list[bool], category: str | None) -> list[dict[str, Any]]:
-    decoded: list[dict[str, Any]] = []
+def _decode_effects(effects: list[int | float | None], locks: list[bool], category: str | None) -> list[dict[str, Any] | None]:
+    """Mirror TowerSDK decodeModuleSubstats: stable eight-position output with null empties."""
+    decoded: list[dict[str, Any] | None] = [None] * 8
     module_types = {"Cannon": 0, "Armor": 1, "Generator": 2, "Core": 3}
     rarity_values = {"Common": 1, "Rare": 2, "Epic": 4, "Legendary": 6, "Mythic": 8, "Ancestral": 10}
-    for slot_index, effect_id in enumerate(effects):
-        if effect_id == 0:
-            continue
-        row = MODULE_EFFECT_CATALOG.get(effect_id)
+    for slot_index in range(min(len(effects), 8)):
+        effect_id = effects[slot_index]
         locked = locks[slot_index] if slot_index < len(locks) else None
+        if effect_id == 0:
+            decoded[slot_index] = {
+                "slotIndex": slot_index, "effectId": 0, "isEmpty": True,
+                "label": None, "tier": None, "rarity": None, "rarityValue": None,
+                "moduleType": None, "benefitType": None, "clusterIndex": None,
+                "benefitValue": None, "displayValue": None, "targetSubstatId": None,
+                "locked": locked, "category": None, "error": None,
+                "decodeStatus": "EMPTY_SLOT",
+            }
+            continue
+        row = MODULE_EFFECT_CATALOG.get(effect_id) if isinstance(effect_id, int) and not isinstance(effect_id, bool) else None
         if row is None:
-            decoded.append({
-                "slotIndex": slot_index, "effectId": effect_id,
-                "label": f"Unknown Effect {effect_id}", "tier": "Unknown", "rarity": "Common",
+            label = f"Unknown Effect {effect_id}"
+            decoded[slot_index] = {
+                "slotIndex": slot_index, "effectId": effect_id, "isEmpty": False,
+                "label": label, "tier": "Unknown", "rarity": "Common",
                 "rarityValue": 0, "moduleType": 0, "benefitType": 0,
                 "clusterIndex": -1, "benefitValue": 0, "displayValue": None,
-                "targetSubstatId": _target_substat_id(category, f"Unknown Effect {effect_id}") if category else None,
-                "locked": locked,
-                "category": None, "error": "Effect ID not in module effects table",
+                "targetSubstatId": _target_substat_id(category, label) if category else None,
+                "locked": locked, "category": None,
+                "error": "Effect ID not in module effects table",
                 "decodeStatus": "UNKNOWN_EFFECT_ID",
-            })
+            }
             continue
         error = None
         if row["category"] and category and row["category"] != category:
             error = f"Effect {effect_id} belongs to {row['category']}, not {category}"
         label = row["label"]
-        decoded.append({
-            "slotIndex": slot_index, "effectId": effect_id, "label": label,
-            "tier": row["rarity"], "rarity": row["rarity"], "rarityValue": rarity_values.get(row["rarity"], 0),
+        tier = row["rarity"]
+        display = _format_effect_display_value(label, category, tier, row["benefit"]) if category else None
+        decoded[slot_index] = {
+            "slotIndex": slot_index, "effectId": effect_id, "isEmpty": False,
+            "label": label, "tier": tier, "rarity": tier,
+            "rarityValue": rarity_values.get(tier, 0),
             "moduleType": module_types.get(row["category"], 0),
             "benefitType": row["benefitType"],
             "clusterIndex": row["clusterIndex"], "benefitValue": row["benefit"],
-            # SDK displayValue depends on its canonical substat chart. Keep null
-            # rather than inventing a unit/format until that chart is ported.
-            "displayValue": None,
+            "displayValue": display,
             "targetSubstatId": _target_substat_id(category, label) if category else None,
             "locked": locked, "category": row["category"], "error": error,
-            "decodeStatus": "KNOWN_EFFECT_DISPLAY_PENDING",
-        })
+            "decodeStatus": "DECODED",
+        }
     return decoded
 
 
