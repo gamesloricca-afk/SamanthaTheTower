@@ -447,3 +447,12 @@ The Project Owner explicitly authorized alignment of README documentation across
 - **Validation:** every changed documentation path was re-fetched and checked for the intended alignment markers. No code tests or CI workflows were run because this was documentation-only.
 - **Scope integrity:** no new branch or folder; no code, schema, canonical GKB record, player JSON, workflow, server/API, deployment, PR, or merge was changed. The SOP v1.8 status remains Draft pending formal Project Owner approval.
 - **Branch HEADs at closeout pre-AUDIT-log update:** `{"main":"4db9e827955ee3688a3964d003a578fae50c8e7f","AUDIT":"21b453922de24b85c36ab213015958929a86a152","GKB":"71790b472e5865f2a81cb91318d3296202613d2b","SDE":"edfeb45c28de36082b3754ba147184590dc8f587","SJI":"cc87bc078dc250b456cddef898664c8b34db5eb0","SOP":"18a69780d448f9be9a79ee30e230f17c1cf6672c","TestAccount":"5ddf731bd77e61ca08f046d1cc13932ce3b54f60"}`.
+
+
+## 2026-12-04 — Project Owner approval of SOP-DA-001 V1.8
+
+- **Decision:** APPROVED. The Project Owner explicitly stated “Approved saja” in the Samantha Finisher project conversation on 2026-12-04, approving `SOP/SOP-DA-001_v1.8.md`.
+- **Repository record:** SOP V1.8 approval status and approval record updated in the document; SOP root README now identifies V1.8 as the approved standard. V1.7 remains unchanged as historical record.
+- **Backlog:** REC-SOP-001 updated to APPROVED. Any implementation/conformance gaps remain separate work.
+- **Scope:** Approval is for SOP-DA-001 V1.8 as the governing analytical procedure. It does not authorize unrelated code, schema, canonical data, player data, runtime, API/server, deployment, GitHub Actions/workflow, or other implementation changes.
+- **Operational caveat:** Approval of the procedure does not prove every described module, integration, parser, or runtime capability is implemented or operational.
