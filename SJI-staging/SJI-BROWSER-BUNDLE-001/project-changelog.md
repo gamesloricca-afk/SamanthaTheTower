@@ -10,3 +10,13 @@
 - Added a 25 MiB input bound; no upload, network call, persistent storage, or account fixture is part of this prototype.
 - Build/test execution is pending the first GitHub Actions run.
 - No other branch, SJI owner branch, player-save fixture, or existing parser was changed.
+
+
+## 2026-12-04 — First browser-target CI success
+
+- GitHub Actions run 47312335500 completed SUCCESS.
+- Browser ESM build passed; synthetic smoke test passed.
+- The seven selected extractors were invoked without exception against synthetic-only data.
+- Malformed JSON, unsupported binary/private-save input, and the configured size limit were rejected by the smoke test.
+- Artifact SJI-TowerSDK-browser-bundle-0.14.1 (ID 15829865656; 987,436 bytes; 14-day retention) contains the bundle, build report, LICENSE, and NOTICE.
+- Evidence boundary remains unchanged: Node File API smoke test only; no real browser, ChatGPT upload, semantic game-version validation, or Samantha end-to-end execution.

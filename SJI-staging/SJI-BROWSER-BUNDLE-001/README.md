@@ -1,6 +1,6 @@
 # SJI Browser Bundle Prototype 001
 
-**Status:** authorized prototype; CI verification pending  
+**Status:** browser-target build and synthetic smoke test verified; real-browser and ChatGPT runtime unverified  
 **Branch:** TestAccount  
 **SDK:** thetowersdk 0.14.1  
 **Upstream source commit:** 9a95672578fa064d71ddd54fad2ce5027a310b3a
@@ -35,6 +35,13 @@ npm test
 ~~~
 
 The build targets browser ESM and fails if the selected dependency graph requires Node built-ins. The build output includes the upstream LICENSE and NOTICE files and a privacy-safe build report.
+
+## Latest CI result
+
+- GitHub Actions run [47312335500](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47312335500) completed with conclusion SUCCESS.
+- Browser ESM build passed and the synthetic File API smoke test passed.
+- The generated bundle and upstream notices were uploaded as artifact SJI-TowerSDK-browser-bundle-0.14.1 (artifact ID 15829865656; 987,436 bytes; 14-day retention).
+- This run did not execute in a real browser or inside ChatGPT.
 
 ## Evidence limits
 

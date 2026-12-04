@@ -1,7 +1,7 @@
 # SJI Browser Bundle Prototype 001 — Project Checkpoint
 
 - **Task:** SJI-BROWSER-BUNDLE-001
-- **Status:** IMPLEMENTED IN SOURCE — CI VALIDATION PENDING
+- **Status:** BROWSER-TARGET BUILD + SYNTHETIC SMOKE TEST VERIFIED — REAL BROWSER / CHATGPT RUNTIME UNVERIFIED
 - **Branch:** TestAccount
 - **Folder:** SJI-staging/SJI-BROWSER-BUNDLE-001
 - **Authorization:** Project Owner approval received on 2026-12-04
@@ -34,6 +34,15 @@ Build a minimal browser-targeted ESM bundle for local official JSON export parsi
 ## Known technical finding
 
 The inspected TowerSDK 0.14.1 package manifest does not expose the documented save-decoder subpath in its exports map. The prototype therefore imports the public readToolExportJson function from the save entry point. No package-internal path is used.
+
+## CI verification — 2026-12-04
+
+- Run: [47312335500](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47312335500) — SUCCESS.
+- Browser ESM build: passed.
+- Synthetic File API smoke test: passed.
+- Seven extractors invoked without exception.
+- Invalid JSON, unsupported binary input, and oversize input rejected.
+- Artifact ID: 15829865656; name SJI-TowerSDK-browser-bundle-0.14.1; size 987,436 bytes; 14-day retention.
 
 ## Validation gate
 

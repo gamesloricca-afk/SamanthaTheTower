@@ -2,7 +2,7 @@
 
 ## Current status
 
-**Source and CI workflow authored; first CI execution pending.**
+**Browser-target build and synthetic smoke test passed in GitHub Actions; real-browser and ChatGPT execution remain untested.**
 
 | Workstream | Status | Notes |
 |---|---|---|
@@ -13,12 +13,20 @@
 | Browser ESM entry | AUTHORED | Local File/Blob read, 25 MiB bound, seven extractors |
 | Build script | AUTHORED | esbuild browser platform, ESM, output hash/report |
 | License handling | AUTHORED | Copies upstream LICENSE and NOTICE into build artifact |
-| Synthetic smoke tests | AUTHORED | No player-save fixtures |
-| GitHub Actions CI | AUTHORED | TestAccount workflow; CI only |
-| Browser-target bundle execution | PENDING | Awaiting GitHub Actions |
+| Synthetic smoke tests | PASSED | Seven extractors; invalid input and size-bound checks |
+| GitHub Actions CI | PASSED | Run 47312335500; CI only |
+| Browser-target bundle execution | COMPLETE | GitHub Actions run 47312335500 passed |
 | Real browser execution | NOT TESTED | Not claimed |
 | ChatGPT upload runtime | NOT TESTED / BLOCKED | No supported execution surface established |
 | Semantic/game-version compatibility | UNVERIFIED | Outside this prototype's acceptance |
+
+## CI evidence — 2026-12-04
+
+- Run 47312335500: SUCCESS.
+- Browser ESM build and synthetic File API smoke test: passed.
+- Artifact 15829865656 contains the bundle, build report, LICENSE, and NOTICE.
+- Test input was synthetic only; no player-save fixture or personal account data was read.
+- Real browser and ChatGPT upload execution remain NOT TESTED.
 
 ## Next actions
 
