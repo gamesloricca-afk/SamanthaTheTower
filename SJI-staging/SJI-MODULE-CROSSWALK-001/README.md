@@ -128,3 +128,17 @@ A closer read of the pinned SDK save reader confirms that each Effects entry is 
 ## 2026-12-04 — Unknown-effect save API nuance
 
 The pinned SDK distinguishes the lower-level single-effect decoder from the save-substat projection. The lower-level tier is Unknown, while decodeModuleSaveEffect() normalizes that tier through asRarity() to Common. decodeModuleSaveSubstats() also generates a targetSubstatId from the fallback label. The Python decoded record now preserves both tier=Unknown and rarity=Common, and generates the same category-prefixed fallback slug when the module category is known. This supersedes the earlier note that unknown-effect rarity should be "Unknown" in the save-substat output.
+
+
+## Module Effects parity implementation — 2026-12-04
+
+The existing typed crosswalk now includes a pinned 73-row canonical substat chart snapshot (module_substat_chart.json) and a formatter ported from TowerSDK 0.14.1 formatModuleSaveEffectDisplayValue(). Decoded Module Effects expose an eight-position preview array: empty Effect ID 0 positions are explicit records, positions after a short source array are null, and positions beyond eight remain preserved in the raw source array while a shape warning is emitted. EffectLocked values are paired by original index; array lengths and lock-input validity are recorded in diagnostics.
+
+Synthetic-only test assets and an SDK oracle comparator have been added:
+- fixtures/module-effects-synthetic.json
+- module-effects-oracle.mjs
+- module-effects-parity.py
+
+The comparator targets TowerSDK 0.14.1 decodeModuleSubstats() preview semantics, not a claim that the SDK save reader itself imposes an eight-entry cap. The base tower_sdk_compat.py CLI report remains raw-observation-only and is not implicitly integrated with this crosswalk.
+
+**Validation status:** tests and oracle comparison are authored and wired into the existing TestAccount SJI staging workflow, but execution is still pending. No player-save fixtures were used for this Module Effects task. ChatGPT upload runtime and game-version compatibility remain unverified.
