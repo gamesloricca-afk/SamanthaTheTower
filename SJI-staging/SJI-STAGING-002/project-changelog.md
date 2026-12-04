@@ -17,3 +17,5 @@
 - Workflow is triggered by relevant pushes, pull requests targeting `TestAccount`, or manual dispatch.
 - CI output is limited to aggregate validation statuses and counts; no raw player JSON values are printed or uploaded as artifacts.
 - First GitHub Actions run must complete before native CI status can be reported.
+
+- First native Node.js 20 CI run exposed one test assertion using reference equality for a JSON array; corrected the regression assertion to compare array contents. Parser behavior was not changed.
