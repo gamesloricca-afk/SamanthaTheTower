@@ -49,3 +49,11 @@
 - Pinned TowerSDK 0.14.1 oracle comparison passed for normalized root and Battle History live list on the synthetic fixture and all four explicitly approved existing fixtures.
 - Evidence: workflow 47363126625, commit fac1f8f32d79cc507245081ce8662989a30f33f1.
 - Scope: existing TestAccount/SJI-staging folder and its existing workflow only; no new branch/folder, fixture changes, raw data artifact, typed-domain integration, or ChatGPT runtime changes.
+
+
+## 2026-12-04 — Sibling Module Effects crosswalk status correction
+
+- Separate SJI-MODULE-CROSSWALK-001 now implements the eight-position decoded preview, explicit zero-ID empty slots, canonical display values, and synthetic SDK oracle comparison harness.
+- The new crosswalk test suite and oracle comparison are not yet executed.
+- This base reader remains unchanged in scope: build_report() does not invoke extract_modules(); typed Module Effects are not included in this CLI report.
+- ChatGPT upload runtime and end-to-end execution remain unverified.
