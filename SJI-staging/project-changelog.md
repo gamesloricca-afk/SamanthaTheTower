@@ -102,3 +102,10 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Combined new findings with earlier static comparison findings and retained the distinction between save-reader parity and preview-only decoder behavior.
 - Updated the SJI staging navigation/progress/checkpoint records to point to the consolidated audit.
 - Documentation only. No code, test source, fixture, catalog, workflow, or other branch changed. No tests were run; no full SDK parity claim is made.
+
+## 2026-12-04 — Function-level Python vs TowerSDK audit addendum
+
+- Linked the new detailed findings to the existing SJI SDK parity audit register.
+- Recorded reported exact catalog snapshot matches and corrected false-positive parity concerns from earlier preliminary notes.
+- Added the detailed numeric, Assist, migration, effects, comparator, overflow, BOM, and CI findings.
+- Documentation only; no code, tests, fixtures, catalogs, workflows, or other branches changed. No tests run.
