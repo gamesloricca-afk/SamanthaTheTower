@@ -100,3 +100,10 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 - Module metadata preserves 52 named rows, empty index 0, and known missing index 49.
 - Synthetic validation tests were added but NOT RUN. The catalog JSON data itself was not modified.
 - SDK catalog drift remains unverified by executed comparison.
+
+## 2026-12-04 — SDK nuance correction checkpoint
+
+- Migrated slot levels now distinguish the SDK's no-flag raw-number safe-integer guard from the flagged branch's coerceSaveNumber-then-safe-integer guard.
+- Unknown effect save-substat output preserves tier Unknown but projects rarity Common through the SDK asRarity fallback; targetSubstatId is generated from the fallback label.
+- Normalized Effects now follow SDK coerceSaveNumber(value) ?? 0, with effectsRaw retaining original input.
+- Tests added/updated but NOT RUN; no oracle validation yet.
