@@ -692,3 +692,17 @@ This status update supersedes the earlier migration-pending and authorization-bl
 This update supersedes prior backlog statements that the SDE README still requires a separate alignment. Historical entries are retained as records of the prior state.
 
 Detailed report: `AUDIT/SDE-README-V3-ALIGNMENT-2026-12-04.md`.
+
+
+## SDE-CHATGPT-NATIVE-HANDOFF-AUDIT-001 — superseding status (2026-12-04)
+
+| Work item | Status | Evidence / next gate |
+|---|---|---|
+| SDE request producer in owner branch | NOT PRESENT IN REVIEWED COMPLETE SDE TREE | SDE tree 40 entries; evaluator/validator consume caller-supplied request |
+| REC-INT-001 SDE request adapter | CONTRACT/STATIC FIXTURE ONLY | Adapter schema checks envelope; no bundle-to-request builder implementation |
+| Current SDE semantic-validator integration test | NOT PRESENT | REC suite uses AJV against pinned v3 schema and static fixture assertions; it does not import SDE `validateRequest()` or `evaluateDecision()` |
+| ChatGPT-native SJI/GKB/REL-to-SDE handoff | NOT VERIFIED | SJI upload SDK execution blocked; GKB/REL Node code requires filesystem/host functions unavailable in ordinary GitHub read access |
+| Logical SDE execution definition | OWNER DECISION REQUIRED | Confirm if ChatGPT-native reasoning following SDE contracts/policy is accepted; otherwise actual Node execution is unsupported in current two-environment surface |
+| Samantha operational acceptance | NOT ESTABLISHED | MasterPrompt end-to-end criteria still require one reproducible scenario with SJI, GKB, REL, context assembly and SDE |
+
+Detailed report: `AUDIT/SDE-CHATGPT-NATIVE-HANDOFF-READINESS-AUDIT-2026-12-04.md`.
