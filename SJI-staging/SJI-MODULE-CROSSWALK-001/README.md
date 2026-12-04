@@ -142,3 +142,8 @@ The comparator targets TowerSDK 0.14.1 decodeModuleSubstats() preview semantics,
 ## CI correction note — 2026-12-04
 
 The first workflow attempt (47367043849) failed at catalog import because one pinned SDK row has clusterCategory=null for Unknown Stat 0. The validator now accepts that optional null while keeping the remaining required fields strict, and a regression assertion was added. The unit suite and oracle comparison were skipped in the failed attempt; a fresh run is required.
+
+
+## Second CI correction note — 2026-12-04
+
+Workflow 47367275619 executed 28 tests: 26 passed, 2 failed. The category-mismatch fixture used the Cannon slot instead of Armor, and unknown numeric effect labels rendered as Python 999.0 rather than JavaScript 999. Both have been corrected. The SDK oracle step was skipped after the unit-test failures; another run is required.
