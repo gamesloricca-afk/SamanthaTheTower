@@ -11,3 +11,4 @@
 - Effect label resolution remains explicitly NOT_IMPLEMENTED; effect IDs and lock flags are retained without guesses.
 - Tests authored but not executed in this session due unavailable authorized Python runtime.
 - No player save file, workflow, SDK upstream file, other branch, or runtime integration changed.
+\n## 2026-12-04 — Module effect catalog crosswalk\n\n- Added 331 effect-ID rows and 74 substat-cluster labels from pinned SDK 0.14.1 asset/enums source.\n- Typed extractor now decodes effect label, rarity, category, benefit, cluster index, and per-slot lock flag.\n- Category mismatches and unknown effect IDs remain explicit.\n- SDK-equivalent display-value formatting and target-substat IDs remain pending.\n
