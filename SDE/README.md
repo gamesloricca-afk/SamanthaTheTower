@@ -1,8 +1,10 @@
 # Strategic Decision Engine (SDE)
 
+> **Architecture boundary (2026-12-04):** SDE is the strategic-decision owner branch. The source implementation and its tests are repository artifacts; GitHub CI evidence does not prove ChatGPT can execute the module. Samantha's user-facing analysis must use only capabilities actually available inside ChatGPT + GitHub.
+
 **Status:** Implemented candidate; verification is limited to standalone tests in this branch.  
 **Active contract version:** 2.0.0 (v1 schemas retained as historical artifacts).  
-**Runtime:** Node.js >=20, ES Modules, Node built-in test runner.
+**Execution boundary:** Standalone Node.js implementation artifact; repository CI/standalone tests only. It is not invoked by ChatGPT and is not a deployed Samantha runtime.
 
 ## Responsibility and boundaries
 
