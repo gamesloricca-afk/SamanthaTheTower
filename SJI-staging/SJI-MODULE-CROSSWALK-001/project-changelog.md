@@ -97,3 +97,13 @@ The separate `SJI-MODULE-CROSSWALK-001` decoder is not imported by this base rea
 ### Workflow isolation note
 
 The SJI staging workflow run 47365102313 included the existing Validate existing player saves (aggregate output only) step after a staging commit. This was unintended for this synthetic-only task. The step summary reported success; logs were not inspected and no assertion is made here about their detailed contents. The workflow condition has since been tightened so unrelated staging changes do not run player-save validation.
+
+
+## 2026-12-04 — Final synthetic parity coverage refinements
+
+- Scoped canonical chart lookup by SDK category, including Armor → Defense, so category-mismatched effects use the same benefit fallback as TowerSDK.
+- Corrected the canonical numeric parser to use decimal-aware digit matching.
+- Matched SDK preview duplicate-label diagnostics for known and unknown labels.
+- Added per-position lockInputValid and preserved missing/malformed lock states as unknown instead of silently asserting unlocked.
+- Expanded the synthetic oracle fixture to cover category mismatch and duplicate labels; expanded unit coverage to **27 tests authored**.
+- Test execution and oracle comparison remain PENDING. No test result or SDK parity PASS is claimed.
