@@ -137,3 +137,30 @@ See [Negative Test Matrix](NEGATIVE-TEST-MATRIX-2026-12-04.md) for named synthet
 - Record unknown-effect presentation as a diagnostic-output parity gap.
 - Do not infer stricter rejection rules from the fact that a value looks malformed: SDK save ingestion itself uses permissive numeric coercion for several fields.
 - No code or tests were changed or executed in this audit update.
+
+
+## 13. Authorized Module Effects implementation — 2026-12-04
+
+The Project Owner authorized implementation in the existing TestAccount staging folder. The following changes are now present:
+
+1. **Canonical display values:** module_substat_chart.json snapshots 73 canonical substat rows from pinned SDK 0.14.1 src/data/modules/substats.ts. The Python formatter ports formatModuleSaveEffectDisplayValue() including category mapping (Armor → Defense), Rend Armor Mult alias, the Death Wave quantity special case, exact rarity chart values, nearest canonical fallback, and raw benefit fallback.
+2. **Eight positional preview slots:** _decode_effects() returns exactly eight positions. Effect ID 0 is an explicit EMPTY_SLOT record. Missing trailing source positions are None. Unknown IDs preserve their source ID and use the SDK fallback label/tier/default metadata.
+3. **Source preservation and diagnostics:** raw Effects and EffectLocked arrays are retained. Locks remain paired by index. Expected/observed array lengths, shape validity, lock-input validity, and warnings are exposed. More than eight source Effects remain in the raw array; only the preview decoder output is capped at eight.
+4. **Numeric key handling:** integer-valued floating JSON numbers resolve as the same effect catalog key as JavaScript Numbers.
+5. **Synthetic oracle path:** added a synthetic fixture, a TowerSDK oracle using decodeModuleSubstats(), a Python comparator, and regression tests.
+
+### Contract distinction
+
+The eight-position cap is the behavior of SDK preview decoding decodeModuleSubstats(), not a claim that readSaveModuleItem() truncates the stored Effects array. The Python crosswalk preserves the complete normalized/raw source arrays and exposes an eight-position decoded preview separately. CI parity is intended against decodeModuleSubstats() for the synthetic fixture.
+
+### Validation state
+
+- Implementation and test authoring: COMPLETE.
+- GitHub Actions execution of the new crosswalk suite/oracle: PENDING; no PASS claim.
+- No real player-save fixture was intentionally used for this Module Effects task.
+- tower_sdk_compat.py build_report() remains raw-observation-only; no automatic integration was added.
+- ChatGPT upload-to-Python runtime and game-version compatibility remain UNVERIFIED.
+
+### Workflow isolation disclosure
+
+A prior SJI staging workflow run 47365102313 included the existing aggregate player-save validation step after a staging change. This was unintended for the synthetic-only scope. The run summary showed that step completed successfully; its logs were not inspected. The workflow is now configured to run player-save validation only when a push explicitly adds or modifies a file under fixtures/player-saves/.
