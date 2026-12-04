@@ -1,5 +1,7 @@
 # GRE review workspace
 
+> **Architecture boundary (2026-12-04):** GRE is a review method, not a separate branch or service. This GKB-owned workspace supports repository-side staging/review; GitHub Actions is CI only, and the Node.js CLI is not a player-facing ChatGPT runtime.
+
 This directory is reserved for reviewer-authored GRE decisions. The generated staging envelope and review packet remain reproducible from the pinned snapshot and are uploaded as CI artifacts.
 
 ## Review flow
@@ -18,7 +20,7 @@ This directory is reserved for reviewer-authored GRE decisions. The generated st
 
    Reviewer-authored source attribution overrides belong inside that canonical JSON as `sourceTypeOverrides`, keyed by the exact source IDs.
 
-5. Commit the append-only `decisions.jsonl` to the integration branch so the reviewer, date, note, and each decision revision remain traceable in Git history.
+5. Commit the append-only `decisions.jsonl` to the owning `GKB` branch so the reviewer, date, note, and each decision revision remain traceable in Git history.
 
 ## Explicit canonical publishing
 
