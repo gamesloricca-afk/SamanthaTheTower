@@ -504,3 +504,29 @@ Pin the oracle to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`; do not use 
 - **Positive parity:** `_boolean()` and live Unity List size handling are reported aligned; preserve them rather than tightening behavior indiscriminately.
 
 **Overall:** Python remains a partial TowerSDK compatibility implementation. The catalog snapshot is reported to match; the extraction logic and validation evidence are not yet equivalent. Full extraction parity and semantic parity remain **NOT PROVEN**.
+
+## 8. Authorized correction disposition — 2026-12-04
+
+The Project Owner authorized implementation corrections for the audited P0 numeric and oracle-comparison findings. Work was limited to existing SJI staging folders on TestAccount.
+
+### Corrected in source
+
+- Generic floor conversion was removed from the Modules numeric helper. Fractional SDK-coerced values remain fractional and no longer resolve integer module/rareness/effect/Assist enum entries by flooring.
+- Assist unique-effect upgrade now requires a raw JSON numeric safe integer in the inclusive range 0–3.
+- Primary and Assist migrated levels now follow JavaScript safe-integer semantics and migration-flag fallback behavior.
+- Huge Python integers that overflow float conversion now return a safe null result from numeric coercion.
+- String input now normalizes a leading BOM without changing the original UTF-8 byte-count calculation.
+- Oracle comparison now recursively distinguishes Boolean from Number while comparing finite JSON integer/decimal values as JavaScript Numbers.
+- Malformed Effect IDs are no longer converted to empty ID 0; inventory ownership evaluation safely ignores invalid effect observations.
+
+### Regression coverage added
+
+Synthetic test cases now cover fractional module identity/rarity/effect/level/Assist type, strict Assist upgrade values, primary and Assist migration boundaries, malformed Effect IDs, huge integer coercion, and Boolean-vs-Number comparator behavior.
+
+### Validation and remaining limits
+
+- Tests and pinned SDK oracle execution have NOT been run after these changes.
+- No CI workflow was changed or triggered.
+- No actual player JSON was used.
+- Module Effects displayValue/targetSubstatId/output-contract gaps, report integration, and other P1/P2 findings remain outside this correction batch.
+- Full TowerSDK parity and ChatGPT upload runtime remain NOT PROVEN / NOT TESTED.
