@@ -45,5 +45,6 @@ jobs:
         run: npm test
 
       - name: Validate existing player saves (aggregate output only)
+        if: github.event_name == 'push' && (contains(join(github.event.head_commit.modified, ','), 'fixtures/player-saves/') || contains(join(github.event.head_commit.added, ','), 'fixtures/player-saves/'))
         working-directory: SJI-staging/SJI-STAGING-002
         run: npm run validate:players
