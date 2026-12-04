@@ -31,8 +31,8 @@ git worktree add ../SamanthaTheTower-SDE SDE
 cd ../SamanthaTheTower-SDE/SDE
 npm install --ignore-scripts --no-audit --no-fund
 cd -
-cd TestAccount/SDE-staging/SDE-CHATGPT-NATIVE-EVALUATOR-COMPATIBILITY-001
-SDE_SOURCE_DIR="$(cd ../../../../SamanthaTheTower-SDE/SDE && pwd)" npm test
+cd SDE-staging/SDE-CHATGPT-NATIVE-EVALUATOR-COMPATIBILITY-001
+SDE_SOURCE_DIR="$(cd ../../SamanthaTheTower-SDE/SDE && pwd)" npm test
 ```
 
 If the local directory layout differs, set `SDE_SOURCE_DIR` to the absolute path of the checked-out SDE package directory (the directory containing `src/index.mjs` and `package.json`).
