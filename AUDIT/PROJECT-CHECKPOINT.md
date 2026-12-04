@@ -1272,3 +1272,15 @@ Owner authorization received for README alignment across all seven branches and 
 - **Data integrity:** synthetic `research.Damage` remains UNKNOWN; GKB conflict remains OPEN; no genuine player JSON, canonical GKB or other module data changed.
 - **Status:** REC-INT-001 V3 STAGING MIGRATION COMPLETED / CI VERIFIED. Static synthetic contract tests only; no live module handoff or Samantha operational acceptance.
 - **Detailed report:** `AUDIT/REC-INT-001-V3-STAGING-MIGRATION-2026-12-04.md`.
+
+
+## 2026-12-04 — REC-INT-001 v3 migration — semantic provenance correction and final CI
+
+- Post-pass review against the actual SDE v3 semantic validator found that `fixture:sji:001` existed in the synthetic account fact provenance but was not registered in `request.evidence.sources`.
+- Corrected the synthetic request manifest with `ref=fixture:sji:001`, `owner=SJI`, `status=unverified`, `retrievedAt=null`; account fact state remains UNKNOWN and no value was fabricated.
+- Added explicit regression asserting the account provenance ref resolves to the SJI-owned unverified manifest source and that provenance status matches.
+- Updated README section 17 to document this semantic requirement.
+- **Final TestAccount HEAD:** `8b700a6d8d81bc5d3ad477015827c725269f8ce7`.
+- **Final CI:** run `47374126356` SUCCESS on exact final HEAD; 26/26 passed, 0 failed/cancelled/skipped. This supersedes the earlier pass `47373404656`.
+- Exactly six authorized REC-INT-001 paths changed from pre-migration base; no unrelated path, player JSON, canonical GKB, or owner module changed.
+- Detailed report: `AUDIT/REC-INT-001-V3-STAGING-MIGRATION-2026-12-04.md`.
