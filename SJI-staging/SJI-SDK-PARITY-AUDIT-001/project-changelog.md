@@ -24,3 +24,10 @@
 - Corrected prior classifications: `_boolean()` reported aligned; Unity List live-size handling aligned/nearly aligned; inventory eligibility aligned on normal inputs only.
 - Added type-aware comparator, huge integer overflow, BOM normalization, and Module Extractor CI coverage findings.
 - No code, tests, fixtures, catalog, adapter, or workflow changed. No tests were run. No implementation authorization is implied.
+
+## 2026-12-04 — Authorized P0 corrections recorded
+
+- Owner authorized correction work following audit completion.
+- Implemented numeric, Assist upgrade, migration safe-integer, malformed-effect, huge-integer, BOM, and type-aware comparator corrections in existing SJI staging code.
+- Added synthetic regression coverage; no tests were executed in this session.
+- No workflow, player data, runtime integration, or other branch changed.
