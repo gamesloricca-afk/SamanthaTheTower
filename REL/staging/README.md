@@ -90,3 +90,37 @@ The GitHub Actions workflow checks out only the two required GKB adapter files i
 
 This is an executable module-level integration test against a pinned GKB snapshot. It does not merge branches, change GKB, or prove production ChatGPT runtime integration. When the GKB owner branch changes, update the pinned SHA only after a fresh GKB contract review and corresponding integration validation.
 
+
+## Revision-aware REL runtime caller
+
+`rel-runtime-caller.mjs` connects the existing traversal core to the GKB provider through an injected host loader:
+
+- `getCurrentGkbRevision()` resolves the current GKB branch HEAD for every invocation.
+- `loadGkbRuntime({ revision })` loads the canonical-search module and canonical domains from exactly that immutable commit.
+- The caller verifies the loaded revision against the resolved HEAD before building a provider snapshot.
+- Default snapshot TTL is 5 minutes. A changed GKB HEAD triggers immediate refresh; TTL expiry also refreshes; `refreshSnapshot()` and `forceRefresh: true` provide explicit refresh.
+- If HEAD resolution, module loading, revision verification, or snapshot loading fails, the caller fails closed rather than silently serving an old snapshot.
+- Runtime metadata records the GKB SHA, revision-check time, snapshot load time/age, TTL, refresh reason, and provider snapshot details.
+
+Example:
+
+```js
+import { createRelRuntimeCaller } from './rel-runtime-caller.mjs';
+
+const relCaller = createRelRuntimeCaller({
+  getCurrentGkbRevision: async () => resolveGkbBranchHeadSha(),
+  loadGkbRuntime: async ({ revision }) => loadGkbCheckoutAt(revision),
+  maxSnapshotAgeMs: 5 * 60 * 1000
+});
+
+const response = await relCaller.invoke({
+  seedClaimIds: ['CLAIM-ID'],
+  direction: 'both',
+  maxDepth: 3,
+  maxClaims: 50
+});
+```
+
+The two host functions above are integration dependencies, not supplied GitHub plugin operations. The repository does not yet contain a real GitHub-backed checkout loader or a verified ChatGPT plugin execution bridge.
+
+See `CHATGPT-GITHUB-PLUGIN-RUNTIME-CONTRACT.md` for the explicit boundary: the Node.js caller is testable in a Node-capable host, but ordinary ChatGPT GitHub file/search access does not itself prove Node module execution, filesystem mounting, or persistent in-memory state across turns. Therefore direct ChatGPT/GitHub plugin runtime integration remains NOT VERIFIED.
