@@ -126,11 +126,12 @@ class ModuleExtractorTests(unittest.TestCase):
         ], "assistModuleSlots": [], "inventory": []}
         effect = extract_modules(root)["equipped"][0]["decodedEffects"][0]
         self.assertEqual(effect["label"], "Unknown Effect 999")
-        self.assertEqual(effect["rarity"], "Unknown")
+        self.assertEqual(effect["tier"], "Unknown")
+        self.assertEqual(effect["rarity"], "Common")
         self.assertEqual(effect["rarityValue"], 0)
         self.assertEqual(effect["clusterIndex"], -1)
         self.assertEqual(effect["benefitValue"], 0)
-        self.assertIsNone(effect["targetSubstatId"])
+        self.assertEqual(effect["targetSubstatId"], "cannon-unknown-effect-999")
         self.assertEqual(effect["decodeStatus"], "UNKNOWN_EFFECT_ID")
 
     def test_effect_category_mismatch_is_explicit(self):
