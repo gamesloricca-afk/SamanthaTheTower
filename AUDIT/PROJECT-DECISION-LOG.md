@@ -534,3 +534,14 @@ The Project Owner explicitly authorized alignment of README documentation across
 - **Final TestAccount HEAD:** `8b700a6d8d81bc5d3ad477015827c725269f8ce7`.
 - **Final CI:** run `47374126356`, SUCCESS, 26/26; supersedes earlier run `47373404656` as final acceptance evidence.
 - **Status:** REC-INT-001 v3 migration COMPLETED / CI VERIFIED, limited to synthetic contract fixtures. No live handoff or Samantha operational acceptance is implied.
+
+
+## 2026-12-04 — Owner authorization and execution: SDE-README-V3-ALIGNMENT-001
+
+- **Decision:** APPROVED. Owner's “Iya, lanjutkan” authorized the proposed SDE README audit/alignment and required AUDIT reporting.
+- **Scope:** `SDE/SDE/README.md` only on branch `SDE`, plus project audit report/checkpoint/progress/changelog/decision/backlog records on `AUDIT`.
+- **Version disposition:** Decision Request v3.0.0 active; request v2.0.0 retained as historical compatibility; Decision Result v2.0.0 and evaluation policyVersion 2.0.0 remain current.
+- **Execution:** SDE commit `db9b0c3824fab7d65005085da2f4637d7d262ddd`; README blob `f1033bfd5b78cac34886db2f1e14e0c24f14d1b8`.
+- **Validation:** one SDE path changed; documentation-only, no CI/test rerun. No code/schema/policy/result/player/canonical data changed.
+- **Boundary:** no live handoff or operational acceptance is implied. Samantha remains NOT OPERATIONAL.
+- **Report:** `AUDIT/SDE-README-V3-ALIGNMENT-2026-12-04.md`.
