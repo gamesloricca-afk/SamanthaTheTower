@@ -12,7 +12,8 @@ const STATUS = Object.freeze({
 const FIELD_STATE = Object.freeze({
   PRESENT_VALIDATED:"PRESENT_VALIDATED",
   PRESENT_USER_REPORTED:"PRESENT_USER_REPORTED",
-  CONFLICTED:"CONFLICTED"
+  CONFLICTED:"CONFLICTED",
+  PLAYER_DECLARED_JSON_DISCREPANCY:"PLAYER_DECLARED_JSON_DISCREPANCY"
 });
 const BLOCKED = new Set(["__proto__","prototype","constructor"]);
 const isObject = v => v !== null && typeof v === "object" && !Array.isArray(v);
@@ -192,25 +193,74 @@ function createManualUap(observations,options={}) {
 }
 function mergeHybrid(jsonResult,observations,options={}) {
   if(!isObject(jsonResult)||!jsonResult.uap) throw new TypeError("jsonResult must contain a UAP");
-  const uap=clone(jsonResult.uap), conflicts=[];
+  const uap=clone(jsonResult.uap), discrepancies=[];
   for(const path of Object.keys(observations||{})){
-    const item=observations[path]; if(!isObject(item)||!own(item,"value")) throw new TypeError("Each observation must contain a value");
-    assertDataPath(path); const existing=getPath(uap,path), existingProv=uap.provenance[path];
-    if(existing!==undefined && !stableEqual(existing,item.value)){
-      conflicts.push({path,jsonValue:clone(existing),manualValue:clone(item.value),jsonProvenance:clone(existingProv||{}),manualProvenance:{sourceType:"USER_STATEMENT",observedAt:item.observedAt||null}});
-      uap.provenance[path]={...(existingProv||{}),fieldState:FIELD_STATE.CONFLICTED,conflictRef:"hybrid:"+path};
-      continue;
+    const item=observations[path];
+    if(!isObject(item)||!own(item,"value")) throw new TypeError("Each observation must contain a value");
+    assertDataPath(path);
+    const existing=getPath(uap,path), existingProv=uap.provenance[path]||{};
+    const hasPriorJson=own(existingProv,"jsonObservedValue") ||
+      (existing!==undefined && existingProv.sourceType==="JSON");
+    const jsonObservedValue=own(existingProv,"jsonObservedValue")
+      ? clone(existingProv.jsonObservedValue)
+      : (hasPriorJson ? clone(existing) : undefined);
+    const hasJsonValue=hasPriorJson;
+    const priorPlayerValue=own(existingProv,"playerDeclaredValue")
+      ? clone(existingProv.playerDeclaredValue)
+      : (existingProv.sourceType==="USER_STATEMENT" ? clone(existing) : undefined);
+    const hasPriorPlayer=own(existingProv,"playerDeclaredValue") || existingProv.sourceType==="USER_STATEMENT";
+    const isDiscrepancy=hasJsonValue && !stableEqual(jsonObservedValue,item.value);
+
+    if(existing!==undefined && hasPriorPlayer && !stableEqual(priorPlayerValue,item.value)){
+      uap.correction_history.push({
+        path,previousPlayerDeclaration:clone(priorPlayerValue),
+        newPlayerDeclaration:clone(item.value),
+        sourceRef:options.sessionRef||null,observedAt:item.observedAt||null,
+        recordedAt:options.extractedAt||new Date().toISOString()
+      });
     }
-    if(existing===undefined) setPath(uap,path,item.value);
+
+    // The player's latest declaration is always the downstream decision value.
+    setPath(uap,path,item.value);
+    const sources=[
+      ...(hasJsonValue?[{sourceType:"JSON",sourceRef:existingProv.sourceRef||null}]:[]),
+      {sourceType:"USER_STATEMENT",sourceRef:options.sessionRef||null,observedAt:item.observedAt||null}
+    ];
     uap.provenance[path]={
-      ...(existingProv||{}),sourceType:existingProv?"JSON+USER_STATEMENT":"USER_STATEMENT",
-      sources:[...(existingProv?[{sourceType:"JSON",sourceRef:existingProv.sourceRef||null}]:[]),{sourceType:"USER_STATEMENT",observedAt:item.observedAt||null}],
-      fieldState:existingProv?existingProv.fieldState:FIELD_STATE.PRESENT_USER_REPORTED,
-      valueKind:item.approximate===true?"APPROXIMATE":"USER_REPORTED"
+      ...existingProv,
+      sourceType:hasJsonValue?"JSON+USER_STATEMENT":"USER_STATEMENT",
+      sources,
+      fieldState:isDiscrepancy?FIELD_STATE.PLAYER_DECLARED_JSON_DISCREPANCY:FIELD_STATE.PRESENT_USER_REPORTED,
+      validationScope:"PLAYER_DECLARED_AUTHORITY",
+      valueKind:item.approximate===true?"APPROXIMATE":"USER_REPORTED",
+      decisionSource:"PLAYER_DECLARATION",
+      playerDeclaredValue:clone(item.value),
+      ...(hasJsonValue?{jsonObservedValue}:{}),
+      observedAt:item.observedAt||null,
+      extractedAt:options.extractedAt||new Date().toISOString(),
+      note:item.note||null
     };
+    if(isDiscrepancy){
+      discrepancies.push({
+        path,jsonValue:clone(jsonObservedValue),manualValue:clone(item.value),
+        decisionValue:clone(item.value),decisionSource:"PLAYER_DECLARATION",
+        jsonProvenance:clone(existingProv),
+        playerProvenance:{sourceType:"USER_STATEMENT",sourceRef:options.sessionRef||null,observedAt:item.observedAt||null}
+      });
+    }
   }
-  uap.missing_and_unknown_information.conflicting=conflicts.map(x=>x.path);
-  if(conflicts.length){uap.validation_report.status=STATUS.PARTIALLY_AVAILABLE;uap.validation_report.warnings=[...(uap.validation_report.warnings||[]),{code:"HYBRID_CONFLICTS",path:"$",message:conflicts.length+" field conflict(s) retained without selecting a winner."}];}
-  return {...jsonResult,status:conflicts.length?STATUS.PARTIALLY_AVAILABLE:jsonResult.status,uap,conflicts};
+  uap.missing_and_unknown_information.conflicting=discrepancies.map(x=>x.path);
+  uap.missing_and_unknown_information.discrepancies=discrepancies.map(x=>x.path);
+  if(discrepancies.length){
+    uap.validation_report.status=STATUS.PARTIALLY_AVAILABLE;
+    uap.validation_report.warnings=[...(uap.validation_report.warnings||[]),{
+      code:"PLAYER_DECLARED_JSON_DISCREPANCY",path:"$",
+      message:discrepancies.length+" field discrepancy/discrepancies: player declarations are authoritative for decisions; JSON values are retained as supporting observations."
+    }];
+  }
+  return {
+    ...jsonResult,status:discrepancies.length?STATUS.PARTIALLY_AVAILABLE:jsonResult.status,
+    uap,conflicts:discrepancies,discrepancies
+  };
 }
 module.exports={STATUS,FIELD_STATE,parseAccountJson,createManualUap,mergeHybrid};

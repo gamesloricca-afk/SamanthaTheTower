@@ -57,16 +57,19 @@ Each declared root field maps according to its `sourceGroup` to a canonical UAP 
 
 The state indicates that the structural checks in this prototype passed for the field; it does not certify the underlying game mechanic or account truth.
 
-## 6. Manual-first and hybrid behavior
+## 6. Manual-first and hybrid behavior — Player-Declared Authority
 
-`createManualUap()` accepts path-keyed observations. Paths must begin with a canonical data domain; reserved metadata namespaces and prototype-pollution segments are rejected. Manual fields are marked `PRESENT_USER_REPORTED` and `USER_REPORTED_ONLY`.
+`createManualUap()` accepts path-keyed player observations. Paths must begin with a canonical data domain; reserved metadata namespaces and prototype-pollution segments are rejected. Manual fields are marked `PRESENT_USER_REPORTED` and `USER_REPORTED_ONLY`.
 
-`mergeHybrid()` compares manual values with existing JSON-projected values:
-- equal values retain both source references;
-- differing values retain JSON as the current projected value, preserve the manual value in a conflict record, and mark the field `CONFLICTED`;
-- absent JSON fields can be populated from the manual observation with user-reported provenance.
+`mergeHybrid()` applies the **Player-Declared Authority** rule:
+- the latest explicit player declaration is always the downstream decision value;
+- JSON remains a supporting observation and is retained separately as `jsonObservedValue`;
+- when values differ, the UAP field contains the player-declared value and provenance records `decisionSource: PLAYER_DECLARATION`;
+- the discrepancy is reported as `PLAYER_DECLARED_JSON_DISCREPANCY`, with both values displayed explicitly; SJI does not decide which source is factually correct;
+- a player declaration can populate a field absent from JSON;
+- a later player declaration replaces the prior decision value and appends a correction event to `correction_history`.
 
-No silent winner selection or overwrite occurs.
+The discrepancy is informational, not a reason to reject or override the player's declaration. Structural/type/security validation still applies to input shape, but JSON disagreement is never used to disqualify a player statement.
 
 ## 7. Data integrity and privacy
 

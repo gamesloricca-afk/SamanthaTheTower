@@ -17,3 +17,9 @@
 
 ## Explicitly out of scope
 Production backend, authentication, database persistence, tenant isolation, live game validation, and edits to any branch other than TestAccount.
+
+- [x] Implement Player-Declared Authority in the hybrid merge path.
+- [x] Preserve JSON-observed values separately from player decision values.
+- [x] Add explicit discrepancy status/provenance and correction history for changed declarations.
+- [x] Add regression tests for disagreement, JSON-absent fields, and updated declarations.
+- [ ] Run the expanded suite under native Node.js 20+; no native execution claim until verified.

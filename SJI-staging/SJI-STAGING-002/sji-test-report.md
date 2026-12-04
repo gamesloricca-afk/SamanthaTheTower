@@ -47,3 +47,9 @@ The execution environment could not resolve `github.com` (DNS/network unavailabl
 1. Run native Node.js 20+ commands in an environment with repository access.
 2. Design cross-reference rules from an authoritative relationship specification.
 3. Obtain separate written authorization before changing parser source, adding workflow files outside this folder, or expanding scope.
+
+## Player-Declared Authority implementation update
+
+Implemented in the staging parser and added regression tests. The new behavior makes the latest player declaration the UAP decision value, retains the JSON observation separately in provenance, emits `PLAYER_DECLARED_JSON_DISCREPANCY` when values differ, and records later declaration changes in `correction_history`. A player declaration also populates fields absent from JSON.
+
+Three regression cases were added for (1) conflicting JSON/player values, (2) player-only fields absent from JSON, and (3) subsequent player declaration updates. These tests have been added but **have not yet been executed under native Node.js**. Existing baseline results in the earlier section remain isolated-harness results and do not validate this new implementation.

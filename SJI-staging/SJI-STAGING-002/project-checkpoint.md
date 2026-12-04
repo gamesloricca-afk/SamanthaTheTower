@@ -22,3 +22,10 @@ These are prior harness results, not a Node.js test-run or GitHub Actions result
 
 ## Next checkpoint
 Run `npm test` and `npm run validate:players` under Node.js 20+. Record actual command output in `sji-test-report.md` without including player data. Then decide whether to request separate authorization for parser changes or CI workflow installation.
+
+## Player-Declared Authority update
+- Hybrid merge now selects the latest player declaration as the UAP decision value.
+- JSON observations remain available separately in field provenance as `jsonObservedValue`.
+- Discrepancies use `PLAYER_DECLARED_JSON_DISCREPANCY`; SJI does not judge which source is factually correct.
+- Re-declarations append correction events to `correction_history`.
+- New regression tests cover conflict precedence, JSON-absent fields, and declaration updates. Native Node.js execution is still required before calling these tests passed.

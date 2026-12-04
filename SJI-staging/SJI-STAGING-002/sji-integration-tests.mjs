@@ -38,18 +38,50 @@ test("manual observations remain user-reported", () => {
   assert.equal(manual.uap.provenance["workshop.staging_probe"].validationScope, "USER_REPORTED_ONLY");
 });
 
-test("hybrid disagreement preserves JSON value and records conflict", async () => {
+test("player declaration is the decision value when it differs from JSON", async () => {
   const fixturePath = fileURLToPath(new URL("../../fixtures/player-saves/loricca.json", import.meta.url));
   const raw = await readFile(fixturePath, "utf8");
   const parsed = parseAccountJson(raw);
   const field = Object.keys(parsed.uap.workshop)[0];
   assert.ok(field, "fixture must map at least one workshop field");
-  const original = parsed.uap.workshop[field];
+  const jsonObservedValue = parsed.uap.workshop[field];
   const fieldPath = `workshop.${field}`;
-  const merged = mergeHybrid(parsed, { [fieldPath]: { value: "__synthetic_conflict__" } });
+  const playerDeclaredValue = "__synthetic_player_declaration__";
+  const merged = mergeHybrid(parsed, { [fieldPath]: { value: playerDeclaredValue, observedAt: "2026-12-04T00:00:00.000Z" } });
   assert.equal(merged.status, STATUS.PARTIALLY_AVAILABLE);
-  assert.deepEqual(merged.conflicts.map((item) => item.path), [fieldPath]);
-  assert.deepEqual(merged.uap.workshop[field], original);
+  assert.deepEqual(merged.discrepancies.map((item) => item.path), [fieldPath]);
+  assert.equal(merged.uap.workshop[field], playerDeclaredValue);
+  assert.equal(merged.uap.provenance[fieldPath].decisionSource, "PLAYER_DECLARATION");
+  assert.equal(merged.uap.provenance[fieldPath].fieldState, FIELD_STATE.PLAYER_DECLARED_JSON_DISCREPANCY);
+  assert.deepEqual(merged.uap.provenance[fieldPath].jsonObservedValue, jsonObservedValue);
+  assert.deepEqual(merged.discrepancies[0].decisionValue, playerDeclaredValue);
+  assert.deepEqual(merged.discrepancies[0].jsonValue, jsonObservedValue);
+});
+
+test("manual declaration fills a field absent from JSON and remains authoritative", async () => {
+  const fixturePath = fileURLToPath(new URL("../../fixtures/player-saves/loricca.json", import.meta.url));
+  const parsed = parseAccountJson(await readFile(fixturePath, "utf8"));
+  const path = "workshop.player_declared_only";
+  const merged = mergeHybrid(parsed, { [path]: { value: 200, observedAt: "2026-12-04T00:00:00.000Z" } });
+  assert.equal(merged.uap.workshop.player_declared_only, 200);
+  assert.equal(merged.uap.provenance[path].decisionSource, "PLAYER_DECLARATION");
+  assert.equal(merged.uap.provenance[path].fieldState, FIELD_STATE.PRESENT_USER_REPORTED);
+  assert.equal(merged.discrepancies.length, 0);
+});
+
+test("latest player declaration replaces the prior decision value and records correction history", async () => {
+  const fixturePath = fileURLToPath(new URL("../../fixtures/player-saves/loricca.json", import.meta.url));
+  const parsed = parseAccountJson(await readFile(fixturePath, "utf8"));
+  const field = Object.keys(parsed.uap.workshop)[0];
+  const path = `workshop.${field}`;
+  const first = mergeHybrid(parsed, { [path]: { value: 200 } });
+  const second = mergeHybrid(first, { [path]: { value: 250, observedAt: "2026-12-04T00:05:00.000Z" } });
+  assert.equal(second.uap.workshop[field], 250);
+  assert.equal(second.uap.provenance[path].jsonObservedValue, parsed.uap.workshop[field]);
+  assert.equal(second.uap.provenance[path].playerDeclaredValue, 250);
+  assert.equal(second.uap.correction_history.length, 1);
+  assert.equal(second.uap.correction_history[0].previousPlayerDeclaration, 200);
+  assert.equal(second.uap.correction_history[0].newPlayerDeclaration, 250);
 });
 
 test("unsafe manual paths are rejected", () => {
