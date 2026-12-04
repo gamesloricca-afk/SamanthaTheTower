@@ -586,3 +586,19 @@ Immediately before this final three-file audit-log refresh:
 - REL Staging Contract Tests run `47244019573` (run 3) completed with conclusion **success** on that exact HEAD.
 - Staging CI is now VERIFIED PASS. Live GKB provider integration and E2E remain blocked/unverified.
 - Updated full report: `AUDIT/REL-STAGING-IMPLEMENTATION-2026-12-04.md`.
+
+## REL ↔ GKB provider integration checkpoint — 2026-12-04
+
+- **Task ID:** `REL-GKB-READONLY-INTEGRATION-2026-12-04`.
+- **Status:** IMPLEMENTED / CI VERIFIED at module-integration level; runtime/E2E NOT VERIFIED.
+- **TestAccount HEAD:** `d8a47aa0cbe39e172fdf9e4894370e867ac71782`.
+- **GKB source SHA (read-only pin):** `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- **AUDIT report commit:** `31149f1d39a449d6a3e8fdf423b1d3d0a49f7439`.
+- **New adapter:** `REL/staging/gkb-canonical-provider.mjs`.
+- **Integration tests:** `REL/staging/relationship-gkb-integration.mjs`.
+- **CI:** run `47244929842`, job `144745718992`, conclusion success; logs show unit 10/10 and GKB integration 3/3 passed.
+- **Verified:** provider pages through GKB canonical search, maps ID/incoming/conflict lookups, retains full records/provenance/sourceRecord/unknown fields, excludes staging, and has no write API. Test fixtures confirm GKB canonical records remain unchanged.
+- **Open:** runtime caller in ChatGPT/GitHub-plugin environment, full-corpus performance, snapshot freshness orchestration, SJI/context/SDE E2E.
+- **Documentation conflict:** GKB Integration Contracts §8 and Architecture Reference state projection omissions contradicted by actual GKB source and tests at pinned SHA. GKB left untouched; follow-up requires separate authorization.
+- **Restrictions preserved:** GKB branch and canonical data unchanged; no merge, PR, deployment, or runtime configuration changes.
+- **Full report:** `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
