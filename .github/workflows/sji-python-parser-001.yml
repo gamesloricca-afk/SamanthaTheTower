@@ -8,6 +8,7 @@ on:
       - "SJI-staging/SJI-PYTHON-PARSER-001/**"
       - "SJI-staging/SJI-MODULE-CROSSWALK-001/**"
       - "SJI-staging/SJI-LABS-WORKSHOP-REPORT-001/**"
+      - "SJI-staging/SJI-LABS-WORKSHOP-ADAPTER-001/**"
 permissions:
   contents: read
 jobs:
@@ -56,3 +57,7 @@ jobs:
       - name: Compare Labs and Workshop report contract with TowerSDK 0.14.1
         working-directory: SJI-staging/SJI-LABS-WORKSHOP-REPORT-001
         run: python parity_test.py "$RUNNER_TEMP/labs-workshop-sdk-oracle.json"
+
+      - name: Labs and Workshop adapter synthetic unit tests
+        working-directory: SJI-staging/SJI-LABS-WORKSHOP-ADAPTER-001
+        run: python -m unittest discover -s . -p 'test_*.py' -v
