@@ -593,3 +593,12 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - Verified policy consistency: optional Client-owned private GitHub account storage; private ChatGPT file fallback; official Samantha files Owner-only; Client read-only; no account data in official Samantha GitHub or GKB.
 - No tests/CI run (documentation-only). No implementation, connector, permission, account data, non-AUDIT branch, PR, merge, or deployment changed.
 - **Status:** documentation update and post-write content verification complete. Final AUDIT tracking commits are being recorded.
+
+
+### SJI-CLIENT-STORAGE-DECISION-2026-12-04 — additional consistency updates
+
+- Final review identified two related AUDIT documents with stale wording about personal GitHub account storage.
+- Updated the distribution security/readiness audit with a superseding Owner-decision addendum while preserving its historical findings about missing implementation.
+- Updated the distribution UX architecture to describe the optional Client-owned private GitHub path and private ChatGPT fallback.
+- The decision-log scope now lists these two additional AUDIT documentation paths; total intended paths: nine.
+- No code, account data, permissions, runtime, non-AUDIT branch, tests/CI, PR, merge, or deployment changed. Final re-fetch/compare pending.
