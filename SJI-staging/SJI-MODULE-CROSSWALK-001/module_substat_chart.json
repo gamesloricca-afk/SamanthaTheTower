@@ -1,0 +1,816 @@
+{
+  "sdkVersion": "0.14.1",
+  "sdkSourceCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+  "sourcePath": "src/data/modules/substats.ts",
+  "baseRarities": [
+    "Common",
+    "Rare",
+    "Epic",
+    "Legendary",
+    "Mythic",
+    "Ancestral"
+  ],
+  "categoryMap": {
+    "Cannon": "Cannon",
+    "Armor": "Defense",
+    "Generator": "Generator",
+    "Core": "Core"
+  },
+  "labelAliases": {
+    "Rend Armor Mult": "Rend Armor Multi"
+  },
+  "rows": [
+    {
+      "label": "Attack Speed",
+      "valuesByRarity": {
+        "Common": "+0.3",
+        "Rare": "+0.5",
+        "Epic": "+0.7",
+        "Legendary": "+1",
+        "Mythic": "+3",
+        "Ancestral": "+5"
+      }
+    },
+    {
+      "label": "Critical Chance",
+      "valuesByRarity": {
+        "Common": "+2%",
+        "Rare": "+3%",
+        "Epic": "+6%",
+        "Legendary": "+8%",
+        "Mythic": "+10%",
+        "Ancestral": "+10%"
+      }
+    },
+    {
+      "label": "Critical Factor",
+      "valuesByRarity": {
+        "Common": "+2x",
+        "Rare": "+4x",
+        "Epic": "+5x",
+        "Legendary": "+8x",
+        "Mythic": "+12x",
+        "Ancestral": "+15x"
+      }
+    },
+    {
+      "label": "Attack Range",
+      "valuesByRarity": {
+        "Common": "+2m",
+        "Rare": "+4m",
+        "Epic": "+8m",
+        "Legendary": "+12m",
+        "Mythic": "+20m",
+        "Ancestral": "+30m"
+      }
+    },
+    {
+      "label": "Damage / Meter",
+      "valuesByRarity": {
+        "Common": "+3%",
+        "Rare": "+5%",
+        "Epic": "+7%",
+        "Legendary": "+14%",
+        "Mythic": "+20%",
+        "Ancestral": "+30%"
+      }
+    },
+    {
+      "label": "Multishot Chance",
+      "valuesByRarity": {
+        "Common": "+0.3",
+        "Rare": "+3%",
+        "Epic": "+5%",
+        "Legendary": "+7%",
+        "Mythic": "+10%",
+        "Ancestral": "+13%"
+      }
+    },
+    {
+      "label": "Multishot Targets",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+1",
+        "Legendary": "+2",
+        "Mythic": "+3",
+        "Ancestral": "+4"
+      }
+    },
+    {
+      "label": "Rapid Fire Chance",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "+2%",
+        "Epic": "+4%",
+        "Legendary": "+6%",
+        "Mythic": "+9%",
+        "Ancestral": "+12%"
+      }
+    },
+    {
+      "label": "Rapid Fire Duration",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "+0.4s",
+        "Epic": "+0.8s",
+        "Legendary": "+1.4s",
+        "Mythic": "+2.5s",
+        "Ancestral": "+3.5s"
+      }
+    },
+    {
+      "label": "Bounce Shot Chance",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "+2%",
+        "Epic": "+3%",
+        "Legendary": "+5%",
+        "Mythic": "+9%",
+        "Ancestral": "+12%"
+      }
+    },
+    {
+      "label": "Bounce Shot Targets",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+1",
+        "Legendary": "+2",
+        "Mythic": "+3",
+        "Ancestral": "+4"
+      }
+    },
+    {
+      "label": "Bounce Shot Range",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "+0.5m",
+        "Epic": "+0.8m",
+        "Legendary": "+1.2m",
+        "Mythic": "+1.6m",
+        "Ancestral": "+2m"
+      }
+    },
+    {
+      "label": "Super Crit Chance",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+3%",
+        "Legendary": "+5%",
+        "Mythic": "+7%",
+        "Ancestral": "+10%"
+      }
+    },
+    {
+      "label": "Super Crit Multi",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+2x",
+        "Legendary": "+3x",
+        "Mythic": "+5x",
+        "Ancestral": "+7x"
+      }
+    },
+    {
+      "label": "Rend Armor Chance",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "",
+        "Legendary": "+2%",
+        "Mythic": "+5%",
+        "Ancestral": "+8%"
+      }
+    },
+    {
+      "label": "Rend Armor Multi",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "",
+        "Legendary": "+2%",
+        "Mythic": "+5%",
+        "Ancestral": "+8%"
+      }
+    },
+    {
+      "label": "Max Rend Armor Multi",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "",
+        "Legendary": "+2x",
+        "Mythic": "+3x",
+        "Ancestral": "+5x"
+      }
+    },
+    {
+      "label": "Health Regen",
+      "valuesByRarity": {
+        "Common": "+0.2x",
+        "Rare": "+0.4x",
+        "Epic": "+0.6x",
+        "Legendary": "+1x",
+        "Mythic": "+2x",
+        "Ancestral": "+4x"
+      }
+    },
+    {
+      "label": "Defense %",
+      "valuesByRarity": {
+        "Common": "+1%",
+        "Rare": "+2%",
+        "Epic": "+3%",
+        "Legendary": "+5%",
+        "Mythic": "+6%",
+        "Ancestral": "+8%"
+      }
+    },
+    {
+      "label": "Defense Absolute",
+      "valuesByRarity": {
+        "Common": "0.15x",
+        "Rare": "0.25x",
+        "Epic": "+0.4x",
+        "Legendary": "+1x",
+        "Mythic": "+5x",
+        "Ancestral": "+10x"
+      }
+    },
+    {
+      "label": "Thorns Damage",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+2%",
+        "Legendary": "+4%",
+        "Mythic": "+7%",
+        "Ancestral": "+10%"
+      }
+    },
+    {
+      "label": "Lifesteal",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+0.3%",
+        "Legendary": "+0.5%",
+        "Mythic": "+1.5%",
+        "Ancestral": "+2%"
+      }
+    },
+    {
+      "label": "Knockback Chance",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+2%",
+        "Legendary": "+4%",
+        "Mythic": "+6%",
+        "Ancestral": "+9%"
+      }
+    },
+    {
+      "label": "Knockback Force",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+0.1",
+        "Legendary": "+0.4",
+        "Mythic": "+0.9",
+        "Ancestral": "+1.5"
+      }
+    },
+    {
+      "label": "Orb Speed",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+1",
+        "Legendary": "1.5",
+        "Mythic": "+2",
+        "Ancestral": "+3"
+      }
+    },
+    {
+      "label": "Orbs",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "",
+        "Legendary": "",
+        "Mythic": "+1",
+        "Ancestral": "+2"
+      }
+    },
+    {
+      "label": "Shockwave Size",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+0.1",
+        "Legendary": "+0.3",
+        "Mythic": "+0.7",
+        "Ancestral": "+1"
+      }
+    },
+    {
+      "label": "Shockwave Frequency",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "-1",
+        "Legendary": "-2",
+        "Mythic": "+-3",
+        "Ancestral": "-4"
+      }
+    },
+    {
+      "label": "Land Mine Damage",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "+0.3x",
+        "Epic": "+0.5x",
+        "Legendary": "+1.5x",
+        "Mythic": "+5x",
+        "Ancestral": "+8x"
+      }
+    },
+    {
+      "label": "Land Mine Chance",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "+1.5%",
+        "Epic": "+3%",
+        "Legendary": "+6%",
+        "Mythic": "+9%",
+        "Ancestral": "+12%"
+      }
+    },
+    {
+      "label": "Land Mine Radius",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "+0.1",
+        "Epic": "+0.15",
+        "Legendary": "+0.3",
+        "Mythic": "+0.75",
+        "Ancestral": "+1"
+      }
+    },
+    {
+      "label": "Death Defy",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "",
+        "Legendary": "+1.5%",
+        "Mythic": "+3.5%",
+        "Ancestral": "+5%"
+      }
+    },
+    {
+      "label": "Wall Health",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+0.2x",
+        "Legendary": "+0.4x",
+        "Mythic": "+0.9x",
+        "Ancestral": "+1.2x"
+      }
+    },
+    {
+      "label": "Wall Rebuild",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "-20s",
+        "Legendary": "-40s",
+        "Mythic": "-60s",
+        "Ancestral": "-100s"
+      }
+    },
+    {
+      "label": "Cash Bonus",
+      "valuesByRarity": {
+        "Common": "+0.1x",
+        "Rare": "+0.2x",
+        "Epic": "+0.3x",
+        "Legendary": "+0.5x",
+        "Mythic": "+1.2x",
+        "Ancestral": "+2.5x"
+      }
+    },
+    {
+      "label": "Cash / Wave",
+      "valuesByRarity": {
+        "Common": "+30",
+        "Rare": "+50",
+        "Epic": "+100",
+        "Legendary": "+200",
+        "Mythic": "+500",
+        "Ancestral": "+1000"
+      }
+    },
+    {
+      "label": "Coins / Kill Bonus",
+      "valuesByRarity": {
+        "Common": "+0.1x",
+        "Rare": "+0.2x",
+        "Epic": "+0.3x",
+        "Legendary": "+0.4x",
+        "Mythic": "+0.5x",
+        "Ancestral": "+0.6x"
+      }
+    },
+    {
+      "label": "Coins / Wave",
+      "valuesByRarity": {
+        "Common": "+20",
+        "Rare": "+35",
+        "Epic": "+60",
+        "Legendary": "+120",
+        "Mythic": "+200",
+        "Ancestral": "+350"
+      }
+    },
+    {
+      "label": "Free Attack Upgrade",
+      "valuesByRarity": {
+        "Common": "+2%",
+        "Rare": "+4%",
+        "Epic": "+6%",
+        "Legendary": "+8%",
+        "Mythic": "+10%",
+        "Ancestral": "+12%"
+      }
+    },
+    {
+      "label": "Free Defense Upgrade",
+      "valuesByRarity": {
+        "Common": "+2%",
+        "Rare": "+4%",
+        "Epic": "+6%",
+        "Legendary": "+8%",
+        "Mythic": "+10%",
+        "Ancestral": "+12%"
+      }
+    },
+    {
+      "label": "Free Utility Upgrade",
+      "valuesByRarity": {
+        "Common": "+2%",
+        "Rare": "+4%",
+        "Epic": "+6%",
+        "Legendary": "+8%",
+        "Mythic": "+10%",
+        "Ancestral": "+12%"
+      }
+    },
+    {
+      "label": "Interest / Wave",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+2%",
+        "Legendary": "+4%",
+        "Mythic": "+6%",
+        "Ancestral": "+8%"
+      }
+    },
+    {
+      "label": "Recovery Amount",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+3%",
+        "Legendary": "+5%",
+        "Mythic": "+7%",
+        "Ancestral": "+10%"
+      }
+    },
+    {
+      "label": "Max Recovery",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+0.4x",
+        "Legendary": "+0.7x",
+        "Mythic": "+1x",
+        "Ancestral": "+1.5x"
+      }
+    },
+    {
+      "label": "Package Chance",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+5%",
+        "Legendary": "+8%",
+        "Mythic": "+11%",
+        "Ancestral": "+15%"
+      }
+    },
+    {
+      "label": "Enemy Health Level Skip",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+2%",
+        "Legendary": "+4%",
+        "Mythic": "+6%",
+        "Ancestral": "+8%"
+      }
+    },
+    {
+      "label": "Enemy Attack Level Skip",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+2%",
+        "Legendary": "+4%",
+        "Mythic": "+6%",
+        "Ancestral": "+8%"
+      }
+    },
+    {
+      "label": "Golden Tower - Bonus",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+1x",
+        "Legendary": "+2x",
+        "Mythic": "+3x",
+        "Ancestral": "+4x"
+      }
+    },
+    {
+      "label": "Golden Tower - Duration",
+      "valuesByRarity": {
+        "Legendary": "+2s",
+        "Mythic": "+4s",
+        "Ancestral": "+7s"
+      }
+    },
+    {
+      "label": "Golden Tower - Cooldown",
+      "valuesByRarity": {
+        "Legendary": "-6s",
+        "Mythic": "-8s",
+        "Ancestral": "-12s"
+      }
+    },
+    {
+      "label": "Black Hole - Size",
+      "valuesByRarity": {
+        "Common": "+2m",
+        "Rare": "+4m",
+        "Epic": "+6m",
+        "Legendary": "+8m",
+        "Mythic": "+10m",
+        "Ancestral": "+12m"
+      }
+    },
+    {
+      "label": "Black Hole - Duration",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "",
+        "Legendary": "+2s",
+        "Mythic": "+3s",
+        "Ancestral": "+4s"
+      }
+    },
+    {
+      "label": "Black Hole - Cooldown",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "",
+        "Legendary": "-2s",
+        "Mythic": "-3s",
+        "Ancestral": "-4s"
+      }
+    },
+    {
+      "label": "Spotlight - Bonus",
+      "valuesByRarity": {
+        "Common": "+1.2x",
+        "Rare": "+2.5x",
+        "Epic": "+3.5x",
+        "Legendary": "+10x",
+        "Mythic": "+15x",
+        "Ancestral": "+20x"
+      }
+    },
+    {
+      "label": "Spotlight - Angle",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+3°",
+        "Legendary": "+6°",
+        "Mythic": "+11°",
+        "Ancestral": "+15°"
+      }
+    },
+    {
+      "label": "Chrono Field - Duration",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "",
+        "Legendary": "43s",
+        "Mythic": "+7s",
+        "Ancestral": "+10s"
+      }
+    },
+    {
+      "label": "Chrono Field - Speed Reduction",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+3%",
+        "Legendary": "+8%",
+        "Mythic": "+11%",
+        "Ancestral": "+15%"
+      }
+    },
+    {
+      "label": "Chrono Field - Cooldown",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "",
+        "Legendary": "-4s",
+        "Mythic": "-7s",
+        "Ancestral": "-10s"
+      }
+    },
+    {
+      "label": "Death Wave - Damage",
+      "valuesByRarity": {
+        "Common": "+8x",
+        "Rare": "+15x",
+        "Epic": "+25x",
+        "Legendary": "+50x",
+        "Mythic": "+100x",
+        "Ancestral": "+250x"
+      }
+    },
+    {
+      "label": "Death Wave - Cooldown",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "",
+        "Legendary": "-6s",
+        "Mythic": "-10s",
+        "Ancestral": "-13s"
+      }
+    },
+    {
+      "label": "Smart Missiles - Damage",
+      "valuesByRarity": {
+        "Common": "+8x",
+        "Rare": "+15x",
+        "Epic": "+25x",
+        "Legendary": "+50x",
+        "Mythic": "+100x",
+        "Ancestral": "+250x"
+      }
+    },
+    {
+      "label": "Smart Missiles - Quantity",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "1",
+        "Legendary": "+2",
+        "Mythic": "+4",
+        "Ancestral": "+5"
+      }
+    },
+    {
+      "label": "Smart Missiles - Cooldown",
+      "valuesByRarity": {
+        "Legendary": "-2s",
+        "Mythic": "-4s",
+        "Ancestral": "-6s"
+      }
+    },
+    {
+      "label": "Inner Land Mines - Damage",
+      "valuesByRarity": {
+        "Common": "+2x",
+        "Rare": "+5x",
+        "Epic": "+15x",
+        "Legendary": "+40x",
+        "Mythic": "+100x",
+        "Ancestral": "+150x"
+      }
+    },
+    {
+      "label": "Inner Land Mines - Quantity",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "",
+        "Legendary": "1",
+        "Mythic": "+2",
+        "Ancestral": "+3"
+      }
+    },
+    {
+      "label": "Inner Land Mines - Cooldown",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "-5s",
+        "Legendary": "-8s",
+        "Mythic": "-10s",
+        "Ancestral": "-13s"
+      }
+    },
+    {
+      "label": "Poison Swamp - Damage",
+      "valuesByRarity": {
+        "Common": "+0.5x",
+        "Rare": "+0.8x",
+        "Epic": "+1.5x",
+        "Legendary": "+4x",
+        "Mythic": "+10x",
+        "Ancestral": "+20x"
+      }
+    },
+    {
+      "label": "Poison Swamp - Duration",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "",
+        "Legendary": "+5s",
+        "Mythic": "+10s",
+        "Ancestral": "+13s"
+      }
+    },
+    {
+      "label": "Poison Swamp - Chance",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "+3%",
+        "Epic": "+4%",
+        "Legendary": "+8%",
+        "Mythic": "+11%",
+        "Ancestral": "+15%"
+      }
+    },
+    {
+      "label": "Chain Lightning - Damage",
+      "valuesByRarity": {
+        "Common": "+8x",
+        "Rare": "+15x",
+        "Epic": "+25x",
+        "Legendary": "+50x",
+        "Mythic": "+100x",
+        "Ancestral": "+250x"
+      }
+    },
+    {
+      "label": "Chain Lightning - Quantity",
+      "valuesByRarity": {
+        "Common": "",
+        "Rare": "",
+        "Epic": "+1",
+        "Legendary": "+2",
+        "Mythic": "+3",
+        "Ancestral": "+4"
+      }
+    },
+    {
+      "label": "Chain Lightning - Chance",
+      "valuesByRarity": {
+        "Common": "+2%",
+        "Rare": "+4%",
+        "Epic": "+6%",
+        "Legendary": "+9%",
+        "Mythic": "+12%",
+        "Ancestral": "+15%"
+      }
+    },
+    {
+      "label": "Death Wave - Quantity",
+      "valuesByRarity": {
+        "Epic": "+1",
+        "Legendary": "+2",
+        "Mythic": "+3",
+        "Ancestral": "+4"
+      }
+    }
+  ]
+}
