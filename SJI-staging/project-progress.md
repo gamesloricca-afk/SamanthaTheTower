@@ -181,3 +181,13 @@ Documentation only; no tests executed.
 - [ ] Execute regression tests and pinned SDK oracle validation in an authorized runtime.
 - **Current validation status:** changes authored; tests NOT RUN; full SDK parity NOT PROVEN.
 - **Scope:** existing TestAccount/SJI-staging folders only. No workflow, player data, runtime, or other branch changes.
+
+## 2026-12-04 — SJI follow-up refinements
+
+- [x] Refined migration-level coercion to distinguish absent migration flag from present/true flag.
+- [x] Aligned unknown-effect tier vs save-substat rarity fallback and target ID.
+- [x] Matched SDK malformed Effect null-to-zero normalization while preserving effectsRaw.
+- [x] Added catalog schema/duplicate safeguards and corresponding regression cases.
+- [ ] Port canonical displayValue formatter.
+- [ ] Execute regression tests and pinned SDK oracle validation.
+- Validation remains NOT RUN; full parity remains NOT PROVEN.
