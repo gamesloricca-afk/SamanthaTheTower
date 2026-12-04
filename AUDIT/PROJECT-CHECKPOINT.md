@@ -871,3 +871,14 @@ Immediately before this final three-file audit-log refresh:
 - SDE/SJI/SOP trees contain no GKB paths.
 - Updated report: `AUDIT/REC-GKB-002-DEPENDENCY-PATH-AUDIT-2026-12-04.md`.
 - **Status:** seven-branch consumer scan complete; migration register still pending Owner disposition of branch-local staged batches and path anomalies. No GKB changes.
+
+
+### REC-GKB-003 — 2026-12-04 cross-branch cleanup / D17 reconciliation
+
+- AUDIT preflight HEAD: `04f1fef8bd2d31049a39c30e514c34d1b996fc84`; MasterPrompt blob `543aac32dd9230e81cbbd82a262a315026ffa152` read in full.
+- All seven branches were re-enumerated. Exact duplicate lowercase root README copies were removed from GKB/SDE/SJI/SOP; post-write recursive tree scans confirm removal. Main/AUDIT variants differ in content and remain; TestAccount has only README.md.
+- GKB2 exists on main/AUDIT/GKB and contains a non-empty 4-byte README.MD; preserved. No empty GKB2 folder/file was found.
+- Domain 17 batches 05/06/07 contain 55 unique approved IDs in their union, but every ID already exists as a canonical claim in GKB Domain 17. No duplicate publication or overwrite performed. D17 Thorns claims 042 (30%, code origin) and 043 (60%, wiki origin) remain CONFLICTING under OPEN conflict group; no winner selected.
+- Post-write branch HEADs: GKB `415de816ba6576ff4477ffdc97abfe77b5e3bd97`; SDE `5628d8c901474064938a82d481e4ba6a6716f3cb`; SJI `cfebd473875a680b94a1164e8cd8b40531ae9c58`; SOP `9a95db591c213fa87c9e2903ba6ac4844831fbd5`. AUDIT report commit `bb59a37ebb1ec61205ecaf2a943684bccec9c9f5`.
+- **Status:** cleanup verified; GKB2 retained; no new D17 publication required. Full 55-record payload comparison and GKB CI/tests were not run. See REC-GKB-003 report.
+- **Next:** preserve GKB structure; proceed to final REC-GKB-002 migration register with remaining decisions/limitations explicit. REC-GKB-001 remains pending.
