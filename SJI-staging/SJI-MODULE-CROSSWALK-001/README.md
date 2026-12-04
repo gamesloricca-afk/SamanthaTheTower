@@ -93,3 +93,12 @@ The pinned SDK comparison adds three confirmed behavior differences: (1) Python 
 The comparison also narrows earlier findings: duplicate-label detection belongs to SDK `decodeModuleSubstats()` preview decoding, not the per-effect save decoder; the eight-position cap is likewise preview-specific, while SDK save ingestion maps the full Effects array. These are optional Samantha validation rules, not proven save-decoder parity defects. Unknown-effect diagnostics differ: SDK supplies `Unknown Effect {id}` and tier `Unknown`, while Python currently returns null label/rarity plus an error.
 
 See [Negative Test Matrix](NEGATIVE-TEST-MATRIX-2026-12-04.md), section 11, for separated SDK-parity cases and optional Samantha safeguards. No implementation or tests were changed or executed.
+
+## 2026-12-04 — Authorized P0 parity corrections
+
+- _enum_number() no longer floors fractional values; fractional module identity, rarity, effect, level, counter, and Assist type values remain fractional and therefore do not silently resolve to integer catalog/enum entries.
+- Assist unique-effect upgrade now accepts only raw JSON numeric safe integers in the SDK range 0–3; strings, booleans, wrappers, fractions, and out-of-range values are rejected.
+- Primary and Assist migrated levels now use JavaScript Number.isSafeInteger() semantics, including acceptance of JSON 10.0 and fallback for fractions and values outside the safe-integer range.
+- Invalid effect observations no longer collapse to empty Effect ID 0; inventory eligibility safely ignores invalid effect values rather than raising during comparison.
+- Added synthetic regression cases for numeric preservation, Assist upgrade validation, both migration paths, huge integer handling, and comparator type distinctions.
+- Validation remains pending: these new tests and SDK oracle cases have NOT been executed. Full parity remains NOT PROVEN.
