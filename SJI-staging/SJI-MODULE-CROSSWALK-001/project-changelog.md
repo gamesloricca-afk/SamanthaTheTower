@@ -44,3 +44,12 @@ The separate `SJI-MODULE-CROSSWALK-001` decoder is not imported by this base rea
 - Recorded direct numeric coercion vs Python floor conversion, Assist unique upgrade type/range validation, migrated `10.0` representation behavior, and unknown-effect fallback output.
 - Corrected the interpretation of duplicate-label detection and eight-slot cap: these are preview decoder behaviors, not direct requirements of the SDK save-reader path.
 - No implementation or tests changed; no test execution or runtime parity claim.
+
+## 2026-12-04 — Authorized P0 parity corrections
+
+- Replaced floor-based module numeric conversion with SDK-compatible numeric preservation.
+- Enforced strict Assist unique-effect upgrade validation for raw numeric safe integers 0–3.
+- Aligned primary and Assist migration-level handling with JavaScript safe-integer and migration-flag behavior.
+- Preserved malformed Effect observations rather than collapsing them to empty ID 0; hardened inventory eligibility against invalid values.
+- Added regression cases covering numeric values, Assist upgrades, both migration paths, overflow, and comparator typing.
+- Tests and SDK oracle checks were not executed; parity remains unproven.
