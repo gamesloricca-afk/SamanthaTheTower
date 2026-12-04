@@ -13,17 +13,31 @@ concurrency:
 jobs:
   rel-tests:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
-      - name: Checkout staging commit
+      - name: Checkout REL staging commit
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           ref: ${{ github.sha }}
+      - name: Checkout pinned GKB source snapshot (read-only)
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          repository: ${{ github.repository }}
+          ref: e0edb39b562f510e51ba25f79dde5cca84fbf760
+          path: gkb-source
+          sparse-checkout: |
+            GKB/adapter/canonical-search.mjs
+            GKB/adapter/source-comparison-view.mjs
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
       - name: Setup Node.js
         uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: "24.22.3"
           package-manager-cache: false
-      - name: Run REL staging tests
+      - name: Run REL unit tests
         working-directory: REL/staging
-        run: npm test
+        run: npm run test:unit
+      - name: Run REL integration tests against pinned GKB source
+        working-directory: REL/staging
+        run: npm run test:integration
