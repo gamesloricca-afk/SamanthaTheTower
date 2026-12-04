@@ -72,3 +72,10 @@ Successful syntax parsing, structural checks, synthetic tests, or CI do not esta
 - Recorded validation risks in the existing parser helpers: `_enum_number()` uses `math.floor()`, which may coerce malformed fractional values; `_boolean()` maps numeric values other than 1 to false, potentially masking malformed lock data.
 - Remaining crosswalk work: preserve all eight effect positions including ID 0, validate effect/lock array lengths and types, emit per-slot diagnostics, resolve display formatting and target-substat IDs, then integrate only after a separately approved scope.
 - Test gaps and proposed sequence are recorded in the crosswalk audit note. No code, tests, fixtures, workflows, or other branches changed in this documentation update. Test execution and SDK oracle parity remain unverified.
+
+## 2026-12-04 — Consolidated Python ↔ TowerSDK parity audit
+
+- **New audit register:** [SJI SDK Parity Audit 001](SJI-SDK-PARITY-AUDIT-001/README.md).
+- Captures comparator type-safety, numeric coercion/overflow, typed-domain coverage, Module Effects output, adapter mapping, catalog integrity, inventory ownership, and prior Python-vs-SDK findings.
+- Full Python/TowerSDK parity remains **NOT PROVEN**. The Python reader is a partial compatibility implementation; the typed Modules crosswalk remains separate and partial.
+- This capture is documentation-only. No implementation code, test source, fixtures, catalogs, or workflows were changed; no tests were run.
