@@ -61,3 +61,9 @@ The separate `SJI-MODULE-CROSSWALK-001` decoder is not imported by this base rea
 - Added synthetic tests for known metadata and unknown IDs; not executed.
 - Left displayValue pending until canonical formatter/chart is ported.
 - Recorded the architectural decision to keep base build_report() raw-only and typed Modules extraction separate.
+
+## 2026-12-04 — Catalog integrity safeguards
+
+- Added duplicate-key rejection and schema/type validation for both pinned catalogs.
+- Added SDK version and declared row-count guards, including explicit module empty/missing-index metadata checks.
+- Added synthetic regression cases; not executed.
