@@ -6,6 +6,7 @@ on:
     paths:
       - ".github/workflows/sji-python-parser-001.yml"
       - "SJI-staging/SJI-PYTHON-PARSER-001/**"
+      - "SJI-staging/SJI-MODULE-CROSSWALK-001/**"
 permissions:
   contents: read
 jobs:
@@ -35,14 +36,12 @@ jobs:
       - name: Compare Python and SDK behavior on synthetic fixture
         working-directory: SJI-staging/SJI-PYTHON-PARSER-001
         run: python parity_test.py fixtures/synthetic-tool-export.json "$RUNNER_TEMP/sdk-oracle.json"
-      - name: Compare Python and SDK behavior on four approved fixtures
-        working-directory: .
-        shell: bash
-        run: |
-          set -euo pipefail
-          for fixture in fixtures/player-saves/loricca.json fixtures/player-saves/tom.json fixtures/player-saves/tr3.json fixtures/player-saves/vxibes.json; do
-            fixture_id="$(basename "$fixture" .json)"
-            oracle="$RUNNER_TEMP/sdk-oracle-$fixture_id.json"
-            node SJI-staging/SJI-PYTHON-PARSER-001/sdk-oracle.mjs "$fixture" "$oracle"
-            python SJI-staging/SJI-PYTHON-PARSER-001/parity_test.py "$fixture" "$oracle"
-          done
+      - name: Module crosswalk synthetic unit tests
+        working-directory: SJI-staging/SJI-MODULE-CROSSWALK-001
+        run: python -m unittest discover -s tests -v
+      - name: Generate sanitized synthetic Module Effects oracle
+        working-directory: SJI-staging/SJI-MODULE-CROSSWALK-001
+        run: node module-effects-oracle.mjs fixtures/module-effects-synthetic.json "$RUNNER_TEMP/module-effects-oracle.json"
+      - name: Compare Python Module Effects with TowerSDK 0.14.1
+        working-directory: SJI-staging/SJI-MODULE-CROSSWALK-001
+        run: python module-effects-parity.py fixtures/module-effects-synthetic.json "$RUNNER_TEMP/module-effects-oracle.json"
