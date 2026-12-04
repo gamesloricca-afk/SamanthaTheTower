@@ -141,3 +141,11 @@ The proposed output contract and requirement matrix are in `SJI-MODULE-CROSSWALK
 - The latest static audit additionally flags `_enum_number()` fractional coercion via `math.floor()` and permissive numeric-to-boolean conversion in `_boolean()`. Treat these as validation/diagnostic risks, not verified runtime failures.
 - Exact eight-position preservation, ID 0 empty-slot records, malformed/short/long array diagnostics, display formatting, target-substat IDs, CLI integration, and SDK oracle parity remain open.
 - No implementation or tests were changed or executed. No player-specific data was added.
+
+
+## 2026-12-04 — SJI Module validation audit progress
+
+- Completed static inspection of the typed crosswalk, its catalog loaders/metadata, and the base Python reader.
+- Recorded high-priority coercion risks and medium-priority slot/catalog/BOM validation gaps in `SJI-MODULE-CROSSWALK-001/MODULE-EFFECTS-AUDIT-2026-12-04.md`.
+- Added the named negative-test matrix at `SJI-MODULE-CROSSWALK-001/NEGATIVE-TEST-MATRIX-2026-12-04.md`.
+- Tests remain PLANNED / NOT RUN. Implementation and SDK oracle parity remain pending separate authorization/evidence.
