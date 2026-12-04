@@ -9,3 +9,11 @@
 
 - Implemented Player-Declared Authority in the hybrid merger: latest player declarations now become downstream decision values; JSON values are retained as supporting observations and discrepancies are explicitly reported.
 - Added regression coverage for conflicting values, JSON-missing fields, and updated player declarations with correction history.
+
+
+## 2026-12-04 — GitHub Actions CI
+- Added `.github/workflows/sji-staging-tests.yml` on the authorized `TestAccount` branch.
+- Workflow uses GitHub-hosted Ubuntu and Node.js 20, then runs `npm test` and `npm run validate:players` from `SJI-staging/SJI-STAGING-002`.
+- Workflow is triggered by relevant pushes, pull requests targeting `TestAccount`, or manual dispatch.
+- CI output is limited to aggregate validation statuses and counts; no raw player JSON values are printed or uploaded as artifacts.
+- First GitHub Actions run must complete before native CI status can be reported.
