@@ -14,6 +14,9 @@
 ## Current state
 A source-bound test harness and synthetic input/expected projection are prepared. The harness verifies Git blob SHA-1 for every imported source file, imports `validateRequest` and `evaluateDecision` from the separate SDE worktree, then compares the semantic result projection to the ChatGPT-native expected projection.
 
+## Execution status
+**BLOCKED / NOT RUN.** Node.js and Git are installed in the isolated execution container, but GitHub DNS/network access is unavailable. The source checkout could not be obtained, so the harness has not executed. The existing TestAccount CI workflow does not include this folder in its path filters. Evidence is in `reports/execution-attempt-2026-12-05.md`.
+
 ## Not yet established
 - Node execution of the harness.
 - JavaScript/ChatGPT-native parity.
@@ -21,4 +24,4 @@ A source-bound test harness and synthetic input/expected projection are prepared
 - Operational acceptance.
 
 ## Next action
-Run the documented command with `SDE_SOURCE_DIR` pointing to the exact SDE package directory. Preserve the source manifest and report any SHA mismatch as BLOCKED pending source review.
+Run the documented command from a local repository clone with the SDE branch in a separate worktree and dependencies installed. Preserve the source manifest and report any SHA mismatch as BLOCKED pending source review.
