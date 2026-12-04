@@ -3,6 +3,8 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import { evaluateDecision, checkFeasibility } from "../../src/index.mjs";
 const fixture = JSON.parse(fs.readFileSync(new URL("../fixtures/third-uw-request.json", import.meta.url), "utf8"));
+fixture.schemaVersion = "3.0.0";
+fixture.accountContext.facts[0].provenance = { ref: "fixture:SJI:account", owner: "SJI", status: "verified" };
 
 test("third-UW regression abstains from inventing a winner", () => {
   const result = evaluateDecision(fixture);
