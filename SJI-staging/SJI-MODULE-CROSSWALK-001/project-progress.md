@@ -1,6 +1,6 @@
 # Project Progress — SJI-MODULE-CROSSWALK-001
 
-**Status:** IMPLEMENTED — static code/document review complete; test execution pending  
+**Status:** IMPLEMENTED — synthetic tests + TowerSDK preview oracle PASS; actual-save/runtime validation pending  
 **Last updated:** 2026-12-04
 
 ## Completed in this staging scope
@@ -25,8 +25,8 @@
 
 ## Pending
 
-- [ ] Execute synthetic tests in an authorized Python runtime.
-- [ ] Compare output against TowerSDK 0.14.1 on synthetic fixtures using the SDK as oracle.
+- [x] Execute synthetic tests in the authorized TestAccount GitHub Actions runtime (28/28 passed).
+- [x] Compare output against TowerSDK 0.14.1 decodeModuleSubstats() on the synthetic fixture (PASS).
 - [ ] Verify actual-save typed output in an authorized runtime without storing player data or reports in GitHub.
 - [x] Implemented SDK-equivalent display-value formatting and target-substat IDs from canonical substat data.
 - [x] Preserve eight decoded preview positions, explicit empty positions, and report Effects/EffectLocked array-shape diagnostics.
@@ -127,8 +127,8 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - [x] Preserved integer-valued floating JSON Effect IDs as SDK numeric keys.
 - [x] Added synthetic fixture, SDK oracle generator, Python comparator, and regression tests for eight positions, empty slots, malformed lock diagnostics, canonical display strings, and numeric key behavior.
 - [x] Updated existing TestAccount SJI workflows to run synthetic Module Effects tests/oracle comparison; player-save validation is now gated to commits that explicitly add/modify files under fixtures/player-saves/.
-- [ ] Execute the new crosswalk unit suite and SDK oracle comparison on GitHub Actions.
-- [ ] Inspect successful run evidence before marking parity PASS.
+- [x] Execute the new crosswalk unit suite and SDK oracle comparison on GitHub Actions (workflow 47367687993 — SUCCESS).
+- [x] Inspect successful run evidence; synthetic preview parity marked PASS.
 
 **Validation status:** IMPLEMENTATION + TEST AUTHORING COMPLETE; EXECUTION PENDING. This is parity against SDK preview decoder semantics (decodeModuleSubstats) for the synthetic fixture only, not a claim of full save-reader or runtime parity.
 
@@ -164,3 +164,13 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - [x] 27/28 tests passed in workflow 47367529711; one test errored because the category-mismatch assertion read primary slot 0 instead of slot 1.
 - [x] Corrected the test to read the Armor record at index 1; the empty Cannon placeholder preserves primary array order.
 - [ ] Rerun the suite and SDK oracle; no parity PASS yet.
+
+
+## Final validation result — 2026-12-04
+
+- Workflow: 47367687993 — SUCCESS.
+- Python crosswalk unit tests: 28 passed, 0 failed.
+- SDK oracle generation and Python-vs-TowerSDK 0.14.1 decodeModuleSubstats() comparison: PASS.
+- Coverage: four primary categories and one synthetic Assist category; eight positional slots; empty slots; duplicate labels; unknown ID; category mismatch; canonical display values.
+- Player-save validation step: SKIPPED.
+- Actual-save typed parity, full save-reader parity, game-version compatibility, and ChatGPT upload runtime remain NOT VERIFIED.
