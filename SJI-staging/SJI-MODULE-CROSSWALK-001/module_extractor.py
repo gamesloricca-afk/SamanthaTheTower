@@ -3,8 +3,13 @@ from __future__ import annotations
 
 import json
 import math
+import sys
 from pathlib import Path
 from typing import Any
+
+PARSER_DIR = Path(__file__).resolve().parent.parent / "SJI-PYTHON-PARSER-001"
+if str(PARSER_DIR) not in sys.path:
+    sys.path.insert(0, str(PARSER_DIR))
 
 from tower_sdk_compat import coerce_save_number, read_save_list_items
 
@@ -109,8 +114,9 @@ def _read_item(raw: Any) -> dict[str, Any]:
         "guid": raw.get("guid") if isinstance(raw.get("guid"), str) and raw["guid"].strip() else None,
         "rerollCounter": _enum_number(raw.get("rerollCounter")),
         "shardsSpent": _enum_number(raw.get("shardsSpent")),
-        # The upstream SDK warns that Int64 values can lose precision after save decoding.
-        "coinsSpent": raw.get("coinsSpent"),
+        # SDK numeric projection may lose Int64 precision; preserve the original JSON value too.
+        "coinsSpent": coerce_save_number(raw.get("coinsSpent")),
+        "coinsSpentRaw": raw.get("coinsSpent"),
         "isNew": _boolean(raw.get("isNew")),
         "favorite": _boolean(raw.get("favorite")),
     }
