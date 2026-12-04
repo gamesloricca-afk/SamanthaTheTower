@@ -149,3 +149,11 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - Synthetic regression tests were added but NOT RUN.
 - No workflow, player-specific data, ChatGPT runtime integration, or non-TestAccount branch was changed.
 - Full TowerSDK parity remains NOT PROVEN.
+
+## 2026-12-04 — SJI output/catalog refinement checkpoint
+
+- Migration coercion now follows the pinned SDK's flag-specific branches.
+- Module Effects output includes additional metadata and SDK unknown-effect fallback distinctions; displayValue remains pending canonical chart port.
+- Catalog duplicate/schema/version/count checks are in place.
+- Base parser report remains raw-only by design.
+- New/updated regression tests are NOT RUN. No pinned SDK oracle comparison has been executed after the edits.
