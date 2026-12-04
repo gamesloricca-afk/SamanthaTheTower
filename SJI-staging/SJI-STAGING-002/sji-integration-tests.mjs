@@ -157,7 +157,8 @@ test("TowerSDK adapter produces a supporting sidecar without claiming version co
   assert.ok(adapted.warnings.some((warning) => warning.includes("skipped unknown inventory")));
   assert.throws(() => adaptTowerSdkModules({}, { sdkVersion: "0.15.0" }), /Unsupported TowerSDK version/);
 });
-\ntest("unsafe manual paths are rejected", () => {
+
+test("unsafe manual paths are rejected", () => {
   assert.throws(() => createManualUap({
     "__proto__.polluted": { value: true }
   }), /unsafe path/);
