@@ -117,8 +117,8 @@ Other workflows at the same GKB HEAD also completed successfully: GRE Structural
 
 ## 6. Path anomalies and documentation debt
 
-1. **Case-only root README duplicate:** root `README.md` and `readme.md` have the same blob SHA `537bc5ed3c054424df1c12c10747bd8f6f3f4c8a`. This is a case-sensitive path distinction on Git, but may collide on case-insensitive workstations. No rename/removal is proposed without Owner approval.
-2. **Unmapped `GKB2/README.MD`:** file content is only `Tes`. It is not listed in the GKB architecture inventory and no consumer was found in the inspected package scripts/workflows/map. Its purpose and ownership are unknown. Do not delete or move it without Owner decision.
+1. **Case-only root README collision:** root `README.md` and `readme.md` coexist on all branches. On `main` and `AUDIT`, the blobs differ (`README.md` = `b63e1d0a10dcad51b39b437718647652c95dff72`; `readme.md` = `537bc5ed3c054424df1c12c10747bd8f6f3f4c8a`). On `GKB`, both paths currently have blob `537bc5ed3c054424df1c12c10747bd8f6f3f4c8a`. This is a case-insensitive checkout collision and a branch-content divergence. No rename/removal is proposed without Owner approval.
+2. **Unmapped `GKB2/README.MD`:** file content is `tes\n` on `main`/`AUDIT` and `Tes\n` on `GKB`. It is not listed in the GKB architecture inventory and no consumer was found in the inspected package scripts/workflows/map. Its purpose and ownership are unknown. Do not delete or move it without Owner decision.
 3. **Stale architecture snapshot metadata:** Architecture Guide, Architecture Reference, and Architecture Map cite old GKB HEAD `1d8827d...`; path inventory remains accurate, but the inspected SHA/date metadata should be refreshed.
 4. **Stale implementation-plan baseline:** root `GKB-IMPLEMENTATION-PLAN.md` still says the preview adapter does not publish and canonical search/consolidated validation remain to be completed, while later sections mark publishing, search, and validation complete. This is a documentation conflict, not a code-path defect.
 5. **REC-GKB-001 remains separately pending:** three GKB documents still contain stale canonical-search projection claims. No correction is applied in this task.
@@ -136,8 +136,43 @@ Before proposing any actual move:
 
 No file moves, renames, deletions, branch changes, or canonical modifications are authorized by this report.
 
-## 8. Status and next action
+## 8. External branch / consumer scan
 
-- **Completed:** current-tree inventory reconciliation; adapter/test/runtime/package/workflow dependency inspection; schema and workflow path checks; canonical cross-record/storage audit evidence review.
-- **Partial/open:** owner disposition for root path anomalies; documentation freshness reconciliation; external-branch/consumer scan before any future path migration.
-- **Next:** continue the read-only consumer scan and prepare the final per-path migration register. Keep all GKB paths unchanged until a specific migration scope and approval exist.
+All seven current repository branches were enumerated: `main`, `AUDIT`, `GKB`, `SDE`, `SJI`, `SOP`, and `TestAccount`.
+
+### Direct GKB path consumers
+
+1. **main:** `.github/workflows/gkb-origin-schema-validation.yml` checks out branch `GKB`, then invokes `GKB/runtime`, `GKB/adapter/origin-mapping.mjs`, and `GKB/adapter/origin-schema-validation.mjs`. Any move of those paths requires a corresponding workflow update on `main`.
+2. **TestAccount / REL staging:** `.github/workflows/rel-staging-tests.yml` checks out the REL commit and separately checks out GKB commit `e0edb39b562f510e51ba25f79dde5cca84fbf760` into `gkb-source`, with sparse paths `GKB/adapter/canonical-search.mjs` and `GKB/adapter/source-comparison-view.mjs`. `REL/staging/relationship-gkb-integration.mjs` imports `../../gkb-source/GKB/adapter/canonical-search.mjs`. This is a real external path consumer and must be updated if the adapter moves.
+   - Current TestAccount REL Staging Contract Tests run **47246206622** completed SUCCESS at TestAccount HEAD `0d884be1f02536ebfd01dbf5d3093fb734335526`.
+   - Its log confirms checkout of the exact GKB commit `e0edb39b562f510e51ba25f79dde5cca84fbf760`; REL unit tests **17/17** and integration tests **4/4** passed.
+   - This verifies a read-only staged REL consumer of the GKB search adapter. It does not establish that REL is integrated into the GKB branch or deployed in a production Samantha runtime.
+3. **AUDIT:** contains the same four Domain 17 SDK review-batch files as `main`, but no GKB adapter/runtime implementation. These are audit/staging copies, not evidence that the batch data is canonical.
+4. **SDE, SJI, SOP:** their current branch trees contain no `GKB/` paths. No direct path dependency was identified from their tracked file trees in this scan.
+
+### Cross-branch staging and path anomalies
+
+- Four files under `GKB/staging/sdk-review-batches/batches/` are identical on `main` and `AUDIT` (same blob SHAs). Three are absent at the same paths on `GKB`: Domain 17 batch 05, 06, and 07. The Domain 17 batch 09 file exists on all three branches with the same blob SHA. Treat the three main/AUDIT-only files as branch-specific staged material; do not copy, publish, or delete them as part of a path migration without a separate decision.
+- Root `README.md` and `readme.md` coexist on all branches. On `main` and `AUDIT` they have different blob SHAs/content; on `GKB` they currently have the same blob SHA/content. This is a cross-platform case-collision risk and also a branch-content divergence.
+- `GKB2/README.MD` exists on all three branches but its content differs by case: `tes\n` on `main`/`AUDIT`, `Tes\n` on `GKB`. No consumer was found in the inspected package scripts, workflows, or architecture-map inventory. Purpose remains unknown.
+- The TestAccount REL technical specification still records an older GKB HEAD (`a42ddc6...`), while its current workflow pins `e0edb39b562f510e51ba25f79dde5cca84fbf760`. Update this reference only as part of a scoped documentation reconciliation.
+
+## 9. Updated path migration disposition
+
+| Candidate | Current disposition | Required decision |
+|---|---|---|
+| Canonical GKB domains, schemas, sources, adapters, tests, runtime, staging, reports, validation | Keep existing paths | None; no move justified by current evidence |
+| `GKB/adapter/canonical-search.mjs` | Keep; external REL staging consumer pins this path | Any future move must update TestAccount sparse-checkout and import path |
+| `GKB/runtime` and origin adapters | Keep; main workflow consumes these paths | Any future move must update main workflow |
+| Three Domain 17 batch 05/06/07 files present only on main/AUDIT | Leave branch-local; do not migrate into GKB automatically | Owner decision on intended branch ownership/publication |
+| Root `README.md` / `readme.md` case collision | Migration/cleanup candidate; no edit | Owner selects canonical casing and confirms references |
+| `GKB2/README.MD` case/content divergence | Unmapped artifact; no edit | Owner identifies purpose or authorizes removal |
+| Architecture snapshot metadata and root implementation plan | Documentation reconciliation candidate | Separate documentation scope approval |
+
+No old-path/new-path move is proposed for canonical data. The final register should record only approved moves; until then, the safest migration map is to preserve all existing GKB paths.
+
+## 10. Status and next action
+
+- **Completed:** current-tree inventory reconciliation; adapter/test/runtime/package/workflow dependency inspection; schema and workflow path checks; canonical cross-record/storage audit evidence review; seven-branch consumer scan; main and TestAccount external GKB path dependencies identified.
+- **Partial/open:** Owner disposition for the root case-collision, GKB2 artifact, and main/AUDIT-only Domain 17 staged batches; documentation freshness reconciliation.
+- **Next:** prepare the final per-path register after those ownership decisions. Keep all GKB paths unchanged until a specific migration scope and approval exist.
