@@ -81,4 +81,15 @@ This repository audit record intentionally excludes player-specific module ident
 3. Add synthetic tests for exactly eight entries, short/long arrays, Effect ID 0 at every position, unknown IDs, category mismatch, and positional lock pairing.
 4. Compare output with pinned TowerSDK 0.14.1 decoder/extractor behavior using synthetic fixtures.
 5. Only after evidence, update validation status. Do not claim ChatGPT upload runtime or complete SDK parity.
-undefined
+
+## 8. Follow-up static audit findings — 2026-12-04
+
+The latest audit report adds the following items to the existing gap list:
+
+- The crosswalk decoder already exists; this is a refinement of that implementation, not a request for a second decoder.
+- The base reader's `build_report()` does not call `extract_modules()`. Consequently, the base CLI report does not currently include the separate typed Module Effects result.
+- The base reader's `_enum_number()` uses `math.floor()`, which may turn a fractional malformed value into an integer-like enum. The base reader's `_boolean()` maps numeric values other than 1 to false, potentially hiding malformed lock values as an unlocked state. These are reported static-audit risks; this documentation update does not claim a reproduced runtime failure.
+- Extend the pending synthetic test matrix to include: exactly eight Effects; short and long Effects arrays; short and long lock arrays; Effect ID 0 at each of the eight positions; malformed Effect IDs; non-boolean lock values; and preservation of all eight positional records.
+- Before implementation, settle the output contract for explicit empty slots, per-slot diagnostics, displayValue formatting, and targetSubstatId using pinned SDK evidence. CLI integration is a separate implementation decision and must not be implied by this audit.
+
+**Disposition:** documentation only. No code or tests changed or executed. SDK oracle parity and ChatGPT upload runtime remain unverified. Implementation still requires separate explicit authorization.
