@@ -52,13 +52,13 @@ The decoder output should preserve all eight source positions in order, includin
   "benefitType": null,
   "clusterIndex": null,
   "targetSubstatId": null,
-  "locked": false,
+  "locked": null,
   "decodeStatus": "EMPTY_SLOT",
   "warnings": []
 }
 ```
 
-For a non-empty known Effect ID, `isEmpty` is false and catalog-derived fields are populated. For an unknown Effect ID, preserve the original ID and index, leave unresolved catalog fields null, and use an explicit status such as `UNKNOWN_EFFECT_ID`; never guess a name, rarity, or value. If the lock array is absent, malformed, or shorter than eight entries, preserve the effect and report `locked: null` with a warning. Extra array entries must be reported rather than silently truncated.
+For a non-empty known Effect ID, `isEmpty` is false and catalog-derived fields are populated. For an empty ID, preserve the corresponding raw lock flag if the source supplies it; otherwise use null rather than assuming a lock state. For an unknown Effect ID, preserve the original ID and index, leave unresolved catalog fields null, and use an explicit status such as `UNKNOWN_EFFECT_ID`; never guess a name, rarity, or value. If the lock array is absent, malformed, or shorter than eight entries, preserve the effect and report `locked: null` with a warning. Extra array entries must be reported rather than silently truncated.
 
 The module-level result should include source SDK version/commit, expected slot count, observed array lengths, catalog version/coverage, and warnings. This is a proposed contract for review, not an implemented output guarantee.
 
