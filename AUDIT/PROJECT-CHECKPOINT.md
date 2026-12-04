@@ -6,7 +6,21 @@ Audit branch: AUDIT
 MasterPrompt: AUDIT/MasterPrompt.md
 MasterPrompt blob SHA: 13baf42d6679127b06f9f94e4ccd41e96bb5fae7
 
-## Current verified baseline
+## Latest verified baseline — 2026-12-04 (SDE producer inventory)
+
+- AUDIT HEAD: `627761cb08e19643a011a0263fadf00029e97dcb` (after the SDE-PRODUCER-INVENTORY-004 report and tracking updates).
+- SDE HEAD: `edfeb45c28de36082b3754ba147184590dc8f587`.
+- TestAccount HEAD: `5ddf731bd77e61ca08f046d1cc13932ce3b54f60`.
+- GKB HEAD: `71790b472e5865f2a81cb91318d3296202613d2b`.
+- SJI HEAD: `cc87bc078dc250b456cddef898664c8b34db5eb0`.
+- SOP HEAD: `c6b9a2b6bb705f5ebccb7fe27a67feff28ccc4c3` (SOP-DA-001 v1.8 approval recorded).
+- main HEAD: `4db9e827955ee3688a3964d003a578fae50c8e7f`.
+- Producer inventory: no executable SDE request producer identified in reviewed paths; live producer UNKNOWN / NOT VERIFIED.
+- SDE current-contract compatibility: NOT VERIFIED; CTEST-002 remains historical-snapshot-only.
+- Samantha: NOT OPERATIONAL.
+
+
+## Historical baseline — initial checkpoint snapshot
 
 - AUDIT HEAD at task start: 4cb2c1424cb4689ace1c8d4cba234181b45f7cd3.
 - main HEAD at task start: 4cb2c1424cb4689ace1c8d4cba234181b45f7cd3.
