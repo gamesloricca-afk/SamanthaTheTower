@@ -922,3 +922,10 @@ Owner authorization received for README alignment across all seven branches and 
 - **Status:** audit/reporting complete; producer compatibility BLOCKED / NOT VERIFIED; Samantha NOT OPERATIONAL.
 - **Next:** Owner contract-versioning decision, real producer inventory, then separately authorized fixture/test migration and current-contract regression.
 
+## 2026-12-04 — SOP-DA-001 v1.8 approval-record alignment
+
+- **Decision:** Project Owner approval is confirmed: “Approved saja” (2026-12-04). SOP-DA-001 v1.8 is APPROVED; this is not a pending-review draft.
+- **SOP branch:** Corrected the terminal status line in `SOP/SOP-DA-001_v1.8.md` to `Status: APPROVED — Project Owner approval recorded 2026-12-04`. V1.7 remains unchanged as historical record.
+- **AUDIT branch:** Reconciled `REC-SOP-001` in `AUDIT/PROJECT-RECOMMENDATION-BACKLOG.md` to APPROVED and replaced its stale review-candidate next steps with conformance tracking.
+- **Historical-record treatment:** Earlier entries describing v1.8 as Draft/pending approval are retained as contemporaneous pre-approval history; this addendum supersedes those statements for current status.
+- **Scope:** Documentation/status alignment only. No new branch or folder; no code, schema, runtime, workflow, canonical data, player data, or implementation changes. SOP approval does not assert that every described capability is implemented or operational.
