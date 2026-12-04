@@ -456,3 +456,14 @@ The Project Owner explicitly authorized alignment of README documentation across
 - **Backlog:** REC-SOP-001 updated to APPROVED. Any implementation/conformance gaps remain separate work.
 - **Scope:** Approval is for SOP-DA-001 V1.8 as the governing analytical procedure. It does not authorize unrelated code, schema, canonical data, player data, runtime, API/server, deployment, GitHub Actions/workflow, or other implementation changes.
 - **Operational caveat:** Approval of the procedure does not prove every described module, integration, parser, or runtime capability is implemented or operational.
+
+
+## 2026-12-04 — Owner decision: SDE request contract v3.0.0
+
+- **Decision:** APPROVED. The Project Owner approved introducing a new major SDE request contract identity `decision-request.v3` with `schemaVersion: 3.0.0` for the breaking provenance requirements identified in `SDE-PRODUCER-COMPAT-003`.
+- **V2 preservation:** retain the existing v2 contract identity and v2.0.0 schema semantics as a historical/compatibility contract. Do not silently redefine v2.0.0 or mutate the v2 contract identity in place.
+- **Policy version:** `policyVersion` is a separate versioning decision. Do not automatically set it to 3.0.0; assess whether evaluation-policy semantics changed and document the rationale before implementation.
+- **Scope boundary:** this approval settles the versioning direction only. It does not authorize changes to SDE schema/validator/policy, TestAccount fixtures/tests, producers/adapters, GKB/SJI/REL, workflows, or any non-AUDIT branch. Each implementation scope requires separate explicit approval.
+- **Architecture:** all design and implementation must remain within the approved ChatGPT + GitHub-only architecture. No server, hosted API, separate runtime, or third environment.
+- **Evidence basis:** Owner approval in the current conversation on 2026-12-04, following the producer compatibility and producer inventory audits. No implementation or tests are implied by this decision.
+- **Next gate:** prepare a narrowly scoped implementation plan covering v3 schema identity, v2 preservation, validator dispatch/compatibility behavior, policy-version assessment, synthetic fixture migration, current-contract regression tests, and ChatGPT-native acceptance. Submit the plan for separate approval before touching non-AUDIT files.
