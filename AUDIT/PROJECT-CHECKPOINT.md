@@ -1010,3 +1010,12 @@ The final scan observed independent Owner-authored commits on TestAccount (`9fc8
 - Status: STAGING IMPLEMENTED / CI VERIFIED. Deployment NOT STARTED. ChatGPT connector NOT CONFIGURED. Samantha NOT OPERATIONAL.
 - Next: separately authorize/provision staging host and HTTPS ingress; establish restricted read-only GKB mirror refresh; deploy and smoke-test; then configure and verify a supported connector from the existing ChatGPT Project.
 - Full evidence: AUDIT/REL-RUNTIME-API-001-STAGING-IMPLEMENTATION-2026-12-04.md.
+
+
+### REL-RUNTIME-API-001 — post-validation branch refresh
+
+- REL validation remains on TestAccount commit f5cf9d634a7186cf348a94d511f77db4b6625ea3, workflow 47284690991 SUCCESS (31 unit + 4 integration tests).
+- A later branch refresh observed TestAccount HEAD 9e48740aa5e0ba52a1fff2b5a018e77d99a5f323. Compare from REL-tested HEAD: 11 commits ahead / 0 behind; changed paths are SJI-staging files and the SJI workflow only. No REL path changed.
+- SJI workflow 47284932145 was PENDING at observation time; it is outside REL-RUNTIME-API-001 and was not modified.
+- GKB HEAD remained 370a6787a59e64b268652eaf836f643152d56ada.
+- AUDIT report addendum records this independent branch movement. REL status unchanged: staging implemented/CI verified; deployment and ChatGPT Project connector remain unverified.
