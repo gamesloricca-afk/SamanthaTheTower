@@ -36,3 +36,12 @@
 ## Boundaries
 
 No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload runtime. Player-Declared Authority remains the decision authority. Player-specific save values and configurations are intentionally excluded from repository records.
+
+
+## 2026-12-04 — Follow-up static audit checkpoint
+
+- Existing crosswalk decoder/catalog remains implemented as a separate component.
+- New audit notes: base `build_report()` does not invoke `extract_modules()`; the base CLI report therefore remains without typed Module Effects.
+- `_enum_number()` fractional coercion and `_boolean()` permissive numeric conversion are recorded as input-validation risks.
+- No code or tests changed. Synthetic test execution and SDK oracle parity remain NOT RUN.
+- Implementation requires separate explicit authorization; this checkpoint does not authorize code changes.
