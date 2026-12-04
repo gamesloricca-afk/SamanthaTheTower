@@ -582,7 +582,7 @@ SDE provenance hardening is implemented and CI verified as a standalone module. 
 | Priority | Item | Status | Gate / evidence |
 |---|---|---|---|
 | P1 | Decide versioning for breaking SDE provenance requirements while v2 identifiers remain 2.0.0 | OWNER DECISION REQUIRED | Do not silently redefine v2.0.0; consider a new major contract identity/version |
-| P1 | Inventory actual request producers and distinguish them from synthetic fixture builders | OPEN / NOT VERIFIED | Identify path, owner, implementation status, test evidence and whether producer runs within ChatGPT + GitHub |
+| P1 | Inventory actual request producers and distinguish them from synthetic fixture builders | PARTIAL — reviewed repository paths inventoried; live producer NOT VERIFIED | No executable producer found in reviewed SDE/TestAccount/SJI/REL/main paths; GKB adapter scan was path-scoped. ChatGPT-native producer is a design responsibility only; see `AUDIT/SDE-PRODUCER-INVENTORY-2026-12-04.md`. External/private/manual producers remain UNKNOWN. |
 | P1 | Migrate REC-INT-001 synthetic unknown SJI fact provenance | BLOCKED / NOT AUTHORIZED | Register the reference as SJI-owned with matching unverified status; preserve fact state unknown |
 | P1 | Add current-SDE schema + semantic-validator regression gate | BLOCKED / NOT AUTHORIZED | Current validator must be tested separately from historical pinned-snapshot compatibility |
 | P1 | Validate live SJI/GKB/REL → SDE handoff | NOT VERIFIED | Requires a supported ChatGPT + GitHub-native path and end-to-end evidence; no third environment |
@@ -591,3 +591,11 @@ SDE provenance hardening is implemented and CI verified as a standalone module. 
 
 No non-AUDIT implementation is authorized by this record. Samantha remains NOT OPERATIONAL.
 
+
+
+### SDE-PRODUCER-COMPAT-003 — producer inventory follow-up (SDE-PRODUCER-INVENTORY-004)
+
+- **Repository scan:** complete for the SDE and SJI owner trees and REC-INT-001 directory; targeted for TestAccount SJI/REL staging and GKB adapter paths. No executable SDE request producer was identified in those reviewed paths.
+- **Producer classification:** SDE consumes caller-supplied request; REC-INT-001 uses a static synthetic fixture and contract tests; SJI adapter emits SJI-side data from a pre-produced SDK extract; REL staging callers are REL-specific; ChatGPT-native request assembly is the intended logical producer but has no verified ACT handoff.
+- **Current status:** PARTIAL / REPOSITORY SCAN COMPLETE FOR REVIEWED SCOPE; LIVE PRODUCER UNKNOWN / NOT VERIFIED. The scan does not prove absence of external, private, manual, or unreviewed producers.
+- **Remaining gates:** Owner decision on contract versioning; Owner clarification whether ChatGPT-native request construction is the sole intended producer; separate authorization before fixture/test/schema changes or current-validator regression implementation.
