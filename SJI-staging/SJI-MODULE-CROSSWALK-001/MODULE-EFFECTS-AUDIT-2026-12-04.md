@@ -93,3 +93,23 @@ The latest audit report adds the following items to the existing gap list:
 - Before implementation, settle the output contract for explicit empty slots, per-slot diagnostics, displayValue formatting, and targetSubstatId using pinned SDK evidence. CLI integration is a separate implementation decision and must not be implied by this audit.
 
 **Disposition:** documentation only. No code or tests changed or executed. SDK oracle parity and ChatGPT upload runtime remain unverified. Implementation still requires separate explicit authorization.
+
+
+## 11. Expanded static validation audit — 2026-12-04
+
+A deeper static inspection of the committed crosswalk and base reader confirms the following code-level risks for negative-test design:
+
+- `_read_item()` constructs Effects with `(_enum_number(value) or 0)`; a failed conversion can therefore be represented as the valid empty sentinel 0. Preserve malformed raw values and slot positions instead.
+- `coerce_save_number()` in the base reader maps Boolean values to 1.0/0.0. Since `_enum_number()` uses it, Boolean enum values can be interpreted as IDs/levels; fractional values are floored with `math.floor()`.
+- `_boolean()` returns false whenever numeric coercion is not exactly 1, so malformed lock inputs can appear unlocked.
+- `_load_catalog()` and `_load_effect_catalog()` use dictionary comprehensions keyed by `infoIndex` / `effectId`; duplicate keys silently overwrite earlier rows. They do not validate row counts or required field domains against metadata.
+- `extract_modules()` warns for extra primary entries but does not emit a dedicated warning when `moduleEquipped` contains fewer than four entries. Assist entries are mapped by type, but duplicate category types are not detected.
+- `_migrated_primary_level()` and `_migrated_assist_level()` reuse the floor-based enum conversion. Missing/invalid migrated level details also need explicit diagnostics.
+- `parse_tool_export_json()` decodes bytes with UTF-8-SIG, while string input is passed directly to JSON parsing; BOM-prefixed str/bytes parity is not guaranteed.
+- The base `build_report()` includes raw `sectionObservations` only and does not invoke the typed `extract_modules()` crosswalk.
+
+The catalog snapshots currently declare 53 module rows (52 named; empty index 0; absent index 49) and 331 effect rows. The absent module index 49 is documented catalog metadata, not an automatically inferred defect. Completeness must be checked against the pinned SDK source set, not an assumed contiguous ID range.
+
+See [Negative Test Matrix](NEGATIVE-TEST-MATRIX-2026-12-04.md) for named synthetic cases, priorities, proposed expected behavior, and SDK-oracle gates.
+
+**Status:** static review and test design only. No tests executed; no implementation changed; no SDK parity claim.
