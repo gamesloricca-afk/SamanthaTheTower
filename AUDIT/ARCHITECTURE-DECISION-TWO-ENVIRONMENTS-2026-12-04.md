@@ -107,8 +107,8 @@ This decision is subordinate only to a later explicit Project Owner decision. It
 ## 11. Post-write verification
 
 - **Pre-write AUDIT HEAD:** `7b7e140708c8bba92d12023e672abfcf4a43aecd`.
-- **Commits:** `bb5c6214e1c65f332c1ea68548dcb6bdb6f63197` and `9f4e41d27f3577540a72f1660adbe45bbc189a4d`.
-- **Final AUDIT HEAD:** `9f4e41d27f3577540a72f1660adbe45bbc189a4d`.
+- **Commits:** `bb5c6214e1c65f332c1ea68548dcb6bdb6f63197`, `9f4e41d27f3577540a72f1660adbe45bbc189a4d`, and `55f900db92228eef144a70b9babf9e7587243841` (verification closeout).
+- **AUDIT HEAD before this final verification addendum:** `55f900db92228eef144a70b9babf9e7587243841`.
 - **Git compare:** 2 commits ahead, 0 behind, 28 changed paths; all are under `AUDIT/` (27 original files modified and this decision file added).
 - **Tree verification:** recursive AUDIT tree contains 28 files and was not truncated.
 - **File verification:** MasterPrompt, decision log, checkpoint, progress, changelog, backlog, and affected runtime/backend reports were re-fetched after commit. The final compare enumerated all 28 changed paths.

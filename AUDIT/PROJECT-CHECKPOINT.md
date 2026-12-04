@@ -1036,7 +1036,7 @@ The final scan observed independent Owner-authored commits on TestAccount (`9fc8
 ### SAM-ARCH-TWO-ENVIRONMENTS-2026-12-04 — final documentation verification
 
 - AUDIT documentation alignment is **COMPLETE**. All 27 files present in the pre-write AUDIT folder were updated with either the controlling decision, a specific supersession addendum, or a historical applicability note; one new controlling decision file was added.
-- Final AUDIT HEAD: `9f4e41d27f3577540a72f1660adbe45bbc189a4d`.
+- AUDIT HEAD before this final verification addendum: `55f900db92228eef144a70b9babf9e7587243841` (closeout commit).
 - Commits: `bb5c6214e1c65f332c1ea68548dcb6bdb6f63197` (core architecture alignment) and `9f4e41d27f3577540a72f1660adbe45bbc189a4d` (remaining historical-report alignment).
 - Compare from pre-write HEAD `7b7e140708c8bba92d12023e672abfcf4a43aecd`: 2 commits ahead, 0 behind, 28 changed paths (27 modified + 1 added); all paths are under `AUDIT/`.
 - Recursive tree is not truncated and contains 28 files under `AUDIT/`.
