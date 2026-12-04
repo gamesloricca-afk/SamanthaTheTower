@@ -307,5 +307,17 @@ class ModuleExtractorTests(unittest.TestCase):
 
 
 
+    def test_duplicate_effect_label_matches_sdk_preview_diagnostic(self):
+        root = {"moduleEquipped": [
+            {"infoIndex": 1, "currentRarity": 10,
+             "effects": [6, 0, 6], "effectLocked": [False, False, True]}
+        ], "assistModuleSlots": [], "inventory": []}
+        slots = extract_modules(root)["equipped"][0]["decodedEffects"]
+        self.assertIsNone(slots[1] if slots[1] is None else None)
+        self.assertEqual(slots[2]["label"], "Attack Speed")
+        self.assertEqual(slots[2]["error"], "Duplicate substat 'Attack Speed' on this module")
+
+
+
 if __name__ == "__main__":
     unittest.main()
