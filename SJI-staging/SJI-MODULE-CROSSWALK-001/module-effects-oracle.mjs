@@ -10,10 +10,10 @@ if (typeof readToolExportJson !== "function" || typeof decodeModuleSubstats !== 
 }
 
 const [input, output] = process.argv.slice(2);
-if (!input || !output) throw new Error("Usage: node module-effects-oracle.mjs fixture.json output.json");
+if (!input || !output) throw new Error("Usage: node module-effects-oracle.mjs input.json output.json");
 const bytes = await readFile(input);
 const root = readToolExportJson(new Uint8Array(bytes));
-if (!root || typeof root !== "object") throw new Error("TowerSDK rejected synthetic Module Effects fixture");
+if (!root || typeof root !== "object") throw new Error("TowerSDK could not parse the input export");
 
 const primaryCategories = ["Cannon", "Armor", "Generator", "Core"];
 const assistCategories = { 0: "Cannon", 1: "Armor", 2: "Generator", 3: "Core" };
@@ -38,4 +38,4 @@ if (Array.isArray(assists)) {
   });
 }
 await writeFile(output, JSON.stringify({ sdkVersion: "0.14.1", slots }, null, 2) + "\n");
-console.log("PASS: TowerSDK Module Effects oracle generated from synthetic fixture.");
+console.log("PASS: TowerSDK Module Effects oracle generated; raw input values are not logged.");
