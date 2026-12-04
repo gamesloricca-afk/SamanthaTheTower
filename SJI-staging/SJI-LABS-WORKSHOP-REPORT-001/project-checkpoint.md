@@ -1,0 +1,21 @@
+# SJI-LABS-WORKSHOP-REPORT-001 — Project Checkpoint
+
+- **Status:** IMPLEMENTATION AUTHORED — TEST EXECUTION PENDING
+- **Branch/folder:** TestAccount / SJI-staging/SJI-LABS-WORKSHOP-REPORT-001/
+- **Authorization:** Project Owner approval in conversation, 2026-12-05.
+- **SDK reference:** TowerSDK 0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+
+## Implemented
+- Labs report structure for summary, research names/categories/levels/progress, active queue and warnings.
+- Workshop report structure for active state, saved presets, metadata and warnings.
+- Active-versus-preset difference report.
+- Tower-number formatting using the approved suffix list through aj, preserving raw numeric fields.
+
+## Not proven
+- Python tests have not yet been executed.
+- No native TowerSDK execution or oracle parity has been performed by this task.
+- No actual player save was read.
+- No ChatGPT upload-to-runtime integration or game-version compatibility is established.
+
+## Next
+Execute synthetic tests only, then validate integration against a TowerSDK-shaped synthetic oracle. Any player-save test requires separate explicit authorization.
