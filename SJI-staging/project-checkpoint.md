@@ -47,13 +47,12 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 
 - **Current direction:** approved design target is player JSON upload → TowerSDK ingestion/extraction → Samantha active-conversation working context → validation/reconciliation → analysis.
 - **Detailed design:** `SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md`.
-- **Root entry point:** `SJI-staging/README.md` now summarizes current direction and links directly to the detailed design, progress, checkpoint, and changelog.
+- **Root entry point:** `SJI-staging/README.md` summarizes current direction and links directly to the detailed design, progress, checkpoint, and changelog.
 - **Authority:** Player-Declared Authority remains the decision source whenever the player has declared a value; SDK/JSON are observations.
 - **Storage boundary:** active ChatGPT conversation context only; no permanent database or guaranteed cross-session persistence.
 - **Execution gate:** SDK runtime is not yet proven in ChatGPT upload flow. Use `BLOCKED_SDK_RUNTIME_UNAVAILABLE` unless actual SDK execution is demonstrated.
 - **Privacy:** no personal player JSON or account-specific values in GitHub, fixtures, logs, artifacts, or GKB.
 - **Disposition:** documentation updated only. Runtime, parser, adapter, workflow, and other branches unchanged.
-
 
 ## 2026-12-04 — TowerSDK runtime executed against four existing fixtures
 
@@ -67,7 +66,6 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **Evidence boundary:** TowerSDK has now genuinely executed against these four repository fixtures in GitHub Actions. This does not provide a TowerSDK runtime inside ChatGPT, does not prove the live upload-to-Samantha flow, does not establish semantic correctness of extracted game data, and does not change Player-Declared Authority.
 - No fixture, player JSON, parser, or other branch was modified. No new branch or folder was created.
 
-
 ## 2026-12-04 — SJI-BROWSER-TEST-003 checkpoint
 
 - **Status:** IMPLEMENTED — CI IN PROGRESS.
@@ -77,7 +75,6 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **CI run:** [47320642377](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47320642377). Dependency install and browser-target bundle build passed; Chromium installation/test pending at checkpoint.
 - **Boundaries:** no fork, upstream modification, ChatGPT upload integration, backend/MCP/storage, personal save data, or changes outside TestAccount.
 
-
 ## 2026-12-04 — SJI-BROWSER-TEST-003 validation completed
 
 - **CI:** [47320848430](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47320848430) — SUCCESS.
@@ -86,7 +83,6 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **Negative tests:** malformed JSON and unsupported binary/private-save input rejected; no uncaught browser errors.
 - **Artifact:** `SJI-browser-public-api-test-003`, ID `15833810494`.
 - **Conclusion:** no fork required to support the tested browser decoder path. ChatGPT upload runtime and game-version semantic compatibility remain unverified.
-
 
 ## 2026-12-04 — SJI-PYTHON-PARSER-001 checkpoint
 
@@ -98,3 +94,12 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **Not implemented:** full typed/catalog-backed parity for seven extractors; ChatGPT upload runtime/handoff; semantic game-version compatibility.
 - **Privacy:** synthetic-only; personal-looking fixture contents not accessed.
 - **Next:** inspect CI, record results, then separately assess parser availability in an active ChatGPT Python session.
+
+## 2026-12-04 — Module Effects audit checkpoint
+
+- Base Python reader remains raw-observation-only for Module Effects.
+- Separate typed Modules crosswalk contains partial catalog-backed effect decoding; it is not integrated into the base reader.
+- Explicit decoded empty-slot records and exact eight-position validation remain pending; raw Effect ID 0 values are retained.
+- Display-value formatting, target-substat IDs, array-shape diagnostics, and SDK oracle parity remain pending.
+- Proposed output contract is stored at `SJI-MODULE-CROSSWALK-001/MODULE-EFFECTS-AUDIT-2026-12-04.md`.
+- No player-specific module/effect values, parser code, tests, or workflows were added or changed in this documentation update.
