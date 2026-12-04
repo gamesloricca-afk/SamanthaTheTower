@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "3.0.0",
+  "requestId": "req:synthetic-001",
+  "policyVersion": "2.0.0",
+  "objective": {
+    "description": "Synthetic schema compatibility only."
+  },
+  "contextStatus": "partial",
+  "accountContext": {
+    "owner": "SJI",
+    "status": "partial",
+    "accountRef": "acct:synthetic-001",
+    "observedAt": null,
+    "facts": [
+      {
+        "field": "research.Damage",
+        "state": "unknown",
+        "value": "UNKNOWN",
+        "unit": null,
+        "provenance": {
+          "ref": "fixture:sji:001",
+          "status": "unverified"
+        }
+      }
+    ]
+  },
+  "alternatives": [
+    {
+      "id": "option-synthetic",
+      "label": "Synthetic option",
+      "constraintChecks": [],
+      "criteria": [],
+      "costs": [],
+      "benefits": [],
+      "risks": []
+    }
+  ],
+  "constraints": [],
+  "evidence": {
+    "status": "conflicting",
+    "confidence": "Insufficient",
+    "sources": [
+      {
+        "ref": "fixture:sji:001",
+        "owner": "SJI",
+        "status": "unverified",
+        "retrievedAt": null
+      },
+      {
+        "ref": "claim:synthetic-bh-a",
+        "owner": "GKB",
+        "status": "conflicting",
+        "retrievedAt": null
+      }
+    ]
+  },
+  "sensitivity": {
+    "enabled": false,
+    "method": "one_factor_at_a_time",
+    "assumptions": []
+  }
+}
