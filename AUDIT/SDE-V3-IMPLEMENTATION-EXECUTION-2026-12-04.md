@@ -15,3 +15,16 @@
 - **Execution status at this log entry:** preflight complete; implementation begins in SDE. No implementation result is claimed yet.
 - **Validation boundary:** ChatGPT cannot execute Node.js/AJV from repository read access. GitHub Actions are required for executable tests. Manual source/diff review is separate.
 - **Next:** implement SDE v2 freeze + v3 dispatch and tests; then pin the resulting v3 schema into REC-INT-001 and run both branch workflows. Record failures and corrections.
+
+
+## SDE implementation milestone — v2/v3 code complete; SDE CI verified
+
+- **SDE HEAD:** `c702bb0d5b95042449bcc51c898b9131afc025f1`.
+- **Comparison from pre-implementation SDE HEAD `edfeb45c28de36082b3754ba147184590dc8f587`:** 14 commits ahead, 0 behind; 13 changed paths, all within the authorized SDE scope. No policy, result schema, workflow, or unrelated SDE files changed.
+- **V2 freeze:** request schema restored byte-for-byte to baseline blob `b3fc40ff117c2dc4044dc6a0cbcf71732c33774c`; validator implementation preserved from baseline blob `6bd50a7f9c1c93ba743e40834b0d4a4db55a8653`; feasibility preserved byte-for-byte at `447866ca04142be034bb19bb4087e6f4b1b60443`; evaluator preserved from baseline with only its feasibility import redirected to the v2 compatibility helper (current blob `0630df28dcd1bbfd5ff9b91f7d5b607cf8d8c22f`). Sensitivity source is unchanged from baseline blob `d7f0b85fb1aa0e8441065dfb23d1370bec810e62`.
+- **V3:** distinct schema identity `https://samantha.invalid/sde/contracts/decision-request.v3.schema.json`, `schemaVersion: 3.0.0`; hardened provenance schema and validator; explicit v2/v3 dispatch in request validation and decision evaluation. V3 continues to emit existing result schema v2.0.0; `policyVersion` remains 2.0.0.
+- **CI first consolidated result:** run `47367429693` failed 51/52; the only failure was the existing unknown-schema-version test also expecting an explicit `policyVersion` error. Wrapper was corrected to report both unsupported schema and unsupported policy versions.
+- **CI corrected result:** run `47367574892`, exact SDE HEAD `c702bb0d5b95042449bcc51c898b9131afc025f1`, passed 52/52, 0 failed, 0 skipped.
+- Other push-triggered runs during sequential file creation were intermediate commits; their statuses are retained in Actions history. They are not the final acceptance run.
+- **New TestAccount scope gap:** `runtime-context-staging/REC-INT-001/schemas/contracts.schema.json` hardcodes `sdeDecisionRequestAdapter.targetContractVersion.const = "2.0.0"` (line 1495). Migrating the adapter fixture to v3 while leaving this schema unchanged would make the adapter-envelope contract reject its own v3 target. The approved plan's TestAccount file list did not include this file. No TestAccount changes have been made yet. Request a narrow additional authorization to update only this adapter contract field to v3 (or a reviewed v2/v3 enum if preserving dual-target adapter capability is preferred) before proceeding with TestAccount.
+- **Status:** SDE implementation COMPLETE / SDE CI VERIFIED; TestAccount migration BLOCKED pending explicit authorization for the one additional schema file. No genuine player JSON or other module data touched.
