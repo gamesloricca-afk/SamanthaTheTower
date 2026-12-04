@@ -8,12 +8,12 @@
 
 ## Current operational direction
 
-The approved target flow for player save uploads is:
+The supported ChatGPT-facing flow is:
 
-**Player JSON upload → TowerSDK ingestion/extraction → Samantha working context → validation/reconciliation → analysis.**
+**Player JSON upload → ChatGPT-native file/context inspection using capabilities actually available in the session → validation and explicit unknowns → temporary account working context → analysis.**
 
-- TowerSDK is the preferred parser/ingestion component.
-- Samantha uses the extracted result as account-specific working context.
+- TowerSDK 0.14.1 is the preferred upstream compatibility reference for SJI engineering and repository-side CI experiments. Its browser bundle and extractors have been tested in CI with synthetic inputs, but GitHub does not make that code executable inside ChatGPT.
+- Use SDK-derived results only when an actual supported execution path has produced those results in the current task. Otherwise, inspect the user-provided file with available ChatGPT-native capabilities or report the SDK-dependent operation as blocked.
 - Player-Declared Authority remains the decision authority. SDK/JSON values are observations, not an override.
 - Account-specific data must remain separate from universal GKB knowledge.
 - In the current two-environment architecture, “stored by Samantha” means working context in the active ChatGPT conversation; it does not mean a permanent database or guaranteed cross-session storage.
@@ -23,7 +23,7 @@ The approved target flow for player save uploads is:
 
 | Need | Go to |
 |---|---|
-| **Current approved ChatGPT-native and SDK ingestion design** | [SJI ChatGPT-Native Operational Design](SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md) |
+| **Current ChatGPT-native operating design and SDK compatibility reference** | [SJI ChatGPT-Native Operational Design](SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md) |
 | **Authorized browser bundle prototype** | [SJI Browser Bundle Prototype 001](SJI-BROWSER-BUNDLE-001/README.md) |
 | **Real Chromium browser verification** | [SJI Browser Test 002](SJI-BROWSER-TEST-002/README.md) |
 | **Direct upstream browser decoder API test** | [SJI Browser Test 003](SJI-BROWSER-TEST-003/README.md) |
