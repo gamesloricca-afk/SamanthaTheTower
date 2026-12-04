@@ -1,6 +1,6 @@
 # SJI-MODULE-CROSSWALK-001 — Modules typed crosswalk
 
-**Status:** IMPLEMENTED — static review complete; execution validation pending  
+**Status:** IMPLEMENTED — 28/28 synthetic tests + TowerSDK 0.14.1 preview parity PASS; actual-save/runtime validation pending  
 **Branch:** TestAccount  
 **SDK reference:** TowerSDK 0.14.1, upstream commit 9a95672578fa064d71ddd54fad2ce5027a310b3a  
 **Authorization:** Project Owner approved typed Modules extractor and crosswalk on 2026-12-04.
@@ -147,3 +147,14 @@ The first workflow attempt (47367043849) failed at catalog import because one pi
 ## Second CI correction note — 2026-12-04
 
 Workflow 47367275619 executed 28 tests: 26 passed, 2 failed. The category-mismatch fixture used the Cannon slot instead of Armor, and unknown numeric effect labels rendered as Python 999.0 rather than JavaScript 999. Both have been corrected. The SDK oracle step was skipped after the unit-test failures; another run is required.
+
+
+## Final synthetic validation — 2026-12-04
+
+- Workflow [47367687993](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47367687993) — SUCCESS.
+- Module crosswalk unit tests: **28 passed, 0 failed**.
+- TowerSDK 0.14.1 oracle generation: PASS.
+- Python vs SDK decodeModuleSubstats() parity: PASS for all four primary slots and the synthetic Assist slot.
+- Verified in the same synthetic comparison: eight positions, explicit empty positions, duplicate-label diagnostics, unknown Effect ID fallback, category mismatch, and canonical display values.
+- Existing player-save validation step: SKIPPED in this run.
+- Scope of the result is the pinned SDK preview decoder and the synthetic fixture only. No real player-save parity, complete save-reader parity, game-version compatibility, or ChatGPT upload runtime is proven.
