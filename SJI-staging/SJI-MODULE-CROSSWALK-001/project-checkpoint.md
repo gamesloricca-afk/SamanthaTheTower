@@ -66,3 +66,12 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 - **Integration boundary:** base `build_report()` remains raw-observation-only and does not call `extract_modules()`.
 - **Not done:** no parser/extractor code, test source, fixture, catalog, workflow, or other branch was changed. No tests were executed. SDK oracle parity remains unverified.
 - **Next gate:** obtain separate implementation authorization after reviewing the matrix and confirming SDK-oracle expectations.
+
+## 2026-12-04 — Direct SDK comparison checkpoint
+
+- **Confirmed high-priority parity gaps:** floor-based Python numeric conversion vs SDK direct `coerceSaveNumber()`; permissive Python coercion of `uniqueEffectEfficiencyLevel` vs SDK number/integer/range 0–3 validation.
+- **Confirmed medium edge case:** JSON `10.0` migration level is a JS safe integer but is rejected by Python's int-only pre-migration guard.
+- **Diagnostic difference:** SDK unknown effect has `Unknown Effect {id}` and tier `Unknown`; Python currently emits null label/rarity with an error.
+- **Audit correction:** duplicate-label checking and eight-position cap are preview-decoder behavior (`decodeModuleSubstats()`), not requirements of the comparable save-reading path. Do not label them direct save-decoder parity bugs.
+- **Scope:** documentation only. No code/test/fixture/catalog/workflow changes and no tests run.
+- **Next:** prioritize numeric conversion and Assist upgrade parity; separately decide migration edge handling and unknown-effect diagnostics. Optional defensive validation must remain distinct from SDK parity.
