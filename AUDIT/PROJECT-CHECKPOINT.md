@@ -859,3 +859,15 @@ Immediately before this final three-file audit-log refresh:
 - **Report:** `AUDIT/REC-GKB-002-DEPENDENCY-PATH-AUDIT-2026-12-04.md`.
 - **Status:** Phase 1 complete; no GKB file or canonical record changed. REC-GKB-001 remains awaiting approval.
 - **Next:** complete external-branch/consumer scan and final per-path migration register. No move/rename/delete until separate approval.
+
+
+### REC-GKB-002-PHASE-2-2026-12-04 — cross-branch consumer scan
+
+- Enumerated all seven current branches: main, AUDIT, GKB, SDE, SJI, SOP, TestAccount.
+- Verified direct external GKB path consumers: main's `gkb-origin-schema-validation.yml` consumes `GKB/runtime` and two origin adapters; TestAccount's `rel-staging-tests.yml` pins GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760`, sparse-checks out canonical-search and source-comparison-view, and its integration test imports the canonical-search path.
+- TestAccount REL run `47246206622` passed 17 unit and 4 integration tests against the exact current GKB HEAD. This is a tested staging consumer, not production/runtime integration into GKB.
+- Three Domain 17 SDK review batch files (05/06/07) exist identically on main/AUDIT but not GKB; batch 09 exists identically on all three. No copy/publish/move authorized.
+- Root `README.md` / `readme.md` case-only collision confirmed across branches, with differing contents on main/AUDIT and identical contents on GKB. `GKB2/README.MD` differs by case between main/AUDIT and GKB and has no consumer in inspected package/workflow/map inventories.
+- SDE/SJI/SOP trees contain no GKB paths.
+- Updated report: `AUDIT/REC-GKB-002-DEPENDENCY-PATH-AUDIT-2026-12-04.md`.
+- **Status:** seven-branch consumer scan complete; migration register still pending Owner disposition of branch-local staged batches and path anomalies. No GKB changes.
