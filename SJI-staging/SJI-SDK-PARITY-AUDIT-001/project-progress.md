@@ -38,3 +38,19 @@
 ## Evidence boundary
 
 This is an audit record, not a parity result. Python base reader remains partial; typed Modules crosswalk remains separate and partial; full SDK parity and semantic parity are NOT PROVEN.
+
+## 2026-12-04 — Function-level audit addendum captured
+
+- [x] Recorded function-by-function differences for numeric coercion, rarity, effects decoding, primary/Assist migration, Assist type, and Assist upgrade.
+- [x] Added concrete fractional-value examples showing potential wrong module identity, rarity, effect ID, Assist type, and level.
+- [x] Recorded Assist upgrade accepted/rejected input matrix against the SDK's strict Number/integer/range validation.
+- [x] Recorded migration behavior for absent/true migration flags, fractional values, and the JavaScript safe-integer boundary.
+- [x] Distinguished the three SDK effects APIs and documented the save-decoder versus preview-decoder behavior.
+- [x] Corrected the Effect ID 0 assessment: omission is aligned with `decodeModuleSaveSubstats()`.
+- [x] Captured reported catalog comparison results: 52/52 named modules, 331/331 effects, and 74/74 clusters.
+- [x] Updated parity classifications: `_boolean()` reported aligned; Unity List live-size handling aligned/nearly aligned; inventory eligibility reported aligned on normal inputs only.
+- [x] Recorded BOM inconsistency, huge-integer overflow, type-aware comparator risk, and Module Extractor CI coverage gap.
+- [ ] Independently reproduce the reported static differences and execute identical-input Python-vs-pinned-SDK oracle tests.
+- [ ] Decide separately whether to authorize code fixes, test additions, report integration, or CI workflow changes.
+
+**Scope:** documentation only. No implementation or workflow changes and no tests run. Catalog counts are reported audit results, not reverified by this capture.
