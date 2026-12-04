@@ -1,0 +1,312 @@
+{
+  "schemaVersion": "3.0.0",
+  "requestId": "SDE-SYNTH-ACCEPT-001",
+  "policyVersion": "2.0.0",
+  "objective": {
+    "description": "Choose which of two synthetic research investments to investigate next without inventing a scalar ranking.",
+    "timeHorizon": "4 weeks",
+    "priorityContext": [
+      "Preserve scarce lab time",
+      "Use only source-backed facts"
+    ]
+  },
+  "contextStatus": "complete",
+  "accountContext": {
+    "owner": "SJI",
+    "status": "validated",
+    "accountRef": "SYNTHETIC-ACCOUNT-001",
+    "observedAt": "2026-12-05T09:00:00Z",
+    "facts": [
+      {
+        "field": "available_lab_time",
+        "state": "known",
+        "value": 12,
+        "unit": "hours",
+        "provenance": {
+          "ref": "SJI-SYNTH-001",
+          "status": "supported"
+        }
+      },
+      {
+        "field": "current_research_focus",
+        "state": "known",
+        "value": "economy",
+        "unit": null,
+        "provenance": {
+          "ref": "SJI-SYNTH-001",
+          "status": "supported"
+        }
+      },
+      {
+        "field": "module_synergy",
+        "state": "unknown",
+        "unit": null,
+        "provenance": null
+      }
+    ]
+  },
+  "alternatives": [
+    {
+      "id": "ALT-A",
+      "label": "Synthetic Research A",
+      "constraintChecks": [
+        {
+          "constraintId": "lab-capacity",
+          "status": "pass",
+          "evidenceRef": "SJI-SYNTH-001",
+          "note": "Synthetic estimate fits declared time cap."
+        }
+      ],
+      "criteria": [
+        {
+          "criterionId": "account_fit",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "objective_fit",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "existing_synergy",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "resource_cost",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "opportunity_cost",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "immediate_value",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "long_term_value",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "reliability",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "flexibility",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        }
+      ],
+      "costs": [
+        {
+          "resource": "Lab time",
+          "amount": 5,
+          "unit": "hours",
+          "timeHorizon": "4 weeks",
+          "provenance": {
+            "ref": "SJI-SYNTH-001",
+            "status": "supported"
+          },
+          "costType": "direct"
+        }
+      ],
+      "benefits": [
+        {
+          "metric": "research output",
+          "state": "unknown"
+        }
+      ],
+      "risks": [
+        {
+          "description": "Outcome magnitude not yet measured.",
+          "severity": "unknown",
+          "likelihood": "unknown",
+          "evidenceRef": null
+        }
+      ]
+    },
+    {
+      "id": "ALT-B",
+      "label": "Synthetic Research B",
+      "constraintChecks": [
+        {
+          "constraintId": "lab-capacity",
+          "status": "pass",
+          "evidenceRef": "SJI-SYNTH-001",
+          "note": "Synthetic estimate fits declared time cap."
+        }
+      ],
+      "criteria": [
+        {
+          "criterionId": "account_fit",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "objective_fit",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "existing_synergy",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "resource_cost",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "opportunity_cost",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "immediate_value",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "long_term_value",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "reliability",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        },
+        {
+          "criterionId": "flexibility",
+          "assessment": "unknown",
+          "detail": "No approved comparative assessment supplied.",
+          "value": null,
+          "unit": null,
+          "evidenceRef": null
+        }
+      ],
+      "costs": [
+        {
+          "resource": "Lab time",
+          "amount": 8,
+          "unit": "hours",
+          "timeHorizon": "4 weeks",
+          "provenance": {
+            "ref": "SJI-SYNTH-001",
+            "status": "supported"
+          },
+          "costType": "direct"
+        }
+      ],
+      "benefits": [
+        {
+          "metric": "research output",
+          "state": "unknown"
+        }
+      ],
+      "risks": [
+        {
+          "description": "Outcome magnitude not yet measured.",
+          "severity": "unknown",
+          "likelihood": "unknown",
+          "evidenceRef": null
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "lab-capacity",
+      "description": "Do not exceed 12 hours of available lab time in the 4-week horizon.",
+      "hard": true
+    }
+  ],
+  "evidence": {
+    "status": "supported",
+    "confidence": "Moderate",
+    "sources": [
+      {
+        "ref": "SJI-SYNTH-001",
+        "owner": "SJI",
+        "status": "supported",
+        "retrievedAt": "2026-12-05T09:00:00Z"
+      },
+      {
+        "ref": "GKB-SYNTH-001",
+        "owner": "GKB",
+        "status": "supported",
+        "retrievedAt": "2026-12-05T09:00:00Z"
+      },
+      {
+        "ref": "REL-SYNTH-001",
+        "owner": "REL",
+        "status": "supported",
+        "retrievedAt": "2026-12-05T09:00:00Z"
+      }
+    ]
+  },
+  "sensitivity": {
+    "enabled": false,
+    "method": "one_factor_at_a_time",
+    "assumptions": []
+  }
+}
