@@ -11,7 +11,7 @@
 | Active/preset discrepancy report | IMPLEMENTED | Reports differences; accepts `activeRaw`; keeps SDK-resolved active output distinct |
 | Tower number formatting | IMPLEMENTED | Approved K…aj suffixes; raw values retained |
 | Synthetic tests | PASS | 6/6 passed in GitHub Actions run 47385734096 |
-| SDK oracle parity | NOT TESTED | Requires authorized Node/TowerSDK execution |
+| SDK oracle parity | PASS — SYNTHETIC | TowerSDK 0.14.1 Labs/Workshop readers executed; report contract assertions passed |
 | Player-save validation | NOT AUTHORIZED IN THIS TASK | No player fixtures used |
 | ChatGPT upload runtime | NOT TESTED | Outside this report layer |
 
