@@ -1,0 +1,49 @@
+name: SJI Staging Tests
+
+on:
+  push:
+    branches:
+      - TestAccount
+    paths:
+      - ".github/workflows/sji-staging-tests.yml"
+      - "SJI-staging/**"
+      - "fixtures/player-saves/*.json"
+  pull_request:
+    branches:
+      - TestAccount
+    paths:
+      - ".github/workflows/sji-staging-tests.yml"
+      - "SJI-staging/**"
+      - "fixtures/player-saves/*.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sji-staging-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sji-staging-tests:
+    name: SJI Node.js 20 validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout TestAccount source
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: SJI-staging/SJI-STAGING-002/package.json
+
+      - name: Run SJI integration tests
+        working-directory: SJI-staging/SJI-STAGING-002
+        run: npm test
+
+      - name: Validate existing player saves (aggregate output only)
+        working-directory: SJI-staging/SJI-STAGING-002
+        run: npm run validate:players
