@@ -34,7 +34,7 @@ def _normalize(value,depth=0):
     return value
 def _finite(v): return isinstance(v,(int,float)) and not isinstance(v,bool) and math.isfinite(v)
 def parse_tool_export_json(source,max_bytes=DEFAULT_MAX_BYTES):
-    if isinstance(source,str): text=source.lstrip("\\ufeff"); encoded=source.encode("utf-8-sig")
+    if isinstance(source,str): text=source.lstrip("\ufeff"); encoded=source.encode("utf-8-sig")
     else:
         encoded=bytes(source)
         try: text=encoded.decode("utf-8-sig","strict")
@@ -59,7 +59,10 @@ def parse_tool_export_json(source,max_bytes=DEFAULT_MAX_BYTES):
 def coerce_save_number(value,_seen=None):
     if value is None: return None
     if isinstance(value,bool): return 1.0 if value else 0.0
-    if isinstance(value,(int,float)):\n        try: number=float(value)\n        except OverflowError: return None\n        return number if math.isfinite(number) else None
+    if isinstance(value,(int,float)):
+        try: number=float(value)
+        except OverflowError: return None
+        return number if math.isfinite(number) else None
     if isinstance(value,str):
         token=value.strip()
         if not token: return 0.0
