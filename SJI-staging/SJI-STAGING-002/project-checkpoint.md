@@ -62,3 +62,11 @@ Run `npm test` and `npm run validate:players` under Node.js 20+. Record actual c
 - Workshop/Cards/Bots global preset target arrays and Bot preset target arrays are not consistently represented as known root collections in the current manifest snapshot. Those cases emit explicit warnings and are not range-checked by guessed assumptions.
 - Existing JSON parsing, raw-source retention, and Player-Declared Authority semantics remain unchanged.
 - Awaiting native Node.js 20 GitHub Actions execution of the expanded suite.
+
+
+## Expanded native CI success — 2026-12-04
+- GitHub Actions run [47291256176](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47291256176) completed with conclusion `success` on Node.js 20.20.2.
+- Integration tests: 10/10 passed, including SDK sidecar behavior and synthetic cross-reference validation.
+- All four existing player saves returned `VALID_WITH_WARNINGS` with zero structural errors, 437 root fields, and 38 array contracts each.
+- Cross-reference check counts were 2,309 / 1,614 / 2,918 / 1,073. Unavailable preset target collections remain explicitly warning-only and are not considered validated.
+- The SDK adapter remains unverified against the actual game export tuple and is not wired as an automatic source of canonical account values.
