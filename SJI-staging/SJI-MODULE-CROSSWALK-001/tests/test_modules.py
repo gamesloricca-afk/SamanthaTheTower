@@ -150,6 +150,22 @@ class ModuleExtractorTests(unittest.TestCase):
         self.assertEqual(primary_level(10.8, True), 7)
         self.assertEqual(primary_level(10, False), 7)
 
+    def test_assist_migration_uses_javascript_safe_integer_semantics(self):
+        def assist_level(slot_level, migrated_marker=None):
+            root = {"moduleEquipped": [], "inventory": [], "assistModuleSlots": [
+                {"type": 0, "equippedModule": {"infoIndex": 51, "currentRarity": 10, "level": 7},
+                 "level": slot_level}
+            ]}
+            if migrated_marker is not None:
+                root["hasMigratedModuleLevelsToSlots"] = migrated_marker
+            return extract_modules(root)["equipped"][0]["level"]
+
+        self.assertEqual(assist_level(10.0), 10)
+        self.assertEqual(assist_level(10.8), 7)
+        self.assertEqual(assist_level(2**53), 7)
+        self.assertEqual(assist_level(10.8, True), 7)
+        self.assertEqual(assist_level(10, False), 7)
+
     def test_huge_integer_coercion_is_safe(self):
         self.assertIsNone(coerce_save_number(10**1000))
 
