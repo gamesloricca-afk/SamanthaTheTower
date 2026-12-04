@@ -209,3 +209,19 @@ Documentation only; no tests executed.
 - GitHub Actions run 47385734096: SUCCESS. The first run 47385607692 failed at module resolution only; the script was corrected and the subsequent run passed.
 - The separate SJI Staging Tests run 47385734145 also passed; its existing-player-save validation step was SKIPPED.
 - The Python base reader remains raw-observation-only for Labs/Workshop. Integration requires a separate adapter design; full real-save parity and ChatGPT upload runtime remain unverified.
+
+
+## 2026-12-05 — SJI-CHATGPT-UPLOAD-RUNTIME-001
+
+| Workstream | Status | Evidence |
+|---|---|---|
+| Current ChatGPT Python execution | VERIFIED IN THIS SESSION | Python 3.13.5, Linux |
+| Synthetic file path read | PASS | Temporary JSON file read and parsed; aggregate-only result |
+| Probe unit tests | PASS | 10/10 in current ChatGPT Python session |
+| Duplicate-key, UTF-8, syntax checks | PASS | Synthetic positive/negative tests |
+| Size/depth/node bounds | PASS | Synthetic tests |
+| Actual uploaded attachment handoff | NOT TESTED | No user-uploaded JSON supplied |
+| TowerSDK in ChatGPT | BLOCKED | No supported Node/browser runtime established in this session |
+| Production/end-to-end Samantha | NOT ESTABLISHED | No upload trigger or SDK handoff proven |
+
+The new probe is a bounded native Python JSON inspector, not a TowerSDK implementation. GitHub Actions remains CI only. See `SJI-CHATGPT-UPLOAD-RUNTIME-001/README.md`.
