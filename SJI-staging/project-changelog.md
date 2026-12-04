@@ -123,3 +123,14 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Aligned malformed Effect normalization to SDK while retaining raw input observations.
 - Added catalog duplicate/schema/version/count safeguards.
 - Exact displayValue formatter and execution-based validation remain outstanding.
+
+
+## 2026-12-05 — Authorized Labs + Workshop report implementation
+
+- Added `SJI-LABS-WORKSHOP-REPORT-001` under the existing TestAccount/SJI-staging area.
+- Inspected the AUDIT backlog and pinned TowerSDK 0.14.1 Labs and Workshop reader sources.
+- Added a standalone report contract for Labs names/categories/progress/queue and Workshop active/preset data.
+- Preserved raw active Workshop fields separately when supplied, because the SDK's active output may include selected-preset fallback behavior.
+- Added non-authoritative active-versus-preset difference reporting and the approved Tower suffix formatter through `aj`.
+- Added synthetic test source and per-workstream README/progress/checkpoint/changelog records.
+- Tests have not yet been executed; no parity or runtime claim is made. No player save, workflow, or other branch changed.
