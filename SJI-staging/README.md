@@ -29,6 +29,7 @@ The supported ChatGPT-facing flow is:
 | **Direct upstream browser decoder API test** | [SJI Browser Test 003](SJI-BROWSER-TEST-003/README.md) |
 | **Python TowerSDK-compatible JSON reader prototype** | [SJI Python Parser 001](SJI-PYTHON-PARSER-001/README.md) |
 | **Typed Modules and Module Effects crosswalk** | [SJI Module Crosswalk 001](SJI-MODULE-CROSSWALK-001/README.md) |
+| **Labs and Workshop readable report contract** | [SJI Labs + Workshop Report 001](SJI-LABS-WORKSHOP-REPORT-001/README.md) |
 | **Latest Module Effects audit and output contract** | [Module Effects Audit Findings](SJI-MODULE-CROSSWALK-001/MODULE-EFFECTS-AUDIT-2026-12-04.md) |
 | Current progress and workstream status | [Project Progress](project-progress.md) |
 | Latest checkpoint and next actions | [Project Checkpoint](project-checkpoint.md) |
@@ -79,3 +80,12 @@ Successful syntax parsing, structural checks, synthetic tests, or CI do not esta
 - Captures comparator type-safety, numeric coercion/overflow, typed-domain coverage, Module Effects output, adapter mapping, catalog integrity, inventory ownership, and prior Python-vs-SDK findings.
 - Full Python/TowerSDK parity remains **NOT PROVEN**. The Python reader is a partial compatibility implementation; the typed Modules crosswalk remains separate and partial.
 - This capture is documentation-only. No implementation code, test source, fixtures, catalogs, or workflows were changed; no tests were run.
+
+
+## 2026-12-05 — Labs + Workshop report contract
+
+- Added [SJI-LABS-WORKSHOP-REPORT-001](SJI-LABS-WORKSHOP-REPORT-001/README.md) under the existing TestAccount staging branch.
+- The report contract preserves Labs research names/queue and separates Workshop active state from stored presets.
+- Active-versus-preset differences are reported without merging values or declaring one authoritative.
+- Tower number display uses the Owner-approved suffix sequence through aj and retains raw values.
+- Synthetic tests are authored but not yet executed. This report layer consumes SDK-shaped extraction results; it does not parse raw saves, execute TowerSDK, or prove ChatGPT upload runtime.
