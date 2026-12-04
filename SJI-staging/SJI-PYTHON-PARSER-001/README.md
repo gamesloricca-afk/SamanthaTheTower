@@ -33,4 +33,7 @@ No save file or output is persisted by the CLI; JSON report goes to stdout.
 Synthetic fixtures only. Do not use the personal-looking files in `fixtures/player-saves/`. No backend, API, server, MCP, database, object storage, or third environment. GitHub Actions is CI only, not Samantha runtime.
 
 Upstream behavior reference: [TheTowerSDK pinned source](https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a). Independent Python implementation; see THIRD-PARTY-NOTICES.md.
-undefined
+
+## Module Effects report-path clarification
+
+The typed decoder is maintained separately in `../SJI-MODULE-CROSSWALK-001/module_extractor.py`. The latest static audit reports that the base reader's `build_report()` does not invoke `extract_modules()`; therefore, running this CLI does not currently emit the crosswalk's typed Module Effects output. The helper coercion risks in `_enum_number()` and `_boolean()` are documented in the crosswalk audit note. No code, test, or CLI integration was changed here.
