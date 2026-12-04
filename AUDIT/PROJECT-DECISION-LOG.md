@@ -513,3 +513,14 @@ The Project Owner explicitly authorized alignment of README documentation across
 - **Version invariants:** request v3.0.0 is the current target; request v2.0.0 remains historical compatibility; policyVersion 2.0.0 and Decision Result v2.0.0 remain unchanged; adapter envelope remains version 1.0.0.
 - **Excluded:** SDE owner branch implementation/README, policy/result schema changes, GKB canonical data, SJI/REL/SOP, genuine player JSON, other TestAccount paths, new workflow unless a necessary trigger gap is demonstrated, PR, merge, publishing, server/API/runtime.
 - **Audit report:** `AUDIT/REC-INT-001-V3-STAGING-MIGRATION-2026-12-04.md`.
+
+
+## 2026-12-04 — REC-INT-001-V3-STAGING-MIGRATION-002 — owner authorization executed
+
+- **Decision:** Owner authorization received and executed. REC-INT-001 staging is migrated to SDE request v3.0.0; v2.0.0 remains historical compatibility.
+- **TestAccount final HEAD:** `3da458725a3360b6681b079bf81e52a67aef5994`.
+- **Scope:** six REC-INT-001 files only (adapter schema, synthetic fixture, v3 schema snapshot, source manifest, contract tests, README).
+- **Validation:** CI run `47373404656` SUCCESS on exact final HEAD; 26/26 tests passed.
+- **Preservation:** v2 request schema snapshot and v2 compatibility fixture retained; policyVersion 2.0.0 and Decision Result v2.0.0 unchanged. No genuine player JSON or canonical GKB data touched.
+- **Status:** COMPLETED / CI VERIFIED. Static synthetic contract validation only; live handoff and Samantha operational acceptance remain NOT VERIFIED.
+- **Detailed report:** `AUDIT/REC-INT-001-V3-STAGING-MIGRATION-2026-12-04.md`.
