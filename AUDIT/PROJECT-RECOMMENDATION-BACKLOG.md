@@ -386,14 +386,13 @@ This backlog is a project recommendation register, not proof of Samantha operati
 
 - **Category:** Architecture / interface / integration prerequisite
 - **Priority:** P0
-- **Status:** PARTIALLY ACCEPTED — BLOCKED FOR IMPLEMENTATION; design and logical ownership accepted, human maintainer/branch/base pending
+- **Status:** **SUPERSEDED AS A SEPARATE RUNTIME/SERVICE DESIGN; logical ChatGPT-native coordination only.**
 - **Origin:** `P5-SOP-DEPENDENCY-INTERFACE-AUDIT-2026-12-03`; design `AUDIT/REC-INT-001-UNIFIED-CONTEXT-CONTRACT-DESIGN-2026-12-03.md`.
-- **Evidence:** Design v1.0.0 proposes independent module contracts and Context Bundle v1.0.0. Verified gaps remain: no executable SJI UAP/parser/schema runtime; REL prototype fails MasterPrompt multi-seed/direction/depth/result-limit/full-record requirements; GKB retrieval projection omits some canonical top-level fields and application caller contract is incomplete; SDE has no upstream adapters. No existing runtime branch/maintainer identified.
-- **Ownership proposal:** Separate project-level `Samantha Runtime / Context Orchestrator` owns routing, orchestration, context assembly, validation gates, SDE adapter and response trace. GKB/SJI/REL/SDE retain their data/logic ownership. Accountable human maintainer, branch and base commit remain UNKNOWN pending Project Owner appointment and ancestry review.
-- **Recommendation:** Accept/revise the design, appoint the runtime maintainer, and approve a dedicated runtime branch/base. Proposed branch name `runtime/context-assembly` is not created and is not an existing branch.
-- **Proposed dependency order:** SJI UAP schema/runtime; REL conformant traversal; GKB lossless read-only retrieval contract; Context Bundle validators/status mapping; runtime orchestration and SDE adapter; integration/E2E.
-- **Next action:** Project Owner review of design and ownership decisions. Implementation must be separately authorized after acceptance.
-- **Approval boundary:** This design/reporting task does not authorize code, schemas, tests, adapters, branch creation, PR, merge, SOP edits, canonical data changes or runtime integration.
+- **Historical evidence:** Design v1.0.0 proposed independently versioned module contracts and a Unified Context Bundle. TestAccount contains schemas and synthetic contract tests. These artifacts remain staging/contract evidence only; they do not prove live SJI/GKB/REL/SDE integration or ChatGPT invocation.
+- **Controlling decision:** `AUDIT/ARCHITECTURE-DECISION-TWO-ENVIRONMENTS-2026-12-04.md` accepts exactly two environments: ChatGPT and GitHub. The proposed separate Samantha Runtime / Context Orchestrator service, runtime branch, server/API, hosted execution, and deployment are not permitted. Context routing, assembly, validation, and SDE request preparation are logical coordination performed by ChatGPT using capabilities actually available in the current session.
+- **Current interpretation:** Keep useful versioned contracts and synthetic tests as reference/staging artifacts where they remain accurate. Reconcile their terminology to ChatGPT-native coordination. Do not create a runtime branch, deploy a service, or claim that GitHub code is callable by ChatGPT.
+- **Next action:** Assess only supported ChatGPT-native workflows and current-session tool capabilities. If a required module operation cannot be performed within ChatGPT + GitHub, mark it BLOCKED/UNSUPPORTED and provide a manual or native alternative.
+- **Approval boundary:** No server, API, runtime host, branch creation, deployment, database/object storage, or endpoint connector is authorized. Any further code/schema/test work remains separately scoped and must fit the controlling two-environment decision.
 
 ### REC-SDE-SENS-001 — Implement evidence-bounded sensitivity analysis
 
