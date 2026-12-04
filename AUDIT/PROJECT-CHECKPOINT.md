@@ -792,3 +792,22 @@ Immediately before this final three-file audit-log refresh:
 - Compare from original preflight `1965c205f7abb205bb59d74b219239b009a193dc` to the pre-final HEAD above: 16 commits ahead / 0 behind; exactly nine intended paths changed.
 - No tests/CI were run because all changes were documentation-only. No non-AUDIT branch, code, schema, account data, connector, permission, Project setting, PR, merge, or deployment changed.
 - **Status:** OWNER DECISION RECORDED / NINE AUDIT DOCUMENTATION PATHS UPDATED AND CONTENT-VERIFIED. Samantha remains NOT OPERATIONAL absent E2E evidence.
+
+
+---
+
+## SAM-GITHUB-CONNECTOR-OWNER-BOUNDARY-2026-12-04
+
+- **Date:** 2026-12-04 (WIB; exact operation time is not exposed by the GitHub connector).
+- **Repository / branch:** `gamesloricca-afk/SamanthaTheTower` / `AUDIT`.
+- **Preflight AUDIT HEAD:** `85e9df6b449acd59c0ca9897330c0479cb2f1b71`.
+- **Governing source:** `AUDIT/MasterPrompt.md` fetched in full at preflight; preflight blob SHA `21c7f26e7869970d7a16ab81b920f0e3829029c1`.
+- **Scope:** document the separation between Client GitHub connection through ChatGPT and authorization/permission to modify official Samantha; update MasterPrompt, distribution UX/security documents, decision log, checkpoint, progress, and changelog on AUDIT only.
+- **Owner decision:** Client GitHub connection is a reading convenience, not write authorization. Clients remain read-only consumers of official Samantha. Only Owner or an identity specifically authorized by Owner may write; exceptional contribution requires both explicit scoped Owner approval and technical GitHub permission. Fork/clone changes do not affect official source.
+- **Verified baseline facts:** official repository public; seven inspected branches report `protected:false`; rulesets query empty; audit connector identity is owner/Admin; collaborator/external-grant inventory unavailable.
+- **Risk/limitation:** Owner-only policy is recorded, but technical enforcement for all Client identities is UNVERIFIED. Prompt-only restrictions cannot prevent writes if a Client identity has GitHub write permission.
+- **Files in scope:** AUDIT/MasterPrompt.md, AUDIT/SAMANTHA-DISTRIBUTION-UX-ARCHITECTURE-2026-12-04.md, AUDIT/SAMANTHA-DISTRIBUTION-SECURITY-READINESS-AUDIT-2026-12-04.md, AUDIT/PROJECT-DECISION-LOG.md, AUDIT/PROJECT-CHECKPOINT.md, AUDIT/PROJECT-PROGRESS.md, AUDIT/PROJECT-CHANGELOG.md.
+- **Changes:** documentation addenda only; no GitHub permissions, collaborators, branch rules, connector configuration, code, runtime, Project settings, account data, non-AUDIT branch, PR, merge, or deployment changed.
+- **Tests/validation:** no CI or code tests applicable to documentation-only edits. Post-write content re-fetch, changed-path compare, and HEAD verification required.
+- **Status:** DOCUMENTATION UPDATE IN PROGRESS; technical permission enforcement and Client negative-write acceptance tests remain pending.
+- **Next:** verify every updated path, exact changed paths, final AUDIT HEAD, and record closure details in this checkpoint.
