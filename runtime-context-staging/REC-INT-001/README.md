@@ -72,7 +72,7 @@ The design proposes independently versioned contracts; these are design targets,
 | GKB Retrieval Result | 1.0.0 | GKB artifact → ChatGPT context |
 | REL Traversal Result | 1.0.0 | REL staging/result artifact → ChatGPT context |
 | Unified Context Bundle | 1.0.0 | ChatGPT-assembled logical context → SDE request adapter contract |
-| SDE Decision Request Adapter | 1.0.0 | ChatGPT logical context → SDE v2.0.0 request contract |
+| SDE Decision Request Adapter | 1.0.0 (adapter envelope) | ChatGPT logical context → SDE Decision Request v3.0.0 (current target); v2.0.0 retained for historical compatibility |
 | SDE Decision Result | 2.0.0 | SDE artifact/result → ChatGPT response context |
 
 Each payload must identify its contract/schema version. Unknown major versions must fail explicitly. Unknown fields must be preserved or reported, not silently discarded. Native module statuses and provenance must remain traceable.
@@ -129,7 +129,8 @@ Preserve these distinctions: missing vs unknown vs zero vs empty; invalid vs uns
 
 ### SDE adapter
 
-- Convert the validated Context Bundle into the existing SDE Decision Request v2.0.0; do not pass the bundle directly as an SDE request.
+- Convert the validated Context Bundle into the current SDE Decision Request v3.0.0; do not pass the bundle directly as an SDE request.
+- Preserve SDE Decision Request v2.0.0 as a historical/compatibility contract with its original schema and semantics. Do not silently relabel v2 payloads as v3 or apply v3-only provenance requirements to v2 compatibility validation.
 - Preserve source/evidence references and allowed provenance statuses exactly.
 - Do not fabricate objectives, alternatives, costs, benefits, account facts or confidence.
 - Incomplete or insufficient context must lead to explicit abstention/non-computable output where required by SDE policy.
@@ -155,8 +156,8 @@ Player request
  -> SJI (conditional) / GKB (as required) / REL (conditional)
  -> contract, version, snapshot, freshness, provenance and conflict validation
  -> Unified Context Bundle
- -> SDE v2 adapter
- -> SDE result validation
+ -> SDE v3 request adapter (v2 only for explicit historical compatibility)
+ -> SDE Decision Result v2.0.0 validation
  -> traceable response with limitations
 ```
 
@@ -173,7 +174,7 @@ A module must not be reported as invoked unless its call succeeded. A timeout or
 | REL boundary | 1/10/11 seeds, all directions, depth boundaries, 50/51 results, cycles, duplicate edges, missing targets, unsupported relations, truncation |
 | Mapping | Native statuses retained; no promotion of user-reported/unverified evidence; SJI validation is not mechanic verification; exact SDE evidence ref/status linkage |
 | Assembly | Snapshot mismatch, observation vs retrieval times, partial modules, material conflicts, deterministic output |
-| SDE adapter | Valid SDE v2 request, abstention for incomplete context, no fabricated inputs, sensitivity provenance match |
+| SDE adapter | Valid v3 request; explicit v2 compatibility regression; abstention for incomplete context; no fabricated inputs; sensitivity provenance match |
 | Failure/security | Timeout, unavailable dependency, malformed response, retry exhaustion, resource limits, unsupported version, authorization failure; no secrets in traces |
 | E2E (future gate) | One real request through routing, SJI, GKB, REL, validation, bundle, SDE, traced response and reproducibility |
 
@@ -287,3 +288,29 @@ No live module adapter, ChatGPT-native invocation, cross-module integration or E
 - **Immutable actions:** checkout v5 commit `fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`; setup-node v6 commit `249970729cb0ef3589644e2896645e5dc5ba9c38`.
 - **Remaining reproducibility limit:** no committed `package-lock.json`; exact package pins and npm overrides constrain resolution, but npm registry availability and the managed `ubuntu-24.04` runner image remain external inputs.
 - **Boundary:** synthetic contract tests only; no live module adapters, Runtime, integration or E2E acceptance.
+
+
+
+## 16. SDE request contract versioning update — current target (2026-12-04)
+
+The SDE request contract has a new major-version target. This section supersedes earlier forward-looking statements in this README that describe v2.0.0 as the current target; historical CTEST-001/CTEST-002 results and their pinned v2 evidence remain historical records and are not rewritten.
+
+### Version policy
+
+- **Current target:** SDE Decision Request v3.0.0, schema identity `https://samantha.invalid/sde/contracts/decision-request.v3.schema.json`.
+- **Historical compatibility:** SDE Decision Request v2.0.0 remains available with its pre-hardening schema and version-specific validation/evaluation behavior. It is not silently redefined.
+- **Independent versions:** `policyVersion` remains 2.0.0; SDE Decision Result remains 2.0.0. Request schema version, policy version, adapter-envelope version and result version are separate identifiers.
+- **Verified SDE source:** branch `SDE`, HEAD `c702bb0d5b95042449bcc51c898b9131afc025f1`; v3 request schema blob `e93081c5ec6973de0d701423c0aec621a56293f5`; v2 request schema blob `b3fc40ff117c2dc4044dc6a0cbcf71732c33774c`. The SDE implementation report records CI run `47367574892` passing 52/52 tests on that HEAD.
+
+### REC-INT-001 staging status — not yet migrated to v3
+
+At the current `TestAccount` HEAD `d77b98d37931ce81b66b5924a84157f1919194ad`, the REC-INT-001 staging artifacts still represent the historical v2 contract:
+
+- `schemas/contracts.schema.json` requires adapter `targetContractVersion = "2.0.0"` (blob `0ae0bc122f3afc7e5186da2cb4ee91a2ec576bb3`).
+- `fixtures/valid-fixtures.json` embeds request `schemaVersion = "2.0.0"` (blob `25d2cc99a0633f159ba8bb8aaa4f2536fdbf2877`).
+- `references/sde-decision-request.v2.schema.snapshot.json` remains pinned to the historical v2 schema (blob `b3fc40ff117c2dc4044dc6a0cbcf71732c33774c`).
+- `tests/contracts.test.mjs` imports and validates the v2 snapshot; no v3 snapshot or v3 adapter assertion is present (blob `9ef07983812569a43cef8b7f8ad30e5099ef99a8`).
+
+Therefore this README declares **v3 as the target**, but does not claim that the REC-INT-001 adapter, fixture, snapshot or contract tests have migrated to v3. The staging migration remains a separate, explicitly scoped task. Until that migration and its CI evidence are complete, the existing CTEST-002 result proves only compatibility with the pinned historical v2 snapshot, not compatibility with the current v3 target and not live module integration.
+
+No live SJI/GKB/REL-to-SDE handoff, ChatGPT execution of the Node.js SDE module, end-to-end integration or Samantha operational acceptance is implied by the SDE v3 implementation or its standalone CI.
