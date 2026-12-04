@@ -245,3 +245,17 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **Scope:** AUDIT documentation only under explicit user authorization. No backend implementation, storage provider selection, other-branch change, GitHub permission/ruleset change, App creation, Project setting change, license change, or deployment.
 - **Status:** DECISION RECORDED / IMPLEMENTATION GATES OPEN.
 - **Detailed design:** `AUDIT/SJI-TENANT-ISOLATION-ARCHITECTURE-2026-12-04.md`.
+
+
+## 2026-12-04 — SJI Backend Technical Design v0.1
+
+- **Task ID:** `SJI-BACKEND-TECHNICAL-DESIGN-001`.
+- **Decision state:** design draft prepared under Owner request; this is not approval to implement or deploy.
+- **Recommended reference architecture:** stateless authenticated HTTPS API; verified per-user OIDC/OAuth identity mapped server-side to opaque tenant UUID; PostgreSQL-compatible tenant-scoped metadata/UAP with forced RLS or equivalent; private encrypted object storage for immutable raw JSON; pinned validation worker; immutable UAP revisions and field-level provenance; audited export/correction/deletion workflows.
+- **Security rule:** never trust a client-supplied tenant ID; no persistent storage without stable per-user identity and explicit consent; no shared API key across users; no raw account payloads in Git, shared Projects, or logs.
+- **Platform gate:** actual Samantha GPT authentication and App/Action adapter route remain unknown. The backend contract is independent of ChatGPT; choose one compatible adapter only after inspecting the actual GPT configuration.
+- **Open Owner decisions:** provider/region; identity provider; adapter route; retention; backup/deletion SLA; consent UX; SLO/RPO/RTO; multi-account behavior.
+- **Known conflicts:** SJI README uses legacy names/module structure; validator statuses do not match protocol machine identifiers; validator's raw-account clone and domain-level provenance need an explicit persistence adapter and field-level provenance completion.
+- **Scope:** documentation-only on AUDIT. No implementation, provider provisioning, branch change, permission/configuration change, real account data transfer, or deployment.
+- **Status:** DESIGN DRAFT RECORDED / IMPLEMENTATION NOT AUTHORIZED.
+- **Design:** `AUDIT/SJI-BACKEND-TECHNICAL-DESIGN-2026-12-04.md`.
