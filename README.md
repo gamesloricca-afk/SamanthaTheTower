@@ -67,7 +67,7 @@ These are logical responsibilities, not separately deployed services.
 
 **Branch:** `TestAccount`
 
-Staging and testing only. Prototypes, synthetic fixtures, browser/CI checks, and documentation may be kept here. TestAccount is not a production runtime or a replacement owner branch.
+Staging and testing only. Prototypes, synthetic fixtures, browser/CI checks, and documentation may be kept here. TestAccount is not a production runtime or a replacement owner branch. Existing player-save fixtures under `fixtures/player-saves/` have been confirmed by the Owner to contain genuine account saves; treat them as sensitive, do not reproduce or log their contents, and do not add further player-specific data. Any containment or history-remediation action requires its own explicit scope approval.
 
 ## 7. Project principle
 
