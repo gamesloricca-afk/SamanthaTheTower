@@ -141,3 +141,11 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - [x] Expanded synthetic oracle fixture to exercise duplicate labels and category mismatch.
 - [x] Authored 27 unit tests in the crosswalk suite.
 - [ ] Execute tests and SDK oracle comparison; no PASS claim until evidence is recorded.
+
+
+### CI correction — 2026-12-04
+
+- [x] Identified the first workflow failure: optional clusterCategory is null for the SDK Unknown Stat 0 row (effect ID 327).
+- [x] Updated catalog validation to accept string-or-null for this optional field while retaining required-field validation.
+- [x] Added a regression assertion for the pinned SDK row.
+- [ ] Rerun the workflow; the first run failed before executing the unit suite, so test execution remains pending.
