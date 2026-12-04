@@ -69,3 +69,10 @@ The exact committed parser source was executed in an isolated V8 harness using t
 **Isolated harness result: 24/24 assertions passed, 0 failed.** Assertions covered player declaration precedence, preservation of the JSON observation, explicit discrepancy reporting, latest declaration selection, correction history, and a player-declared field absent from JSON.
 
 This is an isolated V8 harness result, **not** a native Node.js `npm test` execution and not a GitHub Actions CI result. Native Node.js 20+ execution remains outstanding. The registry still reports structural-only support and cross-reference validation remains unimplemented.
+
+
+## GitHub Actions workflow installed — 2026-12-04
+
+The authorized workflow `.github/workflows/sji-staging-tests.yml` has been added on the `TestAccount` branch. It provisions Node.js 20 and runs both `npm test` and `npm run validate:players` from this package. Triggers cover relevant pushes, pull requests targeting `TestAccount`, and manual dispatch.
+
+**Execution status: pending first run.** Workflow installation is not a test result. The 24/24 Player-Declared Authority result above remains an isolated V8 harness result; native Node.js and GitHub Actions outcomes must be recorded only after the workflow actually completes.
