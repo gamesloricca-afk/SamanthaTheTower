@@ -85,3 +85,11 @@ No actual player JSON is included. Use synthetic fixtures only. No backend, serv
 The deeper static audit records risks in enum coercion, malformed Effect ID fallback to 0, malformed lock fallback to false, duplicate catalog keys, missing catalog metadata validation, duplicate Assist categories, missing primary-slot count diagnostics, migrated fractional levels, and BOM handling for string input. The base parser report still does not invoke the typed crosswalk.
 
 The named synthetic test plan is [NEGATIVE-TEST-MATRIX-2026-12-04.md](NEGATIVE-TEST-MATRIX-2026-12-04.md). It separates malformed values from legitimate zero/empty/false values and marks SDK-dependent expectations as requiring a TowerSDK 0.14.1 oracle. Cases are planned only; they have not been run.
+
+## Direct SDK comparison update — 2026-12-04
+
+The pinned SDK comparison adds three confirmed behavior differences: (1) Python `_enum_number()` floors values where SDK save reading uses `coerceSaveNumber()` directly for key numeric fields; (2) Assist `uniqueEffectEfficiencyLevel` is coerced in Python but SDK accepts only a number integer in 0–3; and (3) the no-migration-flag slot-level guard rejects JSON `10.0` in Python although JavaScript `Number.isSafeInteger(10.0)` accepts it.
+
+The comparison also narrows earlier findings: duplicate-label detection belongs to SDK `decodeModuleSubstats()` preview decoding, not the per-effect save decoder; the eight-position cap is likewise preview-specific, while SDK save ingestion maps the full Effects array. These are optional Samantha validation rules, not proven save-decoder parity defects. Unknown-effect diagnostics differ: SDK supplies `Unknown Effect {id}` and tier `Unknown`, while Python currently returns null label/rarity plus an error.
+
+See [Negative Test Matrix](NEGATIVE-TEST-MATRIX-2026-12-04.md), section 11, for separated SDK-parity cases and optional Samantha safeguards. No implementation or tests were changed or executed.
