@@ -782,3 +782,13 @@ Immediately before this final three-file audit-log refresh:
 - These are historical/reporting documents; the security report now explicitly preserves its original audit evidence while appending the later Owner decision as a superseding addendum.
 - **Total intended paths for this task:** nine AUDIT documentation files (the original seven plus these two consistency updates). No non-AUDIT paths changed.
 - **Status:** consistency alignment written; final nine-path compare and re-fetch verification pending.
+
+
+### SJI-CLIENT-STORAGE-DECISION-2026-12-04 — final verification
+
+- **Pre-final tracking HEAD:** `1feff332de1c198cc3cfcc7f3c153f5beaae88c7`.
+- Re-fetched all nine authorized AUDIT documentation paths successfully, including the two distribution consistency documents.
+- Verified the Client-owned private GitHub option, private ChatGPT fallback, Owner-only official-file modification, Client read-only official access, no account data in official Samantha GitHub/GKB, and the continuing non-operational status of any unimplemented SJI runtime/backend.
+- Compare from original preflight `1965c205f7abb205bb59d74b219239b009a193dc` to the pre-final HEAD above: 16 commits ahead / 0 behind; exactly nine intended paths changed.
+- No tests/CI were run because all changes were documentation-only. No non-AUDIT branch, code, schema, account data, connector, permission, Project setting, PR, merge, or deployment changed.
+- **Status:** OWNER DECISION RECORDED / NINE AUDIT DOCUMENTATION PATHS UPDATED AND CONTENT-VERIFIED. Samantha remains NOT OPERATIONAL absent E2E evidence.
