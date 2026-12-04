@@ -8,7 +8,19 @@
 - Captured 52 named module identities (catalog rows 1–48 and 50–53); index 49 is absent, index 0 is empty.
 - Implemented primary/assist slots, rarity enum, migrated slot levels, assist unique-effect ladder, inventory live-list truncation and SDK-like ownership filter.
 - Preserved unknown inventory observations and emitted warnings.
-- Effect label resolution remains explicitly NOT_IMPLEMENTED; effect IDs and lock flags are retained without guesses.
 - Tests authored but not executed in this session due unavailable authorized Python runtime.
 - No player save file, workflow, SDK upstream file, other branch, or runtime integration changed.
-\n## 2026-12-04 — Module effect catalog crosswalk\n\n- Added 331 effect-ID rows and 74 substat-cluster labels from pinned SDK 0.14.1 asset/enums source.\n- Typed extractor now decodes effect label, rarity, category, benefit, cluster index, and per-slot lock flag.\n- Category mismatches and unknown effect IDs remain explicit.\n- SDK-equivalent display-value formatting and target-substat IDs remain pending.\n
+
+## 2026-12-04 — Module effect catalog crosswalk
+
+- Added 331 effect-ID rows and 74 substat-cluster labels from pinned SDK 0.14.1 asset/enums source.
+- Typed extractor decodes known effect label, rarity, category, numeric benefit, cluster index, and positional lock state.
+- Unknown IDs and category mismatches remain explicit.
+- SDK-equivalent display-value formatting and target-substat IDs remain pending.
+
+## 2026-12-04 — Module Effects audit capture
+
+- Recorded the distinction between raw-only Module observations in `tower_sdk_compat.py` and the separate typed decoder in this folder.
+- Added the requirement matrix and proposed per-slot output contract in `MODULE-EFFECTS-AUDIT-2026-12-04.md`.
+- Documented that Effect ID 0 remains in raw arrays but is currently omitted from decoded slot records; exact eight-slot validation and array-shape diagnostics remain pending.
+- This was a documentation-only update. No extractor, parser, test, fixture, workflow, or player save data changed.
