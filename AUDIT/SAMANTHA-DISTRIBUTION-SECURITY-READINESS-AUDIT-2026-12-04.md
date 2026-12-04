@@ -275,3 +275,40 @@ No policy or implementation changes are made by this report. The following owner
 - **Tests/CI:** not run; this is a read-only architecture/security audit. No source code was modified.
 - **Changes made by this task:** none to runtime, permission settings, license, code, canonical data, ChatGPT Project settings, or non-AUDIT branches. The audit report and its status summaries are documentation-only AUDIT updates.
 - **Status:** AUDIT COMPLETE / IMPLEMENTATION GATES OPEN.
+
+
+---
+
+## Owner decision addendum — 2026-12-04
+
+This addendum records owner decisions received after the original audit findings. It does not retroactively change what was verified during the original read-only audit, and it does not claim that any implementation has occurred.
+
+### Decisions now recorded
+
+1. **SJI storage boundary — approved architecture:** SJI source code, schemas, validators, manifests, tests, and configuration templates belong in Git according to ownership. Raw account JSON, validated UAP instances, account-linked provenance/validation history, and derived account values must remain outside Git in private per-user tenant-isolated SJI storage. A personal Developer repository is not an account-data store.
+2. **Distribution — approved direction:** per-user private ChatGPT Projects are the default broad-distribution context. Shared Projects must not hold multiple users' account data.
+3. **Runtime identity — approved direction:** a dedicated read-only GitHub App is the target identity for ordinary end-user runtime, not for Developer workflows. No App was created or configured.
+4. **Branch governance — approved direction:** branch protection/rulesets for all seven permanent branches are approved as a design direction. No branch rules or permissions were changed.
+5. **License — unresolved:** no final license has been selected. A path-level rights/provenance inventory remains required before applying a license to Samantha-authored content or the repository as a whole.
+
+### Updated decision state
+
+| Gate | Owner decision | Implementation state |
+|---|---|---|
+| SJI account-data boundary | Approved: private per-user storage outside Git | Not implemented / not verified |
+| Project distribution | Approved: per-user private Projects by default | Actual Project settings not inspected or changed |
+| End-user GitHub identity | Approved: dedicated read-only GitHub App | App not created/configured; live runtime not verified |
+| Branch protection | Approved as target design for seven permanent branches | Rulesets/protection not configured by this task |
+| Samantha license | No final selection | Blocked pending rights inventory and owner selection |
+
+### Evidence classification and limitations
+
+- **Verified repository fact:** MasterPrompt section 2.2 assigns account/save data to SJI and universal knowledge to GKB.
+- **Prior audit evidence:** the inspected SJI protocol and partial UAP validator/manifest were documented in sections 7 and 8 of this report; tenant-aware authentication, storage, persistence, and isolation enforcement were not found in the inspected artifacts.
+- **User-declared decision:** the architecture directions above were explicitly approved by the Project Owner.
+- **Unknown:** storage provider, identity provider, tenant key model, encryption/key lifecycle, retention policy, backup deletion, and production deployment.
+- **Unsupported:** claims that SJI tenant isolation, a read-only GitHub App, branch protection, or per-user Project configuration is already operational.
+
+### Scope of this addendum
+
+The authorized action was AUDIT documentation only. No SJI backend, code, schema, account data, GitHub App, GitHub permission, branch rule, ChatGPT Project setting, license, runtime, hosting, deployment, or non-AUDIT branch was changed. No tests/CI were run. Detailed SJI design: `AUDIT/SJI-TENANT-ISOLATION-ARCHITECTURE-2026-12-04.md`.
