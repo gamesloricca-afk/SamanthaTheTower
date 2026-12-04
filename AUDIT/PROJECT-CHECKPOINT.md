@@ -1284,3 +1284,16 @@ Owner authorization received for README alignment across all seven branches and 
 - **Final CI:** run `47374126356` SUCCESS on exact final HEAD; 26/26 passed, 0 failed/cancelled/skipped. This supersedes the earlier pass `47373404656`.
 - Exactly six authorized REC-INT-001 paths changed from pre-migration base; no unrelated path, player JSON, canonical GKB, or owner module changed.
 - Detailed report: `AUDIT/REC-INT-001-V3-STAGING-MIGRATION-2026-12-04.md`.
+
+
+## 2026-12-04 — SDE-README-V3-ALIGNMENT-001 — completed
+
+- Owner approved the bounded audit/alignment of `SDE/README.md` and required AUDIT reporting.
+- Preflight: AUDIT HEAD `09ec86c4a8748340ea2a81698a6ab31e9820b3db`; SDE HEAD `c702bb0d5b95042449bcc51c898b9131afc025f1`; MasterPrompt blob `13baf42d6679127b06f9f94e4ccd41e96bb5fae7` read in full.
+- Verified active Decision Request v3.0.0, historical request v2.0.0 compatibility, Decision Result v2.0.0, and policyVersion 2.0.0 from schemas/validator/policy.
+- Updated only `SDE/README.md`; commit `db9b0c3824fab7d65005085da2f4637d7d262ddd`, blob `f1033bfd5b78cac34886db2f1e14e0c24f14d1b8`.
+- Post-write compare: SDE is exactly 1 commit ahead of pre-change HEAD, 0 behind; exactly one changed path (`SDE/README.md`).
+- Documentation-only; no tests or CI rerun. Existing SDE CI `47367574892` remains implementation evidence (52/52), not validation of this README edit.
+- No schema/source/policy/result/fixture/workflow/player JSON/canonical GKB/other module changes. Live producer and ChatGPT-native handoff remain NOT VERIFIED. Samantha remains NOT OPERATIONAL.
+- Detailed report: `AUDIT/SDE-README-V3-ALIGNMENT-2026-12-04.md`.
+- Next: continue the separate live producer and end-to-end acceptance gates; do not reopen the resolved README wording issue absent a new version change.
