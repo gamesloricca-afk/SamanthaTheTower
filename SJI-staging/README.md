@@ -28,6 +28,8 @@ The approved target flow for player save uploads is:
 | **Real Chromium browser verification** | [SJI Browser Test 002](SJI-BROWSER-TEST-002/README.md) |
 | **Direct upstream browser decoder API test** | [SJI Browser Test 003](SJI-BROWSER-TEST-003/README.md) |
 | **Python TowerSDK-compatible JSON reader prototype** | [SJI Python Parser 001](SJI-PYTHON-PARSER-001/README.md) |
+| **Typed Modules and Module Effects crosswalk** | [SJI Module Crosswalk 001](SJI-MODULE-CROSSWALK-001/README.md) |
+| **Latest Module Effects audit and output contract** | [Module Effects Audit Findings](SJI-MODULE-CROSSWALK-001/MODULE-EFFECTS-AUDIT-2026-12-04.md) |
 | Current progress and workstream status | [Project Progress](project-progress.md) |
 | Latest checkpoint and next actions | [Project Checkpoint](project-checkpoint.md) |
 | Change history | [Project Changelog](project-changelog.md) |
@@ -49,48 +51,15 @@ The approved target flow for player save uploads is:
 
 The in-repository `src/sji.js` parser remains a staging/reference implementation with an exact-version registry gate. Its currently documented registry support is structural-only for its registered tuple; it does not automatically process the newer uploaded save tuple. It is not the approved operational SDK runtime and is not automatically executable by ChatGPT.
 
-The TowerSDK sidecar/adapter is experimental reference material. Its presence does not prove direct SDK execution during ChatGPT file upload.
+The Python reader in `SJI-PYTHON-PARSER-001` normalizes Tool Export JSON and preserves raw observations; it does not itself decode Module Effects. A separate typed Modules crosswalk in `SJI-MODULE-CROSSWALK-001` provides partial catalog-backed decoding. See the linked audit contract for exact remaining gaps. Neither implementation proves direct SDK execution during ChatGPT upload.
 
 ## Validation and readiness
 
-Successful syntax parsing, structural checks, synthetic tests, or CI do not establish complete semantic validity, game-version compatibility, end-to-end ChatGPT integration, or production readiness. See the operational design for explicit execution gates and acceptance criteria.
+Successful syntax parsing, structural checks, synthetic tests, or CI do not establish complete semantic validity, game-version compatibility, end-to-end ChatGPT integration, or production readiness. See the operational design for explicit execution gates.
 
+## 2026-12-04 — Module Effects audit capture
 
-## 2026-12-04 — TowerSDK runtime executed against four existing fixtures
-
-- GitHub Actions run [47302212749](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47302212749) completed with overall conclusion `success`.
-- The workflow installed the published `thetowersdk@0.14.1` package and executed it under Node.js 24.22.3 on Ubuntu.
-- The new fixture runtime test called the SDK's public `readToolExportJson()` and seven public extractors: Workshop, Modules, Cards, Labs, Perks, Relics, and Battle History.
-- **Fixture result:** 4/4 SDK reads returned objects; each normalized root contained 437 fields.
-- **Extractor result:** 28 calls; 24 returned objects, 4 returned arrays, 0 returned null, and 0 threw errors.
-- The aggregate report is uploaded as workflow artifact `TowerSDK-four-player-save-fixture-test-0.14.1` (artifact ID `15824567542`, 30-day retention). It excludes raw JSON and player values.
-- The older SDK graph/export compatibility validator still reports 17 passed, 1 failed, and 1 warning due to an origin/schema mismatch (`game` is observed but absent from the schema enum). That legacy check is advisory and did not block the new fixture runtime test; its failure is not represented as a pass.
-- **Evidence boundary:** TowerSDK has now genuinely executed against these four repository fixtures in GitHub Actions. This does not provide a TowerSDK runtime inside ChatGPT, does not prove the live upload-to-Samantha flow, does not establish semantic correctness of extracted game data, and does not change Player-Declared Authority.
-- No fixture, player JSON, parser, or other branch was modified. No new branch or folder was created.
-
-
-## 2026-12-04 — Direct public browser decoder API test 003
-
-- Added an authorized synthetic-only compatibility test for public `thetowersdk/save-decoder` and `thetowersdk/save` entry points.
-- Pins `thetowersdk@0.14.1`, builds for `platform: browser`, checks external imports, and exercises the public decoder in Chromium.
-- Compares `decodeSaveFile`, `decodeInflatedSave`, and `readToolExportJson`, plus seven extractor outputs.
-- CI execution is pending; this is not evidence of a passing test or ChatGPT upload runtime.
-- No fork, backend, API, MCP server, database, object storage, personal save data, or branch outside TestAccount was added.
-
-
-## 2026-12-04 — SJI-BROWSER-TEST-003 validation result
-
-- Successful direct public browser API test: [GitHub Actions run 47320848430](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47320848430).
-- `thetowersdk@0.14.1` public decoder and save extractor subpaths bundled successfully for browser; Chromium execution passed.
-- Decoder root parity and all seven extractor outputs matched on synthetic data; malformed and unsupported binary/private-save inputs were rejected.
-- Artifact `SJI-browser-public-api-test-003`, ID `15833810494`.
-- This confirms the upstream browser decoder is usable in the tested browser build; it does not confirm ChatGPT upload runtime or semantic game-version compatibility. No fork is required for the tested browser-decoding need.
-
-
-## 2026-12-04 — SJI-PYTHON-PARSER-001 initial implementation
-
-- Authorized Python compatibility-reader prototype added under this existing TestAccount staging area.
-- Mirrors the public TowerSDK 0.14.1 Tool Export JSON ingestion contract and records raw observations for seven account domains.
-- Typed parity for all seven SDK extractors is not implemented; raw observations must not be described as SDK extraction.
-- Synthetic-only tests and pinned SDK-oracle parity CI added; validation pending.
-- No personal player save data used. GitHub Actions remains CI only; ChatGPT upload runtime is not proven.
+- Clarified the base-reader versus separate typed-crosswalk distinction.
+- Recorded the positional eight-slot/lock-array requirements, Effect ID 0 empty-slot behavior, catalog-derived fields, known decoder gaps, and proposed output contract.
+- Per-player module configurations and save-specific values are intentionally excluded from repository documentation.
+- Documentation-only capture; no parser/extractor code, tests, workflows, or other branches changed.
