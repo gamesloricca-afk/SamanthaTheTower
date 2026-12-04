@@ -1,6 +1,6 @@
 # SJI-LABS-WORKSHOP-ADAPTER-001 — Project Progress
 
-**Current status:** SYNTHETIC VALIDATION PASSED — GitHub Actions run 47387241595 SUCCESS.
+**Current status:** END-TO-END SYNTHETIC ADAPTER PATH PASSED — GitHub Actions run 47388040015 SUCCESS.
 
 | Workstream | Status | Notes |
 |---|---|---|
@@ -12,7 +12,8 @@
 | Preset comparison | IMPLEMENTED | Uses selected preset index when valid |
 | Negative validation | PASS | Wrong version, commit, producer and malformed shapes rejected |
 | Input mutation | PASS | Input remains unchanged |
-| Synthetic CI | PASS | Adapter tests passed in run 47387241595 |
+| Synthetic unit tests | PASS | Adapter tests passed in run 47388040015 |
+| SDK-to-adapter integration | PASS | Actual TowerSDK 0.14.1 synthetic oracle JSON passed through adapter in run 47388040015 |
 | Player-save validation | NOT IN SCOPE | No player fixtures used |
 | ChatGPT runtime | NOT IMPLEMENTED | Adapter is repository-side Python code only |
 
@@ -22,6 +23,10 @@
 - All adapter unit tests passed; adapter step was successful.
 - Existing parser, Module Effects, Labs/Workshop report tests and TowerSDK synthetic oracle checks in the same workflow also passed.
 - Initial run **47387146658** exposed a Python sibling-module import path issue. The adapter now resolves the shared report contract from the adjacent report folder; the next run passed.
+
+## Integration evidence — 2026-12-05
+
+The CI workflow executes the pinned SDK readers on an in-memory synthetic save root, writes a temporary oracle envelope, then passes that exact file to the adapter integration test. Labs research and queue mappings, Workshop active snapshot and preset records, and selected-preset comparison all passed. The oracle remains runner-temporary and is not committed.
 
 ## Evidence boundary
 
