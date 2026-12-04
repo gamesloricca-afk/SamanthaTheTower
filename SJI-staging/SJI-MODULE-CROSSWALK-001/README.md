@@ -20,8 +20,20 @@ Implement a Python typed Modules extractor alongside the existing partial Tool E
 - Inventory classification aligned to SDK isOwnedModuleSaveItem eligibility: known identity, valid rarity, and positive level or at least one positive effect.
 - Raw inventory preservation and explicit skip reasons, rather than silently losing rows.
 - 331 module effect IDs crosswalked from the pinned SDK asset table to effect labels, categories, rarity tiers, benefit values and cluster indices. Lock flags are joined by slot index.
-- Effect display-value formatting and full target-substat ID parity remain pending; unknown IDs remain explicit and are never guessed.
 - Warnings for unknown module indices, slot/category mismatch, missing arrays, and unsupported data.
+
+## Module Effects audit clarification
+
+The base reader `SJI-PYTHON-PARSER-001/tower_sdk_compat.py` remains a raw JSON/observation reader and has no Module Effects decoder. This folder contains a separate typed crosswalk; it is not yet integrated into the base reader.
+
+The crosswalk resolves known Effect IDs to label, category, rarity, numeric benefit, cluster index, and lock state. However:
+- It does not enforce exactly eight Effect IDs and eight lock flags.
+- The decoded list currently omits Effect ID 0 entries, even though the original raw Effects array retains them and their positions.
+- Missing lock positions become null; malformed/extra positions need explicit diagnostics.
+- SDK-equivalent human display formatting and full target-substat ID parity remain pending.
+- Exact SDK oracle parity and actual-save semantic parity are not established.
+
+See [Module Effects Audit Findings & Output Contract](MODULE-EFFECTS-AUDIT-2026-12-04.md) for the requirement matrix, proposed output shape, privacy boundary, and next steps.
 
 ## Important SDK crosswalk findings
 
