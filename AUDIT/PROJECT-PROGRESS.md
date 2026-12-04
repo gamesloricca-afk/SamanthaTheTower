@@ -414,3 +414,25 @@ At comparison snapshot against AUDIT, branches were diverged: SOP 2 ahead / 140 
 - **Validation:** documentation-only; no code tests or CI applicable. Post-write re-fetch and changed-path verification pending.
 - **Status:** design clarification recorded in progress; tool availability in the actual Samantha configuration and end-to-end operation remain unverified. Samantha remains **NOT OPERATIONAL**.
 - **Next:** if implementation is requested, inspect actual ChatGPT GPT/plugin settings and verify repository + web-search capability before proposing a scoped configuration change.
+
+## 2026-12-04 — REL Staging implementation progress
+
+**Task ID:** `REL-STAGING-TESTACCOUNT-2026-12-04`  
+**Status:** PARTIAL — staging implementation committed; live GKB integration pending.
+
+Implemented on `TestAccount`:
+- `REL/staging/relationship-traversal.mjs`
+- `REL/staging/relationship-traversal.test.mjs`
+- `REL/staging/package.json`
+- `REL/staging/README.md`
+- `.github/workflows/rel-staging-tests.yml`
+
+Commits in sequence: `a899ba4a50d13854e2517392d04f44ecec618001`, `e6c104290d26eca280386681da81e1ae4a7d145b`, `6cb974c74cb605a40ff49f39f69d33e89563ff0f`, `cbf69e3474198b09ee50ae96f3cadd36b8263850`, `e99e1c245dcde7de769dbc61bd4e8c501335bc20`, `d4a8f57ecb75580fee8a4e1c8c69cb232dd749a6`.
+
+MasterPrompt section 2.3 controls the depth default: 3 (hard max 3); max claims 50 including seeds. Older depth default 1 in REL documentation is stale and remains to be reconciled.
+
+CI run `47243828685` passed on initial workflow commit. Follow-up run `47243980405` was in progress when inspected; latest commit triggered a further run. Latest-head CI status remains to be verified.
+
+No GKB changes or canonical writes were made. TestAccount lacks GKB code, so this is staging core plus synthetic-provider tests, not end-to-end integration.
+
+See `AUDIT/REL-STAGING-IMPLEMENTATION-2026-12-04.md` for full evidence and next steps.
