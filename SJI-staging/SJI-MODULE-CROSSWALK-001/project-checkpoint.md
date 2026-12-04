@@ -19,6 +19,7 @@ A new isolated folder was added under SJI-staging. The task contains the typed P
 - Rarity save enum is 1-based; 0 means no rarity.
 - moduleEquipped and effectLocked are handled as arrays per inspected SDK reader.
 - Inventory list uses _size when available, not full backing-array length.
+- Effect catalog snapshot contains 331 rows and 74 substat clusters from pinned SDK asset/enums source; effect slots resolve label/category/rarity/benefit and lock state.
 - SDK inventory eligibility requires a mapped identity, valid rarity, and positive level or at least one positive effect.
 
 ## Validation status
@@ -32,7 +33,7 @@ A new isolated folder was added under SJI-staging. The task contains the typed P
 
 ## Known limitations / next actions
 
-1. Add exact effect ID label/category/tier catalog mapping.
+1. Add SDK-equivalent effect display-value formatting and target-substat IDs.
 2. Compare Python output with SDK readModulesFromSaveRoot() and relevant decoder functions.
 3. Verify raw Int64 preservation and serialization boundaries.
 4. Run tests and record the workflow/runtime evidence.
