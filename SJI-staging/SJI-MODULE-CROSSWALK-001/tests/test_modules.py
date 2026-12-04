@@ -20,6 +20,10 @@ class ModuleExtractorTests(unittest.TestCase):
         self.assertEqual(len(MODULE_EFFECT_CATALOG), 331)
         self.assertEqual(len(set(MODULE_EFFECT_CATALOG)), 331)
 
+    def test_sdk_unknown_cluster_row_preserves_null_category(self):
+        self.assertEqual(MODULE_EFFECT_CATALOG[327]["label"], "Unknown Stat 0")
+        self.assertIsNone(MODULE_EFFECT_CATALOG[327]["clusterCategory"])
+
     def test_catalog_validator_rejects_duplicate_ids(self):
         payload = {"rows": [
             {"id": 1, "name": "First"},
