@@ -35,3 +35,10 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 2. Fix only failures within the authorized folder.
 3. Re-fetch every created file and verify branch/path integrity.
 4. Record final commit SHA and exact changed paths.
+
+## Validation update
+
+- Local Node.js v22.16.0 harness: 12 passed / 0 failed using a reduced manifest projection.
+- Exact committed parser source + complete 437-field manifest snapshot + synthetic fixture: five grouped validation checks passed; zero structural errors among present synthetic fields.
+- No GitHub Actions workflow was added or modified; CI is not claimed.
+- **Disposition:** implementation and synthetic validation prototype complete; external CI, runtime integration, production security, and semantic game-version compatibility remain unverified.
