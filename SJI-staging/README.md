@@ -1,44 +1,52 @@
-# SJI-STAGING-001
+# SJI Staging — Entry Point
 
 **Status:** IMPLEMENTATION STAGING — NOT PRODUCTION  
-**Authorization:** Project Owner, 2026-12-04  
-**Branch:** TestAccount  
-**Scope:** UAP design, JSON parser, structural validator, manual/hybrid provenance model, and synthetic automated tests.
+**Branch:** `TestAccount`  
+**Scope:** SJI parser/validator reference, UAP mapping, provenance, synthetic tests, and ChatGPT-native operating design.
 
-## Delivered components
+> **Start here.** This root README is the navigation point for SJI staging. You do not need to search through subfolders to find the current operational direction.
 
-- `src/sji.js`: dependency-free Node.js parser, exact-version registry gate, manifest-driven root mapping, structural checks, manual observations, and hybrid conflict preservation.
-- `schemas/uap-schema-snapshot.json`: sanitized technical snapshot derived from the TestAccount manifest. No player save fixtures are copied.
-- `schemas/version-registry.json`: exact-match registry for the one structurally evidenced save version.
-- `fixtures/synthetic-valid.json`: invented synthetic test payload; not copied from a player save.
-- `tests/sji.test.js`: Node built-in test suite.
+## Current operational direction
 
-## Run
+The approved target flow for player save uploads is:
 
-Requires Node.js 20 or later; no third-party dependencies.
+**Player JSON upload → TowerSDK ingestion/extraction → Samantha working context → validation/reconciliation → analysis.**
 
-```sh
-npm test
-```
+- TowerSDK is the preferred parser/ingestion component.
+- Samantha uses the extracted result as account-specific working context.
+- Player-Declared Authority remains the decision authority. SDK/JSON values are observations, not an override.
+- Account-specific data must remain separate from universal GKB knowledge.
+- In the current two-environment architecture, “stored by Samantha” means working context in the active ChatGPT conversation; it does not mean a permanent database or guaranteed cross-session storage.
+- Do not claim SDK execution unless TowerSDK was actually executed against the uploaded file and its result is available. If no SDK runtime is available, report `BLOCKED_SDK_RUNTIME_UNAVAILABLE`.
 
-## Important boundaries
+## Start points
 
-- Only the exact version tuple in the registry is recognized, and only at **STRUCTURAL_ONLY** level.
-- The source manifest remains draft and pending runtime validation. A successful parse does not prove the save is semantically correct or that any game mechanic is true.
-- The original JSON text is returned separately as `rawSource`; it is never embedded into the UAP object or persisted by this package.
-- Unknown root fields are reported and the complete original JSON text is preserved separately. Nested unknown fields remain in `rawSource`; the implementation does not claim exhaustive nested-field classification.
-- No authentication, tenant database, file storage, backend, account synchronization, or production runtime is included.
-- Manual observations are user-reported, not JSON-validated facts. Hybrid conflicts retain both values and never silently overwrite JSON.
-- No real player save or account-specific data is used by the tests.
+| Need | Go to |
+|---|---|
+| **Current approved ChatGPT-native and SDK ingestion design** | [SJI ChatGPT-Native Operational Design](SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md) |
+| Current progress and workstream status | [Project Progress](project-progress.md) |
+| Latest checkpoint and next actions | [Project Checkpoint](project-checkpoint.md) |
+| Change history | [Project Changelog](project-changelog.md) |
+| Parser implementation reference | [SJI parser](src/sji.js) |
+| Schema/version references | [Schemas](schemas/) |
+| Synthetic tests | [Tests](tests/) |
+| Synthetic fixtures only | [Fixtures](fixtures/) |
 
-## Status vocabulary
+## Architecture boundaries
 
-The parser returns protocol statuses: `VALID`, `VALID_WITH_WARNINGS`, `PARTIALLY_AVAILABLE`, `INVALID`, `PARSE_FAILED`, `UNSUPPORTED_SCHEMA`, `UNSUPPORTED_VERSION`, or `VERSION_UNKNOWN`.
+- Only two environments are authorized: ChatGPT for user interaction/analysis and GitHub for code/docs/schema/tests/CI.
+- No SJI backend, REST API, Samantha server, Context Orchestrator, centralized database, or object storage.
+- GitHub Actions is CI only, not Samantha runtime.
+- Never commit personal player save JSON, raw account data, or personal values to GitHub, fixtures, logs, or artifacts.
+- Unknown/unreadable fields must be reported, not guessed.
+- Do not change other branches. Staging changes belong only in the existing `TestAccount/SJI-staging/` scope and require explicit authorization.
 
-## Source provenance
+## Existing parser status
 
-The schema snapshot was derived from `TestAccount/schemas/Samantha_UAP_Manifest.json` blob `e893bb3cd3ea1084cbd02381154620a88b6a9aa9`, manifest version `1.0.0-draft`. Its evidence status is retained; fixture file names and player save contents are intentionally excluded.
+The in-repository `src/sji.js` parser remains a staging/reference implementation with an exact-version registry gate. Its currently documented registry support is structural-only for its registered tuple; it does not automatically process the newer uploaded save tuple. It is not the approved operational SDK runtime and is not automatically executable by ChatGPT.
 
-## Validation note (2026-12-04)
+The TowerSDK sidecar/adapter is experimental reference material. Its presence does not prove direct SDK execution during ChatGPT file upload.
 
-A local Node.js v22.16.0 harness reported 12 passed / 0 failed using a reduced manifest projection. Separately, the exact committed parser source was exercised against the complete 437-field committed schema snapshot and synthetic fixture: five grouped checks passed and no present-field structural errors were found. GitHub Actions CI was not run. Run `npm test` from this folder in Node 20+ for a direct repository-folder execution before treating the test suite as independently verified.
+## Validation and readiness
+
+Successful syntax parsing, structural checks, synthetic tests, or CI do not establish complete semantic validity, game-version compatibility, end-to-end ChatGPT integration, or production readiness. See the operational design for explicit execution gates and acceptance criteria.
