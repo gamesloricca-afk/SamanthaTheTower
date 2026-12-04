@@ -25,10 +25,47 @@ ASSIST_SLOT_KEYS = {0: "assist:Cannon", 1: "assist:Armor", 2: "assist:Generator"
 PRIMARY_SLOT_KEYS = tuple(f"primary:{category}" for category in CATEGORIES)
 
 
+def _index_catalog_rows(payload: dict[str, Any], *, rows_key: str, id_key: str,
+                        required: dict[str, type], declared_count_key: str | None = None) -> dict[int, dict[str, Any]]:
+    rows = payload.get(rows_key)
+    if not isinstance(rows, list):
+        raise ValueError(f"Catalog {rows_key} must be an array")
+    if declared_count_key and payload.get(declared_count_key) != len(rows):
+        raise ValueError(f"Catalog {declared_count_key} does not match {rows_key} length")
+    indexed: dict[int, dict[str, Any]] = {}
+    for position, row in enumerate(rows):
+        if not isinstance(row, dict):
+            raise ValueError(f"Catalog {rows_key}[{position}] must be an object")
+        for field, expected_type in required.items():
+            value = row.get(field)
+            if expected_type is int:
+                valid = isinstance(value, int) and not isinstance(value, bool)
+            elif expected_type is float:
+                valid = isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
+            else:
+                valid = isinstance(value, expected_type)
+            if not valid:
+                raise ValueError(f"Catalog {rows_key}[{position}].{field} has invalid type/value")
+        identifier = row[id_key]
+        if identifier in indexed:
+            raise ValueError(f"Duplicate catalog {id_key}: {identifier}")
+        indexed[identifier] = row
+    return indexed
+
+
 def _load_catalog() -> dict[int, dict[str, Any]]:
     path = Path(__file__).with_name("module_catalog.json")
     payload = json.loads(path.read_text(encoding="utf-8"))
-    return {int(row["infoIndex"]): row for row in payload["modules"]}
+    indexed = _index_catalog_rows(
+        payload, rows_key="modules", id_key="infoIndex",
+        required={"infoIndex": int, "name": str, "initials": str, "category": str, "unique": bool},
+        declared_count_key="namedRows",
+    )
+    if payload.get("sdkVersion") != SDK_VERSION or payload.get("catalogRows") != 53:
+        raise ValueError("Module catalog SDK version/row metadata drift")
+    if payload.get("emptyIndex") != 0 or payload.get("missingIndices") != [49]:
+        raise ValueError("Module catalog empty/missing index metadata drift")
+    return indexed
 
 
 MODULE_CATALOG = _load_catalog()
@@ -37,7 +74,15 @@ MODULE_CATALOG = _load_catalog()
 def _load_effect_catalog() -> dict[int, dict[str, Any]]:
     path = Path(__file__).with_name("module_effect_catalog.json")
     payload = json.loads(path.read_text(encoding="utf-8"))
-    return {int(row["effectId"]): row for row in payload["effects"]}
+    indexed = _index_catalog_rows(
+        payload, rows_key="effects", id_key="effectId",
+        required={"effectId": int, "category": str, "rarity": str, "benefit": float,
+                  "benefitType": int, "clusterIndex": int, "label": str, "clusterCategory": str},
+        declared_count_key="effectRows",
+    )
+    if payload.get("sdkVersion") != SDK_VERSION or len(indexed) != 331:
+        raise ValueError("Module effect catalog SDK version/row metadata drift")
+    return indexed
 
 
 MODULE_EFFECT_CATALOG = _load_effect_catalog()
