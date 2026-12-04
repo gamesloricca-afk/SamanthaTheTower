@@ -7,6 +7,7 @@ on:
       - ".github/workflows/sji-python-parser-001.yml"
       - "SJI-staging/SJI-PYTHON-PARSER-001/**"
       - "SJI-staging/SJI-MODULE-CROSSWALK-001/**"
+      - "SJI-staging/SJI-LABS-WORKSHOP-REPORT-001/**"
 permissions:
   contents: read
 jobs:
@@ -45,3 +46,13 @@ jobs:
       - name: Compare Python Module Effects with TowerSDK 0.14.1
         working-directory: SJI-staging/SJI-MODULE-CROSSWALK-001
         run: python module-effects-parity.py fixtures/module-effects-synthetic.json "$RUNNER_TEMP/module-effects-oracle.json"
+
+      - name: Labs and Workshop report contract synthetic tests
+        working-directory: SJI-staging/SJI-LABS-WORKSHOP-REPORT-001
+        run: python -m unittest discover -s . -p 'test_*.py' -v
+      - name: Generate TowerSDK 0.14.1 Labs and Workshop synthetic oracle
+        working-directory: SJI-staging/SJI-LABS-WORKSHOP-REPORT-001
+        run: node sdk-oracle.mjs "$RUNNER_TEMP/labs-workshop-sdk-oracle.json"
+      - name: Compare Labs and Workshop report contract with TowerSDK 0.14.1
+        working-directory: SJI-staging/SJI-LABS-WORKSHOP-REPORT-001
+        run: python parity_test.py "$RUNNER_TEMP/labs-workshop-sdk-oracle.json"
