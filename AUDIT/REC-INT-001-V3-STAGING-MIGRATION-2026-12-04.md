@@ -101,3 +101,19 @@ Required AUDIT reporting is included.
 - **SDE owner-branch README v2-active wording:** previously identified documentation conflict remains outside this authorization and was not changed.
 - **Samantha operational acceptance:** NOT ESTABLISHED. The successful CI is not an end-to-end acceptance test.
 
+
+
+## 9. Post-CI semantic review correction — final run supersedes section 7's first pass
+
+A post-pass review compared the migrated synthetic fixture against the actual SDE v3 semantic validator at SDE HEAD `c702bb0d5b95042449bcc51c898b9131afc025f1`. The schema-only test pass in run `47373404656` did not by itself assert that the account-fact provenance reference resolved through `request.evidence.sources`. The v3 validator requires any supplied fact provenance ref to resolve; for this UNKNOWN fact it must also retain the SJI owner and matching ineligible status.
+
+- **Finding:** `fixture:sji:001` was present in the fact provenance but missing from the request evidence manifest.
+- **Correction:** registered `{ref: "fixture:sji:001", owner: "SJI", status: "unverified", retrievedAt: null}` in the synthetic v3 request's `evidence.sources`. No account value/state was changed.
+- **Regression:** replaced the prior generic evidence assertion with an explicit assertion that the account-fact provenance resolves to a manifest source whose owner is SJI and whose status matches `unverified`; existing conflicting GKB mapping assertions remain.
+- **README:** clarified the SJI provenance registration in section 17.
+- **Corrected final TestAccount HEAD:** `8b700a6d8d81bc5d3ad477015827c725269f8ce7`.
+- **Final changed-path comparison:** base `34ad638ca403f09bb05e4977a0be97f671ce8f1` to final HEAD: 9 commits ahead / 0 behind; exactly the same six approved REC-INT-001 paths. Fixture and test changes include the provenance-manifest correction.
+- **Final acceptance CI:** run `47374126356`, `completed / success`, exact head `8b700a6d8d81bc5d3ad477015827c725269f8ce7`, job `145184627561`.
+- **Final test result:** 26 tests, 26 passed, 0 failed, 0 cancelled, 0 skipped, 0 todo. The new SJI provenance-manifest regression passed.
+- **Disposition:** this section supersedes the final HEAD and final CI identifiers stated in section 7. Run `47373404656` remains a successful earlier schema/contract pass, but run `47374126356` is the final acceptance evidence after semantic-manifest correction.
+
