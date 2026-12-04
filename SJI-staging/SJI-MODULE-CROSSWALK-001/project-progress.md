@@ -116,3 +116,18 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - [x] Corrected Effects normalization to SDK null-to-zero while preserving effectsRaw.
 - [ ] Execute updated tests and pinned SDK oracle checks.
 - Validation remains NOT RUN.
+
+
+## 2026-12-04 — Authorized Module Effects parity implementation
+
+- [x] Added a pinned 73-row canonical substat chart snapshot from TowerSDK 0.14.1 src/data/modules/substats.ts.
+- [x] Ported formatModuleSaveEffectDisplayValue() including category mapping, label alias, Death Wave - Quantity special case, exact rarity chart lookup, nearest canonical fallback, and benefit fallback.
+- [x] Changed typed decodedEffects to a stable eight-position preview array with explicit empty Effect ID 0 records and null padding for absent trailing positions.
+- [x] Preserved source Effects/EffectLocked arrays and positional lock pairing; added observed-length and lock-input diagnostics.
+- [x] Preserved integer-valued floating JSON Effect IDs as SDK numeric keys.
+- [x] Added synthetic fixture, SDK oracle generator, Python comparator, and regression tests for eight positions, empty slots, malformed lock diagnostics, canonical display strings, and numeric key behavior.
+- [x] Updated existing TestAccount SJI workflows to run synthetic Module Effects tests/oracle comparison; player-save validation is now gated to commits that explicitly add/modify files under fixtures/player-saves/.
+- [ ] Execute the new crosswalk unit suite and SDK oracle comparison on GitHub Actions.
+- [ ] Inspect successful run evidence before marking parity PASS.
+
+**Validation status:** IMPLEMENTATION + TEST AUTHORING COMPLETE; EXECUTION PENDING. This is parity against SDK preview decoder semantics (decodeModuleSubstats) for the synthetic fixture only, not a claim of full save-reader or runtime parity.
