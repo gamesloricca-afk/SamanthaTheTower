@@ -1,5 +1,7 @@
 # GRE Audit Workspace
 
+> **Architecture boundary (2026-12-04):** GRE is an evidence-assessment method, not a separate branch or runtime. This TestAccount workspace records source-scoped staging/audit material. It does not execute game code inside ChatGPT, does not deploy a service, and does not publish claims to GKB automatically.
+
 This directory contains the staged, source-traceable audit of the existing `GRE/` reverse-engineering package.
 
 ## Purpose
