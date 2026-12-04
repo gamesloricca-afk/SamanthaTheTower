@@ -7,7 +7,7 @@
 - **AUDIT HEAD at preflight:** `a92dd8762d6aee55ebb8c1749de57963926e0d0d`
 - **Governing instruction:** `AUDIT/MasterPrompt.md`, blob `543aac32dd9230e81cbbd82a262a315026ffa152` (read in full)
 - **GKB branch / HEAD inspected:** `GKB` / `e0edb39b562f510e51ba25f79dde5cca84fbf760`
-- **Status:** RECHECK COMPLETE; DOCUMENTATION CORRECTION PROPOSAL PREPARED; GKB EDIT NOT AUTHORIZED
+- **Status:** EXECUTION COMPLETE; THREE DOCUMENTATION CORRECTIONS APPLIED; CI SUCCESS WITH KNOWN WARNINGS/ORIGIN CONFLICTS RECORDED
 
 ## 1. Scope
 
@@ -46,11 +46,11 @@ Focused read-only recheck of the canonical-search documentation conflict recorde
 - **Unknown:** whether every canonical record in the full corpus contains unusual values or structures that expose other consumer-specific issues; no full-corpus retrieval compatibility benchmark was run.
 - **Not established:** deep cloning, immutability, serialization compatibility for every consumer, or REL integration.
 
-## 5. Proposed documentation correction (GKB branch — not applied)
+## 5. Approved documentation correction (GKB branch — applied)
 
 Replace the stale projection-gap statements with wording equivalent to:
 
-> Canonical search returns a shallow copy of each canonical record, preserving stored enumerable top-level fields (including `sourceRecord` and unknown top-level fields) while adding the canonical file path and normalizing selected optional fields. Existing tests explicitly cover `sourceRecord`, nested unknown source fields, and an unknown top-level field. Dedicated assertions for `legacyEvidenceStatus` and `supersedesClaimIds` should be added before claiming field-specific regression coverage for those properties. This behavior does not establish a deep clone or immutable result contract.
+Applied documentation now states: canonical search returns a shallow copy of each canonical record, preserving stored enumerable top-level fields (including `sourceRecord` and unknown top-level fields) while adding the canonical file path and normalizing selected optional fields. Existing tests explicitly cover `sourceRecord`, nested unknown source fields, and an unknown top-level field. Dedicated assertions for `legacyEvidenceStatus` and `supersedesClaimIds` are not present. This behavior does not establish a deep clone or immutable result contract.
 
 Keep the separate REL findings unchanged: relationship traversal remains a separate-branch prototype and is not a GKB runtime capability; the application-level caller/integration boundary remains distinct from canonical-search record preservation.
 
@@ -58,7 +58,7 @@ Keep the separate REL findings unchanged: relationship traversal remains a separ
 
 Extend the canonical-search fixture with `legacyEvidenceStatus` and `supersedesClaimIds`, then assert both exact values survive in `results[0]`. This is a narrow coverage improvement, not evidence that the current spread implementation drops them.
 
-## 6. Scope and validation boundary
+## 6. Original pre-approval recheck boundary
 
 - Read-only source/documentation recheck completed.
 - No GKB code, documentation, schema, canonical data, workflow, test, or branch was changed.
@@ -67,9 +67,9 @@ Extend the canonical-search fixture with `legacyEvidenceStatus` and `supersedesC
 - No security audit was reopened.
 - A GKB documentation-only edit and any test change require their own explicit scope approval.
 
-## 7. Next action
+## 7. Follow-up boundary
 
-Project Owner review of the proposed wording. If approved, make only the three identified documentation corrections on `GKB`; treat the two additional field assertions as a separately scoped test change unless explicitly included in the approval.
+The three documentation corrections are complete. The two additional field assertions for `legacyEvidenceStatus` and `supersedesClaimIds` remain a separately scoped test proposal and were not included in the Owner approval or this execution.
 
 
 ## 8. Owner approval and execution addendum — 2026-12-04
