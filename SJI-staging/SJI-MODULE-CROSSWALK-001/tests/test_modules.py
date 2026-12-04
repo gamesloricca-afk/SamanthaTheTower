@@ -235,5 +235,62 @@ class ModuleExtractorTests(unittest.TestCase):
         self.assertTrue(sdk_json_equal({"x": [1, 2.0]}, {"x": [1.0, 2]}))
 
 
+    def test_effects_preserve_exactly_eight_positions_and_empty_slots(self):
+        root = {"moduleEquipped": [
+            {"infoIndex": 1, "currentRarity": 1,
+             "effects": [6, 0, 7], "effectLocked": [True, False, True]}
+        ], "assistModuleSlots": [], "inventory": []}
+        module = extract_modules(root)["equipped"][0]
+        slots = module["decodedEffects"]
+        self.assertEqual(len(slots), 8)
+        self.assertEqual(slots[0]["slotIndex"], 0)
+        self.assertEqual(slots[0]["effectId"], 6)
+        self.assertEqual(slots[0]["displayValue"], "+5")
+        self.assertTrue(slots[0]["locked"])
+        self.assertEqual(slots[1]["slotIndex"], 1)
+        self.assertTrue(slots[1]["isEmpty"])
+        self.assertFalse(slots[1]["locked"])
+        self.assertEqual(slots[2]["label"], "Critical Chance")
+        self.assertEqual(slots[2]["displayValue"], "+2%")
+        self.assertTrue(slots[2]["locked"])
+        self.assertEqual(slots[3:], [None, None, None, None, None])
+
+    def test_effect_slot_shape_and_malformed_lock_diagnostics(self):
+        root = {"moduleEquipped": [
+            {"infoIndex": 1, "currentRarity": 1,
+             "effects": [6, 0, 7, 0, 0, 0, 0, 0, 123],
+             "effectLocked": [True, "not-a-lock"]}
+        ], "assistModuleSlots": [], "inventory": []}
+        module = extract_modules(root)["equipped"][0]
+        diagnostics = module["effectSlotDiagnostics"]
+        self.assertEqual(diagnostics["effectsLength"], 9)
+        self.assertEqual(diagnostics["effectLockedLength"], 2)
+        self.assertFalse(diagnostics["effectsShapeValid"])
+        self.assertFalse(diagnostics["effectLockedShapeValid"])
+        self.assertEqual(diagnostics["lockInputValidity"], [True, False])
+        self.assertEqual(len(module["decodedEffects"]), 8)
+        self.assertTrue(any("Effects array has 9 entries" in w for w in module["effectSlotWarnings"]))
+        self.assertTrue(any("EffectLocked array has 2 entries" in w for w in module["effectSlotWarnings"]))
+        self.assertTrue(any("Effects array has 9 entries" in w for w in module["warnings"]) if "warnings" in module else True)
+
+    def test_empty_effect_array_still_returns_eight_empty_positions(self):
+        root = {"moduleEquipped": [
+            {"infoIndex": 1, "currentRarity": 1, "effects": [], "effectLocked": []}
+        ], "assistModuleSlots": [], "inventory": []}
+        module = extract_modules(root)["equipped"][0]
+        self.assertEqual(len(module["decodedEffects"]), 8)
+        self.assertTrue(all(slot is None for slot in module["decodedEffects"]))
+        self.assertEqual(module["effectSlotDiagnostics"]["effectsLength"], 0)
+
+    def test_display_formatter_uses_pinned_chart_for_fallback_rarity(self):
+        root = {"moduleEquipped": [
+            {"infoIndex": 1, "currentRarity": 1, "effects": [7], "effectLocked": [False]}
+        ], "assistModuleSlots": [], "inventory": []}
+        effect = extract_modules(root)["equipped"][0]["decodedEffects"][0]
+        self.assertEqual(effect["displayValue"], "+2%")
+        self.assertEqual(effect["decodeStatus"], "DECODED")
+
+
+
 if __name__ == "__main__":
     unittest.main()
