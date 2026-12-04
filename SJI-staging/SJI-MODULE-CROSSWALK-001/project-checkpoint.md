@@ -121,3 +121,11 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 - No real player-save fixture was used for this task. No new branch/folder or other-branch changes.
 - The existing SJI Staging Tests workflow was updated so player-save validation runs only when a push explicitly adds/modifies files under fixtures/player-saves/. A prior SJI staging workflow run (47365102313) included the player-save validation step despite this task being synthetic-only; this was unintended. The step summary reports aggregate validation success, but its logs were not inspected in this task.
 - **Current status:** implementation/test authoring complete; CI execution pending. Do not mark Module Effects parity PASS until a successful workflow run is observed.
+
+
+## 2026-12-04 — CI failure correction checkpoint
+
+- First synthetic validation workflow: 47367043849 — FAILED before unit tests because the catalog validator rejected the SDK's nullable clusterCategory on effect ID 327 (Unknown Stat 0).
+- Corrected the validator to allow null only for clusterCategory; all other required fields remain type-checked.
+- Added a test asserting the exact SDK catalog exception.
+- The 27-test suite and SDK oracle did not execute in the failed run. Await a fresh workflow before claiming parity.
