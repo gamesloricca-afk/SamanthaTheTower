@@ -312,3 +312,30 @@ This addendum records owner decisions received after the original audit findings
 ### Scope of this addendum
 
 The authorized action was AUDIT documentation only. No SJI backend, code, schema, account data, GitHub App, GitHub permission, branch rule, ChatGPT Project setting, license, runtime, hosting, deployment, or non-AUDIT branch was changed. No tests/CI were run. Detailed SJI design: `AUDIT/SJI-TENANT-ISOLATION-ARCHITECTURE-2026-12-04.md`.
+
+
+---
+
+## SJI Backend Technical Design addendum — 2026-12-04
+
+A provider-neutral SJI backend design draft has now been prepared at `AUDIT/SJI-BACKEND-TECHNICAL-DESIGN-2026-12-04.md`. This adds a proposed architecture but does not change the original audit findings or claim implementation.
+
+### Design proposal
+- Authenticated HTTPS API; derive tenant identity from a verified `iss` + `sub` mapping to an internal tenant UUID.
+- PostgreSQL-compatible metadata/UAP store with forced RLS or equivalent tenant enforcement; private encrypted object storage for immutable raw JSON.
+- Pinned validation worker; immutable source records and UAP revisions; field-level provenance; tenant-scoped export, correction, and deletion.
+- No raw JSON in Git, shared Projects, routine logs, or downstream prompts unless a minimum required subset is explicitly needed and consented.
+- ChatGPT adapter remains gated on actual GPT configuration and proven per-user OAuth identity; do not assume GitHub repository access executes backend code or can be combined with another integration surface.
+
+### Newly explicit implementation gaps
+- Current validator is an in-memory validator, not an authentication or persistence layer.
+- Current manifest is draft and fixture-limited.
+- Validator output status strings differ from the protocol's stable status identifiers.
+- Validator includes a clone of the source in `uap.raw_account_data`; persistence must separate raw bytes from UAP snapshots.
+- Current provenance is broad/domain-level in the inspected validator; protocol requires field-level lineage for material values.
+- SJI README still carries older naming/module architecture than MasterPrompt and SJI_PROTOCOL.
+
+### Open gates
+Provider and region, identity provider, ChatGPT adapter route, retention and deletion policy, backup expiry, consent flow, multi-account behavior, and SLO/RPO/RTO remain unresolved. No production account data should be accepted until P0 security/data tests pass.
+
+**Scope/status:** AUDIT documentation only; no backend, provider, source, schema, branch, permission, Project setting, or deployment changed. No tests/CI run. Design is a proposal, not implementation evidence.
