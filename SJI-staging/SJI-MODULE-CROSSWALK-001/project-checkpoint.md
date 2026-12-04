@@ -47,3 +47,11 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 4. Compare Python output against pinned TowerSDK 0.14.1 behavior.
 5. Preserve Int64 precision and record test/workflow evidence.
 6. Never store personal player JSON, per-player module configurations, or account-specific effect values in repository, fixtures, CI logs, or artifacts.
+
+
+## 2026-12-04 — Follow-up static audit captured
+
+- Corrected the scope statement: Module Effects decoding exists in the separate typed crosswalk; it is not present in the base reader or its CLI report.
+- Recorded `build_report()` / `extract_modules()` integration gap and helper coercion risks in `_enum_number()` and `_boolean()`.
+- Expanded the pending validation matrix to cover exact eight-position shape, short/long arrays, zero IDs at every position, malformed IDs, non-boolean lock values, and positional preservation.
+- No code, tests, fixtures, workflows, or player data changed. Tests and SDK parity were not run.
