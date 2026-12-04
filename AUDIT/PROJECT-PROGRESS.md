@@ -572,3 +572,15 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - **Evidence:** design file `AUDIT/SJI-BACKEND-TECHNICAL-DESIGN-2026-12-04.md`; MasterPrompt SHA `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`; pre-write AUDIT HEAD `2a7929ee141ce4593669bf79aae4732ad90ef1ef`.
 - **Validation:** documentation consistency review only. No tests/CI run.
 - **Next:** Owner review of the open decisions in section 13; implementation needs a new explicit authorization.
+
+
+## 2026-12-04 — SJI Client-managed storage decision
+
+- Re-read the current `AUDIT/MasterPrompt.md` in full and verified preflight AUDIT HEAD `1965c205f7abb205bb59d74b219239b009a193dc`.
+- Recorded the Owner's approval for a Client-owned private GitHub repository as an optional location for that Client's own raw JSON/UAP and account-linked provenance/validation history.
+- Preserved the alternative for Clients without GitHub: private ChatGPT environment files as contextual storage, without claiming durable database or backup guarantees.
+- Explicitly retained Owner-only modification rights for official Samantha files, Client read-only access to official files, and the prohibition on account data entering official Samantha GitHub or GKB.
+- Superseded the earlier blanket prohibition on personal Git storage; retained prohibitions on public/shared repositories, other Clients' repositories, and cross-user data mixing.
+- Updated MasterPrompt, SJI tenant-isolation architecture, SJI backend design, decision log, checkpoint, progress, and changelog on AUDIT only.
+- **Status:** documentation decision accepted; post-write verification pending. No implementation, connector configuration, tests/CI, non-AUDIT branch, PR, merge, or deployment.
+- **Next:** verify the seven intended paths and record the final commit SHA; any integration/implementation requires separate authorization.
