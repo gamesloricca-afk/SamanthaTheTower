@@ -7,7 +7,6 @@
 - Implemented UTF-8/JSON ingestion, canonicalization, root schema checks, unsafe-key/collision guards, size/depth limits, numeric coercion, Unity List live-size handling, and Battle History lookup.
 - Added seven raw domain-observation groups. These are not the SDK's typed extractor outputs.
 - Added synthetic-only tests and a pinned SDK oracle parity workflow.
-- Updated SJI-staging root README, changelog, checkpoint, and progress.
 - No personal player save data used; personal-looking repository fixtures were not read.
 - No backend, API, MCP, server, database, object storage, third environment, new branch, or other-branch changes.
 
@@ -15,19 +14,24 @@
 
 - GitHub Actions run [47323129589](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47323129589) — SUCCESS.
 - Python 3.12.16 synthetic unit tests: 9 passed, 0 failed.
-- Installed pinned `thetowersdk@0.14.1` as the oracle; normalized root parity against `readToolExportJson`: PASS.
-- Battle History live-list parity against `findBattleHistoryItems`, including `_size` truncation: PASS.
+- Installed pinned thetowersdk 0.14.1 as the oracle; normalized root parity against readToolExportJson: PASS.
+- Battle History live-list parity against findBattleHistoryItems, including _size truncation: PASS.
 - No player data was used in the workflow.
 - SJI staging regression workflow run [47323129311](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47323129311) — SUCCESS.
 
-## Remaining limits
-
-Full typed parity for Workshop, Modules, Cards, Labs, Perks, and Relics is not implemented. The seven domain outputs remain raw observations (Battle History list lookup is the only typed helper parity tested). ChatGPT upload-to-Python runtime/handoff and game-version semantic compatibility remain unverified.
-
-## 2026-12-04 — Authorized parity correction
+## 2026-12-04 — Authorized parity correction and regression validation
 
 - Hardened coerce_save_number() for integers too large to convert to a finite Python float.
 - Normalized leading UTF-8 BOM in string input.
 - Added recursive type-aware oracle comparison so Python Boolean values cannot compare equal to numeric 0/1; finite JSON integer/decimal values use JavaScript Number comparison semantics.
 - Wired the comparator into normalized-root and Battle History oracle checks.
-- Regression tests added; not executed in this session.
+- Added explicit synthetic regression tests for huge integer coercion, Boolean-vs-Number separation, integer/decimal comparison, recursive nested structures, and non-finite/oversized values.
+- GitHub Actions run [47362510718](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47362510718) — **SUCCESS**.
+- Python 3.12.16: **14 tests passed, 0 failed**.
+- Pinned TowerSDK 0.14.1 oracle installation — PASS.
+- Normalized root parity — PASS; Battle History live-list parity — PASS.
+- Workflow used only the synthetic fixture; no player-save data was accessed or emitted.
+
+## Remaining limits
+
+Full typed parity for Workshop, Modules, Cards, Labs, Perks, and Relics is not implemented. The seven domain outputs remain raw observations (Battle History list lookup is the only typed helper parity tested). ChatGPT upload-to-Python runtime/handoff and game-version semantic compatibility remain unverified.
