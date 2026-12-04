@@ -887,3 +887,17 @@ Immediately before this final three-file audit-log refresh:
 ### REC-GKB-003 — branch movement observed after cleanup verification
 
 The final scan observed independent Owner-authored commits on TestAccount (`9fc8583e1ae4983278da80d3bd765f288e448b25`, SJI-STAGING-001 local validation note) and main (`272b183fdf7f40b17d26cf5d089c712dc81b0d0a`, SJI-STAGING-001 exact-source validation note). Neither branch was written by REC-GKB-003; root README/GKB2 path findings remained unchanged. Final AUDIT HEAD is `ab70230f9eeeb678b603e617400bf905afad8496`.
+
+
+### REC-GKB-002-PHASE-3 — checkpoint 2026-12-04
+
+- **Task:** Final GKB migration register under Owner direction to preserve current structure.
+- **AUDIT preflight HEAD:** `5c0a050989afa0b04af3fbfe9d2012612f061613`; **GKB HEAD inspected:** `415de816ba6576ff4477ffdc97abfe77b5e3bd97`.
+- **Result:** final identity-preserving register written. All current GKB path families retain their existing destinations. No move, rename, canonical edit, merge, or GKB write was performed.
+- **Inventory:** 6,191 repository files; 6,149 under GKB; 5,283 canonical claim files / 20 domains. Architecture-map path arrays have zero missing paths. GKB current delta since Phase 1 is only root duplicate README deletion.
+- **Dependencies:** main origin workflow consumes GKB runtime/origin adapters; TestAccount REL staging pins prior GKB commit and imports canonical-search. Neither dependency is affected by the root README deletion.
+- **Staging:** D17 batches 05/06/07 remain main/AUDIT-only; all 55 approved IDs already exist in canonical formulas domain. No copy or republish.
+- **Branch notes:** main GKB2 removal occurred independently in commit `efc88e7bd00cd358ac5fc3f524734351ab90de6a`; non-empty GKB2 remains on GKB/AUDIT. Main/AUDIT root README variants remain distinct.
+- **Validation:** current-head Origin/SDK Compatibility run `47276367223` SUCCESS. Full regression run `47068251218` was on prior GKB head and passed 49/49; no new full regression/integrity audit run.
+- **Next:** REC-GKB-002 closed. REC-GKB-001 remains pending approval. Keep Domain 17 source conflicts unresolved and presented side by side. Documentation freshness and GKB2 purpose remain separate open items.
+- **Report:** `AUDIT/REC-GKB-002-FINAL-MIGRATION-REGISTER-2026-12-04.md`.
