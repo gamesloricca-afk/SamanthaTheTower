@@ -500,3 +500,14 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - **Status:** platform bridge exists in principle; exact GPT config unknown; external REL runtime API design only; no deployment or GPT change.
 - Required next evidence: redacted GPT Builder Configure-page view/export to establish whether Samantha currently uses GitHub App, Custom Actions, and whether action domains are allowed.
 - Detailed report: `AUDIT/GPT-REL-ACTION-SURFACE-ASSESSMENT-2026-12-04.md`.
+
+
+## 2026-12-04 — Branch consolidation: manual deletion and verification
+
+- User executed the approved PowerShell script; terminal reported SUCCESS for all 29 non-target branch DELETE requests.
+- GitHub branch search after deletion returned exactly seven refs: `main`, `GKB`, `AUDIT`, `SDE`, `SJI`, `SOP`, `TestAccount`. No second page was returned.
+- TestAccount preservation manifest remains readable; archive anchor `527b9e8811d6e55b49737956e78c460a7e396e3a` remains an ancestor of TestAccount HEAD `0d884be1f02536ebfd01dbf5d3093fb734335526`.
+- GitHub compare checks verified every one of the 29 source tip SHAs remains reachable from the anchor (exact source SHA returned as merge-base for all 29).
+- **Status:** branch-ref cleanup COMPLETE; seven-branch target inventory VERIFIED; preservation reachability VERIFIED 29/29.
+- **Outstanding:** PR head/base references, workflow triggers, deployment configuration, and external automation references remain UNKNOWN; no new CI was run for branch deletion.
+- **Report:** `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
