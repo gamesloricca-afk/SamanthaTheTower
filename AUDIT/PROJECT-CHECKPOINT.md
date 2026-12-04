@@ -659,3 +659,21 @@ Immediately before this final three-file audit-log refresh:
 - **Next required evidence:** owner supplies redacted Configure-page screenshot/export showing Apps vs Actions state, whether Actions exist, and workspace domain restrictions. Do not include credentials or secrets.
 - **Architecture decision pending:** if GitHub App and Custom Actions cannot coexist, decide whether to replace the GitHub App with one external middleware Action that handles both GitHub retrieval and REL, or keep the GitHub App and defer code execution. Requires explicit owner approval.
 - **No change:** TestAccount, GKB, SJI, SDE, production runtime and Samantha GPT configuration untouched.
+
+
+## 2026-12-04 — Branch consolidation post-deletion checkpoint
+
+- **Task:** `BRANCH-CONSOLIDATION-TESTACCOUNT-2026-12-04`.
+- **AUDIT HEAD at verification start:** `361eb7aeb563c3ef310aaefa455092d283a678bd`.
+- **TestAccount HEAD:** `0d884be1f02536ebfd01dbf5d3093fb734335526`.
+- **MasterPrompt SHA:** `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5` (re-read).
+- User executed deletion of the 29 authorized non-target refs through PowerShell; terminal reported all 29 DELETE requests successful.
+- Fresh GitHub branch search returned exactly seven refs: `main`, `GKB`, `AUDIT`, `SDE`, `SJI`, `SOP`, `TestAccount`; no additional page. **Branch consolidation target set verified.**
+- TestAccount preservation manifest remains available (blob SHA `0afec3afcf29ff93c70380f40ada032ef23c65cb`).
+- Archive anchor `527b9e8811d6e55b49737956e78c460a7e396e3a` remains an ancestor of TestAccount HEAD (8 commits ahead).
+- All 29 manifest source SHAs individually compare with archive anchor using each source SHA as the merge base; **29/29 reachable**.
+- No new CI run. Prior CI evidence remains associated only with its originally tested commit.
+- PR/workflow/deployment/external references to retired branches remain UNKNOWN; connector PR search was not conclusive.
+- **Status:** branch retirement and seven-ref inventory VERIFIED; history preservation reachability VERIFIED; PR/automation cleanup UNKNOWN.
+- **Detailed evidence:** `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
+- **Next:** optional audit of PR/workflow/deployment references; do not reopen completed branch deletion absent evidence of a remaining ref.
