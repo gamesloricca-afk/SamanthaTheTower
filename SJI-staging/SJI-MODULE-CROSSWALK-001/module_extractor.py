@@ -152,9 +152,13 @@ def _slot_record(raw: Any, *, slot_key: str, role: str, category: str,
     item = _read_item(raw)
     level = (_migrated_primary_level(root, slot_index, item["level"])
              if role == "primary" and slot_index is not None else item["level"])
+    item["decodedEffects"] = _decode_effects(item["effects"], item["effectLocked"], category)
     return {
         "slotKey": slot_key, "role": role, "category": category,
-        "level": level, **{key: value for key, value in item.items() if key != "level"},
+        "mappedCategory": item["category"],
+        "level": level, **{key: value for key, value in item.items()
+                           if key not in ("level", "category", "decodedEffects")},
+        "decodedEffects": item["decodedEffects"],
         "assistUniqueEffectUpgradeLevel": None,
         "assistSlotUniqueRarity": None,
         "effectiveUniqueRarity": None,
