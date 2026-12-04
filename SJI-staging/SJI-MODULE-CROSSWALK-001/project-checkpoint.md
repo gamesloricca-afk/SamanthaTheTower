@@ -8,7 +8,7 @@
 
 ## Current checkpoint
 
-A new isolated folder was added under SJI-staging. The task contains the typed Python module extractor, a catalog snapshot, synthetic tests, and project records.
+The isolated task folder contains the typed Python module extractor, identity/effect catalog snapshots, synthetic tests, project records, and the Module Effects audit contract. No implementation code was changed in this documentation update.
 
 ## Technical checkpoint
 
@@ -17,10 +17,18 @@ A new isolated folder was added under SJI-staging. The task contains the typed P
 - Primary slot order: Cannon, Armor, Generator, Core.
 - Assist type enum: 0 Cannon, 1 Armor, 2 Generator, 3 Core.
 - Rarity save enum is 1-based; 0 means no rarity.
-- moduleEquipped and effectLocked are handled as arrays per inspected SDK reader.
-- Inventory list uses _size when available, not full backing-array length.
-- Effect catalog snapshot contains 331 rows and 74 substat clusters from pinned SDK asset/enums source; effect slots resolve label/category/rarity/benefit and lock state.
-- SDK inventory eligibility requires a mapped identity, valid rarity, and positive level or at least one positive effect.
+- `moduleEquipped` and `effectLocked` are handled as arrays per inspected SDK reader.
+- Inventory list uses `_size` when available, not full backing-array length.
+- Effect catalog snapshot contains 331 rows and 74 substat cluster labels from pinned SDK asset/enums source.
+- Known nonzero Effect IDs resolve to label/category/rarity/benefit/cluster and lock state by index.
+
+## Module Effects audit status
+
+- Base `tower_sdk_compat.py`: no typed Module Effects decoding; raw arrays only.
+- Separate `module_extractor.py`: partial catalog-backed decoding exists.
+- Effect ID 0 is retained in raw arrays but omitted from the decoded list; explicit empty-slot output remains pending.
+- Exactly-eight shape validation, malformed/short/extra array diagnostics, display formatting, target-substat IDs, and SDK oracle parity remain pending.
+- Proposed output contract: `MODULE-EFFECTS-AUDIT-2026-12-04.md`.
 
 ## Validation status
 
@@ -31,11 +39,11 @@ A new isolated folder was added under SJI-staging. The task contains the typed P
 - Actual player-save parity: NOT RUN by this assistant.
 - ChatGPT upload runtime: NOT TESTED.
 
-## Known limitations / next actions
+## Next actions
 
-1. Add SDK-equivalent effect display-value formatting and target-substat IDs.
-2. Compare Python output with SDK readModulesFromSaveRoot() and relevant decoder functions.
-3. Verify raw Int64 preservation and serialization boundaries.
-4. Run tests and record the workflow/runtime evidence.
-5. Do not store personal player JSON in repository, fixtures, CI logs, or artifacts.
-6. Do not claim complete SDK parity or operational Samantha ingestion from this work.
+1. Review/approve the proposed typed output contract.
+2. Obtain separate explicit authorization before changing extractor implementation or adding test cases.
+3. Validate eight-slot shape and empty-slot preservation with synthetic fixtures.
+4. Compare Python output against pinned TowerSDK 0.14.1 behavior.
+5. Preserve Int64 precision and record test/workflow evidence.
+6. Never store personal player JSON, per-player module configurations, or account-specific effect values in repository, fixtures, CI logs, or artifacts.
