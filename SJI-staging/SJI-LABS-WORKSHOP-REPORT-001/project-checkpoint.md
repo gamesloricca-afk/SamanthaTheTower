@@ -7,8 +7,8 @@
 
 ## Implemented
 - Labs report structure for summary, research names/categories/levels/progress, active queue and warnings.
-- Workshop report structure for active state, saved presets, metadata and warnings.
-- Active-versus-preset difference report.
+- Workshop report structure for raw active fields (when supplied), SDK-resolved active output, saved presets, metadata and warnings.
+- Active-versus-preset difference report. If raw active fields are absent, the report warns that SDK active output may include the SDK's selected-preset fallback.
 - Tower-number formatting using the approved suffix list through aj, preserving raw numeric fields.
 
 ## Not proven
