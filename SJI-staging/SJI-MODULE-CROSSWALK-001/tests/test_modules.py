@@ -140,6 +140,7 @@ class ModuleExtractorTests(unittest.TestCase):
 
     def test_effect_category_mismatch_uses_slot_category_chart_fallback(self):
         root = {"moduleEquipped": [
+                    {},
                     {"infoIndex": 17, "currentRarity": 10, "effects": [25], "effectLocked": [False]}
                 ], "assistModuleSlots": [], "inventory": []}
         effect = extract_modules(root)["equipped"][0]["decodedEffects"][0]
