@@ -204,7 +204,7 @@ Keep the next work focused:
 
 1. **Canonical quality and coverage:** assess evidence quality, provenance completeness, version scope, conflicts, and domain coverage across the existing 5,283 claims; do not infer quality from volume.
 2. **Controlled publishing:** the explicit `canonical-publisher.mjs` write boundary is implemented, requires an explicit APPROVE decision, prevents duplicate IDs/overwrites, and is limited to 100 claims per batch. Preserve these gates.
-3. **Search completeness:** the read-only CLI supports structured filters and conflict context, but its projection still omits selected top-level canonical fields and arbitrary unknown fields.
+3. **Search completeness:** `canonical-search.mjs` returns a shallow copy of each stored record (`...record`), preserving enumerable top-level fields such as `sourceRecord` and unknown top-level properties, then applies defaults to selected optional fields and adds the canonical relative file path. Existing tests explicitly cover `sourceRecord`, nested unknown source data, and an unknown top-level field. This is not a deep-clone or immutability guarantee; dedicated field-specific regression assertions for `legacyEvidenceStatus` and `supersedesClaimIds` are not present.
 4. **REL integration:** relationship traversal remains a separate-branch prototype and is not a GKB capability; reconcile it against the MasterPrompt contract before integration.
 5. **Operational checks:** `npm run validate:gkb` runs the package's 49 `test:*` scripts; check current workflow runs before claiming CI validation.
 
