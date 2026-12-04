@@ -972,3 +972,13 @@ Owner authorization received for README alignment across all seven branches and 
 - Preflight confirmed v2 schema/evaluator/feasibility baselines and unchanged sensitivity source; current hardened artifacts identified for v3.
 - Execution log added. Implementing SDE first, then pinning its final v3 schema blob into REC-INT-001 and running both workflows.
 - No genuine player JSON, GKB/SJI/REL/SOP, policy, result schema, server/API/runtime, PR or merge is in scope.
+
+
+## 2026-12-04 — SDE-V3-IMPLEMENTATION-EXECUTION-007 — SDE verified; TestAccount waiting
+
+- Implemented v2 compatibility freeze and v3 request contract/dispatch on SDE.
+- SDE CI final run `47367574892`: 52 passed, 0 failed, 0 skipped, exact HEAD `c702bb0d5b95042449bcc51c898b9131afc025f1`.
+- First consolidated CI run `47367429693` failed 51/52 due unsupported schema version handling omitting a simultaneous unsupported policy version error; fixed, then full suite passed.
+- V2 schema is byte-identical to approved pre-hardening baseline; v2 validator/feasibility/evaluator are version-isolated; v3 uses hardened provenance validation; policy and result versions unchanged.
+- TestAccount REC-INT-001 is not yet changed. Its internal adapter schema still requires targetContractVersion 2.0.0, so fixture migration to v3 needs a one-file scope extension for `runtime-context-staging/REC-INT-001/schemas/contracts.schema.json`.
+- Waiting for Owner authorization for that exact additional file. No unrelated branches/files/data changed.
