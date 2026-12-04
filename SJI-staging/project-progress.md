@@ -161,3 +161,13 @@ The proposed output contract and requirement matrix are in `SJI-MODULE-CROSSWALK
 - [ ] Do not expand typed extraction until the comparator and Modules parity are reliable.
 
 **Evidence boundary:** documentation capture only; no tests were run and no code, adapter, catalog, fixture, or workflow changed. Full SDK parity remains NOT PROVEN.
+
+## 2026-12-04 — Function-level Python vs TowerSDK audit addendum
+
+- [x] Extended `SJI-SDK-PARITY-AUDIT-001/FINDINGS-REGISTER-2026-12-04.md` with concrete field-level examples and SDK API distinctions.
+- [x] Recorded catalog match results as supplied audit evidence (52/52, 331/331, 74/74), not independently revalidated.
+- [x] Corrected the parity classification of Boolean handling, Unity List live size, Effect ID 0, preview-only eight-slot behavior, and optional duplicate checks.
+- [x] Recorded the reported CI coverage gap for `test_modules.py`; workflows remain untouched.
+- [ ] Await further audit closure and separate authorization before code, test, or workflow changes.
+
+Documentation only; no tests executed.
