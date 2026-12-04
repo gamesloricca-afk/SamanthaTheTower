@@ -107,3 +107,11 @@ The SJI staging workflow run 47365102313 included the existing Validate existing
 - Added per-position lockInputValid and preserved missing/malformed lock states as unknown instead of silently asserting unlocked.
 - Expanded the synthetic oracle fixture to cover category mismatch and duplicate labels; expanded unit coverage to **27 tests authored**.
 - Test execution and oracle comparison remain PENDING. No test result or SDK parity PASS is claimed.
+
+
+## 2026-12-04 — First workflow failure and catalog correction
+
+- Workflow 47367043849 failed during test-module import because SDK effect catalog row 327 uses clusterCategory=null for the documented Unknown Stat 0 fallback.
+- The validator was corrected to accept null only for optional clusterCategory while retaining strict validation for required effect fields.
+- Added a regression assertion for the null catalog field.
+- The 27-test suite and SDK oracle were skipped by that failed run; no test pass or parity result is claimed. A rerun is required.
