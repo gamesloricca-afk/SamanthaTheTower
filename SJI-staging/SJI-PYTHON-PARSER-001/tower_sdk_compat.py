@@ -34,7 +34,7 @@ def _normalize(value,depth=0):
     return value
 def _finite(v): return isinstance(v,(int,float)) and not isinstance(v,bool) and math.isfinite(v)
 def parse_tool_export_json(source,max_bytes=DEFAULT_MAX_BYTES):
-    if isinstance(source,str): text=source.lstrip("\ufeff"); encoded=source.encode("utf-8-sig")
+    if isinstance(source,str): text=source.lstrip("\ufeff"); encoded=source.encode("utf-8")
     else:
         encoded=bytes(source)
         try: text=encoded.decode("utf-8-sig","strict")
