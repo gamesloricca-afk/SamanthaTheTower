@@ -24,3 +24,8 @@
 - Added the requirement matrix and proposed per-slot output contract in `MODULE-EFFECTS-AUDIT-2026-12-04.md`.
 - Documented that Effect ID 0 remains in raw arrays but is currently omitted from decoded slot records; exact eight-slot validation and array-shape diagnostics remain pending.
 - This was a documentation-only update. No extractor, parser, test, fixture, workflow, or player save data changed.
+
+
+## Follow-up audit note — 2026-12-04
+
+The separate `SJI-MODULE-CROSSWALK-001` decoder is not imported by this base reader. The latest static audit also reports that `build_report()` does not call `extract_modules()`, so the CLI report does not expose typed Module Effects. The reported `_enum_number()` fractional coercion and `_boolean()` numeric-to-false conversion are validation risks; they have not been demonstrated as runtime failures in this documentation-only update. See the crosswalk audit note for the remaining output contract and test matrix.
