@@ -531,3 +531,23 @@ Immediately before this final three-file audit-log refresh:
 - **Evidence boundary:** all 24 tests use synthetic fixtures and pinned schema snapshots. REL checks validate returned graph invariants, not the live traversal algorithm. No live SJI/GKB/REL/SDE adapters, Runtime orchestration, cross-module integration, E2E or production deployment were executed.
 - **Status:** CTEST-002 COMPLETED — STAGING CONTRACT CORRECTIONS CI VERIFIED. Samantha remains **NOT OPERATIONAL**.
 - **Next:** Project Owner review of the corrected contract semantics; any live adapter/Runtime work requires its own implementation scope and explicit authorization.
+
+
+## AUDIT-EXT-SEARCH-ARCH-DECISION-2026-12-04 — external research architecture decision recorded
+
+- **Date/time:** 2026-12-04T08:05:50+07:00 (Asia/Jakarta).
+- **Authorization:** Project Owner approved recording this decision on AUDIT only; no module implementation or non-AUDIT changes.
+- **Pre-write AUDIT HEAD:** `610643a6f558621c21d70bba6f1e9a2a1d2da1e7`.
+- **MasterPrompt:** re-read in full; blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`.
+- **Human decision:** automatically attempt external web research when GKB evidence is insufficient (and when the query requires current information); do not ask for per-search permission for ordinary web lookups.
+- **GKB boundary:** GKB is explicitly unchanged. No GKB feature, schema, adapter, storage, documentation, canonical data, or workflow changes are authorized or included.
+- **Architecture direction:** reuse an existing hosted web-search capability exposed by the selected Samantha runtime; do not build a separate crawler/search engine by default. ChatGPT app web search and API/runtime tool access are distinct; do not assume the former is callable from a separate runtime.
+- **Minimum orchestrator concerns:** trigger policy, query planning, source/citation provenance, evidence evaluation and conflict handling, answer synthesis, failure semantics, untrusted-page safety, and bounded timeout/rate/cost/cache controls.
+- **Knowledge governance:** external findings may answer the current query with citations but must not automatically become canonical GKB knowledge.
+- **Evidence:** OpenAI Responses API documents hosted `web_search` with source annotations/citations and configurable controls; ChatGPT Help Center documents the ChatGPT product's web-search capability. References are recorded in `AUDIT/PROJECT-DECISION-LOG.md`.
+- **Classification:** hosted API tool availability is verified from OpenAI documentation; Samantha runtime availability is UNKNOWN; repository-level operational integration is NOT VERIFIED.
+- **Files in scope:** decision log, checkpoint, and progress on AUDIT only.
+- **Validation boundary:** documentation/governance update only; no code or CI tests applicable. Post-write content and changed-path verification pending.
+- **Status:** DECISION RECORDED — DESIGN DIRECTION ACCEPTED; IMPLEMENTATION NOT AUTHORIZED.
+- **Next:** determine the actual Samantha runtime/deployment surface and verify its web-search tool availability; prepare a separate implementation proposal only after that determination.
+- **Explicit exclusions:** no GKB, REL, SJI, SDE, SOP, TestAccount, non-AUDIT branch, PR, merge, deployment, or production integration changes.
