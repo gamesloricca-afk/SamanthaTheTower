@@ -1438,4 +1438,4 @@ It does not replace the project's authoritative terminology repository or the ap
 
 End of SOP-DA-001 V1.8 — Approved
 
-Status: Draft — Pending Project Owner Review and Approval
+Status: APPROVED — Project Owner approval recorded 2026-12-04
