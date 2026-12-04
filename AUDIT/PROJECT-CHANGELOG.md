@@ -652,3 +652,11 @@ Owner authorization received for README alignment across all seven branches and 
 - **Backlog:** REC-SOP-001 updated to APPROVED. Any implementation/conformance gaps remain separate work.
 - **Scope:** Approval is for SOP-DA-001 V1.8 as the governing analytical procedure. It does not authorize unrelated code, schema, canonical data, player data, runtime, API/server, deployment, GitHub Actions/workflow, or other implementation changes.
 - **Operational caveat:** Approval of the procedure does not prove every described module, integration, parser, or runtime capability is implemented or operational.
+
+## 2026-12-04 — SDE-PRODUCER-COMPAT-003 — current request-contract drift
+
+- Added `AUDIT/SDE-PRODUCER-COMPATIBILITY-AUDIT-2026-12-04.md`.
+- Recorded that current SDE schema/validator require provenance beyond the older schema snapshot pinned by REC-INT-001 CTEST-002; the synthetic unknown SJI fact's provenance reference is not registered in the fixture request manifest.
+- Clarified that CTEST-002 CI success is limited to the pinned historical snapshot and does not prove compatibility with current SDE. Current SDE CI run `47358699283` is successful but is not a cross-branch integration test.
+- Updated checkpoint, progress and recommendation backlog. AUDIT-only documentation; no other branch, code, schema, test, fixture, workflow, canonical/player data, PR or merge changed.
+

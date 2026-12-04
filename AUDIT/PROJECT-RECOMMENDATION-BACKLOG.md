@@ -576,3 +576,18 @@ SDE provenance hardening is implemented and CI verified as a standalone module. 
 - **Validation:** every changed documentation path was re-fetched and checked for the intended alignment markers. No code tests or CI workflows were run because this was documentation-only.
 - **Scope integrity:** no new branch or folder; no code, schema, canonical GKB record, player JSON, workflow, server/API, deployment, PR, or merge was changed. The SOP v1.8 status remains Draft pending formal Project Owner approval.
 - **Branch HEADs at closeout pre-AUDIT-log update:** `{"main":"4db9e827955ee3688a3964d003a578fae50c8e7f","AUDIT":"21b453922de24b85c36ab213015958929a86a152","GKB":"71790b472e5865f2a81cb91318d3296202613d2b","SDE":"edfeb45c28de36082b3754ba147184590dc8f587","SJI":"cc87bc078dc250b456cddef898664c8b34db5eb0","SOP":"18a69780d448f9be9a79ee30e230f17c1cf6672c","TestAccount":"5ddf731bd77e61ca08f046d1cc13932ce3b54f60"}`.
+
+## SDE-PRODUCER-COMPAT-003 — pre-integration gate (2026-12-04)
+
+| Priority | Item | Status | Gate / evidence |
+|---|---|---|---|
+| P1 | Decide versioning for breaking SDE provenance requirements while v2 identifiers remain 2.0.0 | OWNER DECISION REQUIRED | Do not silently redefine v2.0.0; consider a new major contract identity/version |
+| P1 | Inventory actual request producers and distinguish them from synthetic fixture builders | OPEN / NOT VERIFIED | Identify path, owner, implementation status, test evidence and whether producer runs within ChatGPT + GitHub |
+| P1 | Migrate REC-INT-001 synthetic unknown SJI fact provenance | BLOCKED / NOT AUTHORIZED | Register the reference as SJI-owned with matching unverified status; preserve fact state unknown |
+| P1 | Add current-SDE schema + semantic-validator regression gate | BLOCKED / NOT AUTHORIZED | Current validator must be tested separately from historical pinned-snapshot compatibility |
+| P1 | Validate live SJI/GKB/REL → SDE handoff | NOT VERIFIED | Requires a supported ChatGPT + GitHub-native path and end-to-end evidence; no third environment |
+
+**Finding:** CTEST-002 passes against its pinned historical SDE v2 schema snapshot but does not establish compatibility with the current hardened SDE schema/validator. Current validator rejects the fixture's dangling `fixture:sji:001` account-fact provenance reference. See `AUDIT/SDE-PRODUCER-COMPATIBILITY-AUDIT-2026-12-04.md`.
+
+No non-AUDIT implementation is authorized by this record. Samantha remains NOT OPERATIONAL.
+

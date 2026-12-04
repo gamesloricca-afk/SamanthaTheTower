@@ -1150,3 +1150,17 @@ Owner authorization received for README alignment across all seven branches and 
 - **Backlog:** REC-SOP-001 updated to APPROVED. Any implementation/conformance gaps remain separate work.
 - **Scope:** Approval is for SOP-DA-001 V1.8 as the governing analytical procedure. It does not authorize unrelated code, schema, canonical data, player data, runtime, API/server, deployment, GitHub Actions/workflow, or other implementation changes.
 - **Operational caveat:** Approval of the procedure does not prove every described module, integration, parser, or runtime capability is implemented or operational.
+
+## SDE-PRODUCER-COMPAT-003 — current SDE request-producer compatibility audit (2026-12-04)
+
+- **Authorization:** Project Owner approved recording this finding on AUDIT only. No non-AUDIT writes authorized.
+- **Pre-report AUDIT HEAD:** `e4ab9517474868fda6d0553f2a55c1bc2d7f5b8f`; MasterPrompt blob `13baf42d6679127b06f9f94e4ccd41e96bb5fae7` re-read in full (851 lines).
+- **Fresh branch HEADs:** SDE `edfeb45c28de36082b3754ba147184590dc8f587`; TestAccount `2f3d80df51574f0ca5341dd2901216c6c80aa528`; GKB `71790b472e5865f2a81cb91318d3296202613d2b`; SJI `cc87bc078dc250b456cddef898664c8b34db5eb0`; SOP `10101e2b041911bd3d596ef672d089a33089f54d`.
+- **Finding:** current SDE schema/validator impose provenance rules not present in the CTEST-002 pinned v2 schema snapshot. The fixture's unknown SJI fact references `fixture:sji:001`, but the request evidence manifest only registers `claim:synthetic-bh-a` (GKB). Current validator requires even non-known account-fact refs to resolve and requires SJI ownership. The request therefore fails current validator static analysis.
+- **Snapshot/test evidence:** SDE current schema blob `bc0897664f9c99163b7ec5f87482e4b0f9697c08`; validator blob `7f454d7cc491d6f6f53ddd80f64c752af194d2e4`; fixture blob `25d2cc99a0633f159ba8bb8aaa4f2536fdbf2877`; pinned old schema blob `b3fc40ff117c2dc4044dc6a0cbcf71732c33774c`; snapshot manifest blob `40e431bd940ed28367b033afa46ee17dbdf0ae2d`; CTEST-002 tests blob `9ef07983812569a43cef8b7f8ad30e5099ef99a8`.
+- **CI boundary:** CTEST-002 run `47229614306` passed 24/24 against its pinned snapshot. Current SDE HEAD has successful CI run `47358699283`; it does not prove TestAccount fixture compatibility. No Node/AJV execution by ChatGPT.
+- **Status:** producer compatibility BLOCKED / NOT VERIFIED; live producer inventory and module handoff remain UNKNOWN/NOT VERIFIED; Samantha NOT OPERATIONAL.
+- **Next:** Owner decision on breaking contract versioning; inventory actual producers; migrate synthetic fixture; validate against current schema/validator; keep snapshot and current-contract CI gates separate. All non-AUDIT implementation needs separate approval.
+- **Report:** `AUDIT/SDE-PRODUCER-COMPATIBILITY-AUDIT-2026-12-04.md`.
+
+

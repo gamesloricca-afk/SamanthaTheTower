@@ -910,3 +910,15 @@ Owner authorization received for README alignment across all seven branches and 
 - **Backlog:** REC-SOP-001 updated to APPROVED. Any implementation/conformance gaps remain separate work.
 - **Scope:** Approval is for SOP-DA-001 V1.8 as the governing analytical procedure. It does not authorize unrelated code, schema, canonical data, player data, runtime, API/server, deployment, GitHub Actions/workflow, or other implementation changes.
 - **Operational caveat:** Approval of the procedure does not prove every described module, integration, parser, or runtime capability is implemented or operational.
+
+## 2026-12-04 — SDE-PRODUCER-COMPAT-003 — producer compatibility audit
+
+- Re-read MasterPrompt in full (blob `13baf42d6679127b06f9f94e4ccd41e96bb5fae7`) and refreshed AUDIT/SDE/TestAccount/GKB/SJI/SOP branch HEADs.
+- Compared current SDE schema/validator against REC-INT-001 CTEST-002's pinned schema snapshot, fixture, manifest and test source.
+- Confirmed the TestAccount adapter test validates the embedded request against a pinned historical SDE schema, not the current SDE validator. The synthetic unknown SJI fact has provenance ref `fixture:sji:001`, which is absent from the request evidence manifest; current SDE validator requires this ref to resolve to an SJI-owned source even though the fact state remains unknown.
+- Current SDE schema retains schema/policy version 2.0.0 while adding breaking decision-bearing provenance requirements; snapshot manifest still pins old SDE HEAD/blob.
+- CI evidence retained with scope: CTEST-002 24/24 on its historical snapshot; current SDE CI run `47358699283` success. Neither establishes cross-branch compatibility or live integration. No Node/AJV execution by ChatGPT.
+- No non-AUDIT branch, file, fixture, schema, test, workflow, canonical/player data, PR or merge changed.
+- **Status:** audit/reporting complete; producer compatibility BLOCKED / NOT VERIFIED; Samantha NOT OPERATIONAL.
+- **Next:** Owner contract-versioning decision, real producer inventory, then separately authorized fixture/test migration and current-contract regression.
+
