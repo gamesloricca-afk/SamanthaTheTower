@@ -725,3 +725,23 @@ Immediately before this final three-file audit-log refresh:
 - **Tests/CI:** not run; no source code or runtime changed.
 - **Next:** prepare a separate SJI backend design proposal with provider, identity, schema, encryption, lifecycle, threat model, and test matrix; request new explicit implementation authorization.
 - **Detailed design:** `AUDIT/SJI-TENANT-ISOLATION-ARCHITECTURE-2026-12-04.md`.
+
+
+---
+
+## SJI-BACKEND-TECHNICAL-DESIGN-001 — SJI Backend Technical Design v0.1
+
+- **Date/time:** 2026-12-04 (WIB; exact connector operation time not exposed).
+- **Purpose/scope:** prepare a provider-neutral SJI backend design for private per-user account data, including identity, tenant isolation, persistence, import/validation, API contract, lifecycle, security threat model, and acceptance tests.
+- **Repository / reporting branch:** `gamesloricca-afk/SamanthaTheTower` / `AUDIT`.
+- **Pre-write AUDIT HEAD:** `2a7929ee141ce4593669bf79aae4732ad90ef1ef`; fresh compare returned identical (ahead 0 / behind 0).
+- **Governing source:** `AUDIT/MasterPrompt.md`, blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`, 786 lines read fully.
+- **Related sources inspected:** SJI `SJI_PROTOCOL.md` blob `4dd0643fd03d3299f28a81701e44673529ca30d1`; SJI `README.md` blob `537bc5ed3c054424df1c12c10747bd8f6f3f4c8a`; TestAccount validator blob `2c429c1ecc3b2aef3df4fe76920eacb8ca5c842b`; manifest blob `e893bb3cd3ea1084cbd02381154620a88b6a9aa9`; REL caller blob `122c0136d2611123ac8004a373984305650d39c3`; REL host contract blob `8af306258eabcb6bece6d24f39c931dde6e857ef`.
+- **Branch verification:** AUDIT `2a7929ee141ce4593669bf79aae4732ad90ef1ef`; TestAccount `0d884be1f02536ebfd01dbf5d3093fb734335526`; SJI `743c73938735d08465c51f4fb20eacb8ca5c842b`; GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760`; SDE `5bae96a6a14469669112735ae25f3eb4a6ab1141`; SOP `fc7486f07f05e21638c47c100d48b1fa161b307c`; main `4cb2c1424cb4689ace1c8d4cba234181b45f7cd3`. Each known SHA compared identical to the current branch tip.
+- **Verified findings:** protocol is documentation-only by its own statement; validator 1.2.3 is an in-memory parser/validator, not auth/storage/persistence; manifest 1.0.0-draft has four fixture exports and pending runtime validation; REL host contract does not prove direct ChatGPT code execution.
+- **Conflicts recorded:** SJI README has legacy module names/full name; validator status strings differ from SJI_PROTOCOL identifiers; validator embeds cloned raw data in UAP and only exposes broad domain-level provenance, so persistence adapter and field-provenance work are required.
+- **Design prepared:** stateless HTTPS API; OIDC/OAuth verified `iss`+`sub` mapped server-side to opaque tenant UUID; PostgreSQL-compatible tenant-scoped metadata/UAP with forced RLS or equivalent; private encrypted object storage for immutable raw bytes; pinned validation worker; append-only UAP revisions; field provenance; export/correction/deletion; audit logs without raw payloads; provider-neutral ChatGPT adapter gate.
+- **Owner decisions still open:** provider/region, identity provider, actual ChatGPT adapter route, retention periods, backup deletion SLA, consent UI, operational SLOs, and whether multiple accounts per tenant are required.
+- **Status:** DESIGN DRAFT RECORDED / IMPLEMENTATION NOT AUTHORIZED.
+- **Tests/CI:** not run; documentation-only design.
+- **Next:** Owner review of section 13 in `AUDIT/SJI-BACKEND-TECHNICAL-DESIGN-2026-12-04.md`; only then prepare a separate implementation proposal and request explicit authorization.
