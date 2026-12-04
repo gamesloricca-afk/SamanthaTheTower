@@ -132,3 +132,12 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **Priority:** type-aware comparator and numeric coercion first, then Modules output parity, catalog/inventory/adapter validation, and only afterward additional typed domains.
 - **No execution claim:** no tests were run; full Python SDK parity, semantic parity, and ChatGPT upload runtime remain unproven.
 - **Scope:** documentation-only changes inside TestAccount/SJI-staging. No other branch, code, test source, fixture, catalog, workflow, or player data changed.
+
+## 2026-12-04 — Function-level parity audit checkpoint
+
+- **Detailed record:** `SJI-SDK-PARITY-AUDIT-001/FINDINGS-REGISTER-2026-12-04.md`, Addendum sections A1–A11.
+- **Important correction:** `_boolean()` is reported aligned with SDK `readSaveBoolean()`; preserve it for parity.
+- **Catalog evidence:** 52/52 named modules, 331/331 effects, 74/74 clusters reported matched by supplied static audit; no independent rerun in this documentation task.
+- **Main reported mismatches:** numeric flooring, Assist upgrade validation, primary/Assist migration semantics, and Module Effects output contract.
+- **Validation gaps:** type-aware comparator, huge integer overflow, BOM handling, Module Extractor test CI coverage, and no executed Python-vs-SDK oracle.
+- **No code/workflow/test changes or test execution.** Full parity remains NOT PROVEN.
