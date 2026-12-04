@@ -250,6 +250,10 @@ Priority is a planning aid, not an approval.
 - **Affected owner:** SJI branch; integration ownership to be verified before runtime wiring.
 - **Dependencies:** UAP schema/manifest, verified supported-save-format evidence, compatibility policy, and downstream context contract.
 - **Next action:** Prepare an implementation design and test matrix against the updated protocol; identify canonical save schemas and version evidence before coding.
+
+- **Evidence update (2026-12-04):** TestAccount now contains a partial Python Tool Export reader and a separate typed Module Effects crosswalk. The reader's normalized-root/Battle History parity was previously validated against TowerSDK 0.14.1, including a one-time explicitly authorized read-only check of four existing fixtures. The Module Effects crosswalk now passes 28/28 synthetic tests and preview-decoder parity against TowerSDK 0.14.1 decodeModuleSubstats() (workflow 47367687993). These are isolated staging prototypes only; they do not close this recommendation.
+- **Remaining gaps:** UAP schema/version registry and supported-version policy; full typed parity for all domains; base report integration; actual-save semantic validation; account isolation and privacy review; ChatGPT upload-to-Python execution/handoff; full end-to-end runtime acceptance. Game-version compatibility remains unverified.
+- **Status disposition:** remains PROPOSED / IN PROGRESS IN TESTACCOUNT STAGING ONLY; not operational and not complete.
 - **Approval boundary:** No parser/runtime/code/schema/test implementation is authorized by this backlog entry. A separate explicit scope approval is required.
 
 ### REC-SDE-001 — Perform P4 SDE contract and implementation audit
