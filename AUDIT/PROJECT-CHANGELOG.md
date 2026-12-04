@@ -589,3 +589,8 @@ Owner approved a separate test-only follow-up. Added fixture values and exact pr
 - **Tests:** no CI/tests run; documentation-only changes did not alter executable code, schema, or workflows. Key files were re-fetched and content markers verified.
 - **No changes:** code, schema, GKB canonical data, SJI account data, non-AUDIT branches, permissions, connector/GPT settings, hosting, deployment, PR, or merge.
 - **Status:** DOCUMENTATION ALIGNMENT COMPLETE. Samantha is not thereby declared operational.
+
+
+## 2026-12-04 — SAM-REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04
+
+Added `AUDIT/REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04.md` and updated the project checkpoint, progress, and decision log. Re-read the full current MasterPrompt and verified current AUDIT/TestAccount/GKB/SJI branch baselines. TestAccount's only new commit since the prior audit added a draft SJI ChatGPT-native operational design; no REL paths changed after the REL-tested commit. REL CI remains evidence for its exact tested SHA only. SJI Node.js CI is successful for its exact staging revision but remains structural, not semantic or ChatGPT end-to-end validation. Recorded the SJI manual/JSON authority conflict and the unresolved privacy classification of four player-save fixtures in the public repository. No fixture content was opened or modified. No code, schema, canonical data, account data, implementation branch, non-AUDIT branch, workflow, permissions, connector settings, hosting, deployment, PR, or merge changed. Documentation-only; no code CI/tests run.
