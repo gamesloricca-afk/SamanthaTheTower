@@ -6,6 +6,8 @@ HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parent
 sys.path.insert(0, str(PROJECT.parent / "SJI-PYTHON-PARSER-001"))
 from module_extractor import extract_modules, MODULE_CATALOG
+from tower_sdk_compat import coerce_save_number
+from parity_compare import sdk_json_equal
 
 
 class ModuleExtractorTests(unittest.TestCase):
@@ -103,6 +105,59 @@ class ModuleExtractorTests(unittest.TestCase):
         empty_rarity = extract_modules({"moduleEquipped":[{"infoIndex":1,"currentRarity":0}],
                                         "assistModuleSlots":[],"inventory":[]})
         self.assertIsNone(empty_rarity["equipped"][0]["rarity"])
+
+    def test_sdk_numeric_values_are_not_floored(self):
+        root = {
+            "moduleEquipped": [{"infoIndex": 51.8, "currentRarity": 10.8,
+                                "level": 20.8, "effects": [6.8]}],
+            "assistModuleSlots": [{"type": 1.8, "equippedModule": {"infoIndex": 51}}],
+            "inventory": []
+        }
+        result = extract_modules(root)
+        primary = result["equipped"][0]
+        self.assertEqual(primary["infoIndex"], 51.8)
+        self.assertIsNone(primary["moduleName"])
+        self.assertEqual(primary["rarityEnum"], 10.8)
+        self.assertIsNone(primary["rarity"])
+        self.assertEqual(primary["level"], 20.8)
+        self.assertEqual(primary["effects"], [6.8])
+        self.assertTrue(any("unknown type 1.8" in warning for warning in result["warnings"]))
+
+    def test_assist_upgrade_requires_raw_number_integer_in_range(self):
+        def decode(value):
+            root = {"moduleEquipped": [], "inventory": [], "assistModuleSlots": [
+                {"type": 0, "equippedModule": {"infoIndex": 51, "currentRarity": 10},
+                 "uniqueEffectEfficiencyLevel": value}
+            ]}
+            return extract_modules(root)["equipped"][0]["assistUniqueEffectUpgradeLevel"]
+
+        self.assertEqual(decode(2), 2)
+        self.assertEqual(decode(2.0), 2)
+        for invalid in (2.8, "2", True, {"value__": 2}, 4, -1):
+            self.assertIsNone(decode(invalid))
+
+    def test_migration_uses_javascript_safe_integer_semantics(self):
+        def primary_level(slot_level, migrated_marker=None):
+            root = {"moduleEquipped": [{"infoIndex": 1, "currentRarity": 1, "level": 7}],
+                    "slotLevels": [slot_level], "assistModuleSlots": [], "inventory": []}
+            if migrated_marker is not None:
+                root["hasMigratedModuleLevelsToSlots"] = migrated_marker
+            return extract_modules(root)["equipped"][0]["level"]
+
+        self.assertEqual(primary_level(10.0), 10)
+        self.assertEqual(primary_level(10.8), 7)
+        self.assertEqual(primary_level(2**53), 7)
+        self.assertEqual(primary_level(10.8, True), 7)
+        self.assertEqual(primary_level(10, False), 7)
+
+    def test_huge_integer_coercion_is_safe(self):
+        self.assertIsNone(coerce_save_number(10**1000))
+
+    def test_oracle_comparator_distinguishes_boolean_from_number(self):
+        self.assertFalse(sdk_json_equal(True, 1))
+        self.assertFalse(sdk_json_equal({"x": [False]}, {"x": [0]}))
+        self.assertTrue(sdk_json_equal(10, 10.0))
+        self.assertTrue(sdk_json_equal({"x": [1, 2.0]}, {"x": [1.0, 2]}))
 
 
 if __name__ == "__main__":
