@@ -44,6 +44,27 @@ jobs:
         working-directory: SJI-staging/SJI-STAGING-002
         run: npm test
 
+      - name: Set up Python 3.12 for synthetic Module Effects validation
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install pinned TowerSDK oracle for synthetic Module Effects
+        working-directory: SJI-staging/SJI-PYTHON-PARSER-001
+        run: npm install --ignore-scripts --no-audit --no-fund --package-lock=false
+
+      - name: Run synthetic Module crosswalk unit tests
+        working-directory: SJI-staging/SJI-MODULE-CROSSWALK-001
+        run: python -m unittest discover -s tests -v
+
+      - name: Generate synthetic TowerSDK Module Effects oracle
+        working-directory: SJI-staging/SJI-MODULE-CROSSWALK-001
+        run: node module-effects-oracle.mjs fixtures/module-effects-synthetic.json "$RUNNER_TEMP/module-effects-oracle.json"
+
+      - name: Compare Python Module Effects with TowerSDK 0.14.1
+        working-directory: SJI-staging/SJI-MODULE-CROSSWALK-001
+        run: python module-effects-parity.py fixtures/module-effects-synthetic.json "$RUNNER_TEMP/module-effects-oracle.json"
+
       - name: Validate existing player saves (aggregate output only)
         if: github.event_name == 'push' && (contains(join(github.event.head_commit.modified, ','), 'fixtures/player-saves/') || contains(join(github.event.head_commit.added, ','), 'fixtures/player-saves/'))
         working-directory: SJI-staging/SJI-STAGING-002
