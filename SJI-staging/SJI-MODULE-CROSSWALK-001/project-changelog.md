@@ -123,3 +123,10 @@ The SJI staging workflow run 47365102313 included the existing Validate existing
 - Failure 1 was a test fixture placement issue: the category-mismatch case was at primary index 0 (Cannon) while the assertion expected Armor. The fixture now places the module at primary index 1.
 - Failure 2 was Python float string rendering for unknown effect IDs (999.0) versus JavaScript Number string rendering (999). Added a normalized numeric label/error formatter.
 - The SDK oracle generation step was skipped after the unit-test failures. No parity result is claimed; another run is required.
+
+
+## 2026-12-04 — Third workflow correction
+
+- Workflow 47367529711 ran 28 tests; 27 passed and one errored.
+- The category-mismatch test now correctly reads the second primary record (Armor); its placeholder Cannon slot at index 0 is intentionally retained to preserve the SDK's positional slot mapping.
+- The test suite is ready for another run. The SDK oracle generation/comparison was skipped after this unit-test error; no parity PASS is claimed.
