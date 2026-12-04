@@ -16,15 +16,23 @@
 - [x] Added all 331 module effect ID rows and 74 cluster labels from the pinned SDK source; decoded effect label, category, rarity, benefit and lock state.
 - [x] Added synthetic tests for mapping, slots, migration, unknown indices, inventory and rarity.
 
+## Audit clarification — Module Effects
+
+- [x] Recorded that the base `tower_sdk_compat.py` is still raw-observation-only for Modules and does not decode Effects.
+- [x] Recorded that the separate crosswalk already resolves known Effect ID labels, category, rarity, numeric benefit, cluster index and positional lock state.
+- [x] Recorded the remaining shape gaps: exactly-eight validation, explicit decoded empty-slot records, short/extra lock/effect array diagnostics, display-value formatting, and target-substat IDs.
+- [x] Added a proposed per-slot output contract in `MODULE-EFFECTS-AUDIT-2026-12-04.md`.
+
 ## Pending
 
 - [ ] Execute synthetic tests in an authorized Python runtime.
 - [ ] Compare output against TowerSDK 0.14.1 on synthetic fixtures using the SDK as oracle.
 - [ ] Verify actual-save typed output in an authorized runtime without storing player data or reports in GitHub.
 - [ ] Implement SDK-equivalent display-value formatting and target-substat IDs from canonical substat data.
+- [ ] Preserve explicit empty positions in decoded output and validate eight Effects/eight lock positions.
 - [ ] Verify exact warning parity and edge cases against SDK implementation.
 - [ ] Update README/status after test evidence exists.
 
 ## Boundaries
 
-No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload runtime. Player-Declared Authority remains the decision authority.
+No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload runtime. Player-Declared Authority remains the decision authority. Player-specific save values and configurations are intentionally excluded from repository records.
