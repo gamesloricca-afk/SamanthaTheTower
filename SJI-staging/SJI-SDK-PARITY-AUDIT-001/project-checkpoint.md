@@ -75,3 +75,12 @@ All above findings are now captured in `FINDINGS-REGISTER-2026-12-04.md`. No cod
 ### Next gate
 
 Obtain approval for each implementation/test/CI scope separately after the audit review. Recommended technical order: numeric semantics → Assist upgrade → migration → SDK oracle comparator/tests → effects output → report integration decision → optional CI wiring. Preserve parity-aligned Boolean and list behavior.
+
+## 2026-12-04 — Post-authorization implementation checkpoint
+
+- **Authorization:** Project Owner explicitly authorized corrections after audit closure.
+- **Branch:** TestAccount only; changes confined to existing SJI staging folders.
+- **Code areas:** base numeric coercion/BOM normalization and oracle comparator; Modules numeric semantics, Assist upgrade validation, migration levels, and malformed-effect handling.
+- **Regression tests:** source cases added for all corrected P0 paths.
+- **Validation:** no test execution or SDK oracle run after these edits. No claim of passing tests or full parity.
+- **Excluded:** CI workflow edits, player data, report integration, ChatGPT runtime, and all non-TestAccount branches.
