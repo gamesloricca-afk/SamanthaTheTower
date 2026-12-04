@@ -127,3 +127,8 @@ The authorized Stage 1/2 implementation is now present on TestAccount.
 Synthetic tests were added for adapter conversion, unsupported SDK versions, GUID duplication, preset bounds, assigned card references, relic/lab/perk references, and warning-only module preset resolution. **Native CI execution is pending.** The previous 8/8 CI result predates these additions and must not be treated as validation of this expanded implementation.
 
 No player-save values are reproduced in this report. Existing fixtures remain read in place only.
+
+
+## Expanded CI attempt and test-source correction — 2026-12-04
+
+The first run of the expanded suite, [47291013281](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47291013281), failed before test discovery because a newline was accidentally written as a literal escape sequence in the integration test source. This was a test-file syntax defect; it did not indicate a validator assertion failure. The test source was corrected in commit `5fd897a57e0ffcbb608ac54a6ba5eadc5b7b59ba`. The expanded suite must be re-run on that corrected commit before any pass is reported.
