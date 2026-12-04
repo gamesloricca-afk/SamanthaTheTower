@@ -1170,3 +1170,16 @@ Owner authorization received for README alignment across all seven branches and 
 - **AUDIT branch:** Reconciled `REC-SOP-001` in `AUDIT/PROJECT-RECOMMENDATION-BACKLOG.md` to APPROVED and replaced its stale review-candidate next steps with conformance tracking.
 - **Historical-record treatment:** Earlier entries describing v1.8 as Draft/pending approval are retained as contemporaneous pre-approval history; this addendum supersedes those statements for current status.
 - **Scope:** Documentation/status alignment only. No new branch or folder; no code, schema, runtime, workflow, canonical data, player data, or implementation changes. SOP approval does not assert that every described capability is implemented or operational.
+
+
+## 2026-12-04 — SDE-PRODUCER-INVENTORY-004 — request producer inventory
+
+- **Current AUDIT HEAD before report:** `a686802a2bfec1794bae37affd788c38a4c09b12`; MasterPrompt blob `13baf42d6679127b06f9f94e4ccd41e96bb5fae7` re-read in full (851 lines).
+- **Current branch heads:** SDE `edfeb45c28de36082b3754ba147184590dc8f587`; TestAccount `5ddf731bd77e61ca08f046d1cc13932ce3b54f60`; GKB `71790b472e5865f2a81cb91318d3296202613d2b`; SJI `cc87bc078dc250b456cddef898664c8b34db5eb0`; SOP `c6b9a2b6bb705f5ebccb7fe27a67feff28ccc4c3`; main `4db9e827955ee3688a3964d003a578fae50c8e7f`.
+- **Verified inventory:** SDE is a caller-supplied request consumer/evaluator, not a producer. TestAccount REC-INT-001 contains a static synthetic `adapter.request` fixture and tests that validate it; no adapter source builds the request. SJI owner branch contains only README and protocol; SJI staging adapter consumes an already-produced SDK extract and does not build SDE input. Reviewed REL staging callers are REL-specific. No executable SDE request producer was identified in the reviewed paths.
+- **Architecture:** ChatGPT-native context assembly/request preparation is the intended logical producer under MasterPrompt, but no reproducible ACT-01..ACT-10 handoff or direct SDE source execution is verified. This does not establish a live producer.
+- **Compatibility:** current SDE validator still statically rejects the fixture's unregistered `fixture:sji:001` provenance ref; preserve the fact state as unknown. CTEST-002 remains 24/24 against its historical pinned schema only. Current SDE CI `47358699283` succeeds on exact SDE HEAD; it is not cross-branch compatibility evidence.
+- **Scope/validation:** read-only repository inspection and static analysis only. No Node/AJV execution by ChatGPT, no source tests run, no real player JSON opened, and no non-AUDIT file changed.
+- **Status:** repository producer scan PARTIAL/COMPLETE for reviewed scopes; actual live producer UNKNOWN / NOT VERIFIED; contract versioning OWNER DECISION REQUIRED; fixture/current-validator migration NOT AUTHORIZED; Samantha NOT OPERATIONAL.
+- **Detailed report:** `AUDIT/SDE-PRODUCER-INVENTORY-2026-12-04.md`.
+- **Next:** obtain Owner clarification on intended ChatGPT-native producer and contract-versioning strategy before requesting any implementation authorization.
