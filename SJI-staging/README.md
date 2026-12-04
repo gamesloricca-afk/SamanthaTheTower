@@ -31,6 +31,7 @@ The supported ChatGPT-facing flow is:
 | **Typed Modules and Module Effects crosswalk** | [SJI Module Crosswalk 001](SJI-MODULE-CROSSWALK-001/README.md) |
 | **Labs and Workshop readable report contract** | [SJI Labs + Workshop Report 001](SJI-LABS-WORKSHOP-REPORT-001/README.md) |
 | **Labs and Workshop SDK-result adapter** | [SJI Labs + Workshop Adapter 001](SJI-LABS-WORKSHOP-ADAPTER-001/README.md) |
+| **ChatGPT-native upload runtime probe** | [SJI ChatGPT Upload Runtime 001](SJI-CHATGPT-UPLOAD-RUNTIME-001/README.md) |
 | **Latest Module Effects audit and output contract** | [Module Effects Audit Findings](SJI-MODULE-CROSSWALK-001/MODULE-EFFECTS-AUDIT-2026-12-04.md) |
 | Current progress and workstream status | [Project Progress](project-progress.md) |
 | Latest checkpoint and next actions | [Project Checkpoint](project-checkpoint.md) |
@@ -54,6 +55,12 @@ The supported ChatGPT-facing flow is:
 The in-repository `src/sji.js` parser remains a staging/reference implementation with an exact-version registry gate. Its currently documented registry support is structural-only for its registered tuple; it does not automatically process the newer uploaded save tuple. It is not the approved operational SDK runtime and is not automatically executable by ChatGPT.
 
 The Python reader in `SJI-PYTHON-PARSER-001` normalizes Tool Export JSON and preserves raw observations; it does not itself decode Module Effects. A separate typed Modules crosswalk in `SJI-MODULE-CROSSWALK-001` provides partial catalog-backed decoding. See the linked audit contract for exact remaining gaps. Neither implementation proves direct SDK execution during ChatGPT upload.
+
+## ChatGPT upload runtime probe — 2026-12-05
+
+- Current ChatGPT session Python execution was verified with a temporary synthetic JSON file; 10/10 probe unit tests passed.
+- The probe performs bounded native JSON inspection only and reports `BLOCKED_SDK_RUNTIME_UNAVAILABLE`; it does not run TowerSDK.
+- Actual user-uploaded attachment handoff was not tested in this task. See [SJI-CHATGPT-UPLOAD-RUNTIME-001](SJI-CHATGPT-UPLOAD-RUNTIME-001/README.md).
 
 ## Validation and readiness
 
