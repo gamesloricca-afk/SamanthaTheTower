@@ -178,3 +178,16 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - Integration test invokes the runtime caller with the actual GKB canonical-search module at pinned GKB SHA `e0edb39b562f510e51ba25f79dde5cca84fbf760` and synthetic fixture records.
 - GKB HEAD unchanged; no canonical data or owner branch modified.
 - The authorized staging implementation is complete. Direct ChatGPT/GitHub plugin execution remains unverified because no supported execution bridge is demonstrated by the inspected GitHub connector actions. No production configuration was altered.
+
+---
+
+## GPT-REL-ACTION-SURFACE-ASSESSMENT-2026-12-04 — platform capability and architecture gate
+
+- **Date:** 2026-12-04.
+- **User authorization:** “oke, lakukan” for inspection of the supported execution/action surface in the intended Samantha GPT.
+- **Verified platform capability:** GPT Actions call externally hosted REST APIs through OpenAPI schema and configured authentication. They do not execute repository-local Node.js code inside the GPT runtime.
+- **Compatibility gate:** official Help Center states a GPT can use Apps or Actions, not both simultaneously. The exact type of Samantha's GitHub integration is not yet known.
+- **Decision:** do not deploy an external runtime or alter GPT settings until the actual Configure page confirms Apps/Actions state and owner approves the architecture trade-off.
+- **Candidate design:** a narrowly scoped HTTPS middleware API invokes the existing Node REL caller, resolving GKB SHA, loading immutable GKB revision, enforcing freshness, and returning claims/provenance. This remains design only.
+- **Status:** platform bridge verified in principle; Samantha-specific configuration unknown; no GPT/repository module changes or deployment.
+- **Report:** `AUDIT/GPT-REL-ACTION-SURFACE-ASSESSMENT-2026-12-04.md`.
