@@ -24,9 +24,6 @@ export function validateRequest(request){
  const sources=request.evidence?.sources;
  const evidenceIndex=buildEvidenceIndex(sources);
  errors.push(...evidenceIndex.errors);
- const sources=request.evidence?.sources;
- const evidenceIndex=buildEvidenceIndex(sources);
- errors.push(...evidenceIndex.errors);
  for(const [j,f] of (Array.isArray(request.accountContext?.facts)?request.accountContext.facts:[]).entries()){
   if(f?.state==="known"||f?.provenance?.ref)validateReference(evidenceIndex,f?.provenance?.ref,`/accountContext/facts/${j}/provenance/ref`,errors,{required:f?.state==="known",allowedOwners:["SJI"],requireEligible:f?.state==="known",provenance:f?.provenance});
  }

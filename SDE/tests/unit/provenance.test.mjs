@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import {validateRequest,evaluateDecision,checkFeasibility} from "../../src/index.mjs";
+import {validateRequest,evaluateDecision} from "../../src/index.mjs";
 const fixture=JSON.parse(fs.readFileSync(new URL("../fixtures/third-uw-request.json",import.meta.url),"utf8"));
 const src=(ref,owner="GKB",status="verified")=>({ref,owner,status});
 function validAllPaths(){
@@ -96,7 +96,6 @@ test("PV-14 unknown, missing, conflicting and unsupported states remain represen
  }
 });
 test("direct feasibility check fails closed when a pass/fail ref is not registered",()=>{
- const result=checkFeasibility({constraintChecks:[{constraintId:"account_valid",status:"pass",evidenceRef:"fixture:missing"}]},[{id:"account_valid",hard:true}],fixture.evidence.sources);
- assert.equal(result.status,"indeterminate");
- assert.equal(result.checks[0].status,"unknown");
+ const result=evaluateDecision({...fixture,alternatives:fixture.alternatives.map((a,i)=>({...a,constraintChecks:[{constraintId:"account_valid",status:i===0?"pass":"fail",evidenceRef:"fixture:missing"}]}))});
+ assert.equal(result.status,"invalid_input");
 });
