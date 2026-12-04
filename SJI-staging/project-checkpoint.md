@@ -76,3 +76,13 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **SDK:** `thetowersdk@0.14.1`; upstream source commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
 - **CI run:** [47320642377](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47320642377). Dependency install and browser-target bundle build passed; Chromium installation/test pending at checkpoint.
 - **Boundaries:** no fork, upstream modification, ChatGPT upload integration, backend/MCP/storage, personal save data, or changes outside TestAccount.
+
+
+## 2026-12-04 — SJI-BROWSER-TEST-003 validation completed
+
+- **CI:** [47320848430](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47320848430) — SUCCESS.
+- **Bundle:** public decoder/extractor imports bundled for browser with zero unresolved external imports.
+- **Chromium:** direct public decoder executed successfully; root parity across `decodeSaveFile`, `decodeInflatedSave`, and `readToolExportJson`; seven extractor outputs matched.
+- **Negative tests:** malformed JSON and unsupported binary/private-save input rejected; no uncaught browser errors.
+- **Artifact:** `SJI-browser-public-api-test-003`, ID `15833810494`.
+- **Conclusion:** no fork required to support the tested browser decoder path. ChatGPT upload runtime and game-version semantic compatibility remain unverified.
