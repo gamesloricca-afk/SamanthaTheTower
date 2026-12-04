@@ -681,3 +681,8 @@ A final scan after the AUDIT tracking commits observed unrelated Owner-authored 
 - Main origin workflow and TestAccount REL pinned sparse-checkout consumers remain compatible. Domain 17 batches 05/06/07 stay branch-local; all 55 approved IDs already exist in canonical formulas domain.
 - Report: `AUDIT/REC-GKB-002-FINAL-MIGRATION-REGISTER-2026-12-04.md`.
 - Open separately: architecture snapshot metadata and implementation-plan documentation debt; REC-GKB-001 still awaits approval; GKB2 non-empty artifact remains on GKB/AUDIT; full D17 payload equality and current-head full GKB regression not run.
+
+
+### REC-GKB-002 — latest main branch movement observed
+
+Main advanced to `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0` after register creation. Its commit deletes only root `writingtest.md`; GKB paths were not changed. Current main tree is complete, retains distinct `README.md` and `readme.md`, and has no GKB2. This is independent Owner activity; REC-GKB-002 made no main write.
