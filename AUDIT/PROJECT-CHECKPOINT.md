@@ -624,3 +624,15 @@ Immediately before this final three-file audit-log refresh:
 - **Unknown:** PR/automation references to retiring branches; connector PR collection was unavailable.
 - **Next:** user manually deletes 29 non-target refs; then re-fetch and verify exactly 7 target branches remain.
 - **Full report:** `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
+
+## REL-CHATGPT-RUNTIME-CALLER-2026-12-04 — runtime caller and snapshot freshness
+
+- **Date:** 2026-12-04 (WIB; exact operation time is available from GitHub commit metadata, not the connector clock).
+- **Authorization:** Project Owner said “Lakukan” for the REL caller + snapshot freshness stage. Implementation scope: TestAccount REL staging only, plus AUDIT reporting.
+- **Preflight:** MasterPrompt blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5` read in numbered ranges 1–850; AUDIT preflight HEAD `499b828c616e761543c0ae27187e848db4feadf4`; TestAccount preflight HEAD `eb172a97505521cdb3755949e91fd0bb140945e4`; GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- **Implementation:** TestAccount adds `rel-runtime-caller.mjs`, `rel-runtime-caller.test.mjs`, `CHATGPT-GITHUB-PLUGIN-RUNTIME-CONTRACT.md`; updates package, README, and GKB integration test. Runtime caller resolves GKB HEAD each invocation, loads only the matching immutable revision, verifies loader revision, and refreshes snapshot on SHA change, 5-minute default TTL expiry, or explicit force. Fail-closed if revision lookup/load/validation fails. Process-local cache only.
+- **First CI:** run `47246068457` SUCCESS on code commit `6b44df0838a3b3a1e332f310843166660b3276d5`: 17 unit tests + 3 GKB integration tests passed. A fourth integration test was then added to exercise the runtime caller against the actual pinned GKB search module; second run `47246206622` was triggered on latest TestAccount commit `0d884be1f02536ebfd01dbf5d3093fb734335526`, terminal result pending at this checkpoint update.
+- **Important runtime boundary:** GitHub connector exposes repository search/read operations but the inspected tool contract does not demonstrate Node module execution, filesystem mounting, or persistent in-memory state across ChatGPT turns. The Node reference caller is not yet directly callable by the ChatGPT GitHub plugin.
+- **Status:** Node reference caller IMPLEMENTED; direct ChatGPT plugin invocation NOT VERIFIED / BLOCKED; latest integration test CI pending. Samantha remains NOT OPERATIONAL.
+- **Detailed report:** `AUDIT/REL-CHATGPT-RUNTIME-CALLER-2026-12-04.md`.
+- **Next:** verify run `47246206622`; then establish whether a supported custom execution/action surface exists in the intended Samantha GPT. Do not claim direct plugin integration until that surface is proven.
