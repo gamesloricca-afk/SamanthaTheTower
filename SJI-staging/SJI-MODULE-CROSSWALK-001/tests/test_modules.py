@@ -30,7 +30,10 @@ class ModuleExtractorTests(unittest.TestCase):
                          ["primary:Cannon", "primary:Armor", "primary:Generator", "primary:Core"])
         self.assertEqual(result["equipped"][0]["moduleName"], "Energy Cannon")
         self.assertEqual(result["equipped"][1]["rarity"], "Ancestral")
-        self.assertEqual(result["equipped"][0]["effectLocked"], [True, False])\n        self.assertEqual(result["equipped"][0]["decodedEffects"][0]["label"], "Attack Speed")\n        self.assertEqual(result["equipped"][0]["decodedEffects"][0]["rarity"], "Ancestral")\n        self.assertTrue(result["equipped"][0]["decodedEffects"][0]["locked"])
+        self.assertEqual(result["equipped"][0]["effectLocked"], [True, False])
+        self.assertEqual(result["equipped"][0]["decodedEffects"][0]["label"], "Attack Speed")
+        self.assertEqual(result["equipped"][0]["decodedEffects"][0]["rarity"], "Ancestral")
+        self.assertTrue(result["equipped"][0]["decodedEffects"][0]["locked"])
 
     def test_assist_type_and_unique_effect_ladder(self):
         root = {"moduleEquipped": [], "inventory": [], "assistModuleSlots": [
