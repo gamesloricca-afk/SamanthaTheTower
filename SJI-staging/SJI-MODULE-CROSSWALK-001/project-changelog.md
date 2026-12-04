@@ -80,3 +80,20 @@ The separate `SJI-MODULE-CROSSWALK-001` decoder is not imported by this base rea
 - Matched save-substat unknown-effect tier/rarity fallback and targetSubstatId generation.
 - Matched SDK Effects null-to-zero normalization while retaining raw Effects source values.
 - Test sources updated; not executed.
+
+
+## 2026-12-04 — Authorized Module Effects parity implementation
+
+- Added a 73-row canonical substat chart snapshot from the pinned TowerSDK 0.14.1 source.
+- Ported SDK display-value formatting, including category aliasing, label alias, special Death Wave quantity values, exact rarity values, nearest canonical fallback, and benefit fallback.
+- Changed typed preview decoding to preserve eight positions, explicit Effect ID 0 empty records, null trailing positions, and positional lock state.
+- Added array-shape and lock-input diagnostics; retained original Effects and EffectLocked arrays. Extra source positions remain in raw arrays and are not silently lost.
+- Added integer-valued float Effect ID lookup parity.
+- Added a fully synthetic fixture, SDK decodeModuleSubstats() oracle generator, Python parity comparator, and regression tests.
+- Updated existing TestAccount SJI workflow configuration to run synthetic Module Effects tests/oracle. The existing player-save validation step was gated to pushes that explicitly add/modify player-save fixtures.
+- **Execution status: NOT RUN / PENDING.** No Module Effects SDK parity PASS is claimed yet.
+- No player-save fixtures were intentionally used in this task; no new branch/folder, backend, runtime integration, or other-branch changes.
+
+### Workflow isolation note
+
+The SJI staging workflow run 47365102313 included the existing Validate existing player saves (aggregate output only) step after a staging commit. This was unintended for this synthetic-only task. The step summary reported success; logs were not inspected and no assertion is made here about their detailed contents. The workflow condition has since been tightened so unrelated staging changes do not run player-save validation.
