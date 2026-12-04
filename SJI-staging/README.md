@@ -30,6 +30,7 @@ The supported ChatGPT-facing flow is:
 | **Python TowerSDK-compatible JSON reader prototype** | [SJI Python Parser 001](SJI-PYTHON-PARSER-001/README.md) |
 | **Typed Modules and Module Effects crosswalk** | [SJI Module Crosswalk 001](SJI-MODULE-CROSSWALK-001/README.md) |
 | **Labs and Workshop readable report contract** | [SJI Labs + Workshop Report 001](SJI-LABS-WORKSHOP-REPORT-001/README.md) |
+| **Labs and Workshop SDK-result adapter** | [SJI Labs + Workshop Adapter 001](SJI-LABS-WORKSHOP-ADAPTER-001/README.md) |
 | **Latest Module Effects audit and output contract** | [Module Effects Audit Findings](SJI-MODULE-CROSSWALK-001/MODULE-EFFECTS-AUDIT-2026-12-04.md) |
 | Current progress and workstream status | [Project Progress](project-progress.md) |
 | Latest checkpoint and next actions | [Project Checkpoint](project-checkpoint.md) |
@@ -81,6 +82,12 @@ Successful syntax parsing, structural checks, synthetic tests, or CI do not esta
 - Full Python/TowerSDK parity remains **NOT PROVEN**. The Python reader is a partial compatibility implementation; the typed Modules crosswalk remains separate and partial.
 - This capture is documentation-only. No implementation code, test source, fixtures, catalogs, or workflows were changed; no tests were run.
 
+
+## 2026-12-05 — Labs + Workshop adapter
+
+- Added [SJI-LABS-WORKSHOP-ADAPTER-001](SJI-LABS-WORKSHOP-ADAPTER-001/README.md), a narrow adapter from version-pinned TowerSDK extraction results into the existing report contract.
+- Synthetic adapter tests passed in GitHub Actions run 47387241595. The first attempt exposed and then corrected a sibling-module import path issue.
+- Adapter metadata is caller-supplied and is not proof of SDK execution. No player-save fixtures or ChatGPT runtime were used.
 
 ## 2026-12-05 — Labs + Workshop report contract
 
