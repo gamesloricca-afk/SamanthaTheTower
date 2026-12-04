@@ -1320,7 +1320,7 @@ The following structures remain part of V1.8:
 - Governance requirements.
 - Tournament ISm requirements from V1.6 Amendment 01.
 
-V1.7 is not intended to silently remove or weaken these requirements.
+V1.8 is not intended to silently remove or weaken these requirements.
 
 ---
 
