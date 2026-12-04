@@ -44,3 +44,12 @@ The typed decoder is maintained separately in `../SJI-MODULE-CROSSWALK-001/modul
 Static inspection found additional risks in the separate typed crosswalk and base parser: malformed Effect IDs can be collapsed to 0; Boolean values can be accepted as enum numbers; fractional enum and migrated-level values are floored; malformed lock values can become false; duplicate catalog keys can overwrite earlier rows; catalog metadata and required fields are not validated; Assist category duplicates are not diagnosed; short primary slot arrays lack a dedicated count warning; and BOM-prefixed str input is not normalized like bytes input.
 
 The base `build_report()` does not call `extract_modules()`, so typed Module Effects remain outside its CLI report. See the crosswalk audit and negative-test matrix for details. This is documentation/test-design status only; no parser, extractor, or test code was changed or executed.
+
+## 2026-12-04 — Authorized parity corrections
+
+- String input now strips a leading UTF-8 BOM consistently with the bytes path.
+- Numeric coercion now catches Python integer-to-float overflow and returns the SDK-compatible non-finite/null outcome rather than raising.
+- Added a type-aware JSON oracle comparator in parity_compare.py; Boolean and Number are no longer conflated, while finite integer/decimal JSON values compare as JavaScript Number values.
+- Updated parity_test.py to use the comparator for normalized root and Battle History comparisons.
+- Regression tests for the comparator and huge-integer coercion were added to the existing Modules test suite. They have NOT been executed in this session.
+- This remains a partial reader. No typed-domain expansion, report integration, workflow change, or runtime integration was made.
