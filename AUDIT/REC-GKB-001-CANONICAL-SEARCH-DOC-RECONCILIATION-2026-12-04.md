@@ -89,3 +89,20 @@ Project Owner review of the proposed wording. If approved, make only the three i
 - **CI:** push triggered runs `47279736928` (GRE Structural Metadata Inventory), `47279736930` (GKB Origin and SDK Compatibility), and `47279736999` (GKB PR Regression), all targeting final GKB HEAD. Their status was still IN_PROGRESS at this addendum; no pass is claimed here.
 - **Other scope:** no canonical claim, conflict, schema, adapter, workflow, test, path layout, PR, merge, or deployment was changed. Domain 17 conflicts remain open and source-attributed.
 - **Status at addendum time:** DOCUMENTATION CHANGES APPLIED / DIFF AND CONTENT VERIFIED / CI PENDING.
+
+
+
+### REC-GKB-001 — post-write CI and final verification (2026-12-04)
+
+- **Final GKB HEAD tested:** `e4197b3f04f34b5b347d15d292399f63cdd1e550`.
+- **Workflow results:**
+  - `47279736928` — Samantha - GRE Structural Metadata Inventory: SUCCESS.
+  - `47279736930` — Samantha - GKB Origin and SDK Compatibility Tests: SUCCESS.
+  - `47279736999` — Samantha - GKB PR Regression: SUCCESS.
+- **Regression detail:** `npm run validate:gkb` completed successfully; 49/49 declared `test:*` scripts reported PASSED. Canonical integrity audit covered 5,283 claims and reported 0 errors, 7,447 warnings, and 5,025 informational findings. Warnings/info are retained as findings, not represented as a clean/no-findings result.
+- **Known source-origin condition:** the generated SDK origin-schema report records `COMPLETED_WITH_CONFLICTS`, execution PASSED, schema validation FAILED for 70 origin-enum mismatches, with `otherErrorCount: 0` and `expectedOriginConflictsOnly: true`. The workflow itself succeeded; this existing SDK-origin compatibility condition is not caused or resolved by the documentation-only change and remains open.
+- **Diff re-verification:** GKB pre-write HEAD `415de816ba6576ff4477ffdc97abfe77b5e3bd97` to final HEAD `e4197b3f04f34b5b347d15d292399f63cdd1e550`: exactly three authorized documentation paths, no unrelated paths.
+- **No additional test edits:** `legacyEvidenceStatus` and `supersedesClaimIds` assertions remain a separate possible task and were not added.
+- **No canonical or source-conflict changes:** Domain 17 source claims/conflicts remain untouched and unresolved; no winner selected.
+- **Status:** REC-GKB-001 DOCUMENTATION CORRECTION COMPLETE; CI SUCCESS WITH THE ABOVE RECORDED EXISTING WARNINGS/ORIGIN CONFLICT CONDITION.
+- **AUDIT pre-closure HEAD:** `e0e2a7bc5c59e8151df233cb581ab79e710f4df1`.
