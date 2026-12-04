@@ -469,3 +469,8 @@ All seven intended AUDIT paths were re-fetched. The preflight-to-pre-closure com
 ## 2026-12-04 — REC-GKB-001 canonical-search documentation recheck
 
 Focused read-only recheck at GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` confirmed that `canonical-search.mjs` uses `...record` and the existing test verifies preservation of `sourceRecord`, nested unknown source data, and an unknown top-level field. Three GKB documentation passages still claim these fields are omitted. A scoped correction proposal is recorded in `AUDIT/REC-GKB-001-CANONICAL-SEARCH-DOC-RECONCILIATION-2026-12-04.md`. No GKB files or tests were changed; no tests/CI were run. Awaiting explicit Owner approval before GKB edits.
+
+
+## 2026-12-04 — REC-GKB-002 Phase 1 static dependency/path audit
+
+Added `AUDIT/REC-GKB-002-DEPENDENCY-PATH-AUDIT-2026-12-04.md`. Reconciled the current GKB tree against the architecture-map path inventory; inspected adapter, schema, test, runtime, package, workflow, staging, report, and canonical cross-record dependencies. Current-head GKB PR Regression run `47068251218` passed all 49 package tests; canonical integrity audit reported 0 errors and 0 unresolved references across 5,283 claims, alongside 7,447 warnings and 5,025 informational findings. Identified a root README case-only duplicate, an unmapped `GKB2/README.MD` artifact, and stale documentation metadata/baseline. No GKB changes or migrations performed. External-consumer scan and final migration register remain open.
