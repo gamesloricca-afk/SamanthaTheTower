@@ -107,3 +107,12 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - [x] Added synthetic duplicate/schema/count regression cases.
 - [ ] Execute catalog tests and pinned SDK drift comparison.
 - Validation: not run; no catalog content was regenerated or changed.
+
+## 2026-12-04 — Migration and unknown-effect refinements
+
+- [x] Corrected migrated-level coercion order: absent migration flag requires raw numeric safe integer; present/true flag applies SDK numeric coercion before safe-integer validation.
+- [x] Added string-coercion boundary tests for migrated primary and Assist levels.
+- [x] Corrected unknown-effect save-substat projection: tier Unknown, rarity Common, fallback targetSubstatId generated from label.
+- [x] Corrected Effects normalization to SDK null-to-zero while preserving effectsRaw.
+- [ ] Execute updated tests and pinned SDK oracle checks.
+- Validation remains NOT RUN.
