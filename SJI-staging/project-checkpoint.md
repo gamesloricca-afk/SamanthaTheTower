@@ -141,3 +141,11 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **Main reported mismatches:** numeric flooring, Assist upgrade validation, primary/Assist migration semantics, and Module Effects output contract.
 - **Validation gaps:** type-aware comparator, huge integer overflow, BOM handling, Module Extractor test CI coverage, and no executed Python-vs-SDK oracle.
 - **No code/workflow/test changes or test execution.** Full parity remains NOT PROVEN.
+
+## 2026-12-04 — Authorized P0 correction checkpoint
+
+- Work is confined to existing SJI-PYTHON-PARSER-001, SJI-MODULE-CROSSWALK-001, and SJI-SDK-PARITY-AUDIT-001 folders on TestAccount.
+- P0 corrections cover numeric preservation, Assist upgrade validation, primary/Assist safe-integer migration, huge-integer handling, BOM normalization, and type-aware SDK oracle comparison.
+- Synthetic regression tests were added but NOT RUN.
+- No workflow, player-specific data, ChatGPT runtime integration, or non-TestAccount branch was changed.
+- Full TowerSDK parity remains NOT PROVEN.
