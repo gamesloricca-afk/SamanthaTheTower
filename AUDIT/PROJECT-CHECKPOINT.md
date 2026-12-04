@@ -1122,3 +1122,9 @@ No separate `AUDIT/PROJECT-BACKLOG.md` exists at the checked path; pending work 
 - Compatibility note: schemaVersion/policyVersion remain 2.0.0 while decision-bearing provenance requirements are stricter; future request producers must be migrated and contract-versioning reviewed before integration.
 - No GKB/SJI/REL/TestAccount code, workflow, canonical/player data, PR or merge changed. No real player JSON used. SDE remains NOT INTEGRATED; Samantha NOT OPERATIONAL.
 - **Next:** migrate and validate any future request producer before integration; separately decide contract versioning and Low-confidence policy; continue synthetic ChatGPT-native acceptance scenarios.
+
+
+## 2026-12-04 — Cross-branch README alignment and SOP v1.8 review candidate
+
+Owner authorization received for README alignment across all seven branches and publication of the SOP v1.8 review candidate. Root READMEs now reflect the six functional branches (GKB, SDE, SJI, SOP, TestAccount, AUDIT) and `main` as integration/mainline only. Local documentation was aligned where it described obsolete module ownership or implied a separate runtime/backend. GRE is described as a method; REL as a capability; Context Assembly as ChatGPT-native logical coordination. Third-party TheTowerSDK upstream README files were preserved verbatim. No new branch or folder, code, schema, canonical/player data, workflow, API, server, deployment, PR, or merge was changed. SOP v1.8 is a Draft review candidate; v1.7 remains unchanged. Documentation-only; no code tests/CI run.
+
