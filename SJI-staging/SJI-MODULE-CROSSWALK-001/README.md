@@ -78,3 +78,10 @@ No actual player JSON is included. Use synthetic fixtures only. No backend, serv
 - [ ] Execute synthetic tests and compare with TowerSDK 0.14.1 oracle.
 
 **Status:** audit documentation updated; implementation and test execution remain pending. No parity claim.
+
+
+## Expanded validation audit and negative-test plan — 2026-12-04
+
+The deeper static audit records risks in enum coercion, malformed Effect ID fallback to 0, malformed lock fallback to false, duplicate catalog keys, missing catalog metadata validation, duplicate Assist categories, missing primary-slot count diagnostics, migrated fractional levels, and BOM handling for string input. The base parser report still does not invoke the typed crosswalk.
+
+The named synthetic test plan is [NEGATIVE-TEST-MATRIX-2026-12-04.md](NEGATIVE-TEST-MATRIX-2026-12-04.md). It separates malformed values from legitimate zero/empty/false values and marks SDK-dependent expectations as requiring a TowerSDK 0.14.1 oracle. Cases are planned only; they have not been run.
