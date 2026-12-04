@@ -29,3 +29,11 @@ Run `npm test` and `npm run validate:players` under Node.js 20+. Record actual c
 - Discrepancies use `PLAYER_DECLARED_JSON_DISCREPANCY`; SJI does not judge which source is factually correct.
 - Re-declarations append correction events to `correction_history`.
 - New regression tests cover conflict precedence, JSON-absent fields, and declaration updates. Native Node.js execution is still required before calling these tests passed.
+
+
+## GitHub Actions installation checkpoint — 2026-12-04
+- Authorized workflow created at `.github/workflows/sji-staging-tests.yml` on `TestAccount`.
+- Workflow provisions Node.js 20 and executes `npm test` plus `npm run validate:players`.
+- It runs for relevant pushes and pull requests targeting `TestAccount`, and supports manual dispatch.
+- The workflow file is outside the SJI folder only because GitHub requires that location; no other branch was changed.
+- Workflow execution is pending; no CI pass is claimed until GitHub reports a completed successful run.
