@@ -63,3 +63,12 @@ Successful syntax parsing, structural checks, synthetic tests, or CI do not esta
 - Recorded the positional eight-slot/lock-array requirements, Effect ID 0 empty-slot behavior, catalog-derived fields, known decoder gaps, and proposed output contract.
 - Per-player module configurations and save-specific values are intentionally excluded from repository documentation.
 - Documentation-only capture; no parser/extractor code, tests, workflows, or other branches changed.
+
+
+## 2026-12-04 — Module Effects follow-up audit
+
+- Clarified that catalog-backed Module Effects decoding already exists in `SJI-MODULE-CROSSWALK-001/module_extractor.py`; the base Python reader remains raw-observation-only.
+- Recorded additional static-audit findings: `build_report()` does not invoke `extract_modules()`; the base CLI therefore does not include typed Module Effects output. The crosswalk remains a separate implementation.
+- Recorded validation risks in the existing parser helpers: `_enum_number()` uses `math.floor()`, which may coerce malformed fractional values; `_boolean()` maps numeric values other than 1 to false, potentially masking malformed lock data.
+- Remaining crosswalk work: preserve all eight effect positions including ID 0, validate effect/lock array lengths and types, emit per-slot diagnostics, resolve display formatting and target-substat IDs, then integrate only after a separately approved scope.
+- Test gaps and proposed sequence are recorded in the crosswalk audit note. No code, tests, fixtures, workflows, or other branches changed in this documentation update. Test execution and SDK oracle parity remain unverified.
