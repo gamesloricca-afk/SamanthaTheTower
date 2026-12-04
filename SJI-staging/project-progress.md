@@ -60,7 +60,6 @@ The approved target flow is **player JSON upload → TowerSDK ingestion/extracti
 
 **Documentation update only:** no parser source, SDK adapter, workflow, fixture, account save, or other branch was changed in this navigation update.
 
-
 ## 2026-12-04 — TowerSDK runtime executed against four existing fixtures
 
 - GitHub Actions run [47302212749](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47302212749) completed with overall conclusion `success`.
@@ -72,7 +71,6 @@ The approved target flow is **player JSON upload → TowerSDK ingestion/extracti
 - The older SDK graph/export compatibility validator still reports 17 passed, 1 failed, and 1 warning due to an origin/schema mismatch (`game` is observed but absent from the schema enum). That legacy check is advisory and did not block the new fixture runtime test; its failure is not represented as a pass.
 - **Evidence boundary:** TowerSDK has now genuinely executed against these four repository fixtures in GitHub Actions. This does not provide a TowerSDK runtime inside ChatGPT, does not prove the live upload-to-Samantha flow, does not establish semantic correctness of extracted game data, and does not change Player-Declared Authority.
 - No fixture, player JSON, parser, or other branch was modified. No new branch or folder was created.
-
 
 ## 2026-12-04 — SJI-BROWSER-TEST-003 progress
 
@@ -90,7 +88,6 @@ The approved target flow is **player JSON upload → TowerSDK ingestion/extracti
 
 **Evidence:** dependency install and browser-target bundle build passed in run 47320642377. Chromium installation and runtime assertions were still in progress at this checkpoint.
 
-
 ## 2026-12-04 — SJI-BROWSER-TEST-003 final status
 
 | Workstream | Status | Evidence |
@@ -107,7 +104,6 @@ The approved target flow is **player JSON upload → TowerSDK ingestion/extracti
 
 Artifact: `SJI-browser-public-api-test-003`, ID `15833810494`.
 
-
 ## 2026-12-04 — SJI-PYTHON-PARSER-001 initial progress
 
 | Workstream | Status | Notes |
@@ -122,3 +118,18 @@ Artifact: `SJI-browser-public-api-test-003`, ID `15833810494`.
 | Typed seven-extractor parity | NOT IMPLEMENTED | Catalog-dependent port remains incomplete |
 
 **Privacy/scope:** synthetic-only; personal-looking fixtures not read; no architecture expansion or changes outside TestAccount/SJI-staging.
+
+## 2026-12-04 — Module Effects audit status
+
+| Workstream | Status | Notes |
+|---|---|---|
+| Base Python reader Module Effects | NOT IMPLEMENTED | Raw observation only |
+| Separate typed Modules crosswalk | PARTIAL IMPLEMENTATION | Known Effect IDs map to label/category/rarity/benefit/cluster and positional lock |
+| Eight-slot shape validation | PENDING | Must diagnose short/long arrays |
+| Explicit empty-slot typed records | PENDING | Raw zero retained; decoded output currently skips ID 0 |
+| Display-value formatting | PENDING | Numeric benefit exists; SDK-equivalent display formatting not verified |
+| Target-substat IDs | PENDING | Not established |
+| SDK oracle parity for Module Effects | NOT RUN | No parity claim |
+| ChatGPT upload runtime | NOT TESTED | Separate operational gate remains |
+
+The proposed output contract and requirement matrix are in `SJI-MODULE-CROSSWALK-001/MODULE-EFFECTS-AUDIT-2026-12-04.md`. Player-specific values are not stored in this repository.
