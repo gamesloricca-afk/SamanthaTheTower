@@ -471,3 +471,14 @@ TestAccount now points to archive-anchor commit `527b9e8811d6e55b49737956e78c460
 - Next: manual deletion by Project Owner, followed by branch inventory verification.
 
 Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
+
+## 2026-12-04 — REL runtime caller and snapshot freshness
+
+- **Task ID:** `REL-CHATGPT-RUNTIME-CALLER-2026-12-04`.
+- **Completed:** revision-aware Node caller on TestAccount; GKB HEAD resolution is required on every invocation; exact loader revision is checked; snapshot refreshes on SHA change, 5-minute default TTL expiry, or explicit refresh; fail-closed on missing/mismatched revision or loader errors.
+- **Files:** `REL/staging/rel-runtime-caller.mjs`, `rel-runtime-caller.test.mjs`, `CHATGPT-GITHUB-PLUGIN-RUNTIME-CONTRACT.md`, updated `package.json`, `README.md`, and `relationship-gkb-integration.mjs`.
+- **First CI:** run `47246068457` SUCCESS; 17 unit tests + 3 actual-GKB adapter integration tests passed. Added one additional runtime-caller integration test against the actual GKB canonical-search module; second run `47246206622` is pending final verification.
+- **Critical distinction:** Node caller is implemented, but direct execution from the ChatGPT GitHub plugin is not demonstrated. Available connector operations read/search repository data; they do not expose Node module execution or a mounted GKB filesystem. Snapshot cache is process-local, not cross-turn ChatGPT state.
+- **Status:** PARTIAL — Node reference caller implemented; latest CI pending; direct ChatGPT plugin invocation BLOCKED/UNVERIFIED.
+- **Next:** verify second CI run, then inspect/establish a supported custom execution bridge for the intended GPT. No GKB writes, merge, deployment, or production configuration changes.
+- **Report:** `AUDIT/REL-CHATGPT-RUNTIME-CALLER-2026-12-04.md`.
