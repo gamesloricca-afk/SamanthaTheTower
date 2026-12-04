@@ -75,3 +75,12 @@ Successful syntax parsing, structural checks, synthetic tests, or CI do not esta
 - Compares `decodeSaveFile`, `decodeInflatedSave`, and `readToolExportJson`, plus seven extractor outputs.
 - CI execution is pending; this is not evidence of a passing test or ChatGPT upload runtime.
 - No fork, backend, API, MCP server, database, object storage, personal save data, or branch outside TestAccount was added.
+
+
+## 2026-12-04 — SJI-BROWSER-TEST-003 validation result
+
+- Successful direct public browser API test: [GitHub Actions run 47320848430](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47320848430).
+- `thetowersdk@0.14.1` public decoder and save extractor subpaths bundled successfully for browser; Chromium execution passed.
+- Decoder root parity and all seven extractor outputs matched on synthetic data; malformed and unsupported binary/private-save inputs were rejected.
+- Artifact `SJI-browser-public-api-test-003`, ID `15833810494`.
+- This confirms the upstream browser decoder is usable in the tested browser build; it does not confirm ChatGPT upload runtime or semantic game-version compatibility. No fork is required for the tested browser-decoding need.
