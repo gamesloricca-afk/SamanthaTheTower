@@ -8,6 +8,19 @@ import { runPlayerSaveValidation } from "./sji-validation-runner.mjs";
 const require = createRequire(import.meta.url);
 const { STATUS, FIELD_STATE, parseAccountJson, createManualUap, mergeHybrid } = require("../src/sji.js");
 
+function firstLeaf(node, prefix = "") {
+  for (const [key, value] of Object.entries(node)) {
+    const path = prefix ? `${prefix}.${key}` : key;
+    if (value !== null && typeof value === "object" && !Array.isArray(value)) {
+      const nested = firstLeaf(value, path);
+      if (nested) return nested;
+    } else {
+      return { path, value };
+    }
+  }
+  return null;
+}
+
 test("four existing player saves satisfy the current structural contract", async () => {
   const results = await runPlayerSaveValidation();
   assert.equal(results.length, 4);
@@ -42,15 +55,15 @@ test("player declaration is the decision value when it differs from JSON", async
   const fixturePath = fileURLToPath(new URL("../../fixtures/player-saves/loricca.json", import.meta.url));
   const raw = await readFile(fixturePath, "utf8");
   const parsed = parseAccountJson(raw);
-  const field = Object.keys(parsed.uap.workshop)[0];
-  assert.ok(field, "fixture must map at least one workshop field");
-  const jsonObservedValue = parsed.uap.workshop[field];
-  const fieldPath = `workshop.${field}`;
+  const leaf = firstLeaf(parsed.uap.workshop, "workshop");
+  assert.ok(leaf, "fixture must map at least one workshop leaf field");
+  const fieldPath = leaf.path;
+  const jsonObservedValue = leaf.value;
   const playerDeclaredValue = "__synthetic_player_declaration__";
   const merged = mergeHybrid(parsed, { [fieldPath]: { value: playerDeclaredValue, observedAt: "2026-12-04T00:00:00.000Z" } });
   assert.equal(merged.status, STATUS.PARTIALLY_AVAILABLE);
   assert.deepEqual(merged.discrepancies.map((item) => item.path), [fieldPath]);
-  assert.equal(merged.uap.workshop[field], playerDeclaredValue);
+  assert.equal(fieldPath.split(".").reduce((node, key) => node[key], merged.uap), playerDeclaredValue);
   assert.equal(merged.uap.provenance[fieldPath].decisionSource, "PLAYER_DECLARATION");
   assert.equal(merged.uap.provenance[fieldPath].fieldState, FIELD_STATE.PLAYER_DECLARED_JSON_DISCREPANCY);
   assert.deepEqual(merged.uap.provenance[fieldPath].jsonObservedValue, jsonObservedValue);
@@ -72,12 +85,13 @@ test("manual declaration fills a field absent from JSON and remains authoritativ
 test("latest player declaration replaces the prior decision value and records correction history", async () => {
   const fixturePath = fileURLToPath(new URL("../../fixtures/player-saves/loricca.json", import.meta.url));
   const parsed = parseAccountJson(await readFile(fixturePath, "utf8"));
-  const field = Object.keys(parsed.uap.workshop)[0];
-  const path = `workshop.${field}`;
+  const leaf = firstLeaf(parsed.uap.workshop, "workshop");
+  assert.ok(leaf, "fixture must map at least one workshop leaf field");
+  const path = leaf.path;
   const first = mergeHybrid(parsed, { [path]: { value: 200 } });
   const second = mergeHybrid(first, { [path]: { value: 250, observedAt: "2026-12-04T00:05:00.000Z" } });
-  assert.equal(second.uap.workshop[field], 250);
-  assert.equal(second.uap.provenance[path].jsonObservedValue, parsed.uap.workshop[field]);
+  assert.equal(path.split(".").reduce((node, key) => node[key], second.uap), 250);
+  assert.equal(second.uap.provenance[path].jsonObservedValue, leaf.value);
   assert.equal(second.uap.provenance[path].playerDeclaredValue, 250);
   assert.equal(second.uap.correction_history.length, 1);
   assert.equal(second.uap.correction_history[0].previousPlayerDeclaration, 200);
