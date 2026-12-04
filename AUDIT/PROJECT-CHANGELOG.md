@@ -303,3 +303,12 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Added freshness guard for explicit current/latest questions or stale/contradicted repository evidence.
 - Reaffirmed that GKB is unchanged, REL is not a web crawler, and external findings are not automatically written to canonical knowledge.
 - Documentation-only change on AUDIT. No implementation, configuration, tests, CI, non-AUDIT branches, PR, merge, or deployment changed. Runtime/tool availability and end-to-end behavior remain unverified.
+
+## 2026-12-04 — REL Staging moved into TestAccount
+
+- Added REL staging traversal core, contract tests, isolated Node package, and dedicated GitHub Actions workflow on `TestAccount`.
+- Added staging README documenting the read-only provider interface and the absence of live GKB integration.
+- Corrected missing-reference attribution and conflict-member missing-reference reporting.
+- Adopted MasterPrompt depth default 3 (hard max 3) and max 50 claims including seeds; older depth-1 documentation is stale.
+- Initial CI run `47243828685` succeeded; subsequent validation for corrected/latest commits was pending at the time of report.
+- Full audit: `AUDIT/REL-STAGING-IMPLEMENTATION-2026-12-04.md`.
