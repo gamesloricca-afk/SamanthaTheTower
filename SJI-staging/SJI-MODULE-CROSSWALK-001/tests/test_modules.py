@@ -123,6 +123,16 @@ class ModuleExtractorTests(unittest.TestCase):
         self.assertEqual(primary["effects"], [6.8])
         self.assertTrue(any("unknown type 1.8" in warning for warning in result["warnings"]))
 
+    def test_malformed_effect_does_not_become_empty_or_crash_inventory(self):
+        root = {"moduleEquipped": [], "assistModuleSlots": [],
+                "moduleCannonShards": 1,
+                "inventory": [{"infoIndex": 51, "currentRarity": 10,
+                               "level": 0, "effects": ["not-a-number"]}]}
+        result = extract_modules(root)
+        observation = result["inventoryObservations"][0]
+        self.assertEqual(observation["effects"], [None])
+        self.assertFalse(observation["sdkOwnedItemEligible"])
+
     def test_assist_upgrade_requires_raw_number_integer_in_range(self):
         def decode(value):
             root = {"moduleEquipped": [], "inventory": [], "assistModuleSlots": [
