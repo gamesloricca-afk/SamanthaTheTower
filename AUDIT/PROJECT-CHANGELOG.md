@@ -294,3 +294,12 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - **Evidence boundary:** all 24 tests use synthetic fixtures and pinned schema snapshots. REL checks validate returned graph invariants, not the live traversal algorithm. No live SJI/GKB/REL/SDE adapters, Runtime orchestration, cross-module integration, E2E or production deployment were executed.
 - **Status:** CTEST-002 COMPLETED — STAGING CONTRACT CORRECTIONS CI VERIFIED. Samantha remains **NOT OPERATIONAL**.
 - **Next:** Project Owner review of the corrected contract semantics; any live adapter/Runtime work requires its own implementation scope and explicit authorization.
+
+
+## 2026-12-04 — AUDIT-REPO-FIRST-EXT-SEARCH-2026-12-04
+
+- Recorded the user's clarified target environment: Samantha runs in ChatGPT with Git/GitHub plugin-based repository access.
+- Recorded the simplified query policy: repository/GKB first; answer from repository if relevant and sufficient; automatically search external websites when missing or partial; use ChatGPT web search/browsing for ordinary websites and Git/GitHub search/read for Git-hosted sources.
+- Added freshness guard for explicit current/latest questions or stale/contradicted repository evidence.
+- Reaffirmed that GKB is unchanged, REL is not a web crawler, and external findings are not automatically written to canonical knowledge.
+- Documentation-only change on AUDIT. No implementation, configuration, tests, CI, non-AUDIT branches, PR, merge, or deployment changed. Runtime/tool availability and end-to-end behavior remain unverified.
