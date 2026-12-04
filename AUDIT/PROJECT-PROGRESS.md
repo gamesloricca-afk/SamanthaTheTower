@@ -1037,3 +1037,16 @@ Owner authorization received for README alignment across all seven branches and 
 - Only compatible coordination path under the approved architecture is ChatGPT-native reasoning over available inputs, clearly distinguished from executing repository Node code. Whether that reasoning counts as logical SDE execution needs explicit Owner decision.
 - No non-AUDIT changes and no tests/CI run in this task.
 - Full report: `AUDIT/SDE-CHATGPT-NATIVE-HANDOFF-READINESS-AUDIT-2026-12-04.md`.
+
+
+## 2026-12-05 — SAMANTHA-USER-OPERATING-MODES-001 — AUDIT documentation alignment
+
+- **Recorded:** 2026-12-05 WIB; exact minute not captured.
+- **Authorization:** Project Owner approved the exact AUDIT-only document scope.
+- **Pre-write AUDIT HEAD:** efa7e0e02cddc6ff77e4660324ff469cdca53a64. MasterPrompt blob 13baf42d6679127b06f9f94e4ccd41e96bb5fae7 was re-fetched in full (851 lines / 29,716 characters).
+- **Refreshed branch heads at closeout review:** AUDIT fd61d8f1a957f1271501887f4be476defae65606 before tracking updates; TestAccount 43d917067ec93295636e01a696d1a47a2a871108; GKB 71790b472e5865f2a81cb91318d3296202613d2b; SJI cc87bc078dc250b456cddef898664c8b34db5eb0; SDE db9b0c3824fab7d65005085da2f4637d7d262ddd.
+- **Changed paths already committed:** new AUDIT/SAMANTHA-USER-OPERATING-MODES-AND-JSON-TO-UAP-DESIGN-2026-12-05.md (commit 854dec3f021c024818d344769045d0280c0a0900); AUDIT/MasterPrompt.md (942133ea5ff8cb57b79db7cb5a31408decb7e311); distribution UX document (9036b36a6434f39f8425053fd4ffbe4feb573430); historical backend proposal marked superseded (fd61d8f1a957f1271501887f4be476defae65606).
+- **Diff verification:** AUDIT comparison from pre-write HEAD to fd61d8f1 shows exactly four paths, 4 commits ahead / 0 behind, no other changed path.
+- **TestAccount movement:** since prior inspected HEAD d9d3f45db9b04d701c631acd8fdc6ce8711d1662, branch advanced 14 commits across nine SJI Labs/Workshop adapter and workflow paths. Latest SJI Staging Tests run 47388264984 succeeded. Earlier Python adapter run 47387146658 failed at Labs/Workshop synthetic unit tests; the later successful run is a separate workflow and does not retroactively change that failed run or prove JSON-to-UAP acceptance.
+- **Status:** AUDIT design/documentation alignment in progress/completed subject to post-write verification. No non-AUDIT writes and no implementation changes.
+- **Outstanding:** verify all modified documents and final AUDIT HEAD; run no code CI because scope is documentation-only. UO-01..UO-10 end-to-end tests remain not verified. Samantha remains NOT OPERATIONAL.
