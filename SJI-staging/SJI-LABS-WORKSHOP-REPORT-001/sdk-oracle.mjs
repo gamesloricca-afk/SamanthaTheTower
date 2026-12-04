@@ -59,6 +59,8 @@ if (!Array.isArray(workshop.presets) || !workshop.active) {
 
 await writeFile(output, JSON.stringify({
   sdkVersion: "0.14.1",
+  sdkCommit: "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+  producer: "TowerSDK.readLabsFromSaveRoot+readWorkshopFromSaveRoot",
   fixtureKind: "synthetic-in-memory-save-root",
   labs,
   workshop,
