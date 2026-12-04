@@ -731,3 +731,12 @@ Owner authorization received for README alignment across all seven branches and 
 - CI run `47373404656`: SUCCESS, 26/26 passed.
 - Audit report: `AUDIT/REC-INT-001-V3-STAGING-MIGRATION-2026-12-04.md`.
 - Scope boundary: no live module integration or operational acceptance is established.
+
+
+## 2026-12-04 — REC-INT-001 v3 semantic provenance correction
+
+- Registered existing synthetic account provenance ref `fixture:sji:001` in the v3 request evidence manifest as SJI-owned and `unverified`; preserved account fact state UNKNOWN.
+- Added a test asserting the fact provenance ref resolves to the registered source and that owner/status declarations match.
+- Updated REC-INT-001 README section 17 to document the registration.
+- Final TestAccount HEAD: `8b700a6d8d81bc5d3ad477015827c725269f8ce7`.
+- Final CI run `47374126356`: SUCCESS, 26/26 passed. This is the final acceptance run and supersedes run `47373404656`.
