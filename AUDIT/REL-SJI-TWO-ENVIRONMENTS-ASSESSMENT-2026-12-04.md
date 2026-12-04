@@ -1,0 +1,156 @@
+# REL and SJI Assessment Under the ChatGPT + GitHub Architecture
+
+**Task ID:** `SAM-REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04`  
+**Date:** 2026-12-04 (WIB; exact connector operation timestamp is not exposed)  
+**Repository:** `gamesloricca-afk/SamanthaTheTower`  
+**Reporting branch:** `AUDIT`  
+**Status:** ASSESSMENT RECORDED / IMPLEMENTATION FOLLOW-UP BLOCKED BY POLICY AND PRIVACY DECISIONS  
+**Authorization:** Owner explicitly approved this AUDIT-only reporting update. No implementation or non-AUDIT write is included.
+
+## 1. Scope and preflight
+
+### Verified branch baselines
+
+| Branch | HEAD SHA |
+|---|---|
+| AUDIT (pre-write) | `c0c8db696f82b73cec8e3a70c5c431ea30b545ab` |
+| TestAccount | `831b4429fcfe6c5f37a343be4b655cefad2aa977` |
+| GKB | `370a6787a59e64b268652eaf836f643152d56ada` |
+| SJI | `cfebd473875a680b94a1164e8cd8b40531ae9c58` |
+
+The full `AUDIT/MasterPrompt.md` was fetched from branch `AUDIT` and read in full (851 lines; blob `13baf42d6679127b06f9f94e4ccd41e96bb5fae7`). The controlling architecture is exactly ChatGPT + GitHub. No third environment, hosted backend, API server, cloud function, managed database/object store, or independent runtime may be proposed or deployed. GitHub Actions are repository CI only. Repository code is not thereby executable in ChatGPT.
+
+The current AUDIT tip was resolved using the GitHub branch ref and matched the previously recorded SHA `c0c8db696f82b73cec8e3a70c5c431ea30b545ab`; no intervening AUDIT commit was found. Existing project checkpoint, progress, changelog, decision log, REL reports, SJI protocol, SJI staging docs, parser, registry, test report, and relevant branch comparisons were reviewed.
+
+### Changes since the previous audit
+
+- `TestAccount` advanced from `1a13e4f517f732306bcffe6b1305e9d729bc9c25` to `831b4429fcfe6c5f37a343be4b655cefad2aa977`: 1 commit, 1 added file only — `SJI-staging/SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md` (228 lines).
+- A wider comparison from REL-tested SHA `f5cf9d634a7186cf348a94d511f77db4b6625ea3` to current TestAccount HEAD shows SJI-only changes: SJI workflow, SJI staging README/checkpoint/progress/changelog, SJI integration tests, SDK sidecar, test report, parser, and the new ChatGPT-native design. No REL source or REL workflow path changed.
+- GKB and SJI branch HEADs match the previously verified baselines above.
+- The new ChatGPT-native SJI design is explicitly a draft for review, not an approved implementation or operational acceptance.
+
+## 2. REL — relationship retrieval and traversal
+
+**Status: STAGING IMPLEMENTED / CI VERIFIED / CHATGPT-NATIVE INVOCATION NOT ESTABLISHED.**
+
+### Verified facts
+
+- The REL traversal core and Node caller exist on `TestAccount`, including bounded multi-seed traversal, incoming/outgoing/both direction, depth and result limits, deduplication, cycle protection, provenance, conflict groups, missing-target reporting, and truncation reporting.
+- Workflow `47284690991` completed SUCCESS on the exact REL-tested TestAccount commit `f5cf9d634a7186cf348a94d511f77db4b6625ea3`: 31 unit tests and 4 GKB integration tests passed.
+- The integration tests use synthetic canonical records; they do not prove full-corpus performance or behavior across all 5,283 canonical GKB claim files.
+- The GKB provider is designed to read the canonical corpus. No dedicated relationship index was found in the reviewed GKB tree; incoming/bidirectional retrieval requires corpus-wide retrieval.
+- The runtime caller requires Node.js, a local Git clone/mirror, filesystem access, and a detached worktree. The available ChatGPT/GitHub connector has not demonstrated arbitrary Node module execution, a mounted checkout, or a persistent process/cache across turns.
+- The workflow's GKB source pin is `370a6787a59e64b268652eaf836f643152d56ada`, while the integration test fixture's revision metadata still refers to `e0edb39b562f510e51ba25f79dde5cca84fbf760`. This is a stale evidence-metadata mismatch to reconcile; it does not by itself prove traversal logic is defective.
+- The historical REL runtime API/server and host bootstrap are retained as staging artifacts only. The controlling two-environment decision prohibits deployment or use of a separately hosted service.
+
+### Assessment
+
+A manually assisted ChatGPT answer can follow selected, explicitly retrieved relationships when the source records are available. That is not equivalent to reliable full REL traversal. In particular, complete incoming/bidirectional discovery across the corpus cannot currently be claimed as an available ChatGPT-native operation.
+
+**Status boundary:** REL staging implementation and CI are verified at their exact tested commit; ChatGPT invocation, full-corpus traversal performance, and end-to-end REL-to-Samantha operation are not verified.
+
+## 3. SJI — account JSON and player context
+
+**Status: STAGING IMPLEMENTED / STRUCTURAL CI VERIFIED / SEMANTIC AND CHATGPT OPERATIONAL VALIDATION INCOMPLETE.**
+
+### Verified facts
+
+- The active staging parser is `TestAccount/SJI-staging/src/sji.js`; the SJI owner branch itself contains protocol/documentation only, not this parser implementation.
+- The version registry supports one exact tuple only: `ExportVersion=1`, `VersionNumber=1262`, `DataVersion=32`. Its support level is `STRUCTURAL_ONLY` and status is `STRUCTURALLY_VALIDATED_PENDING_RUNTIME_VALIDATION`.
+- The committed schema snapshot contains 437 root fields, 18 domains, 23 source groups, 38 array contracts, and 8 cross-reference rules.
+- The expanded native workflow run `47291256176` passed 10 integration tests and structurally processed four existing fixtures. The later workflow run `47291399309` was rechecked: its SJI Node.js 20 validation job and all steps completed SUCCESS. This CI evidence applies to the staging code and its automated checks, not a ChatGPT conversation or semantic game validation.
+- The four fixture outcomes are reported as `VALID_WITH_WARNINGS`; the registry authenticity/semantic status remains unverified. Some preset target collections are unavailable, so not every cross-reference/index check can be completed.
+- The new `SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md` is a draft. It correctly states that GitHub parser code is not automatically executable in ChatGPT and proposes a manual ChatGPT workflow with file reading and explicitly scoped checks.
+- ChatGPT may inspect a user-uploaded JSON and perform assisted analysis using available file/reasoning capabilities. Unless the actual parser is executed by a demonstrated tool, this must be labelled assisted/manual analysis, not official SJI parser validation.
+
+### Critical policy conflict — manual declaration authority
+
+- `SJI/SJI_PROTOCOL.md` section 6.2 requires preserving JSON and manual values, and says a manual value supersedes JSON only when the user explicitly says it is a newer correction. Otherwise, a material unresolved conflict must remain `CONFLICTED` and may require clarification.
+- The staging parser's `mergeHybrid()` currently makes the latest player declaration the downstream decision value automatically, including when no explicit newer-correction confirmation was given.
+- The new ChatGPT-native draft also says the latest player declaration is always the decision value.
+- These are materially different authority rules. The draft and current parser behavior must not be treated as approved changes to the protocol. A human Owner decision or separately authorized protocol/implementation alignment is required before SJI can claim consistent hybrid conflict handling.
+
+### Critical privacy/data-classification risk — public fixtures
+
+- Repository metadata confirms the official repository is public.
+- The TestAccount branch contains four files under `fixtures/player-saves/`; the earlier inventory measured approximately 2,028,142 bytes in total. The SJI-STAGING-002 README calls these existing saves sensitive test inputs and instructs aggregate-only output.
+- The SJI-staging README separately says no real player save/account-specific data is used by tests. These statements create a data-classification conflict.
+- **Unknown:** whether the four files are synthetic, anonymized, or genuine player saves. Their contents were not opened or reproduced during this audit.
+- If any are genuine player saves, their presence in a public repository may expose player-specific data and conflict with MasterPrompt privacy/data-governance rules.
+- No fixture was deleted, moved, rewritten, or copied. Do not inspect, redact, rewrite, or remove them as part of this report-only authorization. Owner must first confirm their classification; any remediation requires a separate explicit scope.
+
+## 4. ChatGPT + GitHub-only feasibility
+
+| Capability | Current evidence-based position |
+|---|---|
+| Answer general The Tower questions using available knowledge and sources | Supported by ordinary ChatGPT reasoning/retrieval, subject to source availability and uncertainty |
+| Read official GitHub docs and code | Supported to the extent the connected GitHub tools can retrieve the files |
+| Execute REL Node modules from GitHub inside ChatGPT | Not demonstrated; unsupported as an operational claim |
+| Perform full corpus incoming/bidirectional REL traversal | Not established with current ChatGPT/GitHub capabilities |
+| Read a user-uploaded account JSON and assist with analysis | Possible when file access and size/content permit; must disclose manual/assisted validation limits |
+| Execute the official SJI Node parser from GitHub inside ChatGPT | Not demonstrated; unsupported as an operational claim |
+| Claim automated SJI schema/semantic validation from a conversational inspection | Unsupported |
+| Use GitHub Actions as player-facing runtime or account-ingestion service | Prohibited by the controlling architecture |
+| Persist account context across sessions as a managed database | Not provided or guaranteed by the approved two-environment architecture |
+
+The product can still provide useful answers and account-aware assistance from the data actually available in the current ChatGPT context. It must not imply that the unavailable automated modules ran.
+
+## 5. Evidence classification
+
+### Verified Fact
+- Branch baselines and TestAccount change comparisons in section 1.
+- REL workflow `47284690991` passed 31 unit and 4 integration tests at its exact tested commit.
+- SJI workflow `47291399309` completed SUCCESS; the expanded SJI test report records 10 tests and four structural fixtures.
+- The SJI parser's `mergeHybrid()` writes the player declaration as the decision value automatically.
+- The SJI protocol requires explicit newer-correction confirmation before treating a manual value as a correction to JSON.
+- The repository is public and the four player-save fixture paths exist.
+
+### Source Claim
+- `SJI-staging/README.md` claims no real player-save/account-specific data is used by tests.
+- `SJI-STAGING-002/README.md` describes the existing player saves as sensitive test inputs.
+- The new ChatGPT-native operational design describes itself as a draft for review.
+
+### Inference
+- The two SJI authority rules can produce different downstream recommendations when JSON and manual observations disagree.
+- If a public fixture contains genuine player data, public exposure is a privacy/governance issue requiring prompt human review.
+
+### Assumption
+- None used to classify fixture contents or to declare semantic game compatibility.
+
+### Unknown
+- Whether the four player-save fixtures are synthetic, anonymized, or genuine.
+- Whether the exact version tuple is semantically compatible with the live game.
+- Whether ChatGPT can execute the repository's Node modules through any supported in-session tool.
+- Whether full-corpus REL retrieval is performant within ChatGPT-native constraints.
+
+### Conflict
+- SJI protocol versus parser and draft design on manual-vs-JSON authority.
+- SJI README versus SJI-STAGING-002 README on player-save fixture sensitivity/classification.
+
+### Unsupported
+- REL is callable from ChatGPT as a Node module.
+- SJI parser is callable from ChatGPT as a Node module.
+- SJI is semantically validated or fully compatible with current live-game saves.
+- Four public fixtures are safe to publish.
+- Samantha is operational or has passed end-to-end acceptance.
+
+## 6. Prioritized next actions
+
+| Priority | Action | Status / gate |
+|---|---|---|
+| P0 | Owner classifies the four public player-save fixtures as synthetic, anonymized, or genuine | BLOCKED on Owner confirmation; no content inspection or remediation authorized |
+| P1 | Resolve SJI manual/JSON authority rule against protocol section 6.2 | BLOCKED on Owner decision or separate scoped alignment approval |
+| P1 | Define a ChatGPT-native REL procedure using only retrievable records and honest limits | DESIGN REQUIRED; no Node runtime assumption |
+| P1 | Execute synthetic ChatGPT SJI interaction scenarios from the new draft and record exact outcomes | NOT YET RUN in ChatGPT |
+| P2 | Reconcile REL test fixture GKB revision metadata with the workflow pin | Separate TestAccount change authorization required |
+| P2 | Clarify SJI ownership/promotion status; keep current code in TestAccount staging | No promotion or merge authorized |
+
+No separate `AUDIT/PROJECT-BACKLOG.md` exists at the checked path; pending items are recorded in the project checkpoint and this report rather than inventing a new backlog file.
+
+## 7. Scope and validation
+
+- **Authorized and performed:** documentation-only report and project tracking updates on `AUDIT`.
+- **Not changed:** source code, tests, schemas, canonical GKB data, player-save fixtures, SJI branch, TestAccount branch, any non-AUDIT branch, workflows, permissions, connector/GPT settings, hosting, deployment, PR, or merge.
+- **Tests/CI for this AUDIT documentation update:** not applicable; no executable code, schema, or workflow is changed. Existing CI results above are historical evidence for their exact TestAccount commits only.
+- **Required post-write validation:** re-fetch every changed AUDIT file, compare pre-write and final AUDIT refs, confirm all changed paths are under `AUDIT/`, and verify final HEAD.
+- **Operational status:** Samantha remains NOT OPERATIONAL under MasterPrompt end-to-end acceptance criteria.
