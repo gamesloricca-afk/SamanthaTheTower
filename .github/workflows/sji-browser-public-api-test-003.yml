@@ -1,0 +1,53 @@
+name: SJI - Public Browser Decoder API Test 003
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - TestAccount
+    paths:
+      - ".github/workflows/sji-browser-public-api-test-003.yml"
+      - "SJI-staging/SJI-BROWSER-TEST-003/**"
+
+permissions:
+  contents: read
+
+jobs:
+  public-api-chromium-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout TestAccount
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - name: Install pinned SDK and browser-test dependencies
+        working-directory: SJI-staging/SJI-BROWSER-TEST-003
+        run: npm install --ignore-scripts --no-audit --no-fund --package-lock=false
+      - name: Build browser bundle from public SDK entry points
+        working-directory: SJI-staging/SJI-BROWSER-TEST-003
+        run: node build-public-api-bundle.mjs "$RUNNER_TEMP/sji-public-api-bundle"
+      - name: Install Chromium
+        working-directory: SJI-staging/SJI-BROWSER-TEST-003
+        run: npx playwright install --with-deps chromium
+      - name: Prepare static browser test page
+        run: cp SJI-staging/SJI-BROWSER-TEST-003/browser-test.html "$RUNNER_TEMP/sji-public-api-bundle/browser-test.html"
+      - name: Run direct public API tests in Chromium
+        working-directory: SJI-staging/SJI-BROWSER-TEST-003
+        env:
+          BUNDLE_DIR: ${{ runner.temp }}/sji-public-api-bundle
+          TEST_REPORT_DIR: ${{ runner.temp }}/sji-public-api-bundle
+        run: node browser-public-api-test.mjs
+      - name: Upload synthetic-only test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: SJI-browser-public-api-test-003
+          path: ${{ runner.temp }}/sji-public-api-bundle/
+          if-no-files-found: warn
+          retention-days: 14
