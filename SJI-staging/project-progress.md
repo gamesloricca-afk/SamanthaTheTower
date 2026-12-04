@@ -72,3 +72,20 @@ The approved target flow is **player JSON upload → TowerSDK ingestion/extracti
 - The older SDK graph/export compatibility validator still reports 17 passed, 1 failed, and 1 warning due to an origin/schema mismatch (`game` is observed but absent from the schema enum). That legacy check is advisory and did not block the new fixture runtime test; its failure is not represented as a pass.
 - **Evidence boundary:** TowerSDK has now genuinely executed against these four repository fixtures in GitHub Actions. This does not provide a TowerSDK runtime inside ChatGPT, does not prove the live upload-to-Samantha flow, does not establish semantic correctness of extracted game data, and does not change Player-Declared Authority.
 - No fixture, player JSON, parser, or other branch was modified. No new branch or folder was created.
+
+
+## 2026-12-04 — SJI-BROWSER-TEST-003 progress
+
+| Workstream | Status | Notes |
+|---|---|---|
+| Public decoder import | COMPLETE | `thetowersdk/save-decoder` resolved |
+| Public extractor imports | COMPLETE | `thetowersdk/save`; seven extractors bundled |
+| Exact SDK pin | COMPLETE | `thetowersdk@0.14.1` |
+| Browser ESM build | PASSED | esbuild browser target; no unresolved external imports |
+| Decoder/root parity | PENDING | Chromium step not yet completed |
+| Seven-extractor parity | PENDING | Chromium step not yet completed |
+| Real Chromium harness | IN PROGRESS | GitHub Actions run 47320642377 |
+| ChatGPT upload runtime | NOT TESTED | Outside scope |
+| Fork requirement | NOT INDICATED | Await browser test evidence |
+
+**Evidence:** dependency install and browser-target bundle build passed in run 47320642377. Chromium installation and runtime assertions were still in progress at this checkpoint.
