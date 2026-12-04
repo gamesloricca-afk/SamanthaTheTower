@@ -170,3 +170,11 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **Validation:** first run `47246068457` SUCCESS (17 unit + 3 integration tests); follow-up run `47246206622` includes an additional actual-GKB runtime-caller integration test and awaits terminal result at time of this decision entry.
 - **Status:** Node caller IMPLEMENTED in staging; direct plugin invocation NOT VERIFIED / BLOCKED. No GKB changes, merge, PR, deployment, or production configuration update. Samantha remains NOT OPERATIONAL.
 - **Report:** `AUDIT/REL-CHATGPT-RUNTIME-CALLER-2026-12-04.md`.
+
+### Final verification — REL-CHATGPT-RUNTIME-CALLER-2026-12-04
+
+- Final TestAccount HEAD: `0d884be1f02536ebfd01dbf5d3093fb734335526`.
+- CI run `47246206622`: SUCCESS; 17 unit tests + 4 integration tests passed.
+- Integration test invokes the runtime caller with the actual GKB canonical-search module at pinned GKB SHA `e0edb39b562f510e51ba25f79dde5cca84fbf760` and synthetic fixture records.
+- GKB HEAD unchanged; no canonical data or owner branch modified.
+- The authorized staging implementation is complete. Direct ChatGPT/GitHub plugin execution remains unverified because no supported execution bridge is demonstrated by the inspected GitHub connector actions. No production configuration was altered.
