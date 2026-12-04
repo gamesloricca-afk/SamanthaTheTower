@@ -1042,3 +1042,36 @@ The final scan observed independent Owner-authored commits on TestAccount (`9fc8
 - Recursive tree is not truncated and contains 28 files under `AUDIT/`.
 - Documentation-only change: no automated test or CI workflow was run because no code, schema, or workflow was changed. Post-write file re-fetch and Git compare verified the committed documentation paths and branch head.
 - No source code, canonical GKB data, account data, non-AUDIT branch, connector/GPT configuration, permission, hosting, deployment, PR, or merge was changed.
+
+
+## 2026-12-04 — REL/SJI assessment under ChatGPT + GitHub only
+
+**Task ID:** `SAM-REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04`  
+**Status:** ASSESSMENT RECORDED / FOLLOW-UP BLOCKED BY POLICY AND PRIVACY DECISIONS  
+**Report:** `AUDIT/REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04.md`
+
+### Verified branch baselines at pre-write
+
+- AUDIT: `c0c8db696f82b73cec8e3a70c5c431ea30b545ab`.
+- TestAccount: `831b4429fcfe6c5f37a343be4b655cefad2aa977`.
+- GKB: `370a6787a59e64b268652eaf836f643152d56ada`.
+- SJI: `cfebd473875a680b94a1164e8cd8b40531ae9c58`.
+- Full `AUDIT/MasterPrompt.md` re-read; blob `13baf42d6679127b06f9f94e4ccd41e96bb5fae7`.
+
+### New branch activity and module state
+
+- TestAccount advanced one commit from prior audit baseline `1a13e4f517f732306bcffe6b1305e9d729bc9c25` to `831b4429fcfe6c5f37a343be4b655cefad2aa977`. The only new path is the 228-line draft `SJI-staging/SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md`.
+- REL remains staging implemented / CI verified at exact tested SHA `f5cf9d634a7186cf348a94d511f77db4b6625ea3`, workflow `47284690991` (31 unit + 4 integration tests). No REL source/workflow path changed in the subsequent TestAccount compare. ChatGPT-native Node execution and full-corpus incoming/bidirectional traversal are not established.
+- SJI remains staging implemented / structural CI verified / semantic validation incomplete. Workflow `47291399309` latest job was rechecked SUCCESS; expanded report records 10 tests and four fixtures with structural warnings. This is not ChatGPT operational validation or semantic game compatibility.
+- The new SJI ChatGPT-native design is draft-only, not implementation approval.
+
+### Open blockers
+
+1. **P0 privacy/data classification:** four `TestAccount/fixtures/player-saves/` files exist in a public repository (earlier inventory approximately 2,028,142 bytes). Whether synthetic, anonymized, or genuine is UNKNOWN. README statements conflict. No fixture content was opened, and no fixture was changed. Await Owner classification.
+2. **P1 authority conflict:** `SJI/SJI_PROTOCOL.md` section 6.2 requires explicit confirmation before a manual value is treated as a newer correction to JSON; staging `mergeHybrid()` and the new draft automatically make the latest player declaration authoritative. Await Owner decision or separate scoped protocol/implementation alignment approval.
+3. **P1 REL ChatGPT-native design:** define bounded manual retrieval using only actual ChatGPT/GitHub capabilities; do not claim full corpus traversal.
+4. **P1 SJI ChatGPT scenarios:** synthetic manual conversation tests from the draft have not yet been run in ChatGPT.
+5. **P2 REL test metadata:** workflow pin is GKB `370a6787a59e64b268652eaf836f643152d56ada`, while test fixture revision metadata remains `e0edb39b562f510e51ba25f79dde5cca84fbf760`. Separate TestAccount authorization required to change.
+6. Keep SJI implementation in TestAccount staging; no promotion/merge authorized.
+
+No separate `AUDIT/PROJECT-BACKLOG.md` exists at the checked path; pending work is recorded here and in the assessment report. No code, fixture, schema, canonical data, SJI branch, TestAccount branch, non-AUDIT branch, workflow, permissions, connector settings, hosting, deployment, PR, or merge was changed by this task.
