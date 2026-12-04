@@ -102,3 +102,12 @@ See [Negative Test Matrix](NEGATIVE-TEST-MATRIX-2026-12-04.md), section 11, for 
 - Invalid effect observations no longer collapse to empty Effect ID 0; inventory eligibility safely ignores invalid effect values rather than raising during comparison.
 - Added synthetic regression cases for numeric preservation, Assist upgrade validation, both migration paths, huge integer handling, and comparator type distinctions.
 - Validation remains pending: these new tests and SDK oracle cases have NOT been executed. Full parity remains NOT PROVEN.
+
+## 2026-12-04 — Module Effects output contract follow-up
+
+- Added SDK-aligned known-effect metadata fields: rarityValue, moduleType, benefitType, and targetSubstatId.
+- Added the SDK unknown-effect fallback presentation: label "Unknown Effect {id}", rarity "Unknown", rarityValue 0, clusterIndex -1, benefitValue 0, and explicit diagnostic status.
+- targetSubstatId follows the pinned SDK slug form `{category}-{slugified-label}` for the current catalog labels.
+- The exact SDK `displayValue` formatter is NOT yet ported. It depends on the pinned canonical substat value chart and category aliases; the Python field is intentionally null and marked `KNOWN_EFFECT_DISPLAY_PENDING` rather than inventing a display string.
+- Added synthetic regression cases for known metadata and unknown-effect fallback. Tests have NOT been executed.
+- Decision: keep `build_report()` as the base reader's raw-observation report. The typed Modules crosswalk remains a separate explicit API; implicit report integration would blur the documented partial-reader boundary. This does not prevent a future separately authorized opt-in report adapter.
