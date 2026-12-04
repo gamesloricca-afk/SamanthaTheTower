@@ -119,7 +119,9 @@ def _snapshot(snapshot: dict[str, Any] | None) -> dict[str, Any]:
 def build_workshop_report(workshop: dict[str, Any]) -> dict[str, Any]:
     """Keep SDK active snapshot and each stored preset as distinct records."""
     meta = dict(workshop.get("meta") or {})
-    active = _snapshot(workshop.get("active"))
+    sdk_active = _snapshot(workshop.get("active"))
+    has_raw_active = "activeRaw" in workshop
+    active = _snapshot(workshop.get("activeRaw")) if has_raw_active else sdk_active
     presets = list(workshop.get("presets") or [])
     names = list(meta.get("presetNames") or [])
     current_index = meta.get("currentPreset", 0)
@@ -133,14 +135,17 @@ def build_workshop_report(workshop: dict[str, Any]) -> dict[str, Any]:
     return {
         "meta": meta,
         "active": active,
+        "sdkResolvedActive": sdk_active if has_raw_active else None,
+        "activeSnapshotSemantics": "RAW_SAVE_FIELDS" if has_raw_active else "SDK_ACTIVE_OUTPUT_MAY_INCLUDE_PRESET_FALLBACK",
         "presets": preset_rows,
         "activePresetIndex": current_index,
         "activePresetName": names[current_index] if isinstance(current_index, int)
             and 0 <= current_index < len(names) else None,
         "warnings": list(workshop.get("warnings") or []),
         "sourceSemantics": (
-            "Active and stored preset snapshots are preserved independently; "
-            "no implicit substitution or merge is performed."
+            "When activeRaw is supplied, raw active save fields and SDK-resolved active output "
+            "are both preserved separately. Without activeRaw, the SDK active output may already "
+            "contain its documented fallback from the selected stored preset."
         ),
     }
 
