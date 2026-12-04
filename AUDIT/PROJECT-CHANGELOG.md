@@ -378,3 +378,13 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - No source files, canonical GKB data, SJI account data, merge state, or CI configuration were changed by branch deletion.
 - PR/workflow/deployment/external references remain unknown; no new CI was run.
 - Detailed report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
+
+
+## 2026-12-04 — Samantha distribution and reader-first UX architecture
+
+- Added project-level architecture documentation for Reader, Developer, and Owner roles.
+- Defined the default Reader path as ChatGPT use without requiring personal Git/GitHub operations.
+- Defined optional Developer path using a user-owned fork or downloaded/cloned repository; user modifications do not affect official Samantha.
+- Recorded read-only official-source runtime, owner-controlled official contributions, graceful failure, complexity abstraction, and separate SJI user-data ownership.
+- Documented outstanding license, GitHub permission, ChatGPT sharing, runtime credential, and tenant-isolation gates.
+- AUDIT documentation-only change. No code, tests, CI, permissions, runtime, GPT/Project settings, canonical data, or non-AUDIT branches changed.
