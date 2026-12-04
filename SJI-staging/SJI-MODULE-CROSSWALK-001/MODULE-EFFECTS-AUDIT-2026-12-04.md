@@ -164,3 +164,15 @@ The eight-position cap is the behavior of SDK preview decoding decodeModuleSubst
 ### Workflow isolation disclosure
 
 A prior SJI staging workflow run 47365102313 included the existing aggregate player-save validation step after a staging change. This was unintended for the synthetic-only scope. The run summary showed that step completed successfully; its logs were not inspected. The workflow is now configured to run player-save validation only when a push explicitly adds or modifies a file under fixtures/player-saves/.
+
+
+## 14. Final synthetic oracle validation — 2026-12-04
+
+- Workflow [47367687993](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47367687993): SUCCESS.
+- Python crosswalk tests: 28 passed, 0 failed.
+- TowerSDK 0.14.1 decodeModuleSubstats() oracle: generated successfully.
+- Python-vs-SDK preview output: PASS across all four synthetic primary module categories and one synthetic Assist slot.
+- Covered eight-position shape, empty ID 0 positions, duplicate labels, unknown IDs, category mismatch, positional lock diagnostics, and canonical display values.
+- The workflow's player-save validation step was SKIPPED.
+
+**Disposition:** Module Effects preview decoding has synthetic parity with the pinned TowerSDK 0.14.1 decodeModuleSubstats() behavior for the fixture. This is not proof of parity for the full SDK save reader, actual player saves, other game versions, or ChatGPT upload/runtime execution. The base parser CLI remains raw-observation-only.
