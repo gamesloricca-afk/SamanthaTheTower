@@ -62,3 +62,20 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - [ ] Execute synthetic negative tests and compare SDK-dependent behavior with TowerSDK 0.14.1.
 
 **Evidence:** source review only. No tests were run and no implementation code was changed.
+
+## 2026-12-04 — Direct SDK comparison progress
+
+- [x] Compared Python `_read_item()` numeric conversions with SDK `readSaveModuleItem()`.
+- [x] Confirmed `_enum_number()` floors values where the SDK uses direct `coerceSaveNumber()` for key fields.
+- [x] Compared Assist upgrade parsing with SDK `decodeAssistUniqueEffectLevel()`; strict number/integer/range contract differs.
+- [x] Recorded JSON `10.0` migration-level representation edge case against SDK `Number.isSafeInteger()`.
+- [x] Corrected duplicate-label and eight-slot findings: both cited SDK behaviors belong to preview decoding, not equivalent save-reader behavior.
+- [x] Recorded unknown-effect fallback label/tier output difference.
+- [ ] Implement approved numeric parity correction.
+- [ ] Implement approved Assist upgrade validation parity.
+- [ ] Resolve migration-level numeric representation parity.
+- [ ] Decide unknown-effect diagnostic contract.
+- [ ] Keep duplicate detection and eight-slot enforcement separately labelled as optional Samantha safeguards unless approved as local contract.
+- [ ] Execute synthetic parity tests against pinned TowerSDK 0.14.1.
+
+**Evidence:** direct static source comparison only. No tests executed; no implementation changed.
