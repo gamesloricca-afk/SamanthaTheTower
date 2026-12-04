@@ -109,3 +109,9 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Recorded reported exact catalog snapshot matches and corrected false-positive parity concerns from earlier preliminary notes.
 - Added the detailed numeric, Assist, migration, effects, comparator, overflow, BOM, and CI findings.
 - Documentation only; no code, tests, fixtures, catalogs, workflows, or other branches changed. No tests run.
+
+## 2026-12-04 — Authorized P0 parity correction batch
+
+- Implemented audited numeric, Assist upgrade, migration, huge-integer, BOM, and oracle comparator corrections in existing SJI staging folders.
+- Added synthetic regression cases; test execution and pinned SDK oracle comparison remain pending.
+- No workflow, player data, runtime integration, new folder, new branch, or other-branch change.
