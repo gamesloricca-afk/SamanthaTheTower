@@ -143,7 +143,7 @@ class ModuleExtractorTests(unittest.TestCase):
                     {},
                     {"infoIndex": 17, "currentRarity": 10, "effects": [25], "effectLocked": [False]}
                 ], "assistModuleSlots": [], "inventory": []}
-        effect = extract_modules(root)["equipped"][0]["decodedEffects"][0]
+        effect = extract_modules(root)["equipped"][1]["decodedEffects"][0]
         self.assertEqual(effect["label"], "Damage / Meter")
         self.assertEqual(effect["category"], "Cannon")
         self.assertEqual(effect["displayValue"], "+0.005")
