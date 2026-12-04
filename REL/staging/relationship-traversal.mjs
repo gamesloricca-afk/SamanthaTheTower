@@ -125,7 +125,7 @@ export async function traverseRelationships({
     return true;
   };
 
-  const fetchByIds = async (ids, reason, depth, expand = true, directionLabel = 'outgoing') => {
+  const fetchByIds = async (ids, reason, depth, expand = true, directionLabel = 'outgoing', sourceClaimId = null) => {
     const unique = [...new Set(ids)];
     if (unique.length === 0) return;
     const found = validateRecords(await provider.getClaimsByIds(unique), 'getClaimsByIds');
@@ -133,7 +133,7 @@ export async function traverseRelationships({
     for (const id of unique) {
       if (!foundIds.has(id)) {
         missingReferences.push({
-          claimId: null,
+          claimId: sourceClaimId,
           targetClaimId: id,
           direction: directionLabel,
           reason: 'TARGET_NOT_FOUND'
@@ -167,7 +167,7 @@ export async function traverseRelationships({
         outgoingIds.push(relationship.targetClaimId);
       }
     }
-    await fetchByIds(outgoingIds, 'OUTGOING_RELATIONSHIP', depth + 1, true, 'outgoing');
+    await fetchByIds(outgoingIds, 'OUTGOING_RELATIONSHIP', depth + 1, true, 'outgoing', record.claimId);
 
     if (direction === 'incoming' || direction === 'both') {
       const incoming = validateRecords(
@@ -202,6 +202,17 @@ export async function traverseRelationships({
       const referenced = referencedIds.length
         ? validateRecords(await provider.getClaimsByIds(referencedIds), 'getClaimsByIds')
         : [];
+      const referencedFound = new Set(referenced.map(item => item.claimId));
+      for (const id of referencedIds) {
+        if (!referencedFound.has(id)) {
+          missingReferences.push({
+            claimId: record.claimId,
+            targetClaimId: id,
+            direction: 'conflict',
+            reason: 'CONFLICT_MEMBER_NOT_FOUND'
+          });
+        }
+      }
       for (const member of [...members, ...referenced]) {
         addRecord(member, 'CONFLICT_GROUP', depth, false);
       }
