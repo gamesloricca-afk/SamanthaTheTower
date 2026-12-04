@@ -43,3 +43,35 @@ Continue audit and collect SDK-oracle evidence. Do not implement fixes or expand
 ## Explicit exclusions
 
 No code, test source, fixture, catalog, workflow, branch, or player data was changed as part of the audit findings capture. No implementation, test execution, runtime, backend, API, or third environment is authorized by this checkpoint.
+
+## 2026-12-04 — Function-level audit checkpoint
+
+**Latest audit source:** user-supplied function-by-function comparison against TowerSDK 0.14.1 at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+
+### Findings requiring attention
+
+1. Generic flooring in `_enum_number()` can change SDK-preserved values and downstream identities/enums.
+2. Assist upgrade validation differs from SDK's JavaScript Number + integer + 0–3 contract.
+3. Primary and Assist migration helpers differ on fractional values and safe-integer boundaries.
+4. Module Effects output is partial relative to the save decoder APIs; distinguish `decodeModuleSaveEffect()`, `decodeModuleSaveSubstats()`, and preview-only `decodeModuleSubstats()`.
+5. The parity comparator can conflate Boolean and Number.
+6. Huge integer conversion can raise `OverflowError`; raw precision and SDK-compatible Number behavior should be separate.
+7. Module Extractor tests are reported absent from both inspected CI workflows; no CI modification is authorized.
+8. str/bytes BOM normalization differs.
+
+### Positive and corrected findings
+
+- Catalog static comparison is reported as 52/52 named modules, 331/331 effects, and 74/74 clusters matching the pinned source. This is recorded as reported evidence, not independently re-run.
+- `_boolean()` is reported aligned with SDK `readSaveBoolean()`; do not alter for parity.
+- Unity List `_items`/`_size` behavior is reported aligned or nearly aligned.
+- Inventory eligibility is reported aligned for normal inputs; boundary cases remain unproven.
+- Effect ID 0 omission is aligned with SDK `decodeModuleSaveSubstats()`; eight-slot behavior belongs to preview API and is not a save-reader parity requirement.
+- Duplicate effect and duplicate Assist-category checks remain optional SJI validation, not SDK save-reader parity requirements.
+
+### Status
+
+All above findings are now captured in `FINDINGS-REGISTER-2026-12-04.md`. No code, tests, workflows, catalogs, fixtures, or other branches changed in this capture. No tests were run. Full SDK parity remains **NOT PROVEN**.
+
+### Next gate
+
+Obtain approval for each implementation/test/CI scope separately after the audit review. Recommended technical order: numeric semantics → Assist upgrade → migration → SDK oracle comparator/tests → effects output → report integration decision → optional CI wiring. Preserve parity-aligned Boolean and list behavior.
