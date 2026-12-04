@@ -26,3 +26,12 @@
 - GitHub Actions run [47284932145](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47284932145) completed successfully on Node.js 20.20.2.
 - Native `npm test`: 8/8 passed. `npm run validate:players`: all four existing fixtures completed with zero structural errors.
 - All four fixture reports retain the expected `SCHEMA_REGISTRY_NOT_VERIFIED` warning; cross-reference count remains zero and is not claimed as implemented.
+
+
+## 2026-12-04 — TowerSDK adapter and cross-reference validation
+- Added an isolated TowerSDK 0.14.1 compatibility sidecar in `sji-sdk-adapter.mjs`; it maps the SDK module extract into a clearly labelled derived projection and never mutates source JSON or canonical decision values.
+- The adapter explicitly reports game-version compatibility as unverified and keeps Player-Declared Authority as the decision authority. It also warns that SDK extraction may omit unknown inventory records.
+- Implemented manifest cross-reference checks in the SJI parser for module GUID uniqueness, advisory module-preset GUID resolution, resolvable global/current preset indexes, assigned card slots, profile relic IDs, completed lab IDs, perk IDs, and banned perk indexes.
+- Where the manifest names a target collection that is not represented by a known root array, the validator reports an explicit unavailable-target warning rather than guessing an index range.
+- Added synthetic regression coverage for adapter mapping, unsupported SDK versions, cross-reference errors, and warning-only unresolved module preset references.
+- Native CI verification is pending; no test pass is claimed until GitHub Actions completes.
