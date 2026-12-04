@@ -1,0 +1,29 @@
+name: REL Staging Contract Tests
+on:
+  push:
+    branches: [TestAccount]
+    paths:
+      - "REL/staging/**"
+      - ".github/workflows/rel-staging-tests.yml"
+permissions:
+  contents: read
+concurrency:
+  group: rel-staging-tests-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  rel-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout staging commit
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: ${{ github.sha }}
+      - name: Setup Node.js
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: "24.22.3"
+          package-manager-cache: false
+      - name: Run REL staging tests
+        working-directory: REL/staging
+        run: npm test
