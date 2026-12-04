@@ -701,3 +701,18 @@ Main advanced to `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0` after register creat
 - **Validation plan:** re-fetch all three files; verify exact changed paths and no unrelated diff; inspect resulting text against implementation/tests; run focused canonical-search test if runtime/test execution is available. No claim of full regression unless actually run.
 - **Status:** APPROVED / EXECUTION IN PROGRESS. No GKB write had been made at this progress update.
 - **Next:** apply the three documentation-only replacements, verify each resulting blob and branch diff, then update checkpoint, decision log, changelog, and REC-GKB-001 report on AUDIT.
+
+
+
+
+## REC-GKB-001-EXECUTION-2026-12-04 — three documentation corrections applied
+
+- **Authorization:** Owner approval recorded in the conversation and in the decision log; scope limited to three identified documentation passages.
+- **GKB branch:** pre-write HEAD `415de816ba6576ff4477ffdc97abfe77b5e3bd97`; final HEAD `e4197b3f04f34b5b347d15d292399f63cdd1e550`.
+- **Changed files and blobs:** `GKB/README.md` — `b48f4644f25c863649b7a456d10c7532f9750360`; `GKB/INTEGRATION-CONTRACTS.md` — `aa9731b633691a2216f20d324a98e846ca744f30`; `GKB/ARCHITECTURE-REFERENCE.md` — `508f2b22aa6c6ca30e4706a1a4742c027d6964b1`.
+- **Diff:** exactly three authorized paths, 3 commits ahead / 0 behind. No unrelated path change.
+- **Content:** stale projection-gap claims removed; shallow `...record` behavior and limits now documented. All three files re-fetched successfully.
+- **No changes:** source code, tests, schema, canonical claims, workflow, Domain 17 conflicts, folder layout, PR, merge, deployment.
+- **CI pending:** `47279736928`, `47279736930`, `47279736999`, all on final GKB HEAD.
+- **Status:** DOCUMENTATION APPLIED; DIFF VERIFIED; CI PENDING.
+- **Next:** verify workflow conclusions and update this progress/checkpoint/report with terminal results.
