@@ -32,6 +32,17 @@ jobs:
       - name: Generate sanitized synthetic SDK oracle
         working-directory: SJI-staging/SJI-PYTHON-PARSER-001
         run: node sdk-oracle.mjs fixtures/synthetic-tool-export.json "$RUNNER_TEMP/sdk-oracle.json"
-      - name: Compare Python and SDK behavior
+      - name: Compare Python and SDK behavior on synthetic fixture
         working-directory: SJI-staging/SJI-PYTHON-PARSER-001
         run: python parity_test.py fixtures/synthetic-tool-export.json "$RUNNER_TEMP/sdk-oracle.json"
+      - name: Compare Python and SDK behavior on four approved fixtures
+        working-directory: .
+        shell: bash
+        run: |
+          set -euo pipefail
+          for fixture in fixtures/player-saves/loricca.json fixtures/player-saves/tom.json fixtures/player-saves/tr3.json fixtures/player-saves/vxibes.json; do
+            fixture_id="$(basename "$fixture" .json)"
+            oracle="$RUNNER_TEMP/sdk-oracle-$fixture_id.json"
+            node SJI-staging/SJI-PYTHON-PARSER-001/sdk-oracle.mjs "$fixture" "$oracle"
+            python SJI-staging/SJI-PYTHON-PARSER-001/parity_test.py "$fixture" "$oracle"
+          done
