@@ -941,3 +941,12 @@ Owner authorization received for README alignment across all seven branches and 
 - No Node/AJV execution, code test, non-AUDIT write, player-save inspection, canonical change, PR or merge. Detailed report: `AUDIT/SDE-PRODUCER-INVENTORY-2026-12-04.md`.
 - **Status:** repository scan partial-complete; live producer UNKNOWN / NOT VERIFIED; versioning decision remains Owner-required; implementation gates remain unauthorized. Samantha NOT OPERATIONAL.
 - **Next:** Owner clarification of ChatGPT-native producer intent and contract versioning; then seek a separate narrowly scoped implementation approval if required.
+
+
+## 2026-12-04 — SDE-CONTRACT-VERSION-DECISION-005 — Owner approval recorded
+
+- Project Owner approved a new breaking SDE request contract identity `decision-request.v3` with `schemaVersion: 3.0.0`.
+- V2 remains preserved as a historical/compatibility contract; no silent in-place semantic change to v2.0.0.
+- `policyVersion` remains a separate assessment and is not automatically raised to 3.0.0.
+- This is a versioning decision only. No SDE schema, validator, policy, fixture, test, producer, or non-AUDIT branch change is authorized by it.
+- Next: prepare a bounded implementation proposal and seek separate authorization. Keep all work within ChatGPT + GitHub only.
