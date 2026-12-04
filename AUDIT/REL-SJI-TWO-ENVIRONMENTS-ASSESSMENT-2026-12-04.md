@@ -74,10 +74,10 @@ A manually assisted ChatGPT answer can follow selected, explicitly retrieved rel
 
 - Repository metadata confirms the official repository is public.
 - The TestAccount branch contains four files under `fixtures/player-saves/`; the earlier inventory measured approximately 2,028,142 bytes in total. The SJI-STAGING-002 README calls these existing saves sensitive test inputs and instructs aggregate-only output.
-- The SJI-staging README separately says no real player save/account-specific data is used by tests. These statements create a data-classification conflict.
-- **Unknown:** whether the four files are synthetic, anonymized, or genuine player saves. Their contents were not opened or reproduced during this audit.
-- If any are genuine player saves, their presence in a public repository may expose player-specific data and conflict with MasterPrompt privacy/data-governance rules.
-- No fixture was deleted, moved, rewritten, or copied. Do not inspect, redact, rewrite, or remove them as part of this report-only authorization. Owner must first confirm their classification; any remediation requires a separate explicit scope.
+- The SJI-staging README separately says no real player save/account-specific data is used by tests. The Owner's confirmation establishes that this README statement is inaccurate for the four fixtures, unless its scope refers to a different test set. The documentation must be reconciled.
+- **Owner Source Claim (2026-12-04):** the Owner explicitly confirmed that all four JSON files are genuine player account saves and are used to test SJI reading. This is a direct user-provided classification; the file contents were not opened or independently inspected.
+- The Owner's confirmation establishes that genuine player saves are present in the public repository. This is a confirmed privacy/data-governance exposure, not merely a hypothetical risk. Their public availability conflicts with MasterPrompt section 2.2 storage rules, which prohibit public repositories as account-data destinations.
+- No fixture was deleted, moved, rewritten, or copied. The current authorization remains AUDIT documentation/reporting only. Immediate containment/remediation is required, but changing fixtures, repository visibility, or Git history is outside this scope and requires separate explicit authorization and an approved plan. Do not reproduce fixture contents in audit reports.
 
 ## 4. ChatGPT + GitHub-only feasibility
 
@@ -117,8 +117,11 @@ The product can still provide useful answers and account-aware assistance from t
 ### Assumption
 - None used to classify fixture contents or to declare semantic game compatibility.
 
+### Owner Source Claim
+- Owner confirmed the four JSON fixtures are genuine player account saves used to test SJI reading. The report records this as a user-provided source claim, not an independent content inspection.
+
 ### Unknown
-- Whether the four player-save fixtures are synthetic, anonymized, or genuine.
+- Whether the JSON files contain direct identifiers, indirectly identifying details, or other sensitive fields; no content inspection was performed.
 - Whether the exact version tuple is semantically compatible with the live game.
 - Whether ChatGPT can execute the repository's Node modules through any supported in-session tool.
 - Whether full-corpus REL retrieval is performant within ChatGPT-native constraints.
@@ -138,7 +141,7 @@ The product can still provide useful answers and account-aware assistance from t
 
 | Priority | Action | Status / gate |
 |---|---|---|
-| P0 | Owner classifies the four public player-save fixtures as synthetic, anonymized, or genuine | BLOCKED on Owner confirmation; no content inspection or remediation authorized |
+| P0 | Contain the confirmed genuine player-save exposure in the public repository; determine approved handling for fixture test data | OPEN / URGENT; Owner classification received. Remediation requires separate explicit authorization. Do not inspect or reproduce contents unnecessarily |
 | P1 | Resolve SJI manual/JSON authority rule against protocol section 6.2 | BLOCKED on Owner decision or separate scoped alignment approval |
 | P1 | Define a ChatGPT-native REL procedure using only retrievable records and honest limits | DESIGN REQUIRED; no Node runtime assumption |
 | P1 | Execute synthetic ChatGPT SJI interaction scenarios from the new draft and record exact outcomes | NOT YET RUN in ChatGPT |
