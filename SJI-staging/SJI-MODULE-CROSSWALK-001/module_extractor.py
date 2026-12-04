@@ -125,7 +125,7 @@ def _parse_canonical_value(raw: str) -> float | None:
             break
     if cleaned.startswith("+"):
         cleaned = cleaned[1:]
-    match = re.search(r"-?\\d+(?:\\.\\d+)?", cleaned)
+    match = re.search(r"-?\d+(?:\.\d+)?", cleaned)
     if not match:
         return None
     try:
