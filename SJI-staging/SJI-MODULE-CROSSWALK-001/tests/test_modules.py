@@ -117,8 +117,8 @@ class ModuleExtractorTests(unittest.TestCase):
         self.assertEqual(effect["moduleType"], 0)
         self.assertEqual(effect["benefitType"], 1)
         self.assertEqual(effect["rarityValue"], 10)
-        self.assertIsNone(effect["displayValue"])
-        self.assertEqual(effect["decodeStatus"], "KNOWN_EFFECT_DISPLAY_PENDING")
+        self.assertEqual(effect["displayValue"], "+5")
+        self.assertEqual(effect["decodeStatus"], "DECODED")
 
     def test_unknown_effect_uses_sdk_fallback_diagnostics(self):
         root = {"moduleEquipped": [
