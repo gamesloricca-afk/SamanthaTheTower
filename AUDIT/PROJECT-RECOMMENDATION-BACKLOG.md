@@ -374,13 +374,13 @@ This backlog is a project recommendation register, not proof of Samantha operati
 
 - **Category:** Governance / SOP conformance
 - **Priority:** P0
-- **Status:** IN_PROGRESS — v1.8 review candidate published; formal approval pending
+- **Status:** APPROVED — SOP-DA-001 v1.8 explicitly approved by Project Owner on 2026-12-04.
 - **Origin:** `P5-SOP-DEPENDENCY-INTERFACE-AUDIT-2026-12-03`.
-- **Verified evidence:** `SOP/SOP-DA-001_v1.7.md` is retained as historical draft. `SOP/SOP-DA-001_v1.8.md` is now published as a review candidate and aligns §5 to GKB/SJI/SDE/SOP/TestAccount/AUDIT, with `main` as integration-only. It preserves G0–G12, five Cross-Gate Controls, and Tournament ISm. Formal approval and conformance validation remain pending.
+- **Verified evidence:** `SOP/SOP-DA-001_v1.7.md` is retained as historical draft. `SOP/SOP-DA-001_v1.8.md` is now published as a review candidate and aligns §5 to GKB/SJI/SDE/SOP/TestAccount/AUDIT, with `main` as integration-only. It preserves G0–G12, five Cross-Gate Controls, and Tournament ISm. Formal approval is complete. Conformance validation and any future implementation-specific checks remain separate work; approval of the SOP does not assert that every described capability is implemented or operational.
 - **Recommendation:** Review the v1.8 candidate for ownership and confidence-policy correctness. Do not label approved or operational before explicit human approval and any required validation. The separate README/SOP documentation authorization does not authorize code, runtime, or workflow implementation.
 - **Owner:** SOP branch; project-level status on AUDIT.
-- **Next action:** Project Owner review of `SOP/SOP-DA-001_v1.8.md`; obtain explicit approval before changing its approval status.
-- **Approval boundary:** This backlog item did not itself authorize a SOP edit. A separate Owner authorization on 2026-12-04 covers publishing the v1.8 review candidate and README alignment only.
+- **Next action:** Apply the approved SOP as the governing analytical procedure. Track any implementation/conformance gaps separately; do not infer runtime readiness from SOP approval.
+- **Approval boundary:** This backlog item did not itself authorize a SOP edit. The Project Owner explicitly approved SOP-DA-001 v1.8 on 2026-12-04 (“Approved saja”). Approval applies to the SOP document, not unrelated code, runtime, or workflow implementation.
 
 ### REC-INT-001 — Define unified evidence/context assembly contract
 
