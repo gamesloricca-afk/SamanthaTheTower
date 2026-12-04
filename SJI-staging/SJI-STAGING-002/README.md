@@ -44,3 +44,8 @@ npm run validate:players
 ```
 
 The expanded native CI result must be reviewed before claiming completion of this staging validation step.
+
+
+## Latest verification
+
+GitHub Actions run [47291256176](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47291256176) passed on Node.js 20.20.2: 10 integration tests passed, and the four existing player saves validated with zero structural errors. Cross-reference checks now run and report aggregate counts; preset target arrays not represented in the manifest remain explicit warnings. The SDK adapter remains a supporting-only, unverified compatibility sidecar.
