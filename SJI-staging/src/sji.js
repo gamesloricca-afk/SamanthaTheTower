@@ -32,6 +32,8 @@ const safeParts = p => {
   if (!parts.length || parts.some(x=>!x || BLOCKED.has(x))) throw new Error("unsafe path");
   return parts;
 };
+const DATA_DOMAINS = new Set((DEFAULT_MANIFEST.canonicalUapDomains||[]).filter(d=>!["validation_report","missing_and_unknown_information"].includes(d)));
+function assertDataPath(path) { const parts=safeParts(path); if(!DATA_DOMAINS.has(parts[0])) throw new Error("unsafe path: not a UAP data domain"); return parts; }
 function setPath(root,path,value) {
   const parts=safeParts(path); let node=root;
   for(let i=0;i<parts.length-1;i++){
@@ -175,7 +177,7 @@ function createManualUap(observations,options={}) {
   const uap=emptyUap(), paths=Object.keys(observations), timestamp=options.extractedAt||new Date().toISOString();
   for(const path of paths){
     const item=observations[path]; if(!isObject(item)||!own(item,"value")) throw new TypeError("Each observation must contain a value");
-    setPath(uap,path,item.value);
+    assertDataPath(path); setPath(uap,path,item.value);
     uap.provenance[path]={
       sourceType:"USER_STATEMENT",sourceRef:options.sessionRef||null,
       fieldState:FIELD_STATE.PRESENT_USER_REPORTED,
@@ -193,7 +195,7 @@ function mergeHybrid(jsonResult,observations,options={}) {
   const uap=clone(jsonResult.uap), conflicts=[];
   for(const path of Object.keys(observations||{})){
     const item=observations[path]; if(!isObject(item)||!own(item,"value")) throw new TypeError("Each observation must contain a value");
-    const existing=getPath(uap,path), existingProv=uap.provenance[path];
+    assertDataPath(path); const existing=getPath(uap,path), existingProv=uap.provenance[path];
     if(existing!==undefined && !stableEqual(existing,item.value)){
       conflicts.push({path,jsonValue:clone(existing),manualValue:clone(item.value),jsonProvenance:clone(existingProv||{}),manualProvenance:{sourceType:"USER_STATEMENT",observedAt:item.observedAt||null}});
       uap.provenance[path]={...(existingProv||{}),fieldState:FIELD_STATE.CONFLICTED,conflictRef:"hybrid:"+path};
