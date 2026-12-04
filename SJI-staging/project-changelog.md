@@ -78,3 +78,11 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Captured remaining gaps: exact eight-position validation, explicit decoded empty-slot records, array-shape diagnostics, SDK-equivalent display formatting, target-substat IDs, and SDK oracle parity.
 - Added a proposed per-slot output contract and linked audit note under `SJI-MODULE-CROSSWALK-001/`.
 - Player-specific module/effect values were deliberately excluded. Documentation only; no code, test, workflow, or player save data changed.
+
+
+## 2026-12-04 — Follow-up static audit clarification
+
+- Confirmed documentation scope: the typed decoder already exists in this folder; this task does not create a second decoder.
+- Additional reported gaps: `build_report()` does not call `extract_modules()`, so the base parser CLI output does not contain decoded Module Effects.
+- Reported base-reader helper risks: `_enum_number()` uses `math.floor()` and may accept fractional malformed values; `_boolean()` converts numeric values other than 1 to false, which may conceal invalid lock inputs.
+- These are static-audit findings only. No code/test execution was performed as part of this update.
