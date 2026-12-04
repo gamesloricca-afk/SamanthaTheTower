@@ -608,3 +608,18 @@ No non-AUDIT implementation is authorized by this record. Samantha remains NOT O
 - **Separate:** evaluate `policyVersion` based on actual evaluation-policy semantic changes; no automatic version bump.
 - **Not authorized:** schema/validator/policy implementation, fixture migration, producer/adapters, tests, workflow or any non-AUDIT change.
 - **Next:** prepare a bounded implementation proposal and request separate Owner authorization.
+
+
+### SDE-V3-PLAN-006 — implementation proposal (2026-12-04)
+
+| Priority | Item | Status | Evidence / next gate |
+|---|---|---|---|
+| P1 | Freeze v2.0.0 schema + validation/evaluation semantics | PROPOSED — OWNER CONFIRMATION REQUIRED | Recommend pre-hardening SDE baseline `5bae96a6a14469669112735ae25f3eb4a6ab1141`; current v2 artifacts were hardened under same identity |
+| P1 | Introduce `decision-request.v3` / `schemaVersion: 3.0.0` with hardened provenance rules | VERSIONING APPROVED / IMPLEMENTATION NOT AUTHORIZED | Requires separate bounded SDE implementation authorization |
+| P1 | Migrate REC-INT-001 synthetic adapter fixture and pin v3 schema | PROPOSED / NOT AUTHORIZED | Register `fixture:sji:001` as SJI-owned `unverified`; preserve account fact state unknown; preserve old v2 snapshot |
+| P1 | Add v2/v3 SDE validator/evaluator regression and TestAccount schema compatibility tests | PROPOSED / NOT AUTHORIZED | Separate SDE source CI from TestAccount pinned-schema CI and ChatGPT ACT-01..ACT-10 |
+| P1 | Reassess `policyVersion` | NO CHANGE PROPOSED | Keep 2.0.0 because evaluation-policy v2 is unchanged; only request validation contract changes |
+
+Detailed bounded plan: `AUDIT/SDE-V3-IMPLEMENTATION-PLAN-2026-12-04.md`.
+
+No non-AUDIT implementation is authorized by this plan. Samantha remains NOT OPERATIONAL.
