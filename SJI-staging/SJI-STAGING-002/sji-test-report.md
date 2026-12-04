@@ -85,3 +85,21 @@ The authorized workflow `.github/workflows/sji-staging-tests.yml` has been added
 GitHub Actions run `47284725796` checked out the authorized `TestAccount` branch and provisioned Node.js 20.20.2. The `npm test` command executed 8 tests: 7 passed and 1 failed. The failing case was the declaration-correction regression test; the assertion compared the retained JSON-observed value using reference equality even when the value was an array. This was a test assertion defect, not evidence of a parser failure.
 
 The test was corrected to use deep equality for that retained JSON observation. Only `sji-integration-tests.mjs` was changed; parser implementation and player JSON fixtures were not changed. The next workflow run must confirm the fix. The validation runner was skipped in the initial run because the preceding test command failed.
+
+
+## Native GitHub Actions verification — 2026-12-04
+
+<badge color="success">PASS — RUN 47284932145</badge>
+
+[Open GitHub Actions run 47284932145](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47284932145)
+
+The corrected workflow completed successfully on Node.js 20.20.2. The native `npm test` suite reports **8 passed, 0 failed**. The `npm run validate:players` command then processed all four existing player fixtures in place:
+
+| Fixture label | Result | Structural errors | Root fields | Array contracts | Nested checks |
+|---|---|---:|---:|---:|---:|
+| loricca | VALID_WITH_WARNINGS | 0 | 437 | 38 | 239 |
+| tom | VALID_WITH_WARNINGS | 0 | 437 | 38 | 102 |
+| tr3 | VALID_WITH_WARNINGS | 0 | 437 | 38 | 61 |
+| vxibes | VALID_WITH_WARNINGS | 0 | 437 | 38 | 60 |
+
+Each fixture retains the warning `SCHEMA_REGISTRY_NOT_VERIFIED`. Each also reports `crossRefs=0`; cross-reference validation is not implemented and must not be inferred from the successful structural checks. The successful run confirms the current package test suite and current structural validation path only; it does not establish production readiness, runtime integration, tenant isolation, or registry authenticity. No player-save content was printed, copied, or modified.
