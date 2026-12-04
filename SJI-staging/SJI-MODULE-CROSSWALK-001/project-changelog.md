@@ -115,3 +115,11 @@ The SJI staging workflow run 47365102313 included the existing Validate existing
 - The validator was corrected to accept null only for optional clusterCategory while retaining strict validation for required effect fields.
 - Added a regression assertion for the null catalog field.
 - The 27-test suite and SDK oracle were skipped by that failed run; no test pass or parity result is claimed. A rerun is required.
+
+
+## 2026-12-04 — Second workflow findings and corrections
+
+- Workflow 47367275619 reached and executed the 28-test suite; 26 passed and 2 failed.
+- Failure 1 was a test fixture placement issue: the category-mismatch case was at primary index 0 (Cannon) while the assertion expected Armor. The fixture now places the module at primary index 1.
+- Failure 2 was Python float string rendering for unknown effect IDs (999.0) versus JavaScript Number string rendering (999). Added a normalized numeric label/error formatter.
+- The SDK oracle generation step was skipped after the unit-test failures. No parity result is claimed; another run is required.
