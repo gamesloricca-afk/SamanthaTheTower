@@ -89,3 +89,20 @@ The approved target flow is **player JSON upload → TowerSDK ingestion/extracti
 | Fork requirement | NOT INDICATED | Await browser test evidence |
 
 **Evidence:** dependency install and browser-target bundle build passed in run 47320642377. Chromium installation and runtime assertions were still in progress at this checkpoint.
+
+
+## 2026-12-04 — SJI-BROWSER-TEST-003 final status
+
+| Workstream | Status | Evidence |
+|---|---|---|
+| Direct public browser decoder | PASS | `thetowersdk/save-decoder`, version 0.14.1 |
+| Public save extractor entry | PASS | `thetowersdk/save`, seven extractors |
+| Browser ESM bundling | PASS | Run 47320848430; no external imports |
+| Chromium execution | PASS | Run 47320848430 |
+| Decoder/root and extractor parity | PASS | Synthetic-only checks |
+| Malformed/binary rejection | PASS | Synthetic-only negative tests |
+| SDK fork | NOT REQUIRED FOR TESTED BROWSER USE CASE | Upstream API works |
+| ChatGPT upload runtime | NOT TESTED | Still not proven |
+| Game-version semantic compatibility | UNVERIFIED | Not tested here |
+
+Artifact: `SJI-browser-public-api-test-003`, ID `15833810494`.
