@@ -108,3 +108,12 @@ No owner branch was written. No canonical data, raw account/save data, productio
 **REC-INT-001-CTEST-002: COMPLETED — STAGING CONTRACT CORRECTIONS CI VERIFIED.** The staging schemas, synthetic fixtures, executable tests, package configuration, workflow and README are updated. AUDIT checkpoint, progress, changelog, recommendation backlog and this report are updated.
 
 This task does not implement Runtime, connect live modules, or meet end-to-end acceptance. Samantha remains **NOT OPERATIONAL**. The next gate is Project Owner review of corrected contract semantics; any live adapter/Runtime work requires a separate explicit implementation scope and authorization.
+
+
+## Current project architecture applicability — 2026-12-04
+
+This document remains a historical/domain-specific audit record. Its original findings, file evidence, branch baselines, test results, limitations, and task authorization remain valid only for the scope and date recorded above; this note does not rewrite those historical facts.
+
+The current controlling project decision is `AUDIT/ARCHITECTURE-DECISION-TWO-ENVIRONMENTS-2026-12-04.md`: Samantha uses **ChatGPT + GitHub only**. ChatGPT is the sole user-facing interaction and analysis environment; GitHub stores and versions official Samantha artifacts. No separate server, hosted backend/API, cloud function, independent runtime host, managed database/object store, deployment/ingress tier, or third environment is permitted.
+
+Any runtime/backend/API/deployment wording in this historical report is descriptive of the implementation or proposal at that time, not an approved target architecture. Future work must use capabilities actually available through ChatGPT and GitHub. GitHub source access does not itself execute repository code. If a capability cannot be performed within the two-environment boundary, report it as unavailable/unsupported; do not add a third environment. This note does not authorize code, schema, canonical-data, account-data, permission, connector, or non-AUDIT branch changes.

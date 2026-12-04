@@ -147,3 +147,12 @@ No production Runtime code, live adapters, module owner-branch code/schema/tests
 **Current disposition:** `REC-INT-001-CTEST-001 = STAGING CONTRACT TESTS IMPLEMENTED AND CI VERIFIED`. The broader Runtime remains **NOT IMPLEMENTED / NOT INTEGRATED**. Samantha remains **NOT OPERATIONAL**.
 
 Next work should be a separate design-review and implementation authorization step: review the contract semantics with the Project Owner, then separately authorize any live adapter or Runtime implementation. Recheck owner branch HEADs and refresh pinned schema references if their contracts change.
+
+
+## Current project architecture applicability — 2026-12-04
+
+This document remains a historical/domain-specific audit record. Its original findings, file evidence, branch baselines, test results, limitations, and task authorization remain valid only for the scope and date recorded above; this note does not rewrite those historical facts.
+
+The current controlling project decision is `AUDIT/ARCHITECTURE-DECISION-TWO-ENVIRONMENTS-2026-12-04.md`: Samantha uses **ChatGPT + GitHub only**. ChatGPT is the sole user-facing interaction and analysis environment; GitHub stores and versions official Samantha artifacts. No separate server, hosted backend/API, cloud function, independent runtime host, managed database/object store, deployment/ingress tier, or third environment is permitted.
+
+Any runtime/backend/API/deployment wording in this historical report is descriptive of the implementation or proposal at that time, not an approved target architecture. Future work must use capabilities actually available through ChatGPT and GitHub. GitHub source access does not itself execute repository code. If a capability cannot be performed within the two-environment boundary, report it as unavailable/unsupported; do not add a third environment. This note does not authorize code, schema, canonical-data, account-data, permission, connector, or non-AUDIT branch changes.

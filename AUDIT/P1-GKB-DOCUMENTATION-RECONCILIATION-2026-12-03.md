@@ -190,3 +190,12 @@ Immediately before this final audit-log commit, AUDIT HEAD was `55cb4a335ef37049
 ## 13. Final GKB/TestAccount ancestry refresh — 2026-12-03T08:44:44.496Z
 
 Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` compared with TestAccount HEAD `d1918c66c4a2d88656800515ef648124816680ec`: diverged; GKB 2,430 commits ahead / TestAccount 361 commits ahead; merge base `bc9240b70a3d5763dbff05bf85694d16cc09e058`. The JSON map records the pre-documentation GKB baseline, so its 2,424 / 361 counts are a correct historical snapshot. No merge.
+
+
+## Current project architecture applicability — 2026-12-04
+
+This document remains a historical/domain-specific audit record. Its original findings, file evidence, branch baselines, test results, limitations, and task authorization remain valid only for the scope and date recorded above; this note does not rewrite those historical facts.
+
+The current controlling project decision is `AUDIT/ARCHITECTURE-DECISION-TWO-ENVIRONMENTS-2026-12-04.md`: Samantha uses **ChatGPT + GitHub only**. ChatGPT is the sole user-facing interaction and analysis environment; GitHub stores and versions official Samantha artifacts. No separate server, hosted backend/API, cloud function, independent runtime host, managed database/object store, deployment/ingress tier, or third environment is permitted.
+
+Any runtime/backend/API/deployment wording in this historical report is descriptive of the implementation or proposal at that time, not an approved target architecture. Future work must use capabilities actually available through ChatGPT and GitHub. GitHub source access does not itself execute repository code. If a capability cannot be performed within the two-environment boundary, report it as unavailable/unsupported; do not add a third environment. This note does not authorize code, schema, canonical-data, account-data, permission, connector, or non-AUDIT branch changes.

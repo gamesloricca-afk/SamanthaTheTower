@@ -117,3 +117,12 @@ No mass merge, canonical publishing, owner-branch change, PR, or branch deletion
 - **Inference:** absent refs plus successful DELETE responses establish branch-ref retirement for the requested 29 names.
 - **Unknown:** outstanding PR head/base references, workflow triggers, deployment rules, external integrations, and whether any third-party systems cached branch names.
 - **Unsupported:** claim that deleted branch history has been garbage-collected (it remains reachable through TestAccount); claim that CI was rerun after retirement; claim that Samantha is operational.
+
+
+## Current project architecture applicability — 2026-12-04
+
+This document remains a historical/domain-specific audit record. Its original findings, file evidence, branch baselines, test results, limitations, and task authorization remain valid only for the scope and date recorded above; this note does not rewrite those historical facts.
+
+The current controlling project decision is `AUDIT/ARCHITECTURE-DECISION-TWO-ENVIRONMENTS-2026-12-04.md`: Samantha uses **ChatGPT + GitHub only**. ChatGPT is the sole user-facing interaction and analysis environment; GitHub stores and versions official Samantha artifacts. No separate server, hosted backend/API, cloud function, independent runtime host, managed database/object store, deployment/ingress tier, or third environment is permitted.
+
+Any runtime/backend/API/deployment wording in this historical report is descriptive of the implementation or proposal at that time, not an approved target architecture. Future work must use capabilities actually available through ChatGPT and GitHub. GitHub source access does not itself execute repository code. If a capability cannot be performed within the two-environment boundary, report it as unavailable/unsupported; do not add a third environment. This note does not authorize code, schema, canonical-data, account-data, permission, connector, or non-AUDIT branch changes.
