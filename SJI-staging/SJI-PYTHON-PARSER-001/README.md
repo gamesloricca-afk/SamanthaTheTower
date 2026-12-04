@@ -61,3 +61,8 @@ The base build_report() does not call extract_modules(), so typed Module Effects
 
 ## Remaining limits
 This remains a partial reader. Full typed parity for Workshop, Modules, Cards, Labs, Perks, and Relics is not implemented. ChatGPT upload-to-Python runtime/handoff and game-version semantic compatibility remain unverified.
+
+
+## 2026-12-04 — Separate Module Effects crosswalk status correction
+
+The separate sibling task SJI-MODULE-CROSSWALK-001 has now implemented an eight-position decoded preview, explicit Effect ID 0 empty-slot records, canonical display-value formatting from a pinned 73-row SDK chart, source-array shape diagnostics, and a synthetic TowerSDK decodeModuleSubstats() oracle comparator. Test execution remains pending. This does **not** change this reader's contract: build_report() and the CLI continue to expose raw Module observations only and do not invoke the typed crosswalk. No ChatGPT upload runtime is established.
