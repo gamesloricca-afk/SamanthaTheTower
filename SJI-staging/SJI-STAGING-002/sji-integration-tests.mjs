@@ -1,6 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
+import { readFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
 import { runPlayerSaveValidation } from "./sji-validation-runner.mjs";
 
 const require = createRequire(import.meta.url);
@@ -37,22 +39,17 @@ test("manual observations remain user-reported", () => {
 });
 
 test("hybrid disagreement preserves JSON value and records conflict", async () => {
-  const results = await runPlayerSaveValidation();
-  assert.equal(results.length, 4);
-  const { readFile } = await import("node:fs/promises");
-  const { fileURLToPath } = await import("node:url");
-  const path = await import("node:path");
   const fixturePath = fileURLToPath(new URL("../../fixtures/player-saves/loricca.json", import.meta.url));
-  const raw = await readFile(path.default ? path.default.join(path.default.dirname(fixturePath), "loricca.json") : fixturePath, "utf8");
+  const raw = await readFile(fixturePath, "utf8");
   const parsed = parseAccountJson(raw);
-  const domain = Object.keys(parsed.uap.workshop)[0];
-  assert.ok(domain, "fixture must map at least one workshop field");
-  const fieldPath = `workshop.${domain}`;
-  const original = parsed.uap.workshop[domain];
+  const field = Object.keys(parsed.uap.workshop)[0];
+  assert.ok(field, "fixture must map at least one workshop field");
+  const original = parsed.uap.workshop[field];
+  const fieldPath = `workshop.${field}`;
   const merged = mergeHybrid(parsed, { [fieldPath]: { value: "__synthetic_conflict__" } });
   assert.equal(merged.status, STATUS.PARTIALLY_AVAILABLE);
   assert.deepEqual(merged.conflicts.map((item) => item.path), [fieldPath]);
-  assert.deepEqual(merged.uap.workshop[domain], original);
+  assert.deepEqual(merged.uap.workshop[field], original);
 });
 
 test("unsafe manual paths are rejected", () => {

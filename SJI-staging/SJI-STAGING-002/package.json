@@ -1,0 +1,13 @@
+{
+  "name": "sji-staging-002-validation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test sji-integration-tests.mjs",
+    "validate:players": "node sji-validation-runner.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
