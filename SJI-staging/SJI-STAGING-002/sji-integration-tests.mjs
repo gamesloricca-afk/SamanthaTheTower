@@ -6,7 +6,8 @@ import { fileURLToPath } from "node:url";
 import { runPlayerSaveValidation } from "./sji-validation-runner.mjs";
 
 const require = createRequire(import.meta.url);
-const { STATUS, FIELD_STATE, parseAccountJson, createManualUap, mergeHybrid } = require("../src/sji.js");
+const { STATUS, FIELD_STATE, parseAccountJson, createManualUap, mergeHybrid, validateCrossReferences } = require("../src/sji.js");
+const { adaptTowerSdkModules } = await import("./sji-sdk-adapter.mjs");
 
 function firstLeaf(node, prefix = "") {
   for (const [key, value] of Object.entries(node)) {
@@ -37,9 +38,9 @@ test("four existing player saves satisfy the current structural contract", async
   }
 });
 
-test("cross-reference gap remains visible and is not misreported as covered", async () => {
+test("manifest cross-reference checks execute on existing player saves", async () => {
   const results = await runPlayerSaveValidation();
-  for (const result of results) assert.equal(result.crossReferencesChecked, 0, result.fixture);
+  for (const result of results) assert.ok(result.crossReferencesChecked > 0, result.fixture);
 });
 
 test("manual observations remain user-reported", () => {
@@ -98,7 +99,65 @@ test("latest player declaration replaces the prior decision value and records co
   assert.equal(second.uap.correction_history[0].newPlayerDeclaration, 250);
 });
 
-test("unsafe manual paths are rejected", () => {
+
+test("cross-reference validator enforces available manifest relationships", () => {
+  const module = (guid) => ({ Guid: guid, Effects: Array(8).fill(0), EffectLocked: Array(8).fill(false) });
+  const data = {
+    ModuleInventory: [module("duplicate-guid")],
+    ModuleEquipped: [module("duplicate-guid")],
+    AssistModuleSlots: [{ EquippedModule: null }],
+    ModulePresets: [{ PrimaryModuleGuids: ["missing-guid"], AssistModuleGuids: ["duplicate-guid"] }],
+    GlobalPresets: [{ WorkshopIndex: 0, ModulesIndex: 9, GuardiansIndex: 0 }],
+    ModulePresetsTarget: [],
+    GuardianPresets: [{}],
+    BotPresets: [],
+    CurrentGlobalPreset: 0,
+    CurrentModulePreset: 9,
+    CurrentGuardianPreset: 0,
+    CurrentBotPreset: 0,
+    SlotPresetCardAssignedBool: [true, false],
+    SlotPresetCardInt: [40, 99],
+    BattleStartSlotCardAssignedBool: [true],
+    BattleStartSlotCardInt: [39],
+    ProfileRelics: [350],
+    CompletedLabs: [{ labNumber: 260 }],
+    PerksPicked: [{ Perk: 50 }],
+    BannedPerksIndex: [50]
+  };
+  const report = { errors: [], warnings: [], checks: { crossReferences: 0 } };
+  validateCrossReferences(data, report);
+  const codes = report.errors.map((item) => item.code);
+  assert.ok(codes.includes("MODULE_GUID_DUPLICATE"));
+  assert.ok(codes.includes("GLOBAL_PRESET_INDEX_INVALID"));
+  assert.ok(codes.includes("CURRENT_PRESET_INDEX_INVALID"));
+  assert.ok(codes.includes("CARD_SLOT_REFERENCE_INVALID"));
+  assert.ok(codes.includes("PROFILE_RELIC_REFERENCE_INVALID"));
+  assert.ok(codes.includes("COMPLETED_LAB_REFERENCE"));
+  assert.ok(codes.includes("PERK_REFERENCE"));
+  assert.ok(codes.includes("BANNED_PERK_REFERENCE_INVALID"));
+  assert.ok(report.warnings.some((item) => item.code === "MODULE_PRESET_GUID_UNRESOLVED"));
+  assert.ok(report.checks.crossReferences >= 8);
+  assert.ok(!codes.includes("CARD_SLOT_REFERENCE_INVALID") || report.errors.filter((item) => item.code === "CARD_SLOT_REFERENCE_INVALID").length === 1);
+});
+
+test("TowerSDK adapter produces a supporting sidecar without claiming version compatibility", () => {
+  const adapted = adaptTowerSdkModules({
+    inventory: [{ guid: "synthetic-guid", infoIndex: 12, rarityEnum: 3, level: 5, effects: [1], effectLocked: [false], favorite: true }],
+    equipped: [{ guid: "equipped-guid", role: "primary", slotKey: "primary:Cannon", infoIndex: 12 }],
+    warnings: ["synthetic warning"],
+    skippedUnknownInventory: 1
+  }, { sdkVersion: "0.14.1", gameVersion: { ExportVersion: 1, VersionNumber: 1262, DataVersion: 32 } });
+  assert.equal(adapted.compatibilityStatus, "UNVERIFIED_GAME_VERSION");
+  assert.equal(adapted.versionTupleVerified, false);
+  assert.equal(adapted.sourceAuthority, "SUPPORTING_ONLY");
+  assert.equal(adapted.decisionAuthority, "PLAYER_DECLARATION");
+  assert.equal(adapted.rawSourcePreserved, true);
+  assert.equal(adapted.derived.inventory[0].Guid, "synthetic-guid");
+  assert.equal(adapted.derived.equipped[0].module.Guid, "equipped-guid");
+  assert.ok(adapted.warnings.some((warning) => warning.includes("skipped unknown inventory")));
+  assert.throws(() => adaptTowerSdkModules({}, { sdkVersion: "0.15.0" }), /Unsupported TowerSDK version/);
+});
+\ntest("unsafe manual paths are rejected", () => {
   assert.throws(() => createManualUap({
     "__proto__.polluted": { value: true }
   }), /unsafe path/);
