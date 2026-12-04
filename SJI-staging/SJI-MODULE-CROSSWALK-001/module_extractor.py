@@ -29,6 +29,15 @@ def _load_catalog() -> dict[int, dict[str, Any]]:
 MODULE_CATALOG = _load_catalog()
 
 
+def _load_effect_catalog() -> dict[int, dict[str, Any]]:
+    path = Path(__file__).with_name("module_effect_catalog.json")
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    return {int(row["effectId"]): row for row in payload["effects"]}
+
+
+MODULE_EFFECT_CATALOG = _load_effect_catalog()
+
+
 def _enum_number(raw: Any) -> int | None:
     if isinstance(raw, dict) and "value__" in raw:
         raw = raw["value__"]
@@ -51,6 +60,30 @@ def _rarity(raw: Any) -> tuple[int | None, str | None]:
     return enum, RARITIES[enum - 1]
 
 
+def _decode_effects(effects: list[int], locks: list[bool], category: str | None) -> list[dict[str, Any]]:
+    decoded: list[dict[str, Any]] = []
+    for slot_index, effect_id in enumerate(effects):
+        if effect_id == 0:
+            continue
+        row = MODULE_EFFECT_CATALOG.get(effect_id)
+        locked = locks[slot_index] if slot_index < len(locks) else None
+        if row is None:
+            decoded.append({"slotIndex": slot_index, "effectId": effect_id, "label": None,
+                            "rarity": None, "locked": locked,
+                            "error": "Effect ID not in pinned SDK effect catalog"})
+            continue
+        error = None
+        if row["category"] and category and row["category"] != category:
+            error = f"Effect {effect_id} belongs to {row['category']}, not {category}"
+        decoded.append({
+            "slotIndex": slot_index, "effectId": effect_id, "label": row["label"],
+            "rarity": row["rarity"], "locked": locked,
+            "clusterIndex": row["clusterIndex"], "benefitValue": row["benefit"],
+            "category": row["category"], "error": error,
+        })
+    return decoded
+
+
 def _read_item(raw: Any) -> dict[str, Any]:
     if not isinstance(raw, dict):
         raw = {}
@@ -61,17 +94,18 @@ def _read_item(raw: Any) -> dict[str, Any]:
     locks_raw = raw.get("effectLocked")
     locks = [_boolean(value) for value in locks_raw] if isinstance(locks_raw, list) else []
     identity = MODULE_CATALOG.get(info_index) if info_index is not None else None
+    category = identity["category"] if identity else None
     return {
         "infoIndex": info_index,
         "identity": identity,
-        "category": identity["category"] if identity else None,
+        "category": category,
         "moduleName": identity["name"] if identity else None,
         "initials": identity["initials"] if identity else None,
         "level": _enum_number(raw.get("level")),
         "rarityEnum": rarity_enum,
         "rarity": rarity_label,
         "effects": effects,
-        "effectLocked": locks,
+        "effectLocked": locks,\n        "decodedEffects": _decode_effects(effects, locks, category),
         "guid": raw.get("guid") if isinstance(raw.get("guid"), str) and raw["guid"].strip() else None,
         "rerollCounter": _enum_number(raw.get("rerollCounter")),
         "shardsSpent": _enum_number(raw.get("shardsSpent")),
@@ -230,7 +264,7 @@ def extract_modules(root: dict[str, Any]) -> dict[str, Any] | None:
     return {
         "sdkReference": {"version": SDK_VERSION, "sourceCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"},
         "status": {"typedExtraction": "PYTHON_TYPED_MODULES_COMPAT_EXTRACTOR",
-                   "effectLabelDecoding": "NOT_IMPLEMENTED",
+                   "effectLabelDecoding": "PINNED_SDK_ASSET_CATALOG_CROSSWALK",
                    "gameVersionCompatibility": "UNVERIFIED",
                    "sourceAuthority": "SUPPORTING_ONLY",
                    "decisionAuthority": "PLAYER_DECLARATION"},
