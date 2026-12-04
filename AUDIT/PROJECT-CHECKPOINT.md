@@ -636,3 +636,13 @@ Immediately before this final three-file audit-log refresh:
 - **Status:** Node reference caller IMPLEMENTED; direct ChatGPT plugin invocation NOT VERIFIED / BLOCKED; latest integration test CI pending. Samantha remains NOT OPERATIONAL.
 - **Detailed report:** `AUDIT/REL-CHATGPT-RUNTIME-CALLER-2026-12-04.md`.
 - **Next:** verify run `47246206622`; then establish whether a supported custom execution/action surface exists in the intended Samantha GPT. Do not claim direct plugin integration until that surface is proven.
+
+### REL runtime caller — final validation update
+
+- Latest TestAccount HEAD: `0d884be1f02536ebfd01dbf5d3093fb734335526`.
+- Compare from preflight TestAccount HEAD `eb172a97505521cdb3755949e91fd0bb140945e4`: 7 commits ahead / 0 behind; exactly six changed paths, all within `REL/staging/` (runtime caller, tests, ChatGPT/plugin boundary contract, README, package manifest, GKB integration test). No unrelated active-tree path changed in this task.
+- GKB HEAD reverified unchanged: `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- Final CI run `47246206622`, job `144750001636`: **SUCCESS** on exact TestAccount HEAD `0d884be...`; 17 unit tests + 4 GKB integration tests passed, 0 failures.
+- One integration test exercises the runtime caller through the actual GKB canonical-search module at pinned SHA using synthetic canonical fixtures.
+- AUDIT report `AUDIT/REL-CHATGPT-RUNTIME-CALLER-2026-12-04.md` updated with terminal CI evidence.
+- **Final status:** Node reference caller + snapshot freshness = IMPLEMENTED / CI VERIFIED. Direct ChatGPT/GitHub plugin execution = NOT VERIFIED / BLOCKED because no supported Node execution/filesystem bridge is exposed by the inspected connector surface. Samantha remains NOT OPERATIONAL.
