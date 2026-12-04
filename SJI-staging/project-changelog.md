@@ -143,3 +143,13 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - The first run exposed an SDK module-resolution issue; the oracle script was corrected to resolve the dependency from the existing parser package installation.
 - Separate SJI Staging Tests run 47385734145 succeeded; existing-player-save validation was skipped.
 - Real player saves, parser integration, and ChatGPT upload runtime were not tested.
+
+
+## 2026-12-05 — Authorized ChatGPT-native upload runtime probe
+
+- Added `SJI-CHATGPT-UPLOAD-RUNTIME-001` under the existing TestAccount/SJI-staging folder.
+- Verified current-session Python 3.13.5 execution and read/parsed a temporary synthetic JSON file.
+- Added a bounded native JSON inspection helper and 10 synthetic tests; all 10 passed in the current ChatGPT Python session.
+- Probe reports aggregate-only file metadata and explicitly marks TowerSDK execution as `BLOCKED_SDK_RUNTIME_UNAVAILABLE`.
+- Actual user-uploaded attachment handoff remains untested; no user JSON was supplied.
+- No player save data, CI workflow, backend, API, server, database, storage, third environment, new branch, or other-branch change.
