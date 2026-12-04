@@ -445,3 +445,12 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Updated `SAMANTHA-DISTRIBUTION-UX-ARCHITECTURE-2026-12-04.md` to reflect Client-owned private GitHub storage as an optional path and private ChatGPT files as fallback.
 - Expanded the decision-log scope record to include both documents. Total intended changed paths for this task: nine, all on AUDIT.
 - No implementation, account data, permissions, runtime, tests/CI, non-AUDIT branch, PR, merge, or deployment.
+
+
+### SJI-CLIENT-STORAGE-DECISION-2026-12-04 — task closure
+
+- Final consistency review covered nine AUDIT documentation paths; all were re-fetched and reviewed.
+- Original preflight-to-pre-final comparison: 16 commits ahead / 0 behind; exactly nine intended paths changed.
+- Owner decision and supersession of the earlier blanket personal-Git prohibition are recorded. Official Samantha remains Owner-controlled/Client-read-only; Client-owned private GitHub is optional for each Client's own account data; private ChatGPT files remain the no-Git fallback.
+- No code, schema, account data, connector, permission, Project setting, non-AUDIT branch, tests/CI, PR, merge, or deployment changed.
+- **Status:** DOCUMENTATION TASK COMPLETE; no SJI implementation or operational acceptance implied.
