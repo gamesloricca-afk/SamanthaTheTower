@@ -451,3 +451,7 @@ Added `REL/staging/gkb-canonical-provider.mjs` and actual-GKB integration tests 
 Important audit discrepancy: GKB integration/architecture docs claim canonical search omits sourceRecord/unknown top-level fields, but the current adapter spreads `...record` and GKB tests assert those fields survive. Treat the documentation statement as stale; GKB was not edited.
 
 Remaining: establish a real runtime caller and run SJI/Context/SDE end-to-end; benchmark full corpus; define snapshot refresh lifecycle. See `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
+
+### Post-integration branch history preservation observed
+
+TestAccount now points to archive-anchor commit `527b9e8811d6e55b49737956e78c460a7e396e3a`, whose first parent is tested REL HEAD `d8a47aa0cbe39e172fdf9e4894370e867ac71782`. Only the migration manifest differs between those trees; all REL/CI file blobs are unchanged and verified. CI run `47244929842` passed on the parent code commit; no new run was triggered by the manifest-only change. This migration was not part of the REL task. See the post-integration addendum in `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
