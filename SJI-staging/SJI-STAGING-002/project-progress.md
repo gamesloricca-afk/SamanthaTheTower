@@ -57,3 +57,14 @@ Production backend, authentication, database persistence, tenant isolation, live
 - [ ] Obtain authoritative root collection definitions for Workshop/Cards/Bots preset target ranges before completing those index checks.
 
 Scope remains staging-only. Production runtime integration, tenant isolation, persistence, and semantic/gameplay validation remain out of scope.
+
+
+## Expanded CI verification — 2026-12-04
+- [x] Correct escaped-newline syntax in integration test source.
+- [x] GitHub Actions run [47291256176](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47291256176) completed successfully.
+- [x] Native Node.js 20 integration suite: 10 passed, 0 failed.
+- [x] Four existing fixtures validated with zero structural errors.
+- [x] Cross-reference validator exercised against all four existing fixtures and synthetic invalid-reference cases.
+- [ ] Obtain authoritative preset target collection definitions to finish global/current preset index coverage.
+- [ ] Verify TowerSDK compatibility against authoritative game export/runtime evidence before enabling any SDK-derived extraction path.
+
