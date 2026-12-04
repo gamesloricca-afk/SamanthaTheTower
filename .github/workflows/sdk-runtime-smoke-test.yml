@@ -1,10 +1,19 @@
-
 name: Samantha - TheTowerSDK JSON Export Compatibility Test
 
-on: [workflow_dispatch]
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - TestAccount
+    paths:
+      - ".github/workflows/sdk-runtime-smoke-test.yml"
+      - "SJI-staging/SJI-STAGING-002/towersdk-four-fixture-runtime-test.mjs"
+      - "fixtures/player-saves/*.json"
+      - "TheTowerData/upstream/thetowersdk/0.14.1/**"
 
 permissions:
   contents: read
+
 jobs:
   sdk-runtime-smoke-test:
     runs-on: ubuntu-24.04
@@ -57,14 +66,21 @@ jobs:
       - name: Check JSON export test script syntax
         run: |
           node --check TheTowerData/scripts/test-sdk-runtime-v3.mjs
+          node --check SJI-staging/SJI-STAGING-002/towersdk-four-fixture-runtime-test.mjs
 
-      - name: Run JSON export compatibility test
+      - name: Run JSON export package compatibility test
         run: |
           node TheTowerData/scripts/test-sdk-runtime-v3.mjs \
             "$SDK_PACKAGE_DIR" \
             "$GITHUB_WORKSPACE/sdk-json-export-report.json"
 
-      - name: Upload SDK JSON export report
+      - name: Run TowerSDK against four player-save fixtures
+        run: |
+          SDK_DIR="$SDK_PACKAGE_DIR" \
+          REPORT_PATH="$GITHUB_WORKSPACE/tower-sdk-four-fixture-report.json" \
+          node SJI-staging/SJI-STAGING-002/towersdk-four-fixture-runtime-test.mjs
+
+      - name: Upload SDK package compatibility report
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -72,3 +88,12 @@ jobs:
           path: sdk-json-export-report.json
           if-no-files-found: warn
           retention-days: 90
+
+      - name: Upload four-fixture runtime report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: TowerSDK-four-player-save-fixture-test-0.14.1
+          path: tower-sdk-four-fixture-report.json
+          if-no-files-found: warn
+          retention-days: 30
