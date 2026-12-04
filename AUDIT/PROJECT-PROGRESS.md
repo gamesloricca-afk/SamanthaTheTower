@@ -558,3 +558,17 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - **Validation:** documentation consistency review only; no tests/CI run.
 - **Next:** prepare a separate backend design proposal and obtain a new implementation authorization.
 - **Design:** `AUDIT/SJI-TENANT-ISOLATION-ARCHITECTURE-2026-12-04.md`.
+
+
+## SJI-BACKEND-TECHNICAL-DESIGN-001 — SJI Backend Technical Design v0.1
+
+**Status:** DESIGN DRAFT RECORDED / IMPLEMENTATION NOT AUTHORIZED
+
+- Completed a read-only preflight of the current AUDIT branch, read MasterPrompt.md fully, verified the current AUDIT HEAD and known branch tips, and reviewed the current SJI protocol, SJI README, TestAccount UAP validator/manifest, and REL runtime boundary.
+- Prepared a provider-neutral backend design with an authenticated HTTPS API, server-derived tenant identity, PostgreSQL-compatible tenant-scoped metadata/UAP, private encrypted raw-source object storage, pinned validation workers, immutable UAP revisions, field-level provenance, and export/correction/deletion lifecycle.
+- Added API endpoint proposal, data model, import sequence, ChatGPT integration gate, threat model, and P0/P1 security/data/E2E acceptance matrix.
+- Recorded source conflicts: stale SJI README naming/module structure; validator status values differ from protocol; validator embeds a raw clone in UAP and provides broad rather than field-level provenance.
+- No implementation or provider has been selected. Actual ChatGPT authentication/adapter compatibility remains unknown; no persistent account storage should be enabled until stable per-user identity and explicit consent are proven.
+- **Evidence:** design file `AUDIT/SJI-BACKEND-TECHNICAL-DESIGN-2026-12-04.md`; MasterPrompt SHA `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`; pre-write AUDIT HEAD `2a7929ee141ce4593669bf79aae4732ad90ef1ef`.
+- **Validation:** documentation consistency review only. No tests/CI run.
+- **Next:** Owner review of the open decisions in section 13; implementation needs a new explicit authorization.
