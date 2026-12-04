@@ -43,6 +43,7 @@ class WorkshopReportTests(unittest.TestCase):
     def test_active_and_presets_are_not_merged(self):
         result = build_workshop_report({
             "meta": {"currentPreset": 0, "presetNames": ["Fark", "Alt"]},
+            "activeRaw": {"levels": {"Damage": 10}, "enhancementLevels": {"Damage+": 3}},
             "active": {"levels": {"Damage": 10}, "enhancementLevels": {"Damage+": 3}},
             "presets": [
                 {"levels": {"Damage": 20}, "enhancementLevels": {"Damage+": 4}},
