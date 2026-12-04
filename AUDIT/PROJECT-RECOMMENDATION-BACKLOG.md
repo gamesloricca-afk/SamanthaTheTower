@@ -669,3 +669,12 @@ This status update supersedes the earlier migration-pending and authorization-bl
 | Samantha operational acceptance | NOT ESTABLISHED | Requires end-to-end evidence within ChatGPT + GitHub only |
 
 **Remaining separate documentation issue:** `SDE/README.md` still has v2-active wording, identified in the prior README alignment audit. It was not changed by the REC-INT-001 migration authorization. A separate documentation scope is required if that conflict is to be resolved.
+
+
+### REC-INT-001 v3 migration — final semantic-validation correction
+
+- The first successful schema/contract CI run was followed by a semantic review against the SDE v3 validator. It identified that the synthetic fact ref `fixture:sji:001` had to be registered in the request evidence manifest.
+- Corrected as SJI-owned, `unverified`; the fact state remains UNKNOWN. Added a direct regression assertion for ref resolution and owner/status consistency.
+- **Final TestAccount HEAD:** `8b700a6d8d81bc5d3ad477015827c725269f8ce7`.
+- **Final CI acceptance:** run `47374126356`, SUCCESS, 26/26 passed on the exact final HEAD. This supersedes run `47373404656` listed in the earlier closeout above.
+- Six REC-INT-001 paths only; live producer/handoff remains NOT VERIFIED and Samantha remains NOT OPERATIONAL.
