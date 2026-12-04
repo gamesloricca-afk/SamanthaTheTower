@@ -84,3 +84,11 @@ Obtain approval for each implementation/test/CI scope separately after the audit
 - **Regression tests:** source cases added for all corrected P0 paths.
 - **Validation:** no test execution or SDK oracle run after these edits. No claim of passing tests or full parity.
 - **Excluded:** CI workflow edits, player data, report integration, ChatGPT runtime, and all non-TestAccount branches.
+
+## 2026-12-04 — Post-P0 output/catalog checkpoint
+
+- Known and unknown Module Effects output now carries more of the pinned SDK contract, including targetSubstatId and unknown fallback metadata.
+- Catalog loaders now reject duplicate IDs and invalid required fields and verify pinned version/count metadata.
+- Exact displayValue remains pending because the canonical SDK chart/formatter has not yet been ported.
+- build_report() intentionally remains raw-only; typed Modules extraction remains separate.
+- Tests and SDK oracle NOT RUN after these edits. Full parity NOT PROVEN.
