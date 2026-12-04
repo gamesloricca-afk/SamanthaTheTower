@@ -131,3 +131,14 @@ If implementation is desired, separately inspect the actual ChatGPT/Git plugin c
 - **Restrictions:** no GKB branch changes, canonical claim mutation/publication, merge, PR, or deployment.
 - **Evidence:** implementation report `AUDIT/REL-STAGING-IMPLEMENTATION-2026-12-04.md`; TestAccount final recorded HEAD `d4a8f57ecb75580fee8a4e1c8c69cb232dd749a6`.
 - **Status:** decision applied to staging; live GKB adapter and E2E integration remain unverified.
+
+## 2026-12-04 — REL GKB read-only provider integration
+
+- **Task ID:** `REL-GKB-READONLY-INTEGRATION-2026-12-04`.
+- **Authorization:** Project Owner explicitly replied “oke lakukan” to building and testing the GKB-backed read-only provider and integration tests, on TestAccount with AUDIT reporting.
+- **Decision applied:** inject the GKB canonical-search function into a REL-owned provider on TestAccount. CI checks out the GKB source at pinned SHA `e0edb39b562f510e51ba25f79dde5cca84fbf760` as a read-only source dependency. No GKB write, merge, PR, deployment, or runtime configuration change.
+- **Adapter behavior:** paginated in-memory snapshot; exact ID lookup; incoming stored-edge lookup; conflict-group lookup; full-record clones; no write API; fail-closed pagination validation.
+- **Validation:** workflow run `47244929842` succeeded on TestAccount HEAD `d8a47aa0cbe39e172fdf9e4894370e867ac71782`; 10 unit tests and 3 actual GKB module integration tests passed.
+- **Source discrepancy:** GKB integration/architecture docs say canonical search omits sourceRecord and unknown top-level fields; code `projectResult(...){...record,...}` and GKB tests assert those fields are retained. Classified stale documentation. GKB remains unchanged; reconcile only under a separately authorized GKB documentation task.
+- **Status:** module-level GKB↔REL integration VERIFIED against pinned source; runtime integration and E2E remain unverified.
+- **Report:** `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
