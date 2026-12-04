@@ -31,7 +31,9 @@ write('enemies','SEARCH-001',{
   conflict:{conflictId:'CONFLICT-FLEET-CAP',status:'OPEN',note:'Sources disagree.',relatedClaimIds:['SEARCH-002']},
   relatedClaims:['SEARCH-002'],
   sourceRecord:{rawSourceOnlyMarker:'rawSourceOnlyMarker',nested:{sdkUnknownField:17}},
-  sdkCustomField:{preserveMe:true}
+  sdkCustomField:{preserveMe:true},
+  legacyEvidenceStatus:'LEGACY-REVIEW-REQUIRED',
+  supersedesClaimIds:['CLAIM-LEGACY-001','CLAIM-LEGACY-002']
 });
 write('enemies','SEARCH-002',{
   ...base,claimId:'SEARCH-002',subject:'Fleet population cap',
@@ -101,6 +103,8 @@ assert.equal(text.results[0].conflict.conflictId,'CONFLICT-FLEET-CAP');
 assert.equal(text.results[0].sourceRecord.rawSourceOnlyMarker,'rawSourceOnlyMarker','raw source records survive retrieval');
 assert.equal(text.results[0].sourceRecord.nested.sdkUnknownField,17,'nested unknown source fields survive retrieval');
 assert.equal(text.results[0].sdkCustomField.preserveMe,true,'unknown top-level canonical fields survive retrieval');
+assert.equal(text.results[0].legacyEvidenceStatus,'LEGACY-REVIEW-REQUIRED','legacy evidence status survives canonical search exactly');
+assert.deepEqual(text.results[0].supersedesClaimIds,['CLAIM-LEGACY-001','CLAIM-LEGACY-002'],'superseded claim IDs survive canonical search exactly and in order');
 assert.equal(searchCanonicalClaims({domainsRoot,query:'rawSourceOnlyMarker'}).totalMatches,1,'query searches preserved sourceRecord fields');
 assert.equal(text.results[0].provenance[0].sourceName,'Tower Hub — Enemies');
 assert.equal(text.conflictGroups.length,1);
