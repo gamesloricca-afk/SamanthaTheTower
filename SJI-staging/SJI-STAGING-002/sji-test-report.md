@@ -76,3 +76,12 @@ This is an isolated V8 harness result, **not** a native Node.js `npm test` execu
 The authorized workflow `.github/workflows/sji-staging-tests.yml` has been added on the `TestAccount` branch. It provisions Node.js 20 and runs both `npm test` and `npm run validate:players` from this package. Triggers cover relevant pushes, pull requests targeting `TestAccount`, and manual dispatch.
 
 **Execution status: pending first run.** Workflow installation is not a test result. The 24/24 Player-Declared Authority result above remains an isolated V8 harness result; native Node.js and GitHub Actions outcomes must be recorded only after the workflow actually completes.
+
+
+## First GitHub Actions execution — 2026-12-04
+
+<badge color="danger">INITIAL RUN: FAILED</badge>
+
+GitHub Actions run `47284725796` checked out the authorized `TestAccount` branch and provisioned Node.js 20.20.2. The `npm test` command executed 8 tests: 7 passed and 1 failed. The failing case was the declaration-correction regression test; the assertion compared the retained JSON-observed value using reference equality even when the value was an array. This was a test assertion defect, not evidence of a parser failure.
+
+The test was corrected to use deep equality for that retained JSON observation. Only `sji-integration-tests.mjs` was changed; parser implementation and player JSON fixtures were not changed. The next workflow run must confirm the fix. The validation runner was skipped in the initial run because the preceding test command failed.
