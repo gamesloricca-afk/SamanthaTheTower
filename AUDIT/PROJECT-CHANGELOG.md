@@ -333,3 +333,13 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Parent 1 is tested REL commit `d8a47aa...`; compare shows only migration manifest added, with all REL and workflow blobs unchanged.
 - CI run `47244929842` passed on parent code commit. Manifest-only anchor did not trigger workflow path filter; no claim of a CI rerun on the anchor commit.
 - Details recorded in `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
+
+
+## 2026-12-04 — TestAccount branch history preservation
+
+- Preserved 29 non-target branch tips as additional parents of TestAccount archive-anchor `527b9e8811d6e55b49737956e78c460a7e396e3a`; first parent retained tested TestAccount code `d8a47aa...`.
+- Added `MIGRATION/BRANCH-PRESERVATION-MANIFEST-2026-12-04.md`; extended it with selective tree/content review. Latest TestAccount HEAD: `eb172a97505521cdb3755949e91fd0bb140945e4`.
+- No additional files copied: TestAccount-GRE-audit is an older/subset tree; GKB and GKB/SDK pipeline content remains under GKB ownership.
+- No branch deletion, mass merge, canonical publication, PR, or deployment occurred. CI run `47244929842` passed on parent code commit `d8a47aa...`; no CI rerun on manifest-only commits is claimed.
+- Manual retirement of 29 non-target refs and post-deletion verification remain pending.
+- Full report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
