@@ -67,7 +67,9 @@ These are logical responsibilities, not separately deployed services.
 
 **Branch:** `SOP`
 
-Operating procedures, decision workflow, quality controls, governance, and terminology. SOP does not imply a separately deployed runtime.
+Operating procedures, decision workflow, quality controls, governance, and terminology. SOP does not imply a separately deployed runtime. 
+
+Current review candidate: `SOP/SOP-DA-001_v1.8.md` (Draft — pending formal Project Owner approval); v1.7 is retained unchanged.
 
 ## 7. Project principle
 
