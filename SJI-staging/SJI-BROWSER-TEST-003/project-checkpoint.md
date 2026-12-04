@@ -23,3 +23,16 @@ Forking/modifying upstream, ChatGPT upload integration, backend/API/MCP, persist
 
 ## Validation gate
 Inspect the dedicated GitHub Actions run and synthetic-only artifact before marking validation complete.
+
+
+## Validation result — 2026-12-04
+
+- **GitHub Actions:** [47320848430](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47320848430) — SUCCESS.
+- **Build:** public `thetowersdk/save-decoder` and `thetowersdk/save` imports bundled for browser; no unresolved external imports.
+- **Browser:** Playwright Chromium test passed.
+- **Parity:** `decodeSaveFile`, `decodeInflatedSave`, and `readToolExportJson` roots matched on synthetic input; all seven extractor outputs matched.
+- **Negative cases:** malformed JSON and unsupported binary/private-save input rejected.
+- **Browser errors:** none uncaught.
+- **Artifact:** `SJI-browser-public-api-test-003`, ID `15833810494`, expires 2026-12-18.
+- **Disposition:** upstream public browser decoder is usable in the tested Chromium build; no SDK fork needed for browser decoder support.
+- **Remaining limitation:** ChatGPT upload/runtime integration was not tested and remains unproven; semantic game-version compatibility remains unverified.
