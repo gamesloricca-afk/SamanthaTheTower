@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -185,8 +186,11 @@ def _read_item(raw: Any) -> dict[str, Any]:
     info_index = _enum_number(raw.get("infoIndex"))
     rarity_enum, rarity_label = _rarity(raw.get("currentRarity"))
     effects_raw = raw.get("effects")
-    effects = [(coerce_save_number(value) if coerce_save_number(value) is not None else 0)
-               for value in effects_raw] if isinstance(effects_raw, list) else []
+    effects = []
+    if isinstance(effects_raw, list):
+        for value in effects_raw:
+            numeric_effect = coerce_save_number(value)
+            effects.append(numeric_effect if numeric_effect is not None else 0)
     locks_raw = raw.get("effectLocked")
     locks = [_boolean(value) for value in locks_raw] if isinstance(locks_raw, list) else []
     identity = MODULE_CATALOG.get(info_index) if info_index is not None else None
