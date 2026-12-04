@@ -37,3 +37,10 @@ The separate `SJI-MODULE-CROSSWALK-001` decoder is not imported by this base rea
 - Added `NEGATIVE-TEST-MATRIX-2026-12-04.md` with prioritized synthetic cases and expected safety behavior.
 - Distinguished documented module catalog shape (53 rows, 52 named, empty index 0, absent index 49) from effect catalog metadata (331 rows); no assumption of contiguous effect IDs is made.
 - No implementation or test source changed; no tests were executed. SDK parity is not claimed.
+
+## 2026-12-04 — Direct SDK comparison captured
+
+- Compared the committed Python extractor against pinned SDK `read.ts` and `decode.ts`.
+- Recorded direct numeric coercion vs Python floor conversion, Assist unique upgrade type/range validation, migrated `10.0` representation behavior, and unknown-effect fallback output.
+- Corrected the interpretation of duplicate-label detection and eight-slot cap: these are preview decoder behaviors, not direct requirements of the SDK save-reader path.
+- No implementation or tests changed; no test execution or runtime parity claim.
