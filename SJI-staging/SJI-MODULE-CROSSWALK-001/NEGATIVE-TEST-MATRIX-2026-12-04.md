@@ -132,3 +132,26 @@ Acceptance requires: malformed values remain distinguishable from valid empty/fa
 - No SDK parity or actual-save parity is claimed.
 - Any implementation, automated test-file addition, parser integration, or workflow change requires separate explicit authorization.
 - Player-specific JSON and module/effect values must never be stored in this repository.
+
+## 11. Direct SDK comparison correction — 2026-12-04
+
+The following distinction supersedes any earlier wording in this matrix that implied all proposed checks are required for parity with the SDK save decoder.
+
+### Confirmed parity differences
+
+| ID | Priority | Comparison | Finding / expected test |
+|---|---|---|---|
+| SDK-NUM-001 | P0 | SDK `readSaveModuleItem()` vs Python `_read_item()` | SDK uses `coerceSaveNumber()` directly for `infoIndex`, `level`, `effects`, `rerollCounter`, and `shardsSpent`; Python floors through `_enum_number()`. Test fractional inputs and assert the observed difference. Do not assume SDK rejects them. |
+| SDK-AST-001 | P0 | SDK `decodeAssistUniqueEffectLevel()` vs Python assist upgrade parsing | SDK requires number type, integer, range 0–3. Python currently coerces/floors first. Test fractional, numeric-string, Boolean, wrapped value, out-of-range, and valid 0–3 inputs. |
+| SDK-MIG-001 | P1 | SDK migration guard vs Python migration guard | With migration flag absent, SDK accepts JS safe integer values; Python rejects JSON `10.0` because it is a float. Test `10`, `10.0`, fractional, Boolean, zero, negative, and unsafe integer boundaries. |
+| SDK-UNK-001 | P2 | SDK `decodeSingleEffectId()` vs Python unknown-ID output | SDK emits `Unknown Effect {id}`, tier `Unknown`, defaults and error; Python uses null label/rarity and error. Compare diagnostic shape and preserve raw ID. |
+
+### Explicitly not SDK save-decoder parity failures
+
+- **Duplicate labels:** SDK `decodeModuleSubstats()` flags duplicates for preview decoding, but `decodeModuleSaveEffect()` does not check duplicates across a module's saved effects. Duplicate detection remains an optional Samantha validation enhancement.
+- **Eight-position cap:** preview `decodeModuleSubstats()` processes at most eight positions, but save ingestion `readSaveModuleItem()` maps the full Effects array. Python's all-entry iteration is not a direct mismatch with that save-reader behavior. An eight-slot contract, if adopted, must be labelled as a Samantha-side structural rule.
+- **Permissive SDK coercion:** do not classify all malformed-looking numeric representations as a Python bug solely because they are non-integers. First compare the exact source function and preserve SDK behavior where parity is the goal.
+
+### Matrix status correction
+
+Earlier cases NUM-004, NUM-009, NUM-010 and the general eight-slot/duplicate-label cases remain useful defensive test ideas, but their expected behavior is **not automatically an SDK parity requirement**. Split test assertions into (a) SDK parity and (b) optional Samantha strict-validation policy. SDK oracle execution is still NOT RUN.
