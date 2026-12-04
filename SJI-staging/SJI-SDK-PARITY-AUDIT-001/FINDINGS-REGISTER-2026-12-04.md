@@ -270,3 +270,237 @@ Before implementation or claims of parity:
 This register stores audit findings and synthetic test design only. It contains no player JSON, account-specific values, or personal configurations. It does not authorize implementation, tests, workflow changes, runtime work, new environments, or changes outside `TestAccount/SJI-staging/`.
 
 **Final assessment:** Python is a partial compatibility implementation. Module Extractor is partial. Full SDK parity is **NOT PROVEN**.
+
+---
+
+# Addendum — Function-level Python vs TowerSDK 0.14.1 audit
+
+**Captured:** 2026-12-04  
+**Source:** Additional user-supplied static audit against pinned SDK commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.  
+**Evidence status:** These detailed comparisons and catalog counts are recorded as reported by the audit author. They have not been independently re-executed in this documentation update.
+
+## A1. Function-level comparison matrix
+
+| Python | TowerSDK 0.14.1 | Reported assessment |
+|---|---|---|
+| `_enum_number()` | `coerceSaveNumber()` / `readSaveEnumValue()` | Mismatch |
+| `_rarity()` | `mapModuleSaveRarityEnum()` | Downstream mismatch caused by numeric coercion |
+| `_decode_effects()` | `decodeModuleSaveEffect()` / `decodeModuleSaveSubstats()` | Output differs |
+| `_migrated_primary_level()` | `readPrimarySlotLevelAfterMigration()` | Mismatch |
+| `_migrated_assist_level()` | `readAssistSlotLevelAfterMigration()` | Mismatch |
+| Assist `type` | `readSaveEnumValue()` and category mapping | Mismatch |
+| Assist upgrade level | `decodeAssistUniqueEffectLevel()` | Mismatch |
+| `_boolean()` | `readSaveBoolean()` | Reported aligned; do not change for parity |
+| `read_save_list_items()` | `readSaveListItems()` | Nearly aligned |
+| Inventory eligibility | `isOwnedModuleSaveItem()` | Reported aligned for normal inputs; boundary parity still needs oracle coverage |
+
+## A2. P0 — Flooring changes numeric identities and enum outcomes
+
+Python `module_extractor.py` routes several module fields through `_enum_number()`, which applies `math.floor()` after numeric coercion. The audited SDK save-reader path uses `coerceSaveNumber()` directly for the compared fields rather than flooring them.
+
+Reported examples:
+
+| Input | Python reported result | SDK reported result |
+|---|---:|---:|
+| `infoIndex: 51.8` | `51` | `51.8` |
+| `currentRarity: 10.8` | `10` → Ancestral | `10.8` → no rarity enum match |
+| `effects: [6.8]` | `6` | `6.8` |
+| Assist `type: 1.8` | `1` → Armor | `1.8` → unknown type |
+| `level: 20.8` | `20` | `20.8` |
+| `rerollCounter: 3.8` | `3` | `3.8` |
+
+The high-risk case is `infoIndex: 51.8`: Python may resolve it to catalog identity 51 (reported as Gilded Sniper), while SDK retains 51.8 and does not resolve that integer identity. This is a semantic identity difference, not merely display formatting.
+
+**Audit recommendation:** separate raw SDK-compatible numeric reading from enum validation. Do not apply one flooring helper to all fields. This is a recommendation only; no code was changed.
+
+## A3. P0 — Assist unique-effect upgrade validation
+
+SDK `decodeAssistUniqueEffectLevel()` reportedly accepts only a JavaScript Number that is an integer in the inclusive range 0–3. Python first applies the generic flooring/coercion helper, so values rejected by SDK may be mapped to a valid level.
+
+| Input | Python reported output | SDK reported output |
+|---|---|---|
+| `2` | Mythic | Mythic |
+| `2.0` | Mythic | Mythic |
+| `2.8` | Mythic | `null` |
+| `"2"` | Mythic | `null` |
+| `true` | Legendary | `null` |
+| `{"value__": 2}` | Mythic | `null` |
+| `4` | `null` | `null` |
+
+**Audit recommendation:** do not route this field through generic enum conversion; match the SDK's type, integer, and range checks. The reported Boolean case is especially important because Python Boolean is a subclass of int.
+
+## A4. P0/P1 — Primary and Assist migration-level differences
+
+SDK uses `Number.isSafeInteger()` for migrated slot levels. Python uses the generic enum/floor helper and does not enforce the same safe-integer boundary.
+
+### Migration flag absent
+
+| `slotLevels[0]` | Python reported behavior | SDK reported behavior |
+|---|---|---|
+| `10` | 10 | 10 |
+| `10.0` | Falls back to item level | 10 |
+| `10.8` | Falls back to item level | Falls back to item level |
+| `9007199254740992` | Accepts value | Falls back to item level |
+
+### Migration flag true
+
+| `slotLevels[0]` | Python reported behavior | SDK reported behavior |
+|---|---|---|
+| `10` | 10 | 10 |
+| `10.8` | Floors to 10 | Falls back to item level |
+| `9007199254740992` | Accepts value | Falls back to item level |
+
+The fractional-value mismatch can yield an incorrect level. The safe-integer boundary is a separate compatibility issue. Both `_migrated_primary_level()` and `_migrated_assist_level()` are in scope.
+
+## A5. P1 — Module Effects APIs must not be conflated
+
+The audit distinguishes three SDK functions:
+1. `decodeModuleSaveEffect()`
+2. `decodeModuleSaveSubstats()`
+3. `decodeModuleSubstats()`
+
+Python `_decode_effects()` is closest to the save-substats decoder path, not the preview decoder. Reported field comparison:
+
+| Field/behavior | Python | SDK save-effect/substats path |
+|---|---|---|
+| Slot index | Present | Present |
+| Effect ID | Present | Present |
+| Label | Present | Present |
+| Rarity | Present | Present |
+| Locked | Present | Present |
+| Target substat ID | Missing | Present |
+| Display value | Missing | Present |
+| Benefit value | Present | Available from effect decoder |
+| Benefit type | Not passed through | Present from effect decoder |
+| Module type | Not passed through | Present from effect decoder |
+| Cluster index | Present | Present |
+| Unknown effect | Null label/rarity | `Unknown Effect {id}`, tier `Unknown` |
+
+The Python effect catalog reportedly already has `benefitType`, but the extractor does not pass it through. SDK display values are canonical presentation values (examples: `+5`, `+10%`, `+2x`, `-20s`) and cannot be inferred solely from a raw numeric benefit value.
+
+### Empty effect ID and preview/save distinction
+
+The audit corrects the earlier concern about Effect ID 0:
+- Python omits ID 0 from its decoded list.
+- SDK `decodeModuleSaveSubstats()` also skips ID 0.
+- SDK `decodeModuleSubstats()` is a preview decoder with an eight-position output contract.
+
+Therefore omission of ID 0 is **not** a mismatch against the comparable SDK save-substats decoder. An explicit eight-position SJI record format, if desired, is an additional SJI contract, not a save-decoder parity requirement.
+
+## A6. Positive finding — catalog snapshot reportedly matches pinned SDK
+
+The audit author reports a static comparison with these results:
+
+| Catalog data | Reported match |
+|---|---:|
+| Named module identities (name, initials, category) | 52 / 52 |
+| Effect catalog (IDs, category, rarity, benefit, benefitType, clusterIndex) | 331 / 331 |
+| Cluster labels and categories | 74 / 74 |
+
+No catalog data discrepancy was reported in the compared snapshot. The recommended work is to add automated drift/duplicate checks in a separately authorized task, not to rebuild the catalog.
+
+**Evidence boundary:** this is a recorded result from the supplied static audit, not a fresh comparison executed by this assistant. Catalog correctness is therefore recorded as “reported exact match; independent revalidation pending”.
+
+## A7. Base parser and parity-oracle findings
+
+### A7.1 Type-aware recursive comparator — P1 test-integrity defect
+
+Python ordinary equality considers `True == 1` and `False == 0`, including nested dict values. JavaScript Boolean and Number are distinct types. The comparator in `parity_test.py` can therefore miss a Boolean/Number mismatch.
+
+Recommended comparator behavior:
+- recursively compare object keys, array positions, and scalar values;
+- compare Boolean separately from Number;
+- treat Python int/float as the JS Number family when the values are equal and finite;
+- explicitly define non-finite and negative-zero handling.
+
+No comparator implementation or reproducer execution was performed in this capture.
+
+### A7.2 Huge integer conversion — P1 robustness
+
+The audit reports that `math.isfinite(value)` on sufficiently large Python integers can raise `OverflowError` due to float conversion. JavaScript Number conversion may instead produce a non-finite value, which SDK `coerceSaveNumber()` maps to `null`.
+
+Recommended design distinction:
+- preserve exact raw integer data where required (for example, the existing `coinsSpentRaw` concept);
+- separately produce a Number-compatible value that follows SDK conversion semantics;
+- handle overflow without an uncaught exception.
+
+No runtime reproducer was executed in this capture.
+
+### A7.3 BOM inconsistency — P2
+
+Reported behavior in `parse_tool_export_json()`:
+- bytes input uses `utf-8-sig` and strips BOM;
+- str input does not strip BOM.
+
+Equivalent JSON supplied as bytes versus str can therefore parse differently. This is a base-parser normalization issue, not a Modules-only issue.
+
+### A7.4 Module tests are not wired into inspected CI workflows — P0 validation gap
+
+The supplied audit reports inspection of:
+- `.github/workflows/sji-python-parser-001.yml`
+- `.github/workflows/sji-staging-tests.yml`
+
+The first runs Python tests under `SJI-PYTHON-PARSER-001/tests`; the second runs `npm test` under `SJI-STAGING-002`. Neither was reported to invoke `SJI-MODULE-CROSSWALK-001/tests/test_modules.py`.
+
+The audit also reports nine Python Module Extractor tests authored but not executed, and no direct Python-vs-SDK oracle comparison. This is a validation coverage gap, not evidence that tests fail or pass.
+
+**Change boundary:** no workflow changes are authorized by this finding. Any CI modification requires separate explicit approval.
+
+## A8. Corrected non-mismatch / optional-validation classifications
+
+| Area | Updated audit classification |
+|---|---|
+| Python `_boolean()` vs SDK `readSaveBoolean()` | Reported aligned; do not change for parity |
+| Unity List `_items` and `_size` | Reported aligned / nearly aligned; preserve live-size behavior |
+| Effect ID 0 omitted from decoded save list | Not a mismatch against `decodeModuleSaveSubstats()` |
+| Duplicate effect detection | Preview decoder behavior; optional SJI validation, not save-reader parity |
+| Eight-slot limit | Preview decoder behavior; not a requirement of `readSaveModuleItem()` save-reader parity |
+| Duplicate Assist categories | SDK reader does not enforce it; optional SJI validation |
+| Inventory eligibility | Reported aligned for normal inputs; edge-case oracle parity remains to be proven |
+
+These corrections supersede earlier tentative risk labels where the new function-level audit provides a more precise SDK API comparison. Keep SDK compatibility behavior separate from stricter optional SJI validation.
+
+## A9. Revised priority sequence
+
+| Priority | Work item | Audit disposition |
+|---|---|---|
+| P0 | Separate numeric reading from enum validation; remove generic flooring where SDK preserves the number | Reported direct mismatch; implementation not authorized |
+| P0 | Match Assist upgrade type/integer/range validation | Reported direct mismatch; implementation not authorized |
+| P0 | Match primary and Assist migration safe-integer/fallback rules | Reported direct mismatch; implementation not authorized |
+| P0 | Build identical-input Python-vs-pinned-SDK oracle tests | Missing proof; no test run |
+| P0 | Add Module Extractor tests and SDK oracle to CI | Reported CI coverage gap; workflow changes require separate approval |
+| P1 | Complete Module Effects fields and unknown-effect fallback | Output contract incomplete |
+| P1 | Type-aware recursive comparator | Test integrity risk |
+| P1 | Huge integer conversion/overflow handling | Robustness risk |
+| P1 | Explicit decision on `extract_modules()` integration into `build_report()` | Product/report contract decision pending |
+| P2 | Consistent BOM normalization for str/bytes | Parser normalization issue |
+| P2 | Catalog duplicate/schema/drift safeguards | Positive snapshot match reported; guard automation still recommended |
+
+## A10. Required oracle test cases
+
+Use identical synthetic JSON inputs for Python and the exact pinned TowerSDK 0.14.1. Preserve raw input and compare SDK-compatible output with a recursive type-aware comparator.
+
+1. `infoIndex`: integer, integral float, fractional, string, unknown.
+2. `currentRarity`: integer, fractional, zero, out-of-range.
+3. `effects`: valid ID, empty ID, fractional ID, unknown ID.
+4. Assist `type`: valid integer, fractional, unknown.
+5. `uniqueEffectEfficiencyLevel`: integer 0–3, fractional, string, Boolean, wrapper object.
+6. Migration: flag absent, false, true; fractional levels; safe-integer boundary.
+7. Inventory: `_items` with `_size`; module without rarity; module without level and without effects.
+8. Unknown effects: label, rarity/tier, and diagnostics.
+9. Display: compare canonical `displayValue` from SDK.
+10. Catalog: compare IDs, categories, labels, rarity, benefit, benefitType, and cluster metadata.
+
+Pin the oracle to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`; do not use an unpinned latest SDK.
+
+## A11. Final assessment update
+
+- **Catalog:** strong according to the supplied static snapshot comparison; 52/52 modules, 331/331 effects, 74/74 clusters reported exact. Independent revalidation not performed here.
+- **Numeric extraction:** needs correction; flooring can produce wrong module identity, rarity, Assist type, effect ID, and numeric fields.
+- **Assist and migration:** reported behavior differs from SDK validation rules.
+- **Module Effects:** partial output contract; display and target-substat information missing, plus metadata/fallback differences.
+- **Parity validation:** insufficient; comparator has a type-confusion risk and no executed Python-vs-SDK oracle evidence is recorded.
+- **CI:** Module Extractor tests are reported absent from both inspected workflows; no workflow change was made.
+- **Positive parity:** `_boolean()` and live Unity List size handling are reported aligned; preserve them rather than tightening behavior indiscriminately.
+
+**Overall:** Python remains a partial TowerSDK compatibility implementation. The catalog snapshot is reported to match; the extraction logic and validation evidence are not yet equivalent. Full extraction parity and semantic parity remain **NOT PROVEN**.
