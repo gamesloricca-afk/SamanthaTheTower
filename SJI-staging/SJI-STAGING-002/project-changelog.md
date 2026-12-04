@@ -44,3 +44,16 @@
 - Aggregate validation runner: all four existing player saves returned `VALID_WITH_WARNINGS`, with zero structural errors, 437 root fields and 38 array contracts each.
 - Cross-reference checks executed: 2,309 / 1,614 / 2,918 / 1,073 across the four fixtures respectively. Warnings explicitly identify unavailable global/current preset target collections; schema registry remains `SCHEMA_REGISTRY_NOT_VERIFIED`.
 - The run confirms this staging test suite and implemented checks only. It does not verify TowerSDK/game tuple compatibility, complete preset-index coverage, registry authenticity, production readiness, runtime integration, or tenant isolation.
+
+
+## 2026-12-04 — TowerSDK runtime executed against four existing fixtures
+
+- GitHub Actions run [47302212749](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47302212749) completed with overall conclusion `success`.
+- The workflow installed the published `thetowersdk@0.14.1` package and executed it under Node.js 24.22.3 on Ubuntu.
+- The new fixture runtime test called the SDK's public `readToolExportJson()` and seven public extractors: Workshop, Modules, Cards, Labs, Perks, Relics, and Battle History.
+- **Fixture result:** 4/4 SDK reads returned objects; each normalized root contained 437 fields.
+- **Extractor result:** 28 calls; 24 returned objects, 4 returned arrays, 0 returned null, and 0 threw errors.
+- The aggregate report is uploaded as workflow artifact `TowerSDK-four-player-save-fixture-test-0.14.1` (artifact ID `15824567542`, 30-day retention). It excludes raw JSON and player values.
+- The older SDK graph/export compatibility validator still reports 17 passed, 1 failed, and 1 warning due to an origin/schema mismatch (`game` is observed but absent from the schema enum). That legacy check is advisory and did not block the new fixture runtime test; its failure is not represented as a pass.
+- **Evidence boundary:** TowerSDK has now genuinely executed against these four repository fixtures in GitHub Actions. This does not provide a TowerSDK runtime inside ChatGPT, does not prove the live upload-to-Samantha flow, does not establish semantic correctness of extracted game data, and does not change Player-Declared Authority.
+- No fixture, player JSON, parser, or other branch was modified. No new branch or folder was created.
