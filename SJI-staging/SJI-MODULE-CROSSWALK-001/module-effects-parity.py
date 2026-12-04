@@ -38,7 +38,7 @@ def normalize_python_slots(equipped):
 
 def main():
     if len(sys.argv) != 3:
-        raise SystemExit("Usage: module-effects-parity.py synthetic.json sdk-oracle.json")
+        raise SystemExit("Usage: module-effects-parity.py input.json sdk-oracle.json")
     source = Path(sys.argv[1]).read_bytes()
     root = parse_tool_export_json(source)
     oracle = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))
@@ -56,9 +56,9 @@ def main():
             raise SystemExit(f"FAIL: {slot_key} does not contain exactly eight positions")
         if not sdk_json_equal(actual[slot_key], expected[slot_key]):
             raise SystemExit(f"FAIL: Module Effects parity differs for {slot_key}")
-    print("PASS: Python Module Effects output matches TowerSDK 0.14.1 for all synthetic primary/Assist slots.")
-    print("PASS: eight positional slots, empty positions, unknown IDs, and canonical display values match.")
-    print("LIMIT: no real player-save fixture or ChatGPT upload runtime was used.")
+    print("PASS: Python Module Effects output matches TowerSDK 0.14.1 for all detected primary/Assist slots.")
+    print("PASS: eight positional slots and decoded SDK fields match for the supplied input.")
+    print("PRIVACY: only aggregate pass/fail and slot keys are written to standard output.")
 
 
 if __name__ == "__main__":
