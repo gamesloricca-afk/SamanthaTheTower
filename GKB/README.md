@@ -2,6 +2,8 @@
 
 **Project principle: Optimize Decisions, Not Popularity.**
 
+> **Architecture boundary (2026-12-04):** GKB is the owner branch for universal game knowledge. Samantha has only two approved environments—ChatGPT and GitHub. Repository Node.js tools and GitHub Actions are for artifact maintenance/CI validation; they are not an executable GKB runtime inside ChatGPT or a player-facing service.
+
 This directory contains Samantha's universal Game Knowledge Base (GKB) for **The Tower: Idle Tower Defense**.
 
 GKB provides reusable game knowledge for Samantha. It is separate from player-account data and player-specific experiments. Its purpose is to support clear, evidence-aware answers and strategic decisions—not to build infrastructure for its own sake.
@@ -33,11 +35,10 @@ GKB stores universal information about:
 Keep these boundaries:
 
 - **GKB:** universal game knowledge.
-- **SJI / PAI:** player JSON processing and individual account information.
-- **PPI:** player configurations and presets.
-- **PER:** player-specific experiments.
+- **SJI:** player JSON processing and individual account/preset context. Former PAI/PPI responsibilities are consolidated into SJI.
+- **Player experiments:** not a separate branch/function; keep individual observations isolated and do not automatically promote them to universal knowledge.
 - **GRE:** examination of available game-related source code and metadata. GRE evidence can inform GKB, but declarations or static source inspection do not automatically prove live game behavior.
-- **ESER:** source and evidence registration responsibility. Reuse existing provenance/source records; do not create a separate service unless it is needed.
+- **Source/evidence provenance:** part of GKB's canonical knowledge lifecycle; former ESER responsibilities are consolidated into GKB, not a separate service.
 
 These are responsibilities, not a requirement to create separate databases or services.
 
@@ -69,9 +70,9 @@ Imported SDK/GRE information is not automatically Samantha-verified. Structural 
 | `reports/` | SDK knowledge-graph validation report |
 | `validation/` | Phase reports, source audits, GRE integration notes, and review records |
 | `tests/` | Schema, adapter, staging, review, and pipeline tests |
-| `runtime/` | Isolated Node.js runtime and pinned dependencies |
+| `runtime/` | Node.js package/CLI source and pinned dependencies for repository maintenance and CI validation; not a ChatGPT or player-facing runtime |
 
-The SDK dependency is pinned to `thetowersdk@0.14.1`. The runtime uses Node.js 20 and the checked-in lockfile.
+The SDK dependency is pinned to `thetowersdk@0.14.1`. Node.js 20 and the checked-in lockfile describe the repository package/CI toolchain only; they do not establish a runtime callable from ChatGPT or a deployed service.
 
 ### Existing capabilities
 
@@ -173,7 +174,9 @@ npm run validate:gkb
 
 The runner executes each declared test entry point directly with Node.js, continues after individual failures, and prints a JSON summary with passed/failed checks and a non-zero exit code if any check fails. It performs tests only; it does not publish claims or modify canonical records. CI's GKB PR Regression remains the broader repository workflow and also runs compatibility and SDK checks.
 
-## 6. Runtime and tests
+## 6. Repository validation and tests
+
+The following commands describe repository-side package validation. They are not instructions for ChatGPT to execute arbitrary GitHub code and do not create a player-facing GKB runtime. Run them only through an authorized repository/CI validation path.
 
 Run commands from `GKB/runtime`:
 
@@ -205,7 +208,7 @@ Keep the next work focused:
 1. **Canonical quality and coverage:** assess evidence quality, provenance completeness, version scope, conflicts, and domain coverage across the existing 5,283 claims; do not infer quality from volume.
 2. **Controlled publishing:** the explicit `canonical-publisher.mjs` write boundary is implemented, requires an explicit APPROVE decision, prevents duplicate IDs/overwrites, and is limited to 100 claims per batch. Preserve these gates.
 3. **Search completeness:** `canonical-search.mjs` returns a shallow copy of each stored record (`...record`), preserving enumerable top-level fields such as `sourceRecord` and unknown top-level properties, then applies defaults to selected optional fields and adds the canonical relative file path. Existing tests explicitly cover `sourceRecord`, nested unknown source data, and an unknown top-level field. This is not a deep-clone or immutability guarantee; dedicated field-specific regression assertions for `legacyEvidenceStatus` and `supersedesClaimIds` are not present.
-4. **REL integration:** relationship traversal remains a separate-branch prototype and is not a GKB capability; reconcile it against the MasterPrompt contract before integration.
+4. **REL integration:** REL is a logical relationship/retrieval capability, not a separate branch or hosted service. Its TestAccount staging prototype is not a deployed runtime or automatically integrated into GKB.
 5. **Operational checks:** `npm run validate:gkb` runs the package's 49 `test:*` scripts; check current workflow runs before claiming CI validation.
 
 Do not build a dashboard, a new database service, or another metadata subsystem before these basic operations work.
@@ -219,7 +222,7 @@ Do not build a dashboard, a new database service, or another metadata subsystem 
 - Do not silently resolve conflicts.
 - Keep TheTowerSDK as an external pinned dependency; do not fork it.
 - Inspect before modifying, test meaningful changes, and report limitations honestly.
-- Do not modify `main` without explicit authorization.
+- Do not modify `main` except within an explicitly authorized scope; this document update does not authorize unrelated code, schema, canonical-data, or workflow changes.
 
 ---
 
