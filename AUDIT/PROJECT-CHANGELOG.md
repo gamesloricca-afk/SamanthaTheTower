@@ -388,3 +388,14 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Recorded read-only official-source runtime, owner-controlled official contributions, graceful failure, complexity abstraction, and separate SJI user-data ownership.
 - Documented outstanding license, GitHub permission, ChatGPT sharing, runtime credential, and tenant-isolation gates.
 - AUDIT documentation-only change. No code, tests, CI, permissions, runtime, GPT/Project settings, canonical data, or non-AUDIT branches changed.
+
+
+## 2026-12-04 — Samantha distribution security/readiness audit
+
+- Added a detailed audit of licensing/third-party rights, GitHub permissions and branch protection, ChatGPT Project sharing, REL runtime access, and SJI tenant isolation.
+- Recorded missing root license and unresolved third-party rights in vendored TheTowerSDK NOTICE; blanket licensing remains blocked pending path-level rights review.
+- Recorded public repository read access, all seven branches unprotected, empty rulesets result, and current connector's owner/Admin permission.
+- Recorded Chat-versus-Edit Project permissions and the shared Project data-visibility boundary.
+- Recorded that the TestAccount REL caller is a staging artifact and the live read-only GitHub loader/direct ChatGPT runtime are unverified.
+- Recorded SJI's documented isolation requirements and partial validator/manifest artifacts, without evidence of tenant-aware persistence or access enforcement.
+- AUDIT documentation-only update. No code, license, token, permission, branch rule, Project setting, runtime, hosting, canonical data, tests, CI, or non-AUDIT branch changed.
