@@ -801,3 +801,17 @@ Main advanced to `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0` after register creat
 - SDK origin schema still reports 70 origin-enum mismatches (`otherErrorCount=0`, `expectedOriginConflictsOnly=true`). Workflow success is not zero schema mismatches.
 - No implementation, schema, canonical claims, documentation, workflow, staging or conflict record changed. Domain 17 conflicts remain open and no source winner was selected.
 - Status: COMPLETE / TESTS PASSED / CI SUCCESS WITH KNOWN ORIGIN-ENUM CONDITION.
+
+
+## 2026-12-04 — REL-RUNTIME-API-001 staging implementation
+
+- Authorized scope: initial authenticated REL Runtime API, pinned GKB host loader, tests, and REL staging documentation/workflow. Deployment and ChatGPT connector setup excluded.
+- Implemented on TestAccount: runtime-api.mjs, runtime-bootstrap.mjs, runtime-server.mjs, API/bootstrap tests, caller cleanup lifecycle, package scripts, README, and current GKB workflow pin.
+- Final TestAccount HEAD tested: f5cf9d634a7186cf348a94d511f77db4b6625ea3.
+- Workflow 47284690991 SUCCESS: 31 unit tests passed / 0 failed; 4 GKB integration tests passed / 0 failed. Node 24.22.3. Pinned GKB SHA 370a6787a59e64b268652eaf836f643152d56ada.
+- API contract is read-only and rejects unknown fields; bearer authentication and bounded traversal are enforced. Loader checks the approved repository origin and exact commit SHA; it fails closed if the required commit is missing locally.
+- Limitation: Git mirror synchronization is an external operator/deployment responsibility; no live hosted runtime, HTTPS ingress, secret manager, or Project connector was configured.
+- One independent SJI report update was observed in the TestAccount compare and was not changed by this task.
+- Status: STAGING IMPLEMENTED / CI VERIFIED; deployment and ChatGPT Project invocation NOT VERIFIED.
+- Next: secure staging hosting and read-only mirror sync require separate approval; then test an approved MCP/App connector from the existing ChatGPT Project.
+- Report: AUDIT/REL-RUNTIME-API-001-STAGING-IMPLEMENTATION-2026-12-04.md.
