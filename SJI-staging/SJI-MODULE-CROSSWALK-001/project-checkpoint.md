@@ -75,3 +75,13 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 - **Audit correction:** duplicate-label checking and eight-position cap are preview-decoder behavior (`decodeModuleSubstats()`), not requirements of the comparable save-reading path. Do not label them direct save-decoder parity bugs.
 - **Scope:** documentation only. No code/test/fixture/catalog/workflow changes and no tests run.
 - **Next:** prioritize numeric conversion and Assist upgrade parity; separately decide migration edge handling and unknown-effect diagnostics. Optional defensive validation must remain distinct from SDK parity.
+
+## 2026-12-04 — Authorized P0 correction checkpoint
+
+- Numeric semantics: fractional values are no longer floored by _enum_number(). Integer catalog keys resolve only when the SDK-coerced value is integral.
+- Assist upgrade: strict raw JSON Number, integer, and 0–3 validation is used; booleans, strings, wrappers, fractions, and out-of-range values are rejected.
+- Migration: primary and Assist migrated levels use safe-integer semantics. JSON 10.0 is accepted; fractional and unsafe values fall back to the item level.
+- Malformed effects: invalid values are not rewritten as empty ID 0; inventory eligibility safely handles them.
+- Tests: regression tests added for primary and Assist migration, fractional values, Assist upgrade inputs, overflow, and oracle comparator types.
+- Validation: tests and SDK oracle NOT RUN after the changes. Full parity remains NOT PROVEN.
+- Boundaries: no CI workflow changes, no player JSON, no other branch changes, and no report/runtime integration.
