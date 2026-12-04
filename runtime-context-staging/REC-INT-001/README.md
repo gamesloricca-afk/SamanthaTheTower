@@ -302,15 +302,30 @@ The SDE request contract has a new major-version target. This section supersedes
 - **Independent versions:** `policyVersion` remains 2.0.0; SDE Decision Result remains 2.0.0. Request schema version, policy version, adapter-envelope version and result version are separate identifiers.
 - **Verified SDE source:** branch `SDE`, HEAD `c702bb0d5b95042449bcc51c898b9131afc025f1`; v3 request schema blob `e93081c5ec6973de0d701423c0aec621a56293f5`; v2 request schema blob `b3fc40ff117c2dc4044dc6a0cbcf71732c33774c`. The SDE implementation report records CI run `47367574892` passing 52/52 tests on that HEAD.
 
-### REC-INT-001 staging status — not yet migrated to v3
+### REC-INT-001 staging status at the pre-migration HEAD — historical record
 
-At the current `TestAccount` HEAD `d77b98d37931ce81b66b5924a84157f1919194ad`, the REC-INT-001 staging artifacts still represent the historical v2 contract:
+At the pre-migration `TestAccount` HEAD `d77b98d37931ce81b66b5924a84157f1919194ad`, the REC-INT-001 staging artifacts still represented the historical v2 contract:
 
 - `schemas/contracts.schema.json` requires adapter `targetContractVersion = "2.0.0"` (blob `0ae0bc122f3afc7e5186da2cb4ee91a2ec576bb3`).
 - `fixtures/valid-fixtures.json` embeds request `schemaVersion = "2.0.0"` (blob `25d2cc99a0633f159ba8bb8aaa4f2536fdbf2877`).
 - `references/sde-decision-request.v2.schema.snapshot.json` remains pinned to the historical v2 schema (blob `b3fc40ff117c2dc4044dc6a0cbcf71732c33774c`).
 - `tests/contracts.test.mjs` imports and validates the v2 snapshot; no v3 snapshot or v3 adapter assertion is present (blob `9ef07983812569a43cef8b7f8ad30e5099ef99a8`).
 
-Therefore this README declares **v3 as the target**, but does not claim that the REC-INT-001 adapter, fixture, snapshot or contract tests have migrated to v3. The staging migration remains a separate, explicitly scoped task. Until that migration and its CI evidence are complete, the existing CTEST-002 result proves only compatibility with the pinned historical v2 snapshot, not compatibility with the current v3 target and not live module integration.
+That statement records the accurate state at the pre-migration HEAD only. It is superseded by section 17 below, which records the separately authorized v3 staging migration and its validation evidence.
 
 No live SJI/GKB/REL-to-SDE handoff, ChatGPT execution of the Node.js SDE module, end-to-end integration or Samantha operational acceptance is implied by the SDE v3 implementation or its standalone CI.
+
+
+## 17. REC-INT-001 v3 staging migration — completed scope (2026-12-04)
+
+- **Task:** `REC-INT-001-V3-STAGING-MIGRATION-002`.
+- **Current request target:** SDE Decision Request v3.0.0, exact schema snapshot `references/sde-decision-request.v3.schema.snapshot.json`.
+- **Adapter envelope:** remains `adapterContractVersion: 1.0.0`; its `targetContractVersion` is now `3.0.0` and embedded request is validated against the v3 schema.
+- **Historical compatibility:** the exact pre-migration v2 request is retained separately as `adapterV2Compatibility` in the synthetic fixture and validated against the unchanged pinned v2 schema snapshot. V2-only compatibility validation does not use v3-only requirements.
+- **Source manifest:** preserves the v2 schema pin at the approved pre-hardening SDE baseline and adds the v3 schema pin from SDE HEAD `c702bb0d5b95042449bcc51c898b9131afc025f1`. Decision Result v2.0.0 remains unchanged.
+- **Policy version:** `policyVersion: 2.0.0` remains separate from request schema version.
+- **Fixture integrity:** synthetic account fact `research.Damage` remains `unknown`; no value was fabricated. The existing conflicting GKB fixture and evidence statuses remain unchanged.
+- **Tests:** current v3 adapter validation, v2 historical compatibility, version mismatch rejection, v3 known-fact provenance requirement, result-v2 validation, and the existing module contract invariants are covered by the REC-INT-001 CI run recorded in the audit report.
+- **Evidence boundary:** CI proves schema/contract behavior against pinned synthetic fixtures only. It does not prove live SJI/GKB/REL/SDE adapters, ChatGPT execution of Node.js, cross-module handoff, end-to-end operation, or Samantha operational acceptance.
+- **Detailed evidence:** `AUDIT/REC-INT-001-V3-STAGING-MIGRATION-2026-12-04.md`.
+
