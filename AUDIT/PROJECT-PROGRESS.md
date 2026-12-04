@@ -1050,3 +1050,13 @@ Owner authorization received for README alignment across all seven branches and 
 - **TestAccount movement:** since prior inspected HEAD d9d3f45db9b04d701c631acd8fdc6ce8711d1662, branch advanced 14 commits across nine SJI Labs/Workshop adapter and workflow paths. Latest SJI Staging Tests run 47388264984 succeeded. Earlier Python adapter run 47387146658 failed at Labs/Workshop synthetic unit tests; the later successful run is a separate workflow and does not retroactively change that failed run or prove JSON-to-UAP acceptance.
 - **Status:** AUDIT design/documentation alignment in progress/completed subject to post-write verification. No non-AUDIT writes and no implementation changes.
 - **Outstanding:** verify all modified documents and final AUDIT HEAD; run no code CI because scope is documentation-only. UO-01..UO-10 end-to-end tests remain not verified. Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-05 — UAP-OUTPUT-PRESENTATION-001
+
+- Completed the documentation contract for UAP labels, mapping confidence, numeric notation, raw/display separation, units, field states, coverage, and provenance.
+- Existing TestAccount/GRE documentation is the label reference; no duplicate label catalogue was created.
+- Candidate decoded constants remain candidates; source commit/blob provenance is required for applied mappings.
+- Added UO-11 golden-output acceptance criterion. No parser/adapter implementation was changed or claimed conformant.
+- **Status:** AUDIT documentation contract recorded; implementation and actual JSON-to-UAP output conformance not verified.
+- **Next:** before re-reading the player JSON, run a non-sensitive/synthetic golden-output check against the contract; then perform the authorized actual JSON read once and report conformance gaps.
