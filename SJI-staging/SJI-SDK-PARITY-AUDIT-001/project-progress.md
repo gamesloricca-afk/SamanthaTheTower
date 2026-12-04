@@ -66,3 +66,13 @@ This is an audit record, not a parity result. Python base reader remains partial
 - [ ] Execute regression tests and pinned SDK oracle comparisons in an authorized runtime.
 - [ ] Reassess remaining Effects output contract and integration items under a separate scope.
 - **Status:** P0 code/test-source corrections authored; validation NOT RUN; full parity NOT PROVEN.
+
+## 2026-12-04 — Effects output and catalog follow-up
+
+- [x] Added SDK metadata fields and targetSubstatId to known effect records.
+- [x] Added SDK-style unknown-effect fallback.
+- [x] Added duplicate/schema/version/count guards to catalog loading.
+- [x] Added synthetic regression cases for new effect output and catalog validation.
+- [ ] Port exact pinned SDK canonical displayValue chart/formatter.
+- [ ] Execute synthetic tests and pinned SDK oracle checks.
+- Status: implementation follow-up ongoing; displayValue incomplete; tests NOT RUN; parity NOT PROVEN.
