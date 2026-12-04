@@ -352,3 +352,11 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - First CI run `47246068457`: SUCCESS, 17 unit tests + 3 integration tests. One more integration test now exercises the caller against the actual pinned GKB canonical-search module; run `47246206622` awaits terminal verification.
 - Implementation is staging-only on TestAccount. Direct ChatGPT plugin invocation remains NOT VERIFIED; no GKB changes, merge, PR, or deployment.
 - Report: `AUDIT/REL-CHATGPT-RUNTIME-CALLER-2026-12-04.md`.
+
+### REL runtime caller — CI completion
+
+- Final TestAccount HEAD `0d884be1f02536ebfd01dbf5d3093fb734335526`.
+- CI run `47246206622`: SUCCESS; 17 unit tests + 4 GKB integration tests passed.
+- Added integration coverage for the revision-aware caller using the actual pinned GKB canonical-search module and synthetic canonical fixture records.
+- TestAccount diff from preflight contains exactly six REL staging paths. GKB HEAD remains `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- Node reference caller and freshness policy are CI verified; direct ChatGPT/GitHub plugin execution remains blocked/unverified because the connector surface does not demonstrate Node execution or filesystem mounting.
