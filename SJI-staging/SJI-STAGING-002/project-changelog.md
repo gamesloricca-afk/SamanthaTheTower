@@ -19,3 +19,10 @@
 - First GitHub Actions run must complete before native CI status can be reported.
 
 - First native Node.js 20 CI run exposed one test assertion using reference equality for a JSON array; corrected the regression assertion to compare array contents. Parser behavior was not changed.
+
+
+## 2026-12-04 — Native Node.js CI verified
+- Corrected the array-value assertion in the correction-history regression test; parser behavior and player fixtures were unchanged.
+- GitHub Actions run [47284932145](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47284932145) completed successfully on Node.js 20.20.2.
+- Native `npm test`: 8/8 passed. `npm run validate:players`: all four existing fixtures completed with zero structural errors.
+- All four fixture reports retain the expected `SCHEMA_REGISTRY_NOT_VERIFIED` warning; cross-reference count remains zero and is not claimed as implemented.
