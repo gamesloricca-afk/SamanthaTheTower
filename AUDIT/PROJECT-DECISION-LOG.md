@@ -205,3 +205,15 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **Not decided / unknown:** PR references, workflow/deployment references, and external automation dependencies have not been conclusively audited. No further deletion or cleanup is authorized by this record.
 - **No implication:** deletion does not mean source code was merged or integrated; no new CI or operational acceptance is claimed.
 - **Evidence report:** `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
+
+
+## 2026-12-04 — Samantha read-first distribution and ownership model
+
+- **Task ID:** `SAM-DIST-UX-ARCH-2026-12-04`.
+- **User decision:** ordinary ChatGPT users are Readers and should not need Git/GitHub knowledge or a personal repository. Users who intentionally modify Samantha must use a Git repository they own, via fork or download/clone. The official repository remains owner-governed.
+- **Decision recorded:** Reader / Developer / Owner user classes; read-only official-source consumption by Samantha runtime; developer changes remain in user-owned repositories; official contributions require owner review; user/account data remains separate from GKB.
+- **UX principles:** read-first, no Git requirement for Readers, complexity handled internally by Samantha, graceful failure when evidence/dependencies are unavailable, optional developer path.
+- **Constraints:** read-only runtime cannot push automatic AUDIT updates; it can prepare reports/patches for owner review. License terms, ChatGPT sharing permissions, GitHub collaborator permissions, runtime credentials, and SJI tenant isolation remain separate gates.
+- **Scope:** AUDIT documentation only. No code, runtime, hosting, permission, GPT/Project configuration, canonical data, or other branch changed.
+- **Status:** DESIGN DECISION RECORDED / DOCUMENTATION ONLY; implementation and operational acceptance remain unverified.
+- **Report:** `AUDIT/SAMANTHA-DISTRIBUTION-UX-ARCHITECTURE-2026-12-04.md`.
