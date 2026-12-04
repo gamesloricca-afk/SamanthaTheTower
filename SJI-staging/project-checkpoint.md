@@ -157,3 +157,13 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - Catalog duplicate/schema/version/count checks are in place.
 - Base parser report remains raw-only by design.
 - New/updated regression tests are NOT RUN. No pinned SDK oracle comparison has been executed after the edits.
+
+
+## 2026-12-05 — Labs + Workshop report checkpoint
+
+- **Folder:** `SJI-LABS-WORKSHOP-REPORT-001/` under TestAccount/SJI-staging.
+- **Status:** report contract authored; synthetic test execution pending.
+- **Implemented:** Labs summary/research/queue report, Tower suffix formatter, Workshop raw-active/SDK-active/preset separation, and active-versus-preset difference report.
+- **SDK nuance:** TowerSDK 0.14.1 may populate its active Workshop snapshot from the selected preset when active values are all zero. Supply `activeRaw` to preserve the raw active arrays separately.
+- **Not proven:** test execution, native SDK parity for this report layer, actual-save Labs/Workshop parity, ChatGPT upload runtime, or game-version compatibility.
+- No player-save fixture or workflow was changed.
