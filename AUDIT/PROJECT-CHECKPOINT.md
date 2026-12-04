@@ -845,3 +845,17 @@ Immediately before this final three-file audit-log refresh:
 - All five paths were re-fetched successfully. GKB remained at `e0edb39b562f510e51ba25f79dde5cca84fbf760`; no GKB files changed.
 - No tests/CI were run; existing test source was inspected only.
 - **Status:** AUDIT recheck report and project tracking updates verified. GKB documentation correction remains awaiting Owner approval.
+
+
+## REC-GKB-002-PHASE-1-2026-12-04 — static dependency/path audit
+
+- **AUDIT preflight HEAD:** `f11782d52d8ebb88f8370c2807a12212e69f1f21`; **GKB HEAD:** `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- **MasterPrompt:** current blob `543aac32dd9230e81cbbd82a262a315026ffa152`, read in full.
+- Recursive GKB tree returned `truncated=false`, 6,192 file entries. Architecture-map inventory arrays exactly match current paths for adapters (56), schemas (15), executable tests (46), fixture (1), workflows (39), validation Markdown (28), and canonical claims (5,283).
+- Static dependency review: all 49 package `test:*` targets resolve; all npm script names used by 39 workflows exist; direct adapter targets and git-add paths resolve; pinned GRE source snapshot inputs exist; 15 schemas have no external `$ref`; package/lockfile agree on AJV 8.17.1 and TheTowerSDK 0.14.1.
+- Current-head GKB PR Regression run `47068251218` (head `e0edb39b562f510e51ba25f79dde5cca84fbf760`) is SUCCESS; log shows 49/49 tests passed. Actual canonical integrity audit checked 5,283 claims: 0 errors; 0 self/duplicate references; 0 unresolved references; 0 domain/storage mapping errors; 0 canonical storage-layout errors. Findings remain 7,447 warnings and 5,025 informational items, principally optional provenance detail, unknown game versions, same-subject duplicate candidates, and conflict-group differences.
+- Path anomalies: root `README.md` and `readme.md` share one blob SHA (case-only collision risk); `GKB2/README.MD` contains only `Tes` and has no consumer in the inspected package/workflow/map inventory. Root `GKB-IMPLEMENTATION-PLAN.md` and architecture snapshot SHA metadata are stale.
+- Compare from map snapshot GKB `1d8827d7b86afe7e197e1cc251b61a1222bf662f` to current GKB HEAD reports 6 commits ahead / 0 behind and only five architecture/documentation paths changed; no code/data paths changed.
+- **Report:** `AUDIT/REC-GKB-002-DEPENDENCY-PATH-AUDIT-2026-12-04.md`.
+- **Status:** Phase 1 complete; no GKB file or canonical record changed. REC-GKB-001 remains awaiting approval.
+- **Next:** complete external-branch/consumer scan and final per-path migration register. No move/rename/delete until separate approval.
