@@ -551,3 +551,18 @@ Immediately before this final three-file audit-log refresh:
 - **Status:** DECISION RECORDED — DESIGN DIRECTION ACCEPTED; IMPLEMENTATION NOT AUTHORIZED.
 - **Next:** determine the actual Samantha runtime/deployment surface and verify its web-search tool availability; prepare a separate implementation proposal only after that determination.
 - **Explicit exclusions:** no GKB, REL, SJI, SDE, SOP, TestAccount, non-AUDIT branch, PR, merge, deployment, or production integration changes.
+
+
+## AUDIT-REPO-FIRST-EXT-SEARCH-2026-12-04 — current architecture checkpoint
+
+- **Date:** 2026-12-04 (WIB; exact operation time not exposed by GitHub connector).
+- **Reporting branch:** `AUDIT`; pre-update baseline HEAD: `d66a885fb907b3a2fd17b0abe8eaac1e4592d263`.
+- **MasterPrompt:** `AUDIT/MasterPrompt.md`, blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`, re-read in full (line ranges 1–850).
+- **Prior decision:** `AUDIT-EXT-SEARCH-ARCH-DECISION-2026-12-04`; clarified by `AUDIT-REPO-FIRST-EXT-SEARCH-2026-12-04` in the decision log.
+- **User-declared target:** Samantha works inside ChatGPT; Git/GitHub plugin is the foundation for repository access. This resolves the prior open deployment-target question, but does not prove a particular GPT/plugin configuration is already operational.
+- **Accepted simple flow:** question → check connected repository/GKB → if relevant information is sufficient, answer from repository → if absent or partial, automatically search external sources → answer with source attribution. Use ChatGPT web search/browsing for ordinary websites and Git/GitHub search/read for Git-hosted repositories.
+- **Freshness guard:** if the question explicitly requires current/latest information, or repository evidence is stale/contradicted, verify externally rather than treating a repository hit as sufficient.
+- **GKB / REL boundary:** GKB remains unchanged; no web-search feature or external crawler is added to GKB. REL remains repository relationship retrieval/traversal, not a website crawler. External findings are not automatically written into canonical knowledge.
+- **Scope of this update:** AUDIT documentation only. No GKB, REL, SJI, SDE, SOP, TestAccount, ChatGPT configuration, plugin configuration, code, tests, CI, PR, merge, or deployment changes.
+- **Status:** design clarification accepted and recorded; implementation, tool configuration, and end-to-end operation remain **UNVERIFIED / NOT IMPLEMENTED**. Samantha remains **NOT OPERATIONAL** pending MasterPrompt acceptance evidence.
+- **Next:** inspect the actual intended ChatGPT/Git plugin configuration if implementation is requested; verify repository access and web-search availability within Samantha's configuration before claiming the fallback works end-to-end.
