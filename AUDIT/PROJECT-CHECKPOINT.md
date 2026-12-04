@@ -1197,3 +1197,12 @@ Owner authorization received for README alignment across all seven branches and 
 - **Status:** repository producer scan PARTIAL/COMPLETE for reviewed scopes; actual live producer UNKNOWN / NOT VERIFIED; contract versioning OWNER DECISION REQUIRED; fixture/current-validator migration NOT AUTHORIZED; Samantha NOT OPERATIONAL.
 - **Detailed report:** `AUDIT/SDE-PRODUCER-INVENTORY-2026-12-04.md`.
 - **Next:** obtain Owner clarification on intended ChatGPT-native producer and contract-versioning strategy before requesting any implementation authorization.
+
+
+## Latest SDE contract decision — 2026-12-04
+
+- **Owner decision:** APPROVED — new breaking request contract identity `decision-request.v3`, `schemaVersion: 3.0.0`.
+- **V2:** retain as historical/compatibility contract; no in-place silent change to v2.0.0.
+- **Policy:** `policyVersion` remains separate; evaluate semantics before assigning any new version.
+- **Implementation:** NOT AUTHORIZED by this decision. No schema, validator, policy, fixture, test, producer, or non-AUDIT changes made.
+- **Next:** submit a precise implementation plan for separate approval.
