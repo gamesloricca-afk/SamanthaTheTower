@@ -225,6 +225,6 @@ The backend technical design dated 2026-12-04 is retained as a historical propos
 
 ## 8. Status
 
-**DESIGN APPROVED / DOCUMENTATION ALIGNMENT IN PROGRESS / END-TO-END ACCEPTANCE NOT VERIFIED.**
+**DESIGN APPROVED / UAP OUTPUT CONTRACT RECORDED / IMPLEMENTATION AND END-TO-END ACCEPTANCE NOT VERIFIED.**
 
 Samantha remains **NOT OPERATIONAL** until all applicable MasterPrompt operational acceptance criteria are met with reproducible evidence.
