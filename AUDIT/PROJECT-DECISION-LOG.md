@@ -467,3 +467,13 @@ The Project Owner explicitly authorized alignment of README documentation across
 - **Architecture:** all design and implementation must remain within the approved ChatGPT + GitHub-only architecture. No server, hosted API, separate runtime, or third environment.
 - **Evidence basis:** Owner approval in the current conversation on 2026-12-04, following the producer compatibility and producer inventory audits. No implementation or tests are implied by this decision.
 - **Next gate:** prepare a narrowly scoped implementation plan covering v3 schema identity, v2 preservation, validator dispatch/compatibility behavior, policy-version assessment, synthetic fixture migration, current-contract regression tests, and ChatGPT-native acceptance. Submit the plan for separate approval before touching non-AUDIT files.
+
+
+## 2026-12-04 — SDE-V3-PLAN-006 — implementation proposal recorded (no new approval inferred)
+
+- **Existing approved decision retained:** Project Owner approved introducing `decision-request.v3` / `schemaVersion: 3.0.0`, preserving v2 as historical/compatibility, and assessing `policyVersion` independently.
+- **New audit finding:** current SDE v2 schema, validator, evaluator and feasibility logic were hardened under the v2.0.0 identity. REC-INT-001 pins a pre-hardening v2 schema snapshot from SDE commit `5bae96a6a14469669112735ae25f3eb4a6ab1141`. Preserving v2 semantics requires version-specific validator and evaluator behavior, not only a schema-file rollback.
+- **Proposal, not decision:** use SDE commit `5bae96a...` as the frozen v2.0.0 compatibility baseline; move hardened provenance behavior to v3; keep policyVersion 2.0.0 and the v2 result contract unchanged.
+- **Approval boundary:** this report does not infer approval of that precise compatibility baseline or any SDE/TestAccount implementation. Both require explicit Owner confirmation/authorization.
+- **Report:** `AUDIT/SDE-V3-IMPLEMENTATION-PLAN-2026-12-04.md`.
+- **Status:** PLAN READY — IMPLEMENTATION NOT AUTHORIZED. No non-AUDIT changes made.
