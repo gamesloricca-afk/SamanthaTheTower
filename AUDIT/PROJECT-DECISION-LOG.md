@@ -477,3 +477,12 @@ The Project Owner explicitly authorized alignment of README documentation across
 - **Approval boundary:** this report does not infer approval of that precise compatibility baseline or any SDE/TestAccount implementation. Both require explicit Owner confirmation/authorization.
 - **Report:** `AUDIT/SDE-V3-IMPLEMENTATION-PLAN-2026-12-04.md`.
 - **Status:** PLAN READY — IMPLEMENTATION NOT AUTHORIZED. No non-AUDIT changes made.
+
+
+## 2026-12-04 — Owner authorization: SDE-V3-IMPLEMENTATION-EXECUTION-007
+
+- **Decision:** APPROVED. Owner explicitly authorized the exact bounded implementation proposal in `AUDIT/SDE-V3-IMPLEMENTATION-PLAN-2026-12-04.md` and confirmed pre-hardening SDE commit `5bae96a6a14469669112735ae25f3eb4a6ab1141` as the v2.0.0 compatibility baseline.
+- **Authorized branches:** SDE and TestAccount only, plus AUDIT reporting.
+- **Authorized work:** preserve v2 schema + validator/evaluator/feasibility behavior; introduce v3 request schema and explicit version dispatch; retain policyVersion 2.0.0 and v2 result contract; add regression tests; migrate only synthetic REC-INT-001 request fixture, retain v2 snapshot, add v3 schema snapshot and update contract tests; run existing CI workflows.
+- **Exclusions:** no GKB, SJI, REL, SOP, policy file/semantics, result schema, genuine player JSON, unrelated TestAccount paths, server/API/runtime/deployment, PR, merge or publishing.
+- **Audit log:** `AUDIT/SDE-V3-IMPLEMENTATION-EXECUTION-2026-12-04.md`.
