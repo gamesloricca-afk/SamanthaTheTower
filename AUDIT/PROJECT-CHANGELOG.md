@@ -343,3 +343,12 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - No branch deletion, mass merge, canonical publication, PR, or deployment occurred. CI run `47244929842` passed on parent code commit `d8a47aa...`; no CI rerun on manifest-only commits is claimed.
 - Manual retirement of 29 non-target refs and post-deletion verification remain pending.
 - Full report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
+
+## 2026-12-04 — REL revision-aware runtime caller
+
+- Added a Node reference caller that resolves GKB HEAD for each invocation, verifies the loaded immutable revision, and refreshes its read-only snapshot on branch SHA change, TTL expiry (default 5 minutes), or explicit refresh.
+- Added fail-closed behavior for unavailable or mismatched revisions and tests for snapshot reuse, refresh triggers, and failures.
+- Added a ChatGPT/GitHub plugin runtime boundary document. Repository read/search does not prove arbitrary Node module execution, filesystem mounting, or cross-turn cache persistence.
+- First CI run `47246068457`: SUCCESS, 17 unit tests + 3 integration tests. One more integration test now exercises the caller against the actual pinned GKB canonical-search module; run `47246206622` awaits terminal verification.
+- Implementation is staging-only on TestAccount. Direct ChatGPT plugin invocation remains NOT VERIFIED; no GKB changes, merge, PR, or deployment.
+- Report: `AUDIT/REL-CHATGPT-RUNTIME-CALLER-2026-12-04.md`.
