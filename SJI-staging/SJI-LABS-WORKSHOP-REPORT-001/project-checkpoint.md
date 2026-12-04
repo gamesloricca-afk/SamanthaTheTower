@@ -19,10 +19,9 @@
 - GitHub Actions run 47385734096: SUCCESS.
 
 ## Not proven
-- Python tests have not yet been executed.
-- No native TowerSDK execution or oracle parity has been performed by this task.
-- No actual player save was read.
-- No ChatGPT upload-to-runtime integration or game-version compatibility is established.
+- Full Labs/Workshop parser parity on real player saves.
+- ChatGPT upload-to-runtime integration or game-version compatibility.
+- End-to-end Samantha operation.
 
 ## Next
-Execute synthetic tests only, then validate integration against a TowerSDK-shaped synthetic oracle. Any player-save test requires separate explicit authorization.
+Design a separate adapter from validated SDK extraction results into this report contract. Do not label the Python base reader's raw observations as typed SDK output. Any player-save test requires separate explicit authorization.
