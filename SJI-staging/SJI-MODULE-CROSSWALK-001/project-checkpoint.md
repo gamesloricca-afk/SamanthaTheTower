@@ -129,3 +129,11 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 - Corrected the validator to allow null only for clusterCategory; all other required fields remain type-checked.
 - Added a test asserting the exact SDK catalog exception.
 - The 27-test suite and SDK oracle did not execute in the failed run. Await a fresh workflow before claiming parity.
+
+
+## 2026-12-04 — Second CI correction checkpoint
+
+- Workflow 47367275619: 28 tests ran; 26 passed and 2 failed.
+- The Armor category test was incorrectly placed at primary slot index 0; it now uses index 1.
+- Unknown effect numeric label formatting now normalizes integer-valued floats to JavaScript Number strings.
+- SDK oracle generation/comparison was skipped due to unit-test failure. Rerun required; no parity PASS claimed.
