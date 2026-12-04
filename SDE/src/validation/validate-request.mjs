@@ -24,14 +24,17 @@ export function validateRequest(request){
  const sources=request.evidence?.sources;
  const evidenceIndex=buildEvidenceIndex(sources);
  errors.push(...evidenceIndex.errors);
+ const sources=request.evidence?.sources;
+ const evidenceIndex=buildEvidenceIndex(sources);
+ errors.push(...evidenceIndex.errors);
+ for(const [j,f] of (Array.isArray(request.accountContext?.facts)?request.accountContext.facts:[]).entries()){
+  if(f?.state==="known"||f?.provenance?.ref)validateReference(evidenceIndex,f?.provenance?.ref,`/accountContext/facts/${j}/provenance/ref`,errors,{required:f?.state==="known",allowedOwners:["SJI"],requireEligible:f?.state==="known",provenance:f?.provenance});
+ }
  if(Array.isArray(request.alternatives)){
   const ids=new Set();
   for(const [i,a] of request.alternatives.entries()){
    if(typeof a?.id==="string"){if(ids.has(a.id))errors.push(`/alternatives/${i}/id must be unique`);ids.add(a.id);}
    const base=`/alternatives/${i}`;
-   for(const [j,f] of (Array.isArray(request.accountContext?.facts)?request.accountContext.facts:[]).entries()){
-    if(f?.state==="known"||f?.provenance?.ref)validateReference(evidenceIndex,f?.provenance?.ref,`/accountContext/facts/${j}/provenance/ref`,errors,{required:f?.state==="known",allowedOwners:["SJI"],requireEligible:f?.state==="known",provenance:f?.provenance});
-   }
    for(const [j,c] of (Array.isArray(a?.criteria)?a.criteria:[]).entries()){
     const required=DECISION_CRITERIA.has(c?.assessment);
     if(required||c?.evidenceRef)validateReference(evidenceIndex,c?.evidenceRef,`${base}/criteria/${j}/evidenceRef`,errors,{required,requireEligible:required});
@@ -63,7 +66,6 @@ export function validateRequest(request){
    if(![x.low,x.base,x.high].every(Number.isFinite)||x.low>x.base||x.base>x.high)errors.push(`${p} must provide finite ordered low <= base <= high values`);
    if(x.valueKind==="cost_amount"&&x.low<0)errors.push(`${p}/low must not be negative for a cost amount`);
    const source=validateReference(evidenceIndex,x.provenance?.ref,`${p}/provenance/ref`,errors,{required:true,requireEligible:true,provenance:x.provenance});
-   if(source&&x.provenance?.status!==source.status)errors.push(`${p}/provenance/status must match the registered evidence source status`);
    const targetAlt=alternatives.find(a=>a.id===x.alternativeId);if(!targetAlt){errors.push(`${p}/alternativeId must reference an existing alternative`);continue;}
    if(x.valueKind==="benefit_expected"){const m=(targetAlt.benefits??[]).filter(b=>b.metric===x.metric);if(m.length!==1||m[0].state!=="known"||typeof m[0].baseline!=="number"||typeof m[0].expected!=="number"||m[0].baseline!==x.baseline||m[0].expected!==x.base||m[0].unit!==x.unit)errors.push(`${p} must match one known numeric benefit baseline, expected base, and unit`);}
    if(x.valueKind==="cost_amount"){const m=(targetAlt.costs??[]).filter(c=>c.resource===x.metric);if(m.length!==1||typeof m[0].amount!=="number"||m[0].amount!==x.base||m[0].unit!==x.unit)errors.push(`${p} must match one numeric cost amount and unit`);}
