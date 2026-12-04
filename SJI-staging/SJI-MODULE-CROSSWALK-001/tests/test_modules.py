@@ -270,6 +270,8 @@ class ModuleExtractorTests(unittest.TestCase):
         self.assertFalse(diagnostics["effectsShapeValid"])
         self.assertFalse(diagnostics["effectLockedShapeValid"])
         self.assertEqual(diagnostics["lockInputValidity"], [True, False])
+        self.assertEqual(module["decodedEffects"][1]["locked"], None)
+        self.assertFalse(module["decodedEffects"][1]["lockInputValid"])
         self.assertEqual(len(module["decodedEffects"]), 8)
         self.assertTrue(any("Effects array has 9 entries" in w for w in module["effectSlotWarnings"]))
         self.assertTrue(any("EffectLocked array has 2 entries" in w for w in module["effectSlotWarnings"]))
