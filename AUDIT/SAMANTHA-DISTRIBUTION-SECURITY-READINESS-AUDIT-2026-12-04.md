@@ -285,7 +285,7 @@ This addendum records owner decisions received after the original audit findings
 
 ### Decisions now recorded
 
-1. **SJI storage boundary — approved architecture:** SJI source code, schemas, validators, manifests, tests, and configuration templates belong in Git according to ownership. Raw account JSON, validated UAP instances, account-linked provenance/validation history, and derived account values must remain outside Git in private per-user tenant-isolated SJI storage. A personal Developer repository is not an account-data store.
+1. **SJI storage boundary — superseding Owner decision:** official SJI source/code/schema remain in Owner-controlled Git. Each Client may optionally store that Client's own raw JSON, UAP, and account-linked records in a separate Client-owned private GitHub repository; a private ChatGPT environment is the contextual fallback for Clients without GitHub. This supersedes the earlier blanket prohibition on personal Git storage. Official Samantha Git, public/shared repositories, another Client's repository, and cross-user mixing remain prohibited account-data destinations.
 2. **Distribution — approved direction:** per-user private ChatGPT Projects are the default broad-distribution context. Shared Projects must not hold multiple users' account data.
 3. **Runtime identity — approved direction:** a dedicated read-only GitHub App is the target identity for ordinary end-user runtime, not for Developer workflows. No App was created or configured.
 4. **Branch governance — approved direction:** branch protection/rulesets for all seven permanent branches are approved as a design direction. No branch rules or permissions were changed.
@@ -295,7 +295,7 @@ This addendum records owner decisions received after the original audit findings
 
 | Gate | Owner decision | Implementation state |
 |---|---|---|
-| SJI account-data boundary | Approved: private per-user storage outside Git | Not implemented / not verified |
+| SJI account-data boundary | Approved: optional Client-owned private GitHub OR private per-user SJI storage; private ChatGPT files as fallback | Not implemented / not verified; Client repo access/sync not proven |
 | Project distribution | Approved: per-user private Projects by default | Actual Project settings not inspected or changed |
 | End-user GitHub identity | Approved: dedicated read-only GitHub App | App not created/configured; live runtime not verified |
 | Branch protection | Approved as target design for seven permanent branches | Rulesets/protection not configured by this task |
@@ -339,3 +339,16 @@ A provider-neutral SJI backend design draft has now been prepared at `AUDIT/SJI-
 Provider and region, identity provider, ChatGPT adapter route, retention and deletion policy, backup expiry, consent flow, multi-account behavior, and SLO/RPO/RTO remain unresolved. No production account data should be accepted until P0 security/data tests pass.
 
 **Scope/status:** AUDIT documentation only; no backend, provider, source, schema, branch, permission, Project setting, or deployment changed. No tests/CI run. Design is a proposal, not implementation evidence.
+
+
+## Superseding Owner decision addendum — Client-managed account storage (2026-12-04)
+
+The Project Owner subsequently approved an optional Client-managed GitHub storage path. This addendum supersedes any earlier statement in this report that categorically prohibited personal Git repositories as account-data stores. It does not alter the original audit's historical evidence about what code/storage controls existed when inspected.
+
+- A Client with GitHub may store that Client's own raw JSON, UAP, and account-linked provenance/validation records in a separate private repository owned and controlled by that Client.
+- A Client without GitHub, or who does not want to use it, may use files in that Client's own private ChatGPT environment as contextual storage. It is not a guaranteed durable database or backup.
+- Official Samantha files remain Owner-controlled and Client-read-only. Account data must never enter official Samantha GitHub or GKB.
+- Samantha reads Client-owned repositories read-only by default. Any write-back requires supported connector capability, repository permission, and separate explicit authorization.
+- Private GitHub is user-managed versioned storage, not a central tenant database. Privacy, least privilege, credential hygiene, commit history, backups, retention, and deletion limitations remain relevant.
+- **Implementation status:** no connector integration, automated synchronization, SJI backend, GitHub App, credential, or permission change was implemented or tested. Existing findings that tenant-aware SJI runtime/storage are not implemented or verified remain valid.
+
