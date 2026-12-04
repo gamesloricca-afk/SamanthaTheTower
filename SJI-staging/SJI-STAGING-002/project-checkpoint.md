@@ -37,3 +37,10 @@ Run `npm test` and `npm run validate:players` under Node.js 20+. Record actual c
 - It runs for relevant pushes and pull requests targeting `TestAccount`, and supports manual dispatch.
 - The workflow file is outside the SJI folder only because GitHub requires that location; no other branch was changed.
 - Workflow execution is pending; no CI pass is claimed until GitHub reports a completed successful run.
+
+
+## First native CI attempt
+- GitHub Actions run `47284725796` provisioned Node.js 20.20.2 and executed the test suite.
+- 7 of 8 tests passed; the declaration-correction test failed because its JSON-observation assertion used reference equality for an array value.
+- Corrected that assertion to deep equality in the test file only. No parser or player-save file was modified.
+- A subsequent workflow run is required to establish the corrected native test result.
