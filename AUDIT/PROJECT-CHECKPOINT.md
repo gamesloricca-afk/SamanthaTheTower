@@ -761,3 +761,13 @@ Immediately before this final three-file audit-log refresh:
 - **Implementation status:** no SJI code, schema, backend, connector, GitHub App, credentials, storage provisioning, synchronization, Project settings, or non-AUDIT branch changed. No tests/CI run.
 - **Status:** OWNER DECISION RECORDED / AUDIT DOCUMENTATION UPDATE IN PROGRESS; post-write verification pending.
 - **Next:** verify all seven updated files, exact changed paths, and final AUDIT HEAD; then record verified commit SHA and final status.
+
+
+### SJI-CLIENT-STORAGE-DECISION-2026-12-04 — post-write verification
+
+- **Verified AUDIT HEAD after the seven scoped documentation writes:** `908e3a34c62a2f04f5e0d6714c83b01d9f960427`.
+- **Compare:** preflight `1965c205f7abb205bb59d74b219239b009a193dc` → `908e3a34c62a2f04f5e0d6714c83b01d9f960427`: 7 commits ahead / 0 behind; exactly the seven authorized paths changed.
+- **Verified paths:** `AUDIT/MasterPrompt.md`, `AUDIT/SJI-TENANT-ISOLATION-ARCHITECTURE-2026-12-04.md`, `AUDIT/SJI-BACKEND-TECHNICAL-DESIGN-2026-12-04.md`, `AUDIT/PROJECT-DECISION-LOG.md`, `AUDIT/PROJECT-CHECKPOINT.md`, `AUDIT/PROJECT-PROGRESS.md`, and `AUDIT/PROJECT-CHANGELOG.md`.
+- **Content review:** confirmed Client-owned private GitHub option, private ChatGPT fallback, Owner-only official-file modification, Client read-only official access, and no GKB publication. The earlier blanket personal-Git prohibition is explicitly superseded.
+- **Validation:** all seven files re-fetched successfully. Documentation consistency check passed. No code tests/CI run because no executable artifacts changed.
+- **Status:** DOCUMENTATION WRITES VERIFIED; final tracking-record update follows. No non-AUDIT branch or implementation changed.
