@@ -910,3 +910,10 @@ The final scan observed independent Owner-authored commits on TestAccount (`9fc8
 - **Updated tracking:** REC-GKB-002 phase audit, project progress, checkpoint, decision log and changelog were fetched back successfully after writes. Verified final register reports zero path moves; REC-GKB-001 remains pending.
 - **Current GKB HEAD at verification:** `415de816ba6576ff4477ffdc97abfe77b5e3bd97`; no GKB write made by Phase 3. Current AUDIT pre-checkpoint HEAD above. Main HEAD observed at `efc88e7bd00cd358ac5fc3f524734351ab90de6a`; its GKB2 placeholder removal is a separate commit and was not authored by this task.
 - **Status:** REC-GKB-002 COMPLETE — final migration register and audit tracking written; no migration performed. REC-GKB-001 remains PENDING OWNER APPROVAL. No Domain 17 conflict resolution performed.
+
+
+### REC-GKB-002 — closeout branch refresh
+
+- Latest main HEAD observed after register creation: `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0`; commit removes only root `writingtest.md`. No GKB paths changed and no main write was made by this task.
+- Main tree scan: complete, 41 files, root `README.md` and `readme.md` remain distinct, GKB2 absent.
+- REC-GKB-002 remains COMPLETE; no GKB migration or canonical modification.
