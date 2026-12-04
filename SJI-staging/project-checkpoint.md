@@ -167,3 +167,12 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **SDK nuance:** TowerSDK 0.14.1 may populate its active Workshop snapshot from the selected preset when active values are all zero. Supply `activeRaw` to preserve the raw active arrays separately.
 - **Not proven:** test execution, native SDK parity for this report layer, actual-save Labs/Workshop parity, ChatGPT upload runtime, or game-version compatibility.
 - No player-save fixture or workflow was changed.
+
+
+## 2026-12-05 — Labs + Workshop synthetic validation
+
+- **Status:** REPORT CONTRACT SYNTHETIC VALIDATION PASSED.
+- **Evidence:** GitHub Actions run 47385734096; 6/6 unit tests passed and TowerSDK 0.14.1 Labs/Workshop synthetic oracle assertions passed.
+- **Scope:** in-memory synthetic root only; no player-save fixture used.
+- **Integration:** not yet connected to the Python base reader because that reader exposes raw observations rather than typed Labs/Workshop SDK outputs. A separate adapter design is the next step.
+- **Not proven:** actual-save Labs/Workshop parity, ChatGPT upload runtime, full Samantha operation.
