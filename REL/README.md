@@ -76,7 +76,7 @@ The older REL-02 depth-1 recommendation is retained above as history and is supe
 | REL-26 | Use one retrieval-context envelope that reports the selected route, retrieval action, returned claims, source provenance, conflicts, missing references, and applied limits. | SPECIFIED |
 | REL-27 | Retrieval must be read-only: it must not edit canonical claims, promote staging data, or change verification statuses. | SPECIFIED |
 | REL-28 | Make retrieval bounded and explain truncation or partial results with explicit limit/error metadata. | SPECIFIED |
-| REL-29 | Prioritize maturation of the GKB Architecture Map as the primary system reference, documenting ownership, components, data lifecycle, storage, schemas, adapters, validation, retrieval, and boundaries with SJI/PAI, GRE, and other systems. | RECORDED |
+| REL-29 | Prioritize maturation of the GKB Architecture Map as the primary system reference, documenting ownership, components, data lifecycle, storage, schemas, adapters, validation, retrieval, and boundaries with SJI (including consolidated PAI/PPI responsibilities), GRE, and other systems. | RECORDED |
 
 ### Central integration architecture
 
