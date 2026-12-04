@@ -385,3 +385,15 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - Execution: pre-write GKB HEAD `e4197b3f04f34b5b347d15d292399f63cdd1e550`; final GKB HEAD `370a6787a59e64b268652eaf836f643152d56ada`; exactly one test file changed.
 - Validation: `test:canonical-search` PASSED; 49/49 declared test scripts PASSED; all three triggered workflows SUCCESS. Known 70 origin-enum schema mismatches remain disclosed.
 - Status: APPROVED AND COMPLETED.
+
+
+## 2026-12-04 — REL-RUNTIME-API-001 authorization and boundaries
+
+- **Decision owner:** Project Owner.
+- **Authorization:** Owner replied “Oke, lanjutkan” to the explicit proposal for the initial Samantha Runtime API implementation on a staging branch, including REL endpoint, authentication, request/response contract, and tests.
+- **Approved scope:** REL staging code, tests, package/README, REL workflow pin, and required AUDIT reporting.
+- **Not approved by this decision:** production or external deployment, DNS/HTTPS ingress, secret provisioning, production configuration, ChatGPT Project connector/MCP setup, GKB writes, SJI account-data integration, SDE, merge, or PR.
+- **Product-model clarification:** Samantha remains ChatGPT-based through normal chat in a ChatGPT Project; it is not a standalone app. No GPT Builder screenshot is required to continue backend implementation.
+- **Reason:** establish a bounded backend execution surface without confusing GitHub repository access with Node.js execution inside ChatGPT.
+- **Outcome:** staging implementation and CI validation completed; deployment and connector verification remain separate approval stages.
+- **Evidence:** AUDIT/REL-RUNTIME-API-001-STAGING-IMPLEMENTATION-2026-12-04.md.
