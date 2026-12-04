@@ -36,3 +36,26 @@
 - Final verification still requires running `npm test` against the committed folder in a Node 20+ environment.
 
 **Evidence classification:** implementation authored; local and in-memory checks passed; CI and runtime integration unverified.
+
+## Current operational direction — 2026-12-04
+
+The approved target flow is **player JSON upload → TowerSDK ingestion/extraction → Samantha active-conversation working context → validation/reconciliation → analysis**.
+
+| Workstream | Status | Notes |
+|---|---|---|
+| Detailed ChatGPT-native operating design | DOCUMENTED | See `SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md` |
+| Root navigation | UPDATED | Root README summarizes current direction and links to all key project records |
+| TowerSDK ingestion as preferred parser | APPROVED DESIGN | Not yet proven executable in ChatGPT upload flow |
+| Samantha account working context | DESIGN DEFINED | Active conversation context only; no permanent database or cross-session guarantee |
+| Player-Declared Authority | PRESERVED | Latest player declaration remains decision authority |
+| GKB/account-data separation | REQUIRED | Personal account data must not be generalized into GKB |
+| End-to-end SDK runtime integration | NOT IMPLEMENTED / UNVERIFIED | Do not claim SDK execution without an actual runtime result |
+
+## Immediate next work
+
+1. Determine whether an authorized runtime can execute the selected TowerSDK parser against an uploaded file within the two-environment architecture.
+2. If no such runtime is available, keep ingestion explicitly blocked; do not silently substitute Python, native JSON parsing, or the legacy SJI parser and label it SDK output.
+3. Once runtime access exists, test with synthetic data first and record only aggregate outcomes.
+4. Any work beyond the approved architecture requires a written request and explicit authorization.
+
+**Documentation update only:** no parser source, SDK adapter, workflow, fixture, account save, or other branch was changed in this navigation update.
