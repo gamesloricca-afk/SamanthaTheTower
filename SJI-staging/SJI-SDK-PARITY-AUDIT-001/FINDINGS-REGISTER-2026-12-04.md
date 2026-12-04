@@ -530,3 +530,30 @@ Synthetic test cases now cover fractional module identity/rarity/effect/level/As
 - No actual player JSON was used.
 - Module Effects displayValue/targetSubstatId/output-contract gaps, report integration, and other P1/P2 findings remain outside this correction batch.
 - Full TowerSDK parity and ChatGPT upload runtime remain NOT PROVEN / NOT TESTED.
+
+## 9. Post-P0 follow-up — Module Effects output and catalog integrity
+
+### Implemented source changes
+
+- Known decoded effects now expose rarityValue, moduleType, benefitType, and targetSubstatId alongside existing effect ID, label, category, rarity, benefit, cluster, and positional lock.
+- Unknown effects now use the pinned SDK fallback label/tier/default numeric metadata and an explicit UNKNOWN_EFFECT_ID status.
+- Module/effect catalog loaders reject duplicate IDs, validate required fields/types, verify declared row counts and SDK version, and explicitly check module empty/missing-index metadata.
+- Synthetic regression cases were added for known/unknown effect metadata, catalog duplicate IDs, Boolean-vs-integer schema errors, and effect catalog row count.
+
+### Remaining output-contract gap
+
+- displayValue is still null and explicitly marked KNOWN_EFFECT_DISPLAY_PENDING.
+- The pinned SDK formatter uses src/data/modules/substats.ts canonical value charts, category aliases, rarity-specific exact strings, and a nearest-canonical fallback. The Python crosswalk does not yet port that canonical chart/formatter.
+- No display string is fabricated from raw numeric benefit because that can lose percent, multiplier, seconds, meters, sign, and canonical rarity formatting.
+
+### Report integration decision
+
+- The base tower_sdk_compat.build_report() remains a raw-observation reader and does not invoke extract_modules().
+- The typed Modules crosswalk remains a separate explicit API. This preserves the documented partial-reader boundary and avoids silently upgrading the base parser's typed-parity status.
+- A future opt-in report adapter can be considered separately if a caller requires a combined report.
+
+### Validation boundary
+
+- New source and synthetic test cases have NOT been executed.
+- No SDK oracle comparison was run after these changes.
+- Full Module Effects output parity remains NOT PROVEN until canonical displayValue parity and oracle cases are validated.
