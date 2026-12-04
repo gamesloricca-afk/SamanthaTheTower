@@ -646,3 +646,16 @@ Immediately before this final three-file audit-log refresh:
 - One integration test exercises the runtime caller through the actual GKB canonical-search module at pinned SHA using synthetic canonical fixtures.
 - AUDIT report `AUDIT/REL-CHATGPT-RUNTIME-CALLER-2026-12-04.md` updated with terminal CI evidence.
 - **Final status:** Node reference caller + snapshot freshness = IMPLEMENTED / CI VERIFIED. Direct ChatGPT/GitHub plugin execution = NOT VERIFIED / BLOCKED because no supported Node execution/filesystem bridge is exposed by the inspected connector surface. Samantha remains NOT OPERATIONAL.
+
+## GPT-REL-ACTION-SURFACE-ASSESSMENT-2026-12-04 — final checkpoint
+
+- **Authorization:** Project Owner said “oke, lakukan” to inspect whether Samantha's GPT exposes a supported custom execution/action surface. Scope was read-only platform/configuration assessment plus required AUDIT documentation.
+- **Preflight HEADs:** AUDIT `87be39b4b39e30532c5899051ff269c28908b7f6`; TestAccount `0d884be1f02536ebfd01dbf5d3093fb734335526`; GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760`. MasterPrompt SHA `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`; checkpoint/progress/changelog/decision log and REL runtime report reviewed.
+- **Finding:** OpenAI GPT Actions can call external REST APIs via OpenAPI schema/authentication. This provides a viable bridge to a hosted Node REL runtime API, not local execution of repository JavaScript inside ChatGPT.
+- **Critical compatibility:** official Help Center says a GPT uses Apps or Actions, not both simultaneously. If Samantha currently uses GitHub as an App, the proposed Action may conflict in the same GPT.
+- **Access limitation:** this session cannot inspect the private Samantha GPT Builder Configure page or its actual Apps/Actions state. The GitHub connector tool surface exposes repo operations, not arbitrary Node execution.
+- **Status:** platform bridge VERIFIED IN PRINCIPLE; exact Samantha GPT configuration UNKNOWN; external REL API DESIGN ONLY; no deployment or GPT config change.
+- **Detailed report:** `AUDIT/GPT-REL-ACTION-SURFACE-ASSESSMENT-2026-12-04.md`.
+- **Next required evidence:** owner supplies redacted Configure-page screenshot/export showing Apps vs Actions state, whether Actions exist, and workspace domain restrictions. Do not include credentials or secrets.
+- **Architecture decision pending:** if GitHub App and Custom Actions cannot coexist, decide whether to replace the GitHub App with one external middleware Action that handles both GitHub retrieval and REL, or keep the GitHub App and defer code execution. Requires explicit owner approval.
+- **No change:** TestAccount, GKB, SJI, SDE, production runtime and Samantha GPT configuration untouched.
