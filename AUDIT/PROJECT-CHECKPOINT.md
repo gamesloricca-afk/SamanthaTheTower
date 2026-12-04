@@ -1244,3 +1244,17 @@ Owner authorization received for README alignment across all seven branches and 
 - TestAccount HEAD currently `f6411aede0c19224b60a651684a6e2142858545a`; REC-INT-001 paths unchanged by its recent 24 commits.
 - **Blocker:** REC-INT-001 `schemas/contracts.schema.json` hardcodes adapter `targetContractVersion=2.0.0`. V3 fixture migration requires this file to be updated to represent target v3. This file was not included in the approved file list. No TestAccount write made; request narrow additional authorization.
 - Execution log contains blob SHAs, test run, failure and blocker. Samantha NOT OPERATIONAL.
+
+ 
+## 2026-12-04 — REC-INT-001-README-VERSION-ALIGNMENT-001 — README updated; v3 target documented
+
+- **Recorded at:** 2026-12-04 23:03 WIB.
+- **Scope:** README-only update on TestAccount; SDE request v3.0.0 declared current target and v2.0.0 retained as historical compatibility.
+- **Verified baseline:** AUDIT HEAD before task `7660e778049903dd56646bddf468ce9db3588091`; MasterPrompt blob `13baf42d6679127b06f9f94e4ccd41e96bb5fae7`; TestAccount pre-write HEAD `d77b98d37931ce81b66b5924a84157f1919194ad`; SDE HEAD `c702bb0d5b95042449bcc51c898b9131afc025f1`.
+- **Change:** `TestAccount/runtime-context-staging/REC-INT-001/README.md`, commit `34ad638ca403f09bb05e4977a0be97f671ce8f1a`, blob `d1cc29a77185fa636020e0f18d5e57f96803e1b1`.
+- **Validation:** README re-fetched; diff confirms exactly one file changed (32 additions, 5 deletions). SDE Actions run `47367574892` completed successfully on SDE HEAD; execution report records 52/52. README-only change is excluded by REC-INT-001 workflow path filters; no CI rerun claimed.
+- **Important boundary:** REC-INT-001 adapter schema and fixture still target v2; only v2 snapshot is pinned and imported. README explicitly records migration not complete. No staging schema/fixture/test/workflow, player JSON, canonical GKB or SDE source changed.
+- **Open conflict:** `SDE/README.md` still describes v2 as active; not changed because approval covered REC-INT-001 README only.
+- **Status:** README UPDATE COMPLETED / VERIFIED; REC-INT-001 v3 STAGING MIGRATION NOT PERFORMED / OUTSTANDING.
+- **Detailed report:** `AUDIT/REC-INT-001-README-VERSION-ALIGNMENT-2026-12-04.md`.
+- **Next:** obtain separate scope approval for v3 staging migration and, if desired, separate SDE README alignment.
