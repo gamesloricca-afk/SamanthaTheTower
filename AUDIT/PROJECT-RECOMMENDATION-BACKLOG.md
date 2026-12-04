@@ -282,13 +282,13 @@ Priority is a planning aid, not an approval.
 
 - **Category:** Governance / operational procedure
 - **Priority:** P2
-- **Status:** PLANNED
+- **Status:** APPROVED — SOP-DA-001 v1.8 approved by Project Owner on 2026-12-04
 - **Origin:** MasterPrompt section 6 P5.
-- **Evidence:** Previous checkpoint identified SOP documentation as draft/pending owner review; current state requires re-verification.
-- **Recommendation:** Audit evidence classification, freshness, account verification, conflict handling, human review, approvals, controlled publishing, audit trail, fail-safe behavior, and consistency with actual module capabilities.
+- **Verified evidence:** `SOP/SOP-DA-001_v1.8.md` is approved by explicit Project Owner decision (“Approved saja”, 2026-12-04). Its footer and Governance approval record are aligned. V1.7 remains unchanged as historical record.
+- **Recommendation:** Apply SOP-DA-001 v1.8 as the governing analytical procedure. Track conformance and implementation gaps separately; approval does not establish that every described capability is implemented or operational.
 - **Affected owner:** SOP owner branch; project findings reported on AUDIT.
 - **Dependencies:** P3/P4 findings and actual module capabilities.
-- **Next action:** Perform after P4; classify each procedure as implemented, documented-only, missing, or unsupported.
+- **Next action:** Maintain conformance tracking against v1.8; any implementation or owner-branch changes require separate scoped authorization.
 - **Approval boundary:** Audit only unless separately authorized.
 
 ### REC-INT-001 — Establish end-to-end integration and operational acceptance evidence
