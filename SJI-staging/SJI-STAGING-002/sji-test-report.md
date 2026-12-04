@@ -132,3 +132,26 @@ No player-save values are reproduced in this report. Existing fixtures remain re
 ## Expanded CI attempt and test-source correction — 2026-12-04
 
 The first run of the expanded suite, [47291013281](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47291013281), failed before test discovery because a newline was accidentally written as a literal escape sequence in the integration test source. This was a test-file syntax defect; it did not indicate a validator assertion failure. The test source was corrected in commit `5fd897a57e0ffcbb608ac54a6ba5eadc5b7b59ba`. The expanded suite must be re-run on that corrected commit before any pass is reported.
+
+
+## Expanded native GitHub Actions verification — 2026-12-04
+
+<badge color="success">PASS — RUN 47291256176</badge>
+
+[Open GitHub Actions run 47291256176](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47291256176)
+
+The corrected expanded workflow completed successfully on Node.js 20.20.2.
+
+| Check | Result |
+|---|---:|
+| Native integration tests | 10 passed, 0 failed |
+| Existing player fixtures | 4/4 validated |
+| Structural errors | 0 for each fixture |
+| Root fields | 437 per fixture |
+| Array contracts | 38 per fixture |
+| Cross-reference checks | 2,309 / 1,614 / 2,918 / 1,073 |
+
+All four fixture results remain `VALID_WITH_WARNINGS`. Warnings include unavailable global/current preset target collections and `SCHEMA_REGISTRY_NOT_VERIFIED`. Those unavailable index targets are not treated as validated. The SDK adapter test confirms safe sidecar mapping and authority labelling only; it does not prove runtime compatibility with the current export tuple or perform SDK extraction against player saves.
+
+The workflow's aggregate output does not disclose player JSON content. Existing fixture files were read in place only and were not modified or copied.
+
