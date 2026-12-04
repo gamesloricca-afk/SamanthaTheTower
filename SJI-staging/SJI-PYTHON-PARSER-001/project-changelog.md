@@ -23,3 +23,11 @@
 ## Remaining limits
 
 Full typed parity for Workshop, Modules, Cards, Labs, Perks, and Relics is not implemented. The seven domain outputs remain raw observations (Battle History list lookup is the only typed helper parity tested). ChatGPT upload-to-Python runtime/handoff and game-version semantic compatibility remain unverified.
+
+## 2026-12-04 — Authorized parity correction
+
+- Hardened coerce_save_number() for integers too large to convert to a finite Python float.
+- Normalized leading UTF-8 BOM in string input.
+- Added recursive type-aware oracle comparison so Python Boolean values cannot compare equal to numeric 0/1; finite JSON integer/decimal values use JavaScript Number comparison semantics.
+- Wired the comparator into normalized-root and Battle History oracle checks.
+- Regression tests added; not executed in this session.
