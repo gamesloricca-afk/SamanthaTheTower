@@ -174,3 +174,16 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - Coverage: four primary categories and one synthetic Assist category; eight positional slots; empty slots; duplicate labels; unknown ID; category mismatch; canonical display values.
 - Player-save validation step: SKIPPED.
 - Actual-save typed parity, full save-reader parity, game-version compatibility, and ChatGPT upload runtime remain NOT VERIFIED.
+
+
+## 2026-12-04 — Authorized one-time actual player-save check
+
+- [x] Received explicit authorization to test only `fixtures/player-saves/tr3.json`.
+- [x] Executed the existing Module Effects oracle and Python comparator against the selected save, read-only.
+- [x] Workflow [47370315531](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47370315531) — SUCCESS.
+- [x] 28 Python crosswalk unit tests passed; synthetic parser and Module Effects checks passed.
+- [x] Python typed Module Effects output matched TowerSDK 0.14.1 `decodeModuleSubstats()` for all detected primary/Assist slots in tr3.json.
+- [x] Confirmed no raw player values/identifiers/effects were written to logs; oracle JSON stayed in runner temporary storage and was not uploaded.
+- [x] Removed the temporary one-time workflow hook after the run.
+- [ ] Do not generalize this result to other player saves or full save-reader parity without separate evidence and authorization.
+- Remaining: full SDK save-reader parity, complete typed Modules field coverage, other-save compatibility, game-version compatibility, and ChatGPT upload runtime remain unverified.
