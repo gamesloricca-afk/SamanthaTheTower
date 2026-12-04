@@ -494,3 +494,13 @@ The Project Owner explicitly authorized alignment of README documentation across
 - SDE CI run `47367574892` passed 52/52 on exact SDE HEAD `c702bb0...`. Run `47367429693` was an intermediate 51/52 failure, corrected by explicit policy-version error reporting for unsupported schema versions.
 - TestAccount implementation is not yet authorized for one necessary extra path: `runtime-context-staging/REC-INT-001/schemas/contracts.schema.json` hardcodes adapter target v2. Updating it is needed for a coherent v3 adapter fixture. No TestAccount files have been changed.
 - This is a scope clarification request, not an assumption of expanded authorization.
+
+ 
+## 2026-12-04 — Owner approval: REC-INT-001 README v3/v2 alignment
+
+- **Decision:** APPROVED. Project Owner explicitly approved updating the REC-INT-001 README so SDE Decision Request v3.0.0 is documented as the new target and v2.0.0 as historical compatibility.
+- **Authorized scope:** `TestAccount/runtime-context-staging/REC-INT-001/README.md` only, plus required AUDIT reporting.
+- **Not authorized by this decision:** additional schema, fixture, snapshot, test, workflow, package, SDE source/policy, player data, canonical GKB, PR, merge or publishing changes.
+- **Implementation:** commit `34ad638ca403f09bb05e4977a0be97f671ce8f1a`; README blob `d1cc29a77185fa636020e0f18d5e57f96803e1b1`.
+- **Status:** README alignment completed and re-fetched. REC-INT-001 v3 staging migration remains outstanding and requires its own bounded scope confirmation; SDE README v2-active wording is a separate documentation issue.
+- **Audit report:** `AUDIT/REC-INT-001-README-VERSION-ALIGNMENT-2026-12-04.md`.
