@@ -1206,3 +1206,19 @@ Owner authorization received for README alignment across all seven branches and 
 - **Policy:** `policyVersion` remains separate; evaluate semantics before assigning any new version.
 - **Implementation:** NOT AUTHORIZED by this decision. No schema, validator, policy, fixture, test, producer, or non-AUDIT changes made.
 - **Next:** submit a precise implementation plan for separate approval.
+ 
+
+## 2026-12-04 — SDE-V3-PLAN-006 — bounded implementation plan prepared
+
+- **Recorded at:** 2026-12-04 22:28:42 +07:00 (WIB).
+- **Pre-report AUDIT HEAD:** `780b45e281e34a0948fe55adb1dfd622184362d9`; current report path: `AUDIT/SDE-V3-IMPLEMENTATION-PLAN-2026-12-04.md`.
+- **MasterPrompt:** blob `13baf42d6679127b06f9f94e4ccd41e96bb5fae7`, 851 lines, re-read in full.
+- **Refreshed heads:** AUDIT `780b45e...` (unchanged); SDE `edfeb45c28de36082b3754ba147184590dc8f587`; TestAccount `6c464b2919b1b495bf334db5f8e90537f4241283`.
+- **New compatibility finding:** current SDE schema/validator/evaluator/feasibility behavior was hardened while retaining v2.0.0 identity. The REC-INT-001 pinned v2 schema snapshot is the pre-hardening contract at SDE commit `5bae96a6a14469669112735ae25f3eb4a6ab1141`. Preserving v2 requires preserving pre-hardening validation and evaluation behavior, not merely restoring a schema file.
+- **Recommended plan:** freeze v2 against the pre-hardening baseline; move current hardened provenance requirements to a new v3 schema and explicit v3 validation/evaluation dispatch; retain `policyVersion: 2.0.0` and the existing v2 result contract; migrate only the synthetic REC-INT-001 adapter fixture and add a pinned v3 schema snapshot.
+- **Fixture rule:** register `fixture:sji:001` as SJI-owned `unverified` evidence; preserve `research.Damage` as unknown. Do not fabricate account values.
+- **Test boundaries:** SDE source CI tests v2/v3 validator and evaluator semantics; TestAccount CI tests adapter contracts against pinned schema snapshots; ChatGPT ACT-01..ACT-10 remain separate manual/native acceptance. ChatGPT repository read access does not execute Node/AJV.
+- **TestAccount branch movement:** 13 commits ahead of prior HEAD, 9 changed paths, all SJI staging/parser-related; no REC-INT-001 paths changed.
+- **Status:** PLAN READY; implementation NOT AUTHORIZED. No SDE/TestAccount writes, tests, workflows, player data, canonical data, PR or merge changed.
+- **Approval required:** confirm pre-hardening SDE baseline `5bae96a...` as the intended v2.0.0 compatibility meaning and separately authorize the bounded SDE + TestAccount file scope in the report.
+- **Next:** await explicit Owner confirmation/authorization; do not implement before approval. Samantha remains NOT OPERATIONAL.
