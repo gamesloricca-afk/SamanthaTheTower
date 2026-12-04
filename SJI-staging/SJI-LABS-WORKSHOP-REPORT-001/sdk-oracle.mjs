@@ -1,5 +1,9 @@
 import { writeFile } from "node:fs/promises";
-import { readLabsFromSaveRoot, readWorkshopFromSaveRoot } from "thetowersdk/save";
+import { createRequire } from "node:module";
+
+const require = createRequire(new URL("../SJI-PYTHON-PARSER-001/package.json", import.meta.url));
+const sdkPath = require.resolve("thetowersdk/save");
+const { readLabsFromSaveRoot, readWorkshopFromSaveRoot } = await import(sdkPath);
 
 const [output] = process.argv.slice(2);
 if (!output) throw new Error("Usage: node sdk-oracle.mjs output.json");
