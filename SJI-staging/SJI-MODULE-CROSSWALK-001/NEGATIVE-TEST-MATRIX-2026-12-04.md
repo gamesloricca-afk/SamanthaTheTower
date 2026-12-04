@@ -172,3 +172,13 @@ Implemented test coverage and code for:
 Synthetic fixture: fixtures/module-effects-synthetic.json. SDK oracle: module-effects-oracle.mjs, calling TowerSDK 0.14.1 decodeModuleSubstats(). Comparator: module-effects-parity.py.
 
 **Execution status: NOT RUN / PENDING.** These tests are authored and wired into the existing TestAccount workflow, but the new run must be observed before any parity PASS is recorded. The synthetic task does not authorize reusing player-save fixtures.
+
+
+## 13. Final execution evidence — 2026-12-04
+
+Workflow 47367687993 completed SUCCESS:
+- 28 synthetic Module crosswalk unit tests passed.
+- TowerSDK 0.14.1 oracle generation passed.
+- Python preview decoder matched SDK decodeModuleSubstats() for all synthetic primary/Assist slots.
+- Player-save validation was skipped.
+- Scope is synthetic preview parity only; actual-save/runtime parity remains unverified.
