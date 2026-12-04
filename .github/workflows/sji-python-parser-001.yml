@@ -61,12 +61,12 @@ jobs:
               print("SKIPPED: one-time player-save check not requested by this commit.")
           else:
               subprocess.run(
-                  ["node", "module-effects-oracle.mjs", "fixtures/player-saves/tr3.json",
+                  ["node", "module-effects-oracle.mjs", "../../fixtures/player-saves/tr3.json",
                    os.path.join(os.environ["RUNNER_TEMP"], "module-effects-player-oracle.json")],
                   check=True,
               )
               subprocess.run(
-                  ["python", "module-effects-parity.py", "fixtures/player-saves/tr3.json",
+                  ["python", "module-effects-parity.py", "../../fixtures/player-saves/tr3.json",
                    os.path.join(os.environ["RUNNER_TEMP"], "module-effects-player-oracle.json")],
                   check=True,
               )
