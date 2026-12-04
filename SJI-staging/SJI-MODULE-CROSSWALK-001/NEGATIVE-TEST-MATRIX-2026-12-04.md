@@ -155,3 +155,20 @@ The following distinction supersedes any earlier wording in this matrix that imp
 ### Matrix status correction
 
 Earlier cases NUM-004, NUM-009, NUM-010 and the general eight-slot/duplicate-label cases remain useful defensive test ideas, but their expected behavior is **not automatically an SDK parity requirement**. Split test assertions into (a) SDK parity and (b) optional Samantha strict-validation policy. SDK oracle execution is still NOT RUN.
+
+
+## 12. Authorized Module Effects implementation addendum — 2026-12-04
+
+Implemented test coverage and code for:
+- Exactly eight decoded preview positions.
+- Explicit Effect ID 0 empty-slot records without shifting later positions.
+- Null padding when the source Effects array is shorter than eight.
+- Preservation of extra source Effects beyond eight in raw fields, with an array-shape warning.
+- EffectLocked positional pairing and short-array/malformed-value diagnostics.
+- Canonical displayValue formatting from the pinned 73-row SDK chart.
+- Unknown Effect ID fallback metadata.
+- Integer-valued float Effect IDs.
+
+Synthetic fixture: fixtures/module-effects-synthetic.json. SDK oracle: module-effects-oracle.mjs, calling TowerSDK 0.14.1 decodeModuleSubstats(). Comparator: module-effects-parity.py.
+
+**Execution status: NOT RUN / PENDING.** These tests are authored and wired into the existing TestAccount workflow, but the new run must be observed before any parity PASS is recorded. The synthetic task does not authorize reusing player-save fixtures.
