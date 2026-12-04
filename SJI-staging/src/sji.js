@@ -153,7 +153,7 @@ function parseAccountJson(input,options={}) {
   const entry=findRegistryEntry(data,registry);
   if(!entry) return result(STATUS.UNSUPPORTED_VERSION,report,{rawSource:input,schema:{supportLevel:"NONE",reason:"No exact version tuple is registered"},uap:emptyUap()});
   validateInputObject(data,manifest,report);
-  const recognized=(manifest.rootFields||[]).some(([name])=>own(data,name));
+  const recognized=(manifest.rootFields||[]).some(([name])=>!markers.includes(name)&&own(data,name));
   if(!recognized) return result(STATUS.UNSUPPORTED_SCHEMA,report,{rawSource:input,schema:{schemaId:entry.schemaId,supportLevel:"NONE",reason:"No manifest root fields were recognized"},uap:emptyUap()});
   const extractedAt=(options.clock?options.clock():new Date()).toISOString();
   const uap=mapToUap(data,manifest,options.sourceRef,extractedAt);
