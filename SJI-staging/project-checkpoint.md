@@ -121,3 +121,14 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - No parser/extractor source, test source, fixture, catalog, or workflow was changed.
 - No tests were executed; no SDK parity or live runtime claim is made.
 - The next implementation step requires separate explicit authorization after the test matrix and SDK-oracle expectations are reviewed.
+
+## 2026-12-04 — Consolidated Python ↔ TowerSDK parity audit checkpoint
+
+- **Folder:** `SJI-SDK-PARITY-AUDIT-001/`.
+- **Main record:** `FINDINGS-REGISTER-2026-12-04.md`.
+- **Reference:** TowerSDK 0.14.1, pinned commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+- **Baseline before capture:** TestAccount HEAD `fb3be0dd9d336ab037950e6bed1fc90db2f59e19`; AUDIT HEAD inspected `acd6b64cf9efbd4d92b286ac257c44784532dd4b`.
+- **Current audit disposition:** findings recorded; implementation and oracle validation pending.
+- **Priority:** type-aware comparator and numeric coercion first, then Modules output parity, catalog/inventory/adapter validation, and only afterward additional typed domains.
+- **No execution claim:** no tests were run; full Python SDK parity, semantic parity, and ChatGPT upload runtime remain unproven.
+- **Scope:** documentation-only changes inside TestAccount/SJI-staging. No other branch, code, test source, fixture, catalog, workflow, or player data changed.
