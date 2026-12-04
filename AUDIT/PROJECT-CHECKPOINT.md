@@ -705,3 +705,23 @@ Immediately before this final three-file audit-log refresh:
 - **Status:** AUDIT COMPLETE / IMPLEMENTATION GATES OPEN. No license, permissions, branch rules, runtime, Project settings, code, canonical data, or non-AUDIT branches changed; no tests/CI run.
 - **Next:** owner decisions on license/rights, branch protection, Project distribution, read-only runtime identity, and SJI tenant-isolated backend.
 - **Report:** `AUDIT/SAMANTHA-DISTRIBUTION-SECURITY-READINESS-AUDIT-2026-12-04.md`.
+
+
+---
+
+## SJI-TENANT-ISOLATION-ARCH-DECISION-2026-12-04 — SJI data ownership and tenant-isolation decision
+
+- **Date/time:** 2026-12-04 (WIB; exact operation time is not exposed by the GitHub connector).
+- **Purpose/scope:** record the Owner-approved separation between SJI software in Git and player-specific account data in private tenant-isolated storage; AUDIT documentation only.
+- **Repository / branch:** `gamesloricca-afk/SamanthaTheTower` / `AUDIT`.
+- **Pre-write HEAD:** `1211a49f2616e8581c48a851cbd24dec169a3622`; fresh compare against this SHA returned identical (ahead 0 / behind 0) before the write sequence.
+- **Governing source:** `AUDIT/MasterPrompt.md`, blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`, 786 lines read in full in ranges 1–260, 261–520, and 521–786.
+- **Files inspected:** MasterPrompt, current checkpoint, progress, changelog, decision log, and `SAMANTHA-DISTRIBUTION-SECURITY-READINESS-AUDIT-2026-12-04.md`; the prior report's SJI protocol/validator findings were carried forward as prior verified evidence, not re-tested in this task.
+- **Owner decision:** SJI source code/schema/validator/configuration stays in Git according to ownership; raw account JSON, validated UAP instances, account-linked provenance/validation history, and derived account values stay outside Git in private per-user SJI storage. Personal Developer Git is not account-data storage.
+- **Required controls:** authenticated principal-to-tenant binding; authorization on every operation; tenant-scoped storage; raw/UAP/provenance/derived-data separation; encryption; retention/export/correction/deletion; no account data in Git/shared Projects/logs; cross-tenant negative and session-boundary tests.
+- **Related approved design directions recorded:** per-user private ChatGPT Projects for broad distribution; dedicated read-only GitHub App for ordinary end-user runtime; branch protection for all seven permanent branches. These are design decisions only; no settings or permissions changed.
+- **License:** remains undecided; path-level rights/provenance inventory required before applying a license.
+- **Status:** OWNER DECISION RECORDED / DOCUMENTATION ONLY. Backend implementation, storage provider selection, authentication design, branch protection configuration, GitHub App creation, Project configuration, license change, and deployment remain unimplemented or separately gated.
+- **Tests/CI:** not run; no source code or runtime changed.
+- **Next:** prepare a separate SJI backend design proposal with provider, identity, schema, encryption, lifecycle, threat model, and test matrix; request new explicit implementation authorization.
+- **Detailed design:** `AUDIT/SJI-TENANT-ISOLATION-ARCHITECTURE-2026-12-04.md`.
