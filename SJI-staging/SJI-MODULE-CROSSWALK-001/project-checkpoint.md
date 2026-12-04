@@ -85,3 +85,11 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 - Tests: regression tests added for primary and Assist migration, fractional values, Assist upgrade inputs, overflow, and oracle comparator types.
 - Validation: tests and SDK oracle NOT RUN after the changes. Full parity remains NOT PROVEN.
 - Boundaries: no CI workflow changes, no player JSON, no other branch changes, and no report/runtime integration.
+
+## 2026-12-04 — Module Effects output checkpoint
+
+- Known effect records now expose rarityValue, moduleType, benefitType, and targetSubstatId in addition to existing label/category/benefit/cluster/lock fields.
+- Unknown effect records now follow SDK fallback label/tier/default metadata with explicit UNKNOWN_EFFECT_ID status.
+- displayValue remains null with KNOWN_EFFECT_DISPLAY_PENDING because the canonical chart formatter is not yet ported; no approximate value is presented as SDK parity.
+- build_report() remains intentionally raw-only; typed extraction remains separately callable.
+- Regression tests were added but NOT RUN. Full effect output parity is NOT PROVEN.
