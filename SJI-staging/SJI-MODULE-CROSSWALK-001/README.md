@@ -158,3 +158,16 @@ Workflow 47367275619 executed 28 tests: 26 passed, 2 failed. The category-mismat
 - Verified in the same synthetic comparison: eight positions, explicit empty positions, duplicate-label diagnostics, unknown Effect ID fallback, category mismatch, and canonical display values.
 - Existing player-save validation step: SKIPPED in this run.
 - Scope of the result is the pinned SDK preview decoder and the synthetic fixture only. No real player-save parity, complete save-reader parity, game-version compatibility, or ChatGPT upload runtime is proven.
+
+
+## One-time actual player-save parity — tr3.json — 2026-12-04
+
+- Explicit project-owner authorization was received for one read-only Module Effects comparison using only `fixtures/player-saves/tr3.json`.
+- Workflow [47370315531](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47370315531) — **SUCCESS**.
+- Python unit suite: 28 passed, 0 failed; synthetic parser and synthetic Module Effects checks also passed.
+- TowerSDK 0.14.1 oracle generation succeeded on the selected player save.
+- Python typed Module Effects output matched TowerSDK `decodeModuleSubstats()` for all detected primary/Assist slots in this input, including the eight-position preview output and decoded SDK fields.
+- Privacy handling: the source JSON was read-only; oracle output was written only to the runner temporary directory; no player values, identifiers, raw effects, or oracle JSON were printed or uploaded as artifacts. Logs contain aggregate pass/fail messages and slot keys only.
+- The temporary one-time workflow hook was removed after the successful run. No other player-save fixture was processed by this one-time test.
+- This supersedes the earlier statement that no actual-save parity had been tested, but only for `tr3.json` and the Module Effects preview decoder.
+- **Limits:** this does not establish full save-reader parity, all Modules fields, other player saves, game-version compatibility, or ChatGPT upload/runtime integration. Samantha remains NOT OPERATIONAL.
