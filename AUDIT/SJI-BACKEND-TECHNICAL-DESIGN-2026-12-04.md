@@ -11,13 +11,14 @@
 
 ## 1. Executive summary
 
-This document proposes a tenant-isolated SJI backend for storing player-specific account data outside Git and outside shared ChatGPT Projects.
+This document proposes a tenant-isolated SJI backend as one future managed-storage option. It is no longer the only permitted account-data storage path: the Owner has also approved an optional Client-owned private GitHub repository, while private ChatGPT files remain a contextual fallback for Clients without GitHub.
 
 **Recommended reference architecture:**
 - A stateless HTTPS API with user-authenticated requests.
 - An internal tenant identity derived from a verified authentication subject, never from a client-supplied tenant ID.
 - PostgreSQL-compatible relational storage for tenant-scoped metadata, immutable UAP revisions, field provenance, validation issues, and audit metadata.
-- Private object storage for immutable raw account JSON, encrypted at rest and addressed only through opaque internal object keys.
+- For the managed-backend option: private object storage for immutable raw account JSON, encrypted at rest and addressed only through opaque internal object keys.
+- For the Client-managed option: the Client's own separate private GitHub repository may hold that Client's raw JSON/UAP and account-linked records. This is user-managed versioned storage, not a central SJI backend or proof of automated sync.
 - A worker boundary for parsing and validation, using pinned validator and manifest versions.
 - Tenant-scoped authorization enforced in the application and database (row-level security / equivalent isolation).
 - A thin ChatGPT integration adapter, selected only after the actual Samantha GPT integration surface and per-user authentication capability are verified.
@@ -261,7 +262,7 @@ All endpoints use HTTPS, authenticated user context, request IDs, and versioned 
 2. Adapter authenticates the player. The backend validates the token and derives `tenant_id`.
 3. User selects or creates an account container. The backend verifies tenant ownership.
 4. Backend creates an import intent and one-time upload target, or accepts a bounded upload through an authenticated endpoint.
-5. Raw bytes are uploaded to private object storage. The service validates content type, size, digest, and upload completion; raw bytes become immutable.
+5. In the managed-backend path, raw bytes are uploaded to private object storage. In the Client-managed GitHub path, the Client controls repository upload and version history; any Samantha read requires a configured, user-authorized repository connection. The service validates content type, size, digest, and upload completion only when the managed backend is actually used.
 6. Backend creates an import job linked to the exact source, validator version, manifest digest, and processing environment version.
 7. Worker reads only that source object under a scoped service identity, parses JSON, identifies version/schema, and invokes the pinned validator.
 8. Worker maps statuses to protocol values; records unknown fields, warnings, unsupported conditions, and failures.
@@ -279,7 +280,7 @@ Therefore:
 - Do not assume the current GitHub integration can also invoke the SJI API.
 - Do not use a shared service token for all players.
 - If a stable per-user identity and consent flow cannot be established, keep persistent account storage disabled and use only explicitly scoped session-local analysis.
-- Do not place raw JSON in shared Project files or Git as a workaround.
+- Do not place raw JSON in official Samantha Git, public/shared repositories, another Client's repository, or shared Project files. A separate Client-owned private GitHub repository is explicitly permitted by the Owner as an optional user-managed storage path.
 
 ## 9. Data lifecycle, retention, and privacy
 
@@ -337,7 +338,7 @@ Recommended policy shape: configurable retention by data class, explicit user-fa
 - Envelope encryption with managed keys; rotation and access audit.
 - Separate runtime, worker, migration, and support identities.
 - Least privilege and no public object access.
-- No raw JSON, tokens, keys, or full UAP payloads in logs, Git, CI artifacts, shared Projects, or issue trackers.
+- No raw JSON, tokens, keys, or full UAP payloads in official Samantha Git, public/shared repositories, CI artifacts, shared Projects, or issue trackers. Raw JSON/UAP may be held only in the Client's own private repository when that optional storage path is chosen, or in an approved private SJI backend. Never commit tokens or keys.
 - Rate limits, request quotas, abuse monitoring, dependency scanning, secret scanning, and vulnerability response.
 - Data minimization in downstream prompts and responses.
 - Documented incident response and access review.
@@ -394,7 +395,7 @@ Do not call SJI operational until import, validation, persistence, retrieval, co
 | Decision | Recommended direction | Current state |
 |---|---|---|
 | Database | PostgreSQL-compatible DB with enforced RLS | Recommendation only; provider not selected |
-| Raw JSON storage | Private encrypted object storage | Recommendation only; provider not selected |
+| Raw JSON storage | Managed SJI backend private object storage OR optional Client-owned private GitHub repository | Owner-approved storage options; no backend provider selected and no Client repo integration proven |
 | Identity provider | OIDC/OAuth with stable per-user `iss` + `sub` | Not selected |
 | ChatGPT adapter | Choose one supported App/MCP or Action/OpenAPI route after inspecting actual GPT configuration | Blocked by unknown actual configuration |
 | Data residency/region | Select based on user requirements and legal obligations | Unknown |
@@ -456,5 +457,17 @@ Do not call SJI operational until import, validation, persistence, retrieval, co
 - **Files changed by this task:** this design document and AUDIT project-level tracking documents only.
 - **Files not changed:** MasterPrompt, SJI branch, TestAccount branch, GKB, SDE, SOP, main, code, schemas, manifests, account JSON, Project settings, GitHub permissions, branch protection, GitHub Apps, hosting, and deployment.
 - **Tests/CI:** not run; documentation-only task.
-- **Status:** DESIGN DRAFT RECORDED / IMPLEMENTATION NOT AUTHORIZED.
+- **Status:** DESIGN DRAFT RECORDED / CLIENT-MANAGED GITHUB OPTION OWNER-APPROVED / BACKEND IMPLEMENTATION NOT AUTHORIZED.
 - **Next action:** Owner review of decisions in section 13; implementation requires a separate explicit authorization after the design gates are resolved.
+
+
+## 17. Owner-approved Client-managed GitHub storage option (2026-12-04)
+
+The Owner has approved a second optional storage path for player-specific account data:
+
+1. A Client may store that Client's own raw account JSON, validated UAP, and account-linked provenance/validation records in a separate private GitHub repository owned and controlled by that Client.
+2. This repository must never be the official Samantha repository, a public/shared repository, or another Client's repository. Official Samantha files remain Owner-controlled and Client-read-only.
+3. Samantha repository access is read-only by default. A GitHub connector connection does not prove repository access, write capability, synchronization, or durable retention. Any write-back needs a supported permission and separate explicit authorization.
+4. A Client without GitHub may use files in that Client's private ChatGPT environment as a contextual fallback. This is not a guaranteed durable database or backup.
+5. This optional path does not replace the proposed authenticated SJI backend for any future centrally managed service. The managed backend still requires verified per-user identity, consent, tenant isolation, retention/deletion controls, and P0 acceptance tests.
+6. The current document remains a backend design draft. No GitHub integration, backend, storage, credentials, or runtime was implemented or validated by this decision.
