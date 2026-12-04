@@ -218,3 +218,10 @@ The base reader remains raw-observation-only for Modules. GitHub Actions remains
 - The workflow was subsequently changed so player-save validation runs only when a push explicitly adds or modifies files under fixtures/player-saves/.
 - Subsequent Module Effects runs 47367043849, 47367275619, 47367529711, and 47367687993 all show that player-save validation step SKIPPED.
 - No further player-save fixture use is authorized by this Module Effects approval.
+
+
+### 9.4 Final-head workflow confirmation
+
+The final documented TestAccount HEAD `0b26fcebdc04e4474848e399e25fb447938bc71f` was checked by both existing SJI workflows:
+- [SJI - Python TowerSDK Compatibility Reader 001, run 47367885743](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47367885743) — SUCCESS; parser synthetic tests, Module crosswalk synthetic tests, SDK oracle generation, and Module Effects comparison all succeeded.
+- [SJI Staging Tests, run 47367885738](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47367885738) — SUCCESS; Module Effects test/oracle steps succeeded; player-save validation step SKIPPED.
