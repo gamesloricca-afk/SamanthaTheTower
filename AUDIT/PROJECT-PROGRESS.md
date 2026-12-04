@@ -982,3 +982,13 @@ Owner authorization received for README alignment across all seven branches and 
 - V2 schema is byte-identical to approved pre-hardening baseline; v2 validator/feasibility/evaluator are version-isolated; v3 uses hardened provenance validation; policy and result versions unchanged.
 - TestAccount REC-INT-001 is not yet changed. Its internal adapter schema still requires targetContractVersion 2.0.0, so fixture migration to v3 needs a one-file scope extension for `runtime-context-staging/REC-INT-001/schemas/contracts.schema.json`.
 - Waiting for Owner authorization for that exact additional file. No unrelated branches/files/data changed.
+
+ 
+## 2026-12-04 — REC-INT-001-README-VERSION-ALIGNMENT-001
+
+- Updated `TestAccount/runtime-context-staging/REC-INT-001/README.md` only; v3.0.0 is now documented as SDE request target and v2.0.0 as historical compatibility.
+- Verified TestAccount commit `34ad638ca403f09bb05e4977a0be97f671ce8f1a`, new README blob `d1cc29a77185fa636020e0f18d5e57f96803e1b1`; diff contains exactly one changed file.
+- Confirmed the staging adapter schema/fixture/tests still use v2; no v3 staging migration is claimed or performed.
+- SDE CI run `47367574892` completed successfully on `c702bb0d5b95042449bcc51c898b9131afc025f1`; execution report records 52/52 tests.
+- Outstanding: bounded REC-INT-001 v3 staging migration; separate SDE README documentation conflict (still says v2 active).
+- Detailed report: `AUDIT/REC-INT-001-README-VERSION-ALIGNMENT-2026-12-04.md`.
