@@ -640,3 +640,14 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - Stale omission claims remain in GKB README, Integration Contracts, and Architecture Reference. Dedicated assertions for `legacyEvidenceStatus` and `supersedesClaimIds` are not present.
 - **Status:** recheck and correction proposal complete; awaiting Owner authorization before any GKB change. No tests/CI run and no GKB files changed.
 - **Next:** obtain approval for the three documentation-only corrections; keep test additions separately scoped unless approved.
+
+
+## REC-GKB-002-PHASE-1-2026-12-04 — static dependency/path audit
+
+Phase 1 read-only review completed at GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760`. The recursive tree is complete (6,192 entries, not truncated); current architecture-map arrays match all listed adapters, schemas, tests, workflows, validation documents, and canonical claim paths. All 49 package test entry paths and workflow npm script references resolve; schema references, pinned source snapshot inputs, package/lockfile versions, and workflow git-add targets were checked.
+
+Current-head GKB PR Regression run `47068251218` completed successfully: 49/49 tests passed. Its actual canonical integrity audit checked 5,283 claims with zero errors, zero unresolved cross-record references, zero domain/storage mapping errors, and zero canonical storage-layout errors. It reports 7,447 warnings and 5,025 informational findings; these remain visible and are not treated as a clean/no-findings result.
+
+Open path/documentation issues: root `README.md` / `readme.md` case-only duplicate; unmapped `GKB2/README.MD` containing `Tes`; stale architecture snapshot SHA metadata; and outdated baseline statements in root `GKB-IMPLEMENTATION-PLAN.md`. No GKB path or content was changed. See `AUDIT/REC-GKB-002-DEPENDENCY-PATH-AUDIT-2026-12-04.md`.
+
+**Next:** external-branch/consumer scan and final per-path migration register. Keep all GKB paths unchanged pending explicit approval.
