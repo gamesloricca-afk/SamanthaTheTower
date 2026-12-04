@@ -155,3 +155,15 @@ The isolated task folder contains the typed Python module extractor, identity/ef
 - **Coverage:** eight positional outputs, empty Effect ID 0 slots, null trailing positions, duplicate-label diagnostics, unknown IDs, category mismatch, canonical displayValue chart and numeric fallback.
 - **Player-save validation step:** SKIPPED.
 - **Scope:** synthetic preview-decoder parity only. No real player-save comparison, complete SDK save-reader parity, ChatGPT upload runtime, or game-version compatibility claim.
+
+
+## 2026-12-04 — tr3.json actual-save parity checkpoint
+
+- Scope authorized: one read-only comparison against `fixtures/player-saves/tr3.json`; no other player-save file.
+- Workflow [47370315531](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47370315531) completed SUCCESS.
+- TowerSDK 0.14.1 oracle generation and Python-vs-SDK comparison passed for all detected primary/Assist Module Effects slots in this input.
+- The 28-test Python crosswalk suite and existing synthetic parser/Module Effects checks also passed in the same workflow.
+- Raw player JSON and oracle JSON were not printed or uploaded; oracle output was temporary runner-local data. The fixture was not modified.
+- The temporary one-time workflow hook was removed after successful validation.
+- **Checkpoint status:** ACTUAL-SAVE MODULE EFFECTS PREVIEW PARITY PASS — tr3.json only.
+- Not established: full save-reader parity, all Modules outputs, compatibility with other player saves/game versions, or ChatGPT upload runtime.
