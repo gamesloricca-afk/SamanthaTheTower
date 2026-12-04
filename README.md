@@ -69,7 +69,7 @@ These are logical responsibilities, not separately deployed services.
 
 Operating procedures, decision workflow, quality controls, governance, and terminology. SOP does not imply a separately deployed runtime. 
 
-Current review candidate: `SOP/SOP-DA-001_v1.8.md` (Draft — pending formal Project Owner approval); v1.7 is retained unchanged.
+Current approved standard: `SOP/SOP-DA-001_v1.8.md` (Approved by Project Owner on 2026-12-04); v1.7 is retained unchanged as historical record.
 
 ## 7. Project principle
 
