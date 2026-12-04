@@ -584,3 +584,12 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - Updated MasterPrompt, SJI tenant-isolation architecture, SJI backend design, decision log, checkpoint, progress, and changelog on AUDIT only.
 - **Status:** documentation decision accepted; post-write verification pending. No implementation, connector configuration, tests/CI, non-AUDIT branch, PR, merge, or deployment.
 - **Next:** verify the seven intended paths and record the final commit SHA; any integration/implementation requires separate authorization.
+
+
+### SJI-CLIENT-STORAGE-DECISION-2026-12-04 — verification
+
+- All seven authorized documentation paths were re-fetched successfully from AUDIT.
+- Compare from preflight HEAD `1965c205f7abb205bb59d74b219239b009a193dc` to the post-write HEAD `908e3a34c62a2f04f5e0d6714c83b01d9f960427` showed exactly seven commits ahead, zero behind, and exactly the seven intended paths changed.
+- Verified policy consistency: optional Client-owned private GitHub account storage; private ChatGPT file fallback; official Samantha files Owner-only; Client read-only; no account data in official Samantha GitHub or GKB.
+- No tests/CI run (documentation-only). No implementation, connector, permission, account data, non-AUDIT branch, PR, merge, or deployment changed.
+- **Status:** documentation update and post-write content verification complete. Final AUDIT tracking commits are being recorded.
