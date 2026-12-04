@@ -31,3 +31,7 @@ Production backend, authentication, database persistence, tenant isolation, live
 - [x] Configure Node.js 20 and run `npm test` plus `npm run validate:players`.
 - [x] Keep output aggregate-only; no raw player data is emitted by the validation runner.
 - [ ] Observe the first workflow run and record its actual conclusion.
+
+- [x] Execute first GitHub Actions run under Node.js 20.
+- [x] Fix the test-only array comparison assertion identified by the first run.
+- [ ] Confirm the corrected workflow run passes both commands.
