@@ -216,14 +216,14 @@ Kelulusan skenario ini hanya membuktikan perilaku interaksi yang diuji. Ini tida
 ## 9. Urutan pekerjaan berikutnya
 
 1. Jadikan alur SDK → konteks kerja Samantha → validasi → analisis sebagai target operasional SJI.
-2. Pastikan tersedia cara yang benar-benar dapat mengeksekusi TowerSDK 0.14.1 dalam batas arsitektur dua lingkungan.
-3. Jika runtime SDK belum tersedia, tandai proses sebagai terblokir pada tahap SDK; jangan menyebut pembacaan manual atau parser lain sebagai hasil SDK.
-4. Setelah jalur eksekusi tersedia, uji dengan data sintetis dan catat hasil agregat tanpa data pemain.
-5. Ajukan permintaan tertulis sebelum pekerjaan yang memerlukan kemampuan di luar batas dua lingkungan.
+2. Pertahankan bukti bahwa TowerSDK 0.14.1 telah dieksekusi di GitHub Actions terhadap empat fixture yang sudah ada; ini membuktikan CI fixture runtime, bukan runtime upload ChatGPT.
+3. Tentukan apakah ada jalur eksekusi SDK yang benar-benar dapat dipanggil dari percakapan ChatGPT tanpa backend, REST API, server Samantha, database, object storage, atau lingkungan ketiga.
+4. Sampai jalur upload ChatGPT tersebut terbukti, tandai upload sebagai terblokir; jangan menggunakan hasil CI fixture untuk mengklaim bahwa file yang baru diunggah telah diproses SDK.
+5. Jika jalur dalam batas arsitektur tidak tersedia, ajukan permintaan tertulis untuk perubahan arsitektur sebelum mengusulkan komponen baru.
 
 ## 10. Pernyataan status
 
-Dokumen ini adalah rancangan operasional yang telah diperbarui berdasarkan persetujuan alur SDK. Persetujuan ini mengesahkan desain, bukan implementasi runtime. Dokumen ini tidak mengubah kode, tidak menambah runtime, tidak membuat backend, dan tidak menyatakan SJI telah terintegrasi atau siap produksi.
+Dokumen ini adalah rancangan operasional yang telah diperbarui berdasarkan persetujuan alur SDK. TowerSDK 0.14.1 kini telah benar-benar dieksekusi di GitHub Actions terhadap empat fixture TestAccount. Bukti tersebut hanya membuktikan runtime CI untuk fixture yang tersimpan di GitHub; bukan runtime SDK yang dapat dipanggil saat pemain mengunggah file di ChatGPT. Handoff ke konteks kerja Samantha dan uji end-to-end upload tetap belum terbukti. Tidak ada backend, server, atau storage baru.
 
 Setiap implementasi lanjutan harus tetap berada di branch `TestAccount`, dalam lingkup folder SJI yang telah ada, dan menunggu otorisasi eksplisit sesuai aturan proyek.
 
@@ -250,7 +250,7 @@ Setiap implementasi lanjutan harus tetap berada di branch `TestAccount`, dalam l
 
 Kode SDK yang tersimpan di GitHub tidak otomatis dapat dieksekusi oleh ChatGPT. Karena itu:
 
-- Status `SDK_EXECUTED` hanya boleh digunakan bila runtime benar-benar menjalankan parser SDK terhadap file yang diunggah dan hasil eksekusinya tersedia.
+- Status `SDK_EXECUTED` untuk sebuah upload hanya boleh digunakan bila runtime benar-benar menjalankan parser SDK terhadap file yang diunggah dalam alur tersebut dan hasil eksekusinya tersedia. Keberhasilan CI pada empat fixture yang telah tersimpan di GitHub tidak boleh dipakai sebagai bukti bahwa upload percakapan tertentu telah diproses.
 - Jika runtime SDK tidak tersedia, gunakan status `BLOCKED_SDK_RUNTIME_UNAVAILABLE`. Jangan mengganti diam-diam dengan `JSON.parse`, Python, parser SJI lama, atau inspeksi manual lalu menyebutnya hasil SDK.
 - Analisis manual sebagai observasi sementara hanya boleh dilakukan setelah batasan dijelaskan dan pengguna menyetujuinya; statusnya harus tetap dibedakan dari hasil SDK.
 - Kegagalan SDK, versi yang tidak didukung, atau ekstraksi parsial harus dilaporkan apa adanya. Jangan mengisi nilai yang hilang dengan tebakan.
@@ -290,6 +290,48 @@ Field tidak dikenal harus dipertahankan bila SDK memang mempertahankannya, dan t
 
 ### 11.7 Status implementasi
 
-`APPROVED_DESIGN_PENDING_RUNTIME`
+`CI_FIXTURE_RUNTIME_VERIFIED / CHATGPT_UPLOAD_RUNTIME_BLOCKED`
 
-Alur ini telah disetujui sebagai desain. Eksekusi TowerSDK langsung di ChatGPT, handoff hasil SDK ke konteks kerja Samantha, dan pengujian end-to-end belum dibuktikan. Adapter SDK yang ada tetap merupakan sidecar staging dan bukan bukti bahwa alur upload ChatGPT sudah menjalankan SDK.
+TowerSDK 0.14.1 telah dieksekusi di GitHub Actions terhadap empat fixture yang ada. Namun, eksekusi SDK yang dipicu langsung oleh upload file di ChatGPT, handoff hasil SDK ke konteks kerja Samantha, dan pengujian end-to-end belum dibuktikan. Adapter SDK tetap sidecar staging; hasil CI tidak mengaktifkan alur upload.
+
+
+## 12. Bukti eksekusi TowerSDK pada empat fixture — 2026-12-04
+
+### 12.1 Runtime yang benar-benar dijalankan
+
+- Workflow: `.github/workflows/sdk-runtime-smoke-test.yml`
+- GitHub Actions run: [47302212749](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47302212749)
+- Environment: GitHub-hosted Ubuntu 24.04, Node.js 24.22.3
+- Package: `thetowersdk@0.14.1`
+- Test script: `SJI-staging/SJI-STAGING-002/towersdk-four-fixture-runtime-test.mjs`
+- Input: empat file yang telah ada di `fixtures/player-saves/`; file dibaca in-place, tidak disalin atau diubah.
+
+### 12.2 Hasil runtime
+
+| Pemeriksaan | Hasil |
+|---|---:|
+| File fixture diuji | 4/4 |
+| SDK `readToolExportJson()` berhasil | 4/4 |
+| Root field hasil normalisasi | 437 per fixture |
+| Extractor calls | 28 |
+| Extractor mengembalikan object | 24 |
+| Extractor mengembalikan array | 4 |
+| Extractor mengembalikan null | 0 |
+| Extractor melempar error | 0 |
+
+Tujuh extractor yang dipanggil per fixture: Workshop, Modules, Cards, Labs, Perks, Relics, dan Battle History. Laporan agregat tersedia sebagai artifact `TowerSDK-four-player-save-fixture-test-0.14.1`, artifact ID `15824567542`, retensi 30 hari. Laporan tidak memuat raw JSON, nilai akun, GUID, nama pemain, atau teks warning.
+
+### 12.3 Kegagalan validator kompatibilitas lama
+
+Pengujian graph/export lama pada workflow yang sama menghasilkan 17 passed, 1 failed, dan 1 warning. Pemeriksaan `observed-origins-allowed-by-schema` gagal karena origin `game` ditemukan pada graph namun tidak ada dalam enum schema. Langkah tersebut sekarang advisory agar tidak memblokir tes fixture; kegagalannya tetap tercatat dan tidak boleh dianggap lulus. Ini merupakan isu kompatibilitas graph/schema terpisah dari keberhasilan pembacaan empat JSON.
+
+### 12.4 Batas kesimpulan
+
+Hasil ini membuktikan TowerSDK benar-benar berjalan di runtime Node.js CI dan mengembalikan hasil dari empat fixture. Hasil ini **tidak** membuktikan:
+- TowerSDK dapat dipanggil secara langsung dari alur upload ChatGPT;
+- file upload baru dapat diteruskan otomatis ke GitHub Actions;
+- hasil SDK otomatis tersedia di konteks kerja percakapan Samantha;
+- semua hasil ekstraksi benar secara semantik atau lengkap secara gameplay;
+- Player-Declared Authority dapat digantikan oleh hasil SDK.
+
+Karena itu, status upload langsung di ChatGPT tetap `BLOCKED_SDK_RUNTIME_UNAVAILABLE` sampai jalur eksekusi dan handoff pada upload aktual benar-benar tersedia dan diuji. CI tetap hanya CI, sesuai arsitektur dua lingkungan.
