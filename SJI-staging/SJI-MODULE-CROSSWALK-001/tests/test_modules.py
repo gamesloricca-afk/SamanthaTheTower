@@ -175,7 +175,8 @@ class ModuleExtractorTests(unittest.TestCase):
                                "level": 0, "effects": ["not-a-number"]}]}
         result = extract_modules(root)
         observation = result["inventoryObservations"][0]
-        self.assertEqual(observation["effects"], [None])
+        self.assertEqual(observation["effects"], [0])
+        self.assertEqual(observation["effectsRaw"], ["not-a-number"])
         self.assertFalse(observation["sdkOwnedItemEligible"])
 
     def test_assist_upgrade_requires_raw_number_integer_in_range(self):
