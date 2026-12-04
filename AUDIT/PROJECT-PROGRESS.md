@@ -527,3 +527,19 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - Unknown/unverified: actual ChatGPT sharing/edit permissions, GitHub collaborator permissions, runtime credential scope, private repo access, SJI tenant isolation, and end-to-end onboarding.
 - No implementation, permission, runtime, deployment, GPT/Project setting, canonical data, or non-AUDIT branch changes. No tests/CI run because this was documentation-only.
 - Full decision and acceptance criteria: `AUDIT/SAMANTHA-DISTRIBUTION-UX-ARCHITECTURE-2026-12-04.md`.
+
+
+## 2026-12-04 — Samantha distribution security/readiness audit
+
+**Task ID:** `SAM-DIST-SECURITY-READINESS-AUDIT-2026-12-04`  
+**Status:** AUDIT COMPLETE / IMPLEMENTATION GATES OPEN
+
+- Audited repository license/third-party rights, GitHub permissions and branch protection, ChatGPT Project sharing, REL runtime read-only boundary, and SJI account isolation.
+- Official repository is public; public readers need no collaborator membership. Current connector identity is owner/Admin, so it is not a safe runtime identity.
+- All seven active branches return `protected:false`; no repository rulesets were returned. Collaborator roster could not be enumerated by the available connector.
+- No root-level Samantha LICENSE/COPYING/NOTICE found. Vendored TheTowerSDK has MIT LICENSE and NOTICE, but NOTICE includes third-party sources with unresolved or non-explicit license terms. Blanket licensing is blocked pending rights inventory.
+- OpenAI Project Chat access is suitable for Readers; Edit allows instruction/file changes and invitations. Shared Project members see shared chats/files/instructions; do not put multiple users' SJI data in one shared Project.
+- REL Node caller is a TestAccount staging artifact with injected host functions; live GitHub read-only loader and direct ChatGPT invocation are unverified.
+- SJI protocol specifies account isolation; TestAccount has UAP validator and manifest but no tenant-aware auth, storage, persistence, or cross-user enforcement in inspected artifacts.
+- No code, permissions, token, license, branch rules, hosting, ChatGPT settings, canonical data, or non-AUDIT branches changed. No CI/tests run for this read-only audit.
+- Detailed findings, evidence, external references, and owner decision gates: `AUDIT/SAMANTHA-DISTRIBUTION-SECURITY-READINESS-AUDIT-2026-12-04.md`.
