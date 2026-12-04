@@ -631,3 +631,12 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - MasterPrompt and distribution/security documents now explicitly separate Client GitHub connection, technical repository permission, and Owner authorization. Fork/clone changes are separate from official Samantha.
 - Current evidence does not establish effective write-denial for every Client: repository public, branches unprotected, rulesets empty, collaborator/external grants unknown. Technical enforcement remains UNVERIFIED.
 - Documentation task completed on AUDIT only. No permission/configuration/runtime/code changes and no tests/CI. Next: separate authorization for permission inventory and negative-write acceptance testing.
+
+
+## REC-GKB-001-RECHECK-2026-12-04 — canonical-search documentation recheck
+
+- Reverified GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` and five source/test/documentation blobs recorded in the dedicated AUDIT report.
+- The implementation's `projectResult()` spreads the complete record before adding normalized optional fields and file path. Existing tests prove preservation of `sourceRecord`, nested unknown source fields, and an unknown top-level field.
+- Stale omission claims remain in GKB README, Integration Contracts, and Architecture Reference. Dedicated assertions for `legacyEvidenceStatus` and `supersedesClaimIds` are not present.
+- **Status:** recheck and correction proposal complete; awaiting Owner authorization before any GKB change. No tests/CI run and no GKB files changed.
+- **Next:** obtain approval for the three documentation-only corrections; keep test additions separately scoped unless approved.
