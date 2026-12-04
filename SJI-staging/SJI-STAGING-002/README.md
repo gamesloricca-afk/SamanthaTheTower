@@ -23,3 +23,24 @@ The test runner expects the existing SJI-STAGING-001 parser and schemas at `../s
 - No backend, authentication, database, tenant storage, production handoff, or changes outside `SJI-staging`.
 - No GitHub Actions workflow is installed by this package. `ci-workflow-proposal.md` documents a later opt-in integration because installing a workflow requires writing outside this folder.
 - The existing player saves are sensitive test inputs. Keep test output aggregate-only; use synthetic/de-identified fixtures for any portable regression corpus.
+
+
+## TowerSDK compatibility sidecar and cross-reference checks
+
+The package now includes `sji-sdk-adapter.mjs`, a version-gated adapter for an already-produced TowerSDK 0.14.1 module extract. It maps module fields into an SJI-shaped derived sidecar while explicitly retaining the following guardrails:
+
+- SDK-derived data is supporting information only; it does not overwrite JSON observations or Player-Declared Authority values.
+- The adapter does not claim that TowerSDK 0.14.1 is compatible with the current game export tuple.
+- Unknown SDK inventory items may be skipped by the upstream reader; adapter warnings preserve this completeness caveat.
+- Original save JSON remains the parser's source and is not modified.
+
+The parser now evaluates the cross-reference rules represented in the SJI manifest where their target data is available. Missing or ambiguous preset target collections are reported as warnings rather than being assigned guessed bounds.
+
+Run the expanded checks with the existing commands:
+
+```sh
+npm test
+npm run validate:players
+```
+
+The expanded native CI result must be reviewed before claiming completion of this staging validation step.
