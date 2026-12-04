@@ -146,3 +146,14 @@ If implementation is desired, separately inspect the actual ChatGPT/Git plugin c
 ### Follow-up — TestAccount branch-preservation anchor observed
 
 After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e172fdf9e4894370e867ac71782` to archive-anchor `527b9e8811d6e55b49737956e78c460a7e396e3a`. Its first parent is the tested commit; the only tree change is the branch-preservation manifest. All REL and workflow blobs remain unchanged. This archive-anchor operation was not part of the REL task and is recorded as an observed repository event, not as a REL merge. CI evidence remains run `47244929842` on the parent code commit; no rerun on the manifest-only anchor is claimed.
+
+
+### 2026-12-04 — Branch consolidation approach approved and applied
+
+- **Task ID:** `BRANCH-CONSOLIDATION-TESTACCOUNT-2026-12-04`.
+- **User decision:** approved preserving all non-target branch history/content through ancestry and a manifest in `TestAccount`, then selectively moving only active files required by TestAccount.
+- **Decision applied:** create an archive-anchor with TestAccount as first parent and 29 non-target branch HEADs as additional parents; keep the active tree based on TestAccount and add a preservation manifest.
+- **Selective file decision:** no extra files copied after review. TestAccount-GRE-audit contained no source-only paths and its two differing files were older/subset content; other 28 branches contain GKB-owned or GKB/SDK pipeline work and were not copied into TestAccount.
+- **Ownership:** GKB canonical data remains on GKB; SJI account data remains on SJI. No canonical publication or mass merge.
+- **Status:** preservation and selective review complete; user manual branch deletion pending. Plugin branch-delete action unavailable.
+- **Report:** `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
