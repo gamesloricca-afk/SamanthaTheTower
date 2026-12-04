@@ -455,3 +455,19 @@ Remaining: establish a real runtime caller and run SJI/Context/SDE end-to-end; b
 ### Post-integration branch history preservation observed
 
 TestAccount now points to archive-anchor commit `527b9e8811d6e55b49737956e78c460a7e396e3a`, whose first parent is tested REL HEAD `d8a47aa0cbe39e172fdf9e4894370e867ac71782`. Only the migration manifest differs between those trees; all REL/CI file blobs are unchanged and verified. CI run `47244929842` passed on the parent code commit; no new run was triggered by the manifest-only change. This migration was not part of the REL task. See the post-integration addendum in `AUDIT/REL-GKB-READONLY-INTEGRATION-2026-12-04.md`.
+
+
+### BRANCH-CONSOLIDATION-TESTACCOUNT-2026-12-04 — preservation stage
+
+**Status:** PRESERVATION COMPLETED; selective content review completed; manual branch retirement pending.
+
+- Repository inventory: 36 branches, 7 retained, 29 non-target.
+- Archive-anchor on TestAccount: `527b9e8811d6e55b49737956e78c460a7e396e3a`; first parent is tested REL/GKB integration code commit `d8a47aa0cbe39e172fdf9e4894370e867ac71782`.
+- Latest TestAccount HEAD after manifest review: `eb172a97505521cdb3755949e91fd0bb140945e4`.
+- All 29 source tips are preserved as additional parents and indexed in `MIGRATION/BRANCH-PRESERVATION-MANIFEST-2026-12-04.md`.
+- No source file copy was selected: TestAccount-GRE-audit has no source-only paths and its two differing files are subsets of current TestAccount; GKB and GKB/SDK pipeline branches retain GKB ownership.
+- CI run `47244929842` passed on `d8a47aa...`; no rerun on the manifest-only commits is claimed.
+- PR references remain unknown; GitHub plugin has no branch-delete action.
+- Next: manual deletion by Project Owner, followed by branch inventory verification.
+
+Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
