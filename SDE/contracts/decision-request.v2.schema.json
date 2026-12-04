@@ -131,7 +131,31 @@
                   "null"
                 ]
               }
-            }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "state": {
+                      "const": "known"
+                    }
+                  },
+                  "required": [
+                    "state"
+                  ]
+                },
+                "then": {
+                  "required": [
+                    "provenance"
+                  ],
+                  "properties": {
+                    "provenance": {
+                      "$ref": "#/$defs/provenanceRef"
+                    }
+                  }
+                }
+              }
+            ]
           }
         }
       }
@@ -194,7 +218,29 @@
                     "null"
                   ]
                 }
-              }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "enum": [
+                          "pass",
+                          "fail"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "status"
+                    ]
+                  },
+                  "then": {
+                    "required": [
+                      "evidenceRef"
+                    ]
+                  }
+                }
+              ]
             }
           },
           "criteria": {
@@ -249,7 +295,30 @@
                     "null"
                   ]
                 }
-              }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "assessment": {
+                        "enum": [
+                          "positive",
+                          "neutral",
+                          "negative"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "assessment"
+                    ]
+                  },
+                  "then": {
+                    "required": [
+                      "evidenceRef"
+                    ]
+                  }
+                }
+              ]
             }
           },
           "costs": {
@@ -285,10 +354,7 @@
                   ]
                 },
                 "provenance": {
-                  "type": [
-                    "object",
-                    "null"
-                  ]
+                  "$ref": "#/$defs/provenanceRef"
                 },
                 "costType": {
                   "enum": [
@@ -320,25 +386,22 @@
                     "unsupported"
                   ]
                 },
-                "baseline": {},
-                "expected": {},
+                "baseline": {
+                  "type": "number"
+                },
+                "expected": {
+                  "type": "number"
+                },
                 "unit": {
-                  "type": [
-                    "string",
-                    "null"
-                  ]
+                  "type": "string",
+                  "minLength": 1
                 },
                 "formula": {
-                  "type": [
-                    "string",
-                    "null"
-                  ]
+                  "type": "string",
+                  "minLength": 1
                 },
                 "provenance": {
-                  "type": [
-                    "object",
-                    "null"
-                  ]
+                  "$ref": "#/$defs/provenanceRef"
                 }
               },
               "allOf": [
@@ -357,7 +420,9 @@
                     "required": [
                       "baseline",
                       "expected",
-                      "unit"
+                      "unit",
+                      "formula",
+                      "provenance"
                     ]
                   }
                 }
@@ -399,7 +464,30 @@
                     "null"
                   ]
                 }
-              }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "severity": {
+                        "enum": [
+                          "low",
+                          "moderate",
+                          "high"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "severity"
+                    ]
+                  },
+                  "then": {
+                    "required": [
+                      "evidenceRef"
+                    ]
+                  }
+                }
+              ]
             }
           }
         }
@@ -465,7 +553,8 @@
             ],
             "properties": {
               "ref": {
-                "type": "string"
+                "type": "string",
+                "minLength": 1
               },
               "owner": {
                 "enum": [
@@ -667,6 +756,27 @@
           }
         }
       ]
+    }
+  },
+  "$defs": {
+    "provenanceRef": {
+      "type": "object",
+      "required": [
+        "ref"
+      ],
+      "properties": {
+        "ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "supported"
+          ]
+        }
+      },
+      "additionalProperties": true
     }
   }
 }

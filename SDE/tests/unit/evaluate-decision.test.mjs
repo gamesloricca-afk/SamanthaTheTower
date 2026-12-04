@@ -11,7 +11,7 @@ test("third-UW regression abstains from inventing a winner", () => {
   assert.equal(result.criteriaAndWeights.weighting, "not_configured_no_scalar_score");
 });
 test("hard constraint failure makes an alternative infeasible", () => {
-  const result = checkFeasibility({constraintChecks:[{constraintId:"ready",status:"fail"}]}, [{id:"ready",hard:true}]);
+  const result = checkFeasibility({constraintChecks:[{constraintId:"ready",status:"fail",evidenceRef:"fixture:ready"}]}, [{id:"ready",hard:true}], [{ref:"fixture:ready",owner:"SJI",status:"verified"}]);
   assert.equal(result.status, "infeasible");
 });
 test("missing hard constraint evidence is indeterminate, not pass", () => {
@@ -25,8 +25,8 @@ test("sole feasible option can be recommended only with complete evidence", () =
   const request = structuredClone(fixture);
   request.alternatives = request.alternatives.map((a,i) => ({
     ...a,
-    constraintChecks:[{constraintId:"account_valid",status:i===0?"pass":"fail"}],
-    criteria:["account_fit","objective_fit","existing_synergy","resource_cost","opportunity_cost","immediate_value","long_term_value","reliability","flexibility"].map(criterionId=>({criterionId,assessment:"neutral"}))
+    constraintChecks:[{constraintId:"account_valid",status:i===0?"pass":"fail",evidenceRef:"fixture:SJI:account"}],
+    criteria:["account_fit","objective_fit","existing_synergy","resource_cost","opportunity_cost","immediate_value","long_term_value","reliability","flexibility"].map(criterionId=>({criterionId,assessment:"neutral",evidenceRef:"fixture:SJI:account"}))
   }));
   request.evidence.confidence = "Moderate";
   const result = evaluateDecision(request);
@@ -56,6 +56,7 @@ test("resource units are retained separately without conversion", () => {
     {resource:"Power Stones",amount:15,unit:"Stones",costType:"direct",timeHorizon:"immediate",provenance:{ref:"source:cost-a"}},
     {resource:"Coins",amount:2.5,unit:"T",costType:"direct",timeHorizon:"immediate",provenance:{ref:"source:cost-b"}}
   ];
+  request.evidence.sources.push({ref:"source:cost-a",owner:"GKB",status:"verified"},{ref:"source:cost-b",owner:"GKB",status:"supported"});
   const result = evaluateDecision(request);
   const costs = result.alternatives[0].costs;
   assert.deepEqual(costs.map(x=>x.unit), ["Stones","T"]);
@@ -74,6 +75,7 @@ test("explicit opportunity-cost entries remain separate from direct costs", () =
     {resource:"Stones",amount:15,unit:"Stones",costType:"direct",provenance:{ref:"source:direct"}},
     {resource:"Coins",amount:100,unit:"M",costType:"opportunity",provenance:{ref:"source:opportunity"}}
   ];
+  request.evidence.sources.push({ref:"source:direct",owner:"GKB",status:"verified"},{ref:"source:opportunity",owner:"GKB",status:"supported"});
   const result = evaluateDecision(request);
   assert.equal(result.opportunityCost.length,1);
   assert.equal(result.opportunityCost[0].costType,"opportunity");
@@ -90,13 +92,19 @@ test("incremental benefit is calculated only with explicit formula and provenanc
     metric:"coins_per_hour",state:"known",baseline:100,expected:125,unit:"M/hour",
     formula:"expected - baseline",provenance:{ref:"GKB:claim:example"}
   }];
+  request.evidence.sources.push({ref:"GKB:claim:example",owner:"GKB",status:"verified"});
   const result = evaluateDecision(request);
   assert.deepEqual(result.costBenefit[0].incremental,{status:"calculated",value:25,unit:"M/hour",formula:"expected - baseline",provenance:{ref:"GKB:claim:example"}});
   assert.equal(result.sensitivity.status,"not_computed");
 });
-test("benefit without formula or provenance is not numerically calculated", () => {
+test("known benefit without registered provenance is rejected", () => {
   const request = structuredClone(fixture);
-  request.alternatives[0].benefits = [{metric:"damage",state:"known",baseline:100,expected:150,unit:"damage"}];
+  request.alternatives[0].benefits = [{metric:"damage",state:"known",baseline:100,expected:150,unit:"damage",formula:"expected - baseline"}];
+  assert.equal(evaluateDecision(request).status,"invalid_input");
+});
+test("unknown benefit remains uncalculated without invented provenance", () => {
+  const request = structuredClone(fixture);
+  request.alternatives[0].benefits = [{metric:"damage",state:"unknown"}];
   const result = evaluateDecision(request);
   assert.equal(result.costBenefit[0].incremental.status,"not_calculated");
 });
