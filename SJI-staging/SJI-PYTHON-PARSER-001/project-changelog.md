@@ -11,5 +11,15 @@
 - No personal player save data used; personal-looking repository fixtures were not read.
 - No backend, API, MCP, server, database, object storage, third environment, new branch, or other-branch changes.
 
-Initial CI and SDK oracle parity: pending.
-Full seven typed-extractor parity and ChatGPT upload runtime: not implemented/unverified.
+## 2026-12-04 — CI validation completed
+
+- GitHub Actions run [47323129589](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47323129589) — SUCCESS.
+- Python 3.12.16 synthetic unit tests: 9 passed, 0 failed.
+- Installed pinned `thetowersdk@0.14.1` as the oracle; normalized root parity against `readToolExportJson`: PASS.
+- Battle History live-list parity against `findBattleHistoryItems`, including `_size` truncation: PASS.
+- No player data was used in the workflow.
+- SJI staging regression workflow run [47323129311](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47323129311) — SUCCESS.
+
+## Remaining limits
+
+Full typed parity for Workshop, Modules, Cards, Labs, Perks, and Relics is not implemented. The seven domain outputs remain raw observations (Battle History list lookup is the only typed helper parity tested). ChatGPT upload-to-Python runtime/handoff and game-version semantic compatibility remain unverified.

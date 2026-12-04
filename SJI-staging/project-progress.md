@@ -106,4 +106,19 @@ The approved target flow is **player JSON upload → TowerSDK ingestion/extracti
 | Game-version semantic compatibility | UNVERIFIED | Not tested here |
 
 Artifact: `SJI-browser-public-api-test-003`, ID `15833810494`.
-\n\n## 2026-12-04 — SJI-PYTHON-PARSER-001 initial progress\n\n| Workstream | Status | Notes |\n|---|---|---|\n| Python Tool Export reader | IMPLEMENTED | SDK-style normalization and root checks |\n| Shared SDK read helpers | IMPLEMENTED | Number coercion and Unity List live size |\n| Battle History list lookup | IMPLEMENTED | Case-insensitive, size-aware |\n| Seven domain observations | IMPLEMENTED — RAW ONLY | Not typed SDK extraction |\n| Synthetic unit tests | PENDING CI | Dedicated workflow |\n| SDK oracle parity | PENDING CI | Root + Battle History list |\n| ChatGPT upload runtime | NOT TESTED | GitHub does not auto-load code into Python session |\n| Typed seven-extractor parity | NOT IMPLEMENTED | Catalog-dependent port remains incomplete |\n\n**Privacy/scope:** synthetic-only; personal-looking fixtures not read; no architecture expansion or changes outside TestAccount/SJI-staging.\n
+
+
+## 2026-12-04 — SJI-PYTHON-PARSER-001 initial progress
+
+| Workstream | Status | Notes |
+|---|---|---|
+| Python Tool Export reader | IMPLEMENTED | SDK-style normalization and root checks |
+| Shared SDK read helpers | IMPLEMENTED | Number coercion and Unity List live size |
+| Battle History list lookup | IMPLEMENTED | Case-insensitive, size-aware |
+| Seven domain observations | IMPLEMENTED — RAW ONLY | Not typed SDK extraction |
+| Synthetic unit tests | PENDING CI | Dedicated workflow |
+| SDK oracle parity | PENDING CI | Root + Battle History list |
+| ChatGPT upload runtime | NOT TESTED | GitHub does not auto-load code into Python session |
+| Typed seven-extractor parity | NOT IMPLEMENTED | Catalog-dependent port remains incomplete |
+
+**Privacy/scope:** synthetic-only; personal-looking fixtures not read; no architecture expansion or changes outside TestAccount/SJI-staging.
