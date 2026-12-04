@@ -255,7 +255,7 @@ def extract_modules(root: dict[str, Any]) -> dict[str, Any] | None:
         item = _read_item(raw)
         known = item["identity"] is not None and item["category"] is not None
         owned = known and item["rarity"] is not None and (
-            (item["level"] or 0) > 0 or any(effect > 0 for effect in item["effects"])
+            (item["level"] or 0) > 0 or any(effect is not None and effect > 0 for effect in item["effects"])
         )
         reason = None
         if not known:
