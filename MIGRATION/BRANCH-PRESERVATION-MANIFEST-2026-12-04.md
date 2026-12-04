@@ -65,3 +65,11 @@
 4. Complete and verify selective migration of active files before deleting refs.
 5. Preserve ownership boundaries: GKB canonical data remains owned by GKB; SJI account data remains owned by SJI.
 6. Do not interpret preserved ancestry as merged implementation.
+## Selective content review — 2026-12-04
+
+- `TestAccount-GRE-audit`: source tree contains 1,939 blobs; pre-anchor TestAccount tree contains 1,975 blobs. Tree comparison found **0 source-only paths** and 2 differing blobs: `GRE/EVIDENCE/README.md` and `GRE/EVIDENCE/sources/SRC-GRE-METADATA-V39.md`. Line-level comparison found no source-only lines; TestAccount contains additional revalidation notes in both files. **Disposition: do not copy; TestAccount already contains the fuller versions.**
+- 22 `gkb/*` branches: tree comparisons show their unique content is under the GKB ownership area (canonical data, adapters, governance, reports, schemas, tests, and GKB workflows). **Disposition: preserve history only; do not copy canonical GKB content into TestAccount.**
+- 6 GKB/SDK integration and phase branches (`gre-gkb-integration-design`, `gre-gkb-reconciled`, `gre-xd-candidate-integration-2026-11-29`, `integration/gre-sdk-gkb-pipeline`, `phase3-completion`, `sdk-catalog-ingestion-extension`) likewise contain GKB-owned implementation and/or GKB-specific workflows. Their active-tree content remains under GKB ownership; no blind copy into TestAccount.
+- Current TestAccount already contains the REL GKB read-only provider and module-level integration tests. Its tested code parent `d8a47aa0cbe39e172fdf9e4894370e867ac71782` passed CI run `47244929842` (10 unit tests + 3 GKB integration tests). The archive-anchor itself changes only the manifest; this does not claim a new CI run on the anchor.
+- **Selective migration result: no additional source files selected for copying into TestAccount.** This is deliberate, not an omission: the only TestAccount-oriented source branch is older/subset content; other branches are GKB-owned or GKB/SDK pipeline work. All 29 source branch tips remain reachable through the archive-anchor ancestry and are indexed above.
+- Active TestAccount tree remains based on the pre-anchor tree plus the preservation manifest. No GKB canonical records or SJI account data were copied, rewritten, or published.
