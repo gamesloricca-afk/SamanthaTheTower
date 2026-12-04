@@ -110,19 +110,116 @@ function validateInputObject(data,manifest,report) {
     if(Array.isArray(data[key])) data[key].forEach((m,i)=>moduleRecords.push([m,key+"["+i+"]"]));
   }
   if(Array.isArray(data.AssistModuleSlots)) data.AssistModuleSlots.forEach((s,i)=>{if(isObject(s)&&s.EquippedModule!==null&&s.EquippedModule!==undefined) moduleRecords.push([s.EquippedModule,"AssistModuleSlots["+i+"].EquippedModule"]);});
-  const guids=[];
   for(const [m,p] of moduleRecords){
     report.checks.nestedContracts++;
     if(!isObject(m)){report.errors.push({code:"MODULE_RECORD_INVALID",path:p,message:"Expected object"});continue;}
     if(typeof m.Guid!=="string"||!m.Guid.trim()) report.errors.push({code:"MODULE_GUID_INVALID",path:p+".Guid",message:"Guid must be a non-empty string"});
-    else guids.push(m.Guid);
     for(const [field,itemType] of [["Effects","number"],["EffectLocked","boolean"]]){
       if(!Array.isArray(m[field])||m[field].length!==8||m[field].some(x=>typeof x!==itemType)) report.errors.push({code:"MODULE_ARRAY_INVALID",path:p+"."+field,message:field+" must contain exactly eight "+itemType+" values"});
     }
   }
-  if(new Set(guids).size!==guids.length) report.errors.push({code:"MODULE_GUID_DUPLICATE",path:"ModuleInventory/ModuleEquipped/AssistModuleSlots",message:"Module GUIDs must be unique across available module records"});
-  if(Array.isArray(data.CompletedLabs)) data.CompletedLabs.forEach((x,i)=>{if(!isObject(x)||!Number.isInteger(x.labNumber)||x.labNumber<0||x.labNumber>259) report.errors.push({code:"COMPLETED_LAB_REFERENCE",path:"CompletedLabs["+i+"]",message:"labNumber must be an integer from 0 to 259"});});
-  if(Array.isArray(data.PerksPicked)) data.PerksPicked.forEach((x,i)=>{if(!isObject(x)||!Number.isInteger(x.Perk)||x.Perk<0||x.Perk>49) report.errors.push({code:"PERK_REFERENCE",path:"PerksPicked["+i+"]",message:"Perk must be an integer from 0 to 49"});});
+  validateCrossReferences(data,report,manifest);
+}
+function validateCrossReferences(data,report,manifest=DEFAULT_MANIFEST) {
+  const check=()=>{report.checks.crossReferences++;};
+  const error=(code,path,message)=>report.errors.push({code,path,message});
+  const warning=(code,path,message)=>report.warnings.push({code,path,message});
+
+  const moduleRecords=[];
+  for(const key of ["ModuleInventory","ModuleEquipped"]) {
+    if(Array.isArray(data[key])) data[key].forEach((item,index)=>moduleRecords.push([item,key+"["+index+"]"]));
+  }
+  if(Array.isArray(data.AssistModuleSlots)) data.AssistModuleSlots.forEach((slot,index)=>{
+    if(isObject(slot)&&slot.EquippedModule!==null&&slot.EquippedModule!==undefined) moduleRecords.push([slot.EquippedModule,"AssistModuleSlots["+index+"].EquippedModule"]);
+  });
+  const guidSet=new Set();
+  let guidCount=0;
+  for(const [item,path] of moduleRecords) {
+    if(!isObject(item)||typeof item.Guid!=="string"||!item.Guid.trim()) continue;
+    check(); guidCount++;
+    if(guidSet.has(item.Guid)) error("MODULE_GUID_DUPLICATE",path+".Guid","Module GUID must be unique across inventory, equipped, and assist slots.");
+    guidSet.add(item.Guid);
+  }
+
+  const hasCompleteModuleSources=["ModuleInventory","ModuleEquipped","AssistModuleSlots"].every(key=>Array.isArray(data[key]));
+  if(Array.isArray(data.ModulePresets)) data.ModulePresets.forEach((preset,index)=>{
+    if(!isObject(preset)) return;
+    for(const field of ["PrimaryModuleGuids","AssistModuleGuids"]) {
+      if(!Array.isArray(preset[field])) continue;
+      preset[field].forEach((guid,slotIndex)=>{
+        if(guid===null||guid===undefined||guid==="") return;
+        check();
+        const path="ModulePresets["+index+"]."+field+"["+slotIndex+"]";
+        if(typeof guid!=="string") warning("MODULE_PRESET_GUID_UNRESOLVED",path,"Preset GUID is not a string; retained without normalization.");
+        else if(!hasCompleteModuleSources) warning("MODULE_PRESET_GUID_RESOLUTION_INCOMPLETE",path,"Module source collections are incomplete; preset reference was not classified as missing.");
+        else if(!guidSet.has(guid)) warning("MODULE_PRESET_GUID_UNRESOLVED",path,"Preset GUID did not resolve in the available module collections; this is advisory until source completeness is authoritative.");
+      });
+    }
+  });
+
+  const globalTargets={
+    WorkshopIndex:["WorkshopPresets","WorkshopPreset"],
+    CardsIndex:["CardPresets","CardsPresets"],
+    BotsIndex:["BotPresets"],
+    ModulesIndex:["ModulePresets"],
+    GuardiansIndex:["GuardianPresets"]
+  };
+  if(Array.isArray(data.GlobalPresets)) data.GlobalPresets.forEach((preset,index)=>{
+    if(!isObject(preset)) return;
+    for(const [field,candidates] of Object.entries(globalTargets)) {
+      if(!own(preset,field)||preset[field]===null||preset[field]===undefined) continue;
+      const target=candidates.find(name=>Array.isArray(data[name]));
+      if(!target) { warning("GLOBAL_PRESET_TARGET_UNAVAILABLE","GlobalPresets["+index+"]."+field,"Target collection is not represented as a known root array; index range was not guessed."); continue; }
+      check();
+      if(!Number.isInteger(preset[field])||preset[field]<0||preset[field]>=data[target].length) error("GLOBAL_PRESET_INDEX_INVALID","GlobalPresets["+index+"]."+field,"Index must reference an existing "+target+" entry.");
+    }
+  });
+
+  const currentTargets={
+    CurrentGlobalPreset:"GlobalPresets",
+    CurrentModulePreset:"ModulePresets",
+    CurrentGuardianPreset:"GuardianPresets",
+    CurrentBotPreset:"BotPresets"
+  };
+  for(const [field,target] of Object.entries(currentTargets)) {
+    if(!own(data,field)||data[field]===null||data[field]===undefined) continue;
+    if(!Array.isArray(data[target])) { warning("CURRENT_PRESET_TARGET_UNAVAILABLE",field,"Target collection "+target+" is not present as a root array; index range was not guessed."); continue; }
+    check();
+    if(!Number.isInteger(data[field])||data[field]<0||data[field]>=data[target].length) error("CURRENT_PRESET_INDEX_INVALID",field,"Index must reference an existing "+target+" entry.");
+  }
+
+  for(const [idsKey,assignedKey] of [
+    ["SlotPresetCardInt","SlotPresetCardAssignedBool"],
+    ["BattleStartSlotCardInt","BattleStartSlotCardAssignedBool"]
+  ]) {
+    if(!Array.isArray(data[idsKey])||!Array.isArray(data[assignedKey])) continue;
+    const length=Math.min(data[idsKey].length,data[assignedKey].length);
+    for(let index=0;index<length;index++) {
+      if(data[assignedKey][index]!==true) continue;
+      check();
+      const id=data[idsKey][index];
+      if(!Number.isInteger(id)||id<0||id>39) error("CARD_SLOT_REFERENCE_INVALID",idsKey+"["+index+"]","Assigned card ID must be an integer from 0 to 39.");
+    }
+  }
+
+  if(Array.isArray(data.ProfileRelics)) data.ProfileRelics.forEach((id,index)=>{
+    check();
+    if(!Number.isInteger(id)||id<0||id>349) error("PROFILE_RELIC_REFERENCE_INVALID","ProfileRelics["+index+"]","Relic ID must be an integer from 0 to 349.");
+  });
+
+  if(Array.isArray(data.CompletedLabs)) data.CompletedLabs.forEach((item,index)=>{
+    check();
+    if(!isObject(item)||!Number.isInteger(item.labNumber)||item.labNumber<0||item.labNumber>259) error("COMPLETED_LAB_REFERENCE","CompletedLabs["+index+"]","labNumber must be an integer from 0 to 259.");
+  });
+
+  if(Array.isArray(data.PerksPicked)) data.PerksPicked.forEach((item,index)=>{
+    check();
+    if(!isObject(item)||!Number.isInteger(item.Perk)||item.Perk<0||item.Perk>49) error("PERK_REFERENCE","PerksPicked["+index+"]","Perk must be an integer from 0 to 49.");
+  });
+  if(Array.isArray(data.BannedPerksIndex)) data.BannedPerksIndex.forEach((id,index)=>{
+    check();
+    if(!Number.isInteger(id)||(id!==-1&&(id<0||id>49))) error("BANNED_PERK_REFERENCE_INVALID","BannedPerksIndex["+index+"]","Banned perk index must be an integer from 0 to 49 or -1.");
+  });
 }
 function mapToUap(data,manifest,sourceRef,extractedAt) {
   const uap=emptyUap(), groups=manifest.sourceGroups||{};
@@ -263,4 +360,4 @@ function mergeHybrid(jsonResult,observations,options={}) {
     uap,conflicts:discrepancies,discrepancies
   };
 }
-module.exports={STATUS,FIELD_STATE,parseAccountJson,createManualUap,mergeHybrid};
+module.exports={STATUS,FIELD_STATE,parseAccountJson,createManualUap,mergeHybrid,validateCrossReferences};
