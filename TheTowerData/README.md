@@ -12,6 +12,8 @@ knowledge providers.
 
 TheTowerData is not a fork of TheTowerSDK.
 
+> **Architecture boundary (2026-12-04):** TheTowerData is a repository source-preservation area, not a third Samantha environment, hosted runtime, or player-facing service. GitHub stores its artifacts; ChatGPT can use only source information and files actually accessible through the current session. Preserve upstream snapshot files and their READMEs verbatim; do not rewrite third-party documentation as Samantha architecture.
+
 ## 2. Architecture
 
 TheTowerData uses a hybrid preservation model.
