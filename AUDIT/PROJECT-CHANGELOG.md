@@ -492,3 +492,12 @@ Enumerated all seven branches and identified the main origin-schema workflow and
 ### REC-GKB-003 — final branch-head refresh
 
 Final scan recorded unrelated Owner-authored SJI-STAGING-001 validation-note commits on TestAccount (`9fc8583e1ae4983278da80d3bd765f288e448b25`) and main (`272b183fdf7f40b17d26cf5d089c712dc81b0d0a`). REC-GKB-003 did not write either branch; root README/GKB2 inventory remained unchanged. Final AUDIT HEAD: `ab70230f9eeeb678b603e617400bf905afad8496`.
+
+
+## 2026-12-04 — REC-GKB-002 Phase 3 final migration register
+
+- Added `AUDIT/REC-GKB-002-FINAL-MIGRATION-REGISTER-2026-12-04.md`.
+- Register disposition: preserve current GKB structure; all path families retain identical old/current/new paths. Zero moves, renames, canonical edits, GKB writes, merges or publishing actions.
+- Verified current GKB tree and architecture-map path arrays; recorded main and TestAccount external path consumers and their compatibility constraints.
+- Recorded branch-local Domain 17 staging disposition, remaining GKB2 artifacts, README case-collision and documentation freshness debt.
+- REC-GKB-002 closed. REC-GKB-001 remains pending Owner approval; Domain 17 conflicts remain source-specific and unresolved.
