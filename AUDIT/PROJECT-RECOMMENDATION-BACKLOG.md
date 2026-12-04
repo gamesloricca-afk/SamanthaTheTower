@@ -640,3 +640,14 @@ No non-AUDIT implementation is authorized by this plan. Samantha remains NOT OPE
 | Policy/result changes | OUT OF SCOPE | Keep policyVersion 2.0.0 and result contract v2.0.0 |
 | Other modules / genuine player data | OUT OF SCOPE | No GKB/SJI/REL/SOP changes or player-save access |
 
+
+
+### SDE-V3-IMPLEMENTATION-EXECUTION-007 — current disposition
+
+| Item | Status | Evidence / next gate |
+|---|---|---|
+| SDE v2 compatibility freeze + v3 contract | COMPLETE / CI VERIFIED | SDE HEAD `c702bb0...`; run `47367574892` passed 52/52 |
+| TestAccount REC-INT-001 fixture/snapshot/test migration | BLOCKED — narrow scope clarification | `schemas/contracts.schema.json` pins adapter targetContractVersion to 2.0.0; request explicit authorization to update this one path |
+| Policy v2 / result v2 preservation | VERIFIED UNCHANGED | No policy or result schema files changed |
+| Genuine player JSON | NOT TOUCHED | No player-save files opened, copied, modified or used |
+
