@@ -131,3 +131,13 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - [ ] Inspect successful run evidence before marking parity PASS.
 
 **Validation status:** IMPLEMENTATION + TEST AUTHORING COMPLETE; EXECUTION PENDING. This is parity against SDK preview decoder semantics (decodeModuleSubstats) for the synthetic fixture only, not a claim of full save-reader or runtime parity.
+
+
+### Final parity coverage refinements — 2026-12-04
+
+- [x] Scoped canonical display lookup by the SDK's category chart, including Armor → Defense.
+- [x] Matched duplicate-label diagnostics from decodeModuleSubstats().
+- [x] Added per-position lock validity and explicit unknown status for malformed/missing lock inputs.
+- [x] Expanded synthetic oracle fixture to exercise duplicate labels and category mismatch.
+- [x] Authored 27 unit tests in the crosswalk suite.
+- [ ] Execute tests and SDK oracle comparison; no PASS claim until evidence is recorded.
