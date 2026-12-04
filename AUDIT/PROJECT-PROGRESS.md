@@ -651,3 +651,12 @@ Current-head GKB PR Regression run `47068251218` completed successfully: 49/49 t
 Open path/documentation issues: root `README.md` / `readme.md` case-only duplicate; unmapped `GKB2/README.MD` containing `Tes`; stale architecture snapshot SHA metadata; and outdated baseline statements in root `GKB-IMPLEMENTATION-PLAN.md`. No GKB path or content was changed. See `AUDIT/REC-GKB-002-DEPENDENCY-PATH-AUDIT-2026-12-04.md`.
 
 **Next:** external-branch/consumer scan and final per-path migration register. Keep all GKB paths unchanged pending explicit approval.
+
+
+## REC-GKB-002-PHASE-2-2026-12-04 — cross-branch consumer scan
+
+Enumerated all seven branches. Identified main workflow consumers of `GKB/runtime` and origin adapters, and a TestAccount REL staging workflow that pins GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760` and imports `GKB/adapter/canonical-search.mjs`. TestAccount run `47246206622` passed 17 unit and 4 integration tests against that exact GKB commit. SDE/SJI/SOP trees contain no direct GKB paths.
+
+Three Domain 17 batch 05/06/07 staging files are present identically on main/AUDIT but absent from GKB; batch 09 is present on all three. Root README casing collision and GKB2 artifact divergence are confirmed. No files were moved or changed outside AUDIT. Full findings and path dispositions are in `AUDIT/REC-GKB-002-DEPENDENCY-PATH-AUDIT-2026-12-04.md`.
+
+**Next:** Owner disposition for branch-local staging and path anomalies, then final per-path migration register. REC-GKB-001 remains pending approval.
