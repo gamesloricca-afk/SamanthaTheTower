@@ -5,7 +5,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parent
 sys.path.insert(0, str(PROJECT.parent / "SJI-PYTHON-PARSER-001"))
-from module_extractor import extract_modules, MODULE_CATALOG
+from module_extractor import extract_modules, MODULE_CATALOG, MODULE_EFFECT_CATALOG, _index_catalog_rows
 from tower_sdk_compat import coerce_save_number
 from parity_compare import sdk_json_equal
 
@@ -15,6 +15,25 @@ class ModuleExtractorTests(unittest.TestCase):
         self.assertEqual(len(MODULE_CATALOG), 52)
         self.assertNotIn(49, MODULE_CATALOG)
         self.assertEqual(MODULE_CATALOG[51]["name"], "Gilded Sniper")
+
+    def test_effect_catalog_row_count_and_unique_keys(self):
+        self.assertEqual(len(MODULE_EFFECT_CATALOG), 331)
+        self.assertEqual(len(set(MODULE_EFFECT_CATALOG)), 331)
+
+    def test_catalog_validator_rejects_duplicate_ids(self):
+        payload = {"rows": [
+            {"id": 1, "name": "First"},
+            {"id": 1, "name": "Duplicate"}
+        ]}
+        with self.assertRaisesRegex(ValueError, "Duplicate catalog id"):
+            _index_catalog_rows(payload, rows_key="rows", id_key="id",
+                                required={"id": int, "name": str})
+
+    def test_catalog_validator_rejects_invalid_schema_types(self):
+        payload = {"rows": [{"id": True, "name": "Boolean is not an integer ID"}]}
+        with self.assertRaisesRegex(ValueError, "invalid type/value"):
+            _index_catalog_rows(payload, rows_key="rows", id_key="id",
+                                required={"id": int, "name": str})
 
     def test_primary_four_slot_order_and_identity(self):
         root = {
