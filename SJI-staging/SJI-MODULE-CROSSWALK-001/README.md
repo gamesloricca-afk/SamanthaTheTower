@@ -26,12 +26,7 @@ Implement a Python typed Modules extractor alongside the existing partial Tool E
 
 The base reader `SJI-PYTHON-PARSER-001/tower_sdk_compat.py` remains a raw JSON/observation reader and has no Module Effects decoder. This folder contains a separate typed crosswalk; it is not yet integrated into the base reader.
 
-The crosswalk resolves known Effect IDs to label, category, rarity, numeric benefit, cluster index, and lock state. However:
-- It does not enforce exactly eight Effect IDs and eight lock flags.
-- The decoded list currently omits Effect ID 0 entries, even though the original raw Effects array retains them and their positions.
-- Missing lock positions become null; malformed/extra positions need explicit diagnostics.
-- SDK-equivalent human display formatting and full target-substat ID parity remain pending.
-- Exact SDK oracle parity and actual-save semantic parity are not established.
+The crosswalk resolves known Effect IDs to label, category, rarity, numeric benefit, cluster index, positional lock state, canonical displayValue, and targetSubstatId. The authorized implementation addendum below supersedes the earlier static-audit gap list: decoded preview output now has eight positions, explicit Effect ID 0 records, null trailing positions, array-shape diagnostics, and a pinned display chart. SDK oracle execution remains pending; actual-save semantic parity is not established.
 
 See [Module Effects Audit Findings & Output Contract](MODULE-EFFECTS-AUDIT-2026-12-04.md) for the requirement matrix, proposed output shape, privacy boundary, and next steps.
 
