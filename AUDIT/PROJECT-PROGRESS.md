@@ -611,3 +611,15 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - Policy alignment verified across MasterPrompt, SJI architecture/backend design, distribution security/readiness audit, distribution UX architecture, and project tracking records.
 - Documentation-only validation passed. No tests/CI applicable; no implementation, non-AUDIT branch, connector/permission, account data, PR, merge, or deployment changed.
 - **Status:** COMPLETED — AUDIT DOCUMENTATION UPDATED AND VERIFIED. SJI backend/runtime integration remains unimplemented/unverified; Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-04 — SAM-GITHUB-CONNECTOR-OWNER-BOUNDARY-2026-12-04
+
+- Re-read the current AUDIT MasterPrompt and project tracking records; verified AUDIT preflight HEAD `85e9df6b449acd59c0ca9897330c0479cb2f1b71`.
+- Recorded the Owner's clarification that Client GitHub connection through ChatGPT is a reading/access convenience and does not grant write rights or authorization to modify official Samantha.
+- Added the distinction between Owner approval and GitHub technical permission: both are required for any exceptional external write; connector access does not elevate repository permissions.
+- Explicitly stated that fork/clone changes remain separate and do not modify official Samantha.
+- Recorded the technical caveat that a connector is not inherently read-only; if a Client identity already has write permission, prompt instructions alone cannot prevent writes.
+- Recorded current baseline gaps: public repository, seven branches unprotected, no rulesets returned, audit connector identity owner/Admin, collaborator/external-grant inventory unavailable. Technical enforcement remains UNVERIFIED.
+- Documentation-only scope: MasterPrompt, distribution UX/security audits, decision log, checkpoint, progress, and changelog on AUDIT. No permissions, connector configuration, runtime, code, Project settings, or non-AUDIT branch changed.
+- **Status:** documentation update pending post-write verification; no CI/tests run. Next: re-fetch files, compare exact changed paths, verify final HEAD, and record closure.
