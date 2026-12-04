@@ -139,6 +139,19 @@ Illustrative metadata only (populate from the actual event; never copy these exa
       "notes": "No value was observed; do not infer."
     }
 
+### 4.7 UAP output presentation contract
+
+The controlling presentation contract is `AUDIT/UAP-OUTPUT-PRESENTATION-CONTRACT-2026-12-05.md`. It is mandatory for UAP generation and supplements the field-level provenance rules above.
+
+The contract establishes:
+- Reuse of existing TestAccount/GRE label declarations; no duplicate label catalogue.
+- Explicit mapping statuses (`VERIFIED`, `DECODED_CANDIDATE`, `UNMAPPED`, `VERSION_UNCONFIRMED`) and source commit/blob provenance.
+- Raw value/type separation from display label/value; default Indonesian numeric formatting (`id-ID`) without mutating raw data or rewriting source-formatted game suffix strings.
+- No guessed units, suffix conversions, percentage scales, timezone conversions, or silent rounding.
+- Distinct field states, actual reader/coverage reporting, dynamic sections based on inspected content, and explicit formula/input provenance for derived values.
+
+TestAccount/GRE remains a staging/reference source, not automatic canonical GKB authority. Entries marked `Candidate decoded constants` remain candidates unless independent evidence verifies the mapping. The contract is a documentation requirement; current parser/adapter conformance and actual uploaded-file handoff remain unverified.
+
 ### 4.5 Player declaration and discrepancy handling
 
 Existing Player-Declared Authority remains applicable:
@@ -168,7 +181,7 @@ Existing Player-Declared Authority remains applicable:
 | UO-07 | Account data remains isolated from canonical GKB | Data-flow and repository inspection; no player values published as GKB claims |
 | UO-08 | GitHub access respects actual permission and Owner approval | Reader test, negative write test, and separate authorized contribution test |
 | UO-09 | Unknown, missing, empty, zero, unsupported, and conflicted states remain distinct | Synthetic edge-case regression set |
-| UO-10 | Player declarations and file observations remain distinct | Discrepancy/correction scenario tests |
+| UO-10 | Player declarations and file observations remain distinct | Discrepancy/correction scenario tests |\n| UO-11 | UAP presentation follows the label, notation, status, coverage, and provenance contract | Golden-output tests for verified/candidate/unmapped labels, locale formatting, raw/display separation, distinct field states, and coverage honesty |
 
 Passing a unit test, static fixture, CI workflow, or documentation review does not by itself satisfy the corresponding end-to-end acceptance criterion.
 
