@@ -490,3 +490,13 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - Integration coverage includes the revision-aware runtime caller invoking the actual GKB canonical-search module at pinned SHA `e0edb39b562f510e51ba25f79dde5cca84fbf760`, using synthetic canonical fixture data.
 - GKB HEAD remained unchanged. AUDIT detailed report and checkpoint updated.
 - **Status:** Node reference caller IMPLEMENTED / CI VERIFIED. Direct ChatGPT GitHub plugin invocation remains NOT VERIFIED / BLOCKED by lack of demonstrated module execution and filesystem bridge. No production configuration changed; Samantha NOT OPERATIONAL.
+
+## 2026-12-04 — Samantha GPT action surface assessment
+
+- **Task ID:** `GPT-REL-ACTION-SURFACE-ASSESSMENT-2026-12-04`.
+- Verified official OpenAI docs: GPT Actions can call external REST APIs via OpenAPI/auth; Actions do not execute a local Node module inside the GPT.
+- Critical restriction: a GPT can use Apps or Actions, not both at once. Actual Samantha GPT configuration is not accessible from this repository connector/session.
+- The current GitHub connector surface exposes repository operations but no general arbitrary Node.js execution or filesystem mount.
+- **Status:** platform bridge exists in principle; exact GPT config unknown; external REL runtime API design only; no deployment or GPT change.
+- Required next evidence: redacted GPT Builder Configure-page view/export to establish whether Samantha currently uses GitHub App, Custom Actions, and whether action domains are allowed.
+- Detailed report: `AUDIT/GPT-REL-ACTION-SURFACE-ASSESSMENT-2026-12-04.md`.
