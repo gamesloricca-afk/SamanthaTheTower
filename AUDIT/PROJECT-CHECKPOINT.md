@@ -690,3 +690,18 @@ Immediately before this final three-file audit-log refresh:
 - **Status:** documentation decision recorded; implementation, permission enforcement, runtime, onboarding, and operational acceptance remain unverified.
 - **Tests:** no code changed; no tests/CI run.
 - **Next:** assess license terms, GitHub collaborator/app permissions, ChatGPT Project sharing controls, runtime read-only credential model, and SJI tenant isolation as separately authorized work.
+
+
+## 2026-12-04 — Samantha distribution security/readiness checkpoint
+
+- **Task ID:** `SAM-DIST-SECURITY-READINESS-AUDIT-2026-12-04`.
+- **AUDIT preflight HEAD:** `a250906ad5479c1817f4a219602e6568112c5c2d`; identical to the previously recorded HEAD at audit start. MasterPrompt blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5` read in full (786 lines).
+- **Repository:** public; default branch `main`; active branch heads: main `4cb2c1424cb4689ace1c8d4cba234181b45f7cd3`, GKB `e0edb39b562f510e51ba25f79dde5cca84fbf760`, AUDIT `a250906ad5479c1817f4a219602e6568112c5c2d`, SDE `5bae96a6a14469669112735ae25f3eb4a6ab1141`, SJI `743c73938735d08465c51f4fb20eacb8ca5c842b`, SOP `fc7486f07f05e21638c47c100d48b1fa161b307c`, TestAccount `0d884be1f02536ebfd01dbf5d3093fb734335526`.
+- **GitHub protection:** all seven branch API objects report `protected:false`; rulesets query empty. Current connected GitHub identity `gamesloricca-afk` has Admin permission. Collaborator roster could not be enumerated. Do not use owner/Admin identity for runtime.
+- **License:** no root Samantha LICENSE/COPYING/NOTICE. Vendored TheTowerSDK LICENSE is MIT, but its NOTICE documents additional sources/permissions with unresolved or non-explicit terms. Blanket license decision blocked pending file-level rights inventory.
+- **ChatGPT Project:** Chat access is Reader-like; Edit can modify instructions/files and invite. Shared members see shared chats/files/instructions. Actual current Project sharing configuration is not inspectable in this session.
+- **Runtime:** TestAccount REL caller and read-only provider contract exist, but host loader is injected; real GitHub-backed loader and direct ChatGPT runtime are unverified.
+- **SJI:** SJI branch protocol requires account isolation. TestAccount validator/manifest exist, but inspected SJI artifacts contain no tenant-aware auth/storage/persistence/isolation implementation. No SJI tests run.
+- **Status:** AUDIT COMPLETE / IMPLEMENTATION GATES OPEN. No license, permissions, branch rules, runtime, Project settings, code, canonical data, or non-AUDIT branches changed; no tests/CI run.
+- **Next:** owner decisions on license/rights, branch protection, Project distribution, read-only runtime identity, and SJI tenant-isolated backend.
+- **Report:** `AUDIT/SAMANTHA-DISTRIBUTION-SECURITY-READINESS-AUDIT-2026-12-04.md`.
