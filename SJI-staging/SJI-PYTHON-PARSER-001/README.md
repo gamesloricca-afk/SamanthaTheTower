@@ -4,7 +4,7 @@
 **Branch:** TestAccount. **Reference:** thetowersdk 0.14.1, source commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
 
 ## Purpose
-A Python implementation of the public TowerSDK Tool Export JSON ingestion contract, intended for possible use in a ChatGPT Python/Data Analysis session after the code is made available to that session. GitHub does not automatically import or execute this code in ChatGPT.
+A repository-side Python compatibility prototype for the public TowerSDK Tool Export JSON ingestion contract. It is not an executable ChatGPT runtime component. GitHub does not automatically import or execute this code in ChatGPT. Use it only if the current ChatGPT session actually exposes a supported execution capability and the source is explicitly made available to that capability; otherwise use ChatGPT-native file/context inspection or report execution as unavailable.
 
 ## Implemented
 - Strict UTF-8 JSON reading; byte/depth bounds.
