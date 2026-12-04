@@ -3,7 +3,7 @@ SOP-DA-001 — Strategic Decision Analysis SOP
 Version: 1.8
 Revision Basis: SOP-DA-001 v1.7
 Revision: Six-Branch Alignment, Two-Environment Architecture, and Confidence Handling
-Status: Draft — Pending Project Owner Review and Approval
+Status: APPROVED — Project Owner approval recorded 2026-12-04
 Project: Samantha — The Tower Intelligence Project
 
 ---
@@ -1212,16 +1212,14 @@ Mechanics must be supported by the appropriate knowledge and evidence sources.
 
 The status of this V1.8 document is:
 
-Draft — Pending Project Owner Review and Approval.
+Approved — Project Owner approval recorded 2026-12-04.
 
 This means:
 
-- The document is available for review.
-- It may be evaluated as a proposed operating standard.
-- It must not be represented as formally approved.
-- Formal approval requires explicit Project Owner approval.
-
-Publication in a repository does not by itself constitute approval.
+- The document is formally approved as the operating standard.
+- Approval record: Project Owner stated “Approved saja” in the Samantha Finisher project conversation on 2026-12-04, explicitly approving SOP-DA-001 V1.8.
+- Repository publication alone did not constitute approval; the explicit Owner approval did.
+- Approval applies to this V1.8 document and does not authorize unrelated implementation, code, schema, runtime, or workflow changes.
 
 6.3 Revision Metadata
 
@@ -1438,6 +1436,6 @@ It does not replace the project's authoritative terminology repository or the ap
 
 ---
 
-End of SOP-DA-001 V1.8 — Review Candidate
+End of SOP-DA-001 V1.8 — Approved
 
 Status: Draft — Pending Project Owner Review and Approval
