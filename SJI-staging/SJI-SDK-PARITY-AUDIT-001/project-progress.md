@@ -54,3 +54,15 @@ This is an audit record, not a parity result. Python base reader remains partial
 - [ ] Decide separately whether to authorize code fixes, test additions, report integration, or CI workflow changes.
 
 **Scope:** documentation only. No implementation or workflow changes and no tests run. Catalog counts are reported audit results, not reverified by this capture.
+
+## 2026-12-04 — Authorized P0 correction work
+
+- [x] Corrected Modules fractional-number flooring.
+- [x] Enforced strict Assist unique-effect upgrade type/integer/range validation.
+- [x] Corrected primary and Assist migrated-level safe-integer semantics.
+- [x] Hardened huge-integer numeric coercion and string BOM normalization.
+- [x] Added recursive type-aware SDK oracle comparator and wired the parity runner to it.
+- [x] Added synthetic regression cases for the corrected paths.
+- [ ] Execute regression tests and pinned SDK oracle comparisons in an authorized runtime.
+- [ ] Reassess remaining Effects output contract and integration items under a separate scope.
+- **Status:** P0 code/test-source corrections authored; validation NOT RUN; full parity NOT PROVEN.
