@@ -708,3 +708,13 @@ Owner authorization received for README alignment across all seven branches and 
 - Updated SDE contract/regression tests to separate v2 compatibility from v3 provenance hardening.
 - SDE CI run `47367574892` passed 52/52. Earlier consolidated run `47367429693` failed 51/52; one wrapper error-reporting defect was corrected.
 - TestAccount migration has not started because its adapter envelope schema hardcodes target contract v2. Additional explicit authorization is requested for that one file before v3 fixture migration.
+
+ 
+## 2026-12-04 — REC-INT-001 README version alignment
+
+- Updated TestAccount `runtime-context-staging/REC-INT-001/README.md` to identify SDE Decision Request v3.0.0 as the current target and v2.0.0 as historical compatibility.
+- Explicitly documented that the current REC-INT-001 adapter schema, synthetic fixture and contract tests remain pinned to v2 and have not migrated.
+- Preserved policyVersion 2.0.0 and Decision Result v2.0.0 as independent version identifiers.
+- Commit: `34ad638ca403f09bb05e4977a0be97f671ce8f1a`; README blob: `d1cc29a77185fa636020e0f18d5e57f96803e1b1`.
+- README-only change; no contract/test CI rerun required by the existing path filter. No code, schema, fixture, workflow, player data or canonical GKB change.
+- Audit report: `AUDIT/REC-INT-001-README-VERSION-ALIGNMENT-2026-12-04.md`.
