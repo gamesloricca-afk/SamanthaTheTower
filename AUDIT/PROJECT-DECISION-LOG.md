@@ -428,3 +428,9 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **Pending Owner input:** approve a specific containment/remediation scope for the four confirmed genuine player-save JSON fixtures in the public repository; decide SJI manual/JSON authority rule. Any fixture, repository visibility/history, protocol, code, non-AUDIT, or promotion changes require separate explicit scope approval.
 - **Report:** `AUDIT/REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04.md`.
 - **Status:** assessment recorded; no operational acceptance declared.
+
+
+## 2026-12-04 — Owner authorization: README alignment and SOP v1.8
+
+The Project Owner explicitly authorized alignment of README documentation across all seven branches and confirmed that this authorization includes updating SOP to v1.8. Scope is documentation only: branch-root and affected project-owned README files, plus a new `SOP/SOP-DA-001_v1.8.md` review candidate. No new branch/folder, code, schema, canonical data, player data, workflow, API/server/deployment, PR, or merge. SOP v1.8 remains Draft pending formal Owner approval; v1.7 is preserved unchanged.
+
