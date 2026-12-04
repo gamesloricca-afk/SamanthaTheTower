@@ -823,3 +823,16 @@ Immediately before this final three-file audit-log refresh:
 - No permissions, collaborators, branch protection/rulesets, connector configuration, code, runtime, Project settings, non-AUDIT branch, PR, merge, or deployment changed. No tests/CI run; only documentation consistency and GitHub post-write verification were performed.
 - **Status:** AUDIT DOCUMENTATION UPDATE COMPLETE AND POST-WRITE VERIFIED. Technical enforcement and Client negative-write acceptance tests remain pending separate authorization.
 - **Next:** separately authorize permission inventory and controlled negative-write testing/remediation if technical enforcement is to be established.
+
+
+## REC-GKB-001-RECHECK-2026-12-04 — canonical-search documentation conflict rechecked
+
+- **AUDIT preflight HEAD:** `a92dd8762d6aee55ebb8c1749de57963926e0d0d`; **GKB HEAD:** `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
+- **MasterPrompt:** current blob `543aac32dd9230e81cbbd82a262a315026ffa152`, read in full.
+- Rechecked GKB README, Integration Contracts, Architecture Reference, canonical-search implementation, and canonical-search test.
+- **Verified:** `projectResult()` uses `...record`; tests assert preservation of `sourceRecord`, nested unknown source fields, and an unknown top-level field.
+- **Conflict:** three GKB documentation passages still say those fields are omitted.
+- **Qualification:** `legacyEvidenceStatus` and `supersedesClaimIds` are retained by the spread when present, but have no dedicated assertions in the inspected test. No deep-clone/immutability guarantee is established.
+- **Report:** `AUDIT/REC-GKB-001-CANONICAL-SEARCH-DOC-RECONCILIATION-2026-12-04.md`.
+- **Status:** focused recheck complete; scoped GKB documentation correction proposal prepared; GKB edit not authorized. No GKB file or test changed; no tests/CI run.
+- **Next:** await Owner approval for the three documentation corrections; keep the optional two-field regression assertions separately scoped unless included explicitly.
