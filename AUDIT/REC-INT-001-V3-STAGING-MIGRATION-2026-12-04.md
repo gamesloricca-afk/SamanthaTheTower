@@ -69,3 +69,35 @@ Required AUDIT reporting is included.
 - Re-fetch all changed files and branch HEAD after completion.
 - Update AUDIT checkpoint, progress, changelog, decision log and this report.
 
+
+
+## 7. Implementation and final validation — completed
+
+- **Final TestAccount HEAD:** `3da458725a3360b6681b079bf81e52a67aef5994`.
+- **Commit range:** base `34ad638ca403f09bb05e4977a0be97f671ce8f1` to final HEAD: 6 commits ahead, 0 behind.
+- **Exact changed-path set:** six files only:
+  1. `runtime-context-staging/REC-INT-001/README.md` — historical pre-migration status retained and superseded by section 17 documenting the completed migration.
+  2. `runtime-context-staging/REC-INT-001/fixtures/valid-fixtures.json` — current adapter target/request changed to v3; original v2 request retained under `adapterV2Compatibility`.
+  3. `runtime-context-staging/REC-INT-001/references/sde-decision-request.v3.schema.snapshot.json` — added.
+  4. `runtime-context-staging/REC-INT-001/references/source-snapshots.json` — v3 SDE schema source added; existing v2 request and result source pins retained.
+  5. `runtime-context-staging/REC-INT-001/schemas/contracts.schema.json` — adapter `targetContractVersion` and embedded request reference now target v3.
+  6. `runtime-context-staging/REC-INT-001/tests/contracts.test.mjs` — dual-version schema compilation and v3/v2 regression assertions added.
+- **Final CI:** run `47373404656`, completed `success`, exact tested HEAD `3da458725a3360b6681b079bf81e52a67aef5994`; job `145182067997` completed successfully. GitHub Actions log confirms Node `v24.22.3`, npm `11.19.1`, dependency installation, `npm ls --all`, and `npm test` all succeeded.
+- **Test result:** 26 tests, 26 passed, 0 failed, 0 cancelled, 0 skipped, 0 todo.
+- **Test coverage added:** current v3 adapter envelope and request; rejection of v2 version under v3 schema; historical v2 request validation; rejection of v3 version under v2 schema; v3 provenance required for a known account fact; preserved unknown account fact; existing result-v2 schema validation and all pre-existing SJI/GKB/REL/Context Bundle invariants.
+- **V3 snapshot integrity:** TestAccount snapshot blob `e93081c5ec6973de0d701423c0aec621a56293f5`, byte-identical to `SDE/contracts/decision-request.v3.schema.json` at SDE HEAD `c702bb0d5b95042449bcc51c898b9131afc025f1`.
+- **V2 preservation:** historical v2 request snapshot blob remains `b3fc40ff117c2dc4044dc6a0cbcf71732c33774c`; result-v2 snapshot remains `eac104f4fd27df101505b8b2c1720922a6451fb5`. Existing v2 source manifest entry remains pinned to approved baseline SDE HEAD `5bae96a6a14469669112735ae25f3eb4a6ab1141`.
+- **Fixture integrity:** current adapter envelope `1.0.0` targets request `3.0.0`; `policyVersion` remains `2.0.0`. Historical compatibility fixture request remains `2.0.0`. SJI synthetic `research.Damage` remains `UNKNOWN`; GKB conflict remains `OPEN`. No player JSON was opened or modified.
+- **Workflow:** existing REC-INT-001 path filter already covered all changed schema/fixture/reference/test paths. No workflow change was necessary. Intermediate push runs on partial commits were cancelled by the workflow concurrency rule; the final run on the exact final HEAD passed.
+- **Audit reporting:** authorization and implementation status recorded in decision log, checkpoint, progress, changelog, recommendation backlog and this report.
+
+## 8. Final disposition and remaining boundaries
+
+- **REC-INT-001 v3 staging migration:** COMPLETED / CI VERIFIED.
+- **v2 historical compatibility:** PRESERVED / REGRESSION VERIFIED.
+- **SDE request v3 schema pin:** BYTE-IDENTICAL / VERIFIED.
+- **Live producer construction or SJI/GKB/REL → SDE handoff:** NOT VERIFIED; this task tests static synthetic contracts only.
+- **ChatGPT execution of the Node.js SDE module:** NOT AVAILABLE / NOT CLAIMED.
+- **SDE owner-branch README v2-active wording:** previously identified documentation conflict remains outside this authorization and was not changed.
+- **Samantha operational acceptance:** NOT ESTABLISHED. The successful CI is not an end-to-end acceptance test.
+
