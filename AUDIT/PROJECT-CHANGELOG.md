@@ -667,3 +667,11 @@ Owner authorization received for README alignment across all seven branches and 
 - **AUDIT branch:** Reconciled `REC-SOP-001` in `AUDIT/PROJECT-RECOMMENDATION-BACKLOG.md` to APPROVED and replaced its stale review-candidate next steps with conformance tracking.
 - **Historical-record treatment:** Earlier entries describing v1.8 as Draft/pending approval are retained as contemporaneous pre-approval history; this addendum supersedes those statements for current status.
 - **Scope:** Documentation/status alignment only. No new branch or folder; no code, schema, runtime, workflow, canonical data, player data, or implementation changes. SOP approval does not assert that every described capability is implemented or operational.
+
+
+## 2026-12-04 — SDE-PRODUCER-INVENTORY-004
+
+- Added `AUDIT/SDE-PRODUCER-INVENTORY-2026-12-04.md` after a read-only inventory of current SDE, TestAccount REC-INT-001, GKB adapter paths, SJI, SOP, main, and relevant REL/SJI staging code.
+- No executable SDE request producer was identified in the reviewed paths. REC-INT-001 tests a static synthetic request; SDE consumes caller-supplied input. ChatGPT-native request assembly remains an intended logical role without verified end-to-end handoff.
+- Preserved the current-SDE provenance mismatch finding and the distinction between historical CTEST-002 snapshot success and current validator compatibility.
+- AUDIT-only reporting. No non-AUDIT implementation, schema, fixture, test, workflow, canonical/player data, PR, merge or deployment changed. No Node/AJV execution or code tests run.
