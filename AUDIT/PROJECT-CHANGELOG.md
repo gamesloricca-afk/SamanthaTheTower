@@ -437,3 +437,11 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Compare from preflight AUDIT HEAD `1965c205f7abb205bb59d74b219239b009a193dc` to post-write HEAD `908e3a34c62a2f04f5e0d6714c83b01d9f960427`: exactly 7 commits ahead / 0 behind and exactly the 7 intended paths changed.
 - Confirmed the policy wording consistently records Client-owned private GitHub as optional, private ChatGPT files as fallback, official Samantha files as Owner-controlled/Client-read-only, and account data excluded from official Samantha GitHub and GKB.
 - Documentation consistency check passed; no tests/CI applicable. No implementation or non-AUDIT branch changed.
+
+
+### SJI-CLIENT-STORAGE-DECISION-2026-12-04 — related document consistency alignment
+
+- Updated `SAMANTHA-DISTRIBUTION-SECURITY-READINESS-AUDIT-2026-12-04.md` with a superseding storage-policy addendum; preserved original historical audit findings and implementation limitations.
+- Updated `SAMANTHA-DISTRIBUTION-UX-ARCHITECTURE-2026-12-04.md` to reflect Client-owned private GitHub storage as an optional path and private ChatGPT files as fallback.
+- Expanded the decision-log scope record to include both documents. Total intended changed paths for this task: nine, all on AUDIT.
+- No implementation, account data, permissions, runtime, tests/CI, non-AUDIT branch, PR, merge, or deployment.
