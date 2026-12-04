@@ -623,3 +623,11 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - Recorded current baseline gaps: public repository, seven branches unprotected, no rulesets returned, audit connector identity owner/Admin, collaborator/external-grant inventory unavailable. Technical enforcement remains UNVERIFIED.
 - Documentation-only scope: MasterPrompt, distribution UX/security audits, decision log, checkpoint, progress, and changelog on AUDIT. No permissions, connector configuration, runtime, code, Project settings, or non-AUDIT branch changed.
 - **Status:** documentation update pending post-write verification; no CI/tests run. Next: re-fetch files, compare exact changed paths, verify final HEAD, and record closure.
+
+
+### SAM-GITHUB-CONNECTOR-OWNER-BOUNDARY-2026-12-04 — verified closure
+
+- All seven intended AUDIT files re-fetched successfully. Compare from preflight `85e9df6b449acd59c0ca9897330c0479cb2f1b71` to pre-closure `db0afa2788bb09e3c678653395d9bd8d5cd0348f` showed exactly seven commits ahead, zero behind, and exactly seven intended paths changed.
+- MasterPrompt and distribution/security documents now explicitly separate Client GitHub connection, technical repository permission, and Owner authorization. Fork/clone changes are separate from official Samantha.
+- Current evidence does not establish effective write-denial for every Client: repository public, branches unprotected, rulesets empty, collaborator/external grants unknown. Technical enforcement remains UNVERIFIED.
+- Documentation task completed on AUDIT only. No permission/configuration/runtime/code changes and no tests/CI. Next: separate authorization for permission inventory and negative-write acceptance testing.
