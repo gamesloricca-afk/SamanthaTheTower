@@ -26,3 +26,12 @@
 - Player-Declared Authority remains decision authority.
 - GitHub Actions is CI only, not Samantha runtime.
 - Raw observations must not be called typed SDK extraction.
+
+## 2026-12-04 — Authorized parity corrections
+
+- [x] Hardened numeric coercion against Python integer-to-float overflow.
+- [x] Normalized leading BOM handling for string input.
+- [x] Added recursive type-aware JSON oracle comparison and wired it into the parity runner.
+- [x] Added regression cases for huge integers and Boolean-vs-Number comparison in the existing SJI test suite.
+- [ ] Execute the new regression tests and pinned SDK oracle checks in an authorized runtime.
+- Validation: source edits recorded; new tests NOT RUN. Historical CI evidence above remains historical and is not evidence for these changes.
