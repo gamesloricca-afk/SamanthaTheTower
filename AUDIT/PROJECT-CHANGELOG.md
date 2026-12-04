@@ -768,3 +768,12 @@ Owner authorization received for README alignment across all seven branches and 
 - Marked SJI-BACKEND-TECHNICAL-DESIGN-2026-12-04.md as SUPERSEDED / HISTORICAL DESIGN because its hosted backend/API/database/object-storage topology conflicts with the controlling ChatGPT + GitHub-only architecture. File retained; no history deleted.
 - Commits: design 854dec3f021c024818d344769045d0280c0a0900; MasterPrompt 942133ea5ff8cb57b79db7cb5a31408decb7e311; UX 9036b36a6434f39f8425053fd4ffbe4feb573430; supersession marker fd61d8f1a957f1271501887f4be476defae65606.
 - Scope: AUDIT documentation only. No other branch, code, schema, fixture, workflow, account JSON, canonical GKB data, PR, merge, deployment, or runtime changed. No code CI rerun; end-to-end acceptance remains open.
+
+
+## 2026-12-05 — UAP-OUTPUT-PRESENTATION-001
+
+- Added `AUDIT/UAP-OUTPUT-PRESENTATION-CONTRACT-2026-12-05.md`.
+- Updated MasterPrompt section 2.5, the JSON-to-UAP design, and distribution UX architecture to reference the contract.
+- Added UO-11 golden-output acceptance criterion.
+- Documentation only; no non-AUDIT branch, code, schema, fixture, workflow, player JSON, canonical GKB, PR, merge, deployment, or runtime changed.
+- No implementation conformance or actual JSON re-read is claimed.
