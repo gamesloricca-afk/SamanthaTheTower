@@ -409,3 +409,11 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Related approved design directions recorded without implementation: per-user private Projects for broad distribution, dedicated read-only GitHub App for ordinary end-user runtime, and branch protection for seven permanent branches.
 - License remains undecided pending path-level rights/provenance inventory.
 - AUDIT documentation-only. No backend, source code, schemas, account data, non-AUDIT branch, runtime, hosting, Project setting, GitHub permission, branch rule, license, or deployment changed. No tests/CI run.
+
+
+## 2026-12-04 — SJI Backend Technical Design v0.1 recorded
+
+- Added `AUDIT/SJI-BACKEND-TECHNICAL-DESIGN-2026-12-04.md` with the proposed SJI API/backend topology, identity and tenant model, PostgreSQL/RLS reference design, private encrypted raw JSON storage, UAP/provenance model, API contract, import lifecycle, retention/deletion requirements, threat model, and acceptance matrix.
+- Recorded baseline evidence and conflicts across MasterPrompt, SJI_PROTOCOL, SJI README, TestAccount validator/manifest, and REL runtime contract.
+- Provider, region, identity provider, ChatGPT adapter route, retention periods, and deletion SLA remain undecided.
+- Documentation-only on AUDIT. No backend, schema, source, non-AUDIT branch, provider account, GitHub permission, Project setting, runtime, or deployment changed. No tests/CI run.
