@@ -190,3 +190,8 @@ No old-path/new-path move is proposed for canonical data. The final register sho
 - Current-head GKB Origin/SDK Compatibility run `47276367223` succeeded. Full GKB Regression `47068251218` passed 49/49 tests on prior head `e0edb39b562f510e51ba25f79dde5cca84fbf760`; no new regression or integrity audit was run for this documentation-only register task.
 - Report: `AUDIT/REC-GKB-002-FINAL-MIGRATION-REGISTER-2026-12-04.md`.
 - **Status:** REC-GKB-002 COMPLETE — final register recorded; no migration required/performed. REC-GKB-001 remains pending Owner approval; Domain 17 conflicts remain source-specific and unresolved.
+
+
+### REC-GKB-002 Phase 3 — main branch closeout refresh
+
+After the final register write, main advanced from `efc88e7bd00cd358ac5fc3f524734351ab90de6a` to `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0`. The new commit deletes only root `writingtest.md`; no GKB path changed. Main's current recursive tree remains complete, contains the two distinct root README variants, and has no GKB2 path. This movement is independent of REC-GKB-002; no main write was made by this task.
