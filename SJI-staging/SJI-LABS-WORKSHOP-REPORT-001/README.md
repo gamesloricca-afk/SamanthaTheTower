@@ -25,6 +25,12 @@ Provide a stable, readable report contract for Labs and Workshop extraction resu
 
 This folder does **not** parse a raw player-save JSON file, import/execute TowerSDK, or claim the SDK has executed. Catalog-backed extraction must be supplied by a separately validated SJI reader/runtime. Names must come from the pinned SDK/catalog output; this report layer does not guess missing names.
 
+## Validation
+
+GitHub Actions run [47385734096](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47385734096) completed SUCCESS. It ran 6/6 report-contract unit tests and generated/compared synthetic Labs and Workshop outputs using the pinned TowerSDK 0.14.1 package. The oracle fixture was generated in memory and its output was temporary to the CI runner.
+
+The test proves this report contract accepts the selected TowerSDK 0.14.1 output shape and preserves the tested active/preset fallback behavior. It does not prove full reader parity, actual-player-save correctness, ChatGPT upload runtime, or production readiness.
+
 ## Run synthetic tests
 
 ```bash
