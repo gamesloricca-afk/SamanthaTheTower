@@ -1015,3 +1015,13 @@ Owner authorization received for README alignment across all seven branches and 
 - Final CI run `47374126356`: SUCCESS, exact final HEAD, 26/26 passed, 0 failures/skips. Supersedes the earlier successful schema-only pass `47373404656`.
 - Scope remains six REC-INT-001 paths only; no player JSON, canonical GKB, SJI/REL/SDE implementation, policy/result schema or workflow changed.
 - Samantha remains NOT OPERATIONAL; no live producer or end-to-end handoff is proven.
+
+
+## 2026-12-04 — SDE-README-V3-ALIGNMENT-001 — documentation alignment complete
+
+- Closed the stale SDE README active-v2 wording: Decision Request v3.0.0 is now documented as active; request v2.0.0 is historical compatibility; Decision Result v2.0.0 and policyVersion 2.0.0 remain current.
+- Evidence: SDE HEAD before `c702bb0d5b95042449bcc51c898b9131afc025f1`; commit `db9b0c3824fab7d65005085da2f4637d7d262ddd`; new README blob `f1033bfd5b78cac34886db2f1e14e0c24f14d1b8`.
+- Exactly one SDE path changed. Documentation-only; no tests/CI rerun.
+- No change to implementation, schema, policy, result, account/canonical data, or other modules. SDE remains a standalone repository artifact, not invoked by ChatGPT.
+- Outstanding: live producer construction, supported ChatGPT-native handoff, and end-to-end acceptance remain unverified; Samantha NOT OPERATIONAL.
+- Report: `AUDIT/SDE-README-V3-ALIGNMENT-2026-12-04.md`.
