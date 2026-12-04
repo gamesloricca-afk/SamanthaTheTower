@@ -299,3 +299,15 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **Excluded:** SJI implementation, all non-AUDIT branches, GKB canonical data, account data, credentials, GitHub App/permissions, Project settings, hosting, deployment, PR, and merge.
 - **Tests/CI:** not applicable; documentation-only. Content consistency and exact changed paths must be verified after writes.
 - **Next:** future implementation proposal, if desired, must separately assess private repository connector access, least-privilege authorization, data lifecycle/deletion, and SJI integration tests.
+
+
+## 2026-12-04 — Client GitHub connector does not grant official Samantha write rights
+
+- **Task ID:** `SAM-GITHUB-CONNECTOR-OWNER-BOUNDARY-2026-12-04`.
+- **Owner clarification:** connecting a Client's own GitHub account to ChatGPT is a convenience for reading repositories available to that identity; it does not grant ownership, write permission, or approval to modify official Samantha.
+- **Accepted rule:** Clients are read-only consumers of official Samantha. A Client fork/clone is separate and changes there do not affect official source. Only the Owner or an identity specifically authorized by the Owner may write to official Samantha.
+- **Two independent controls:** explicit Owner approval for the exact action/scope and GitHub technical permission are both required for an exceptional external contribution. A connector does not elevate permissions; a prompt does not technically block writes if the connected identity already has write permission.
+- **Security requirement:** ordinary Client identities must not receive write-capable collaborator/team/App grants. Branch protection/review rules are defense-in-depth, not a substitute for correct repository ACLs.
+- **Evidence limitation:** at the preflight baseline, the repository was public, all seven inspected branches were unprotected, rulesets query was empty, audit connector identity was owner/Admin, and collaborator/external-grant inventory was unavailable. Universal technical enforcement is therefore UNVERIFIED.
+- **Acceptance tests:** separate Client identity can read but cannot write official Samantha; Client fork writes do not affect official source; Owner-approved contributions pass through the designated review route; collaborator/team/App/deploy-key grants are inventoried.
+- **Scope:** documentation-only updates on AUDIT. No permissions, collaborators, branch rules, connector configuration, code, runtime, Project settings, non-AUDIT branch, PR, merge, or deployment changed. No tests/CI run; runtime acceptance tests remain pending.
