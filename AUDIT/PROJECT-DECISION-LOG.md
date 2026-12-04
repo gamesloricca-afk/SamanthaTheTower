@@ -157,3 +157,16 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **Ownership:** GKB canonical data remains on GKB; SJI account data remains on SJI. No canonical publication or mass merge.
 - **Status:** preservation and selective review complete; user manual branch deletion pending. Plugin branch-delete action unavailable.
 - **Report:** `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
+
+---
+
+## REL-CHATGPT-RUNTIME-CALLER-2026-12-04 — authorized staging implementation and runtime boundary
+
+- **Date:** 2026-12-04 (WIB; exact commit times are recorded in GitHub metadata).
+- **User authorization:** Project Owner instructed “Lakukan” for the next stage connecting REL to a ChatGPT/GitHub plugin caller, including snapshot freshness.
+- **Scope applied:** TestAccount REL staging caller, freshness policy, tests, documentation, CI, and AUDIT records only.
+- **Decision applied:** implement a Node reference caller with injected GitHub HEAD resolver and immutable-revision GKB loader. Resolve GKB HEAD on every invocation; reuse a snapshot only while SHA remains unchanged and age is below default 5-minute TTL; refresh on SHA change, TTL expiry, or explicit request; fail closed on revision/load errors.
+- **Runtime boundary:** do not assume the ChatGPT GitHub plugin can execute Node modules or mount a Git checkout. Available repository search/read actions are not a demonstrated execution facility. The exact Samantha GPT execution surface remains unknown.
+- **Validation:** first run `47246068457` SUCCESS (17 unit + 3 integration tests); follow-up run `47246206622` includes an additional actual-GKB runtime-caller integration test and awaits terminal result at time of this decision entry.
+- **Status:** Node caller IMPLEMENTED in staging; direct plugin invocation NOT VERIFIED / BLOCKED. No GKB changes, merge, PR, deployment, or production configuration update. Samantha remains NOT OPERATIONAL.
+- **Report:** `AUDIT/REL-CHATGPT-RUNTIME-CALLER-2026-12-04.md`.
