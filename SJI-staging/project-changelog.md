@@ -115,3 +115,11 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Implemented audited numeric, Assist upgrade, migration, huge-integer, BOM, and oracle comparator corrections in existing SJI staging folders.
 - Added synthetic regression cases; test execution and pinned SDK oracle comparison remain pending.
 - No workflow, player data, runtime integration, new folder, new branch, or other-branch change.
+
+## 2026-12-04 — SJI parity follow-up refinements
+
+- Corrected migration flag-specific safe-integer coercion and expanded synthetic boundary cases.
+- Refined unknown Module Effect save-substat fallback and targetSubstatId.
+- Aligned malformed Effect normalization to SDK while retaining raw input observations.
+- Added catalog duplicate/schema/version/count safeguards.
+- Exact displayValue formatter and execution-based validation remain outstanding.
