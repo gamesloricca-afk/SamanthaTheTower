@@ -42,3 +42,14 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - Exact committed parser source + complete 437-field manifest snapshot + synthetic fixture: five grouped validation checks passed; zero structural errors among present synthetic fields.
 - No GitHub Actions workflow was added or modified; CI is not claimed.
 - **Disposition:** implementation and synthetic validation prototype complete; external CI, runtime integration, production security, and semantic game-version compatibility remain unverified.
+
+## 2026-12-04 — Current operational checkpoint
+
+- **Current direction:** approved design target is player JSON upload → TowerSDK ingestion/extraction → Samantha active-conversation working context → validation/reconciliation → analysis.
+- **Detailed design:** `SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md`.
+- **Root entry point:** `SJI-staging/README.md` now summarizes current direction and links directly to the detailed design, progress, checkpoint, and changelog.
+- **Authority:** Player-Declared Authority remains the decision source whenever the player has declared a value; SDK/JSON are observations.
+- **Storage boundary:** active ChatGPT conversation context only; no permanent database or guaranteed cross-session persistence.
+- **Execution gate:** SDK runtime is not yet proven in ChatGPT upload flow. Use `BLOCKED_SDK_RUNTIME_UNAVAILABLE` unless actual SDK execution is demonstrated.
+- **Privacy:** no personal player JSON or account-specific values in GitHub, fixtures, logs, artifacts, or GKB.
+- **Disposition:** documentation updated only. Runtime, parser, adapter, workflow, and other branches unchanged.
