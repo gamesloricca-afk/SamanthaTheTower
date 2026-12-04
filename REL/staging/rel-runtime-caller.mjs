@@ -54,22 +54,30 @@ export function createRelRuntimeCaller({
 
   async function buildSnapshot(revision, reason) {
     const runtime = await loadGkbRuntime({ revision });
-    assertRuntime(runtime, revision);
-    const provider = createCanonicalGkbProvider({
-      searchCanonicalClaims: runtime.searchCanonicalClaims,
-      domainsRoot: runtime.domainsRoot,
-      pageSize
-    });
-    const providerInfo = await provider.getSnapshotInfo();
-    const loadedAtMs = now();
-    return Object.freeze({
-      revision,
-      provider,
-      providerInfo,
-      loadedAtMs,
-      loadedAt: new Date(loadedAtMs).toISOString(),
-      refreshReason: reason
-    });
+    try {
+      assertRuntime(runtime, revision);
+      const provider = createCanonicalGkbProvider({
+        searchCanonicalClaims: runtime.searchCanonicalClaims,
+        domainsRoot: runtime.domainsRoot,
+        pageSize
+      });
+      // Materialize and validate the complete read-only snapshot while the
+      // exact-revision worktree is still mounted. The provider then owns clones.
+      const providerInfo = await provider.getSnapshotInfo();
+      const loadedAtMs = now();
+      return Object.freeze({
+        revision,
+        provider,
+        providerInfo,
+        loadedAtMs,
+        loadedAt: new Date(loadedAtMs).toISOString(),
+        refreshReason: reason
+      });
+    } finally {
+      // A host loader may allocate an immutable checkout/worktree for this load.
+      // It is safe to release it only after the provider has materialized records.
+      if (typeof runtime?.cleanup === 'function') await runtime.cleanup();
+    }
   }
 
   async function ensureSnapshot({ revision, forceRefresh, checkedAtMs }) {
