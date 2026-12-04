@@ -187,3 +187,34 @@ The earlier statement that the four fixture contents had not been inspected rema
 - GitHub Actions remains CI only, not a player-facing runtime or ingestion service. The controlling ChatGPT + GitHub two-environment architecture is unchanged.
 - The public-repository exposure concern for genuine player-save fixtures remains OPEN / URGENT. This validation did not remove, relocate, sanitize, or otherwise remediate those files. Any such remediation requires separate explicit authorization.
 - Samantha remains NOT OPERATIONAL under the end-to-end acceptance criteria.
+
+
+## 9. Addendum — Module Effects synthetic preview parity (2026-12-04)
+
+### 9.1 Implementation and verified evidence
+
+- Existing TestAccount folder: SJI-staging/SJI-MODULE-CROSSWALK-001.
+- Added a 73-row canonical substat chart snapshot from pinned TowerSDK 0.14.1 source and a Python display-value formatter.
+- Added an eight-position decoded preview with explicit Effect ID 0 empty-slot records, stable positional lock pairing, malformed/missing lock diagnostics, duplicate-label diagnostics, unknown-ID fallback, category mismatch diagnostics, and preservation of raw source arrays.
+- TestAccount workflow [47367687993](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47367687993) — SUCCESS.
+- Synthetic unit suite: **28/28 passed**.
+- TowerSDK 0.14.1 oracle generation succeeded; Python output matched SDK decodeModuleSubstats() for all four synthetic primary categories and one synthetic Assist slot.
+- The workflow's player-save validation step was SKIPPED. This Module Effects task used only a synthetic fixture.
+
+### 9.2 Scope and limits
+
+This result establishes synthetic preview-decoder parity with the pinned SDK decodeModuleSubstats() behavior for the tested fixture. It does **not** establish:
+- full SDK readModulesFromSaveRoot()/save-reader parity or every field in the typed Modules extractor;
+- actual player-save typed parity;
+- game-version semantic compatibility;
+- integration of the typed crosswalk into the base tower_sdk_compat.py build_report() or CLI;
+- a working ChatGPT upload-to-Python execution/handoff.
+
+The base reader remains raw-observation-only for Modules. GitHub Actions remains CI only, not a Samantha runtime. Samantha remains **NOT OPERATIONAL** under end-to-end acceptance criteria.
+
+### 9.3 Workflow privacy isolation disclosure
+
+- SJI staging workflow run [47365102313](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47365102313) included the existing “Validate existing player saves (aggregate output only)” step after a staging commit. This was unintended for the synthetic-only Module Effects task. The step summary showed success; its logs were not inspected, and no assertion is made about their detailed contents.
+- The workflow was subsequently changed so player-save validation runs only when a push explicitly adds or modifies files under fixtures/player-saves/.
+- Subsequent Module Effects runs 47367043849, 47367275619, 47367529711, and 47367687993 all show that player-save validation step SKIPPED.
+- No further player-save fixture use is authorized by this Module Effects approval.
