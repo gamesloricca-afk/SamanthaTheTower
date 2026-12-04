@@ -1,3 +1,6 @@
+> **STATUS: SUPERSEDED — HISTORICAL DESIGN, NOT AN APPROVED ARCHITECTURE (2026-12-05).**  
+> This document's proposed hosted backend, API, database, object storage, and deployment topology is not authorized. The controlling architecture is ChatGPT + GitHub only, as defined in AUDIT/MasterPrompt.md. Retain this document solely as historical analysis; do not implement its third-environment recommendations. See AUDIT/SAMANTHA-USER-OPERATING-MODES-AND-JSON-TO-UAP-DESIGN-2026-12-05.md for the current user operating and JSON-to-UAP design. No backend implementation is authorized by this document.
+
 # SJI Backend Technical Design
 
 - **Task ID:** `SJI-BACKEND-TECHNICAL-DESIGN-001`
