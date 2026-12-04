@@ -111,3 +111,34 @@ test('forceRefresh replaces the cached provider snapshot', async () => {
   assert.equal(h.getLoads(), 2);
   assert.equal(result.runtime.refreshReason, 'FORCED');
 });
+
+
+test('releases the exact-revision checkout after the provider snapshot is materialized', async () => {
+  let cleanups = 0;
+  const caller = createRelRuntimeCaller({
+    getCurrentGkbRevision: async () => SHA_A,
+    loadGkbRuntime: async ({ revision }) => ({
+      revision,
+      searchCanonicalClaims: makeSearch(),
+      domainsRoot: '/fixture/GKB/domains',
+      cleanup: async () => { cleanups += 1; }
+    })
+  });
+  await caller.invoke({ seedClaimIds: ['A'], direction: 'outgoing' });
+  assert.equal(cleanups, 1);
+});
+
+test('releases the exact-revision checkout when snapshot materialization fails', async () => {
+  let cleanups = 0;
+  const caller = createRelRuntimeCaller({
+    getCurrentGkbRevision: async () => SHA_A,
+    loadGkbRuntime: async ({ revision }) => ({
+      revision,
+      searchCanonicalClaims: () => { throw new Error('synthetic GKB read failure'); },
+      domainsRoot: '/fixture/GKB/domains',
+      cleanup: async () => { cleanups += 1; }
+    })
+  });
+  await assert.rejects(() => caller.invoke({ seedClaimIds: ['A'] }), /synthetic GKB read failure/);
+  assert.equal(cleanups, 1);
+});
