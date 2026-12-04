@@ -677,3 +677,16 @@ Immediately before this final three-file audit-log refresh:
 - **Status:** branch retirement and seven-ref inventory VERIFIED; history preservation reachability VERIFIED; PR/automation cleanup UNKNOWN.
 - **Detailed evidence:** `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - **Next:** optional audit of PR/workflow/deployment references; do not reopen completed branch deletion absent evidence of a remaining ref.
+
+
+## 2026-12-04 — Samantha distribution and reader-first UX checkpoint
+
+- **Task ID:** `SAM-DIST-UX-ARCH-2026-12-04`.
+- **Decision:** default Samantha user is a Reader who only wants to ask questions and consume knowledge; no personal Git repository or GitHub workflow is required. Developer users who want to modify Samantha must use their own fork or downloaded/cloned repository. Owner retains control of official source.
+- **Design boundary:** runtime read-only against official Git; personal modifications remain in personal repositories; official contributions require owner review; SJI account data remains separately owned and isolated.
+- **UX requirements:** read-first, no Git prerequisite, complexity belongs to Samantha, graceful failure, optional developer path.
+- **Verified preflight:** MasterPrompt full read (786 lines, sections 1–16; blob `0bff1d5ce5de0c5da3a2df02ad8cd66a6a9777a5`); checkpoint/progress/changelog/decision log fetched. Latest verifiable AUDIT commit used for comparison: `34c1383a1dfb5ccf55e294ce42cb9398249bc82d`, 10 commits ahead of prior recorded `87be39b4b39e30532c5899051ff269c28908b7f6`.
+- **Files:** `AUDIT/SAMANTHA-DISTRIBUTION-UX-ARCHITECTURE-2026-12-04.md`, this checkpoint, project progress, changelog, and decision log.
+- **Status:** documentation decision recorded; implementation, permission enforcement, runtime, onboarding, and operational acceptance remain unverified.
+- **Tests:** no code changed; no tests/CI run.
+- **Next:** assess license terms, GitHub collaborator/app permissions, ChatGPT Project sharing controls, runtime read-only credential model, and SJI tenant isolation as separately authorized work.
