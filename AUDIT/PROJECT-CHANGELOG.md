@@ -399,3 +399,13 @@ Current GKB HEAD `e0edb39b562f510e51ba25f79dde5cca84fbf760` vs TestAccount HEAD 
 - Recorded that the TestAccount REL caller is a staging artifact and the live read-only GitHub loader/direct ChatGPT runtime are unverified.
 - Recorded SJI's documented isolation requirements and partial validator/manifest artifacts, without evidence of tenant-aware persistence or access enforcement.
 - AUDIT documentation-only update. No code, license, token, permission, branch rule, Project setting, runtime, hosting, canonical data, tests, CI, or non-AUDIT branch changed.
+
+
+## 2026-12-04 — SJI tenant-isolation architecture decision recorded
+
+- Added `AUDIT/SJI-TENANT-ISOLATION-ARCHITECTURE-2026-12-04.md` documenting the Owner-approved separation of SJI code/schema in Git from raw and processed player account data in private tenant-isolated storage.
+- Recorded data classes, ownership, required authentication/authorization, tenant-scoped storage, encryption, lifecycle, privacy boundaries, and cross-tenant/session-isolation acceptance tests.
+- Updated the project checkpoint, progress, decision log, and distribution security/readiness audit with the decision and remaining gates.
+- Related approved design directions recorded without implementation: per-user private Projects for broad distribution, dedicated read-only GitHub App for ordinary end-user runtime, and branch protection for seven permanent branches.
+- License remains undecided pending path-level rights/provenance inventory.
+- AUDIT documentation-only. No backend, source code, schemas, account data, non-AUDIT branch, runtime, hosting, Project setting, GitHub permission, branch rule, license, or deployment changed. No tests/CI run.
