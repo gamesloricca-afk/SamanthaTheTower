@@ -99,3 +99,11 @@ No claim of full TowerSDK parity, live game compatibility, or ChatGPT upload run
 - [ ] Run synthetic tests and SDK oracle checks.
 - Decision recorded: base build_report() remains raw-only; typed Modules extraction stays a separate API.
 - Validation: tests NOT RUN; output parity remains incomplete until displayValue and oracle comparisons are complete.
+
+## 2026-12-04 — Catalog integrity safeguards
+
+- [x] Added duplicate-ID rejection for module and effect catalogs.
+- [x] Added required-field/type checks and metadata count/version checks.
+- [x] Added synthetic duplicate/schema/count regression cases.
+- [ ] Execute catalog tests and pinned SDK drift comparison.
+- Validation: not run; no catalog content was regenerated or changed.
