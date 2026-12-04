@@ -394,3 +394,19 @@ The Owner clarified that two separate concepts must not be conflated:
 - This addendum records the Owner clarification and the technical distinction; it does not change GitHub permissions, collaborators, branch protection, rulesets, connector configuration, code, runtime, or deployment.
 - **Status:** GOVERNANCE RULE RECORDED / TECHNICAL ENFORCEMENT UNVERIFIED.
 - **Next:** separately authorize and perform a read-only permission inventory and a controlled negative-write acceptance test. Any permission or branch-rule remediation requires its own explicit scope authorization.
+
+
+## Superseding Owner architecture decision — no hosted runtime or backend (2026-12-04)
+
+The Project Owner has now fixed Samantha's architecture to exactly two environments: ChatGPT and GitHub. ChatGPT is the sole user-facing interaction and analysis environment. GitHub is the official artifact repository. No separate server, hosted backend/API, cloud function, independent runtime host, external managed database/object store, deployment/ingress tier, or third environment is permitted.
+
+Consequences for this security/readiness audit:
+
+- The earlier recommendation for a dedicated read-only GitHub App as a deployed runtime identity is no longer a target requirement for a separately hosted service. Existing repository access must be assessed only in the actual ChatGPT/GitHub connector context.
+- Any proposed hosted SJI storage/backend, tenant database, object storage, API gateway, identity provider, or server-side authorization service is superseded and must not be provisioned.
+- Account files may be supplied as user context in ChatGPT or managed as private user-controlled GitHub artifacts where appropriate; do not claim durable synchronization, tenant-isolated service storage, or automatic retention without evidence.
+- Repository ACLs, privacy, least privilege, and separation of official Samantha artifacts from player-owned data remain important GitHub governance controls. This decision does not grant Clients write access to official Samantha.
+- The GitHub connector's actual read/write capability must still be verified; architecture wording cannot replace technical permission controls.
+- The audit's prior findings remain historically accurate at their inspection baseline. This addendum supersedes only future target architecture and next-step recommendations.
+
+No permission, connector, code, hosting, deployment, or account-data changes are made by this decision.

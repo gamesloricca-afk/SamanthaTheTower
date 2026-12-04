@@ -134,3 +134,10 @@ After the successful CI run, a new commit appeared on `TestAccount`:
 - **CI boundary:** run `47244929842` passed on `d8a47aa...`, immediately before the archive-anchor commit. Because the later commit changes only the migration manifest and leaves all REL/CI file blobs unchanged, the successful test evidence applies to the exact same REL code/workflow content. A workflow was not triggered by the manifest-only change due the workflow path filter.
 - Current GKB HEAD remains `e0edb39b562f510e51ba25f79dde5cca84fbf760`.
 - No source branch was deleted by this REL task; no merge into GKB or canonical data modification occurred.
+
+
+## Superseding Owner decision — module integration does not authorize hosted runtime (2026-12-04)
+
+The Project Owner has selected exactly two environments: ChatGPT for user interaction/analysis and GitHub for artifact storage. The Node.js provider bridge and its CI evidence remain valid as module-level staging evidence, but no separate runtime host, server, API deployment, or external service may be introduced. Production ChatGPT invocation remains unverified and is not an approved deployment task.
+
+REL may be used in Samantha's answers only if its required logic and data are genuinely accessible through ChatGPT-native capabilities and GitHub tools. Repository access alone does not execute the provider module. If that boundary cannot be met, report REL traversal as unavailable/unsupported for that request. No implementation, merge, deployment, or configuration change is authorized here.

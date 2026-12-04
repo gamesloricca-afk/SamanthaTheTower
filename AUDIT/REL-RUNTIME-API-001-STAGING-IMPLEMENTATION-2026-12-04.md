@@ -160,3 +160,12 @@ Deployment, secret provisioning, external service exposure, and ChatGPT connecto
 After the REL CI validation, a later read-only branch refresh observed TestAccount HEAD 9e48740aa5e0ba52a1fff2b5a018e77d99a5f323. Compare from the REL-tested HEAD f5cf9d634a7186cf348a94d511f77db4b6625ea3 to that newer HEAD is 11 commits ahead / 0 behind and contains only SJI-staging files and the SJI workflow; no REL/staging or REL workflow path changed. The tip commit 9e48740aa5e0ba52a1fff2b5a018e77d99a5f323 is an SJI documentation/test-report update. SJI workflow 47284932145 was PENDING at the time of this observation. This independent SJI activity was not modified or revalidated as part of REL-RUNTIME-API-001.
 
 The REL validation remains attached to the exact tested commit f5cf9d634a7186cf348a94d511f77db4b6625ea3 and workflow 47284690991. Current GKB HEAD remained 370a6787a59e64b268652eaf836f643152d56ada. The post-implementation branch refresh was recorded in this report and the project checkpoint, progress, and changelog; all were fetched back successfully after the updates.
+
+
+## Superseding Owner decision — staging API is not to be deployed (2026-12-04)
+
+The Project Owner has now fixed Samantha's architecture to ChatGPT + GitHub only and prohibited any separate server, hosted backend/API, cloud function, independent runtime host, or deployment tier. Therefore the Node HTTP server and authenticated REL API described in this report are retained solely as historical TestAccount staging implementation and CI evidence. They are **not** a deployment target, production architecture, or approved requirement for Samantha.
+
+The prior deployment-boundary and remote-hosting next steps in this report are superseded. Do not provision HTTPS ingress, secrets, DNS, managed hosting, or external endpoints. Do not configure GPT Actions or connectors that require this API. The code remains untouched by this AUDIT documentation decision. Future REL capability must be evaluated using actual ChatGPT-native tools and GitHub artifacts; if direct execution is unavailable, disclose the limitation rather than deploying this service.
+
+The original report's test results remain historical facts and do not establish ChatGPT invocation, production deployment, or Samantha operational status.

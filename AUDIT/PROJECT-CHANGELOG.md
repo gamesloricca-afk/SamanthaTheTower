@@ -566,3 +566,14 @@ Owner approved a separate test-only follow-up. Added fixture values and exact pr
 - TestAccount subsequently advanced from REL-tested SHA f5cf9d634a7186cf348a94d511f77db4b6625ea3 to 9e48740aa5e0ba52a1fff2b5a018e77d99a5f323 through SJI-staging-only changes.
 - No REL paths changed; SJI workflow 47284932145 was pending when observed.
 - REL CI evidence remains attached to f5cf9d634a7186cf348a94d511f77db4b6625ea3.
+
+
+## 2026-12-04 — SAM-ARCH-TWO-ENVIRONMENTS-2026-12-04 — controlling architecture decision
+
+- **Owner decision:** Samantha operates only through ChatGPT and GitHub. ChatGPT is the sole user-facing interaction/analysis environment; GitHub is the sole official artifact storage/version-control environment.
+- **Hard boundary:** no separate server, hosted backend/API, cloud function, independent runtime host, external managed database/object store, or deployment/ingress tier. No third environment.
+- GKB/SJI/REL/SDE/SOP/GRE and context orchestration are logical responsibilities, not separately hosted services. GitHub Actions are for repository CI/validation, not a persistent user-facing backend.
+- Prior hosted REL API, separate Runtime/Context Orchestrator service, SJI backend, external database/storage, endpoint-based GPT Action, and deployment proposals are superseded as target architecture. Their earlier implementation/design reports remain historical records and must not be read as current deployment requirements.
+- GitHub source access does not prove Node.js execution inside ChatGPT. Use only demonstrated ChatGPT-native and GitHub capabilities; disclose unsupported operations.
+- User experience remains simple: ask a gameplay question and receive accurate, contextual answers, calculations, analysis, and practical guidance.
+- Documentation alignment was authorized on AUDIT only. No code, schema, canonical data, non-AUDIT branch, configuration, hosting, or deployment change is part of this decision.

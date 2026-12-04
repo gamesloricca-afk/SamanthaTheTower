@@ -325,3 +325,12 @@ The approved contract-test implementation has now been created on `TestAccount` 
 - **Owner branches:** GKB/SJI/SDE/SOP/REL prototype remain unchanged at the SHAs listed in the implementation report.
 - **Current disposition:** DESIGN ACCEPTED — STAGING CONTRACT TESTS IMPLEMENTED AND CI VERIFIED — LIVE INTEGRATION NOT AUTHORIZED BY THIS TASK.
 - **Operational status:** Samantha remains NOT OPERATIONAL. CI success is not end-to-end acceptance.
+
+
+## Superseding Owner decision — context orchestration is ChatGPT-native, not a separate service (2026-12-04)
+
+The Project Owner has fixed Samantha to exactly two environments: ChatGPT and GitHub. The accepted logical responsibility named **Samantha Runtime / Context Orchestrator** in the original design must now be interpreted as the orchestration work performed by ChatGPT itself, using its actual reasoning, available tools/connectors, and GitHub artifacts. It is not a separately deployed component, server, API, process, or runtime host.
+
+The Unified Context Bundle and module envelopes may remain useful logical data contracts for assembling and validating context. They do not imply live API calls between services. ChatGPT may collect SJI user-provided account context, GKB evidence, and REL/SDE artifacts only where the relevant files/tools are actually accessible and usable. A source module's presence in GitHub does not prove it can be executed. Missing execution capability must be marked unsupported/blocked, not solved by introducing a hosted endpoint.
+
+The former references to a deployment/process model, trace persistence service, or separate runtime branch are superseded as architecture targets. GitHub remains the artifact/version history; ChatGPT performs the user-facing work. This addendum does not modify the contract schema or authorize code changes on TestAccount or module-owner branches.

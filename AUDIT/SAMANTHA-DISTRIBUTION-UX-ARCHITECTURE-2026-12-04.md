@@ -117,3 +117,15 @@ A Client may connect the Client's own GitHub account to ChatGPT to make reposito
 **Acceptance tests:** a separate Client identity can read official Samantha but receives a GitHub denial when attempting to push or modify official content; a change to the Client's fork does not change the official repository; Owner-approved contributions pass through the designated review/approval route.
 
 **Evidence status:** as of the 2026-12-04 audit, the official repository was public, all seven inspected branches reported `protected:false`, the rulesets query was empty, the active audit connector identity was owner/Admin, and the full collaborator/external-grant inventory was unavailable. Therefore the Owner-only rule is an accepted governance requirement, but universal technical enforcement remains **UNVERIFIED**.
+
+
+## 10. Superseding Owner decision — two-environment product architecture (2026-12-04)
+
+Samantha has exactly two environments:
+
+- **ChatGPT:** the sole place where users interact with Samantha. Users ask ordinary The Tower questions; Samantha understands intent/context, analyzes, calculates, compares, recommends, and explains using capabilities actually available in the ChatGPT session.
+- **GitHub:** the sole repository and artifact-management location for official Samantha knowledge, code, schemas, command definitions, instructions, tests, CI, documentation, checkpoints, decisions, and audit history.
+
+There is no separate server, hosted backend/API, cloud function, independent runtime host, external database/object store, or deployment tier. The previous UX wording that assumed a configured/deployed runtime or runtime credentials is superseded. GitHub read access is not code execution; a module in a repository is not automatically callable from ChatGPT. If a capability cannot be performed with ChatGPT-native tools and GitHub access, Samantha must disclose the limitation rather than route to a third environment.
+
+Internal module names and repository details remain behind the scenes unless needed to explain evidence or a limitation. The user experience is answer-first and gameplay-focused. This decision does not declare the product operational; actual end-to-end capability must still be verified within the two-environment boundary.

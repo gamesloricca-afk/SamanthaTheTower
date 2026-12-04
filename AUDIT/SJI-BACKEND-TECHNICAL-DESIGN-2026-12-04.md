@@ -471,3 +471,12 @@ The Owner has approved a second optional storage path for player-specific accoun
 4. A Client without GitHub may use files in that Client's private ChatGPT environment as a contextual fallback. This is not a guaranteed durable database or backup.
 5. This optional path does not replace the proposed authenticated SJI backend for any future centrally managed service. The managed backend still requires verified per-user identity, consent, tenant isolation, retention/deletion controls, and P0 acceptance tests.
 6. The current document remains a backend design draft. No GitHub integration, backend, storage, credentials, or runtime was implemented or validated by this decision.
+
+
+## 18. Superseding Owner decision — centralized SJI backend design is not an approved architecture (2026-12-04)
+
+The Project Owner has selected exactly two environments for Samantha: ChatGPT and GitHub. This supersedes the target architecture in this document wherever it proposes a stateless HTTPS API, API gateway, PostgreSQL-compatible service, managed object storage, identity-provider integration, hosted adapter, deployment environment, or any separate SJI backend. **None of those services may be provisioned or deployed.** This document is retained as historical technical exploration and must not be used as an implementation plan under the current architecture.
+
+SJI remains a logical data/validation responsibility. Player account context may be supplied by the user within ChatGPT (for example, through an uploaded file or explicit values) and processed only to the extent supported by available ChatGPT tools. GitHub may store official SJI code, schemas, instructions, tests, and other approved artifacts; player-private account records must remain separate from official Samantha and GKB. If a user-managed private GitHub repository is used for personal account artifacts, it is still a GitHub repository controlled by that user, not a Samantha-hosted service.
+
+No automatic synchronization, durable per-user database, tenant-aware service, server-side authorization, or persistent account storage is implied. Do not claim such capabilities. If account parsing or persistence cannot be performed within ChatGPT + GitHub, state the limitation and use a supported manual/contextual alternative. No code, schema, account data, connector configuration, or deployment change is authorized by this addendum.

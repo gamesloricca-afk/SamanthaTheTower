@@ -171,3 +171,10 @@ The Owner clarified that this decision had already been made: Samantha is a Chat
 This clarification does not establish that a Project can already invoke an arbitrary external API. The remaining engineering work is to expose the backend through a supported connector/MCP integration, configure authentication, and verify a real call from the existing ChatGPT Project. The connector path and account/workspace eligibility remain unverified until tested; they are not a reason to reopen the agreed product model.
 
 The subsequent REL Runtime API staging implementation is recorded in AUDIT/REL-RUNTIME-API-001-STAGING-IMPLEMENTATION-2026-12-04.md. That implementation is not deployed and does not itself connect the ChatGPT Project.
+
+
+## Superseding Owner decision — no externally hosted GPT Action endpoint (2026-12-04)
+
+The Project Owner has selected a strict two-environment architecture: ChatGPT + GitHub only. The earlier section discussing GPT Actions as a candidate architecture requiring an externally hosted REST API is retained as platform-capability research only and is **not an approved Samantha architecture**. Do not configure or recommend an Action that depends on a separately hosted endpoint, server, cloud function, or backend. The same applies to MCP/connector proposals that require an independently hosted service.
+
+ChatGPT is the user-facing interaction and analysis environment; GitHub stores Samantha artifacts. A GitHub connector can provide only the operations it actually exposes. It does not make repository Node.js modules executable in ChatGPT or create a persistent runtime. REL invocation must use a capability demonstrated within this boundary; otherwise it remains unavailable/unsupported and Samantha must disclose that limitation. No server or deployment is to be introduced to close the gap.

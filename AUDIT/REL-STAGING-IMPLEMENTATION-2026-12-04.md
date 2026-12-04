@@ -125,3 +125,10 @@ No local execution result is claimed. GitHub Actions success is the available CI
 - **Job:** `rel-tests`, conclusion `success`.
 - **Trigger:** push of the staging README commit at the latest TestAccount HEAD.
 - **Result:** workflow passed on the latest HEAD; this verifies the staging test command completed successfully in CI. It does not verify live GKB integration.
+
+
+## Superseding Owner decision — staging is retained as evidence, not hosted (2026-12-04)
+
+Samantha's approved architecture is now limited to ChatGPT and GitHub. No separate server, hosted runtime, API service, backend, cloud function, or deployment tier is allowed. This report documents historical TestAccount staging code and CI only; its former next steps involving runtime hosting, deployment, or a live server-side bridge are superseded. Do not deploy or provision infrastructure for this staging implementation. Its code is not changed by this AUDIT-only decision.
+
+Any future REL user-facing behavior must be demonstrated with capabilities actually available in ChatGPT and GitHub. If the Node.js module cannot be executed in that boundary, mark the capability unsupported rather than adding a third environment. Existing CI results do not establish production or ChatGPT runtime integration.

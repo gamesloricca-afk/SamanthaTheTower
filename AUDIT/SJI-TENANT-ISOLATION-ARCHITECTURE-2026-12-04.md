@@ -125,3 +125,12 @@ Do not store real account data until the controls are implemented and independen
 - **Security caveat:** private GitHub is user-managed versioned storage, not a purpose-built tenant database. Repository privacy, least privilege, credential hygiene, backup/history retention, and deletion limitations must be considered. Do not commit tokens or secrets.
 - **Supersession:** this decision replaces the earlier statement that a personal Git repository is categorically not an acceptable account-data store. Prohibitions on official Samantha Git, public/shared repositories, other Clients' repositories, and cross-user data mixing remain.
 - **Implementation status:** documentation decision only. No SJI runtime, GitHub App, credential, integration, storage provisioning, or synchronization was implemented or tested.
+
+
+## 10. Superseding Owner decision — no centralized SJI service or third-party storage (2026-12-04)
+
+The current controlling architecture is ChatGPT + GitHub only. The earlier references in this document to centralized SJI service deployment, tenant-aware backend authorization, managed storage, server-side enforcement, or a dedicated runtime identity are not approved implementation targets and must not be provisioned. There is no Samantha server or third environment.
+
+SJI remains the logical owner of player/account context and validation. A player may provide account data directly in their ChatGPT session, or may choose a separate private GitHub repository under their own control for that player's account artifacts. Such a repository must remain separate from official Samantha and GKB. ChatGPT may use only the access and file-processing capabilities actually available in the session. No automatic synchronization, durable account database, or cross-user tenant service is implied.
+
+The previous requirements to protect account data, preserve raw input/provenance/unknown fields, and keep player data out of universal GKB remain in force. If privacy, persistence, or validation cannot be adequately supported in the two-environment model, disclose that limitation rather than adding a backend.

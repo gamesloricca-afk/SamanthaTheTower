@@ -146,3 +146,10 @@ If the target GPT has only GitHub search/read actions, this Node module cannot b
 - This validates the Node reference caller and module integration in CI. It does not validate a live GitHub HEAD resolver/checkout loader, direct ChatGPT plugin execution, persistent cross-turn state, or full-corpus performance.
 - TestAccount compare from preflight HEAD `eb172a97505521cdb3755949e91fd0bb140945e4` to final HEAD `0d884be1f02536ebfd01dbf5d3093fb734335526` is recorded separately after post-write ref verification; the implementation changes are confined to REL staging files.
 - Direct ChatGPT/GitHub plugin invocation remains **NOT VERIFIED / BLOCKED**; no production configuration surface was changed.
+
+
+## Superseding Owner decision — Node caller is historical staging, not a deployment target (2026-12-04)
+
+The Project Owner has selected ChatGPT + GitHub as the only two environments and explicitly prohibited a separate server/backend/runtime host. The Node.js caller documented here remains a TestAccount staging/reference implementation and CI evidence only. It must not be deployed behind an external host or treated as the required production path. The injected host functions and local GKB checkout are not capabilities provided merely by GitHub repository access or a normal ChatGPT conversation.
+
+Future REL use must be assessed against capabilities actually available inside ChatGPT and GitHub. If the ChatGPT session cannot execute the Node module or access the necessary canonical artifacts through supported tools, direct REL traversal remains unsupported; Samantha should use available GKB evidence and explain the limitation rather than introduce a third environment. No code on TestAccount is changed by this addendum.

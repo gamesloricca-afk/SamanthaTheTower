@@ -820,3 +820,13 @@ Main advanced to `0fc2f7f106b03d2ef8ce41f72b677c82d5b78cf0` after register creat
 ### REL-RUNTIME-API-001 — independent branch refresh note
 
 Post-validation refresh observed TestAccount HEAD 9e48740aa5e0ba52a1fff2b5a018e77d99a5f323. The 11-commit compare from REL-tested HEAD f5cf9d634a7186cf348a94d511f77db4b6625ea3 contains only SJI-staging paths and its workflow; no REL path changed. SJI workflow 47284932145 was PENDING at observation time and was not part of this task. REL CI remains SUCCESS on the exact tested SHA. Full addendum is in AUDIT/REL-RUNTIME-API-001-STAGING-IMPLEMENTATION-2026-12-04.md.
+
+
+## 2026-12-04 — SAM-ARCH-TWO-ENVIRONMENTS-2026-12-04
+
+- **Status:** OWNER DECISION ACCEPTED; AUDIT DOCUMENTATION ALIGNMENT IN PROGRESS.
+- Samantha is restricted to exactly two environments: ChatGPT for user interaction and analysis; GitHub for storing and managing all official Samantha artifacts.
+- No separately hosted server, backend/API, cloud function, independent runtime, managed database/object store, or deployment tier is allowed.
+- All modules remain logical boundaries, not separate services. Existing REL/SJI backend and runtime staging plans are superseded as deployment targets; historical code/test evidence is retained without implying operational capability.
+- Next: complete consistency updates across MasterPrompt, decision/checkpoint/progress/changelog/backlog, distribution architecture, and affected REL/SJI runtime/backend reports; verify all changed paths and final HEAD.
+- No code, schema, canonical data, non-AUDIT branch, connector configuration, hosting, or deployment changes are included.

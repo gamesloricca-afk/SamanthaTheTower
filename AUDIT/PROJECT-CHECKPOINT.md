@@ -1019,3 +1019,15 @@ The final scan observed independent Owner-authored commits on TestAccount (`9fc8
 - SJI workflow 47284932145 was PENDING at observation time; it is outside REL-RUNTIME-API-001 and was not modified.
 - GKB HEAD remained 370a6787a59e64b268652eaf836f643152d56ada.
 - AUDIT report addendum records this independent branch movement. REL status unchanged: staging implemented/CI verified; deployment and ChatGPT Project connector remain unverified.
+
+
+## 2026-12-04 — SAM-ARCH-TWO-ENVIRONMENTS-2026-12-04 — controlling architecture checkpoint
+
+- **Owner decision:** Samantha has exactly two environments: ChatGPT (sole user-facing interaction, analysis, and tool-use environment) and GitHub (sole official artifact repository/version-control environment). No third environment or separately hosted server/backend/runtime is permitted.
+- **Architecture effect:** GKB/SJI/REL/SDE/SOP/GRE and orchestration/context assembly are logical boundaries, not independently deployed services. GitHub Actions may validate repository artifacts but must not be represented as a persistent user-facing backend.
+- **Superseded target designs:** hosted REL Runtime API, separate Samantha Runtime/Context Orchestrator service, SJI backend/API, hosted database/object storage, external endpoint-based GPT Actions, and deployment/ingress plans. Existing TestAccount staging implementations remain historical/experimental artifacts; do not deploy them under this decision.
+- **Capability boundary:** GitHub read/search is not Node.js execution inside ChatGPT. A stored module is not automatically callable. Use only demonstrated ChatGPT-native capabilities and GitHub repository/CI capabilities; otherwise disclose the limitation.
+- **User experience:** users ask ordinary gameplay questions and receive accurate, contextual analysis, calculations, comparisons, recommendations, and practical guidance. Keep internal module and repository complexity behind the scenes.
+- **Current implementation status:** decision recorded in AUDIT only; no code or non-AUDIT branch changed. Samantha and individual module integrations are not declared operational by this decision.
+- **Next:** finish documentation alignment in AUDIT, inspect the final diff and all changed paths, then assess staging artifacts as non-deployment historical work. Any code cleanup or non-AUDIT modification requires separate authorization.
+- **Pre-write AUDIT HEAD:** `7b7e140708c8bba92d12023e672abfcf4a43aecd`.

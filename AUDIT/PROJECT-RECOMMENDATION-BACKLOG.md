@@ -499,3 +499,19 @@ This backlog is a project recommendation register, not proof of Samantha operati
 - **Evidence boundary:** all 24 tests use synthetic fixtures and pinned schema snapshots. REL checks validate returned graph invariants, not the live traversal algorithm. No live SJI/GKB/REL/SDE adapters, Runtime orchestration, cross-module integration, E2E or production deployment were executed.
 - **Status:** CTEST-002 COMPLETED — STAGING CONTRACT CORRECTIONS CI VERIFIED. Samantha remains **NOT OPERATIONAL**.
 - **Next:** Project Owner review of the corrected contract semantics; any live adapter/Runtime work requires its own implementation scope and explicit authorization.
+
+
+## 2026-12-04 — Architecture constraint applied to all open recommendations
+
+**Controlling decision:** Samantha has exactly two environments: ChatGPT for user-facing interaction and analysis, and GitHub for official artifact storage/versioning. No server, hosted backend/API, cloud function, independent runtime, external managed database/object store, or deployment tier is permitted.
+
+Backlog interpretation from this point forward:
+
+1. `REC-REL-*` implementation work may improve the REL logic/artifacts/tests in their owning repository, but any user-facing invocation must fit the actual ChatGPT + GitHub capabilities. A hosted REL Runtime API is not a target and must not be deployed.
+2. `REC-SJI-002` remains a potential parser/validation capability task, but its execution and data handling must be designed for ChatGPT-native tools, user-supplied files/context, and GitHub artifacts only. Do not create a centralized SJI backend, API, server, managed database, or object-storage service.
+3. `REC-INT-001` unified context assembly is a logical orchestration contract for work performed by ChatGPT using available tools. It is not authorization or requirement to build a separate Runtime/Context Orchestrator service.
+4. `REC-SDE-002` and sensitivity work remain logical evaluation capabilities. Do not infer a separately deployed engine or runtime.
+5. Any backlog item whose prior wording implies external hosting, endpoint provisioning, deployment, or persistent server-side execution is superseded to that extent. Retain historical completion evidence; do not treat prior approval for staging as approval to deploy or expand it.
+6. If a requested capability cannot be achieved inside ChatGPT + GitHub, mark it BLOCKED/UNSUPPORTED with evidence and offer a supported manual or ChatGPT-native path. Do not add a third environment.
+
+This is an architecture constraint, not blanket authorization to modify module-owner branches. Code/schema/canonical data and non-AUDIT work still require separate explicit approval.

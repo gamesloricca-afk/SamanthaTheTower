@@ -397,3 +397,19 @@ After REL integration CI, TestAccount moved from tested commit `d8a47aa0cbe39e17
 - **Reason:** establish a bounded backend execution surface without confusing GitHub repository access with Node.js execution inside ChatGPT.
 - **Outcome:** staging implementation and CI validation completed; deployment and connector verification remain separate approval stages.
 - **Evidence:** AUDIT/REL-RUNTIME-API-001-STAGING-IMPLEMENTATION-2026-12-04.md.
+
+
+## 2026-12-04 — Owner architecture decision: ChatGPT + GitHub only
+
+- **Task ID:** `SAM-ARCH-TWO-ENVIRONMENTS-2026-12-04`.
+- **Decision authority:** Project Owner, explicit approval in this conversation.
+- **Decision status:** **ACCEPTED — CONTROLLING ARCHITECTURE**.
+- **Environments:** exactly two: (1) ChatGPT for all user interaction, intent/context understanding, analysis, calculations, use of available tools, and answer delivery; (2) GitHub for storage/versioning/management of all official Samantha artifacts, including code, knowledge, data artifacts, schemas, instructions, command definitions, docs, tests, CI, checkpoints, decisions, and audit records.
+- **Prohibition:** no separate server, hosted backend, REST API service, cloud function, independent runtime host, external managed database/object store, or separate deployment/ingress tier. There is no third environment.
+- **Logical module interpretation:** GKB, SJI, REL, SDE, SOP, GRE, routing, and context assembly remain logical responsibility/data boundaries. They are not independently hosted services. ChatGPT coordinates tasks with its available native capabilities and tools; GitHub stores artifacts. GitHub Actions are limited to repository CI/validation, not a persistent user-facing Samantha backend.
+- **Capability constraint:** GitHub source storage/read access does not establish execution of Node.js modules inside ChatGPT, a mounted repository checkout, persistent process/cache, or live API invocation. No such capability may be claimed without direct end-to-end evidence in the two-environment boundary.
+- **Supersedes:** any earlier AUDIT proposal or recommendation for a separate Samantha Runtime/Context Orchestrator service, hosted REL Runtime API, SJI backend/API, database/object storage service, GPT Action requiring an externally hosted endpoint, or production deployment. Prior implementation reports remain historical evidence of staging work, not authorization or requirement to deploy it.
+- **Product objective:** users simply ask questions and receive accurate, contextual The Tower answers, calculations, analysis, comparisons, recommendations, and practical gameplay support. Internal architecture should remain behind the scenes.
+- **Operational status:** this decision does not declare any module or Samantha operational. Capability-by-capability end-to-end verification is still required using only ChatGPT and GitHub.
+- **Scope authorized:** documentation alignment within `AUDIT/` only, including MasterPrompt, project tracking/governance, architecture and distribution documents, and affected runtime/backend assessment reports. No code, schema, canonical GKB, SJI account data, non-AUDIT branch, hosting, deployment, connector/GPT configuration, permission, PR, or merge changes.
+- **Validation requirement:** verify every changed path, blob SHA, final AUDIT HEAD, and documentation consistency. Historical technical evidence must not be rewritten as though the earlier work never happened.
