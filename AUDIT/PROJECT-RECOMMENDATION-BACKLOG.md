@@ -541,3 +541,15 @@ This is an architecture constraint, not blanket authorization to modify module-o
 | P1 | Low-confidence recommendation policy | OWNER/SOP DECISION REQUIRED — UNCHANGED | Separate governance decision; not part of provenance patch |
 
 No SDE source/schema/test/fixture/workflow change was authorized or performed by this audit. Samantha remains NOT OPERATIONAL.
+
+
+## SDE-PROV-HARDENING-002 — status update (2026-12-04)
+
+| Priority | Item | Updated status | Evidence / gate |
+|---|---|---|---|
+| P1 | SDE provenance registration across criteria, hard constraints, costs, known benefits, known SJI facts and asserted risks | IMPLEMENTED / CI VERIFIED | Final SDE HEAD `1840e38282fa4b1a1fc40048fcf4156b75917d75`; CI `47353403277`, 49/49; report `AUDIT/SDE-PROVENANCE-HARDENING-IMPLEMENTATION-2026-12-04.md` |
+| P1 | Unique evidence manifest refs and shared resolver | IMPLEMENTED / CI VERIFIED | Duplicate/blank refs rejected; exact resolution; eligible status; SJI owner rule for known account facts |
+| P1 | Contract-versioning and request-producer migration review | OPEN / PRE-INTEGRATION GATE | Request schema remains 2.0.0 with stricter semantics; migrate callers and decide versioning before integration |
+| P1 | Low-confidence recommendation policy | OWNER/SOP DECISION REQUIRED — UNCHANGED | Separate governance decision; not changed in this patch |
+
+SDE provenance hardening is implemented and CI verified as a standalone module. It is not integrated with SJI/GKB/REL; Samantha remains NOT OPERATIONAL.

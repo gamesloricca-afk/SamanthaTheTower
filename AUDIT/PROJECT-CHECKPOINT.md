@@ -1110,3 +1110,15 @@ No separate `AUDIT/PROJECT-BACKLOG.md` exists at the checked path; pending work 
 - **Proposal:** shared unique evidence index/resolver; require registered refs for decision-bearing facts, assessments, pass/fail checks, costs, known benefits and asserted risks; enforce source status/owner compatibility; block calculation absent validated provenance; add PV-01..PV-14 tests.
 - **Scope:** read-only SDE audit. No SDE/GKB/SJI/REL/TestAccount code, schema, tests, fixture, workflow, canonical data, account data, branch, PR or merge changed. No code tests executed in ChatGPT.
 - **Status:** audit complete; remediation ready for Owner review; SDE implementation NOT AUTHORIZED. Low-confidence policy remains a separate Owner/SOP decision. Samantha NOT OPERATIONAL.
+
+
+## SDE-PROV-HARDENING-002 — implementation closeout (2026-12-04)
+
+- User explicitly approved the SDE-only P1 provenance hardening scope. MasterPrompt was re-read before implementation.
+- Pre-change SDE HEAD: `5628d8c901474064938a82d481e4ba6a6716f3cb`; final SDE HEAD: `1840e38282fa4b1a1fc40048fcf4156b75917d75` (4 commits ahead / 0 behind; exactly 9 SDE paths changed).
+- Implemented shared evidence manifest uniqueness/resolution, status eligibility, SJI owner enforcement for known account facts, schema/semantic validation for decision-bearing criteria, pass/fail hard constraints, costs, known benefits and asserted risks; evaluator calculation and feasibility now fail closed without registered eligible refs.
+- Added PV-01..PV-14 synthetic provenance regression tests; updated synthetic fixture and existing evaluator/sensitivity tests.
+- Final GitHub Actions run `47353403277` SUCCESS on exact final SDE HEAD: 49 passed / 0 failed / 0 skipped. Intermediate failed runs and fixes are fully recorded in `AUDIT/SDE-PROVENANCE-HARDENING-IMPLEMENTATION-2026-12-04.md`.
+- Compatibility note: schemaVersion/policyVersion remain 2.0.0 while decision-bearing provenance requirements are stricter; future request producers must be migrated and contract-versioning reviewed before integration.
+- No GKB/SJI/REL/TestAccount code, workflow, canonical/player data, PR or merge changed. No real player JSON used. SDE remains NOT INTEGRATED; Samantha NOT OPERATIONAL.
+- **Next:** migrate and validate any future request producer before integration; separately decide contract versioning and Low-confidence policy; continue synthetic ChatGPT-native acceptance scenarios.

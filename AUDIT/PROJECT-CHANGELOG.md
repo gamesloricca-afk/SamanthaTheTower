@@ -616,3 +616,11 @@ Added `AUDIT/REL-SJI-TWO-ENVIRONMENTS-ASSESSMENT-2026-12-04.md` and updated the 
 - Added `AUDIT/SDE-PROVENANCE-HARDENING-AUDIT-2026-12-04.md` with source-level findings, provenance coverage matrix, minimum remediation proposal and PV-01..PV-14 test matrix.
 - Confirmed P1 gap: only sensitivity assumptions are checked against `evidence.sources`; an existing unit test expects incremental benefit calculation from an unregistered provenance ref.
 - AUDIT-only documentation update. No SDE or other owner-branch implementation, schema, tests, fixtures, workflows, canonical/player data, PR or merge changed. No code tests run.
+
+
+## 2026-12-04 — SDE-PROV-HARDENING-002 — approved SDE implementation
+
+- Implemented provenance hardening on SDE; added `SDE/src/validation/evidence-manifest.mjs`, stricter request schema/validator, evaluator and feasibility guards, synthetic fixture updates, PV-01..PV-14 tests.
+- Final SDE HEAD: `1840e38282fa4b1a1fc40048fcf4156b75917d75`; final CI run `47353403277` SUCCESS (49 passed, 0 failed, 0 skipped).
+- Intermediate CI failures and corrective commits are retained in branch history and disclosed in the closeout report.
+- No GKB/SJI/REL/TestAccount, workflow, canonical/player data, PR or merge changed. SDE remains standalone/not integrated. Samantha remains NOT OPERATIONAL.
