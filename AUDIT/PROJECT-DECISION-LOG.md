@@ -554,3 +554,13 @@ The Project Owner explicitly authorized alignment of README documentation across
 - No non-AUDIT write authorization was inferred. No code, schema, fixture, workflow, module, player data or canonical knowledge was changed.
 - Decision requested: explicitly confirm whether ChatGPT-native reasoning that follows SDE v3 request/result contracts and evaluation policy is accepted as the logical SDE execution role while Node.js SDE remains a CI/reference artifact. If actual Node execution is required, the current ChatGPT/GitHub capability boundary does not provide it; third-environment deployment is prohibited.
 - Report: `AUDIT/SDE-CHATGPT-NATIVE-HANDOFF-READINESS-AUDIT-2026-12-04.md`.
+
+
+## 2026-12-05 — Owner authorization: Samantha user operating modes and JSON-to-UAP documentation alignment
+
+- **Decision:** APPROVED. The Project Owner explicitly authorized writing and aligning the bounded document set on branch AUDIT only.
+- **Approved policy consolidated:** Samantha starts when its prompt is supplied; users without GitHub remain supported through backup references and public internet search fallback; prompt standards apply by default; each Samantha instance may choose native interpretation when SDK execution is unavailable; successful account JSON analysis normally produces UAP, including partial UAP with warnings; every field retains provenance and validation state; account data remains SJI/player-owned and is not canonical GKB.
+- **Architecture boundary:** ChatGPT + GitHub only. No hosted server, backend, REST host, database, object storage, or third runtime is authorized.
+- **Write scope:** new operating-mode/UAP design; MasterPrompt operating rules; distribution UX alignment; historical backend proposal supersession marker; AUDIT decision, progress, changelog, and checkpoint records.
+- **Explicit exclusions:** no TestAccount, GKB, SJI, SDE, SOP, or other non-AUDIT branch writes; no code, schema, fixture, workflow, player JSON, canonical GKB data, PR, merge, deployment, or runtime change.
+- **Validation boundary:** documentation alignment only. Upload-to-SDK handoff, native UAP field validation, prompt startup, public-search fallback, and GitHub negative-write tests remain end-to-end acceptance items. Samantha remains NOT OPERATIONAL.
