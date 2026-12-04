@@ -106,3 +106,28 @@ The three documentation corrections are complete. The two additional field asser
 - **No canonical or source-conflict changes:** Domain 17 source claims/conflicts remain untouched and unresolved; no winner selected.
 - **Status:** REC-GKB-001 DOCUMENTATION CORRECTION COMPLETE; CI SUCCESS WITH THE ABOVE RECORDED EXISTING WARNINGS/ORIGIN CONFLICT CONDITION.
 - **AUDIT pre-closure HEAD:** `e0e2a7bc5c59e8151df233cb581ab79e710f4df1`.
+
+
+
+
+## 9. Subsequent Owner authorization — regression assertions (REC-GKB-001A, 2026-12-04)
+
+The earlier approval record above explicitly excluded the two additional assertions. After REC-GKB-001 documentation work was complete, the Owner separately approved this follow-up by responding “Oke, lanjutkan” to the explicit proposal to add regression assertions for `legacyEvidenceStatus` and `supersedesClaimIds`. This later authorization is a new, narrower test-only task; it does not retroactively broaden the original documentation approval.
+
+- **Pre-write GKB HEAD:** `e4197b3f04f34b5b347d15d292399f63cdd1e550`.
+- **Changed path:** `GKB/tests/canonical-search.test.mjs` only.
+- **Previous test blob:** `ea43b112682b1f3eca010cfb5fe2b4f70ca5c1ab`.
+- **New test blob:** `3701ab188c1cdabd0102ee663a5b11e37ea4f111`.
+- **Commit / final GKB HEAD:** `370a6787a59e64b268652eaf836f643152d56ada`.
+- **Assertions added:** exact equality for `legacyEvidenceStatus === 'LEGACY-REVIEW-REQUIRED'`; deep equality for `supersedesClaimIds === ['CLAIM-LEGACY-001','CLAIM-LEGACY-002']`, including order.
+- **Schema basis:** `GKB/schema/claim.schema.json` permits `legacyEvidenceStatus` as string|null and `supersedesClaimIds` as an array of strings. No schema change was made.
+- **Implementation basis:** `GKB/adapter/canonical-search.mjs` uses `...record`; the new assertions verify the two properties survive the search result projection.
+- **Diff:** one commit ahead / zero behind; exactly one file; 5 additions and 1 deletion. No unrelated paths.
+- **CI on exact final GKB HEAD:**
+  - `47280764562` — GRE Structural Metadata Inventory: SUCCESS.
+  - `47280764478` — GKB Origin and SDK Compatibility Tests: SUCCESS.
+  - `47280764568` — GKB PR Regression: SUCCESS.
+  - Regression log: `test:canonical-search` PASSED; all 49 declared `test:*` scripts PASSED.
+- **Existing compatibility condition:** the origin-schema report still records execution PASSED but schema validation FAILED for 70 origin-enum mismatches (`originErrorCount: 70`, `otherErrorCount: 0`, `expectedOriginConflictsOnly: true`). The workflow conclusion is SUCCESS because these are the tracked expected-origin conflicts; this does not mean the SDK origin schema has zero mismatches.
+- **No scope expansion:** no implementation, schema, canonical claim, documentation, workflow, staging, or conflict record changed. Domain 17 source conflicts remain open and unranked.
+- **Status:** REC-GKB-001A COMPLETE; test and CI validation successful, with the pre-existing origin-enum condition explicitly retained.
