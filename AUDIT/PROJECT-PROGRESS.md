@@ -482,3 +482,11 @@ Report: `AUDIT/BRANCH-CONSOLIDATION-2026-12-04.md`.
 - **Status:** PARTIAL — Node reference caller implemented; latest CI pending; direct ChatGPT plugin invocation BLOCKED/UNVERIFIED.
 - **Next:** verify second CI run, then inspect/establish a supported custom execution bridge for the intended GPT. No GKB writes, merge, deployment, or production configuration changes.
 - **Report:** `AUDIT/REL-CHATGPT-RUNTIME-CALLER-2026-12-04.md`.
+
+### REL runtime caller — final CI result
+
+- Latest TestAccount HEAD `0d884be1f02536ebfd01dbf5d3093fb734335526`; seven commits after preflight HEAD `eb172a97505521cdb3755949e91fd0bb140945e4`, exactly six REL staging paths changed.
+- Final workflow run `47246206622`: SUCCESS; 17 unit tests and 4 GKB integration tests passed (0 failures).
+- Integration coverage includes the revision-aware runtime caller invoking the actual GKB canonical-search module at pinned SHA `e0edb39b562f510e51ba25f79dde5cca84fbf760`, using synthetic canonical fixture data.
+- GKB HEAD remained unchanged. AUDIT detailed report and checkpoint updated.
+- **Status:** Node reference caller IMPLEMENTED / CI VERIFIED. Direct ChatGPT GitHub plugin invocation remains NOT VERIFIED / BLOCKED by lack of demonstrated module execution and filesystem bridge. No production configuration changed; Samantha NOT OPERATIONAL.
