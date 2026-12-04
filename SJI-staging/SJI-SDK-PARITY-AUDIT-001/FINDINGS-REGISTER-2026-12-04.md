@@ -561,3 +561,11 @@ Synthetic test cases now cover fractional module identity/rarity/effect/level/As
 ## 10. Correction to malformed Effect normalization classification
 
 A deeper re-read of pinned TowerSDK 0.14.1 read.ts confirms that save-reader Effects are mapped as coerceSaveNumber(effect) ?? 0. Therefore, normalizing a non-coercible Effect to zero is SDK behavior, not a Python-vs-SDK mismatch. The Python crosswalk now mirrors that normalized array and separately preserves the original source array in effectsRaw for diagnostics. Any prior statement that null-preserving normalized Effects was required for SDK parity is superseded. This does not establish parity for every malformed lock/Effect edge case; those still require oracle validation.
+
+## 11. Additional source-level refinements
+
+- Migrated slot-level handling now follows the two SDK branches exactly: with no migration flag, raw input must be a JavaScript-number equivalent safe integer greater than zero; with a present/true migration flag, the SDK first applies coerceSaveNumber and then Number.isSafeInteger with a non-negative bound. This means coercible strings can pass only in the flagged branch.
+- Unknown effect projection now distinguishes lower-level tier Unknown from save-substat rarity Common, because decodeModuleSaveEffect() applies asRarity() and falls back to Common. The fallback label also receives a category-prefixed targetSubstatId generated from the label.
+- Added the missing Python re import required by targetSubstatId slug generation and simplified per-effect coercion to one SDK-coercion call.
+- Regression cases updated for flagged string migration values, unknown-effect tier/rarity/target ID, and raw malformed Effect preservation.
+- These are static source changes and authored tests only; tests remain NOT RUN.
