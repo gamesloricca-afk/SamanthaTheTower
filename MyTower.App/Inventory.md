@@ -53,6 +53,34 @@ The /data, /tools, and /paths category pages were reachable as URLs but did not 
 
 The `/cards/` and `/uws/` route families are now established. The examples above are not a complete card or UW inventory; each item requires separate enumeration.
 
+### Workshop and Workshop Enhancements
+
+| Page / route | Function | Status |
+|---|---|---|
+| /workshop/upgrade/attack/Attack%20Speed | Attack upgrade values, coin/cash costs | Indexed page content inspected |
+| /workshop/upgrade/attack/Critical%20Chance | Attack upgrade values, coin/cash costs | Indexed page content inspected |
+| /workshop/upgrade/defense/Health | Defense upgrade values, coin/cash costs; level ceiling 6,000 | Indexed page content inspected |
+| /workshop/upgrade/defense/Health%20Regen | Defense upgrade values, coin/cash costs | Indexed page content inspected |
+| /workshop/upgrade/defense/Defense%20Absolute | Defense upgrade values, coin/cash costs | Indexed page content inspected |
+| /workshop/upgrade/utility/Recovery%20Amount | Utility upgrade values, coin/cash costs | Indexed page content inspected |
+| /workshop/upgrade/utility/Max%20Recovery | Utility upgrade values, coin/cash costs | Indexed page content inspected |
+| /workshop/upgrade/utility/Enemy%20Health%20Level%20Skip | Utility upgrade values, coin/cash costs | Indexed page content inspected |
+| /workshop/upgrade/utility/Coins%20%2F%20Kill%20Bonus | Utility upgrade values, coin/cash costs | Indexed page content inspected |
+| /workshop/upgrade/utility/Free%20Utility%20Upgrade | Utility upgrade values, coin/cash costs | Indexed page content inspected |
+| /workshop/enhancement/defense/Health%20%2B | Enhancement multiplier and coin table | Indexed page content inspected |
+| /workshop/enhancement/utility/Coin%20Bonus%20%2B | Enhancement multiplier and coin table | Indexed page content inspected |
+| /workshop/enhancement/utility/Cash%20Bonus%20%2B | Enhancement multiplier and coin table | Indexed page content inspected |
+| /workshop/enhancement/utility/Free%20Upgrades%20%2B | Enhancement multiplier and coin table | Indexed page content inspected |
+
+The listed upgrade/enhancement pages are sample routes only, not a complete route catalogue.
+
+### Data reference pages
+
+| Page / route | Function | Status |
+|---|---|---|
+| /data/elite-spawns | Single/double elite spawn thresholds and tier cell ranges | Indexed table inspected |
+| /data/battle-conditions?tab=tournament-heat | Tournament Heat battle-condition values by heat/level | Indexed table inspected |
+
 ### Bots
 
 | Page / route | Function | Status |
@@ -63,6 +91,13 @@ The `/cards/` and `/uws/` route families are now established. The examples above
 Bot page tables expose multiple stat tracks, medal costs, cumulative/remaining medals, and estimated coverage. Only these two Bot pages were directly identified in this pass; other Bot pages remain to be enumerated.
 
 ### Tools
+
+| Page / route | Function | Status |
+|---|---|---|
+| /tools/gem-calculator | Gem Rush duration/cost calculator and Gold Box efficiency | Indexed page content inspected |
+| /tools/enemy-stats/advanced | Advanced enemy stats, save autofill, EHLS/EALS wave thresholds | Indexed page content inspected |
+| /tools/perk-monte-carlo | Monte Carlo simulation of perk selection | Indexed page content inspected |
+
 
 | Page / route | Function | Status |
 |---|---|---|
