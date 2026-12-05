@@ -258,3 +258,122 @@ Sources:
 - https://mytower.app/workshop/upgrade/defense/Defense%20Absolute
 - https://mytower.app/workshop/upgrade/defense/Lifesteal
 - https://mytower.app/workshop/upgrade/defense/Thorns
+
+
+## Additional indexed Workshop routes — 2026-12-05
+
+The following MyTower routes surfaced in a targeted indexed-page pass. The excerpts expose opening rows and page controls; they are **partial table captures**, not complete level-by-level exports. All listed pages show the relevant family discount at level 0 (0% off) in the captured state. Coin/cash balances are snapshot outputs and are not reusable as universal account values.
+
+### Attack — Multishot Chance
+
+Route: https://mytower.app/workshop/upgrade/attack/Multishot%20Chance
+
+Maximum shown: 99. The indexed excerpt exposes levels 0–11:
+
+| Level | Value | Coins | Total coins | Cash | Total cash |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 0 | — | 0 | — | 0 |
+| 1 | 0.5 | 60 | 60 | 10 | 10 |
+| 2 | 1 | 103 | 163 | 16 | 26 |
+| 3 | 1.5 | 156 | 319 | 23 | 49 |
+| 4 | 2 | 220 | 539 | 33 | 82 |
+| 5 | 2.5 | 299 | 838 | 45 | 127 |
+| 6 | 3 | 392 | 1.23K | 59 | 186 |
+| 7 | 3.5 | 501 | 1.73K | 76 | 262 |
+| 8 | 4 | 627 | 2.36K | 96 | 358 |
+| 9 | 4.5 | 770 | 3.13K | 118 | 476 |
+| 10 | 5 | 932 | 4.06K | 143 | 619 |
+| 11 | 5.5 | 1.11K | 5.17K | 171 | 790 |
+
+Indexed snapshot remaining balances: 4.26M coins and 548.77K cash. Rows after level 11 were not exposed in this excerpt.
+
+### Defense — Health Regen
+
+Route: https://mytower.app/workshop/upgrade/defense/Health%20Regen
+
+Maximum shown: 6,000. The page states that levels above 6,000 cannot be bought. The indexed excerpt exposes levels 0–12:
+
+| Level | Value | Coins | Total coins | Cash | Total cash |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 0 | — | 0 | — | 0 |
+| 1 | 0.04 | 30 | 30 | 5 | 5 |
+| 2 | 0.09 | 55 | 85 | 7 | 12 |
+| 3 | 0.15 | 87 | 172 | 10 | 22 |
+| 4 | 0.23 | 127 | 299 | 14 | 36 |
+| 5 | 0.34 | 176 | 475 | 18 | 54 |
+| 6 | 0.47 | 234 | 709 | 23 | 77 |
+| 7 | 0.63 | 301 | 1.01K | 28 | 105 |
+| 8 | 0.82 | 379 | 1.39K | 34 | 139 |
+| 9 | 1.04 | 467 | 1.86K | 42 | 181 |
+| 10 | 1.29 | 566 | 2.42K | 49 | 230 |
+| 11 | 1.58 | 676 | 3.10K | 58 | 288 |
+| 12 | 1.91 | 798 | 3.90K | 67 | 355 |
+
+Indexed snapshot remaining balances: 74.83T coins and 79.81B cash. These are page-state totals, not general player balances.
+
+### Defense — Land Mine Damage
+
+Route: https://mytower.app/workshop/upgrade/defense/Land%20Mine%20Damage
+
+Maximum shown: 200. The indexed excerpt exposes levels 0–12:
+
+| Level | Value | Coins | Total coins | Cash | Total cash |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 100 | — | 0 | — | 0 |
+| 1 | 110 | 500 | 500 | 25 | 25 |
+| 2 | 120 | 755 | 1.25K | 34 | 59 |
+| 3 | 130 | 1.04K | 2.30K | 43 | 102 |
+| 4 | 140 | 1.41K | 3.71K | 55 | 157 |
+| 5 | 150 | 1.91K | 5.62K | 68 | 225 |
+| 6 | 160 | 2.59K | 8.21K | 84 | 309 |
+| 7 | 170 | 3.50K | 11.71K | 101 | 410 |
+| 8 | 180 | 4.71K | 16.41K | 121 | 531 |
+| 9 | 190 | 6.26K | 22.68K | 143 | 674 |
+| 10 | 200 | 8.24K | 30.91K | 167 | 841 |
+| 11 | 210 | 10.69K | 41.60K | 194 | 1.03K |
+| 12 | 220 | 13.68K | 55.28K | 223 | 1.26K |
+
+Indexed snapshot remaining balances: 2.45q coins and 35.39M cash. The page shows the Defense discount lab at level 0 (0% off).
+
+### Enhancement — Health +
+
+Route: https://mytower.app/workshop/enhancement/defense/Health%20%2B
+
+Maximum shown: 600. The page exposes current-progress input, x1/x5/x10/x100 increments, Table/Graph views, expandable columns, and a lab × Vault coin-reduction note. The indexed excerpt exposes levels 0–21. Selected checkpoints:
+
+| Level | Value | Coins | Cumulative coins |
+|---:|---:|---:|---:|
+| 0 | 1.00 | — | 0 |
+| 1 | 1.01 | 5.00B | 5.00B |
+| 2 | 1.02 | 5.04B | 10.04B |
+| 3 | 1.03 | 5.11B | 15.15B |
+| 4 | 1.04 | 5.20B | 20.35B |
+| 5 | 1.05 | 5.33B | 25.68B |
+| 6 | 1.06 | 5.49B | 31.17B |
+| 7 | 1.07 | 5.70B | 36.87B |
+| 8 | 1.08 | 5.93B | 42.80B |
+| 9 | 1.09 | 6.21B | 49.01B |
+| 10 | 1.10 | 6.53B | 55.54B |
+| 11 | 1.11 | 6.88B | 62.42B |
+| 12 | 1.12 | 7.28B | 69.71B |
+| 13 | 1.13 | 7.73B | 77.44B |
+| 14 | 1.14 | 8.21B | 85.65B |
+| 15 | 1.15 | 8.74B | 94.39B |
+| 16 | 1.16 | 9.32B | 103.71B |
+| 17 | 1.17 | 9.94B | 113.65B |
+| 18 | 1.18 | 21.21B | 134.85B |
+| 19 | 1.19 | 33.95B | 168.80B |
+| 20 | 1.20 | 48.30B | 217.10B |
+| 21 | 1.21 | 64.41B | 281.51B |
+
+The indexed snapshot reports 441.24s remaining to max. Preserve the source suffix as displayed; the indexed excerpt does not define it here. The page's default lab and Vault discounts are both 0%.
+
+### Extraction limitations and route status
+
+These four pages were available as indexed text captures. Direct page opening through the available reader either failed or returned no readable lines, so this batch does not claim an interactive page session or a complete export. Only source-visible rows above are recorded; missing levels are not interpolated.
+
+Sources:
+- https://mytower.app/workshop/upgrade/attack/Multishot%20Chance
+- https://mytower.app/workshop/upgrade/defense/Health%20Regen
+- https://mytower.app/workshop/upgrade/defense/Land%20Mine%20Damage
+- https://mytower.app/workshop/enhancement/defense/Health%20%2B
