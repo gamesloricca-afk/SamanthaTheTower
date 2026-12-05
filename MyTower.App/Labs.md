@@ -510,7 +510,7 @@ Source: https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time
 
 ## MyTower-only coverage status
 
-This file now contains only tables transcribed from MyTower pages. The seven cross-reference tables from TheTowerSDK, Tower Hub, and Tower Companion have been excluded from the MyTower dataset.
+This file now contains only MyTower page-derived tables and MyTower Help notes.
 
 **Direct MyTower page tables retained:** 18 lab/mastery tables, 134 level rows (plus the 9-row Berserker Mastery value summary, which is a separate summary table). This is a verified partial set, not the full MyTower lab catalogue.
 
