@@ -284,4 +284,4 @@ The following 10 numeric datapoints are stated separately by the same Help page;
 9. Recharge Missile Barrage at level 7: **200 waves**.
 10. Galaxy Compressor cooldown reduction values by rarity: **10 / 13 / 17 / 20 seconds**.
 
-**Counting note:** this appendix contains 100 numeric datapoints by its explicit convention: 45 unlock-economy fields + 45 weapon-mechanics fields + 10 global operational values. Repeated values across different tracks remain separate observations when the source assigns them to different fields. These are transcribed statements, not inferred upgrade costs or formulas.
+**Counting note:** this appendix contains 100 structured numeric field entries by its explicit convention: 45 unlock-economy cells + 45 weapon-mechanics cells + 10 global operational entries. A range or grouped value remains one source field when MyTower presents it as one combined field. Repeated values across different tracks remain separate observations when the source assigns them to different fields. These are transcribed statements, not inferred upgrade costs or formulas.
