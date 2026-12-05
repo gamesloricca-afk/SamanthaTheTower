@@ -85,3 +85,4 @@ Sources:
 - Do not compare gem totals across different snapshots unless their speedup and other inputs match.
 - Do not infer a formula from a handful of level rows.
 - Full lab catalogue, every mastery, every maximum level, and all complete level tables remain to be enumerated.
+- Mastery pages are not interchangeable: the level values/effects are card-specific even when their cost tables look alike.
