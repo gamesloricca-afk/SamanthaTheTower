@@ -240,3 +240,71 @@ The Tower Hub Bot Bot detail page still states a 25 m base Range with 18 levels 
 The Events page's visible Bot+ cost rows confirm the common medal sequence 100, 150, 200, 250, … for Wildfire, Titan Shock, Bonus Cells and Maximum Power. Echoing Shot uses 100, 300, 500, … and is the exception. Tower Hub states each Bot+ costs 1,250 stones to unlock after all five base Bots are owned; all five unlocks then open Synchronicity. Synchronicity starts with two slots and each extra slot costs 1,500 stones, for 4,500 stones in additional slot upgrades to reach five slots.
 
 **Source limitations:** Tower Hub is an unofficial fan project. Its pages say their numbers are cross-checked against community/account data; they are not official developer confirmation. The page verification date and game-version context should travel with every claim. The Bot Bot detail page is older and internally inconsistent; its overview total and the pinned SDK are corroborating evidence, not permission to erase the older page's original values.
+
+
+## Workshop — cross-source reference expansion — 2026-12-05
+
+This section adds Tower Hub's Workshop reference pages to this source-specific document. Values here remain Tower Hub claims; do not blend them into MyTower snapshots or SDK runtime data without preserving provenance.
+
+### Page inventory inspected
+
+| Page | Route | Retrieval evidence / page date | Coverage |
+|---|---|---|---|
+| Workshop Upgrades | [/wiki/workshop/workshop-upgrades](https://www.tower-hub.com/wiki/workshop/workshop-upgrades) | Opened HTML; last verified 2026-07-29; newer v29.0.5 indexed extract retrieved 2026-12-05 | Workshop structure, unlock, all 18 enhancement summary |
+| Workshop Enhancement | [/wiki/workshop/workshop-enhancement](https://www.tower-hub.com/wiki/workshop/workshop-enhancement) | Opened HTML; last verified 2026-07-29; newer v29.0.5 indexed extract | Enhancement cost curves and old/new caps |
+| Attack Upgrades | [/wiki/workshop/attack-upgrades](https://www.tower-hub.com/wiki/workshop/attack-upgrades) | Opened HTML; last verified 2026-07-29 | 17 data tables; attack descriptions and selected cost tables |
+| Attack Speed | [/wiki/workshop/attack-speed](https://www.tower-hub.com/wiki/workshop/attack-speed) | Opened HTML; last verified 2026-07-29 | 99 Workshop levels; 75-level old Attack Speed enhancement |
+| Health | [/wiki/workshop/health](https://www.tower-hub.com/wiki/workshop/health) | Opened HTML; last verified 2026-07-29; newer indexed extract last verified 2026-11-01 | 6,000 base levels; old 400 vs newer 600 Health enhancement |
+| Health Regen | [/wiki/workshop/health-regen](https://www.tower-hub.com/wiki/workshop/health-regen) | Opened HTML; last verified 2026-07-29 | 6,000 base levels; older page rounds early displayed value; enhancement old cap 400 |
+| Defense Enhancements | [/wiki/workshop/workshop-enhancement-defense](https://www.tower-hub.com/wiki/workshop/workshop-enhancement-defense) | Opened HTML; last verified 2026-07-29; newer indexed extract retrieved 2026-12-05 | Health, Health Regen, Defense Absolute, Land Mines, Wall Health, Orb Size |
+| Defense Absolute | [/wiki/workshop/defense-absolute](https://www.tower-hub.com/wiki/workshop/defense-absolute) | Search-index extract; last verified 2026-11-01 | 5,000 base levels; 600-level Defense Absolute enhancement in newer extract |
+| Land Mine | [/wiki/workshop/land-mine](https://www.tower-hub.com/wiki/workshop/land-mine) | Opened HTML; last verified 2026-07-29; search extract retrieved 2026-12-05 | 200 Land Mine Damage levels; 100% base +10%/level = 2,100% |
+| Lifesteal | [/wiki/workshop/lifesteal](https://www.tower-hub.com/wiki/workshop/lifesteal) | Search-index extract; last verified 2026-11-01 | 80 levels; maximum 4.46% |
+| Thorn Damage | [/wiki/workshop/thorn-damage](https://www.tower-hub.com/wiki/workshop/thorn-damage) | Search-index extract; last verified 2026-11-01 | 99 levels; 99% max; enemy-category notes |
+| Coins Per Kill Bonus | [/wiki/workshop/coins-per-kill-bonus](https://www.tower-hub.com/wiki/workshop/coins-per-kill-bonus) | Opened HTML; last verified 2026-07-29; newer index retrieved 2026-12-05 | 149 levels; 1.00× to 2.49×; Coin Bonus enhancement old/new cap |
+| Free Upgrades | [/wiki/workshop/free-upgrades](https://www.tower-hub.com/wiki/workshop/free-upgrades) | Opened HTML; last verified 2026-07-29; newer index last verified 2026-11-01 | 99 base levels for each workshop; enhancement old 100 vs newer 150 |
+| Recovery Packages | [/wiki/workshop/recovery-packages](https://www.tower-hub.com/wiki/workshop/recovery-packages) | Search-index extract; last verified 2026-11-01 | Recovery Amount 300, Max Recovery 500, Package Chance 60 levels |
+| Enemy Level Skip | [/wiki/workshop/enemy-level-skip](https://www.tower-hub.com/wiki/workshop/enemy-level-skip) | Search-index extract; last verified 2026-11-01 | Attack/Health skip tracks; 699 levels each; 35% max; 60-level ELS enhancement |
+| Utility Upgrades | [/wiki/workshop/utility-upgrades](https://www.tower-hub.com/wiki/workshop/utility-upgrades) | Opened HTML; last verified 2026-07-29 | Category description and related-page list, not a complete utility cost catalogue |
+
+### Base Workshop facts from Tower Hub
+
+- Workshop upgrades are permanent coin purchases between rounds, distinct from temporary in-run cash upgrades.
+- Workshop has Attack, Defense and Utility categories; Workshop Enhancements mirror those three categories.
+- Attack Speed: 99 purchases, 1.00 base and +0.05 per level to 5.95. Opening rows match MyTower and SDK.
+- Critical Chance: 79 purchases, +1 percentage point per level to 80%.
+- Health and Health Regen: 6,000 purchases each.
+- Defense Absolute: 5,000 purchases.
+- Land Mine Damage: 200 purchases, base 100%, +10 percentage points per level to 2,100%.
+- Lifesteal: 80 purchases, 0 base to 4.46%.
+- Thorn Damage: 99 purchases, up to 99%.
+- Coins Per Kill: 149 purchases, x1.00 to x2.49.
+- Free Attack, Free Defense and Free Utility Upgrade each have 99 purchases; each adds 0.5 percentage points per level to a maximum 49.5% from the Workshop track alone.
+- Recovery Packages opens three tracks: Recovery Amount (300), Max Recovery (500), and Package Chance (60).
+- Enemy Attack Level Skip and Enemy Health Level Skip each have 699 purchases and a stated 35% maximum.
+
+### Enhancement cap revisions — do not merge page revisions
+
+Tower Hub's opened HTML pages last verified 2026-07-29 still contain older cap statements. The later search-indexed v29.0.5 summary retrieved on 2026-12-05 states:
+
+| Enhancement family | Older opened HTML | Newer indexed v29.0.5 |
+|---|---:|---:|
+| Twelve standard enhancements | 400 levels | 600 levels |
+| Attack Speed | 75 | 100 |
+| Orb Size | 200 | 250 |
+| Coin Bonus | 200 | 300 |
+| Cells / Kill Bonus | 200 | 300 |
+| Free Upgrades | 100 | 150 |
+| Enemy Level Skips | 60 | 60 |
+
+The v29.0.5 extract says the twelve standard 600-level enhancements cost 441.24s each before discounts; special curves include Attack Speed 100, Orb Size 250, Coin Bonus and Cells/Kill 300, Free Upgrades 150, and Enemy Level Skips 60. The opened older HTML says 400/75/200/200/100/60. These are preserved as source-page revision differences. The newer search extract is not an opened page body, so its retrieval method is explicitly recorded.
+
+### Source limitations
+
+- Tower Hub is an unofficial fan project and says it is not affiliated with or endorsed by TechTree Games.
+- The site describes some run data as coming from one live Legend League account; account-derived metrics must not be treated as universal.
+- Search-indexed text and opened HTML can represent different page revisions. Retain retrieval date and page's own “last verified” label separately.
+- Cost tables may exclude Enhancement Coin Discount labs and Vault discounts; capture this condition before comparing raw prices.
+- Tower Hub pages often show selected checkpoints, not necessarily every row in a table.
+- These pages support cross-checking and discovery, but are not official developer confirmation.
+
