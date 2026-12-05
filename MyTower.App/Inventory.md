@@ -516,3 +516,24 @@ The following exact route list was supplied for the Help-copy task. Status refle
 | /help/glossary | https://mytower.app/help/glossary | Identified; direct reader inaccessible; article content not copied |
 
 **Coverage result:** 1 child article rechecked; 5 child articles identified but not copied; Help index identified but not copied. Do not mark this Help set complete. No missing content was inferred. See Help.md for the per-route audit trail and next action.
+
+
+## Ultimate Weapons Help internal links — 2026-12-05
+
+A link-label inventory was extracted from the full indexed text of https://mytower.app/help/ultimate-weapons. The indexed text does not expose anchor href attributes, so the exact href for most named links cannot yet be reconstructed. The current inventory is recorded in Help.md.
+
+| Measurement | Result |
+|---|---:|
+| Link/reference labels identified (including in-page references) | 22 |
+| Exact article anchor hrefs recovered | 0 |
+| Related MyTower URLs independently surfaced and tested | 3 |
+| Related URLs with indexed page content | 3 |
+| Direct-reader failures/empty extraction among those 3 | 3 |
+| Confirmed broken links | 0 |
+
+Related URLs surfaced:
+- https://mytower.app/data/battle-conditions?tab=tournament-heat — indexed Tournament Heat table; direct reader inaccessible.
+- https://mytower.app/uws/Chrono%20Field — indexed Chrono Field input table; page shell opened with zero readable lines.
+- https://mytower.app/uws/Poison%20Swamp — indexed Poison Swamp input table; direct reader inaccessible.
+
+These results describe the available reader/search index, not authoritative HTTP status. Do not classify the links as broken. Exact href extraction remains blocked pending rendered DOM/anchor metadata.
