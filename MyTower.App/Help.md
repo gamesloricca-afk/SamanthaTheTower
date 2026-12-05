@@ -462,3 +462,15 @@ The article specifically names these clamps:
 ### Provenance and interpretation boundary
 
 Source: https://mytower.app/help/ultimate-weapons (indexed page rechecked 2026-12-05). These are MyTower Help statements and examples, not independent official-game verification. The version-specific statement “since 29.1” must remain attached to the fresh-run readiness exception. Preserve the distinction between cooldown timer behavior, active duration, queued activation, and a weapon's in-run switch state.
+
+## Help landing-page copy checkpoint — 2026-12-05
+
+**Requested source:** https://mytower.app/help
+
+**Landing-page access result:** the exact /help landing route could not be opened by the available public text reader, and search indexing did not return its article catalogue. Therefore, the complete Help index, article count, and any links not independently surfaced are still unknown. No guessed article URLs or unobserved article contents have been added.
+
+**Accessible Help article rechecked:** https://mytower.app/help/ultimate-weapons (indexed page, returned 2026-12-05). Its content was compared against this document's existing Ultimate Weapons notes. The existing notes already retain the article's calculation order, named clamps, timer/activation rules, cooldown and duration exceptions, and source/version caveats. The current indexed source also exposes detailed sections for Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Golden Tower, Poison Swamp, Black Hole, Spotlight, weapon damage, Saboteur, perma/sync, Multiverse Nexus, switching, perk-granted weapons, UW perks, and Simulator testing. These sections are represented in the existing body where previously transcribed; this checkpoint does not assert that the inaccessible top-level Help catalogue has been fully copied.
+
+**Copy/coverage status:** existing detailed article notes retained and source rechecked; top-level Help catalogue NOT ENUMERATED; other Help articles NOT YET VERIFIED/COPIED. All article statements remain MyTower documentation claims, not independent official-game verification. Preserve the source's version qualifiers (including “since 29.1”), exceptions, terminology, and linkback attribution.
+
+**Next priority:** obtain the rendered /help index or its article links, enumerate the catalogue, then inspect and transcribe each article into this file or the appropriate topic document. Mark each article complete only after its source page is directly readable and its content has been compared against the retained notes.
