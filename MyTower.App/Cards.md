@@ -18,7 +18,7 @@ The inspected detail pages expose rarity, Mastery cost in stones, card effect de
 
 ## Star progression observed
 
-Across several inspected examples, the cumulative copy/gem progression shown is:
+Critical Chance's own cumulative progression is:
 
 | Star | Cumulative copies | Cumulative gems |
 |---:|---:|---:|
@@ -49,7 +49,7 @@ Source: https://mytower.app/cards/critical-chance
 - Skips 10 waves at a time for the first configured number of waves, or up to the player's highest wave.
 - A Boss spawns every wave during the effect.
 - During Intro Sprint: no coins are earned, no modules or shards drop, Guardian does not fetch, and elites drop 20% of their cells; cash is earned normally.
-- Star values: 20, 30, 40, 50, 60, 80, 100 for 1★–7★.
+- Star values: 20, 30, 40, 50, 60, 80, 100 for 1★–7★. Cumulative copies: 1, 4, 9, 17, 29, 49, 81. Cumulative gems: 20, 80, 180, 340, 580, 980, 1,620.
 - Mastery: Warp Speed; levels 0–9 show 1.8, 3.6, 5.4, 7.2, 9, 10.8, 12.6, 14.4, 16.2, and 18.
 
 Source: https://mytower.app/cards/intro-sprint
