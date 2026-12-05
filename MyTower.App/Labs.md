@@ -505,6 +505,8 @@ Source: https://mytower.app/labs/Shatter%20Shards
 
 Source: https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time
 
+**Cross-reference:** See [Bots.md](Bots.md) for how this MyTower research track compares with Tower Hub's Tier Guide and TheTowerSDK 0.14.1 metadata. The final displayed value here is `13.00`; this table does not label that value with a time unit. Do not silently restate it as seconds solely from the numeric table.
+
 **Batch extraction count:** 35 level rows and 426 displayed table fields across seven distinct lab pages. Thunder Bot Linger Time is 20 levels; the other six pages are fully captured at their displayed maxima.
 
 
