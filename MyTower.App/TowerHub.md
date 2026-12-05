@@ -196,3 +196,22 @@ Keep this guide's +13 s Thunder linger statement distinct from SDK's catalog met
 ### Source disagreement / caution
 
 Tower Hub's tier guide includes strategic judgments (for example, discouraging Flame Bot Burn Stack in some farming/devo contexts) and cooldown synchronization advice. Those statements are conditional recommendations, not universal mechanics. Retain them as community guidance with source and context; do not convert them into VERIFIED claims.
+
+
+## Bot detail-page inventory — 2026-12-05
+
+Beyond the overview table, Tower Hub exposes individual pages for all five Bots:
+
+| Bot page | Route | Last-verified date displayed by opened page | Key page coverage |
+|---|---|---|---|
+| Golden Bot | [/wiki/bot/golden-bot](https://www.tower-hub.com/wiki/bot/golden-bot) | 2026-07-29 | Four medal tracks; Cooldown and Duration labs; sync warning |
+| Amplify Bot | [/wiki/bot/amplify-bot](https://www.tower-hub.com/wiki/bot/amplify-bot) | 2026-07-29 | Four medal tracks; Cooldown and Duration labs; sync warning |
+| Thunder Bot | [/wiki/bot/thunder-bot](https://www.tower-hub.com/wiki/bot/thunder-bot) | 2026-07-29 | Four medal tracks; Cooldown and Linger Time labs; enemy-category caveat |
+| Flame Bot | [/wiki/bot/flame-bot](https://www.tower-hub.com/wiki/bot/flame-bot) | Search-indexed page; direct open not available in this pass | Four medal tracks; Cooldown and Burn Stack labs; Damage Reduction interpretation |
+| Bot Bot | [/wiki/bot/bot-bot](https://www.tower-hub.com/wiki/bot/bot-bot) | 2026-07-29 | Four medal tracks; Cooldown and Duration labs; page has stale/internally inconsistent track descriptions |
+
+**Important Bot Bot provenance conflict:** the individual page states 25 m base Range with 18 levels and describes a 30-level Bonus track, while its own visible Bonus rows increase by 0.05 (not 0.5). The overview medal total is 44,440. The pinned TheTowerSDK 0.14.1 catalog instead declares 20 m base Range / 20 levels and 19 Bonus levels to 2.00×; those caps and the overview medal total agree with each other. Keep the dedicated-page values as a preserved older source conflict rather than silently replacing them. Full reconciliation is in [Bots.md](Bots.md).
+
+**Thunder enemy interaction also has a versioned wording difference:** the opened older detail page says stun and linger are 50% effective against Bosses and Elites; the newer search-indexed v29.1.2 result says Bosses, Elites and Fleets are not stunned, move at half speed inside the field, and receive linger at 25% strength after leaving. Do not merge these descriptions without matching the game version.
+
+The detailed Bot page summaries and the medal strategy are retained in [Bots.md](Bots.md). Tower Hub is an unofficial fan project; these pages are supporting community evidence, not official confirmation.
