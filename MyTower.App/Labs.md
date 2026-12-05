@@ -176,3 +176,41 @@ The Lab Damage Path says Berserker Mastery is treated as always active for its p
 Sources:
 - https://mytower.app/labs/Berserker%20Mastery
 - https://mytower.app/paths/lab-damage
+
+
+## Death Wave Cells Bonus — complete indexed level table snapshot
+
+**Direct route:** https://mytower.app/labs/Death%20Wave%20Cells%20Bonus  
+**Source snapshot:** indexed page rechecked 2026-12-05. The page shows a 20-level lab. The table below transcribes five numeric fields per level (level, multiplier, per-level coin cost, cumulative coin cost, per-level gem cost): 100 displayed data points. Values are MyTower page output, not a universal cost formula or official-game verification.
+
+| Level | Value | Coins | Total coins | Gems |
+|---:|---:|---:|---:|---:|
+| 1 | 1.10 | 1.00B | 1.00B | 476 |
+| 2 | 1.20 | 1.50B | 2.50B | 530 |
+| 3 | 1.30 | 2.25B | 4.75B | 591 |
+| 4 | 1.40 | 3.38B | 8.13B | 659 |
+| 5 | 1.50 | 5.06B | 13.19B | 735 |
+| 6 | 1.60 | 7.59B | 20.78B | 821 |
+| 7 | 1.70 | 11.39B | 32.17B | 916 |
+| 8 | 1.80 | 17.09B | 49.26B | 1,019 |
+| 9 | 1.90 | 25.63B | 74.89B | 1,114 |
+| 10 | 2.00 | 38.44B | 113.33B | 1,221 |
+| 11 | 2.10 | 57.67B | 171.00B | 1,340 |
+| 12 | 2.20 | 86.50B | 257.50B | 1,474 |
+| 13 | 2.30 | 129.75B | 387.25B | 1,624 |
+| 14 | 2.40 | 194.62B | 581.87B | 1,792 |
+| 15 | 2.50 | 291.93B | 873.80B | 1,980 |
+| 16 | 2.60 | 437.89B | 1.31T | 2,191 |
+| 17 | 2.70 | 656.84B | 1.97T | 2,427 |
+| 18 | 2.80 | 985.26B | 2.95T | 2,691 |
+| 19 | 2.90 | 1.48T | 4.43T | 2,987 |
+| 20 | 3.00 | 2.22T | 6.65T | 3,319 |
+
+### Displayed max summary and input context
+
+- Maximum value: 3.00 at level 20.
+- Remaining to max in the captured default state: 6.65T coins, 233 days 12 hours 4 minutes 33 seconds, and 29,907 gems.
+- The page exposed controls for speedup, lab speed, relic bonus %, lab discount, and Gold Boxes; the captured table is one displayed input state.
+- The source page's total-time and gem figures must not be generalized to another account or settings state.
+- This is the Cells Bonus lab's displayed progression. Do not conflate it with Death Wave Damage Amplifier, Armor Stripping, Health, or Coin Bonus labs.
+
