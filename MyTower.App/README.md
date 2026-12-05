@@ -281,3 +281,18 @@ Completed this pass in the active Workshop document:
 **Implementation:** Workshop.md was updated with source provenance, sample reconciliation, mismatch classifications, TIDAK DAPAT DIAKSES routes, and remaining gaps. No source data was silently replaced, and no canonical GKB claim was published.
 
 **Next action within this same file:** obtain readable MyTower page/export evidence for the blocked routes; verify the Health + and Free Utility Upgrade cap context; then extend the comparison across the remaining base Workshop and all 18 Enhancements. Do not move to the next topic file until this review is complete.
+
+
+## Workshop revalidation correction — 2026-12-05
+
+This checkpoint supersedes the provisional conflict summary in the preceding Workshop checkpoint.
+
+- **Free Utility Upgrade:** the full MyTower indexed table now exposes levels 0–99 and totals 4.05M coins / 506.57K cash. This agrees with Tower Hub's 99 purchased levels and the SDK base table's 100 rows (base row + 99 purchases). The earlier “MyTower maximum 56” note was an incorrect interpretation and is withdrawn.
+- **Health + / enhancement caps:** MyTower and the newer Tower Hub v29.0.5 search extract show 600. The SDK auxiliary `enhancement-costs.json` also has 600 costs, but SDK 0.14.1 runtime `costs.ts` and `enhancement-ladders.test.ts` still pin 400. Tower Hub's opened HTML is an older 2026-07-29 snapshot and still says 400. Preserve this as a source-version/data-layer conflict.
+- **Free Upgrades +:** MyTower and SDK auxiliary JSON show 150; SDK runtime/test says 100; Tower Hub newer v29 indexed extract says 150 while its opened older HTML says 100.
+- The same SDK runtime/test and older Tower Hub HTML are stale relative to the newer v29 cap data for Attack Speed (100 vs 75), Orb Size (250 vs 200), Coin Bonus and Cells/Kill (300 vs 200), and the twelve standard ladders (600 vs 400). Enemy Level Skips remains 60.
+- **Base Free Utility Upgrade** is distinct from **Free Upgrades + enhancement**. The former has 99 purchases; the latter is an enhancement ladder.
+
+Updated in `Workshop.md` with source-by-source evidence, index/runtime distinctions, and corrected reconciliation. No SDK source, GRE source, or canonical GKB file was modified. Direct MyTower route opening remains **TIDAK DAPAT DIAKSES** where indicated; readable search-index extracts are separately labelled. Status remains **PARTIALLY RECONCILED — NOT COMPLETE**.
+
+**Next action:** continue checking the remaining individual MyTower base-upgrade and 18 enhancement routes against the pinned SDK data and the latest Tower Hub pages before moving to the next file.
