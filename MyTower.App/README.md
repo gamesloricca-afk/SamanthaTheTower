@@ -94,3 +94,8 @@ No new folder or branch was created. Changes remain on TestAccount.
 The current indexed Ultimate Weapons Help page was reopened and a further 22+ distinct mechanics details were added to Help.md and UltimateWeapons.md. This pass expands the reference with weapon trigger/target rules, projectile behavior, tagging and damage-pool rules, mine persistence, kill eligibility, poison lifetime, capture exclusions, Spotlight coverage geometry, MVN cooldown offsets, switch behavior, and perk-granted UW limitations.
 
 The findings are third-party MyTower Help statements. They are preserved as external-unverified documentation claims and are not treated as independently verified game mechanics. No folder or branch was added; existing files on TestAccount were updated in place.
+
+
+## Standard Bot progression recheck — 2026-12-05
+
+Bots.md now includes intermediate Standard-mode checkpoints for Golden Bot and Thunder Bot (Duration, Cooldown, Bonus/Linger, Range, and Estimated coverage), in addition to the previously captured initial and maximum values. The indexed tables show distinct level caps by track and a visible per-level medal-cost sequence. Plus-mode numeric rows and the Estimated coverage calculation remain unverified; no Plus values were inferred from Standard.
