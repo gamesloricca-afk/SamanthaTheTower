@@ -317,3 +317,52 @@ Source: https://mytower.app/labs/Energy%20Net%20Mastery. This is the page's conf
 Source: https://mytower.app/labs/Berserker%20Mastery. This is the page's configurable cost/time snapshot, not a universal formula or official-game verification.
 
 **Extraction count:** 3 pages × 9 levels × 13 displayed fields = **351 numeric/table field entries**. Dashes are source-rendered missing next-level values, not zeros. Time and coin-per-hour columns depend on the indexed default input state; do not reuse them as invariant game mechanics.
+
+
+## Further Mastery lab tables — two more complete snapshots
+
+
+### Range Mastery — complete indexed 9-level snapshot
+
+**Route:** https://mytower.app/labs/Range%20Mastery  
+**Page state:** default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. All nine displayed levels are retained. Each row has 13 fields, including next-level coins/hour.
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 1.40 | 1.10q | 1.10q | 48.90q | 2.20T | 2.60T | 20 days, 20h | 20 days, 20h | 1 year, 176 days, 16h | 2,534 | 2,534 | 50,576 |
+| 2 | 1.60 | 1.30q | 2.40q | 47.60q | 1.73T | 2.67T | 31 days, 6h | 52 days, 2h | 1 year, 145 days, 10h | 3,643 | 6,177 | 46,933 |
+| 3 | 1.80 | 2.00q | 4.40q | 45.60q | 2.00T | 3.40T | 41 days, 16h | 93 days, 18h | 1 year, 103 days, 18h | 4,416 | 10,593 | 42,517 |
+| 4 | 2.00 | 3.40q | 7.80q | 42.20q | 2.72T | 4.48T | 52 days, 2h | 145 days, 20h | 1 year, 51 days, 16h | 5,188 | 15,781 | 37,329 |
+| 5 | 2.20 | 5.60q | 13.40q | 36.60q | 3.73T | 5.13T | 62 days, 12h | 208 days, 8h | 354 days, 4h | 5,961 | 21,742 | 31,368 |
+| 6 | 2.40 | 7.70q | 21.10q | 28.90q | 4.40T | 5.20T | 72 days, 22h | 281 days, 6h | 281 days, 6h | 6,733 | 28,475 | 24,635 |
+| 7 | 2.60 | 9.10q | 30.20q | 19.80q | 4.55T | 4.90T | 83 days, 8h | 364 days, 14h | 197 days, 22h | 7,506 | 35,981 | 17,129 |
+| 8 | 2.80 | 9.80q | 40.00q | 10.00q | 4.36T | 4.44T | 93 days, 18h | 1 year, 93 days, 8h | 104 days, 4h | 8,237 | 44,218 | 8,892 |
+| 9 | 3.00 | 10.00q | 50.00q | 0 | 4.00T | — | 104 days, 4h | 1 year, 197 days, 12h | 0s | 8,892 | 53,110 | 0 |
+
+**Extraction count:** 117 displayed field entries. These cost/time/throughput values are configurable page snapshots, not universal formulas or official-game verification.
+
+Source: https://mytower.app/labs/Range%20Mastery
+
+
+
+### Demon Mode Mastery — complete indexed 9-level snapshot
+
+**Route:** https://mytower.app/labs/Demon%20Mode%20Mastery  
+**Page state:** default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. All nine displayed levels are retained. Each row has 12 displayed fields; the page excerpt does not show a next-level coins/hour column.
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 2.00 | 1.10q | 1.10q | 48.90q | 2.20T | 20 days, 20h | 20 days, 20h | 1 year, 176 days, 16h | 2,534 | 2,534 | 50,576 |
+| 2 | 2.50 | 1.30q | 2.40q | 47.60q | 1.73T | 31 days, 6h | 52 days, 2h | 1 year, 145 days, 10h | 3,643 | 6,177 | 46,933 |
+| 3 | 3.00 | 2.00q | 4.40q | 45.60q | 2.00T | 41 days, 16h | 93 days, 18h | 1 year, 103 days, 18h | 4,416 | 10,593 | 42,517 |
+| 4 | 3.50 | 3.40q | 7.80q | 42.20q | 2.72T | 52 days, 2h | 145 days, 20h | 1 year, 51 days, 16h | 5,188 | 15,781 | 37,329 |
+| 5 | 4.00 | 5.60q | 13.40q | 36.60q | 3.73T | 62 days, 12h | 208 days, 8h | 354 days, 4h | 5,961 | 21,742 | 31,368 |
+| 6 | 4.50 | 7.70q | 21.10q | 28.90q | 4.40T | 72 days, 22h | 281 days, 6h | 281 days, 6h | 6,733 | 28,475 | 24,635 |
+| 7 | 5.00 | 9.10q | 30.20q | 19.80q | 4.55T | 83 days, 8h | 364 days, 14h | 197 days, 22h | 7,506 | 35,981 | 17,129 |
+| 8 | 5.50 | 9.80q | 40.00q | 10.00q | 4.36T | 93 days, 18h | 1 year, 93 days, 8h | 104 days, 4h | 8,237 | 44,218 | 8,892 |
+| 9 | 6.00 | 10.00q | 50.00q | 0 | 4.00T | 104 days, 4h | 1 year, 197 days, 12h | 0s | 8,892 | 53,110 | 0 |
+
+**Extraction count:** 108 displayed field entries. These cost/time/throughput values are configurable page snapshots, not universal formulas or official-game verification.
+
+Source: https://mytower.app/labs/Demon%20Mode%20Mastery
+
