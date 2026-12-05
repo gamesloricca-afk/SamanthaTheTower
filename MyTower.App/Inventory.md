@@ -403,3 +403,12 @@ The indexed page is a third-party data snapshot. These rows are not independentl
 | /labs/Death%20Wave%20Cells%20Bonus | Death Wave lab | Indexed 20-level table inspected; full level/value/coin/gem snapshot recorded in Labs.md |
 
 Source: https://mytower.app/labs/Death%20Wave%20Cells%20Bonus. The captured table is an input-dependent MyTower snapshot; other Death Wave lab routes remain separate and are not inferred from this page.
+
+
+### Additional lab route — Spotlight Coin Bonus
+
+| Route | Type | Status |
+|---|---|---|
+| /labs/Spotlight%20Coin%20Bonus | Ultimate Weapon lab | Indexed 20-level table inspected; full level/value/coin/gem snapshot recorded in Labs.md |
+
+Source: https://mytower.app/labs/Spotlight%20Coin%20Bonus. The displayed cost/time totals are input-dependent page snapshots; do not generalize them to other labs.
