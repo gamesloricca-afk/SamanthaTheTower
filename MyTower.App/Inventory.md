@@ -550,3 +550,14 @@ These results describe the available reader/search index, not authoritative HTTP
 | https://mytower.app/cards/wave-accelerator | Separate card detail page indexed | Existing Cards.md sample; not Builds Help evidence |
 
 The card-detail results are distinct routes and must not be substituted for the requested Help section. No new section text or anchor hrefs were recovered. The reader/search limitation does not establish that the Builds page is broken.
+
+
+## Bot route recheck — 2026-12-05
+
+| Candidate route | Direct-reader result | Coverage |
+|---|---|---|
+| /bots/Flame%20Bot | Access error | NOT EXTRACTED; do not infer route is broken |
+| /bots/Amplify%20Bot | Access error | NOT EXTRACTED; do not infer route is broken |
+| /bots/Bot%20Bot | Access error | NOT EXTRACTED; do not infer route is broken |
+
+The SDK 0.14.1 bot catalog was independently inspected at its pinned commit and transcribed to Bots.md / TheTowerSDK.md. It fills the SDK-side stat/Bot+ reference gap but does not substitute for direct MyTower page inspection. Tower Hub's Thunder Bot linger lab claim (+13 s) and SDK's metadata (+20) remain distinct pending versioned in-game verification.
