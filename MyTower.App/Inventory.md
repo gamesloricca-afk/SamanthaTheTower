@@ -489,16 +489,5 @@ The current Labs.md milestone contains 25 distinct tables with all source-displa
 | /labs/Shatter%20Shards | Complete 5-level table |
 | /labs/Thunder%20Bot%20-%20Linger%20Time | Complete 20-level table |
 
-**External cross-reference tables (7):**
+**MyTower-only coverage:** the direct tables above are the currently retained page snapshots. The first-party discovery list in [LabIndex.md](LabIndex.md) contains 230 unique names surfaced by MyTower's Lab EHP path; individual page tables beyond the retained snapshots remain to be opened and verified. The Enemy Health Level Skip page is currently only a partial 5/20-row extract.
 
-| Lab | Source / provenance | Status |
-|---|---|---|
-| Swamp Stun Chance | TheTowerSDK-generated wiki; game data v29.2.0 | Complete 30-level table |
-| Swamp Stun Time | TheTowerSDK-generated wiki; game data v29.2.0 | Complete 30-level table |
-| Garlic Thorns | Tower Hub | Complete 10-level table |
-| First Perk Choice | Tower Hub | Complete 1-level table |
-| Unlock Perks | Tower Hub | Complete 1-level table |
-| Improve Trade-Off Perks | Tower Hub | Complete 10-level table |
-| Cash Mastery | Tower Companion | Complete 9-level value/cost table; source does not provide research time |
-
-MyTower cost/time/gem outputs are input-dependent page snapshots. The external cross-reference tables are not labelled as MyTower data or merged with its snapshots. This milestone covers 25 selected labs, not the entire in-game lab catalogue.
