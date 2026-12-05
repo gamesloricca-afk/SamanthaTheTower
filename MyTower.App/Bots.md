@@ -60,7 +60,7 @@ These are observations about MyTower's interface, not claims about the underlyin
 
 ## Gaps
 
-- Other Bot detail routes have not been enumerated.
+- MyTower direct detail tables for Flame Bot, Amplify Bot and Bot Bot remain NOT EXTRACTED; Tower Hub detail pages are supplemental and do not substitute for MyTower captures.
 - Golden Bot and Thunder Bot Plus tables have not been extracted.
 - The full level ranges, max values, and cumulative medal totals have not been captured.
 - Flame Bot and Amplify Bot detail pages need direct inspection.
@@ -325,3 +325,59 @@ These are MyTower-displayed lab tables, not official-game verification. Coin/tim
 | Bot Bot | Direct detail route not extracted | MyTower Lab EHP / Lab Damage references; Tower Hub comparison; SDK catalog |
 
 A direct-reader access error is a capture limitation, not proof that a route is absent or broken. Keep the missing MyTower Standard/Plus tables marked NOT EXTRACTED until the page contents can be inspected.
+
+
+## Tower Hub — dedicated Bot detail pages (source-specific snapshot, 2026-12-05)
+
+Tower Hub exposes individual pages for all five Bots. The pages are unofficial community references; their displayed verification dates and internal consistency matter. The detail pages inspected here show a last-verified date of 2026-07-29 (the search-indexed Amplify result separately surfaced 2026-11-01). These are Tower Hub records, not MyTower captures or official-game confirmation.
+
+| Bot | Upgrade tracks and Tower Hub endpoints | Medal total | Bot labs / milestone unlocks |
+|---|---|---:|---|
+| Golden | Duration 20→35 s (30 × +0.5); Cooldown 120→75 s (15 × −3); Bonus 2×→8× (30 × +0.2); Range 20→60 m (20 × +2) | 56,100 | Cooldown T5 W80; Duration T10 W50 |
+| Amplify | Duration 20→35 s (30 × +0.5); Cooldown 120→75 s (15 × −3); Bonus 3.5×→15.5× (30 × +0.4); Range 25→61 m (18 × +2) | 54,420 | Cooldown T5 W90; Duration T10 W50 |
+| Thunder | Stun Duration 5→15 s (20 × +0.5); Cooldown 120→75 s (15 × −3); Linger 20→80% (20 × +3 percentage points); Range 25→70 m (15 × +3) | 30,600 | Cooldown T5 W70; Linger Time T10 W60; Linger duration 3.5→13.0 s across 20 lab levels |
+| Flame | Damage Reduction 20→95% (25 × +3 percentage points); Cooldown 75→30 s (15 × −3); Damage 50×→290× (30 × +8×); Range 30→90 m (15 × +4) | 46,300 | Cooldown T5 W60; Burn Stack T10 W50 |
+| Bot Bot | Detail page says Duration 20→35 s (30 × +0.5); Cooldown 120→75 s (15 × −3); Bonus starts 1.05×; Range 25→61 m (18 × +2) | Overview: 44,440 | Cooldown and Duration T6 W90 |
+
+Dedicated pages:
+- [Golden Bot](https://www.tower-hub.com/wiki/bot/golden-bot)
+- [Amplify Bot](https://www.tower-hub.com/wiki/bot/amplify-bot)
+- [Thunder Bot](https://www.tower-hub.com/wiki/bot/thunder-bot)
+- [Flame Bot](https://www.tower-hub.com/wiki/bot/flame-bot)
+- [Bot Bot](https://www.tower-hub.com/wiki/bot/bot-bot)
+- [All Bots overview](https://www.tower-hub.com/wiki/bot)
+
+### Detail-page mechanics worth preserving
+
+- **Flame Bot:** Tower Hub describes Damage Reduction as separate from Defense %, outside the 98% Defense % cap, and applied after Defense Absolute. Burn Stack adds one stack per hit at each lab level; the page says stacks cap at 10, level 1 needs 10 hits to cap, and level 5 needs 2 hits. This is Tower Hub's mechanic description, not a verified MyTower or SDK statement.
+- **Thunder Bot:** the older detail page says stun and linger are 50% effective against Bosses and Elites. A newer search-indexed page labelled v29.1.2 instead says Bosses, Elites and Fleets are never stunned; while inside range they move at half speed and post-field linger slow works at 25% strength. Preserve these as versioned/source variants until the exact game version is independently checked.
+- **Golden Bot:** the page warns that cooldown lab levels permanently change possible sync points with Golden Tower, Black Hole and Death Wave; lab research is not medal-respeccable. It gives T5 W80 for Cooldown and T10 W50 for Duration.
+- **Amplify Bot:** the page identifies its cooldown lab at T5 W90 and duration lab at T10 W50; it also flags cooldown research as a synchronization trade-off.
+- **Bot Bot:** the page describes it as a support multiplier that only benefits other Bots inside its radius; its two labs are listed at T6 W90.
+
+### Bot Bot source conflict — do not normalize silently
+
+The Bot Bot dedicated page is internally inconsistent and differs from the pinned SDK catalog:
+
+| Field | Tower Hub Bot Bot detail page (last verified 2026-07-29) | TheTowerSDK 0.14.1 catalog | Assessment |
+|---|---|---|---|
+| Base Range | 25 m | 20 m | Conflict |
+| Range levels / max | 18 levels / 61 m | 20 levels / 60 m | Conflict |
+| Bonus progression | Narrative says 30 levels and +0.5; its visible cost table starts 1.05, 1.10, 1.15… (i.e. +0.05 per row) | 19 levels / +0.05 / 2.00× max | Tower Hub narrative appears inconsistent with its own row values; SDK's 19-level endpoint is consistent with 1.05→2.00 by +0.05 |
+| Duration | 30 levels, 20→35 s | 30 levels, 20→35 s | Agreement |
+| Cooldown | 15 levels, 120→75 s | 15 levels, 120→75 s | Agreement |
+
+The Tower Hub all-Bots overview reports Bot Bot costs **44,440 medals**, which agrees with the SDK catalog's 19-level Bonus and 20-level Range tracks, not the dedicated page's 30-level Bonus and 18-level Range descriptions. The dedicated page's own medal-cost total is therefore not a reliable basis to revise the SDK-derived track caps. Keep the older page text as a preserved source conflict; do not rewrite it as though it said 19/20.
+
+### Medal strategy and model limitations
+
+Tower Hub's [Medals Guide](https://www.tower-hub.com/wiki/guide/medals-guide) recommends Golden first (Range/Bonus before Cooldown), Amplify next (Range then Bonus), then Thunder, with Flame later. Its [Golden Bot upgrade-path analysis](https://www.tower-hub.com/wiki/guide/golden-bot-upgrade-path) recommends beginning a Bot Bot investment block around 45k–55k medals depending on extra Bot Range, and matching Bot Bot Cooldown to Golden Bot. This is community strategy based on its own model and a limited account test, not a universal objective claim; preserve it as SENTIMENT / strategy guidance, not as a mechanic.
+
+Tower Hub's [Events page](https://www.tower-hub.com/wiki/system/events) says Bot+ requires all five Bots, costs 1,250 stones to unlock each ability, and then uses medals for upgrades. This agrees with the SDK's separate Bot+ track framing. Do not combine Bot+ stone unlock cost with base Bot medal totals.
+
+### Relationship to existing MyTower and SDK sections
+
+- MyTower Standard snapshots for Golden and Thunder remain in the earlier sections above. MyTower Plus numeric tables are still NOT EXTRACTED.
+- Tower Hub dedicated pages supplement the base-stat summary; they do not fill MyTower Standard/Plus table gaps.
+- TheTowerSDK 0.14.1 tables below remain pinned software-catalog data. Tower Hub's older Bot Bot detail text is not grounds to alter SDK values.
+- No Bot has been promoted to official-game VERIFIED status by these community sources.
