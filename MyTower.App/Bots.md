@@ -207,3 +207,74 @@ Source: [Tower Hub — Bots](https://www.tower-hub.com/wiki/bot). Its unlock-cos
 Cross-check: the Tower Hub max-medal totals for Golden Bot (56,100) and Thunder Bot (30,600) match the corresponding MyTower Standard page totals recorded above. This is a numeric agreement between two community tools, not official-game verification. Amplify Bot, Flame Bot and Bot Bot remain Tower Hub-only in this reference set; their MyTower direct pages are still open. Keep Thunder Bot Standard/Linger and Titan Shock Bot+ as distinct tracks.
 
 See [TowerHub.md](TowerHub.md) for source context and [TheTowerSDK.md](TheTowerSDK.md) for pinned SDK data surfaces.
+
+
+## TheTowerSDK bot progression reference — pinned 0.14.1 data
+
+**Source:** TheTowerSDK `src/data/bots/data.ts` at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. This is a version-pinned software catalog of stat ladders and cost arrays, not an independent observation of current in-game behavior. Values below are SDK catalog definitions; do not overwrite the MyTower or Tower Hub snapshots above.
+
+### Base bot stat definitions
+
+| Bot | Stat | Level 0 | Per level | Max level | SDK max |
+|---|---|---:|---:|---:|---:|
+| Flame | Damage Reduction | 20% | +3 percentage points | 25 | 95% |
+| Flame | Cooldown | 75 s | −3 s | 15 | 30 s |
+| Flame | Damage | 50× | +8× | 30 | 290× |
+| Flame | Range | 30 m | +4 m | 15 | 90 m |
+| Thunder | Duration | 5 s | +0.5 s | 20 | 15 s |
+| Thunder | Cooldown | 120 s | −3 s | 15 | 75 s |
+| Thunder | Linger | 20% | +3 percentage points | 20 | 80% |
+| Thunder | Range | 25 m | +3 m | 15 | 70 m |
+| Golden | Duration | 20 s | +0.5 s | 30 | 35 s |
+| Golden | Cooldown | 120 s | −3 s | 15 | 75 s |
+| Golden | Bonus | 2× | +0.2× | 30 | 8× |
+| Golden | Range | 20 m | +2 m | 20 | 60 m |
+| Amplify | Duration | 20 s | +0.5 s | 30 | 35 s |
+| Amplify | Cooldown | 120 s | −3 s | 15 | 75 s |
+| Amplify | Bonus | 3.5× | +0.4× | 30 | 15.5× |
+| Amplify | Range | 25 m | +2 m | 18 | 61 m |
+| Bot Bot | Duration | 20 s | +0.5 s | 30 | 35 s |
+| Bot Bot | Cooldown | 120 s | −3 s | 15 | 75 s |
+| Bot Bot | Bonus | 1.05× | +0.05× | 19 | 2× |
+| Bot Bot | Range | 20 m | +2 m | 20 | 60 m |
+
+The SDK defines a shared base medal ladder `[0, 100, 140, 180, ...]` through level 30, but each stat has its own maximum. A shared cost array length is **not** the same as a stat's purchasable level cap. Flame Bot has a fixed 3-second duration in the SDK and no Duration stat or Duration lab.
+
+### Bot+ progression catalog
+
+| Bot | Bot+ stat | Level 0 | Per level | Max level | SDK max | Unlock cost |
+|---|---|---:|---:|---:|---:|---:|
+| Flame | Wildfire | 1.5× | +0.1× | 20 | 3.5× | 1,250 stones |
+| Thunder | Titan Shock | 5% | +1 percentage point | 20 | 25% | 1,250 stones |
+| Golden | Bonus Cell | 1.25× | +0.05× | 25 | 2.5× | 1,250 stones |
+| Amplify | Echoing Shot | 3× | +1× | 9 | 12× | 1,250 stones |
+| Bot Bot | Maximum Power | 1.25× | +0.05× | 20 | 2.25× | 1,250 stones |
+
+Plus costs use a shared sequence for most bots; Amplify Bot Echoing Shot is an exception with 100 + 200 per subsequent level. Bot+ is a stone unlock/upgrade track, not the medal-funded base Bot track. The SDK also defines Bot synchronicity unlock at 1,500 stones and additional slot costs separately.
+
+### Bot research tracks declared by SDK
+
+| Bot | Research | Max level | Total adjustment shown by SDK |
+|---|---|---:|---:|
+| Flame | Cooldown | 25 | −25 s |
+| Flame | Burn Stack | 5 | +5 |
+| Thunder | Cooldown | 25 | −25 s |
+| Thunder | Linger Time | 20 | +20 |
+| Golden | Duration | 20 | +10 s |
+| Golden | Cooldown | 25 | −25 s |
+| Amplify | Duration | 20 | +10 s |
+| Amplify | Cooldown | 25 | −25 s |
+| Bot Bot | Duration | 20 | +10 s |
+| Bot Bot | Cooldown | 25 | −25 s |
+
+### Cross-source reconciliation notes
+
+- Tower Hub's Golden Bot and Thunder Bot base endpoints and total medal costs agree with the MyTower snapshots already recorded above.
+- SDK base endpoints for Amplify (15.5×), Flame damage reduction (95%), Bot Bot (2×) and Thunder Linger (80%) align with the Tower Hub comparison table's stated endpoints. This is a cross-source agreement among third-party/community-derived references, not official verification.
+- Tower Hub's five-bot comparison describes Thunder's 20%→80% as linger slow; do not confuse this with Thunder Bot+ Titan Shock (5%→25%) in SDK.
+- SDK's Bot+ values are not present in the captured Tower Hub/MyTower base tables. Preserve them as separate Bot+ records.
+- SDK describes Flame's base stat named `Damage` as 50×→290×; its own comment cautions this relates to the Bot+ Enflamed amplification duration in practice. Do not relabel it as ordinary burn DPS without source support.
+
+Source file links at pinned SDK commit:
+- https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts
+- https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/types.ts
