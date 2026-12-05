@@ -278,3 +278,22 @@ A further indexed-page pass surfaced the following MyTower routes and interface 
 The new pages improve coverage but do not close the site inventory. The category landing pages still have not yielded a complete route manifest; many dynamically generated Workshop/Lab/Card/UW/Bot/Module/Data routes remain unenumerated. Interactive tabs, save-specific states, and complete tables require separate direct inspection.
 
 Sources: direct MyTower page results linked in Tools.md, Farm.md, Paths.md, Workshop.md, Labs.md, and Bots.md.
+
+
+## Expanded Data and Bot table recheck — 2026-12-05
+
+### Direct Data pages
+
+- **/data/elite-spawns** — the indexed page exposes separate Single Spawn and Double Spawn percentage columns, tier cell ranges T1–T24, and threshold waves for each tier. See Data.md for selected threshold rows and the interpretation limits.
+- **/data/battle-conditions?tab=tournament-heat** — the indexed table exposes Start and Heat 20–1,000 columns and 17 condition rows, including resistances, enemy speed/attack speed, More Enemies, Energy Shields Down, Death Defy Down, Protector/Tank/Boss/Basic/Fast/Ranged Ultimates. See Data.md for condition units and source caveats.
+
+The complete Data route list remains unavailable. Fleet drop-rate and milestone pages are still community-discovery leads, not directly inspected route pages.
+
+### Bot table expansion
+
+- **Golden Bot — Standard:** all four track maximums and the displayed combined 56,100-medal total are now recorded in Bots.md.
+- **Thunder Bot — Standard:** all four track maximums and the displayed combined 30,600-medal total are now recorded in Bots.md.
+- Both pages expose Standard/Plus selection. The current indexed captures returned Standard rows only; Plus values remain unextracted.
+- Estimated coverage is a displayed derived column. Its algorithm is not exposed by the inspected page output.
+
+The inventory file formatting was normalized in this pass; duplicated route rows and literal escaped line-break artifacts were cleaned up. This is a documentation cleanup, not a change to the MyTower source.
