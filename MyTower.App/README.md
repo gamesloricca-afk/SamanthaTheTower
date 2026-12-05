@@ -132,3 +132,10 @@ Source: https://mytower.app/labs/Death%20Wave%20Cells%20Bonus
 Labs.md now records the directly indexed 20-level Spotlight Coin Bonus table: level, multiplier value, per-level and cumulative coin costs, and per-level gem costs (100 displayed numeric data points across five fields), together with the page's remaining-to-max summary and input-state caveat. The Help article's separate effect description is also distinguished from the cost table.
 
 Source: https://mytower.app/labs/Spotlight%20Coin%20Bonus
+
+
+## Ultimate Weapon numeric reference — 2026-12-05
+
+UltimateWeapons.md adds a 100-datapoint numeric appendix from MyTower Help: slot-based unlock and Plus-unlock costs with cumulative totals (45 fields), five stated mechanic endpoints for each of the nine weapons (45 fields), and 10 global operational values. Lab/Plus endpoints and base weapon values are explicitly distinguished; no missing per-level stone-cost rows are interpolated.
+
+Source: https://mytower.app/help/ultimate-weapons
