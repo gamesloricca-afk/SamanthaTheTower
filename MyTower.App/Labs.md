@@ -415,3 +415,94 @@ Source: https://mytower.app/labs/Generator%20Effect%20Bans
 Source: https://mytower.app/labs/More%20Round%20Stats
 
 **Extraction count for this batch:** 8 × 13 + 2 × 13 + 3 × 12 + 1 × 13 = **179 displayed field entries** across 14 level rows. Existing short summaries earlier in this file are retained as historical notes; these tables provide the complete indexed row-level snapshots.
+
+
+## Seven further complete lab tables — MyTower indexed snapshots
+
+All seven tables below were re-opened from MyTower's indexed pages. Their page state shows total speed 1× and Gold Box bonus 1.000×. Columns and rows are transcribed as displayed; no missing levels are extrapolated. Cost/time/gem figures remain third-party calculator snapshots.
+
+### Auto Pick Perks — complete 1-level table
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 1.00 | 100.00M | 100.00M | 0 | 837.29K | — | 4 days, 23h, 26m | 4 days, 23h, 26m | 0s | 718 | 718 | 0 |
+
+Source: https://mytower.app/labs/Auto%20Pick%20Perks
+
+### Energy Shield Extra Hit — complete 2-level table
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 1.00 | 40.00B | 40.00B | 850.00B | 144.01M | 11 days, 13h, 46m | 11 days, 13h, 46m | 32 days, 9h, 46m | 1,508 | 1,508 | 3,729 |
+| 2 | 2.00 | 850.00B | 890.00B | 0 | 1.09B | 32 days, 9h, 46m | 43 days, 23h, 32m | 0s | 3,729 | 5,237 | 0 |
+
+Source: https://mytower.app/labs/Energy%20Shield%20Extra%20Hit
+
+### Flame Bot — Burn Stack — complete 5-level table
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 3.00 | 43.00T | 43.00T | 524.07T | 39.27B | 45 days, 15h | 45 days, 15h | 261 days, 23h, 54m, 23s | 4,709 | 4,709 | 24,734 |
+| 2 | 4.00 | 64.50T | 107.50T | 459.57T | 51.22B | 52 days, 11h, 15m | 98 days, 2h, 15m | 209 days, 12h, 39m, 23s | 5,217 | 9,926 | 19,517 |
+| 3 | 5.00 | 96.75T | 204.25T | 362.82T | 66.81B | 60 days, 8h, 8m | 158 days, 10h, 23m, 14s | 149 days, 4h, 31m, 9s | 5,801 | 15,727 | 13,716 |
+| 4 | 6.00 | 145.13T | 349.38T | 217.69T | 87.15B | 69 days, 9h, 21m, 28s | 227 days, 19h, 44m, 42s | 79 days, 19h, 9m, 41s | 6,472 | 22,199 | 7,244 |
+| 5 | 7.00 | 217.69T | 567.07T | 0 | 113.67B | 79 days, 19h, 9m, 41s | 307 days, 14h, 54m, 23s | 0s | 7,244 | 29,443 | 0 |
+
+Source: https://mytower.app/labs/Flame%20Bot%20-%20Burn%20Stack
+
+### Light Speed Shots — complete 1-level table
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 1.00 | 3.00M | 3.00M | 0 | 150.13K | 19h, 59m | 19h, 59m | 0s | 136 | 136 | 0 |
+
+Source: https://mytower.app/labs/Light%20Speed%20Shots
+
+### Swamp Stun — complete 1-level table
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 1.00 | 700.00K | 700.00K | 0 | 35.03K | 19h, 59m | 19h, 59m | 0s | 136 | 136 | 0 |
+
+Source: https://mytower.app/labs/Swamp%20Stun
+
+### Shatter Shards — complete 5-level table
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 0.20 | 10.00T | 10.00T | 2.05q | 2.92B | 25.42B | 142 days, 14h, 13m, 19s | 142 days, 14h, 13m, 19s | 3 years, 235 days, 6h, 16m, 4s | 11,312 | 11,312 | 82,813 |
+| 2 | 0.40 | 87.00T | 97.00T | 1.97q | 18.96B | 49.95B | 191 days, 4h, 53m, 19s | 333 days, 19h, 6m, 38s | 3 years, 44 days, 1h, 22m, 45s | 14,373 | 25,685 | 68,440 |
+| 3 | 0.60 | 229.20T | 326.20T | 1.74q | 37.24B | 88.93B | 256 days, 10h, 58m, 35s | 1 year, 225 days, 6h, 5m, 13s | 2 years, 152 days, 14h, 24m, 10s | 18,481 | 44,166 | 49,959 |
+| 4 | 0.80 | 547.36T | 873.56T | 1.19q | 63.47B | 137.98B | 359 days, 8h, 9m, 7s | 2 years, 219 days, 14h, 14m, 20s | 1 year, 158 days, 6h, 15m, 3s | 24,959 | 69,125 | 25,000 |
+| 5 | 1.00 | 1.19q | 2.06q | 0 | 94.76B | — | 1 year, 158 days, 6h, 15m, 3s | 4 years, 12 days, 20h, 29m, 23s | 0s | 25,000 | 94,125 | 0 |
+
+Source: https://mytower.app/labs/Shatter%20Shards
+
+### Thunder Bot — Linger Time — complete 20-level table
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 3.50 | 100.00B | 100.00B | 664.74T | 500.00M | 8 days, 8h | 8 days, 8h | 2 years, 115 days, 8h, 42m, 25s | 1,148 | 1,148 | 83,410 |
+| 2 | 4.00 | 150.00B | 250.00B | 664.59T | 652.17M | 9 days, 14h | 17 days, 22h | 2 years, 105 days, 18h, 42m, 25s | 1,287 | 2,435 | 82,123 |
+| 3 | 4.50 | 225.00B | 475.00B | 664.36T | 850.66M | 11 days, 29m, 59s | 28 days, 22h, 29m, 59s | 2 years, 94 days, 18h, 12m, 26s | 1,446 | 3,881 | 80,677 |
+| 4 | 5.00 | 337.50B | 812.50B | 664.03T | 1.11B | 12 days, 16h, 10m, 29s | 41 days, 14h, 40m, 28s | 2 years, 82 days, 2h, 1m, 57s | 1,630 | 5,511 | 79,047 |
+| 5 | 5.50 | 506.25B | 1.32T | 663.52T | 1.45B | 14 days, 13h, 48m, 4s | 56 days, 4h, 28m, 32s | 2 years, 67 days, 12h, 13m, 53s | 1,840 | 7,351 | 77,207 |
+| 6 | 6.00 | 759.38B | 2.08T | 662.76T | 1.89B | 16 days, 18h, 16m, 16s | 72 days, 22h, 44m, 48s | 2 years, 50 days, 17h, 57m, 37s | 2,083 | 9,434 | 75,124 |
+| 7 | 6.50 | 1.14T | 3.22T | 661.62T | 2.46B | 19 days, 6h, 36m, 43s | 92 days, 5h, 21m, 31s | 2 years, 31 days, 11h, 20m, 54s | 2,361 | 11,795 | 72,763 |
+| 8 | 7.00 | 1.71T | 4.93T | 659.91T | 3.21B | 22 days, 4h, 13s | 114 days, 9h, 21m, 44s | 2 years, 9 days, 7h, 20m, 41s | 2,682 | 14,477 | 70,081 |
+| 9 | 7.50 | 2.56T | 7.49T | 657.35T | 4.18B | 25 days, 11h, 48m, 16s | 139 days, 21h, 10m | 1 year, 348 days, 19h, 32m, 25s | 3,051 | 17,528 | 67,030 |
+| 10 | 8.00 | 3.84T | 11.33T | 653.51T | 5.46B | 29 days, 7h, 34m, 30s | 169 days, 4h, 44m, 30s | 1 year, 319 days, 11h, 57m, 55s | 3,475 | 21,003 | 63,555 |
+| 11 | 8.50 | 5.77T | 17.10T | 647.74T | 7.13B | 33 days, 17h, 6m, 40s | 202 days, 21h, 51m, 10s | 1 year, 285 days, 18h, 51m, 15s | 3,826 | 24,829 | 59,729 |
+| 12 | 9.00 | 8.65T | 25.75T | 639.09T | 9.30B | 38 days, 18h, 28m, 41s | 241 days, 16h, 19m, 51s | 1 year, 247 days, 22m, 34s | 4,201 | 29,030 | 55,528 |
+| 13 | 9.50 | 12.97T | 38.72T | 626.12T | 12.12B | 44 days, 14h, 2m, 59s | 286 days, 6h, 22m, 50s | 1 year, 202 days, 10h, 19m, 35s | 4,632 | 33,662 | 50,896 |
+| 14 | 10.00 | 19.46T | 58.18T | 606.66T | 15.81B | 51 days, 6h, 33m, 25s | 337 days, 12h, 56m, 15s | 1 year, 151 days, 3h, 46m, 10s | 5,128 | 38,790 | 45,768 |
+| 15 | 10.50 | 29.19T | 87.37T | 577.47T | 20.63B | 58 days, 23h, 8m, 26s | 1 year, 31 days, 12h, 4m, 41s | 1 year, 92 days, 4h, 37m, 44s | 5,699 | 44,489 | 40,069 |
+| 16 | 11.00 | 43.79T | 131.16T | 533.68T | 26.91B | 67 days, 19h, 24m, 42s | 1 year, 99 days, 7h, 29m, 23s | 1 year, 24 days, 9h, 13m, 2s | 6,355 | 50,844 | 33,714 |
+| 17 | 11.50 | 65.68T | 196.84T | 468.00T | 35.09B | 77 days, 23h, 31m, 24s | 1 year, 177 days, 7h, 47s | 311 days, 9h, 41m, 38s | 7,109 | 57,953 | 26,605 |
+| 18 | 12.00 | 98.53T | 295.37T | 369.47T | 45.78B | 89 days, 16h, 15m, 6s | 1 year, 266 days, 23h, 15m, 53s | 221 days, 17h, 26m, 32s | 7,977 | 65,930 | 18,628 |
+| 19 | 12.50 | 147.79T | 443.16T | 221.68T | 59.71B | 103 days, 3h, 5m, 22s | 2 years, 5 days, 2h, 21m, 15s | 118 days, 14h, 21m, 10s | 8,827 | 74,757 | 9,801 |
+| 20 | 13.00 | 221.68T | 664.84T | 0 | 77.88B | 118 days, 14h, 21m, 10s | 2 years, 123 days, 16h, 42m, 25s | 0s | 9,801 | 84,558 | 0 |
+
+Source: https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time
+
+**Batch extraction count:** 35 level rows and 408 displayed table fields across seven distinct lab pages. Thunder Bot Linger Time is 20 levels; the other six pages are fully captured at their displayed maxima.
