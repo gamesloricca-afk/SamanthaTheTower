@@ -24,7 +24,7 @@
 | /data/elite-spawns | Single/double elite spawn thresholds, tier cell ranges | Indexed table inspected |
 | /data/battle-conditions?tab=tournament-heat | Tournament Heat BC values | Indexed table inspected |
 
-The indexed Data category landing page did not expose the complete list of data tables. MyTower Help and paths refer to enemy health, enemy stats, unlocks, milestones, and other tables, but their complete individual routes were not recovered.
+The indexed Data category landing page did not expose the complete list of data tables. MyTower Help and paths refer to enemy health, enemy stats, unlocks, milestones, and other tables, but their complete individual routes were not recovered. Direct attempts to open guessed /data/enemies, /data/fleets, and /data/milestones paths returned no readable page content; these guessed slugs are not confirmed routes.
 
 ### Workshop upgrades
 
@@ -64,11 +64,13 @@ The indexed Data category landing page did not expose the complete list of data 
 | /labs/Spotlight%20Coin%20Bonus | UW lab | Indexed table inspected |
 | /labs/Energy%20Shield%20Extra%20Hit | Lab | Indexed table inspected |
 | /labs/More%20Round%20Stats | Lab | Indexed table inspected |
-| /labs/Berserker%20Mastery | Card Mastery | Indexed table inspected |
-| /labs/Energy%20Net%20Mastery | Card Mastery | Indexed table inspected |
-| /labs/Free%20Upgrades%20Mastery | Card Mastery | Indexed table inspected |
+| /labs/Berserker%20Mastery | Mastery | Indexed table inspected |
+| /labs/Energy%20Net%20Mastery | Mastery | Indexed table inspected |
+| /labs/Free%20Upgrades%20Mastery | Mastery | Indexed table inspected |
 | /labs/Enemy%20Health%20Level%20Skip | Lab | Identified; partial initial inspection |
 | /labs/Swamp%20Rend%20-%20Additional%20Enemies | Lab | Indexed route identified |
+| /labs/Demon%20Mode%20Mastery | Mastery | Indexed table inspected |
+| /labs/Range%20Mastery | Mastery | Indexed table inspected |
 
 ### Cards
 
@@ -98,8 +100,8 @@ The nine-UW route family is established, but individual upgrade and Plus tables 
 
 | Route | Function | Status |
 |---|---|---|
-| /bots/Golden%20Bot | Standard/Plus upgrade table, medal costs, coverage | Indexed table inspected |
-| /bots/Thunder%20Bot | Standard/Plus upgrade table, medal costs, coverage | Indexed table inspected |
+| /bots/Golden%20Bot | Standard/Plus upgrade table, medal costs, coverage | Indexed table inspected; Standard rows captured |
+| /bots/Thunder%20Bot | Standard/Plus upgrade table, medal costs, coverage | Indexed table inspected; Standard rows captured |
 
 Only these two Bot detail pages were directly surfaced in this pass. Other Bot pages and Plus tables remain open.
 
@@ -120,7 +122,7 @@ Vault node pages expose level/key-cost tables, but the full node index and categ
 |---|---|---|
 | /tools/gem-calculator | Gem Rush duration/cost and Gold Box efficiency | Indexed page inspected |
 | /tools/enemy-stats/advanced | Save autofill, Stats and Wave Thresholds, EHLS/EALS | Indexed page inspected |
-| /tools/perk-monte-carlo | Monte Carlo perk selection | Indexed page inspected |
+| /tools/perk-monte-carlo | Monte Carlo perk selection | Indexed page inspected; input controls captured, result schema not readable |
 | UW Timing / Sync Visualizer | Weapon cycles and synchronization | Named in Help; standalone route not established |
 | Perma view | Perma uptime with Galaxy Compressor/MVN | Named in Help |
 | MVN Cooldown view | Shared cooldown calculator | Named in Help |
@@ -209,7 +211,6 @@ The inventory is not exhaustive. To close it, the following work remains:
 
 MyTower states it is fan-made and not affiliated with The Tower or Tech Tree Games. It requests attribution with a linkback when its data is reused: https://mytower.app/terms
 
-
 ## 7. Help coverage update — 2026-12-05
 
 The direct article https://mytower.app/help/ultimate-weapons has now been inspected in depth and cross-referenced into:
@@ -222,7 +223,6 @@ The direct article https://mytower.app/help/ultimate-weapons has now been inspec
 - Data.md — enemy and Battle Condition exceptions named in Help
 
 This does not close the entire Help section. The /help landing-page article index was not recovered, so other Help articles remain unenumerated and uninspected. The inventory status must not be read as a claim that all Help content is covered.
-
 
 ## 8. Supplemental Help recheck — Poison Swamp
 
@@ -241,6 +241,7 @@ A further indexed-page pass surfaced the following MyTower routes and interface 
 ### Tools
 - /tools/gem-calculator — duration fields, Gold Boxes, maxed-labs control, Reset/Refresh from save, gem cost, Gem Rush efficiency, cost multiplier, and raw pre-reduction cost. Indexed page inspected.
 - /tools/enemy-stats/advanced?from=lab-ehp-path — save autofill, Reset to empty, Stats and Wave Thresholds views, EHLS/EALS wave thresholds, bulk adjustment and Fill controls. Indexed page inspected.
+- /tools/perk-monte-carlo — Trials, Seed, Target wave, Intro Sprint end wave, Standard Perks Bonus, Auto Pick Ranking, Waves Required, Perk Option Quantity, an expandable 34-perk priority/bans/first-perk/graph-picks section, and Generate. Input controls captured; result schema and simulation internals not exposed.
 
 ### Farm
 - /farm — cross-run macro tracker; import save or paste Battle Report manually; Tier/Type filtering, archived-run toggle, and pin-live-run action. Indexed page inspected.
@@ -258,14 +259,19 @@ A further indexed-page pass surfaced the following MyTower routes and interface 
 - /workshop/enhancement/utility/Free%20Upgrades%20%2B and /workshop/enhancement/utility/Cash%20Bonus%20%2B — enhancement tables and graph controls; indexed rows inspected.
 
 ### Labs / Masteries
-- /labs/Demon%20Mode%20Mastery — indexed 9-level Mastery page with level/value, Coin, time, and Gem columns.
-- /labs/Range%20Mastery — indexed 9-level Mastery page with the same broad cost/time/gem table structure.
-- These add to the sample inventory only; they do not establish the complete Mastery catalogue.
+- /labs/Demon%20Mode%20Mastery — indexed 9-level Mastery page with values 2.00 through 6.00, plus level/value, Coin, time, and Gem columns.
+- /labs/Range%20Mastery — indexed 9-level Mastery page with values 1.40 through 3.00 and the same broad cost/time/gem table structure.
+- Both newly surfaced pages show the same default snapshot cost progression as the other sampled 9-level Mastery pages: 50.00q coins, 1 year 197 days 12 hours, and 53,110 gems to max. Treat this as a displayed input-dependent snapshot, not a universal Mastery formula.
+
+### Bots
+- /bots/Golden%20Bot — Standard/Plus selector and per-track Duration, Cooldown, Bonus, Range, medal costs, cumulative/remaining totals, and Estimated coverage. Standard sample rows captured; Plus values remain unextracted.
+- /bots/Thunder%20Bot — Standard/Plus selector and per-track Duration, Cooldown, Linger, Range, medal costs, cumulative/remaining totals, and Estimated coverage. Standard sample rows captured; Plus values remain unextracted.
 
 ### Data
 - /data/battle-conditions?tab=tournament-heat — indexed Tournament Heat table exposes condition-specific level/value entries, including More Enemies, Plasma Cannon Resistance, Energy Shields Down, and Death Defy Down. It is a tab-specific snapshot, not a complete Battle Conditions catalogue.
+- Guessed direct paths /data/enemies, /data/fleets, and /data/milestones could not be read by the current page reader. Their route names remain unconfirmed and no page contents are recorded.
 
 ### Coverage status
 The new pages improve coverage but do not close the site inventory. The category landing pages still have not yielded a complete route manifest; many dynamically generated Workshop/Lab/Card/UW/Bot/Module/Data routes remain unenumerated. Interactive tabs, save-specific states, and complete tables require separate direct inspection.
 
-Sources: direct MyTower page results linked in Tools.md, Farm.md, Paths.md, and Workshop.md.
+Sources: direct MyTower page results linked in Tools.md, Farm.md, Paths.md, Workshop.md, Labs.md, and Bots.md.
