@@ -187,3 +187,68 @@ The SDK says feature readers return null when the save lacks that feature and ex
 - [SDK enemy data](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a/src/data/enemies/data.ts)
 - [SDK mechanics barrel](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a/src/mechanics/index.ts)
 - [SDK installation docs](https://tmrxjd.github.io/TheTowerSDK/docs/install/)
+
+
+## Bot catalog — source-level details at 0.14.1
+
+The pinned `src/data/bots/data.ts` exports five ordered `BOT_UPGRADES_DATA` entries. Each bot carries an explicit `statOrder`, typed base/per-level/max-level/unit definitions, a medal cost ladder, lab metadata and optional Bot+ metadata. The stat order is load-bearing for save decoding; do not assume a uniform stat order across bots.
+
+### Base stat ladder definitions
+
+| Bot | Stat | Base | Per level | Max level | Unit |
+|---|---|---:|---:|---:|---|
+| Flame | Damage Reduction | 20 | +3 | 25 | % |
+| Flame | Cooldown | 75 | −3 | 15 | s |
+| Flame | Damage | 50 | +8 | 30 | × |
+| Flame | Range | 30 | +4 | 15 | m |
+| Thunder | Duration | 5 | +0.5 | 20 | s |
+| Thunder | Cooldown | 120 | −3 | 15 | s |
+| Thunder | Linger | 20 | +3 | 20 | % |
+| Thunder | Range | 25 | +3 | 15 | m |
+| Golden | Duration | 20 | +0.5 | 30 | s |
+| Golden | Cooldown | 120 | −3 | 15 | s |
+| Golden | Bonus | 2 | +0.2 | 30 | × |
+| Golden | Range | 20 | +2 | 20 | m |
+| Amplify | Duration | 20 | +0.5 | 30 | s |
+| Amplify | Cooldown | 120 | −3 | 15 | s |
+| Amplify | Bonus | 3.5 | +0.4 | 30 | × |
+| Amplify | Range | 25 | +2 | 18 | m |
+| Bot Bot | Duration | 20 | +0.5 | 30 | s |
+| Bot Bot | Cooldown | 120 | −3 | 15 | s |
+| Bot Bot | Bonus | 1.05 | +0.05 | 19 | × |
+| Bot Bot | Range | 20 | +2 | 20 | m |
+
+The common base cost array begins at 100 medals for level 1 and increases by 40 per subsequent level, through the level-30 array. The catalog explicitly caps each stat independently. Flame Bot has a fixed 3-second duration and no Duration stat; its Cooldown lab and Burn Stack lab are separate.
+
+### Bot+ and research metadata
+
+| Bot | Bot+ stat | Base | Per level | Max level | Bot+ unlock |
+|---|---|---:|---:|---:|---:|
+| Flame | Wildfire | 1.5× | +0.1× | 20 | 1,250 stones |
+| Thunder | Titan Shock | 5% | +1 percentage point | 20 | 1,250 stones |
+| Golden | Bonus Cell | 1.25× | +0.05× | 25 | 1,250 stones |
+| Amplify | Echoing Shot | 3× | +1× | 9 | 1,250 stones |
+| Bot Bot | Maximum Power | 1.25× | +0.05× | 20 | 1,250 stones |
+
+Amplify Bot Echoing Shot has a distinct cost ladder (100, then +200 per level); the other Bot+ definitions use the shared Bot+ ladder. Bot synchronicity is a separate feature: 1,500-stone unlock and separately priced additional slots.
+
+| Bot | Lab metadata | Max level | Max adjustment |
+|---|---|---:|---:|
+| Flame | Cooldown; Burn Stack | 25; 5 | −25 s; +5 |
+| Thunder | Cooldown; Linger Time | 25; 20 | −25 s; +20 |
+| Golden | Duration; Cooldown | 20; 25 | +10 s; −25 s |
+| Amplify | Duration; Cooldown | 20; 25 | +10 s; −25 s |
+| Bot Bot | Duration; Cooldown | 20; 25 | +10 s; −25 s |
+
+### Save decoding and index caveats
+
+- `BOT_IMPORT_CATALOG` maps save indices to bot identity; the SDK helper `findBotCatalogRow(index)` searches by the explicit `index` field, not array position.
+- Bot save levels are not read in the same order as the display stat order. The reader remaps save order `[secondary, range, cooldown, primary]` to display order `[primary, cooldown, secondary, range]`.
+- SDK comments document a prior mapping defect where equal values in test fixtures concealed the swapped positions; a fixture with distinct levels exposed an impossible level on Bot Bot. This is important provenance for imported bot data.
+- The save reader handles legacy flat fields and v28+ per-bot presets, plus selected levels, unlocked/active flags, Bot+ unlock/level and cooldown lab levels.
+- Flame Bot's `Damage` field is not straightforward ordinary burn DPS: source comments connect its use to the duration of Flame Bot+ Enflamed amplification. Preserve the SDK field name and its limitation.
+
+Source files, pinned commit:
+- https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts
+- https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/bots/read.ts
+- https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/bots.ts
