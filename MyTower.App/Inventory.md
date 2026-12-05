@@ -2,7 +2,7 @@
 
 **Inspection date:** 2026-12-05  
 **Scope:** Publicly discoverable MyTower.app routes and features surfaced by MyTower navigation, indexed individual pages, Help content, and clearly marked community discovery.  
-**Status:** Broad MyTower route inventory; not certified exhaustive. A complete SDK 0.14.1 lab cost/time catalog is now separately transcribed (234 records / 6,170 levels), but this does not prove every individual MyTower lab route or page-rendered column has been inspected.
+**Status:** Broad MyTower route inventory; not certified exhaustive. The SDK 0.14.1 lab cost/time catalog is separately transcribed (234 records / 6,170 levels). Tower Hub's current overview reports 230 labs / 6,037 levels; the cross-source count difference remains unresolved. Neither dataset proves every individual MyTower route or page-rendered column has been inspected.
 
 ## 1. Top-level navigation
 
@@ -73,7 +73,7 @@ The indexed Data category landing page did not expose the complete list of data 
 | /labs/Demon%20Mode%20Mastery | Mastery | Indexed table inspected |
 | /labs/Range%20Mastery | Mastery | Indexed table inspected |
 
-The SDK-backed full lab reference is in [LabCatalog.SDK.md](LabCatalog.SDK.md): 234 unique records and 6,170 level rows from package 0.14.1. This is a separate supporting-data snapshot, not a claim that 234 MyTower pages were directly opened.
+The SDK-backed lab reference is in [LabCatalog.SDK.md](LabCatalog.SDK.md): 234 unique records and 6,170 level rows from package 0.14.1. Tower Hub independently reports 230 labs and 6,037 levels; this discrepancy is unresolved. These are supporting-data snapshots, not a claim that 234 MyTower pages were directly opened.
 
 ### Cards
 
@@ -195,7 +195,7 @@ The inventory is not exhaustive. To close it, the following work remains:
 
 1. Recover the complete route list from MyTower navigation, a public route manifest, or direct in-app navigation. sitemap.xml and robots.txt were not accessible through the current reader.
 2. Enumerate every Workshop upgrade and Enhancement route, then capture full level tables.
-3. Reconcile the complete SDK 0.14.1 lab catalog (234 records / 6,170 level rows) against individual MyTower lab routes; inspect page-specific defaults, columns, rendered costs/times/gems, and any discrepancies. The SDK dataset does not close direct MyTower route coverage.
+3. Reconcile SDK 0.14.1 (234 records / 6,170 levels) against Tower Hub (230 labs / 6,037 levels), then inspect each individual MyTower lab route for page-specific defaults, columns, rendered costs/times/gems, and any discrepancies. The SDK dataset does not close direct MyTower route coverage.
 4. Enumerate every Card, every UW and UW+ detail page, and every Bot page, including Standard/Plus tables.
 5. Recover all Data tables: enemies, fleets, milestones, unlocks, Modules, Relics, Vault, Perks, and all BC tabs.
 6. Inspect every Tool/Visualizer and record input/output behavior, formulas, rounding, assumptions, and edge cases.
