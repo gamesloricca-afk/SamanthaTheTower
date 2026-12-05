@@ -52,3 +52,21 @@ However:
 
 - https://mytower.app/farm
 - Community feature announcement: https://www.reddit.com/r/TheTowerGame/comments/1uyphf5/new_features_and_changes_to_mytowerapp/
+
+## Farm Tracker — direct interface recheck
+
+Rechecked route: https://mytower.app/farm (indexed 2026-12-05).
+
+The visible page identifies Farm Tracker as cross-run macro tracking. It supports:
+- Importing a save to add runs
+- Manually adding a run by pasting a Battle Report through the + Manually add action
+- Filtering the run list by Tier and Type
+- A further filter/input control
+- Showing archived runs
+- Pinning a live run
+
+The indexed empty-state example displays Runs (0 of 0) and prompts the user to paste a Battle Report. This is an empty account/session snapshot, not evidence that the tracker has no stored run support.
+
+The direct page excerpt does not reveal the complete run record schema, exact macro metrics, aggregation formulas, archive semantics, or live-run pin behavior. Keep the previously reported module-shards/hour, reroll-shards/hour, tags, and run-sharing items marked as community-announcement leads until their live UI is inspected.
+
+Source: https://mytower.app/farm
