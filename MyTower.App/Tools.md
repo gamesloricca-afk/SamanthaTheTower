@@ -160,3 +160,36 @@ The following are named by the Help article. This section records only the descr
 | UW Plus Path | Orders UW Plus levels | Help mention |
 
 Do not infer route slugs or detailed formulas for these utilities from their names. Their standalone pages and full input/output contracts remain to be inspected.
+
+## Direct tool recheck — 2026-12-05
+
+### Gem Calculator — visible input/output contract
+
+Rechecked route: https://mytower.app/tools/gem-calculator
+
+The indexed page exposes:
+- Duration inputs: Days, Hours, Minutes, Seconds
+- Gold Boxes input
+- A maxed-labs control
+- Reset and Refresh from save actions
+- Output: gem cost to skip the entered duration, Gem Rush efficiency, cost multiplier, and raw cost before Gold Box reduction
+
+The displayed efficiency annotation is +1.5% per Gold Box and the cost multiplier is shown as 1 / efficiency. The indexed page does not expose the complete conversion table, rounding rules, treatment of partially completed labs, or internal formula. The displayed zero-duration/zero-cost state is only the page's initial snapshot.
+
+### Enemy Stats — Advanced: Wave Thresholds
+
+Rechecked route: https://mytower.app/tools/enemy-stats/advanced?from=lab-ehp-path
+
+The visible page confirms:
+- Refresh from save and Reset to empty actions
+- Autofill from labs, Workshop Enhancement plus wave-1 upgrade levels, relics, Vault, Generator module main/assist substats, and substat efficiency
+- Separate Wave Thresholds and Stats views
+- Wave Thresholds rows record EHLS and EALS upgrade counts at the start of specific waves
+- Bulk controls adjust all EHLS/EALS thresholds by −10, −1, +1, or +10
+- A Fill action estimates intermediate rows between recorded thresholds
+
+The page says thresholds simulate per-wave skip rates accurately and recommends keeping them aligned after coin upgrades. The indexed excerpt shows a first row at wave 1 with EHLS/EALS values of 0.05%; this is a displayed starting state, not a universal value.
+
+No exact enemy-stat formulas, interpolation method for Fill, or output schema for the Stats tab was visible in the indexed excerpt. Do not infer them.
+
+Sources: the two direct MyTower routes linked above. These are interface observations, not independent validation of the underlying game formulas.
