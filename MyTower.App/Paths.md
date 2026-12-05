@@ -262,3 +262,34 @@ For Stone EHP, visible stone-lever dependencies include Armor, Generator, and Co
 The visible ILM+ page snapshot reports a 500-stone unlock, a 50-step plan totaling 39.89K stones, a modeled burst multiplier ×10,087.2 across 9 mines, and final damage 92.99M. These values belong to the page's displayed scenario and must not be copied as general upgrade prices or universal damage values.
 
 Sources: the four route URLs above. These are page snapshots and declared UI behavior; they do not independently validate game mechanics.
+
+## Lab Damage Path — expanded evaluation contract from current indexed page
+
+A further indexed extraction of https://mytower.app/paths/lab-damage makes the selected-weapon evaluation windows more explicit:
+
+- Chain Lightning is evaluated as damage per second: cast frequency at the selected final game speed and frame rate multiplied by damage per hit.
+- Smart Missiles are evaluated as damage over the enemy window configured by the user.
+- Inner Land Mines are evaluated as one burst using the configured mine count/charge scenario.
+- Poison Swamp is evaluated using the configured poison tick count.
+- The page evaluates the selected damage source against the selected target; source-specific labs, overall damage labs, applicable bot labs, and module labs for the equipped module/substats can enter the candidate set.
+- Enemy-specific labs are evaluated only when that enemy is selected as the single target.
+- Enemy Level Skip and Battle Condition labs are evaluated only when Use enemy stats is enabled; perk labs are evaluated only in Farm mode.
+- Cost is research time at the configured lab speed or gems to rush it. Coins are not included in the cost score, although Cap lab coin cost can exclude steps above the selected coin cap.
+- The page explicitly describes the path as greedy/local optimization, not a global whole-budget optimum.
+
+With Use enemy stats enabled, the page maps a damage gain to the enemy-health wave that the build can keep up with at the selected end wave, using the enemy health table and EHLS. It counts partial progress toward the next wave. Pulsar Harvester leveldowns are applied to every enemy in the selected scenario. With Use enemy stats disabled, those leveldowns do not affect the damage evaluation.
+
+The page also describes its end-of-run/peak model assumptions: Berserker and Demon Mode Masteries are considered active when owned and equipped; Energy Net Mastery is considered active for Bosses when owned and equipped; Amplifying Strike is treated as active at high waves; other regularly recurring effects are scaled by uptime and/or coverage. These are model assumptions declared by MyTower, not statements that the effects are permanently active in every actual run.
+
+Source: https://mytower.app/paths/lab-damage (indexed page rechecked 2026-12-05). Preserve these assumptions with any ranking or exported result.
+
+## Lab EHP Path — interpretation of not-ranked entries
+
+The indexed Lab EHP page distinguishes analyzed inputs, locked dependencies, and upgrades labelled not ranked because they have no modeled EHP effect. Examples of the latter include damage-only UW/lab entries, coin bonuses, Bot cooldown/duration upgrades, many card Masteries, and several Battle Conditions. This is a model-scope label, not evidence that an upgrade has no value in all gameplay objectives.
+
+The page displays numerous current-level inputs as not analyzed and separately marks some as locked (for example, a UW not owned or a module/card not equipped). Keep these states distinct:
+- **not analyzed** = the page has not evaluated that input in the shown state;
+- **locked** = a prerequisite is missing;
+- **not ranked / no modeled EHP effect** = excluded from this path's EHP objective, not globally useless.
+
+Source: https://mytower.app/paths/lab-ehp (indexed page rechecked 2026-12-05).
