@@ -147,3 +147,44 @@ Source: https://mytower.app/help/ultimate-weapons
 - Estimated coverage calculation and its dependence on Range, duration, cooldown, and battlefield geometry.
 
 Do not create guessed Bot routes or infer missing Plus values from Standard tables.
+
+
+## Standard Bot tables — selected intermediate checkpoints — 2026-12-05
+
+The currently indexed Standard tables for Golden Bot and Thunder Bot expose the intermediate rows, not only the first levels and maximums. The following checkpoints preserve representative progression without copying every row. All values are the page's displayed Standard mode; Plus remains a separate, unextracted table.
+
+### Golden Bot — Standard checkpoints
+
+| Level | Duration | Cooldown | Bonus | Range | Estimated coverage |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 20.0 s | 120.0 s | 2.00× | 20 m | 3.0% |
+| 5 | 22.5 s | 105.0 s | 3.00× | 30 m | 15.6% |
+| 10 | 25.0 s | 90.0 s | 4.00× | 40 m | 28.2% |
+| 15 | 27.5 s | 75.0 s | 5.00× | 50 m | 44.9% |
+| 20 | 30.0 s | — | 6.00× | 60 m | 59.4% |
+| 30 | 35.0 s | — | 8.00× | — | — |
+
+The table's visible per-level medal cost sequence begins 100, 140, 180, 220, 260, and continues in 40-medal increments through level 30. This is a transcription of the displayed rows; it is not asserted as a general cost rule for other bots or Plus mode.
+
+### Thunder Bot — Standard checkpoints
+
+| Level | Duration | Cooldown | Linger | Range | Estimated coverage |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 5.0 s | 120.0 s | 20% | 25 m | 9.3% |
+| 5 | 7.5 s | 105.0 s | 35% | 40 m | 28.2% |
+| 10 | 10.0 s | 90.0 s | 50% | 55 m | 52.4% |
+| 15 | 12.5 s | 75.0 s | 65% | 70 m | 73.2% |
+| 20 | 15.0 s | — | 80% | — | — |
+
+The visible per-level medal cost sequence begins 100, 140, 180, 220, 260, and continues in 40-medal increments through each track's maximum. The Cooldown and Range tracks stop at level 15; Duration and Linger continue to level 20. Coverage is no longer displayed for rows above the level-15 coverage maximum.
+
+### Snapshot boundaries
+
+- A dash means the page does not display a value for that track/coverage cell at that level; it is not a zero value.
+- The page displays Estimated coverage as a separate derived field. Its calculation is not exposed in these tables.
+- The checkpoints above are not a substitute for the full table when exact level-by-level planning is needed.
+- No numeric Plus rows were recovered in this pass. Do not extrapolate Plus values from Standard progression.
+
+Sources:
+- https://mytower.app/bots/Golden%20Bot
+- https://mytower.app/bots/Thunder%20Bot
