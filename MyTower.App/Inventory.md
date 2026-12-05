@@ -469,3 +469,34 @@ Sources:
 - https://mytower.app/labs/Perk%20Option%20Quantity
 - https://mytower.app/labs/Generator%20Effect%20Bans
 - https://mytower.app/labs/More%20Round%20Stats
+
+
+### 25-lab milestone — additional complete routes
+
+The current Labs.md milestone contains 25 distinct tables with all source-displayed levels transcribed. The 14 routes below were added in the latest two batches; their source classes remain distinct.
+
+**MyTower indexed snapshots (7):**
+
+| Route | Status |
+|---|---|
+| /labs/Auto%20Pick%20Perks | Complete 1-level table |
+| /labs/Energy%20Shield%20Extra%20Hit | Complete 2-level table |
+| /labs/Flame%20Bot%20-%20Burn%20Stack | Complete 5-level table |
+| /labs/Light%20Speed%20Shots | Complete 1-level table |
+| /labs/Swamp%20Stun | Complete 1-level table |
+| /labs/Shatter%20Shards | Complete 5-level table |
+| /labs/Thunder%20Bot%20-%20Linger%20Time | Complete 20-level table |
+
+**External cross-reference tables (7):**
+
+| Lab | Source / provenance | Status |
+|---|---|---|
+| Swamp Stun Chance | TheTowerSDK-generated wiki; game data v29.2.0 | Complete 30-level table |
+| Swamp Stun Time | TheTowerSDK-generated wiki; game data v29.2.0 | Complete 30-level table |
+| Garlic Thorns | Tower Hub | Complete 10-level table |
+| First Perk Choice | Tower Hub | Complete 1-level table |
+| Unlock Perks | Tower Hub | Complete 1-level table |
+| Improve Trade-Off Perks | Tower Hub | Complete 10-level table |
+| Cash Mastery | Tower Companion | Complete 9-level value/cost table; source does not provide research time |
+
+MyTower cost/time/gem outputs are input-dependent page snapshots. The external cross-reference tables are not labelled as MyTower data or merged with its snapshots. This milestone covers 25 selected labs, not the entire in-game lab catalogue.
