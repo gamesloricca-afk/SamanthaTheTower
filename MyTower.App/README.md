@@ -158,3 +158,16 @@ Labs.md adds complete indexed 9-level snapshots for Range Mastery (117 displayed
 Sources:
 - https://mytower.app/labs/Range%20Mastery
 - https://mytower.app/labs/Demon%20Mode%20Mastery
+
+
+## Four more complete lab tables — 2026-12-05
+
+Labs.md now includes complete indexed rows for Ban Perks (8 levels), Perk Option Quantity (2), Generator Effect Bans (3), and More Round Stats (1). This batch adds 179 displayed field entries across 14 level rows. Generator Effect Bans' source table has 12 columns per row; the other tables retain 13. No missing fields or levels were extrapolated.
+
+These remain third-party MyTower default-input snapshots (1× total speed, 1.000× Gold Box bonus), not official-game verification.
+
+Sources:
+- https://mytower.app/labs/Ban%20Perks
+- https://mytower.app/labs/Perk%20Option%20Quantity
+- https://mytower.app/labs/Generator%20Effect%20Bans
+- https://mytower.app/labs/More%20Round%20Stats
