@@ -8549,3 +8549,7 @@
 - This generated reference is intentionally separate from `Labs.md`, which preserves the direct MyTower page snapshots and selected external cross-references, including their richer page-specific columns.
 - SDK costs and durations are not silently substituted for MyTower's rendered values. Where the two differ, retain both snapshots and investigate version, input, and source differences.
 - The SDK catalog's `category`, `slug`, effect model, level count, costs, and durations are preserved as SDK data. They remain externally sourced and unverified against the live game unless separate evidence supports that status.
+
+## Cross-source coverage note
+
+Tower Hub's current Labs overview separately reports 230 labs and 6,037 levels: https://www.tower-hub.com/wiki/lab. That differs from this SDK 0.14.1 snapshot (234 records / 6,170 level rows). The difference is not reconciled here; preserve both source counts and investigate name/version coverage before treating either as a definitive live-game total.
