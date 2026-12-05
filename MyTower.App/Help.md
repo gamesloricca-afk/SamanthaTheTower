@@ -402,3 +402,63 @@ The indexed Help article was rechecked on 2026-12-05. This section is an audit-f
 23. **Perk-granted Plus exclusion:** a granted UW receives applicable labs/substats/Vault effects but not its Plus; the grant itself does not reset the timer.
 
 Source: https://mytower.app/help/ultimate-weapons (rechecked 2026-12-05). The Help article is a third-party explanation. Preserve these as EXTERNAL-UNVERIFIED source statements until independently corroborated; do not promote them to verified mechanics solely because the page states them.
+
+
+## Ultimate Weapon unlock, stat-order, and timer rules — additional extraction
+
+The current indexed Help article exposes a broader ruleset than the previously captured weapon-specific mechanics. The following statements preserve the page's stated values and ordering.
+
+### Unlock prices
+
+The Help article gives unlock prices by the number of UWs already owned, not by weapon identity:
+
+| Unlock order | UW unlock (stones) | UW Plus unlock (stones) |
+|---:|---:|---:|
+| 1 | 5 | 500 |
+| 2 | 50 | 625 |
+| 3 | 150 | 750 |
+| 4 | 300 | 975 |
+| 5 | 800 | 1,250 |
+| 6 | 1,250 | 1,650 |
+| 7 | 1,750 | 2,200 |
+| 8 | 2,400 | 2,900 |
+| 9 | 3,000 | 3,800 |
+
+The page says each weapon has three ordinary upgrades purchased level-by-level with stones, while Plus has its own levels and separate Plus cost table. These unlock-price sequences are not per-weapon upgrade-level costs.
+
+### Order for assembling an Ultimate Weapon stat
+
+The Help article specifies this order:
+
+1. Start from the weapon upgrade's table value at the selected level.
+2. Add the applicable lab bonus.
+3. For Black Hole Size only, multiply by the Black Hole Size Vault node; for Golden Tower Bonus only, multiply by the Golden Tower Bonus perk.
+4. Add the relevant Core module substats.
+5. For Golden Tower Bonus only, multiply by its Vault node.
+6. For damage stats, multiply by Ultimate Damage relics, Ultimate Damage Vault, the weapon-specific damage Vault node, Ultimate Weapon Dissonance boost, and the weapon's damage perk if applicable.
+7. Add applicable flat perks (the page examples include Extra Smart Missiles, Death Wave Bonus Wave, Chrono Field Duration, and Black Hole Duration).
+8. Apply the stated stat clamp, if any.
+
+The Help page's example for Golden Tower Bonus at level 20 uses table value 21, max lab +3.75, ×1.5 perk, +8 Core substats, then ×1.05 Vault, yielding 47.38 after rounding. This is an example of the page's ordering, not a universal value.
+
+The article specifically names these clamps:
+- Inner Land Mines cooldown cannot fall below 37 s.
+- Chrono Field Slow % cannot exceed 90%.
+- Chain Lightning Chance % cannot exceed 100%.
+
+### Cooldown timer behavior
+
+- Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Golden Tower, Poison Swamp, and Black Hole count cooldown in game time.
+- When a timer passes zero, the weapon fires and one full cooldown is added; timer overshoot carries forward. The page says this yields one activation per cooldown on average at any game speed.
+- A timer counts while the weapon is active. The next activation is one cooldown after the previous activation started, not after its duration ended.
+- A cooldown weapon fires when its timer expires even if there are no enemies to hit.
+- On a fresh run, timers start at full cooldown, so ordinarily nothing fires immediately. The article states an exception since game version 29.1: Chrono Field, Poison Swamp, Golden Tower, or Black Hole starts ready if its cooldown is at or below its duration. Death Wave does not, except through Multiverse Nexus.
+- The round-start readiness check uses stats without perks because a run starts with no perks.
+- If a weapon fires while its previous activation is still active, behavior is weapon-specific: Golden Tower and Black Hole queue; Chrono Field restarts duration; Poison Swamp adds another swamp; Death Wave queues its waves; Smart Missiles and Inner Land Mines are instant.
+- Galaxy Compressor reduces cooldown timers when a Recovery Package is collected by 10, 13, 17, or 20 seconds by rarity. Poison Swamp is explicitly excluded.
+- In tournaments, Ultimate Weapon Durations shortens Golden Tower, Black Hole, Chrono Field, and Poison Swamp, but not below 15 s, 15 s, 5 s, and 2 s respectively. The duration is fixed when that activation starts. Death Wave is not shortened by this condition.
+- Resuming a saved run resumes an active Black Hole, Golden Tower, or Chrono Field and a Death Wave volley already in progress.
+
+### Provenance and interpretation boundary
+
+Source: https://mytower.app/help/ultimate-weapons (indexed page rechecked 2026-12-05). These are MyTower Help statements and examples, not independent official-game verification. The version-specific statement “since 29.1” must remain attached to the fresh-run readiness exception. Preserve the distinction between cooldown timer behavior, active duration, queued activation, and a weapon's in-run switch state.
