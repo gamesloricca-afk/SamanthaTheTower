@@ -63,7 +63,7 @@ These are observations about MyTower's interface, not claims about the underlyin
 - MyTower direct detail tables for Flame Bot, Amplify Bot and Bot Bot remain NOT EXTRACTED; Tower Hub detail pages are supplemental and do not substitute for MyTower captures.
 - Golden Bot and Thunder Bot Plus tables have not been extracted.
 - The full level ranges, max values, and cumulative medal totals have not been captured.
-- Flame Bot and Amplify Bot detail pages need direct inspection.
+- MyTower Flame Bot and Amplify Bot detail pages need direct inspection; Tower Hub pages are supplemental only.
 - The calculation behind Estimated coverage is not documented by the inspected page output.
 
 
@@ -142,7 +142,7 @@ Source: https://mytower.app/help/ultimate-weapons
 
 - Direct Flame Bot and Amplify Bot detail URLs and their complete Standard/Plus tables.
 - Golden Bot and Thunder Bot Plus numeric tables.
-- Bot Bot's full effect, prerequisites, and detail page.
+- MyTower Bot Bot direct detail page and full numeric Standard/Plus table; Tower Hub's Bot Bot page is captured, but its track descriptions conflict with the pinned SDK and its own medal overview.
 - Exact Bot path routes and full candidate ranking contract.
 - Estimated coverage calculation and its dependence on Range, duration, cooldown, and battlefield geometry.
 
