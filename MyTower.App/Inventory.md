@@ -233,3 +233,39 @@ On 2026-12-05, the indexed content for [Ultimate Weapons Help](https://mytower.a
 - Data.md — affected enemy categories and the explicit Ray exception
 
 The page index/search continues to surface the Ultimate Weapons article only. The /help landing page itself remains inaccessible to the current reader, and searches did not recover a complete article catalogue. Therefore this supplemental pass does not establish that other Help articles do not exist, and it does not close Help coverage. Standalone Swamp Rend/Swamp Stun lab pages, Harmony Conductor detail, and the separate Known bugs entry remain uninspected.
+
+## 9. Additional direct page observations — 2026-12-05
+
+A further indexed-page pass surfaced the following MyTower routes and interface details. These are direct page observations unless otherwise marked.
+
+### Tools
+- /tools/gem-calculator — duration fields, Gold Boxes, maxed-labs control, Reset/Refresh from save, gem cost, Gem Rush efficiency, cost multiplier, and raw pre-reduction cost. Indexed page inspected.
+- /tools/enemy-stats/advanced?from=lab-ehp-path — save autofill, Reset to empty, Stats and Wave Thresholds views, EHLS/EALS wave thresholds, bulk adjustment and Fill controls. Indexed page inspected.
+
+### Farm
+- /farm — cross-run macro tracker; import save or paste Battle Report manually; Tier/Type filtering, archived-run toggle, and pin-live-run action. Indexed page inspected.
+
+### Paths
+- /paths/lab-damage — further indexed output confirms a build snapshot with damage multipliers, counted perks, Workshop, Relics/Vault, Dissonance, lab-speed inputs, and Batch/Budget run controls.
+- /paths/lab-ehp and /paths/stone-ehp — defensive summary and explicit locked/not-analyzed input states; both are labelled heuristic starting points, not advice.
+- /paths/ilm-plus — burst scenario inputs and ROI-per-stone output; indexed example values are scenario-bound.
+
+### Workshop
+- /workshop/upgrade/utility/Max%20Recovery — per-level/cumulative Coin and Cash columns.
+- /workshop/upgrade/utility/Recovery%20Amount — per-level/cumulative Coin and Cash columns.
+- /workshop/upgrade/utility/Enemy%20Health%20Level%20Skip — page states levels above 6000 cannot be bought; Table/Graph and purchase-step controls visible.
+- /workshop/upgrade/defense/Health — page also states levels above 6000 cannot be bought.
+- /workshop/enhancement/utility/Free%20Upgrades%20%2B and /workshop/enhancement/utility/Cash%20Bonus%20%2B — enhancement tables and graph controls; indexed rows inspected.
+
+### Labs / Masteries
+- /labs/Demon%20Mode%20Mastery — indexed 9-level Mastery page with level/value, Coin, time, and Gem columns.
+- /labs/Range%20Mastery — indexed 9-level Mastery page with the same broad cost/time/gem table structure.
+- These add to the sample inventory only; they do not establish the complete Mastery catalogue.
+
+### Data
+- /data/battle-conditions?tab=tournament-heat — indexed Tournament Heat table exposes condition-specific level/value entries, including More Enemies, Plasma Cannon Resistance, Energy Shields Down, and Death Defy Down. It is a tab-specific snapshot, not a complete Battle Conditions catalogue.
+
+### Coverage status
+The new pages improve coverage but do not close the site inventory. The category landing pages still have not yielded a complete route manifest; many dynamically generated Workshop/Lab/Card/UW/Bot/Module/Data routes remain unenumerated. Interactive tabs, save-specific states, and complete tables require separate direct inspection.
+
+Sources: direct MyTower page results linked in Tools.md, Farm.md, Paths.md, and Workshop.md.
