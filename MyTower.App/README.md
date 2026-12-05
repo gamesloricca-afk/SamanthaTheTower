@@ -55,3 +55,15 @@
 A second indexed-page pass expanded direct observations for Gem Calculator, Advanced Enemy Stats, Farm Tracker, Lab Damage/EHP/Stone EHP/ILM+ Paths, Workshop Utility upgrades and Enhancements, Mastery pages, and the Tournament Heat data tab. See the corresponding documents and the latest section in Inventory.md.
 
 The site remains a fan-made third-party source. Current page snapshots and interface labels are not independent game verification. The complete route catalogue, Help article index, and interactive calculator algorithms remain open.
+
+
+## Continued inspection — 2026-12-05
+
+A further route pass expanded existing reference files without creating new folders:
+- Tools.md: Perk Monte Carlo configuration surface (Trials, Seed, target wave, Intro Sprint, perk lab values, 34-perk priority/bans section, Generate) and explicit limits on what its indexed output reveals.
+- Labs.md: Demon Mode Mastery and Range Mastery, each shown as a 9-level page with their own value progression and the displayed default cost/time/gem snapshot.
+- Bots.md: clarified that the captured Golden Bot and Thunder Bot numeric rows are Standard values; Plus tables remain unextracted.
+- Workshop.md: added Coins / Kill Bonus, Enemy Level Skip +, Coin Bonus +, and cross-checks of Cash Bonus + and Free Utility Upgrade.
+- Inventory.md: added these routes and recorded that guessed enemy/fleet/milestone Data slugs could not be confirmed from the current page reader.
+
+The new snapshots remain MyTower-source observations. The Monte Carlo implementation, Bot coverage algorithm, Workshop cost formulas, complete Data route catalogue, and many interactive/save-dependent states remain unverified or unenumerated.
