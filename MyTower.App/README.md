@@ -149,3 +149,12 @@ Sources:
 - https://mytower.app/labs/Free%20Upgrades%20Mastery
 - https://mytower.app/labs/Energy%20Net%20Mastery
 - https://mytower.app/labs/Berserker%20Mastery
+
+
+## Two further Mastery lab tables — 2026-12-05
+
+Labs.md adds complete indexed 9-level snapshots for Range Mastery (117 displayed fields) and Demon Mode Mastery (108 displayed fields). The Demon Mode page excerpt has one fewer column; no absent next-level coins/hour values were inferred.
+
+Sources:
+- https://mytower.app/labs/Range%20Mastery
+- https://mytower.app/labs/Demon%20Mode%20Mastery
