@@ -115,3 +115,48 @@ Source: https://www.reddit.com/r/TheTowerGame/comments/1uyphf5/new_features_and_
 - A simulator is a model; its outputs are not automatically proof that the game engine behaves identically.
 - Preserve the tool's own assumptions, exclusions, and known limitations with any extracted result.
 - A community announcement establishes that a feature was announced, not that its current implementation or formula has been verified.
+
+
+## Ultimate Weapons Simulator — operational detail from Help
+
+Source: https://mytower.app/help/ultimate-weapons (inspected 2026-12-05).
+
+The Help article provides a more precise division between live-run inspection and post-run results:
+
+| View | What the Help article says it exposes |
+|---|---|
+| Ultimate Weapons | Which weapons are active during the run |
+| Timers | UW cooldown/timer state |
+| Layers | Show/hide the visible effect layer for each weapon |
+| Inspect | Selected enemy's Death Wave amplifier and Spotlight bonus |
+| Events | Weapon activations and switch events, including Turned On |
+| Results → Ultimate Weapons | When each weapon was active |
+| Results → Damage Dealt | Damage contribution by weapon |
+
+### Reproducible test workflow described by Help
+
+1. Create a scratch build rather than changing the baseline build.
+2. Change the target UW upgrade level in the scratch build.
+3. Run the Simulator and compare the baseline and changed build.
+4. For stagger testing, configure Turn On At on a weapon that is otherwise on; the simulator starts it switched off and turns it on at the selected time or wave.
+5. To test without a weapon, switch it off in In-Run Settings.
+6. Inspect the Events log to confirm the activation/switch timing, and use Results → Damage Dealt for the weapon contribution.
+
+The In-Run Settings expose the UW and UW+ switches. The article says the run's switch behavior follows the same rules as tapping the switch during a live run. It also states a limit of 40 switches per run; after the limit is reached, switches can still turn something on but cannot turn something off.
+
+## Help-linked UW calculators and planners — clarified scope
+
+The following are named by the Help article. This section records only the described purpose, not uninspected algorithms or standalone route details:
+
+| Name | Purpose stated by Help | Evidence status |
+|---|---|---|
+| Sync Visualizer | Draws UW cycles and synchronization over a run | Help mention |
+| Perma view | Checks continuous uptime, including Galaxy Compressor and MVN effects | Help mention |
+| MVN Cooldown view | Calculates the shared Death Wave / Golden Tower / Black Hole cooldown | Help mention |
+| SM Damage Calculator | Works out a Smart Missile hit for a build | Help mention |
+| Coverage | Estimates how much of the field the weapons cover | Help mention |
+| Golden Combo | Calculates Golden Tower Plus coin/cash lump | Help mention |
+| Spotlight Coverage Path | Orders Spotlight Angle and Quantity for coverage | Help mention |
+| UW Plus Path | Orders UW Plus levels | Help mention |
+
+Do not infer route slugs or detailed formulas for these utilities from their names. Their standalone pages and full input/output contracts remain to be inspected.
