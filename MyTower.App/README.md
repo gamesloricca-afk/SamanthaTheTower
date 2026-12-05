@@ -77,3 +77,15 @@ A focused recheck of Data and Bots expanded existing documents:
 - Inventory.md: expanded direct-route coverage and corrected literal line-break/duplicate-row formatting.
 
 No new folders or branches were created. All observations are MyTower page snapshots; they are not independent verification of in-game mechanics. The Data route manifest, fleet/milestone pages, Bot Plus mode, and other Bot pages remain open.
+## Additional Attack/Defense, Bot, and Mastery recheck — 2026-12-05
+
+Existing domain notes were expanded in place:
+- Workshop.md: direct Attack Critical Chance and Rend Armor Mult pages; Defense Absolute, Lifesteal, and Thorns pages; selected values, costs, and visible maximums.
+- Bots.md: Bot names/lab tracks surfaced through Lab EHP, Bot uptime/coverage assumptions in Lab Damage, and Echoing Shot (Bot+) interactions described by Help. Direct Flame/Amplify Bot detail tables and Plus values remain open.
+- Paths.md: distinction between objective-specific "not ranked" entries and zero/global value; Bot uptime and coverage model.
+- Labs.md: Berserker Mastery value table and displayed default cost snapshot.
+- Inventory.md: new direct route records and Bot/Mastery cross-references.
+
+This pass exceeds ten distinct source findings across Workshop page limits and cost tables, Mastery value progression, Bot candidate tracks, Bot uptime/coverage treatment, and the Echoing Shot interaction. All numeric details remain MyTower page snapshots; the path and Help statements remain MyTower model/documentation claims, not independent game verification.
+
+No new folder or branch was created. Changes remain on TestAccount.
