@@ -561,3 +561,21 @@ The card-detail results are distinct routes and must not be substituted for the 
 | /bots/Bot%20Bot | Access error | NOT EXTRACTED; do not infer route is broken |
 
 The SDK 0.14.1 bot catalog was independently inspected at its pinned commit and transcribed to Bots.md / TheTowerSDK.md. It fills the SDK-side stat/Bot+ reference gap but does not substitute for direct MyTower page inspection. Tower Hub's Thunder Bot linger lab claim (+13 s) and SDK's metadata (+20) remain distinct pending versioned in-game verification.
+
+
+## Workshop route expansion — indexed page captures — 2026-12-05
+
+| Route | Category | Maximum shown | Captured coverage |
+|---|---|---:|---|
+| /workshop/upgrade/attack/Multishot%20Chance | Attack upgrade | 99 | Indexed opening rows 0–11; partial |
+| /workshop/upgrade/defense/Health%20Regen | Defense upgrade | 6,000 | Indexed opening rows 0–12; page says levels above 6,000 cannot be bought |
+| /workshop/upgrade/defense/Land%20Mine%20Damage | Defense upgrade | 200 | Indexed opening rows 0–12; partial |
+| /workshop/enhancement/defense/Health%20%2B | Defense Enhancement | 600 | Indexed rows 0–21; partial excerpt |
+
+The four routes above were added to the existing Workshop reference file. The available page reader did not provide a usable interactive page body for these exact routes; the recorded values come from MyTower's indexed text captures. None is a complete level-table export. The captured coin/cash totals and discount states are page snapshots, not universal account data.
+
+Sources:
+- https://mytower.app/workshop/upgrade/attack/Multishot%20Chance
+- https://mytower.app/workshop/upgrade/defense/Health%20Regen
+- https://mytower.app/workshop/upgrade/defense/Land%20Mine%20Damage
+- https://mytower.app/workshop/enhancement/defense/Health%20%2B
