@@ -1,0 +1,73 @@
+# MyTower.app — Cards
+
+**Source theme:** Card detail pages, star progression, copies, gems, and Mastery  
+**Inspection date:** 2026-12-05  
+**Coverage:** Five card detail pages directly surfaced; this is not a complete card catalogue.
+
+## Route family and page structure
+
+The following individual routes were directly surfaced:
+
+- [Critical Chance](https://mytower.app/cards/critical-chance)
+- [Intro Sprint](https://mytower.app/cards/intro-sprint)
+- [Berserker](https://mytower.app/cards/berserker)
+- [Health Regen](https://mytower.app/cards/health-regen)
+- [Land Mine Stun](https://mytower.app/cards/land-mine-stun)
+
+The inspected detail pages expose rarity, Mastery cost in stones, card effect description, current star level, lifetime copies, gems spent on the card, star-level progression, cumulative copies, cumulative gems, and (where applicable) a Mastery name, description, and levels 0–9.
+
+## Star progression observed
+
+Across several inspected examples, the cumulative copy/gem progression shown is:
+
+| Star | Cumulative copies | Cumulative gems |
+|---:|---:|---:|
+| 1★ | 1 | 20 |
+| 2★ | 3 | 60 |
+| 3★ | 8 | 160 |
+| 4★ | 16 | 320 |
+| 5★ | 28 | 560 |
+| 6★ | 48 | 960 |
+| 7★ | 80 | 1,600 |
+
+This progression was observed on Critical Chance and corroborated on other sample cards. Do not assume every card has the same per-star stat values or Mastery costs.
+
+## Sample — Critical Chance
+
+- Rarity: Common
+- Mastery cost: 750 stones
+- Description: increases critical chance by a flat percentage.
+- Star values: 5, 6, 7, 8, 9, 10, 11 across 1★–7★.
+- Mastery: Super Critical Chance; levels 0–9 show values 1–10.
+
+Source: https://mytower.app/cards/critical-chance
+
+## Sample — Intro Sprint
+
+- Rarity: Rare
+- Mastery cost: 1,250 stones
+- Skips 10 waves at a time for the first configured number of waves, or up to the player's highest wave.
+- A Boss spawns every wave during the effect.
+- During Intro Sprint: no coins are earned, no modules or shards drop, Guardian does not fetch, and elites drop 20% of their cells; cash is earned normally.
+- Star values: 20, 30, 40, 50, 60, 80, 100 for 1★–7★.
+- Mastery: Warp Speed; levels 0–9 show 1.8, 3.6, 5.4, 7.2, 9, 10.8, 12.6, 14.4, 16.2, and 18.
+
+Source: https://mytower.app/cards/intro-sprint
+
+## Other inspected examples
+
+- Berserker: Epic; Mastery cost 750 stones; its page describes damage gained from total damage absorbed this round, with a cap. Mastery is Viking Funeral.
+- Health Regen: Common; Mastery cost 750 stones; its page lists Health Regen+ Mastery.
+- Land Mine Stun: Rare; Mastery cost 1,000 stones; its page describes a 40% chance to stun non-Boss enemies; Mastery is Flashbang.
+
+Sources:
+- https://mytower.app/cards/berserker
+- https://mytower.app/cards/health-regen
+- https://mytower.app/cards/land-mine-stun
+
+## Gaps
+
+- Complete card route list not recovered.
+- Not every card's star values, rarity, mastery cost, and Mastery table have been extracted.
+- Card category/index page content was not readable in the current browser inspection.
+- Do not infer uninspected card effects or Mastery values from other cards.
