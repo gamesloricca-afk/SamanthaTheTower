@@ -182,4 +182,4 @@ The new MyTower batch contains 35 level rows and 426 displayed table fields. The
 
 ### Lab catalog provenance
 
-`LabCatalog.SDK.md` is a complete transcription of the SDK 0.14.1 lab catalog at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` (234 records / 6,170 level rows). It is supporting reference data, not official game-engine verification. `Labs.md` remains the selected direct MyTower page snapshot collection; do not merge the two sources or treat SDK costs/durations as MyTower's rendered values.
+`LabCatalog.SDK.md` is a complete transcription of the SDK 0.14.1 lab catalog at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` (234 records / 6,170 level rows). It is supporting reference data, not official game-engine verification. Tower Hub independently reports 230 labs / 6,037 levels, so the count difference remains unresolved. `Labs.md` remains the selected MyTower/external page snapshot collection; do not merge the sources or treat SDK costs/durations as MyTower's rendered values.
