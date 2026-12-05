@@ -231,3 +231,57 @@ The indexed page continues the Duration track through level 35: level 25 = 30s (
 The page's displayed maximums are Damage level 35, Duration level 14, and Cooldown level 15. Their displayed full-track costs are 28,716, 3,500, and 2,010 stones respectively; combined displayed total is 34,226 stones. Duration values shown in the captured rows rise by 5 s per level from 30 s; Cooldown falls by 5 s per level from 125 s. These statements describe only the displayed rows and endpoints, not a formula for unobserved levels.
 
 **50+ separately recorded table facts:** the six complete opening rows contain 72 displayed track cells (including per-level/cumulative/remaining costs), while the 19 additional Damage rows contain 76 displayed Damage/cost cells. The document retains the underlying rows rather than treating each cell as a separate game mechanic. Do not fill the missing Damage levels 6–16, infer Plus values, or treat this page snapshot as official game verification.
+
+
+## Ultimate Weapon numeric reference — unlock economy and base mechanics
+
+**Source:** [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons), inspected 2026-12-05. This appendix restructures numeric statements exposed by that page into compact lookup tables. It is not a substitute for each weapon's full upgrade-cost page, and the Help article is a third-party reference rather than official game verification.
+
+### Unlock and Plus-unlock price progression
+
+The price is determined by the number of weapons already owned / Plus abilities already unlocked, not by the selected weapon. Each row records five numeric fields: slot, unlock cost, cumulative unlock cost, Plus unlock cost, and cumulative Plus unlock cost (45 numeric datapoints).
+
+| Slot | UW unlock stones | UW cumulative stones | Plus unlock stones | Plus cumulative stones |
+|---:|---:|---:|---:|---:|
+| 1 | 5 | 5 | 500 | 500 |
+| 2 | 50 | 55 | 625 | 1,125 |
+| 3 | 150 | 205 | 750 | 1,875 |
+| 4 | 300 | 505 | 975 | 2,850 |
+| 5 | 800 | 1,305 | 1,250 | 4,100 |
+| 6 | 1,250 | 2,555 | 1,650 | 5,750 |
+| 7 | 1,750 | 4,305 | 2,200 | 7,950 |
+| 8 | 2,400 | 6,705 | 2,900 | 10,850 |
+| 9 | 3,000 | 9,705 | 3,800 | 14,650 |
+
+### Weapon mechanics numeric endpoints
+
+Five directly stated numeric values are retained for each weapon (45 numeric datapoints). Where a value belongs to a lab, Plus ability, or operational rule rather than the base weapon stat, the label says so explicitly.
+
+| Weapon | Numeric datapoint 1 | Numeric datapoint 2 | Numeric datapoint 3 | Numeric datapoint 4 | Numeric datapoint 5 |
+|---|---:|---:|---:|---:|---:|
+| Chain Lightning | Damage starts at ×2 | Bolts: 1 minimum | Bolts: 5 maximum | Chance: 5% minimum | Chance: 27.5% stated upper value |
+| Smart Missiles | Volley: 5 minimum | Volley: 20 maximum | Cooldown: 180 s starting value | Cooldown: 20 s lower endpoint | 150 missiles maximum in flight |
+| Death Wave | Effect waves: 1 minimum | Effect waves: 5 base maximum | Cooldown: 300 s starting value | Cooldown: 50 s lower endpoint | Damage Amplifier lab: ×5 to ×50 |
+| Chrono Field | Duration: 5 s minimum | Duration: 40 s maximum | Slow: 20% minimum | Slow: 75% base maximum | Cooldown: 180 s to 60 s |
+| Inner Land Mines | Mines: 3 minimum | Mines: 6 maximum | Cooldown: 200 s starting value | Cooldown: 50 s lower endpoint | Cooldown floor: 37 s |
+| Golden Tower | Bonus: ×5 minimum | Bonus: ×21 maximum | Duration: 15 s minimum | Duration: 53 s maximum | Cooldown: 300 s to 100 s |
+| Poison Swamp | Duration: 30 s minimum | Duration: 100 s maximum | Cooldown: 125 s starting value | Cooldown: 50 s lower endpoint | Poison movement speed: 75% |
+| Black Hole | Size: 30 minimum | Size: 70 maximum | Duration: 15 s minimum | Duration: 38 s maximum | Cooldown: 200 s to 50 s |
+| Spotlight | Beams: 1 minimum | Beams: 4 maximum | Angle: 30° minimum | Angle: 90° maximum | Rotation: 2° per second |
+
+### Global operational numeric references
+
+The following 10 numeric datapoints are stated separately by the same Help page; they are global mechanics and should not be assigned to a weapon-specific upgrade track:
+
+1. Ultimate Weapons in the system: **9**.
+2. Weapons described as cooldown-driven: **7**.
+3. Weapons described as always on: **2**.
+4. Stone-purchased upgrades per weapon: **3**.
+5. Available weapon on/off switches per run: **40**.
+6. Missile Barrage base volley: **20 missiles**.
+7. Missile Barrage Quantity lab increment: **+5 missiles per level**.
+8. Recharge Missile Barrage at level 1: **1,500 waves**.
+9. Recharge Missile Barrage at level 7: **200 waves**.
+10. Galaxy Compressor cooldown reduction values by rarity: **10 / 13 / 17 / 20 seconds**.
+
+**Counting note:** this appendix contains 100 numeric datapoints by its explicit convention: 45 unlock-economy fields + 45 weapon-mechanics fields + 10 global operational values. Repeated values across different tracks remain separate observations when the source assigns them to different fields. These are transcribed statements, not inferred upgrade costs or formulas.
