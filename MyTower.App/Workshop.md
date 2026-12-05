@@ -112,7 +112,5 @@ Selected rows:
 | 10 | 5 | 966 | 4.45K | 147 | 668 |
 | 20 | 10 | 3.66K | 27.18K | 551 | 4.11K |
 | 30 | 15 | 8.63K | 89.09K | 1.26K | 13.27K |
-| 40 | 20 | — | — | — | — |
-| 56 | 28 | — | — | — | — |
 
-The source excerpt does not include the full rows for every level; omitted costs are intentionally not interpolated.
+The indexed excerpt includes selected later rows but not a complete level-by-level table. Omitted costs are intentionally not interpolated.
