@@ -215,3 +215,11 @@ Requested source: https://mytower.app/help
 - Inventory.md records the Help landing route and article coverage status.
 
 **Status:** partial Help-source revalidation; not a complete copy of the /help landing page or all Help articles. No unseen article content was inferred. Source claims remain third-party MyTower documentation, not official-game verification. Continue when the rendered index/article links are accessible.
+
+## User-supplied Help article list — coverage update — 2026-12-05
+
+The requested Help scope is now explicit: /help, /help/ultimate-weapons, /help/perks, /help/enemies-and-waves, /help/tower-stats, /help/builds, and /help/glossary. The exact URLs for all seven routes are tracked in Help.md and Inventory.md.
+
+The available public reader returned indexed article text only for Ultimate Weapons; the direct reader could not open the landing page or the other five child articles. Existing Ultimate Weapons notes remain the only article content rechecked in this pass. The other five child articles and the index are **identified but not copied**. No content was fabricated from route names or outside sources.
+
+Next: secure readable page text/rendered access for the remaining six routes, then copy into the existing topic files and mark each route complete only after source comparison.
