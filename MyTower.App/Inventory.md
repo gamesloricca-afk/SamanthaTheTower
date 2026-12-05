@@ -412,3 +412,14 @@ Source: https://mytower.app/labs/Death%20Wave%20Cells%20Bonus. The captured tabl
 | /labs/Spotlight%20Coin%20Bonus | Ultimate Weapon lab | Indexed 20-level table inspected; full level/value/coin/gem snapshot recorded in Labs.md |
 
 Source: https://mytower.app/labs/Spotlight%20Coin%20Bonus. The displayed cost/time totals are input-dependent page snapshots; do not generalize them to other labs.
+
+
+### Ultimate Weapon numeric reference — unlock and mechanics
+
+| Route / source | Type | Status |
+|---|---|---|
+| /help/ultimate-weapons | Ultimate Weapon reference | 100 numeric datapoints indexed in UltimateWeapons.md: 45 unlock/Plus price fields, 45 weapon-mechanics endpoints, and 10 global operational values |
+
+The price progression is slot-based (not weapon-specific). Weapon stat endpoints, lab limits, and operational values remain separately labelled; this appendix does not infer per-level upgrade costs.
+
+Source: https://mytower.app/help/ultimate-weapons (MyTower third-party Help page, snapshot inspected 2026-12-05).
