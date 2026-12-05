@@ -228,3 +228,21 @@ The following routes have now been individually surfaced in MyTower's indexed pa
 - /data/battle-conditions?tab=tournament-heat
 
 These are verified examples, not proof that each route family is fully enumerated. The category pages for Data, Tools, and Paths returned no readable text in the browser inspection; sitemap.xml and robots.txt were not accessible through the current reader.
+
+
+## 7. Path-family status clarification
+
+The MyTower home page advertises ranked paths for Labs, Stones, Bots, Modules, and Workshop. Individual Lab Damage and Lab EHP pages have been directly inspected. UW Plus Path and Spotlight Coverage Path are named in the Ultimate Weapons Help article. Bot Paths and Module Paths appear as prior discovery leads.
+
+| Path family | Evidence | Status |
+|---|---|---|
+| Lab Damage | Direct page | Inspected in depth |
+| Lab EHP | Direct page | Inspected in depth |
+| UW Plus | Help article mention | Route/configuration not directly inspected |
+| Spotlight Coverage | Help article mention | Route/configuration not directly inspected |
+| Bot | Home-page category and discovery lead | Individual route not confirmed |
+| Module | Home-page category and discovery lead | Individual route not confirmed |
+| Workshop | Home-page category | Individual route not confirmed |
+| Other Stones | Home-page category | Individual route not enumerated |
+
+The category landing page /paths did not expose readable lines, so the route inventory cannot be closed as exhaustive.
