@@ -92,7 +92,12 @@ The listed upgrade/enhancement pages are sample routes only, not a complete rout
 
 The four examples establish that Vault nodes are individual pages grouped by Harmony category and that key cost/remaining-key tables vary by node. They do not establish a complete Vault catalogue.
 
-### Bots
+### Cards — additional page
+
+| Page / route | Function | Status |
+|---|---|---|
+| /cards/wave-accelerator | Card star values, copies/gems, Mastery table | Indexed page content inspected |
+
 
 | Page / route | Function | Status |
 |---|---|---|
