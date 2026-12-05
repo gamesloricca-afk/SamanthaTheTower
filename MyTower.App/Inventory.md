@@ -385,3 +385,12 @@ Sources:
 - https://mytower.app/cards/berserker
 
 All values are MyTower indexed snapshots. They are third-party references, not independent game verification.
+
+## Direct page recheck — Poison Swamp, 2026-12-05
+
+- /uws/Poison%20Swamp — ordinary Upgrades table directly indexed. Captured complete rows 0–5 across Damage, Duration, and Cooldown; captured Damage rows 17–35. The page displays caps Damage 35, Duration 14, Cooldown 15, and track totals 28,716 / 3,500 / 2,010 stones (34,226 combined).
+- Levels 6–16 of Damage are not present in the indexed excerpt; Plus values are separate and were not inferred.
+
+Source: https://mytower.app/uws/Poison%20Swamp
+
+The indexed page is a third-party data snapshot. These rows are not independently verified game data.
