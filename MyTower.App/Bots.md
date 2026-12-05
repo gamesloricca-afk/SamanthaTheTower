@@ -662,3 +662,40 @@ The MyTower search index now exposes the complete Standard tables for Golden Bot
 | Bot Bot | NOT EXTRACTED | NOT EXTRACTED | Tower Hub and pinned SDK only; dedicated Tower Hub page conflict retained |
 
 The cross-source five-Bot stat and Bot+ matrices earlier in this document remain the complete available reference catalogue. The MyTower-only audit is still incomplete for the three missing Standard pages and all five Plus tables. Do not report the MyTower audit as complete until those exact tables are captured.
+
+
+## MyTower Bot page accessibility recheck — 2026-12-05
+
+A fresh access attempt was made for the three missing detail routes using the available page reader, followed by targeted public-index searches for each route and for Plus-mode table content.
+
+| Candidate MyTower page | Direct page-reader result | Public indexed numeric table found in this pass | Final status |
+|---|---|---|---|
+| [Flame Bot](https://mytower.app/bots/Flame%20Bot) | Inaccessible; reader returned an access error | No MyTower Bot detail-table result surfaced | NOT ACCESSIBLE TO CURRENT READER; NOT EXTRACTED |
+| [Amplify Bot](https://mytower.app/bots/Amplify%20Bot) | Inaccessible; reader returned an access error | No MyTower Bot detail-table result surfaced | NOT ACCESSIBLE TO CURRENT READER; NOT EXTRACTED |
+| [Bot Bot](https://mytower.app/bots/Bot%20Bot) | Inaccessible; reader returned an access error | No MyTower Bot detail-table result surfaced | NOT ACCESSIBLE TO CURRENT READER; NOT EXTRACTED |
+
+This result does **not** establish that the routes are absent, deleted, or broken for ordinary users. It establishes only that the current page-reading/search path could not retrieve their Bot tables. Other MyTower pages remain accessible through indexed captures, including the Golden and Thunder Standard tables and the Lab EHP / Lab Damage / Help references.
+
+### Plus-mode accessibility
+
+The indexed Golden and Thunder detail-page captures expose the Standard/Plus selector, but the returned content contains Standard numeric rows only. Targeted searches for Plus-mode numeric rows for Golden, Thunder, Flame, Amplify, and Bot Bot did not surface any MyTower Plus table capture in this pass.
+
+| Bot | Plus selector visible in indexed detail capture | Plus numeric rows retrievable |
+|---|---|---|
+| Golden Bot | Yes | No — NOT ACCESSIBLE / NOT EXTRACTED |
+| Thunder Bot | Yes | No — NOT ACCESSIBLE / NOT EXTRACTED |
+| Flame Bot | No usable detail capture | No — NOT ACCESSIBLE / NOT EXTRACTED |
+| Amplify Bot | No usable detail capture | No — NOT ACCESSIBLE / NOT EXTRACTED |
+| Bot Bot | No usable detail capture | No — NOT ACCESSIBLE / NOT EXTRACTED |
+
+No Plus values, caps, costs, or coverage figures have been estimated from Standard values, TheTowerSDK, or Tower Hub. Those sources remain separately labelled cross-references only.
+
+### Domain audit disposition
+
+- **Cross-source five-Bot catalogue:** documented from Tower Hub and pinned TheTowerSDK 0.14.1; source conflicts and provenance retained.
+- **MyTower Standard tables:** fully extracted only for Golden Bot and Thunder Bot.
+- **MyTower Standard tables for Flame, Amplify and Bot Bot:** cannot currently be accessed through the available reader; NOT EXTRACTED.
+- **MyTower Plus tables for all five Bots:** numeric tables cannot currently be accessed through the available indexed capture; NOT EXTRACTED.
+- **No route-existence conclusion:** reader errors are not proof that a route is missing or unavailable to a normal browser session.
+
+**Disposition:** the remaining MyTower-only Bot audit is blocked by source accessibility. Keep these exact gaps visible; do not mark the MyTower table audit complete until readable page captures are available.
