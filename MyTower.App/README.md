@@ -171,3 +171,10 @@ Sources:
 - https://mytower.app/labs/Perk%20Option%20Quantity
 - https://mytower.app/labs/Generator%20Effect%20Bans
 - https://mytower.app/labs/More%20Round%20Stats
+
+
+## 25 complete lab tables — milestone
+
+Labs.md now contains 25 distinct lab tables with all source-displayed levels transcribed: 18 MyTower indexed-page tables and 7 separately attributed external cross-reference tables. The latest additions include seven complete MyTower pages (Auto Pick Perks, Energy Shield Extra Hit, Flame Bot Burn Stack, Light Speed Shots, Swamp Stun, Shatter Shards, Thunder Bot Linger Time) and seven external tables (Swamp Stun Chance/Time from TheTowerSDK-generated v29.2.0 data, Garlic Thorns, First Perk Choice, Unlock Perks, Improve Trade-Off Perks from Tower Hub, and Cash Mastery from Tower Companion).
+
+The new MyTower batch contains 35 level rows and 426 displayed table fields. The external batch contains 91 level rows; its field sets are retained as published. The 25-table count refers to complete selected tables, not completion of the entire in-game lab catalogue. Source provenance and input-dependent calculator caveats are retained.
