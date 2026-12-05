@@ -337,3 +337,20 @@ Sources:
 - `/labs/Range%20Mastery` — direct 9-level table; values 1.40 through 3.00.
 
 The three pages' captured default cost progression should be treated as page snapshots, not as a universal Mastery cost rule.
+## 11. Ultimate Weapons Help mechanics — additional extraction, 2026-12-05
+
+The current Help article yielded more than 15 distinct mechanics details suitable for later comparison with GRE and TheTowerSDK. They are recorded in Help.md and cross-indexed in UltimateWeapons.md. Highlights include:
+- Chain Lightning's projectile-hit trigger, initial-target exception, and Light Speed Shots frame grouping.
+- Smart Missile search/homing, retargeting, cross-wave persistence, and 150-flight cap.
+- Death Wave tag exclusions, shared wall damage pool, and overlapping-wall behavior.
+- Chrono Field Range side effects and enemy-specific half-slow exceptions.
+- Inner Land Mine armed-position persistence and wasted cooldown condition.
+- Golden Tower kill eligibility and Golden Combo spawn-window eligibility.
+- Poison Swamp poison lifetime after leaving the swamp.
+- Black Hole capture exclusions and Protector exception.
+- Spotlight beam rotation and Boss angular allowance.
+- Multiverse Nexus shared cooldown offsets, UW switch behavior/limit, and perk-granted UW Plus exclusion.
+
+Primary source: https://mytower.app/help/ultimate-weapons (indexed page rechecked 2026-12-05).
+
+All are MyTower Help statements, not official-game verification. Keep the original exceptions and provenance when reconciling them against GRE or SDK source.
