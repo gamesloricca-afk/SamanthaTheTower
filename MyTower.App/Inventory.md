@@ -374,3 +374,14 @@ Help.md and UltimateWeapons.md now record the indexed Help article's nine-step U
 The timer section now distinguishes in-game-time cooldown, overshoot carry, activation-start cadence, fresh-run readiness (including the page's since-29.1 exception), weapon-specific re-trigger behavior, Galaxy Compressor's Recovery Package reduction and Poison Swamp exclusion, tournament duration floors, and saved-run continuation. These remain MyTower Help claims; they are not independently verified game behavior.
 
 Source: https://mytower.app/help/ultimate-weapons. The route is a third-party reference; keep version and exception details attached.
+
+## Direct page recheck — Chrono Field and Berserker, 2026-12-05
+
+- /uws/Chrono%20Field — ordinary upgrade table directly indexed for Duration (levels 0–35), Slow (0–11), and Cooldown (0–12). The three tracks have distinct caps and costs; Plus remains a separate tab and was not inferred from these rows.
+- /cards/berserker — direct card page confirms Epic rarity, 750-stone Mastery cost, Berserker effect wording, Viking Funeral Mastery, and values 30–300 for Mastery levels 0–9.
+
+Sources:
+- https://mytower.app/uws/Chrono%20Field
+- https://mytower.app/cards/berserker
+
+All values are MyTower indexed snapshots. They are third-party references, not independent game verification.
