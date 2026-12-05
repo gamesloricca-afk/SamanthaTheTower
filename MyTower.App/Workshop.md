@@ -553,3 +553,102 @@ This means the Tower Hub page's older opened HTML is not aligned with its newer 
 - No canonical GKB claim is created or published by this MyTower documentation pass.
 
 **Updated status: PARTIALLY RECONCILED — NOT COMPLETE.** Continue within `Workshop.md`; do not advance to another documentation file until the remaining MyTower routes and version differences are checked.
+
+
+## Workshop source recheck — expanded base-upgrade matrix and Tower Hub version refresh — 2026-12-05
+
+This pass extends the earlier representative sample comparison. It does not yet claim every MyTower route or every level was inspected.
+
+### 1. MyTower indexed routes and access status
+
+Direct browser/page-reader opens were retried for Attack Speed, Critical Chance, Health, Free Utility Upgrade, and Health +. Each returned an inaccessible-page error rather than readable HTML. Record those exact pages as **TIDAK DAPAT DIAKSES** by direct open. The indexed page extracts already preserved in this document remain usable as indexed captures, not as a direct interactive session.
+
+The indexed material now supports these additional base-upgrade endpoints:
+- Attack Speed: 99 purchases; level 1 value 1.05, 30 coins, 5 cash.
+- Critical Chance: 79 purchases; level 1 value 2, 50 coins, 4 cash.
+- Health: 6,000 purchases; level 1 value 10, 30 coins, 10 cash.
+- Health Regen: 6,000 purchases; levels 1–12 extracted.
+- Defense Absolute: 5,000 purchases; early rows extracted.
+- Lifesteal: 80 purchases; early rows extracted.
+- Thorns: 99 purchases; early rows extracted.
+- Land Mine Damage: 200 purchases; levels 1–12 extracted.
+- Coins / Kill Bonus: 149 purchases; selected rows extracted.
+- Free Utility Upgrade: 99 purchases; indexed levels 0–99 and total 4.05M coins / 506.57K cash.
+- Recovery Amount: 300 purchases; opening rows and values indexed.
+- Max Recovery: 500 purchases; opening rows and values indexed.
+- Enemy Health Level Skip: indexed controls and page context; complete row schedule not copied.
+
+### 2. SDK 0.14.1 base table comparison
+
+The SDK raw table is `src/data/workshop/table.json`, blob `9ff130308dcbfa9eb2655bea02278aa8ccf63d52`. It contains 48 named tables. For each purchased level L, the SDK row at index L contains the post-purchase value, while the purchase price comes from index L-1. This distinction is necessary to compare with MyTower's displayed Level L row.
+
+| Upgrade | SDK rows | SDK cap represented | MyTower sample / endpoint | Comparison |
+|---|---:|---:|---|---|
+| Attack Speed | 100 | 99 purchases | Level 1 = 1.05; 30 coins / 5 cash; max 99 | MATCH |
+| Critical Chance | 80 | 79 purchases | Level 1 = 2; 50 coins / 4 cash; max 79 | MATCH |
+| Health | 6,001 | 6,000 purchases | Level 1 = 10; 30 coins / 10 cash; max 6,000 | MATCH |
+| Health Regen | 6,001 | 6,000 purchases | Level 1 = 0.04; 30 coins / 5 cash; max 6,000 | MATCH to displayed precision |
+| Defense Absolute | 5,001 | 5,000 purchases | Level 1 = 0.5; 50 coins / 3 cash; max 5,000 | MATCH to displayed precision |
+| Lifesteal | 81 | 80 purchases | Level 1 ≈ 0.10; 60 coins / 10 cash; max 80 | MATCH to displayed precision |
+| Thorns | 100 | 99 purchases | Level 1 = 1; 60 coins / 10 cash; max 99 | MATCH |
+| Multishot Chance | 100 | 99 purchases | Levels 1–11, max 99 | MATCH |
+| Land Mine Damage | 201 | 200 purchases | Level 1 = 110; 500 coins / 25 cash; max 200 | MATCH |
+| Coins / Kill Bonus | 150 | 149 purchases | Level 1 = 1.01; 50 coins / 10 cash; max 149 | MATCH |
+| Free Utility Upgrade | 100 | 99 purchases | Level 1 = 0.5; 100 coins / 16 cash; max 99 | MATCH |
+| Recovery Amount | 301 | 300 purchases | Level 1 = 0.144; 1,000 coins / 30 cash; max 300 | MATCH |
+| Max Recovery | 501 | 500 purchases | Level 1 = 1.53; 1,000 coins / 30 cash; max 500 | MATCH |
+| Enemy Health Level Skip | 700 | 699 purchases | Indexed route exposes progress/controls; full MyTower rows not extracted | STRUCTURE/CAP MATCH; row-by-row comparison incomplete |
+
+The values/costs above are representative row checks, not an assertion that every row in every table was compared. The SDK's 48 raw names include one table (`Death Defy`) not mapped by the 47 public Workshop progress definitions; retain that mapping gap separately.
+
+### 3. Tower Hub base Workshop cross-check
+
+The Tower Hub pages opened or indexed for this pass are recorded in [TowerHub.md](TowerHub.md). Representative results:
+
+- Attack Speed: 99 purchases, base 1.00, +0.05 per level to 5.95; opening costs match MyTower and SDK.
+- Critical Chance: 79 purchases, +1 percentage point per level to 80%; MyTower/SDK opening values and costs agree.
+- Health and Health Regen: 6,000 purchases; SDK arrays contain 6,001 rows (base + purchases). Tower Hub's older Health Regen HTML table rounds the early level-1 value to 0, whereas SDK/MyTower preserve approximately 0.04. This is a display-precision difference.
+- Defense Absolute: 5,000 purchases; matches SDK row count and MyTower's indexed maximum.
+- Land Mine Damage: 200 purchases, base 100%, +10 percentage points per level to 2,100%; matches MyTower and SDK. A “200” maximum is a level count, not a stat value.
+- Lifesteal: 80 purchases, maximum displayed 4.46%; matches the SDK row count and MyTower's indexed max.
+- Thorns: 99 purchases, maximum 99%; matches SDK and MyTower.
+- Coins Per Kill: 149 purchases, 1.00× to 2.49×; matches SDK and MyTower.
+- Free Utility Upgrade: 99 purchases, +0.5 percentage points per level; matches the corrected MyTower 0–99 extract and SDK.
+- Recovery Packages: Tower Hub lists Recovery Amount 300 levels, Max Recovery 500 levels, Package Chance 60 levels. SDK table lengths for Recovery Amount and Max Recovery match the first two; Package Chance was not included in the sampled SDK row table here.
+- Enemy Level Skip: Tower Hub lists 699 levels per Attack/Health track, 35% maximum; SDK raw table contains 700 rows for Enemy Health Level Skip. MyTower row-level schedule remains incomplete.
+
+### 4. Tower Hub page-version conflict — current v29 index versus older opened HTML
+
+The opened HTML bodies for Workshop Upgrades, Workshop Enhancement, Health, Health Regen, Attack Upgrades, Attack Speed, Defense Enhancements, Free Upgrades, Land Mine, Coins Per Kill Bonus and Utility Upgrades are stamped **Last verified 2026-07-29**. The newer search-indexed pages retrieved on 2026-12-05 include individual pages marked **Last verified 2026-11-01** and a Workshop Enhancement summary explicitly labelled **v29.0.5**.
+
+The two retrieval layers disagree on enhancement caps:
+
+| Enhancement group | Older opened HTML (2026-07-29) | Newer indexed v29.0.5 extract (retrieved 2026-12-05) | SDK 0.14.1 runtime test | SDK auxiliary JSON |
+|---|---:|---:|---:|---:|
+| Twelve standard ladders | 400 | 600 | 400 | 600 |
+| Attack Speed | 75 | 100 | 75 | 100 |
+| Orb Size | 200 | 250 | 200 | 250 |
+| Coin Bonus | 200 | 300 | 200 | 300 |
+| Cells / Kill Bonus | 200 | 300 | 200 | 300 |
+| Free Upgrades | 100 | 150 | 100 | 150 |
+| Enemy Level Skips | 60 | 60 | 60 | 60 |
+
+The later indexed extract also says the v29.0.5 standard 600-level curve costs 441.24s before discounts, with the listed special curves. MyTower indexed Health + (600), Coin Bonus + (300), and Free Upgrades + (150) support the newer cap family. The SDK auxiliary `enhancement-costs.json` arrays also match those lengths and the MyTower Health + early prices. However, the SDK 0.14.1 public runtime definitions and tests still assert the older ladder set. Do not represent the newer JSON arrays as the SDK runtime behavior.
+
+### 5. Reconciliation classification update
+
+- Base-upgrade samples listed in section 2: `EXACT_DUPLICATE` across MyTower and SDK for the checked rows, allowing displayed rounding.
+- Base caps listed in section 3: `EXACT_DUPLICATE` for the checked items; do not extend this to uninspected catalogue entries.
+- Enhancement caps: `VERSION_VARIANT` / `CONFLICT` across Tower Hub page revisions and SDK data layers. Preserve both versions and provenance.
+- Enemy Health Level Skip: `INSUFFICIENT_EVIDENCE` for a full MyTower row-level comparison; only route/control/cap structure is available.
+- SDK `Death Defy` raw-table/public-definition mapping: `SAME_SUBJECT_REVIEW`; not evidence of a missing in-game upgrade.
+
+### 6. Remaining work in this file
+
+- Enumerate every base Workshop route in all three categories and capture the missing tables (including Package Chance and other utility/attack/defense items not yet sampled).
+- Inspect all 18 MyTower Enhancement routes individually and compare full level/cost tables, unlock thresholds and cap.
+- Resolve the SDK runtime-vs-auxiliary enhancement split using a later SDK release or explicit upstream clarification; do not patch the pinned 0.14.1 package.
+- Reopen MyTower in a browser/DOM-capable source if possible. Direct page reader opens listed above remain **TIDAK DAPAT DIAKSES**; indexed text must not be described as live page access.
+- Keep GRE v39 as structural evidence only unless the raw evidence contains a concrete, independently corroborated value/formula.
+
+**Status: PARTIALLY RECONCILED — NOT COMPLETE.** The active file remains Workshop.md.
