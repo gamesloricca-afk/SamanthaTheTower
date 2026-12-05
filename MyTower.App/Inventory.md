@@ -1,0 +1,131 @@
+# MyTower.app — Page and Feature Inventory
+
+**Inspection date:** 2026-12-05  
+**Scope:** Publicly discoverable MyTower.app routes and features surfaced by direct page indexing, MyTower's own navigation/help, and clearly marked community discovery.  
+**Status:** Expanded but not exhaustive. The app is heavily interactive/dynamic; the search index did not expose a complete route manifest or readable category index pages. No route should be marked fully reviewed solely because it appears in this inventory.
+
+## 1. Top-level navigation
+
+| Section | Purpose stated by MyTower | Route |
+|---|---|---|
+| Home | Overview and entry points | https://mytower.app/ |
+| Data | Upgrade costs/graphs, unlocks, spawns, milestones, game data | https://mytower.app/data |
+| Tools | Calculators, planners, visualizers | https://mytower.app/tools |
+| Paths | Ranked upgrade paths for Labs, Stones, Bots, Modules, Workshop | https://mytower.app/paths |
+| Farm | Cross-run farming tracker | https://mytower.app/farm |
+| Profile | Optional public build/profile | https://mytower.app/me |
+
+The /data, /tools, and /paths category pages were reachable as URLs but did not return readable lines in the browser inspection. Their child routes are therefore enumerated from indexed individual pages and Help references, not a complete live menu scrape.
+
+## 2. Individual routes directly surfaced
+
+### Data and upgrade tables
+
+| Page / route | Type | Status |
+|---|---|---|
+| /data/battle-conditions?tab=tournament-heat | Battle Condition values, Tournament Heat tab | Indexed page content inspected |
+| /data/elite-spawns | Elite spawn thresholds, tier/cell table | Indexed page content inspected |
+| /workshop/upgrade/utility/Max%20Recovery | Workshop upgrade table | Indexed page content inspected |
+| /workshop/upgrade/utility/Recovery%20Amount | Workshop upgrade table | Indexed page content inspected |
+| /workshop/upgrade/utility/Free%20Utility%20Upgrade | Workshop upgrade table | Indexed page content inspected |
+| /workshop/upgrade/defense/Land%20Mine%20Damage | Workshop upgrade table | Indexed page content inspected |
+| /workshop/enhancement/utility/Free%20Upgrades%20%2B | Workshop Enhancement table | Indexed page content inspected |
+| /labs/Enemy%20Health%20Level%20Skip | Lab table | Identified; partial initial inspection |
+| /labs/Swamp%20Rend%20-%20Additional%20Enemies | Lab table | Indexed page identified |
+| /labs/Auto%20Pick%20Perks | Lab table | Indexed page identified |
+| /labs/Free%20Upgrades%20Mastery | Lab table | Indexed page content inspected |
+| /labs/Flame%20Bot%20-%20Burn%20Stack | Lab table | Indexed page content inspected |
+| /labs/Spotlight%20Coin%20Bonus | Lab table | Indexed page content inspected |
+| /labs/Energy%20Shield%20Extra%20Hit | Lab table | Indexed page content inspected |
+
+### Tools
+
+| Page / route | Function | Status |
+|---|---|---|
+| /tools/gem-calculator | Gem Rush duration/cost calculator | Indexed page content inspected |
+| /tools/enemy-stats/advanced?from=lab-ehp-path | Enemy Stats; Wave Thresholds and Stats | Indexed page content inspected |
+| Range Visualizer | Range/shockwave/Black Hole/ILM/enemy movement visualizer | Announced by community; route not established |
+| Lab Planner | Plan/chart labs | Announced by community; route not established |
+| UW Timing / Sync Visualizer | Weapon cycle synchronization | Named in MyTower Help; standalone route not established |
+| Perma view | Permanent uptime evaluation with Galaxy Compressor/MVN | Named in MyTower Help |
+| MVN Cooldown view | Shared cooldown calculator | Named in MyTower Help |
+| SM Damage Calculator | Smart Missile hit calculator | Named in MyTower Help |
+| Coverage | Weapon field coverage | Named in MyTower Help |
+| Golden Combo | Golden Tower Plus lump calculator | Named in MyTower Help |
+| Upgrade graph/visualizer | Per-level change visualization | Community announcement; Spotlight graph example |
+
+### Paths
+
+| Page / route | Function | Status |
+|---|---|---|
+| /paths/lab-damage | Ranked lab path for damage objective | Indexed page content inspected |
+| /paths/lab-ehp | Ranked lab path for EHP objective | Indexed page content inspected |
+| /paths/stone-ehp | Stone path for EHP/defense levers | Indexed page content inspected |
+| /paths/ilm-plus | Inner Land Mines Plus burst path | Indexed page content inspected |
+| UW Plus Path | Ordering of UW Plus upgrades | Named in Help; route not established |
+| Spotlight Coverage Path | Orders Spotlight Angle/Quantity for coverage | Named in Help; route not established |
+| Bot paths | Advertised family | Individual routes not enumerated |
+| Module paths | Advertised family | Individual routes not enumerated |
+| Workshop paths | Advertised family | Individual routes not enumerated |
+| Other Lab/Stone paths | Advertised families | Individual routes not enumerated |
+
+### Farm and Profile
+
+| Page / route | Function | Status |
+|---|---|---|
+| /farm | Cross-run tracker; import save/manual Battle Report | Indexed page content inspected |
+| /me | Profile configuration entry | Indexed page content inspected |
+| /me/profile | Profile setup/configuration | Identified in prior page inspection |
+| Profile comparison | Compare another shared profile with own tower | Community announcement; exact interface/schema not inspected |
+| Run sharing | Share a farming/tournament run | Community announcement; exact route/schema not inspected |
+
+### Help and site information
+
+| Page / route | Function | Status |
+|---|---|---|
+| /help | Help landing/library | URL known; full article index not readable |
+| /help/ultimate-weapons | UW mechanics, calculations, timers, simulator | Indexed article content reviewed in depth |
+| /about/info | Support, creator code, acknowledgements | Indexed page content inspected |
+| /changelog | Change history | Link surfaced on home page; entries not enumerated |
+| /privacy | Privacy information | Link surfaced on home page; content not inspected |
+| /terms | Terms and attribution | Link surfaced on home page; content not fully inspected |
+
+## 3. Community discovery leads — not direct page verification
+
+A community announcement about MyTower additions reports:
+- Milestone page for tier progression unlocks
+- Fleet spawn/drop-rate tables
+- Elite spawn/drop tables
+- Lab Planner
+- Range Visualizer
+- Profile comparison
+- Farm metrics: module shards/hour and reroll shards/hour
+- Run sharing
+- Per-level upgrade visualizations/graphs
+
+Source: https://www.reddit.com/r/TheTowerGame/comments/1uyphf5/new_features_and_changes_to_mytowerapp/
+
+These are discovery leads only. They do not establish current route names, current availability, formulas, or complete data fields. Recheck the live MyTower app before relying on them.
+
+## 4. Inventory gaps and next review targets
+
+1. Obtain a complete route list from MyTower's own navigation or a public route manifest; sitemap.xml and robots.txt were not accessible through the current web reader.
+2. Enumerate every Workshop upgrade family and every upgrade route.
+3. Enumerate every Workshop Enhancement family and every enhancement route.
+4. Enumerate every Lab and Mastery page, including all table columns and input defaults.
+5. Enumerate complete Data pages for enemies, fleets, battle conditions, milestones, unlocks, cards, modules, bots, relics, Vault, perks, and UW tables.
+6. Inspect every Tools calculator and visualizer directly, recording inputs, outputs, formulas, rounding, and edge cases.
+7. Enumerate all Path routes, including Bot, Module, Workshop, UW Plus, and Spotlight Coverage.
+8. Enumerate the Help article index beyond Ultimate Weapons.
+9. Inspect Changelog, Privacy, and Terms directly.
+10. Record whether each route is dynamic, account-gated, save-dependent, or query/tab-dependent.
+
+## 5. Source and confidence rules
+
+- **Direct page:** MyTower page content was visible in search-indexed page output.
+- **Help mention:** A feature is named in MyTower Help, but its own page was not inspected.
+- **Community lead:** A feature was reported in a community post; confirm on MyTower before treating it as current.
+- **Route known, content unavailable:** The URL is known but the page did not expose readable content.
+- **Not enumerated:** No complete route list was recovered; absence from this file does not mean the feature/page does not exist.
+
+MyTower describes itself as fan-made and not affiliated with The Tower or Tech Tree Games. It requests attribution with a linkback when its data is reused: https://mytower.app/terms
