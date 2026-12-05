@@ -19,6 +19,7 @@
 | [Inventory.md](Inventory.md) | Route/feature inventory, coverage status, source confidence, unresolved routes |
 | [Data.md](Data.md) | Data tables, costs, labs, workshop, spawns, battle conditions, unlock tables |
 | [Cards.md](Cards.md) | Card rarity, star progression, copies, gem cost, Mastery levels |
+| [Bots.md](Bots.md) | Bot upgrade tables, medal costs, standard/Plus values, estimated coverage |
 | [UltimateWeapons.md](UltimateWeapons.md) | UW unlock prices and per-weapon upgrade tables |
 | [Tools.md](Tools.md) | Calculators, planners, simulators, visualizers, model inputs |
 | [Paths.md](Paths.md) | Ranked upgrade paths, ROI logic, assumptions, path inputs |
