@@ -186,3 +186,20 @@ The previous mixed-source lab milestone has been reset. The active lab dataset n
 ### Lab documentation scope
 
 Lab data in this project is sourced only from `mytower.app`. `Labs.md` contains direct MyTower page table snapshots. `LabIndex.md` records the first-party discovery inventory visible on MyTower's Lab EHP path and tracks which individual pages still need extraction. Do not substitute TheTowerSDK, Tower Hub, Tower Companion, or other community sources for missing MyTower page data.
+
+
+## MyTower copy task — progress checkpoint — 2026-12-05
+
+**Requested destination:** `TestAccount/MyTower.App/` (the repository's existing directory uses this exact capitalization).
+
+**Repository inspection:** the active `TestAccount` HEAD at the start of this checkpoint was `3bcedd2cfd273233d8e4d52a30ac78fdcedac6d0`. The directory already contains the 17 reference documents listed above; this task continues that existing collection rather than creating a parallel folder.
+
+**Source review:** the existing README, Inventory, Data, Profile, Farm, and Tools notes were reviewed. They document public MyTower routes and page snapshots inspected on 2026-12-05, but explicitly leave substantial coverage gaps (including remaining Lab pages, full Workshop/Enhancement tables, Bot Plus tables, full Data route coverage, and several tool/profile schemas).
+
+**Access limitation:** the public MyTower homepage is reachable, but the available text reader returned no readable page content for `https://mytower.app/`. No authenticated MyTower session, account export endpoint, or bulk-download interface was available in this task context. Therefore, no new live-site rows or account data are claimed as copied in this checkpoint.
+
+**Input file noted:** a separate `loricca.json` attachment was supplied in the conversation. Its top-level fields identify it as a *The Tower* account/save export (including ExportVersion, ExportedAt, VersionNumber, DataVersion, and player progression values); it is not a MyTower website data dump. It has not been inserted into this public-source reference folder, and player-specific save/profile data must remain separate from general MyTower reference material.
+
+**Status:** repository and existing progress inspected; live-source extraction is **BLOCKED pending readable MyTower page/export access**. Existing notes remain intact. No canonical GKB publication is implied by this MyTower reference task.
+
+**Next action:** provide either (a) the exact MyTower page URLs or exported data files to copy, or (b) an authenticated browser session with the required pages already accessible. Continue appending source-linked observations to the relevant existing topic files and update Inventory.md/this log as each route is completed. Preserve the MyTower attribution/linkback requirement above.
