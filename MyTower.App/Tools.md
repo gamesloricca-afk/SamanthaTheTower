@@ -99,3 +99,23 @@ These names are source-confirmed mentions in Help. Their standalone routes and f
 - A simulator is a model. Its outputs are not automatically proof that the game engine behaves identically.
 - Preserve the tool's own assumptions, exclusions, and known limitations with any extracted result.
 - A community announcement establishes that a feature was announced, not that its current implementation or formula has been verified.
+
+
+## Perk Monte Carlo
+
+The Perk Monte Carlo tool exposes these inputs:
+- Trials
+- Seed
+- Target wave
+- Intro Sprint end wave (0 = off)
+- Standard Perks Bonus (0–25)
+- Auto Pick Ranking (0–32)
+- Waves Required (0–100)
+- Perk Option Quantity (0–2)
+- Priority list, bans, first perk, and graph picks
+
+The page reports 34 perks in its priority/bans interface and runs a Monte Carlo simulation after Generate is selected.
+
+Source: https://mytower.app/tools/perk-monte-carlo
+
+The inspected page identifies the inputs and simulation purpose, but the exact sampling algorithm, random-number generator, confidence interval, stopping criteria, and output schema were not exposed in the indexed page text. Do not infer them.
