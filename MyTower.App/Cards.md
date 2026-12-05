@@ -71,3 +71,18 @@ Sources:
 - Not every card's star values, rarity, mastery cost, and Mastery table have been extracted.
 - Card category/index page content was not readable in the current browser inspection.
 - Do not infer uninspected card effects or Mastery values from other cards.
+
+
+## Additional sample — Wave Accelerator
+
+- Rarity: Epic
+- Mastery cost: 1,000 stones
+- Effect: reduces cooldown between waves.
+- Star values: 30, 34, 38, 42, 46, 50, 54 across 1★–7★.
+- Cumulative copies: 1, 4, 9, 17, 29, 49, 81.
+- Cumulative gems: 20, 80, 180, 340, 580, 980, 1,620.
+- Mastery: Spawn Accelerator; levels 0–9 show 110, 120, 130, 140, 150, 160, 170, 180, 190, 200.
+
+Source: https://mytower.app/cards/wave-accelerator
+
+This page shows a shared copy/gem progression with Intro Sprint, but the value progression and Mastery are card-specific. Continue to store each card's own table rather than infer its effect from rarity or star.
