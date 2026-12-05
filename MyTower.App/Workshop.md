@@ -149,3 +149,50 @@ Route: https://mytower.app/workshop/upgrade/defense/Health
 The indexed page explicitly exposes Levels above 6000 and states that levels above 6000 cannot be bought. The page includes separate coin and cash cost columns, cumulative totals, and remaining balances. This cap statement is specific to the inspected Health page; do not generalize it to every Workshop upgrade without checking the relevant page.
 
 Sources: the direct MyTower routes listed above.
+
+
+## Additional directly indexed samples — Utility and Enhancement routes
+
+### Coins / Kill Bonus
+
+Route: https://mytower.app/workshop/upgrade/utility/Coins%20%2F%20Kill%20Bonus
+
+The indexed default table shows Level 0 value 1.00, Level 1 value 1.01, and Level 10 value 1.10. It exposes per-level and cumulative Coins and Cash, plus remaining totals. The visible initial snapshot reports 19.47M remaining coins and 653.64K remaining cash. Selected rows:
+
+| Level | Value | Coins | Total coins | Cash | Total cash |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 1.00 | — | 0 | — | 0 |
+| 1 | 1.01 | 50 | 50 | 10 | 10 |
+| 2 | 1.02 | 83 | 133 | 12 | 22 |
+| 3 | 1.03 | 126 | 259 | 15 | 37 |
+| 4 | 1.04 | 180 | 439 | 19 | 56 |
+| 5 | 1.05 | 248 | 687 | 24 | 80 |
+| 10 | 1.10 | 838 | 3.52K | 61 | 301 |
+
+These are selected values from the indexed page state; no cost formula is inferred.
+
+### Enemy Level Skip +
+
+Route: https://mytower.app/workshop/enhancement/utility/Enemy%20Level%20Skip%20%2B
+
+The page exposes a separate Enhancement route with current-progress control, x1/x5/x10/x100 increments, Table/Graph views, expandable columns, and a lab × Vault coin-reduction note. The visible sample starts at 1.00 at level 0, 1.01 at level 1 (5.00B coins), 1.02 at level 2 (15.50B), and 1.03 at level 3 (202.98B). Later displayed rows include level 22 at 1.22; this is not a complete table extraction.
+
+### Coin Bonus +
+
+Route: https://mytower.app/workshop/enhancement/utility/Coin%20Bonus%20%2B
+
+A recheck shows a page-state table with value 1.00 at level 0, 1.01 at level 1 (5.00B coins), 1.02 at level 2 (6.25B), and 1.03 at level 3 (12.46B). The page exposes current progress, x1/x5/x10/x100 increments, Table/Graph views, and expandable columns. Its indexed initial snapshot reports 2.99S remaining; this is a page-state total, not a universal balance.
+
+### Cash Bonus +
+
+Route: https://mytower.app/workshop/enhancement/utility/Cash%20Bonus%20%2B
+
+The visible table shows 1.00 at level 0, 1.01 at level 1, and increments of 0.01 through the captured rows. The page exposes the same Enhancement controls and a lab × Vault discount note. Its displayed total cost is 441.24s in this indexed snapshot. Preserve the site's suffix as displayed; no conversion or formula is inferred.
+
+### Free Utility Upgrade — cross-check
+
+Route: https://mytower.app/workshop/upgrade/utility/Free%20Utility%20Upgrade
+
+The indexed page shows 56 maximum levels and value increments of 0.5 per level. It exposes paired Coins/Cash per-level, cumulative, and remaining columns. The default snapshot reports 4.05M coins and 506.57K cash to max. Selected early rows are already recorded above; the complete table was not captured.
+
+All values in this section are MyTower-displayed table snapshots with the visible default progress/discount context. They are not independently verified game data and should not be generalized to other accounts or versions.
