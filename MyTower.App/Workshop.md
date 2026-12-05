@@ -114,3 +114,38 @@ Selected rows:
 | 30 | 15 | 8.63K | 89.09K | 1.26K | 13.27K |
 
 The indexed excerpt includes selected later rows but not a complete level-by-level table. Omitted costs are intentionally not interpolated.
+
+## Additional directly indexed Workshop samples — 2026-12-05
+
+### Max Recovery
+
+Route: https://mytower.app/workshop/upgrade/utility/Max%20Recovery
+
+The indexed page shows a Utility upgrade table with per-level and cumulative Coins and Cash, plus remaining Coins and Cash. Its displayed starting value is 1.5; level 1 is 1.53 and level 12 is 1.86. The page's initial snapshot reports remaining totals of 15.77T coins and 1.04B cash. These are page-state values, not a complete max-level or universal cost record.
+
+### Recovery Amount
+
+Route: https://mytower.app/workshop/upgrade/utility/Recovery%20Amount
+
+The indexed table exposes the same paired currency columns (Coins and Cash) and cumulative/remaining totals. The displayed starting value is 0.14; the first levels show 0.14, 0.15, and 0.16 after rounding. The initial snapshot reports 1.33T remaining coins and 173.15M remaining cash. Do not derive its internal precision or formula from the rounded display.
+
+### Enemy Health Level Skip
+
+Route: https://mytower.app/workshop/upgrade/utility/Enemy%20Health%20Level%20Skip
+
+The indexed page exposes a current-progress control, Levels above 6000 control, x1/x5/x10/x100 purchase-step buttons, Table/Graph views, and expandable columns. Its note states that levels above 6000 cannot be bought. The displayed row values and prices are an indexed snapshot and are not copied here as a complete table.
+
+### Enhancement samples
+
+- Free Upgrades +: https://mytower.app/workshop/enhancement/utility/Free%20Upgrades%20%2B — table and graph controls; displayed level value rises from 1 at level 0 to 1.01 at level 1, with costs reduced by a lab × Vault discount.
+- Cash Bonus +: https://mytower.app/workshop/enhancement/utility/Cash%20Bonus%20%2B — table and graph controls; displayed value rises by 0.01 per level in the visible rows. The displayed total cost is 441.24s in that page snapshot.
+
+These are examples of page-specific columns and visible rows only. Do not infer missing max levels, all costs, discount formulas, or full category catalogues from the excerpts.
+
+### Health upgrade cap
+
+Route: https://mytower.app/workshop/upgrade/defense/Health
+
+The indexed page explicitly exposes Levels above 6000 and states that levels above 6000 cannot be bought. The page includes separate coin and cash cost columns, cumulative totals, and remaining balances. This cap statement is specific to the inspected Health page; do not generalize it to every Workshop upgrade without checking the relevant page.
+
+Sources: the direct MyTower routes listed above.
