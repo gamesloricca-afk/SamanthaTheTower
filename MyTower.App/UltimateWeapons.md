@@ -109,3 +109,50 @@ The current indexed Help article was re-opened and the following distinct mechan
 Source: https://mytower.app/help/ultimate-weapons (indexed page rechecked 2026-12-05).
 
 These rows are intentionally compact cross-reference records. More detailed descriptions and the original caveats remain in Help.md. Do not convert the Help statements into VERIFIED game claims without corroborating evidence.
+
+
+## Unlock prices, stat assembly, and timer model — Help extraction
+
+Source: https://mytower.app/help/ultimate-weapons (indexed page rechecked 2026-12-05). These are third-party Help statements, not independent game-engine verification.
+
+### Unlock prices by owned-UW count
+
+| Unlock order | UW unlock (stones) | UW Plus unlock (stones) |
+|---:|---:|---:|
+| 1 | 5 | 500 |
+| 2 | 50 | 625 |
+| 3 | 150 | 750 |
+| 4 | 300 | 975 |
+| 5 | 800 | 1,250 |
+| 6 | 1,250 | 1,650 |
+| 7 | 1,750 | 2,200 |
+| 8 | 2,400 | 2,900 |
+| 9 | 3,000 | 3,800 |
+
+The sequence depends on how many weapons are already owned, not which weapon is selected. Each weapon has three ordinary stone-upgrade tracks; Plus has a separate level/cost table.
+
+### Stat assembly order
+
+MyTower Help defines this order for an upgraded stat:
+1. Read the base table value at the selected level.
+2. Add the applicable lab.
+3. Apply the special pre-substat multipliers: Black Hole Size Vault node or Golden Tower Bonus perk, for those stats only.
+4. Add Core module substats.
+5. Apply Golden Tower Bonus Vault multiplier, for that stat only.
+6. For damage stats, apply Ultimate Damage relics, Ultimate Damage Vault, weapon-specific damage Vault node, UW Dissonance boost, and applicable weapon damage perk.
+7. Add flat perks such as Extra Smart Missiles, Death Wave Bonus Wave, Chrono Field Duration, or Black Hole Duration.
+8. Clamp to the stated limit.
+
+The page names three limits: Inner Land Mines cooldown ≥37 s, Chrono Field Slow % ≤90%, and Chain Lightning Chance % ≤100%. Its Golden Tower Bonus worked example reaches 47.38 from level-20 table value 21, lab +3.75, perk ×1.5, Core substats +8, and Vault ×1.05. Keep the example separate from general constants.
+
+### Cooldown timing and special cases
+
+- Cooldowns count in game time; overshoot is carried into the next cycle. The next activation is measured from the prior activation's start, not its end.
+- A cooldown weapon fires on expiry even with no enemies present.
+- Fresh-run timers normally begin at full cooldown. Since version 29.1, Chrono Field, Poison Swamp, Golden Tower, or Black Hole starts ready when cooldown is at or below duration; Death Wave does not, except with Multiverse Nexus. The readiness check excludes perks.
+- Re-trigger behavior differs: Golden Tower/Black Hole queue; Chrono Field restarts duration; Poison Swamp overlaps; Death Wave queues effect waves; Smart Missiles/Inner Land Mines are instant.
+- Galaxy Compressor removes 10/13/17/20 seconds from cooldown timers per Recovery Package by rarity; Poison Swamp is excluded.
+- Tournament Ultimate Weapon Durations shortens Golden Tower, Black Hole, Chrono Field, and Poison Swamp, with floors of 15/15/5/2 seconds; duration is fixed at activation. Death Wave is not shortened.
+- Resuming a saved run resumes active Black Hole, Golden Tower, Chrono Field, and an in-progress Death Wave volley.
+
+Do not merge these timer rules into a single generic “all UWs behave the same” rule. Preserve weapon-specific queue/restart/overlap behavior and the stated version 29.1 boundary.
