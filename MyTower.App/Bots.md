@@ -2,7 +2,7 @@
 
 **Source theme:** Bot upgrade tables and Standard/Plus progression  
 **Inspection date:** 2026-12-05  
-**Coverage:** Golden Bot and Thunder Bot directly inspected; not a complete Bot catalogue.
+**Coverage:** MyTower indexed Standard tables fully extracted for Golden Bot and Thunder Bot; direct browser opening of those app routes remains unavailable. Flame Bot, Amplify Bot and Bot Bot MyTower detail tables, plus all five Plus-mode numeric tables, remain NOT EXTRACTED. The cross-source catalogue for all five Bots is documented separately below.
 
 ## Bot detail page structure
 
@@ -559,3 +559,106 @@ These are root-level selected research fields, not per-preset Bot upgrade levels
 - SDK source: `src/save/bots/read.ts` at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, specifically `remapBotLevelsFromGameSaveOrder`, `readUserBotDataRow`, and the v28+ per-Bot preset reader.
 - SDK types: `src/save/bots/types.ts`, which separates `unlocked`, `active`, `levels`, `selectedLevels`, `plusUnlocked`, and `plusLevel`.
 - This account snapshot supplements the five-Bot catalog above. It does not resolve the MyTower detail-page gaps or any Tower Hub / SDK Bot Bot conflicts.
+
+
+---
+
+## MyTower indexed full Standard tables — complete rows captured (2026-12-05)
+
+The MyTower search index now exposes the complete Standard tables for Golden Bot (levels 0–30) and Thunder Bot (levels 0–20), including per-stat medal cost, cumulative cost, remaining cost and Estimated coverage. The direct page reader still cannot open the app routes; these are full indexed page captures, not a successful interactive page session. The page itself exposes Standard/Plus selection, but the extracted rows below are the Standard view.
+
+**Shared per-track medal cost by purchased level:** level 0 = no purchase; level 1 = 100; level 2 = 140; level 3 = 180; then +40 per next level. Cumulative and remaining costs are per stat track, not shared across all four tracks. A dash means MyTower does not display a value for that stat at that level; it does not mean zero.
+
+### Golden Bot — MyTower Standard, all levels
+
+| Level | Duration | Cooldown | Bonus | Range | Estimated coverage |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 20.0 s | 120 s | 2.00× | 20 m | 3.0% |
+| 1 | 20.5 s | 117 s | 2.20× | 22 m | 5.5% |
+| 2 | 21.0 s | 114 s | 2.40× | 24 m | 8.0% |
+| 3 | 21.5 s | 111 s | 2.60× | 26 m | 10.6% |
+| 4 | 22.0 s | 108 s | 2.80× | 28 m | 13.1% |
+| 5 | 22.5 s | 105 s | 3.00× | 30 m | 15.6% |
+| 6 | 23.0 s | 102 s | 3.20× | 32 m | 18.1% |
+| 7 | 23.5 s | 99 s | 3.40× | 34 m | 20.7% |
+| 8 | 24.0 s | 96 s | 3.60× | 36 m | 23.2% |
+| 9 | 24.5 s | 93 s | 3.80× | 38 m | 25.7% |
+| 10 | 25.0 s | 90 s | 4.00× | 40 m | 28.2% |
+| 11 | 25.5 s | 87 s | 4.20× | 42 m | 30.8% |
+| 12 | 26.0 s | 84 s | 4.40× | 44 m | 33.3% |
+| 13 | 26.5 s | 81 s | 4.60× | 46 m | 35.8% |
+| 14 | 27.0 s | 78 s | 4.80× | 48 m | 40.3% |
+| 15 | 27.5 s | 75 s | 5.00× | 50 m | 44.9% |
+| 16 | 28.0 s | — | 5.20× | 52 m | 49.4% |
+| 17 | 28.5 s | — | 5.40× | 54 m | 52.0% |
+| 18 | 29.0 s | — | 5.60× | 56 m | 53.8% |
+| 19 | 29.5 s | — | 5.80× | 58 m | 56.6% |
+| 20 | 30.0 s | — | 6.00× | 60 m | 59.4% |
+| 21 | 30.5 s | — | 6.20× | — | — |
+| 22 | 31.0 s | — | 6.40× | — | — |
+| 23 | 31.5 s | — | 6.60× | — | — |
+| 24 | 32.0 s | — | 6.80× | — | — |
+| 25 | 32.5 s | — | 7.00× | — | — |
+| 26 | 33.0 s | — | 7.20× | — | — |
+| 27 | 33.5 s | — | 7.40× | — | — |
+| 28 | 34.0 s | — | 7.60× | — | — |
+| 29 | 34.5 s | — | 7.80× | — | — |
+| 30 | 35.0 s | — | 8.00× | — | — |
+
+| Golden Bot track | Max level | Max value | Track total medals |
+|---|---:|---:|---:|
+| Duration | 30 | 35.0 s | 20,400 |
+| Cooldown | 15 | 75.0 s | 5,700 |
+| Bonus | 30 | 8.00× | 20,400 |
+| Range | 20 | 60 m | 9,600 |
+| **All four tracks** | — | — | **56,100** |
+
+### Thunder Bot — MyTower Standard, all levels
+
+| Level | Duration | Cooldown | Linger | Range | Estimated coverage |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 5.0 s | 120 s | 20% | 25 m | 9.3% |
+| 1 | 5.5 s | 117 s | 23% | 28 m | 13.1% |
+| 2 | 6.0 s | 114 s | 26% | 31 m | 16.9% |
+| 3 | 6.5 s | 111 s | 29% | 34 m | 20.7% |
+| 4 | 7.0 s | 108 s | 32% | 37 m | 24.4% |
+| 5 | 7.5 s | 105 s | 35% | 40 m | 28.2% |
+| 6 | 8.0 s | 102 s | 38% | 43 m | 32.0% |
+| 7 | 8.5 s | 99 s | 41% | 46 m | 35.8% |
+| 8 | 9.0 s | 96 s | 44% | 49 m | 42.6% |
+| 9 | 9.5 s | 93 s | 47% | 52 m | 49.4% |
+| 10 | 10.0 s | 90 s | 50% | 55 m | 52.4% |
+| 11 | 10.5 s | 87 s | 53% | 58 m | 56.6% |
+| 12 | 11.0 s | 84 s | 56% | 61 m | 60.8% |
+| 13 | 11.5 s | 81 s | 59% | 64 m | 65.0% |
+| 14 | 12.0 s | 78 s | 62% | 67 m | 69.2% |
+| 15 | 12.5 s | 75 s | 65% | 70 m | 73.2% |
+| 16 | 13.0 s | — | 68% | — | — |
+| 17 | 13.5 s | — | 71% | — | — |
+| 18 | 14.0 s | — | 74% | — | — |
+| 19 | 14.5 s | — | 77% | — | — |
+| 20 | 15.0 s | — | 80% | — | — |
+
+| Thunder Bot track | Max level | Max value | Track total medals |
+|---|---:|---:|---:|
+| Duration | 20 | 15.0 s | 9,600 |
+| Cooldown | 15 | 75.0 s | 5,700 |
+| Linger | 20 | 80% | 9,600 |
+| Range | 15 | 70 m | 5,700 |
+| **All four tracks** | — | — | **30,600** |
+
+**Coverage field note:** the percentage values above are reproduced as MyTower's displayed Estimated coverage. The underlying formula is not disclosed in the captured table. In particular, the non-uniform percentage increments should not be replaced with a linear estimate.
+
+**Sources:** [MyTower Golden Bot Standard table](https://mytower.app/bots/Golden%20Bot) and [MyTower Thunder Bot Standard table](https://mytower.app/bots/Thunder%20Bot). The indexed pages show the Standard/Plus selector; this extraction contains Standard rows only. No Plus values are inferred.
+
+### MyTower extraction status after this pass
+
+| Bot | Standard full table | Plus table | Evidence boundary |
+|---|---|---|---|
+| Golden Bot | EXTRACTED — all 31 levels | NOT EXTRACTED | MyTower indexed Standard table; Tower Hub and SDK cross-check |
+| Thunder Bot | EXTRACTED — all 21 levels | NOT EXTRACTED | MyTower indexed Standard table; Tower Hub and SDK cross-check |
+| Flame Bot | NOT EXTRACTED | NOT EXTRACTED | Tower Hub and pinned SDK only for base catalog; MyTower Burn Stack lab is separate evidence |
+| Amplify Bot | NOT EXTRACTED | NOT EXTRACTED | Tower Hub and pinned SDK only for base catalog; MyTower Path/Help references are not the detail table |
+| Bot Bot | NOT EXTRACTED | NOT EXTRACTED | Tower Hub and pinned SDK only; dedicated Tower Hub page conflict retained |
+
+The cross-source five-Bot stat and Bot+ matrices earlier in this document remain the complete available reference catalogue. The MyTower-only audit is still incomplete for the three missing Standard pages and all five Plus tables. Do not report the MyTower audit as complete until those exact tables are captured.
