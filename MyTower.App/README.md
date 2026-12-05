@@ -174,11 +174,14 @@ Sources:
 - https://mytower.app/labs/More%20Round%20Stats
 
 
-## 25 complete lab tables — milestone
+## MyTower-only lab research
 
-Labs.md now contains 25 distinct lab tables with all source-displayed levels transcribed: 18 MyTower indexed-page tables and 7 separately attributed external cross-reference tables. The latest additions include seven complete MyTower pages (Auto Pick Perks, Energy Shield Extra Hit, Flame Bot Burn Stack, Light Speed Shots, Swamp Stun, Shatter Shards, Thunder Bot Linger Time) and seven external tables (Swamp Stun Chance/Time from TheTowerSDK-generated v29.2.0 data, Garlic Thorns, First Perk Choice, Unlock Perks, Improve Trade-Off Perks from Tower Hub, and Cash Mastery from Tower Companion).
+The previous mixed-source lab milestone has been reset. The active lab dataset now uses only MyTower pages and MyTower's own Lab EHP path for discovery.
 
-The new MyTower batch contains 35 level rows and 426 displayed table fields. The external batch contains 91 level rows; its field sets are retained as published. Across the 25 tables, the transcription contains 225 level rows and 1,736 displayed data cells (with each source's own field schema preserved). The 25-table count refers to complete selected tables, not completion of the entire in-game lab catalogue. Source provenance and input-dependent calculator caveats are retained.
+- Direct MyTower tables retained in `Labs.md`: 18 lab/mastery tables, 134 level rows, plus a separate 9-row Berserker Mastery value summary.
+- First-party discovery candidates in `LabIndex.md`: 230 unique names surfaced by the MyTower Lab EHP path (34 analyzed + 196 other before deduplication).
+- New direct-page finding: Enemy Health Level Skip is shown as a 20-level page; only the first 5 rows are currently available in the readable search extract, so it remains partial.
+- Completion status: **not complete**. Every remaining candidate still requires direct MyTower page inspection and complete row/column extraction.
 
 ### Lab documentation scope
 
