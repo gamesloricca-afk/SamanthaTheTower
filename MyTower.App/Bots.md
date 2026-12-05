@@ -513,3 +513,49 @@ This matrix fills the **cross-Bot stat catalogue** using the pinned SDK and Towe
 - **Verification status:** none of the community/SDK-only rows in this matrix is promoted to official-game VERIFIED. Preserve each source's version, unit, route and limitations when reusing these values.
 
 **Next Bot-domain priority:** recover the missing MyTower detail tables (Flame, Amplify, Bot Bot, plus Golden/Thunder Plus) from a readable page/rendered capture; until then this matrix is a complete five-Bot cross-source catalog but the MyTower-only page audit remains partial.
+
+
+---
+
+## User-provided save export — Bot preset snapshot (2026-11-15)
+
+**Source:** uploaded `loricca.json` save export. Raw metadata: `ExportedAt=2026-11-15T15:58:34.115Z`, `VersionNumber=1262`, `DataVersion=32`. `VersionNumber` is retained as the export's raw field; this document does not infer a named game patch from it.
+
+This is account-state evidence (`USER-PROVIDED`), not a MyTower page capture and not a universal Bot-stat table. The save has `CurrentBotPreset=0` and names preset 0 **Farm**, preset 1 **Tourney**. The SDK 0.14.1 save reader maps each raw four-number Bot row from save order `[secondary, range, cooldown, primary]` into display order `[primary, cooldown, secondary, range]`. The decoded values below use that exact mapping; they are upgrade **levels**, not the displayed stat values.
+
+| Bot | Farm preset: unlocked / active | Farm levels in display order | Tourney preset: unlocked / active | Tourney levels in display order | Bot+ level in Tourney |
+|---|---|---|---|---|---:|
+| Flame Bot | No / No | Damage Reduction 0; Cooldown 0; Damage 0; Range 0 | Yes / No | Damage Reduction 0; Cooldown 0; Damage 0; Range 0 | 0 |
+| Thunder Bot | No / No | Duration 0; Cooldown 0; Linger 0; Range 0 | Yes / No | Duration 0; Cooldown 0; Linger 0; Range 1 | 0 |
+| Golden Bot | Yes / Yes | Duration 3; Cooldown 11; Bonus 27; Range 20 | Yes / No | Duration 0; Cooldown 0; Bonus 1; Range 0 | 0 |
+| Amplify Bot | No / No | Duration 0; Cooldown 0; Bonus 0; Range 0 | Yes / Yes | Duration 13; Cooldown 15; Bonus 5; Range 18 | 9 |
+| Bot Bot | No / No | Duration 0; Cooldown 0; Bonus 0; Range 0 | Yes / Yes | Duration 0; Cooldown 0; Bonus 0; Range 0 | 0 |
+
+### Bot cooldown research selected in the same save
+
+These are root-level selected research fields, not per-preset Bot upgrade levels:
+
+| Bot | Save field | Saved selected level |
+|---|---|---:|
+| Flame Bot | `FlameBotLevelCooldownSelected` | 0 |
+| Thunder Bot | `ThunderBotLevelCooldownSelected` | 0 |
+| Golden Bot | `GoldenBotLevelCooldownSelected` | 5 |
+| Amplify Bot | `AmplifyBotLevelCooldownSelected` | 25 |
+| Bot Bot | `BotBotLevelCooldownSelected` | Key absent from this export |
+
+**Do not convert the missing Bot Bot cooldown key into level 0.** The save export does not provide that field, so its state is NOT PRESENT / INSUFFICIENT EVIDENCE in this snapshot.
+
+### Save-data interpretation cautions
+
+- `Levels` and `SelectedLevels` are identical in the five Bot rows inspected. The decoded display-order levels above therefore agree for both arrays in this export.
+- The raw `PlusUnlocked` flag is `true` in every Bot preset row, including rows where that Bot's `Unlocked` flag is `false`. This combination is internally surprising; do not use `PlusUnlocked` alone to claim that every Bot+ is actually unlocked.
+- The only nonzero Bot+ level in this export is Amplify Bot, Tourney preset, `PlusLevel=9`. Other Bot+ levels are 0; that alone does not prove the ability is unavailable or locked.
+- Farm is the selected preset in this save. Golden Bot is the only Bot marked both unlocked and active in Farm. Tourney has all five base Bots marked unlocked; Amplify Bot and Bot Bot are marked active there.
+- These rows describe one uploaded account export at one point in time. They do not establish maximum levels, current live-game state after the export date, or general Bot behavior.
+
+### Provenance and reconciliation
+
+- Classification: `USER-PROVIDED` account snapshot, with the save-array interpretation cross-referenced against TheTowerSDK 0.14.1.
+- SDK source: `src/save/bots/read.ts` at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, specifically `remapBotLevelsFromGameSaveOrder`, `readUserBotDataRow`, and the v28+ per-Bot preset reader.
+- SDK types: `src/save/bots/types.ts`, which separates `unlocked`, `active`, `levels`, `selectedLevels`, `plusUnlocked`, and `plusLevel`.
+- This account snapshot supplements the five-Bot catalog above. It does not resolve the MyTower detail-page gaps or any Tower Hub / SDK Bot Bot conflicts.
