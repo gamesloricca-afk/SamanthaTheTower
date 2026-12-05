@@ -67,3 +67,12 @@ Lab Damage and Lab EHP paths read relevant Vault values from the imported save. 
 - Most nodes' values, level caps, costs, and interactions not extracted.
 - The examples above are not representative of all Vault node cost curves.
 - No general key-cost formula should be inferred from four examples.
+
+
+## External cross-reference — Tower Hub v29 (not MyTower-origin data)
+
+Tower Hub's Vault reference describes the v29 three-tree structure: Power (47 nodes / 223 levels), Harmony (33 / 65), and Enemy (36 / 1,080), across 15 groups. It reports 72,987 Keys to max, including 72,542 node-level Keys and 445 group-unlock Keys.
+
+Source: [Tower Hub — The Vault](https://www.tower-hub.com/wiki/system/the-vault); see also [TowerHub.md](TowerHub.md) for the captured group-cost summary and source caveats.
+
+This is a separate community reference snapshot (v29.0.1), not a replacement for the individual MyTower node snapshots above. The full MyTower node catalogue remains incomplete. The SDK's generated v29 Vault tables are separately marked unverified in the pinned 0.14.1 source; do not treat the two third-party sources as independent verification of those unverified rows.
