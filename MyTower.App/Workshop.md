@@ -196,3 +196,65 @@ Route: https://mytower.app/workshop/upgrade/utility/Free%20Utility%20Upgrade
 The indexed page shows 56 maximum levels and value increments of 0.5 per level. It exposes paired Coins/Cash per-level, cumulative, and remaining columns. The default snapshot reports 4.05M coins and 506.57K cash to max. Selected early rows are already recorded above; the complete table was not captured.
 
 All values in this section are MyTower-displayed table snapshots with the visible default progress/discount context. They are not independently verified game data and should not be generalized to other accounts or versions.
+## Attack and Defense expansion — direct page recheck, 2026-12-05
+
+The following individual routes were surfaced as readable MyTower pages. The rows below are page-state samples, not complete cost schedules.
+
+### Attack — Critical Chance
+
+Route: https://mytower.app/workshop/upgrade/attack/Critical%20Chance
+
+- The page shows a maximum level of 79 in the indexed snapshot.
+- Value progression in the visible rows is 1 at level 0, then 2, 3, 4, 5, and 6 at levels 1–5.
+- Visible coin costs for levels 1–5 are 50, 76, 109, 153, and 206; cumulative coins are 50, 126, 235, 388, and 594.
+- Visible cash costs for levels 1–5 are 4, 6, 9, 13, and 18.
+- The page exposes the standard Attack-family discount note and table.
+
+### Attack — Rend Armor Mult
+
+Route: https://mytower.app/workshop/upgrade/attack/Rend%20Armor%20Mult
+
+- The indexed page shows a maximum level of 299.
+- The initial value rounds to 0 at levels 0–3 and to 0.01 at level 4; the displayed precision is therefore too coarse to infer the underlying increments at early levels.
+- Level 1 costs 600.00M coins and 200 cash; level 20 shows cumulative 12.51B coins and 4.46M cash.
+- The indexed default snapshot reports total cost of 15.34Q coins and 3.80q cash.
+- Do not interpret the rounded display as a zero effect at levels 0–3 or derive a precision formula from it.
+
+### Defense — Defense Absolute
+
+Route: https://mytower.app/workshop/upgrade/defense/Defense%20Absolute
+
+- The indexed snapshot shows a maximum level of 5,000.
+- Value is 0 at level 0, 0.5 at level 1, 1.52 at level 2, 2.56 at level 3, and 3.62 at level 4.
+- Level 1 costs 50 coins and 3 cash; level 2 costs 75 coins and 5 cash.
+- The page exposes coin and cash per-level, cumulative, and remaining columns.
+- The initial snapshot reports 1.23T remaining coins and 27.85B remaining cash.
+
+### Defense — Lifesteal
+
+Route: https://mytower.app/workshop/upgrade/defense/Lifesteal
+
+- The indexed snapshot shows a maximum level of 80.
+- The displayed value progresses from 0 at level 0 to 0.1, 0.2, 0.29, 0.39, and 0.48 at levels 1–5.
+- Level 1 costs 60 coins and 10 cash; level 5 costs 215 coins and 31 cash.
+- The table exposes per-level and cumulative/remaining coin and cash columns.
+
+### Defense — Thorns
+
+Route: https://mytower.app/workshop/upgrade/defense/Thorns
+
+- The indexed snapshot shows a maximum level of 99.
+- The displayed value is 0 at level 0, then 1, 2, 3, 4, and 5 at levels 1–5.
+- Level 1 costs 60 coins and 10 cash; level 5 costs 206 coins and 31 cash.
+- The table exposes per-level and cumulative/remaining coin and cash columns.
+
+### Scope note
+
+These pages expand the direct sample set for Attack and Defense but do not enumerate every upgrade in either family. The maximums and balances are specific to the indexed snapshots. No universal price curve, level cap rule, or cross-upgrade formula is inferred.
+
+Sources:
+- https://mytower.app/workshop/upgrade/attack/Critical%20Chance
+- https://mytower.app/workshop/upgrade/attack/Rend%20Armor%20Mult
+- https://mytower.app/workshop/upgrade/defense/Defense%20Absolute
+- https://mytower.app/workshop/upgrade/defense/Lifesteal
+- https://mytower.app/workshop/upgrade/defense/Thorns
