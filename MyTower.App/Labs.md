@@ -132,3 +132,16 @@ The Help article names the following lab effects. This is an interaction index, 
 - Some effects are described with interactions, prerequisites, or Plus requirements. Preserve those dependencies when extracting individual lab pages.
 - Do not infer missing max levels, costs, research times, or values from the Help article. Those require the corresponding lab detail page and its selected inputs.
 - The current Labs.md remains a partial page sample, not a full lab inventory.
+
+
+### Additional Poison Swamp lab details from Help
+
+The Help article names two additional research entries:
+- **Swamp Rend - Basic Enemies:** poison hits harder against Basic enemies and is more effective when the enemy has Rend Armor stacks.
+- **Swamp Rend - Additional Enemies:** extends the Swamp Rend effect by enemy type in this stated order: Ranged, Fast, Tank, Protector, Boss, Vampire, Scatter children (level 7), Scatter itself (level 8), then Saboteur, Commander, and Overcharge.
+
+The same Help text says the level-8 description mentions “Scatter and Ray” but explicitly says Rays never receive Swamp Rend and refers to Known bugs. This apparent text/behavior exception is preserved as written, not reconciled.
+
+For Swamp Stun, Help states 5% base chance plus 2.5% per level and 1 s base duration plus 0.3 s per level; Bosses can be stunned and fleet leaders take half duration. It also says the feature has its own in-run switch.
+
+Source: [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons), rechecked 2026-12-05. No individual lab routes, costs, max levels, or full value tables were inspected here.
