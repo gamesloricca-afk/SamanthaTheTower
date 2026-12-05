@@ -112,3 +112,9 @@ A direct MyTower page recheck added 25 Chrono Field upgrade-table row snapshots 
 Cards.md now records Berserker's Viking Funeral Mastery name, 750-stone Mastery cost, and its displayed level 0–9 values (30–300). Inventory.md indexes both source routes.
 
 These are third-party MyTower page snapshots, not independently verified game mechanics. Existing files only were edited on TestAccount.
+
+## Poison Swamp table extraction — 2026-12-05
+
+A direct MyTower Poison Swamp page recheck added 50+ discrete table data points to UltimateWeapons.md: complete visible opening rows for Damage/Duration/Cooldown, plus the indexed higher Damage rows 17–35, including per-level and cumulative stone costs and remaining totals. Displayed caps and total track costs are recorded; missing levels 6–16 and the separate Plus table remain gaps.
+
+This is a third-party page snapshot, not independent game verification.
