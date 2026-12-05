@@ -354,3 +354,14 @@ The current Help article yielded more than 15 distinct mechanics details suitabl
 Primary source: https://mytower.app/help/ultimate-weapons (indexed page rechecked 2026-12-05).
 
 All are MyTower Help statements, not official-game verification. Keep the original exceptions and provenance when reconciling them against GRE or SDK source.
+
+
+## Standard Bot progression recheck — 2026-12-05
+
+The indexed Standard tables for Golden Bot and Thunder Bot were rechecked beyond the initial/max rows. Bots.md now records representative intermediate checkpoints for Duration, Cooldown, Bonus/Linger, Range, and Estimated coverage, plus the visible per-level medal cost sequence. The page shows track-specific caps: Golden Bot Duration/Bonus to level 30, Cooldown to 15, Range to 20; Thunder Bot Duration/Linger to 20, Cooldown/Range to 15. Coverage is not displayed beyond its last applicable row.
+
+These are Standard-mode page values only. The selector exposes Plus, but no Plus numeric table was returned by the indexed source; Plus remains an explicit coverage gap. The Estimated coverage algorithm is also not exposed.
+
+Sources:
+- https://mytower.app/bots/Golden%20Bot
+- https://mytower.app/bots/Thunder%20Bot
