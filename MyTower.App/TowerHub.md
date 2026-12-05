@@ -168,3 +168,31 @@ Tower Hub says the five bots are bought/upgraded with event medals. Its page lis
 3. Do not silently overwrite MyTower or SDK values when they differ.
 4. Classify disagreements as source/version/context differences until the same inputs and version are compared.
 5. Recheck live pages before using these snapshots as current values.
+
+
+## Bot strategy and lab context — Tower Hub community guidance
+
+Two additional Tower Hub guides expose bot progression guidance and research-unlock context beyond the static bot summary table. These are community recommendations, not game rules or universal optimization results.
+
+### Medal Guide — stated spending order
+
+Source: https://www.tower-hub.com/wiki/guide/medals-guide
+
+Tower Hub recommends not unlocking all five bots before investing in an existing one. Its suggested priority is Golden Bot first (Range and Bonus; avoid Cooldown initially), then Amplify Bot (Range before Bonus), then Thunder Bot, with Flame Bot last. It explicitly frames the order as a guide and ties the value of Golden Bot cooldown to synchronization with Golden Tower / Black Hole. This is a subjective strategy recommendation and should not be stored as an objective mechanic.
+
+The guide also states:
+- Base Bot unlock sequence: 150 / 300 / 600 / 900 / 1,200 medals.
+- Each stat level costs 100 medals plus 40 per level already bought.
+- Bot respec costs 300 gems, once per event, with invested medals returned (including Bot+ stats).
+
+### Tier-specific Guide — Bot lab unlock context
+
+Source: https://www.tower-hub.com/wiki/guide/tier-specific-guide
+
+The guide associates Tier 5 progression with the four standard Bot cooldown labs (Flame, Thunder, Golden, Amplify), each reducing cooldown by up to 25 seconds. It associates Tier 10 wave 50 with four duration/behavior labs: Flame Bot stacks (up to +7), Golden Bot duration (up to +10 s), Amplify Bot duration (up to +10 s), and Thunder Bot linger (up to +13 s).
+
+Keep this guide's +13 s Thunder linger statement distinct from SDK's catalog metadata (+20 across 20 levels) and MyTower's separate indexed lab table. This is an explicit cross-source discrepancy in stated lab cap/adjustment, not grounds to silently select one. Verify the game's current UI/version before using either as canonical.
+
+### Source disagreement / caution
+
+Tower Hub's tier guide includes strategic judgments (for example, discouraging Flame Bot Burn Stack in some farming/devo contexts) and cooldown synchronization advice. Those statements are conditional recommendations, not universal mechanics. Retain them as community guidance with source and context; do not convert them into VERIFIED claims.
