@@ -70,3 +70,10 @@ Source: https://mytower.app/uws/Poison%20Swamp
 - Plus unlock and Plus upgrade tables not yet extracted.
 - Tier/value mode differences and relevant perk effects need separate snapshots.
 - Need to inspect whether table totals change with imported save/current progress and which values are static reference values.
+
+
+## Mechanics reference — separate from upgrade tables
+
+For weapon operation, damage order, cooldown behavior, synchronization, weapon switching, perk-granted UWs, UW perks, and Simulator testing, see [Help.md](Help.md), sourced from [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons).
+
+This file remains focused on unlock and upgrade table structure. The Help article supplies explanatory mechanics; its values and behavior statements are not independent verification of current game behavior. The nine individual UW tables and all Plus tables remain incomplete in this document.
