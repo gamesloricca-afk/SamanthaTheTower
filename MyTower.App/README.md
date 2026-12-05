@@ -10,18 +10,19 @@
 - Affiliation: MyTower states that it is not affiliated with The Tower or Tech Tree Games.
 - Attribution: MyTower requests credit with a linkback when its data is used in another tool or resource. Keep the source links in this folder and provide a visible linkback.
 - Inspection date: 2026-12-05.
-- Scope status: initial inventory; not every page or calculator has been inspected.
+- Scope status: expanded route and feature inventory; not every dynamically generated item/page has been enumerated or individually inspected.
 
 ## Documents
 
 | Document | Theme |
 |---|---|
-| [Data.md](Data.md) | Game data tables, upgrade references, spawn and battle-condition data |
-| [Tools.md](Tools.md) | Calculators, simulator, visualizers, and model inputs |
-| [Paths.md](Paths.md) | Ranked upgrade paths and optimization assumptions |
-| [Farm.md](Farm.md) | Cross-run farming tracker |
-| [Profile.md](Profile.md) | Player profile and build sharing |
-| [Help.md](Help.md) | Help documentation, mechanics explanations, caveats, and source limits |
+| [Inventory.md](Inventory.md) | Route/feature inventory, coverage status, source confidence, unresolved routes |
+| [Data.md](Data.md) | Data tables, costs, labs, workshop, spawns, battle conditions |
+| [Tools.md](Tools.md) | Calculators, planners, simulators, visualizers, model inputs |
+| [Paths.md](Paths.md) | Ranked upgrade paths, ROI logic, assumptions, path inputs |
+| [Farm.md](Farm.md) | Cross-run tracker, run metadata, reported metrics |
+| [Profile.md](Profile.md) | Player profile, public build sharing, profile comparison |
+| [Help.md](Help.md) | Help documentation, UW mechanics, formulas, numeric rules, caveats |
 
 ## Reading rules
 
@@ -29,12 +30,14 @@
 2. Do not treat a calculator output, heuristic, or model assumption as verified in-game behavior.
 3. Preserve page URLs and the date inspected. Recheck pages before using values as current.
 4. Where the source does not establish a point, record it as **not established by inspected source** rather than filling it from general knowledge.
-5. This folder is staging/reference material on `TestAccount`; it is not a publication to canonical `GKB`.
+5. Distinguish direct MyTower page content from community announcements or third-party descriptions.
+6. Numeric examples are snapshots of the page's displayed state and inputs, not universal constants unless the source explicitly says so.
+7. This folder is staging/reference material on `TestAccount`; it is not a publication to canonical `GKB`.
 
 ## Primary source
 
 - [MyTower.app](https://mytower.app/)
 - [MyTower Help](https://mytower.app/help)
 - [MyTower Changelog](https://mytower.app/changelog)
+- [MyTower Terms](https://mytower.app/terms)
 
-MyTower.app describes itself as a fan-made tool and requests linkback attribution: https://mytower.app/terms
