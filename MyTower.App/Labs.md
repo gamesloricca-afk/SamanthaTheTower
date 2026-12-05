@@ -253,3 +253,67 @@ Sources:
 - The Help article separately describes Spotlight Coin Bonus as adding ×1 plus 0.1 per lab level, up to ×3, for kills on lit enemies. That mechanics description and this cost table are distinct evidence statements.
 
 Source: https://mytower.app/labs/Spotlight%20Coin%20Bonus
+
+
+## Additional Mastery lab tables — full 9-level indexed snapshots
+
+This batch preserves three separate Mastery pages. Their cost/time columns share the same displayed default snapshot, but their Value columns are distinct. No value is copied between Masteries.
+
+### Free Upgrades Mastery — complete indexed 9-level snapshot
+
+**Route:** https://mytower.app/labs/Free%20Upgrades%20Mastery  
+**Page state:** default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. All nine rows are shown. Each row retains 13 displayed fields: level, value, per-level coins, cumulative coins, remaining coins, coins/hour, next-level coins/hour, per-level time, cumulative time, remaining time, per-level gems, cumulative gems, and remaining gems.
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 2.00 | 1.10q | 1.10q | 48.90q | 2.20T | 2.60T | 20 days, 20h | 20 days, 20h | 1 year, 176 days, 16h | 2,534 | 2,534 | 50,576 |
+| 2 | 3.00 | 1.30q | 2.40q | 47.60q | 1.73T | 2.67T | 31 days, 6h | 52 days, 2h | 1 year, 145 days, 10h | 3,643 | 6,177 | 46,933 |
+| 3 | 4.00 | 2.00q | 4.40q | 45.60q | 2.00T | 3.40T | 41 days, 16h | 93 days, 18h | 1 year, 103 days, 18h | 4,416 | 10,593 | 42,517 |
+| 4 | 5.00 | 3.40q | 7.80q | 42.20q | 2.72T | 4.48T | 52 days, 2h | 145 days, 20h | 1 year, 51 days, 16h | 5,188 | 15,781 | 37,329 |
+| 5 | 6.00 | 5.60q | 13.40q | 36.60q | 3.73T | 5.13T | 62 days, 12h | 208 days, 8h | 354 days, 4h | 5,961 | 21,742 | 31,368 |
+| 6 | 7.00 | 7.70q | 21.10q | 28.90q | 4.40T | 5.20T | 72 days, 22h | 281 days, 6h | 281 days, 6h | 6,733 | 28,475 | 24,635 |
+| 7 | 8.00 | 9.10q | 30.20q | 19.80q | 4.55T | 4.90T | 83 days, 8h | 364 days, 14h | 197 days, 22h | 7,506 | 35,981 | 17,129 |
+| 8 | 9.00 | 9.80q | 40.00q | 10.00q | 4.36T | 4.44T | 93 days, 18h | 1 year, 93 days, 8h | 104 days, 4h | 8,237 | 44,218 | 8,892 |
+| 9 | 10.00 | 10.00q | 50.00q | 0 | 4.00T | — | 104 days, 4h | 1 year, 197 days, 12h | 0s | 8,892 | 53,110 | 0 |
+
+Source: https://mytower.app/labs/Free%20Upgrades%20Mastery. This is the page's configurable cost/time snapshot, not a universal formula or official-game verification.
+
+### Energy Net Mastery — complete indexed 9-level snapshot
+
+**Route:** https://mytower.app/labs/Energy%20Net%20Mastery  
+**Page state:** default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. All nine rows are shown. Each row retains 13 displayed fields: level, value, per-level coins, cumulative coins, remaining coins, coins/hour, next-level coins/hour, per-level time, cumulative time, remaining time, per-level gems, cumulative gems, and remaining gems.
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 4.00 | 1.10q | 1.10q | 48.90q | 2.20T | 2.60T | 20 days, 20h | 20 days, 20h | 1 year, 176 days, 16h | 2,534 | 2,534 | 50,576 |
+| 2 | 6.00 | 1.30q | 2.40q | 47.60q | 1.73T | 2.67T | 31 days, 6h | 52 days, 2h | 1 year, 145 days, 10h | 3,643 | 6,177 | 46,933 |
+| 3 | 8.00 | 2.00q | 4.40q | 45.60q | 2.00T | 3.40T | 41 days, 16h | 93 days, 18h | 1 year, 103 days, 18h | 4,416 | 10,593 | 42,517 |
+| 4 | 10.00 | 3.40q | 7.80q | 42.20q | 2.72T | 4.48T | 52 days, 2h | 145 days, 20h | 1 year, 51 days, 16h | 5,188 | 15,781 | 37,329 |
+| 5 | 12.00 | 5.60q | 13.40q | 36.60q | 3.73T | 5.13T | 62 days, 12h | 208 days, 8h | 354 days, 4h | 5,961 | 21,742 | 31,368 |
+| 6 | 14.00 | 7.70q | 21.10q | 28.90q | 4.40T | 5.20T | 72 days, 22h | 281 days, 6h | 281 days, 6h | 6,733 | 28,475 | 24,635 |
+| 7 | 16.00 | 9.10q | 30.20q | 19.80q | 4.55T | 4.90T | 83 days, 8h | 364 days, 14h | 197 days, 22h | 7,506 | 35,981 | 17,129 |
+| 8 | 18.00 | 9.80q | 40.00q | 10.00q | 4.36T | 4.44T | 93 days, 18h | 1 year, 93 days, 8h | 104 days, 4h | 8,237 | 44,218 | 8,892 |
+| 9 | 20.00 | 10.00q | 50.00q | 0 | 4.00T | — | 104 days, 4h | 1 year, 197 days, 12h | 0s | 8,892 | 53,110 | 0 |
+
+Source: https://mytower.app/labs/Energy%20Net%20Mastery. This is the page's configurable cost/time snapshot, not a universal formula or official-game verification.
+
+### Berserker Mastery — complete indexed 9-level snapshot
+
+**Route:** https://mytower.app/labs/Berserker%20Mastery  
+**Page state:** default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. All nine rows are shown. Each row retains 13 displayed fields: level, value, per-level coins, cumulative coins, remaining coins, coins/hour, next-level coins/hour, per-level time, cumulative time, remaining time, per-level gems, cumulative gems, and remaining gems.
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 60.00 | 1.10q | 1.10q | 48.90q | 2.20T | 2.60T | 20 days, 20h | 20 days, 20h | 1 year, 176 days, 16h | 2,534 | 2,534 | 50,576 |
+| 2 | 90.00 | 1.30q | 2.40q | 47.60q | 1.73T | 2.67T | 31 days, 6h | 52 days, 2h | 1 year, 145 days, 10h | 3,643 | 6,177 | 46,933 |
+| 3 | 120.00 | 2.00q | 4.40q | 45.60q | 2.00T | 3.40T | 41 days, 16h | 93 days, 18h | 1 year, 103 days, 18h | 4,416 | 10,593 | 42,517 |
+| 4 | 150.00 | 3.40q | 7.80q | 42.20q | 2.72T | 4.48T | 52 days, 2h | 145 days, 20h | 1 year, 51 days, 16h | 5,188 | 15,781 | 37,329 |
+| 5 | 180.00 | 5.60q | 13.40q | 36.60q | 3.73T | 5.13T | 62 days, 12h | 208 days, 8h | 354 days, 4h | 5,961 | 21,742 | 31,368 |
+| 6 | 210.00 | 7.70q | 21.10q | 28.90q | 4.40T | 5.20T | 72 days, 22h | 281 days, 6h | 281 days, 6h | 6,733 | 28,475 | 24,635 |
+| 7 | 240.00 | 9.10q | 30.20q | 19.80q | 4.55T | 4.90T | 83 days, 8h | 364 days, 14h | 197 days, 22h | 7,506 | 35,981 | 17,129 |
+| 8 | 270.00 | 9.80q | 40.00q | 10.00q | 4.36T | 4.44T | 93 days, 18h | 1 year, 93 days, 8h | 104 days, 4h | 8,237 | 44,218 | 8,892 |
+| 9 | 300.00 | 10.00q | 50.00q | 0 | 4.00T | — | 104 days, 4h | 1 year, 197 days, 12h | 0s | 8,892 | 53,110 | 0 |
+
+Source: https://mytower.app/labs/Berserker%20Mastery. This is the page's configurable cost/time snapshot, not a universal formula or official-game verification.
+
+**Extraction count:** 3 pages × 9 levels × 13 displayed fields = **351 numeric/table field entries**. Dashes are source-rendered missing next-level values, not zeros. Time and coin-per-hour columns depend on the indexed default input state; do not reuse them as invariant game mechanics.
