@@ -305,3 +305,74 @@ The Ultimate Weapons Help article describes Swamp Rend research as applying stro
 The same Help text says the level-8 lab wording mentions “Scatter and Ray” but explicitly states that Rays never receive Swamp Rend and refers to Known bugs. Keep this as a source-text qualification; do not record Ray as a confirmed affected enemy. The Help article's Swamp Stun note separately says Bosses can be stunned and fleet leaders receive half stun duration.
 
 Source: [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons), rechecked 2026-12-05. These are Help-derived enemy interactions, not independent game verification or a complete enemy/lab catalogue.
+
+
+## Direct recheck — Data tables, 2026-12-05
+
+### Elite Spawns: expanded table structure
+
+Route: https://mytower.app/data/elite-spawns
+
+The current indexed page exposes:
+- Separate **Single Spawn** and **Double Spawn** percentage columns.
+- Spawn-threshold rows from 0% through 100% Single Spawn, with a second Double Spawn threshold column.
+- Threshold-wave values for each tier T1 through T24.
+- A tier-specific cell-range header (T1–T13 follow 1 through tier number; higher tiers use the displayed nonuniform ranges already recorded above).
+
+The page includes a 0% / 0% row with wave 1 for T1–T21 and no displayed threshold for T22–T24. At 1% Single / 0% Double, the displayed thresholds range from 500 on T1 down to 1 on T22–T24. Later rows include 100% Single Spawn with Double Spawn thresholds increasing from 0% to 100%. The table is a direct lookup by tier and spawn percentages; preserve both percentage columns and the tier when copying a cell.
+
+Do not interpolate missing cells or infer a universal wave formula from the displayed table. A dash is a missing/not-displayed cell, not a zero.
+
+### Tournament Heat: expanded condition inventory
+
+Route: https://mytower.app/data/battle-conditions?tab=tournament-heat
+
+The current indexed Tournament Heat table has columns for Start, Heat 20, 40, 60, 80, 100, 150, 200, 250, 300, 350, 400, 450, 500, 600, 700, 800, 900, and 1,000.
+
+The visible condition rows include:
+- Orb Resistance
+- Death Ray Resistance
+- Thorns Resistance
+- Knockback Resistance
+- Enemy Speed
+- Armored Enemies
+- Enemy Attack Speed
+- More Enemies
+- Plasma Cannon Resistance
+- Energy Shields Down
+- Death Defy Down
+- Protector's Ultimate
+- Tank's Ultimate
+- Boss's Ultimate
+- Basic's Ultimate
+- Fast's Ultimate
+- Ranged Ultimate
+
+The table's displayed value units are condition-specific: examples include percent damage, faster movement, hits, attack speed, recharge, defy, duration/cooldown, overheal, and enemy buff counts. Do not flatten these into one common unit or compare numeric levels across different conditions as though they were equivalent.
+
+Selected source examples:
+- At Heat 20, Orb Resistance is L10 / 90% damage; at Heat 1,000 it is L95 / 5% damage.
+- At Heat 20, Death Ray Resistance is L15 / 85% damage; at Heat 1,000 it is L99 / 1% damage.
+- Enemy Speed is L15 / 30% faster at Heat 20 and L99 / 198% faster at Heat 1,000.
+- Armored Enemies progresses from L0 / 0 hits at Start to L20 / 20 hits at Heat 1,000.
+- Enemy Attack Speed reaches L100 / 500% attack speed at Heat 1,000.
+- More Enemies reaches L100 / 100% more at Heat 1,000.
+- Energy Shields Down reaches L100 / 100% recharge at Heat 1,000.
+- Death Defy Down reaches L30 / 30% defy at Heat 1,000.
+- Protector's Ultimate and Tank's Ultimate each show L100 / 300s / 300s at Heat 1,000.
+- Boss's Ultimate shows L100 / 100% overheal at Heat 1,000.
+- Basic's Ultimate shows L100 / 10/10/5/1/1% at Heat 1,000.
+- Fast's Ultimate shows L100 / 10 buffed at Heat 1,000.
+- Ranged Ultimate shows L100 / 1.0s at Heat 1,000.
+
+MyTower's note on this page says only Battle Condition Reduction shortens Ranged Ultimate silence; it reports that Ranged Ultimate reduction currently has no effect (bug reported). Preserve this as a dated MyTower page note, not independent game-code verification.
+
+Source: https://mytower.app/data/battle-conditions?tab=tournament-heat
+
+### Data inventory status after recheck
+
+Directly indexed Data pages in the current inspection:
+- /data/elite-spawns
+- /data/battle-conditions?tab=tournament-heat
+
+The Data landing page did not reveal a complete route list. Fleet drop-rate and milestone pages remain community-discovery leads only; the guessed /data/enemies, /data/fleets, and /data/milestones paths remain unconfirmed by direct page content.
