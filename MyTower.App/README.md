@@ -125,3 +125,10 @@ This is a third-party page snapshot, not independent game verification.
 Labs.md now records the directly indexed 20-level Death Wave Cells Bonus table: level value, per-level and cumulative coin costs, and per-level gem costs (100 displayed numeric data points across five fields), plus the page's remaining-to-max summary. This is one MyTower page snapshot with configurable speedup/lab-speed/relic/discount/Gold Box inputs; it is not an official-game verification or a formula for other labs.
 
 Source: https://mytower.app/labs/Death%20Wave%20Cells%20Bonus
+
+
+## Spotlight Coin Bonus lab table — 2026-12-05
+
+Labs.md now records the directly indexed 20-level Spotlight Coin Bonus table: level, multiplier value, per-level and cumulative coin costs, and per-level gem costs (100 displayed numeric data points across five fields), together with the page's remaining-to-max summary and input-state caveat. The Help article's separate effect description is also distinguished from the cost table.
+
+Source: https://mytower.app/labs/Spotlight%20Coin%20Bonus
