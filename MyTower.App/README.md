@@ -139,3 +139,13 @@ Source: https://mytower.app/labs/Spotlight%20Coin%20Bonus
 UltimateWeapons.md adds 100 structured numeric field entries from MyTower Help: slot-based unlock and Plus-unlock costs with cumulative totals (45 cells), five stated mechanic fields for each of the nine weapons (45 cells), and 10 global operational entries. Ranges/grouped values remain a single field when presented that way by the source. Lab/Plus endpoints and base weapon values are explicitly distinguished; no missing per-level stone-cost rows are interpolated.
 
 Source: https://mytower.app/help/ultimate-weapons
+
+
+## Three additional Mastery lab tables — 2026-12-05
+
+Labs.md now contains complete indexed 9-level snapshots for Free Upgrades Mastery, Energy Net Mastery, and Berserker Mastery. Each table retains 13 fields per level, for 351 displayed field entries total. Their Value tracks are kept distinct; shared coin/time/gem columns are the source's default 1× speed and 1.000× Gold Box snapshot, not a universal formula.
+
+Sources:
+- https://mytower.app/labs/Free%20Upgrades%20Mastery
+- https://mytower.app/labs/Energy%20Net%20Mastery
+- https://mytower.app/labs/Berserker%20Mastery
