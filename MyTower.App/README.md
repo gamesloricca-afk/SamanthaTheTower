@@ -136,6 +136,6 @@ Source: https://mytower.app/labs/Spotlight%20Coin%20Bonus
 
 ## Ultimate Weapon numeric reference — 2026-12-05
 
-UltimateWeapons.md adds a 100-datapoint numeric appendix from MyTower Help: slot-based unlock and Plus-unlock costs with cumulative totals (45 fields), five stated mechanic endpoints for each of the nine weapons (45 fields), and 10 global operational values. Lab/Plus endpoints and base weapon values are explicitly distinguished; no missing per-level stone-cost rows are interpolated.
+UltimateWeapons.md adds 100 structured numeric field entries from MyTower Help: slot-based unlock and Plus-unlock costs with cumulative totals (45 cells), five stated mechanic fields for each of the nine weapons (45 cells), and 10 global operational entries. Ranges/grouped values remain a single field when presented that way by the source. Lab/Plus endpoints and base weapon values are explicitly distinguished; no missing per-level stone-cost rows are interpolated.
 
 Source: https://mytower.app/help/ultimate-weapons
