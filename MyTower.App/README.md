@@ -67,3 +67,13 @@ A further route pass expanded existing reference files without creating new fold
 - Inventory.md: added these routes and recorded that guessed enemy/fleet/milestone Data slugs could not be confirmed from the current page reader.
 
 The new snapshots remain MyTower-source observations. The Monte Carlo implementation, Bot coverage algorithm, Workshop cost formulas, complete Data route catalogue, and many interactive/save-dependent states remain unverified or unenumerated.
+
+
+## Further inspection — 2026-12-05
+
+A focused recheck of Data and Bots expanded existing documents:
+- Data.md: Elite Spawns Single/Double Spawn threshold matrix, T1–T24 tier cell ranges, and the complete set of condition names/heat columns visible in Tournament Heat.
+- Bots.md: Golden Bot Standard maximum levels and 56,100 displayed total medals; Thunder Bot Standard maximum levels and 30,600 displayed total medals. Plus tables and coverage formulas remain unverified.
+- Inventory.md: expanded direct-route coverage and corrected literal line-break/duplicate-row formatting.
+
+No new folders or branches were created. All observations are MyTower page snapshots; they are not independent verification of in-game mechanics. The Data route manifest, fleet/milestone pages, Bot Plus mode, and other Bot pages remain open.
