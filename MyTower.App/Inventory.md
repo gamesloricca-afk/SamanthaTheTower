@@ -53,6 +53,22 @@ The /data, /tools, and /paths category pages were reachable as URLs but did not 
 
 The `/cards/` and `/uws/` route families are now established. The examples above are not a complete card or UW inventory; each item requires separate enumeration.
 
+### Labs and Masteries
+
+| Page / route | Function | Status |
+|---|---|---|
+| /labs/Ban%20Perks | Lab table and cost/time/gem progression | Indexed page inspected |
+| /labs/Perk%20Option%20Quantity | Lab table and cost/time/gem progression | Indexed page inspected |
+| /labs/Auto%20Pick%20Perks | Lab table and cost/time/gem progression | Indexed page inspected |
+| /labs/Flame%20Bot%20-%20Burn%20Stack | Bot lab table | Indexed page inspected |
+| /labs/Thunder%20Bot%20-%20Linger%20Time | Bot lab table | Indexed page inspected |
+| /labs/Spotlight%20Coin%20Bonus | UW lab table | Indexed page inspected |
+| /labs/Energy%20Shield%20Extra%20Hit | Lab table | Indexed page inspected |
+| /labs/More%20Round%20Stats | Lab table | Indexed page inspected |
+| /labs/Berserker%20Mastery | Card Mastery table | Indexed page inspected |
+| /labs/Energy%20Net%20Mastery | Card Mastery table | Indexed page inspected |
+| /labs/Free%20Upgrades%20Mastery | Card Mastery table | Indexed page inspected |
+
 ### Workshop and Workshop Enhancements
 
 | Page / route | Function | Status |
