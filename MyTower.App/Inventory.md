@@ -537,3 +537,16 @@ Related URLs surfaced:
 - https://mytower.app/uws/Poison%20Swamp — indexed Poison Swamp input table; direct reader inaccessible.
 
 These results describe the available reader/search index, not authoritative HTTP status. Do not classify the links as broken. Exact href extraction remains blocked pending rendered DOM/anchor metadata.
+
+
+## Builds Help — Cards anchor search recheck — 2026-12-05
+
+| Target | Search/direct-open result | Coverage |
+|---|---|---|
+| https://mytower.app/help/builds#cards | Base route direct open inaccessible; exact URL/site searches returned no Builds article text attributable to the Cards section | NOT EXTRACTED |
+| https://mytower.app/cards/critical-chance | Separate card detail page indexed | Existing Cards.md sample; not Builds Help evidence |
+| https://mytower.app/cards/intro-sprint | Separate card detail page indexed | Existing Cards.md sample; not Builds Help evidence |
+| https://mytower.app/cards/health-regen | Separate card detail page indexed | Existing Cards.md sample; not Builds Help evidence |
+| https://mytower.app/cards/wave-accelerator | Separate card detail page indexed | Existing Cards.md sample; not Builds Help evidence |
+
+The card-detail results are distinct routes and must not be substituted for the requested Help section. No new section text or anchor hrefs were recovered. The reader/search limitation does not establish that the Builds page is broken.
