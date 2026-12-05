@@ -49,3 +49,9 @@
 - [MyTower Changelog](https://mytower.app/changelog)
 - [MyTower Terms](https://mytower.app/terms)
 
+
+## Additional source inspection — 2026-12-05
+
+A second indexed-page pass expanded direct observations for Gem Calculator, Advanced Enemy Stats, Farm Tracker, Lab Damage/EHP/Stone EHP/ILM+ Paths, Workshop Utility upgrades and Enhancements, Mastery pages, and the Tournament Heat data tab. See the corresponding documents and the latest section in Inventory.md.
+
+The site remains a fan-made third-party source. Current page snapshots and interface labels are not independent game verification. The complete route catalogue, Help article index, and interactive calculator algorithms remain open.
