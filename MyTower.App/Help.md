@@ -228,3 +228,18 @@ For each mechanic extracted later:
 4. Cross-check against GRE, TheTowerSDK, and independent game evidence.
 5. Preserve disagreement instead of silently choosing one account.
 
+
+
+## Weapon damage formula — Help article statement
+
+For Chain Lightning, Smart Missiles, Death Wave, Inner Land Mines, and Poison Swamp, the article describes damage as:
+
+current tower damage × weapon Damage × Core module factor × enemy damage-taken modifiers
+
+The current tower damage includes relevant effects such as Berserker, Amplifying Strike, and Project Funding. Enemy damage-taken modifiers include Shock, Spotlight, and related effects.
+
+The article says crit chance and crit factor count as their average effect, expressed as 1 + crit factor × crit chance; super-crit effects are handled similarly. Thus critical upgrades can affect these UW damage calculations.
+
+Source: https://mytower.app/help/ultimate-weapons
+
+This is a MyTower Help explanation. Keep it attributed to the article; it is not independent game-code verification.
