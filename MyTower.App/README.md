@@ -261,3 +261,23 @@ The folder now keeps the requested supporting sources in separate, source-specif
 - Differences are not silently reconciled. Compare game version, calculator inputs, source method and scope before classifying a mismatch.
 
 These two supplements expand the reference library only. They do not imply canonical GKB publication or a production application integration.
+
+
+## Workshop source-reconciliation checkpoint — 2026-12-05
+
+**Active document:** [Workshop.md](Workshop.md)  
+**Branch:** `TestAccount`  
+**Status:** **PARTIALLY RECONCILED — NOT COMPLETE**
+
+Completed this pass in the active Workshop document:
+
+1. Reopened the current GRE Workshop and Workshop Enhancements metadata notes (v39); recorded their structural-only evidence boundary.
+2. Re-attempted four exact MyTower Workshop URLs. Their direct page bodies were **TIDAK DAPAT DIAKSES** through the available reader; existing indexed snapshots remain labelled as such.
+3. Compared representative MyTower rows with pinned `thetowersdk@0.14.1` at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The checked Attack Speed, Multishot Chance, Health Regen, Land Mine Damage, Coins/Kill Bonus and selected Free Utility Upgrade rows align after accounting for the SDK's zero-based cost indexing and MyTower display rounding.
+4. Opened Tower Hub's Workshop, Attack, Defense, Utility, Health, Health Regen, Land Mine, Coins Per Kill Bonus and Free Upgrades pages. Their page verification dates and limitations are recorded in Workshop.md.
+
+**Important unresolved differences:** MyTower's Health + snapshot shows cap 600, while Tower Hub and the SDK runtime definitions/tests say 400; the SDK also contains an auxiliary enhancement-cost JSON with longer arrays that is not used by its public runtime definitions. MyTower's Free Utility Upgrade snapshot displays 56 while SDK/Tower Hub describe 99 purchased levels. These are preserved as unresolved source/version/page-state differences. Land Mine Damage's 200 is a level cap, not a maximum stat value; level 12 = 220 and the full 200-level line reaches 2,100%.
+
+**Implementation:** Workshop.md was updated with source provenance, sample reconciliation, mismatch classifications, TIDAK DAPAT DIAKSES routes, and remaining gaps. No source data was silently replaced, and no canonical GKB claim was published.
+
+**Next action within this same file:** obtain readable MyTower page/export evidence for the blocked routes; verify the Health + and Free Utility Upgrade cap context; then extend the comparison across the remaining base Workshop and all 18 Enhancements. Do not move to the next topic file until this review is complete.
