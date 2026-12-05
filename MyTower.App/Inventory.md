@@ -439,3 +439,17 @@ Sources:
 - https://mytower.app/labs/Free%20Upgrades%20Mastery
 - https://mytower.app/labs/Energy%20Net%20Mastery
 - https://mytower.app/labs/Berserker%20Mastery
+
+
+### Further Mastery lab snapshots
+
+| Route | Type | Status |
+|---|---|---|
+| /labs/Range%20Mastery | Lab Mastery | Complete indexed 9-level snapshot (117 displayed fields) in Labs.md |
+| /labs/Demon%20Mode%20Mastery | Lab Mastery | Complete indexed 9-level snapshot (108 displayed fields) in Labs.md |
+
+These tables preserve their own Value tracks and the visible cost/time/gem columns. Demon Mode's indexed excerpt has no next-level coins/hour column; it was not added or inferred.
+
+Sources:
+- https://mytower.app/labs/Range%20Mastery
+- https://mytower.app/labs/Demon%20Mode%20Mastery
