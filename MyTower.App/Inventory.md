@@ -453,3 +453,19 @@ These tables preserve their own Value tracks and the visible cost/time/gem colum
 Sources:
 - https://mytower.app/labs/Range%20Mastery
 - https://mytower.app/labs/Demon%20Mode%20Mastery
+
+
+### Four complete lab snapshots — additional routes
+
+| /labs/Ban%20Perks | Lab | Complete 8-level indexed snapshot (104 displayed fields) in Labs.md |
+| /labs/Perk%20Option%20Quantity | Lab | Complete 2-level indexed snapshot (26 displayed fields) in Labs.md |
+| /labs/Generator%20Effect%20Bans | Lab | Complete 3-level indexed snapshot (36 displayed fields) in Labs.md |
+| /labs/More%20Round%20Stats | Lab | Complete 1-level indexed snapshot (13 displayed fields) in Labs.md |
+
+These 14 rows preserve each page's actual visible columns. Generator Effect Bans has 12 fields per row; the other three tables have 13. All cost/time/gem data are page snapshots at total speed 1× and Gold Box bonus 1.000×, not invariant mechanics.
+
+Sources:
+- https://mytower.app/labs/Ban%20Perks
+- https://mytower.app/labs/Perk%20Option%20Quantity
+- https://mytower.app/labs/Generator%20Effect%20Bans
+- https://mytower.app/labs/More%20Round%20Stats
