@@ -21,6 +21,7 @@
 | [Cards.md](Cards.md) | Card rarity, star progression, copies, gem cost, Mastery levels |
 | [Bots.md](Bots.md) | Bot upgrade tables, medal costs, standard/Plus values, estimated coverage |
 | [Workshop.md](Workshop.md) | Workshop and Enhancement cost-table structure and sample rows |
+| [Vault.md](Vault.md) | Vault node categories, key costs, levels, and integration notes |
 | [UltimateWeapons.md](UltimateWeapons.md) | UW unlock prices and per-weapon upgrade tables |
 | [Tools.md](Tools.md) | Calculators, planners, simulators, visualizers, model inputs |
 | [Paths.md](Paths.md) | Ranked upgrade paths, ROI logic, assumptions, path inputs |
