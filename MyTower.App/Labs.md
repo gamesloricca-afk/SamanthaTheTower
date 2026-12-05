@@ -25,14 +25,18 @@ The displayed cost/time/gem totals depend on the current page inputs. A static s
 | /labs/Ban%20Perks | Lab | 8 |
 | /labs/Perk%20Option%20Quantity | Lab | 2 |
 | /labs/Auto%20Pick%20Perks | Lab | 1 |
-| /labs/Flame%20Bot%20-%20Burn%20Stack | Lab | 5 |
-| /labs/Thunder%20Bot%20-%20Linger%20Time | Lab | 20 |
-| /labs/Spotlight%20Coin%20Bonus | Lab | 20 |
+| /labs/Flame%20Bot%20-%20Burn%20Stack | Bot lab | 5 |
+| /labs/Thunder%20Bot%20-%20Linger%20Time | Bot lab | 20 |
+| /labs/Spotlight%20Coin%20Bonus | UW lab | 20 |
 | /labs/Energy%20Shield%20Extra%20Hit | Lab | 2 |
 | /labs/More%20Round%20Stats | Lab | 1 |
 | /labs/Berserker%20Mastery | Mastery | 9 |
 | /labs/Energy%20Net%20Mastery | Mastery | 9 |
 | /labs/Free%20Upgrades%20Mastery | Mastery | 9 |
+| /labs/Enemy%20Health%20Level%20Skip | Lab | Identified; partial initial inspection |
+| /labs/Swamp%20Rend%20-%20Additional%20Enemies | Lab | Indexed route identified |
+| /labs/Demon%20Mode%20Mastery | Mastery | 9 |
+| /labs/Range%20Mastery | Mastery | 9 |
 
 ## Selected numeric snapshots
 
@@ -71,13 +75,17 @@ Source: https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time
 - Berserker Mastery: max level 9; values 60, 90, 120, 150, 180, 210, 240, 270, 300.
 - Energy Net Mastery: max level 9; values 4, 6, 8, 10, 12, 14, 16, 18, 20.
 - Free Upgrades Mastery: max level 9; values 2 through 10.
+- Demon Mode Mastery: max level 9; values 2.00, 2.50, 3.00, 3.50, 4.00, 4.50, 5.00, 5.50, 6.00.
+- Range Mastery: max level 9; values 1.40, 1.60, 1.80, 2.00, 2.20, 2.40, 2.60, 2.80, 3.00.
 
-These three indexed Mastery pages show the same visible coin/time/gem cost progression for levels 1–9 in the default snapshot: 1.10q, 1.30q, 2.00q, 3.40q, 5.60q, 7.70q, 9.10q, 9.80q, and 10.00q coins. Total shown: 50.00q coins, 1 year 197 days 12 hours, and 53,110 gems. This is the displayed snapshot, not a general Mastery cost formula.
+The indexed pages for these Masteries show the same visible coin/time/gem cost progression for levels 1–9 in the default snapshot: 1.10q, 1.30q, 2.00q, 3.40q, 5.60q, 7.70q, 9.10q, 9.80q, and 10.00q coins. Total shown: 50.00q coins, 1 year 197 days 12 hours, and 53,110 gems. This is the displayed snapshot, not a general Mastery cost formula.
 
 Sources:
 - https://mytower.app/labs/Berserker%20Mastery
 - https://mytower.app/labs/Energy%20Net%20Mastery
 - https://mytower.app/labs/Free%20Upgrades%20Mastery
+- https://mytower.app/labs/Demon%20Mode%20Mastery
+- https://mytower.app/labs/Range%20Mastery
 
 ## Interpretation and limits
 
@@ -86,7 +94,6 @@ Sources:
 - Do not infer a formula from a handful of level rows.
 - Full lab catalogue, every mastery, every maximum level, and all complete level tables remain to be enumerated.
 - Mastery pages are not interchangeable: the level values/effects are card-specific even when their cost tables look alike.
-
 
 ## Ultimate Weapon labs referenced in the Help article
 
@@ -132,7 +139,6 @@ The Help article names the following lab effects. This is an interaction index, 
 - Some effects are described with interactions, prerequisites, or Plus requirements. Preserve those dependencies when extracting individual lab pages.
 - Do not infer missing max levels, costs, research times, or values from the Help article. Those require the corresponding lab detail page and its selected inputs.
 - The current Labs.md remains a partial page sample, not a full lab inventory.
-
 
 ### Additional Poison Swamp lab details from Help
 
