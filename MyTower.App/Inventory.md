@@ -97,6 +97,13 @@ The listed upgrade/enhancement pages are sample routes only, not a complete rout
 | /data/elite-spawns | Single/double elite spawn thresholds and tier cell ranges | Indexed table inspected |
 | /data/battle-conditions?tab=tournament-heat | Tournament Heat battle-condition values by heat/level | Indexed table inspected |
 
+### Modules and Relics
+
+| Topic | Evidence | Status |
+|---|---|---|
+| Modules | UW Help names Dimension Core, Tactical Barrage, Harmony Conductor, Om Chip, Galaxy Compressor, Multiverse Nexus, Space Displacer, Magnetic Hook; path/tools read module substats | Interaction references documented; full catalogue unavailable |
+| Relics | Lab Damage/Lab EHP show attack/defense relic groups; UW Help describes Ultimate Damage relic multiplier | Stat groupings documented; full catalogue unavailable |
+
 ### Vault
 
 | Page / route | Harmony category | Status |
