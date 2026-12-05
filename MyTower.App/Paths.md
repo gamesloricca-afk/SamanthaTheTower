@@ -143,3 +143,51 @@ A full route list for Bot, Module, Workshop, and other Stone/Lab paths was not e
 - Treat rankings as model output under stated assumptions, not universal upgrade advice.
 - A gain/cost greedy order is not equivalent to a globally optimal whole-budget plan.
 - Keep locked/not-owned and unmodeled upgrades separate from upgrades with zero value.
+
+
+## Other path families and Help-referenced paths
+
+MyTower's home page describes ranked paths for Labs, Stones, Bots, Modules, and Workshop, tailored to player stats. The home page establishes these categories, but not their individual route names.
+
+The Ultimate Weapons Help article explicitly names:
+- UW Plus Path: orders Plus levels.
+- Spotlight Coverage Path: orders Spotlight Angle and Quantity for field coverage.
+
+These are confirmed Help references; the individual path interfaces were not directly inspected in this pass.
+
+The prior inventory also records Bot Paths and Module Paths as named discovery leads, but their exact routes and configurations remain unverified. Do not invent a slug or imply a direct inspection.
+
+## Lab Damage Path — algorithm details
+
+The page says each step tries the upgrades enabled under Evaluated upgrades from the current running build, evaluates gain divided by cost, then picks the best next step. It repeats until no upgrade gains anything or the configured Run for limit stops it.
+
+Some upgrades only become useful after multiple levels or in combination. For those, the path may offer a multi-level jump or bundle as a single step, showing its parts. The page explicitly warns that the best next purchase at each step is not necessarily the best plan for a whole budget.
+
+A step is evaluated by percent damage gain, or by waves gained when Use enemy stats is enabled.
+
+### Damage-path assumptions explicitly stated by the page
+
+- Research times are summed one lab after another; parallel lab slots are not modelled.
+- Every perk not banned counts at its maximum copies.
+- Workshop is treated as maxed unless Current workshop is selected.
+- Berserker and Demon Mode Masteries are considered always active when owned and equipped; Energy Net Mastery is always active for Bosses when owned and equipped.
+- Amplifying Strike is treated as always active at high waves.
+- Other upgrades with regular cadence are scaled by uptime and/or coverage.
+- Amp Bot contribution is based on uptime and field coverage, with additional value when Bot Bot overlaps; Amp Bot+ and Flame Bot+ are treated similarly.
+- This is a peak end-of-run damage model and is labelled as a heuristic, not advice.
+
+Source: https://mytower.app/paths/lab-damage
+
+## Lab EHP Path — visible model inputs
+
+The page displays Max Tower HP, Damage reduction, Enemy modifier, and Total EHP, and says it pulls values from the save. It lists current Workshop Enhancements, Dissonance, Relics + Vault, and analyzed labs. It can mark inputs as locked because an UW is not owned, not analyzed, or requiring enemy stats.
+
+The page explicitly warns that this is a heuristic starting point, not the answer.
+
+Source: https://mytower.app/paths/lab-ehp
+
+## Remaining path coverage
+
+- No complete route list was recovered for Bot, Module, Workshop, or other Lab/Stone path variants.
+- UW Plus Path and Spotlight Coverage Path are Help-confirmed names only; their own configuration and outputs need direct inspection.
+- No general formula for every path family should be inferred from the Lab Damage Path algorithm.
