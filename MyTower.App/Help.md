@@ -373,3 +373,32 @@ The currently indexed Ultimate Weapons Help article also exposes the following P
 - **Harmony Conductor** is named as a module interaction: poisoned enemies sometimes miss their attacks.
 
 Source: [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons), indexed result rechecked 2026-12-05. These remain third-party Help statements; the separate Known bugs entry and standalone lab/module pages were not inspected in this pass.
+## Additional targeted recheck — 22 discrete mechanics findings
+
+The indexed Help article was rechecked on 2026-12-05. This section is an audit-friendly index of 22 mechanics details to make later GRE/SDK reconciliation easier; it does not replace the longer descriptions above.
+
+1. **Chain Lightning kill-trigger:** projectile hits can trigger a cast even if the projectile kills its target.
+2. **Chain Lightning range:** bolts target nearest enemies without a range limit.
+3. **Chain Lightning initial target:** the projectile-hit enemy is not itself damaged by the cast unless Dimension Core is equipped.
+4. **Light Speed Shots:** hit rolls on the same enemy within one frame are grouped into at most one cast roll for that enemy/frame.
+5. **Smart Missile search:** missiles begin on random headings, weave, then home at three times search speed once an enemy enters their search circle.
+6. **Smart Missile retargeting:** if the target dies first, the missile resumes searching from its current position.
+7. **Smart Missile wave persistence:** missiles can carry across waves; empty searches expire after 30 s plus Missile Despawn Time.
+8. **Smart Missile flight cap:** at most 150 missiles can be in flight; excess launches are lost.
+9. **Death Wave tag exclusion:** enemies already certain to die to a projectile in flight are skipped by the tagging pass.
+10. **Death Wave wall pool:** each enemy is hit once; a survivor consumes the remaining pool and ends the wall; the wall ignores armor.
+11. **Death Wave wall overlap:** a later wall adds its pool to an existing live wall, without hitting already-hit enemies again.
+12. **Chrono Field Range side effects:** the lab shifts spawn ring, Tower/Wall size, Poison Swamp placement, and Inner Land Mine ring; it does not change Tower Range.
+13. **Chrono Field special resistance:** Saboteurs, Commanders, and Overcharge receive half slow; Black Hole-caught enemies are not slowed.
+14. **Inner Land Mine persistence:** armed mines remain across waves; cooldown only rearms empty positions and can be wasted if all positions remain armed.
+15. **Golden Tower kill eligibility:** the enemy must die during the active window; the bonus does not apply to Coins/Wave, Cash/Wave, interest, or Fetch's coins.
+16. **Golden Combo eligibility:** only enemies spawned during the active window can add to its kill combo.
+17. **Poison lifetime:** poison continues ticking once per second for the enemy's remaining life, even outside or after the swamp.
+18. **Black Hole capture exclusions:** Help lists Bosses, Vampires, Scatters, Rays, Saboteurs, Commanders, Overcharge, and certain Ultimate-active enemies as uncapturable; Protectors can be caught.
+19. **Spotlight rotation:** beams rotate at 2°/s and complete a revolution every three minutes.
+20. **Spotlight Boss allowance:** the lit-angle check adds 12° for Bosses to the half-angle plus 2° base condition.
+21. **MVN shared cooldown:** Death Wave, Golden Tower, and Black Hole use the average cooldown of active unlocked/switched-on members, with rarity offsets.
+22. **UW switch limit and state:** Help states 40 switches per run; switching a cooldown UW off resets its timer, while switching it back on resumes from the frozen timer. Spotlight continues rotating while off.
+23. **Perk-granted Plus exclusion:** a granted UW receives applicable labs/substats/Vault effects but not its Plus; the grant itself does not reset the timer.
+
+Source: https://mytower.app/help/ultimate-weapons (rechecked 2026-12-05). The Help article is a third-party explanation. Preserve these as EXTERNAL-UNVERIFIED source statements until independently corroborated; do not promote them to verified mechanics solely because the page states them.
