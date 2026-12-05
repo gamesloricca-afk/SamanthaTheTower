@@ -296,3 +296,12 @@ The UW Help article contains enemy-specific exceptions that should be cross-refe
 - **Ranged Ultimate:** Help's Black Hole and Chrono Field descriptions include Ranged enemies/Ultimate-specific behavior, but the exact BC level table is a separate Data-page source and should not be inferred from these Help statements.
 
 These are Help-derived cross-references, not a replacement for the Battle Conditions tables. Preserve the enemy class, condition, and exception context; do not flatten them into universal enemy properties.
+
+
+### Poison Swamp Rend enemy coverage — Help cross-reference
+
+The Ultimate Weapons Help article describes Swamp Rend research as applying stronger poison hits, with a stronger effect on enemies that have Rend Armor stacks. Its stated Additional Enemies progression is Ranged, Fast, Tank, Protector, Boss, Vampire, Scatter children (level 7), Scatter itself (level 8), then Saboteur, Commander, and Overcharge.
+
+The same Help text says the level-8 lab wording mentions “Scatter and Ray” but explicitly states that Rays never receive Swamp Rend and refers to Known bugs. Keep this as a source-text qualification; do not record Ray as a confirmed affected enemy. The Help article's Swamp Stun note separately says Bosses can be stunned and fleet leaders receive half stun duration.
+
+Source: [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons), rechecked 2026-12-05. These are Help-derived enemy interactions, not independent game verification or a complete enemy/lab catalogue.
