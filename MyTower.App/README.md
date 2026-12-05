@@ -22,8 +22,8 @@
 | [Bots.md](Bots.md) | Bot upgrade tables, medal costs, standard/Plus values, estimated coverage |
 | [Workshop.md](Workshop.md) | Workshop and Enhancement cost-table structure and sample rows |
 | [Vault.md](Vault.md) | Vault node categories, key costs, levels, and integration notes |
-| [Labs.md](Labs.md) | Direct MyTower lab/Mastery page schema, inputs, selected snapshots, and source caveats |
-| [LabCatalog.SDK.md](LabCatalog.SDK.md) | Full TheTowerSDK 0.14.1 lab catalog: 234 records and 6,170 level cost/duration rows, with effect-value models and provenance |
+| [Labs.md](Labs.md) | MyTower-only direct lab/Mastery page snapshots, page inputs, and source caveats |
+| [LabIndex.md](LabIndex.md) | First-party lab discovery candidates from MyTower's Lab EHP path; not yet a complete page-table extraction |
 | [Modules.md](Modules.md) | Module names and mechanics referenced by Help and calculator pages; catalogue gaps |
 | [Relics.md](Relics.md) | Relic stat groupings and integrations referenced by paths and Help; catalogue gaps |
 | [UltimateWeapons.md](UltimateWeapons.md) | UW unlock prices and per-weapon upgrade tables |
@@ -180,6 +180,6 @@ Labs.md now contains 25 distinct lab tables with all source-displayed levels tra
 
 The new MyTower batch contains 35 level rows and 426 displayed table fields. The external batch contains 91 level rows; its field sets are retained as published. Across the 25 tables, the transcription contains 225 level rows and 1,736 displayed data cells (with each source's own field schema preserved). The 25-table count refers to complete selected tables, not completion of the entire in-game lab catalogue. Source provenance and input-dependent calculator caveats are retained.
 
-### Lab catalog provenance
+### Lab documentation scope
 
-`LabCatalog.SDK.md` is a complete transcription of the SDK 0.14.1 lab catalog at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` (234 records / 6,170 level rows). It is supporting reference data, not official game-engine verification. Tower Hub independently reports 230 labs / 6,037 levels, so the count difference remains unresolved. `Labs.md` remains the selected MyTower/external page snapshot collection; do not merge the sources or treat SDK costs/durations as MyTower's rendered values.
+Lab data in this project is sourced only from `mytower.app`. `Labs.md` contains direct MyTower page table snapshots. `LabIndex.md` records the first-party discovery inventory visible on MyTower's Lab EHP path and tracks which individual pages still need extraction. Do not substitute TheTowerSDK, Tower Hub, Tower Companion, or other community sources for missing MyTower page data.
