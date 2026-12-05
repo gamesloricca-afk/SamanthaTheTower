@@ -458,8 +458,8 @@ Therefore, the auxiliary JSON must not be silently treated as the runtime cap. I
 - Health and Health Regen: Tower Hub states 6,000 base Workshop levels. Its Health Regen page displays whole-number values at some checkpoints; e.g. its level-1 value is displayed as 0, while the SDK/MyTower value is approximately 0.04. This is a precision/display difference, not evidence of a different underlying increment.
 - Land Mine Damage: Tower Hub explicitly says 200 levels, starting at 100% and adding 10 percentage points per level to 2,100%. This resolves the apparent inconsistency in the MyTower excerpt: its “maximum 200” is the **level cap**, while level 12 legitimately displays 220. The SDK table has indices 0–200 and the same early rows.
 - Coins Per Kill Bonus: Tower Hub states 149 purchased levels and a 1.00× to 2.49× progression. The SDK raw table has 150 zero-based rows (0–149), consistent with 149 purchases plus the base row.
-- Free Utility Upgrade: Tower Hub states 99 purchased levels. SDK has 100 zero-based rows (0–99), likewise consistent with 99 purchases plus the base row. The MyTower indexed snapshot recorded a displayed maximum of 56. That is preserved as a page-state discrepancy; the capture does not establish whether 56 is a current/account-specific limit or a global cap.
-- Health enhancement: Tower Hub states a 400-level cap. The SDK runtime definition/test also states 400. The MyTower indexed Health + page, however, displays a maximum of 600. Its captured early costs through level 21 match the SDK runtime cost curve, but the cap does not. The SDK's unconsumed auxiliary JSON also has a 600-entry Health array. This is an unresolved three-way provenance/version/data-layer discrepancy; do not rewrite MyTower's recorded 600 to 400 or extend the runtime SDK curve to 600 without current in-game evidence.
+- Free Utility Upgrade: MyTower's full indexed table now shows levels 0–99 and a total of 4.05M coins / 506.57K cash. Tower Hub states 99 purchased levels. SDK has 100 zero-based rows (0–99), including base row 0 and the terminal zero-cost row 99; the sum of purchase rows 0–98 is 4,051,023.92 coins and 506,575 cash, matching MyTower's displayed rounded totals. The earlier 'maximum 56' note was an incorrect interpretation and is superseded by this full-table evidence.
+- Health enhancement: MyTower shows cap 600. Tower Hub's newer search-indexed v29.0.5 extract also says 600, while the HTML page body opened from the same Tower Hub URL is an older 2026-07-29 snapshot saying 400. SDK `enhancement-costs.json` has 600 costs, but SDK runtime `costs.ts` and `enhancement-ladders.test.ts` still implement/assert 400. The likely distinction is newer v29 data captured in the auxiliary JSON versus older runtime cost curves and older cached Tower Hub HTML. Keep the source-layer discrepancy explicit; do not describe the SDK runtime as supporting 600.
 
 **Tower Hub limitations:** it is an unofficial fan project and its pages state that numbers are cross-checked against decoded save data and community wiki material. The pages inspected here were last verified 2026-07-29, earlier than this inspection date. Their statements are useful corroboration, not official developer confirmation or proof that they match a later game build.
 
@@ -469,9 +469,9 @@ Therefore, the auxiliary JSON must not be silently treated as the runtime cap. I
 |---|---|---|
 | Sample base-upgrade values/costs listed above | `EXACT_DUPLICATE` for the checked rows, allowing display rounding | Preserve source-specific attribution; no duplicate table copy needed |
 | Land Mine Damage “200” versus level-12 value “220” | `SAME_SUBJECT_REVIEW` resolved by field meaning | 200 is level cap; 220 is level-12 stat value |
-| Health + cap: MyTower 600 vs Tower Hub 400 vs SDK runtime 400 | `CONFLICT` / version-context unresolved | Preserve all three values and provenance |
-| SDK auxiliary enhancement JSON vs SDK runtime caps | `CONFLICT` within SDK package data layers | Treat JSON as auxiliary, not public runtime behavior |
-| Free Utility Upgrade: MyTower displayed 56 vs SDK/Tower Hub 99 | `SAME_SUBJECT_REVIEW` | Keep 56 as snapshot; do not generalize to global cap |
+| Health + cap: MyTower 600; Tower Hub v29.0.5 indexed extract 600 vs older opened HTML 400; SDK auxiliary JSON 600 vs runtime/test 400 | `VERSION_VARIANT` + `CONFLICT` between source layers | Preserve the newer and older evidence separately; runtime API remains 400 in SDK 0.14.1 |
+| SDK auxiliary enhancement JSON vs SDK runtime caps | `CONFLICT` within SDK package data layers | The JSON curves match Tower Hub's v29.0.5 caps; runtime `costs.ts` and tests retain older caps |
+| Free Utility Upgrade: MyTower 99 vs SDK/Tower Hub 99 | `EXACT_DUPLICATE` for full level/cost schedule | 99 purchases plus base row; MyTower totals agree with SDK to display rounding |
 | GRE metadata names and methods | `INSUFFICIENT_EVIDENCE` for numeric mechanics | Use for structure only, not gameplay verification |
 
 ### 6. Remaining gaps and completion status
@@ -484,3 +484,72 @@ Therefore, the auxiliary JSON must not be silently treated as the runtime cap. I
 - No claim in this document is promoted to verified game behavior solely because GRE metadata, SDK declarations, or Tower Hub pages contain it.
 
 **Status: PARTIALLY RECONCILED — NOT COMPLETE.** Continue with the remaining MyTower Workshop pages and cap checks before moving to another documentation file/domain.
+
+
+## Revalidation correction — current MyTower tables and v29 enhancement caps — 2026-12-05
+
+This section supersedes the earlier provisional statements in this document where noted. A second indexed-source pass exposed both a previous MyTower cap misread and a version-layer mismatch in the pinned SDK.
+
+### A. MyTower pages now surfaced by indexed search
+
+The following exact pages have readable indexed table text, although direct page opening still returns an error or a page with zero readable lines:
+
+- [Attack Speed](https://mytower.app/workshop/upgrade/attack/Attack%20Speed): level 0–11 rows surfaced; max shown 99; level 1 value 1.05, 30 coins, 5 cash; level 11 value 1.55, 879 coins, 87 cash.
+- [Health](https://mytower.app/workshop/upgrade/defense/Health): max 6,000; page explicitly says levels above 6,000 cannot be bought; level 1 value 10, 30 coins, 10 cash.
+- [Health Regen](https://mytower.app/workshop/upgrade/defense/Health%20Regen): max 6,000; page explicitly says levels above 6,000 cannot be bought; levels 1–12 are surfaced.
+- [Free Utility Upgrade](https://mytower.app/workshop/upgrade/utility/Free%20Utility%20Upgrade): complete levels 0–99 are surfaced. Level 99 value 49.5; total 4.05M coins and 506.57K cash. The previous note claiming maximum 56 was incorrect and is superseded.
+- [Health +](https://mytower.app/workshop/enhancement/defense/Health%20%2B): max 600; costs through level 21 surfaced; total 441.24s.
+- [Coin Bonus +](https://mytower.app/workshop/enhancement/utility/Coin%20Bonus%20%2B): max 300; opening levels and prices surfaced.
+- [Free Upgrades +](https://mytower.app/workshop/enhancement/utility/Free%20Upgrades%20%2B): max 150; opening rows surfaced.
+
+The indexed Free Utility Upgrade total was independently checked against the SDK raw base table: 100 rows represent base index 0 plus 99 purchases. Summing purchase rows 0–98 gives 4,051,023.92 coins and 506,575 cash, which rounds to the MyTower displayed totals 4.05M and 506.57K. This is a strong schedule match, not a claim that every other MyTower table has been exhaustively checked.
+
+Direct MyTower page opening remains **TIDAK DAPAT DIAKSES** for the pages where the reader returns an error/zero lines. Indexed text is therefore identified as indexed text, not a successful live interactive-page inspection.
+
+### B. SDK 0.14.1: separate raw/auxiliary data from runtime implementation
+
+Pinned package and commit are unchanged: `thetowersdk@0.14.1`, `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+
+The package has a material internal version-layer mismatch:
+
+| Enhancement family | `enhancement-costs.json` array length | Runtime `costs.ts` / test ladder |
+|---|---:|---:|
+| Twelve standard 600-level enhancements (including Health, Health Regen, Cash Bonus, Land Mine Damage, Recovery Package) | 600 each | 400 each |
+| Attack Speed | 100 | 75 |
+| Orb Size | 250 | 200 |
+| Coin Bonus | 300 | 200 |
+| Cells / Kill Bonus | 300 | 200 |
+| Free Upgrades | 150 | 100 |
+| Enemy Level Skips | 60 | 60 |
+
+The auxiliary JSON identifies source range `DVT_Workshop!I1:Z602` and says index 0 is the cost to reach level 1. The runtime public module exports `costs.ts`, `computeWorkshopEnhancementMaxLevel`, and `getWorkshopEnhancementDefinitions`; those derive their caps from the older TypeScript cost curves. `tests/data/enhancement-ladders.test.ts` explicitly pins the old 400/300/200/100/75/60 ladder set and quotes an older oracle statement. It is not correct to cite the JSON as the SDK's current runtime cap behavior.
+
+For the standard Health + line specifically, the auxiliary JSON's 600 prices include the MyTower checkpoints (levels 1–21) exactly at displayed precision, including level 18 = 21.21B, level 20 = 48.30B, and level 21 = 64.41B. The SDK runtime cap helper still returns 400 because its TypeScript curve is only 400 entries.
+
+### C. Tower Hub: current search extract versus older opened HTML
+
+Two retrieval versions of the Tower Hub pages were returned:
+
+- Newer search-indexed extracts identify v29.0.5 and state the newer caps: twelve enhancements at 600, Attack Speed 100, Orb Size 250, Coin Bonus and Cells/Kill 300, Free Upgrades 150, Enemy Level Skips 60. [Workshop Upgrades](https://www.tower-hub.com/wiki/workshop/workshop-upgrades) and [Workshop Enhancement](https://www.tower-hub.com/wiki/workshop/workshop-enhancement).
+- The opened HTML body for [Workshop Enhancement](https://www.tower-hub.com/wiki/workshop/workshop-enhancement) is stamped last verified 2026-07-29 and still describes the older caps: standard 400, Attack Speed 75, Orb Size 200, Coin Bonus/Cells-Kill 200, Free Upgrades 100, Enemy Level Skips 60.
+- The opened HTML body for [Free Upgrades](https://www.tower-hub.com/wiki/workshop/free-upgrades) also says 99 levels for each base Free Attack/Defense/Utility Upgrade, but describes the separate Free Upgrades enhancement at 100 levels. The newer search-indexed v29 result says 150 for that enhancement.
+
+This means the Tower Hub page's older opened HTML is not aligned with its newer v29 search-indexed text. Keep both retrieval timestamps/claims; do not collapse them into one definitive Tower Hub value. Tower Hub is unofficial community reference material, not official game confirmation.
+
+### D. Updated reconciliation outcomes
+
+- Base Free Utility Upgrade: **MATCH** — MyTower 99 purchases and displayed total match SDK table and Tower Hub's 99-level statement.
+- Health + cap: **VERSION/DATA-LAYER CONFLICT** — MyTower 600; Tower Hub newer v29 extract 600 vs older opened HTML 400; SDK auxiliary JSON 600 vs SDK runtime/test 400.
+- Free Upgrades + cap: **VERSION/DATA-LAYER CONFLICT** — MyTower 150; SDK auxiliary JSON 150 vs SDK runtime/test 100; Tower Hub newer indexed v29 text 150 vs older opened HTML 100.
+- The same SDK/Tower Hub old-vs-new cap drift affects Attack Speed, Orb Size, Coin Bonus, Cells/Kill, and the twelve standard enhancements as tabulated above.
+- Do not import the auxiliary JSON caps into runtime claims without a deliberate SDK update/release and tests. This repository only documents the source comparison; it does not alter TheTowerSDK.
+
+### E. Still incomplete
+
+- The complete base Workshop catalogue is not yet checked against MyTower page by page.
+- The complete 18-enhancement catalogue is not yet checked against all 18 MyTower pages.
+- MyTower direct page opening remains **TIDAK DAPAT DIAKSES** where noted; indexed page text is available for some routes only.
+- GRE metadata remains structural evidence, not independent proof of these caps or costs.
+- No canonical GKB claim is created or published by this MyTower documentation pass.
+
+**Updated status: PARTIALLY RECONCILED — NOT COMPLETE.** Continue within `Workshop.md`; do not advance to another documentation file until the remaining MyTower routes and version differences are checked.
