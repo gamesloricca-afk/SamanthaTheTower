@@ -1,7 +1,7 @@
 # MyTower.app — Labs and Masteries
 
 **Inspection date:** 2026-12-05  
-**Coverage:** 25 selected lab tables (18 MyTower tables / 134 rows and 7 external cross-reference tables / 91 rows; 225 rows total), plus one 9-row Berserker Mastery value summary. The complete TheTowerSDK 0.14.1 reference catalog is in [LabCatalog.SDK.md](LabCatalog.SDK.md): 234 unique lab records and 6,170 level rows. These are separate provenance streams.
+**Coverage:** MyTower-only partial extraction: 18 direct page tables / 134 level rows, plus a separate 9-row Berserker Mastery value summary. See [LabIndex.md](LabIndex.md) for first-party discovery candidates; full page-by-page coverage is not yet verified.
 
 ## Lab page structure
 
@@ -518,157 +518,12 @@ Source: https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time
 
 **Provenance separation:** the next seven tables are not MyTower snapshots. They are transcribed from the named independent reference pages. The two Poison Swamp tables are generated from TheTowerSDK data and explicitly identify game data version v29.2.0; Tower Hub and Tower Companion tables retain their own source provenance. Do not merge these into a single versionless dataset or treat them as official in-game verification.
 
-### Swamp Stun Chance — complete 30-level SDK-generated table
+## MyTower-only coverage status
 
-Source page identifies the data as generated from TheTowerSDK LAB_CATALOG and LAB_UNLOCKS, game data v29.2.0.
+This file now contains only tables transcribed from MyTower pages. The seven cross-reference tables from TheTowerSDK, Tower Hub, and Tower Companion have been excluded from the MyTower dataset.
 
-| Level | Value (%) | Research time | Coin cost |
-|---:|---:|---:|---:|
-| 1 | 7.5 | 19:59:00 | 250,000 |
-| 2 | 10.0 | 23:21:00 | 285,000 |
-| 3 | 12.5 | 26:53:00 | 496,980 |
-| 4 | 15.0 | 30:54:00 | 1.45M |
-| 5 | 17.5 | 35:49:00 | 4.23M |
-| 6 | 20.0 | 42:06:00 | 10.5M |
-| 7 | 22.5 | 50:17:00 | 22.58M |
-| 8 | 25.0 | 60:58:00 | 43.47M |
-| 9 | 27.5 | 74:49:00 | 76.88M |
-| 10 | 30.0 | 92:31:00 | 127.31M |
-| 11 | 32.5 | 114:49:00 | 200.03M |
-| 12 | 35.0 | 142:30:00 | 301.12M |
-| 13 | 37.5 | 176:23:00 | 437.55M |
-| 14 | 40.0 | 217:21:00 | 617.11M |
-| 15 | 42.5 | 266:18:00 | 848.51M |
-| 16 | 45.0 | 324:09:00 | 1.14B |
-| 17 | 47.5 | 391:54:00 | 1.51B |
-| 18 | 50.0 | 470:32:00 | 1.95B |
-| 19 | 52.5 | 561:06:00 | 2.50B |
-| 20 | 55.0 | 664:40:00 | 3.15B |
-| 21 | 57.5 | 782:19:00 | 3.93B |
-| 22 | 60.0 | 915:12:00 | 4.85B |
-| 23 | 62.5 | 1064:27:00 | 5.92B |
-| 24 | 65.0 | 1231:16:00 | 7.17B |
-| 25 | 67.5 | 1416:50:00 | 8.61B |
-| 26 | 70.0 | 1622:25:00 | 10.26B |
-| 27 | 72.5 | 1849:17:00 | 12.15B |
-| 28 | 75.0 | 2098:41:00 | 14.29B |
-| 29 | 77.5 | 2371:58:00 | 16.70B |
-| 30 | 80.0 | 2670:28:00 | 19.42B |
+**Direct MyTower page tables retained:** 18 lab/mastery tables, 134 level rows (plus the 9-row Berserker Mastery value summary, which is a separate summary table). This is a verified partial set, not the full MyTower lab catalogue.
 
-Source: https://github-wiki-see.page/m/BeardedUnicorn/TheTowerSDK/wiki/Lab-Swamp-Stun-Chance
+**Discovery index:** see [LabIndex.md](LabIndex.md). Its names are transcribed from MyTower's own Lab EHP path page, which shows analyzed labs and other labs. That path is useful as a first-party discovery inventory, but it is not itself a complete page-by-page level-table export. Every candidate still needs its individual MyTower lab page opened and its rendered table captured.
 
-### Swamp Stun Time — complete 30-level SDK-generated table
-
-Source page identifies the data as generated from TheTowerSDK LAB_CATALOG and LAB_UNLOCKS, game data v29.2.0.
-
-| Level | Value (seconds) | Research time | Coin cost |
-|---:|---:|---:|---:|
-| 1 | 1.3 | 19:59:00 | 250,000 |
-| 2 | 1.6 | 23:21:00 | 285,000 |
-| 3 | 1.9 | 26:53:00 | 496,980 |
-| 4 | 2.2 | 30:54:00 | 1.45M |
-| 5 | 2.5 | 35:49:00 | 4.23M |
-| 6 | 2.8 | 42:06:00 | 10.5M |
-| 7 | 3.1 | 50:17:00 | 22.58M |
-| 8 | 3.4 | 60:58:00 | 43.47M |
-| 9 | 3.7 | 74:49:00 | 76.88M |
-| 10 | 4.0 | 92:31:00 | 127.31M |
-| 11 | 4.3 | 114:49:00 | 200.03M |
-| 12 | 4.6 | 142:30:00 | 301.12M |
-| 13 | 4.9 | 176:23:00 | 437.55M |
-| 14 | 5.2 | 217:21:00 | 617.11M |
-| 15 | 5.5 | 266:18:00 | 848.51M |
-| 16 | 5.8 | 324:09:00 | 1.14B |
-| 17 | 6.1 | 391:54:00 | 1.51B |
-| 18 | 6.4 | 470:32:00 | 1.95B |
-| 19 | 6.7 | 561:06:00 | 2.50B |
-| 20 | 7.0 | 664:40:00 | 3.15B |
-| 21 | 7.3 | 782:19:00 | 3.93B |
-| 22 | 7.6 | 915:12:00 | 4.85B |
-| 23 | 7.9 | 1064:27:00 | 5.92B |
-| 24 | 8.2 | 1231:16:00 | 7.17B |
-| 25 | 8.5 | 1416:50:00 | 8.61B |
-| 26 | 8.8 | 1622:25:00 | 10.26B |
-| 27 | 9.1 | 1849:17:00 | 12.15B |
-| 28 | 9.4 | 2098:41:00 | 14.29B |
-| 29 | 9.7 | 2371:58:00 | 16.70B |
-| 30 | 10.0 | 2670:28:00 | 19.42B |
-
-Source: https://github-wiki-see.page/m/BeardedUnicorn/TheTowerSDK/wiki/Lab-Swamp-Stun-Time
-
-### Garlic Thorns — complete 10-level Tower Hub table
-
-| Level | Value | Time | Coin cost |
-|---:|---:|---:|---:|
-| 1 | 0.5 | 1d 3h 13m | 4,500 |
-| 2 | 1.0 | 1d 6h 5m | 7,100 |
-| 3 | 1.5 | 1d 9h 49m | 13,300 |
-| 4 | 2.0 | 1d 15h 0m | 26,700 |
-| 5 | 2.5 | 1d 22h 6m | 50,900 |
-| 6 | 3.0 | 2d 7h 33m | 89,500 |
-| 7 | 3.5 | 2d 19h 46m | 146,100 |
-| 8 | 4.0 | 3d 11h 5m | 224,300 |
-| 9 | 4.5 | 4d 5h 54m | 327,700 |
-| 10 | 5.0 | 5d 4h 33m | 459,900 |
-
-Source: https://www.tower-hub.com/wiki/lab/lab-garlic-thorns
-
-### First Perk Choice — complete 1-level Tower Hub table
-
-| Level | Value | Time | Coin cost |
-|---:|---|---|---:|
-| 1 | Unlocked | 4d 15h 7m | 1.00B |
-
-Source: https://www.tower-hub.com/wiki/system/perks
-
-### Unlock Perks — complete 1-level Tower Hub table
-
-| Level | Value | Time | Coin cost |
-|---:|---|---|---:|
-| 1 | Unlocked | 3d 11h 20m | 1.50M |
-
-Source: https://www.tower-hub.com/wiki/system/perks
-
-### Improve Trade-Off Perks — complete 10-level Tower Hub table
-
-| Level | Value | Time | Coin cost |
-|---:|---:|---:|---:|
-| 1 | 1% | 1d 1h 0m | 600.00M |
-| 2 | 2% | 1d 14h 54m | 700.03M |
-| 3 | 3% | 2d 5h 1m | 801.181904M |
-| 4 | 4% | 2d 19h 41m | 910.135936M |
-| 5 | 5% | 3d 11h 25m | 1.05B |
-| 6 | 6% | 4d 4h 50m | 1.25B |
-| 7 | 7% | 5d 0h 38m | 1.60B |
-| 8 | 8% | 5d 23h 40m | 2.20B |
-| 9 | 9% | 7d 2h 47m | 3.23B |
-| 10 | 10% | 8d 10h 58m | 4.92B |
-
-Source: https://www.tower-hub.com/wiki/lab/perk-labs
-
-### Cash Mastery — complete 9-level Tower Companion table
-
-This reference table reports the mastery value and per-level coin list price. It does not provide research duration, so no duration column is inferred here.
-
-| Lab level | Value | Coin cost |
-|---:|---:|---:|
-| 1 | 0.8% | 1.10q |
-| 2 | 1.2% | 1.30q |
-| 3 | 1.6% | 2.00q |
-| 4 | 2.0% | 3.40q |
-| 5 | 2.4% | 5.60q |
-| 6 | 2.8% | 7.70q |
-| 7 | 3.2% | 9.10q |
-| 8 | 3.6% | 9.80q |
-| 9 | 4.0% | 10.00q |
-
-Source: https://towercompanion.info/game/masteries/cash-mastery/
-
-**Batch extraction count:** 91 level rows across seven distinct lab tables. SDK-generated rows retain their v29.2.0 provenance; Tower Hub and Tower Companion rows are external cross-references and are not represented as MyTower data.
-
-
-## 25-lab extraction milestone
-
-This file now contains **25 distinct lab tables with all source-displayed levels transcribed**: 18 tables from MyTower indexed pages and 7 separately labelled external cross-reference tables (2 TheTowerSDK-generated pages at game data v29.2.0, 4 Tower Hub tables, and 1 Tower Companion table). These sources are intentionally not collapsed into one provenance class.
-
-Coverage is table-complete for those 25 selected labs, not a claim that the full in-game lab catalogue has been exhausted. MyTower coin/time/gem columns are calculator snapshots; SDK-generated and community-reference tables use their own field sets and version/provenance. Where a source omits a field (for example Cash Mastery research duration), it remains omitted rather than inferred.
+MyTower's individual lab tables include input-dependent outputs (lab speed, relic bonus, lab discount, Gold Boxes and speedup settings). Preserve the displayed input state and do not treat coin/time/gem columns as universal constants. Missing or unindexed page data remains explicitly unfilled.
