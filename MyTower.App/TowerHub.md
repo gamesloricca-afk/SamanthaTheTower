@@ -204,10 +204,10 @@ Beyond the overview table, Tower Hub exposes individual pages for all five Bots:
 
 | Bot page | Route | Last-verified date displayed by opened page | Key page coverage |
 |---|---|---|---|
-| Golden Bot | [/wiki/bot/golden-bot](https://www.tower-hub.com/wiki/bot/golden-bot) | 2026-07-29 | Four medal tracks; Cooldown and Duration labs; sync warning |
-| Amplify Bot | [/wiki/bot/amplify-bot](https://www.tower-hub.com/wiki/bot/amplify-bot) | 2026-07-29 | Four medal tracks; Cooldown and Duration labs; sync warning |
-| Thunder Bot | [/wiki/bot/thunder-bot](https://www.tower-hub.com/wiki/bot/thunder-bot) | 2026-07-29 | Four medal tracks; Cooldown and Linger Time labs; enemy-category caveat |
-| Flame Bot | [/wiki/bot/flame-bot](https://www.tower-hub.com/wiki/bot/flame-bot) | Search-indexed page; direct open not available in this pass | Four medal tracks; Cooldown and Burn Stack labs; Damage Reduction interpretation |
+| Golden Bot | [/wiki/bot/golden-bot](https://www.tower-hub.com/wiki/bot/golden-bot) | 2026-11-01 (current indexed page) | Four medal tracks; Bot+ Bonus Cells; Cooldown and Duration labs; sync warning |
+| Amplify Bot | [/wiki/bot/amplify-bot](https://www.tower-hub.com/wiki/bot/amplify-bot) | 2026-11-01 (current indexed page) | Four medal tracks; Bot+ Echoing Shot; Cooldown and Duration labs; sync warning |
+| Thunder Bot | [/wiki/bot/thunder-bot](https://www.tower-hub.com/wiki/bot/thunder-bot) | 2026-11-01 (current indexed page) | Four medal tracks; Bot+ Titan Shock; Cooldown and Linger Time labs; v29.1.2 enemy-category caveat |
+| Flame Bot | [/wiki/bot/flame-bot](https://www.tower-hub.com/wiki/bot/flame-bot) | 2026-11-01 (current indexed page) | Four medal tracks; Bot+ Wildfire; Cooldown and Burn Stack labs; Damage Reduction interpretation |
 | Bot Bot | [/wiki/bot/bot-bot](https://www.tower-hub.com/wiki/bot/bot-bot) | 2026-07-29 | Four medal tracks; Cooldown and Duration labs; page has stale/internally inconsistent track descriptions |
 
 **Important Bot Bot provenance conflict:** the individual page states 25 m base Range with 18 levels and describes a 30-level Bonus track, while its own visible Bonus rows increase by 0.05 (not 0.5). The overview medal total is 44,440. The pinned TheTowerSDK 0.14.1 catalog instead declares 20 m base Range / 20 levels and 19 Bonus levels to 2.00×; those caps and the overview medal total agree with each other. Keep the dedicated-page values as a preserved older source conflict rather than silently replacing them. Full reconciliation is in [Bots.md](Bots.md).
@@ -215,3 +215,28 @@ Beyond the overview table, Tower Hub exposes individual pages for all five Bots:
 **Thunder enemy interaction also has a versioned wording difference:** the opened older detail page says stun and linger are 50% effective against Bosses and Elites; the newer search-indexed v29.1.2 result says Bosses, Elites and Fleets are not stunned, move at half speed inside the field, and receive linger at 25% strength after leaving. Do not merge these descriptions without matching the game version.
 
 The detailed Bot page summaries and the medal strategy are retained in [Bots.md](Bots.md). Tower Hub is an unofficial fan project; these pages are supporting community evidence, not official confirmation.
+
+
+## Bot source refresh — indexed detail pages and Bot+ cross-check (2026-12-05)
+
+A fresh search-index pass on 2026-12-05 returned current Tower Hub indexed detail pages for Golden, Amplify, Flame and Thunder, each marked **Last verified 2026-11-01**. Bot Bot remains on its older opened detail page marked **2026-07-29**. This is a source-page verification date, not a claim that the game patch itself was released on that date.
+
+| Bot | Tower Hub current indexed medal endpoints | Bot+ named by Tower Hub | Source page date |
+|---|---|---|---|
+| Golden Bot | 20→35 s Duration; 120→75 s Cooldown; 2×→8× Bonus; 20→60 m Range; 56,100 medals | Bonus Cells: 1.25×→2.50×; 1,250 stones to unlock, then 25 medal levels | 2026-11-01 |
+| Amplify Bot | 20→35 s Duration; 120→75 s Cooldown; 3.5×→15.5× Bonus; 25→61 m Range; 54,420 medals | Echoing Shot: 3→12; 1,250 stones to unlock, then 9 medal levels | 2026-11-01 |
+| Flame Bot | 20→95% Damage Reduction; 75→30 s Cooldown; 50×→290× Damage; 30→90 m Range; 46,300 medals | Wildfire: 1.5×→3.5×; 1,250 stones to unlock, then 20 medal levels | 2026-11-01 |
+| Thunder Bot | 5→15 s stun Duration; 120→75 s Cooldown; 20→80% Linger; 25→70 m Range; 30,600 medals | Titan Shock: 5%→25%; 1,250 stones to unlock, then 20 medal levels | 2026-11-01 |
+| Bot Bot | Older detail page: 20→35 s Duration; 120→75 s Cooldown; Bonus narrative says 1.05× plus 0.5 × 30, while visible rows rise by 0.05; Range 25→61 m | Maximum Power: 1.25×→2.25×; 1,250 stones to unlock, then 20 medal levels | 2026-07-29 |
+
+The current indexed Golden page states Bonus Cells affects Elite Cells, not coins. The current indexed Amplify page describes Echoing Shot as bullets in range counting as several bullets, with Ultimate Weapon projectiles receiving one third of the boost. The current indexed Flame page says Damage Reduction is separate from Defense %, does not count toward the 98% Defense cap, and is applied after Defense Absolute. The current indexed Thunder page (v29.1.2 wording) says Bosses, Elites and Fleets are not stunned; inside range they move at half speed, and post-field Linger slow is 25% strength.
+
+### Bot Bot remains a preserved source conflict
+
+The Tower Hub Bot Bot detail page still states a 25 m base Range with 18 levels and a 30-level Bonus narrative with +0.5 per level, but its displayed early rows are 1.05, 1.10, 1.15… (+0.05). The Tower Hub all-Bots overview reports 44,440 medals and 1.05×→2×. The pinned TheTowerSDK 0.14.1 catalog independently declares 20 m base Range / 20 levels and 19 Bonus levels / +0.05 to 2×; those SDK caps sum to the same 44,440 medal total. Preserve the older detail-page discrepancy; do not silently edit it into the SDK version.
+
+### Bot+ cost cross-check from Tower Hub Events
+
+The Events page's visible Bot+ cost rows confirm the common medal sequence 100, 150, 200, 250, … for Wildfire, Titan Shock, Bonus Cells and Maximum Power. Echoing Shot uses 100, 300, 500, … and is the exception. Tower Hub states each Bot+ costs 1,250 stones to unlock after all five base Bots are owned; all five unlocks then open Synchronicity. Synchronicity starts with two slots and each extra slot costs 1,500 stones, for 4,500 stones in additional slot upgrades to reach five slots.
+
+**Source limitations:** Tower Hub is an unofficial fan project. Its pages say their numbers are cross-checked against community/account data; they are not official developer confirmation. The page verification date and game-version context should travel with every claim. The Bot Bot detail page is older and internally inconsistent; its overview total and the pinned SDK are corroborating evidence, not permission to erase the older page's original values.
