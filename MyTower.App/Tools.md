@@ -49,7 +49,7 @@ Source: https://mytower.app/tools/enemy-stats/advanced?from=lab-ehp-path
 
 Route: https://mytower.app/tools/perk-monte-carlo
 
-Inputs:
+Visible inputs:
 - Trials
 - Seed
 - Target wave
@@ -58,11 +58,13 @@ Inputs:
 - Auto Pick Ranking (0–32)
 - Waves Required (0–100)
 - Perk Option Quantity (0–2)
-- Priority list, bans, first perk, and graph picks
+- Expandable Priority list, bans, first perk, and graph picks configuration
 
-The page reports 34 perks in its priority/bans interface and runs a Monte Carlo simulation after Generate is selected.
+The priority/bans interface reports 34 perks and shows a banned-perk count. The user sets inputs and priority configuration, then selects Generate to run the Monte Carlo simulation.
 
-The indexed page does not expose the sampling algorithm, random-number generator, confidence interval, stopping criteria, or output schema. Do not infer them.
+The indexed page does not expose the sampling algorithm, random-number generator, confidence interval, stopping criteria, reproducibility guarantees for a given Seed, or output schema. Do not infer them. The presence of a Seed input alone does not establish the exact RNG or statistical properties.
+
+Source: https://mytower.app/tools/perk-monte-carlo
 
 ### Ultimate Weapon Timing and Simulator
 
@@ -115,7 +117,6 @@ Source: https://www.reddit.com/r/TheTowerGame/comments/1uyphf5/new_features_and_
 - A simulator is a model; its outputs are not automatically proof that the game engine behaves identically.
 - Preserve the tool's own assumptions, exclusions, and known limitations with any extracted result.
 - A community announcement establishes that a feature was announced, not that its current implementation or formula has been verified.
-
 
 ## Ultimate Weapons Simulator — operational detail from Help
 
@@ -192,4 +193,12 @@ The page says thresholds simulate per-wave skip rates accurately and recommends 
 
 No exact enemy-stat formulas, interpolation method for Fill, or output schema for the Stats tab was visible in the indexed excerpt. Do not infer them.
 
-Sources: the two direct MyTower routes linked above. These are interface observations, not independent validation of the underlying game formulas.
+### Perk Monte Carlo — additional direct observation
+
+Rechecked route: https://mytower.app/tools/perk-monte-carlo
+
+The page presents Trials, Seed, Target wave, Intro Sprint end wave, four Perk Labs values, an expandable 34-perk priority/bans/first-perk/graph-picks section, and Generate. The page instructs the user to set inputs and priority list before generating the Monte Carlo simulation.
+
+The visible controls establish the exposed configuration surface only. No result rows or graph output were readable in this capture, and no simulation internals, RNG behavior, statistical confidence, or output data contract were exposed. Treat the Seed as a user-facing input label, not proof of a specific reproducibility guarantee.
+
+Sources: direct MyTower routes linked above. These are interface observations, not independent validation of the underlying game formulas.
