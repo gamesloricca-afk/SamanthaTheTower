@@ -38,6 +38,21 @@ The /data, /tools, and /paths category pages were reachable as URLs but did not 
 | /labs/Spotlight%20Coin%20Bonus | Lab table | Indexed page content inspected |
 | /labs/Energy%20Shield%20Extra%20Hit | Lab table | Indexed page content inspected |
 
+### Cards and Ultimate Weapons
+
+| Page / route | Function | Status |
+|---|---|---|
+| /cards/critical-chance | Card details, rarity, star levels, copies/gems, Mastery | Indexed page content inspected |
+| /cards/intro-sprint | Card details and Mastery | Indexed page content inspected |
+| /cards/berserker | Card details and Mastery | Indexed page content inspected |
+| /cards/health-regen | Card details and Mastery | Indexed page content inspected |
+| /cards/land-mine-stun | Card details and Mastery | Indexed page content inspected |
+| /uws/unlocks | Positional Ultimate Weapon unlock stone costs | Indexed page content inspected |
+| /uws/Chrono%20Field | UW upgrade table: Duration, Slow %, Cooldown | Indexed page content inspected |
+| /uws/Poison%20Swamp | UW upgrade table: Damage, Duration, Cooldown | Indexed page content inspected |
+
+The `/cards/` and `/uws/` route families are now established. The examples above are not a complete card or UW inventory; each item requires separate enumeration.
+
 ### Tools
 
 | Page / route | Function | Status |
@@ -113,12 +128,13 @@ These are discovery leads only. They do not establish current route names, curre
 2. Enumerate every Workshop upgrade family and every upgrade route.
 3. Enumerate every Workshop Enhancement family and every enhancement route.
 4. Enumerate every Lab and Mastery page, including all table columns and input defaults.
-5. Enumerate complete Data pages for enemies, fleets, battle conditions, milestones, unlocks, cards, modules, bots, relics, Vault, perks, and UW tables.
-6. Inspect every Tools calculator and visualizer directly, recording inputs, outputs, formulas, rounding, and edge cases.
-7. Enumerate all Path routes, including Bot, Module, Workshop, UW Plus, and Spotlight Coverage.
-8. Enumerate the Help article index beyond Ultimate Weapons.
-9. Inspect Changelog, Privacy, and Terms directly.
-10. Record whether each route is dynamic, account-gated, save-dependent, or query/tab-dependent.
+5. Enumerate all card detail pages and their Mastery tables; enumerate all UW and UW+ detail pages and cost tables.
+6. Enumerate complete Data pages for enemies, fleets, battle conditions, milestones, unlocks, modules, bots, relics, Vault, and perks.
+7. Inspect every Tools calculator and visualizer directly, recording inputs, outputs, formulas, rounding, and edge cases.
+8. Enumerate all Path routes, including Bot, Module, Workshop, UW Plus, and Spotlight Coverage.
+9. Enumerate the Help article index beyond Ultimate Weapons.
+10. Inspect Changelog, Privacy, and Terms directly.
+11. Record whether each route is dynamic, account-gated, save-dependent, or query/tab-dependent.
 
 ## 5. Source and confidence rules
 
