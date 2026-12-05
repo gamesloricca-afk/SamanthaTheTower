@@ -871,3 +871,150 @@ For Enhancements, additionally capture the exact cap, level-1 and checkpoint cos
 **Updated route inventory status:** 15/48 base routes and 5/18 Enhancement routes have MyTower evidence recorded in this file. Numeric-table completeness is lower than route coverage: route capture alone does not mean the full level schedule has been reconciled.
 
 **Status remains: PARTIALLY RECONCILED — NOT COMPLETE.**
+
+
+## Numeric reference completion pass — full base catalogue and all 18 Enhancements — 2026-12-06
+
+This section expands the reference-side reconciliation from a list of caps into a complete catalogue-level numeric register. It uses Tower Hub's Workshop master table (last verified 2026-10-28), Tower Hub's Enhancement tables (v29.0.5; cost reference last verified 2026-11-01), and the pinned TheTowerSDK raw table at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. These references provide full level schedules in their underlying data sources; the compact tables below record max value and total cost so the catalogues can be checked without copying millions of raw characters into this Markdown file.
+
+**Important boundary:** this does not convert a reference-side value into MyTower evidence. MyTower's currently documented route capture remains 15/48 base routes and 5/18 Enhancement routes. Full MyTower per-level numeric reconciliation is still incomplete wherever the MyTower page's full table has not been captured. No missing MyTower row is filled by SDK/Tower Hub.
+
+### A. Base Workshop — complete Tower Hub catalogue register
+
+Coins-to-max are Tower Hub's listed totals before Workshop discount. Max level means number of purchases, with the base value at level 0 excluded from the purchase count. The SDK raw table includes level 0 and one row per purchase; for purchase L, the price is stored at index L-1 and the post-purchase value at index L.
+
+| Category | Upgrade | Max purchases | Value at max | Coins to max |
+|---|---|---:|---:|---:|
+| Attack | Damage | 6,000 | 71.11M | 816.09T |
+| Attack | Attack Speed | 99 | 5.95 | 3.60M |
+| Attack | Critical Chance | 79 | 80% | 1.41M |
+| Attack | Critical Factor | 150 | 16.20x | 259.20B |
+| Attack | Range | 79 | 69.5 m | 1.46M |
+| Attack | Damage / Meter | 200 | x0.059 | 315.60T |
+| Attack | Multishot Chance | 99 | 49.5% | 4.26M |
+| Attack | Multishot Targets | 7 | 9 | 529.95K |
+| Attack | Rapid Fire Chance | 85 | 34.0% | 2.79M |
+| Attack | Rapid Fire Duration | 99 | 5.55s | 4.63M |
+| Attack | Bounce Shot Chance | 85 | 68.0% | 3.23M |
+| Attack | Bounce Shot Targets | 7 | 8 | 970.70K |
+| Attack | Bounce Shot Range | 60 | 8 m | 3.81T |
+| Attack | Super Critical Chance | 100 | 20.00% | 5.63T |
+| Attack | Super Critical Multi | 120 | 13.20x | 214.50T |
+| Attack | Rend Armor Chance | 299 | 30.00% | 418.97q |
+| Attack | Rend Armor Mult | 299 | 0.3000x | 418.97q |
+| Defense | Health | 6,000 | 6.71B | 748.26T |
+| Defense | Health Regen | 6,000 | 10.17B | 74.83T |
+| Defense | Defense % | 99 | 49.50% | 2.77M |
+| Defense | Defense Absolute | 5,000 | 80.21M | 1.23T |
+| Defense | Thorn Damage | 99 | 99.00% | 2.33M |
+| Defense | Lifesteal | 80 | 4.46% | 1.48M |
+| Defense | Knockback Chance | 80 | 80.00% | 1.60M |
+| Defense | Knockback Force | 40 | 6.08 | 184.33K |
+| Defense | Orb Speed | 38 | 6.10 | 342.98K |
+| Defense | Orbs | 4 | 4 | 493.00K |
+| Defense | Shockwave Size | 35 | 2.35 | 600.13K |
+| Defense | Shockwave Frequency | 40 | 14.00s | 973.74K |
+| Defense | Land Mine Chance | 50 | 30.00% | 15.46M |
+| Defense | Land Mine Damage | 200 | 2100.00% | 2.45q |
+| Defense | Land Mine Radius | 50 | 1.50 | 77.52B |
+| Defense | Death Defy | 75 | 30% | 1.72B |
+| Defense | Wall Health | 1,800 | 200.00% | 3.21q |
+| Defense | Wall Rebuild | 300 | 600s | 40.37T |
+| Utility | Cash Bonus | 149 | 2.49x | 14.82M |
+| Utility | Cash / Wave | 149 | 596 | 14.82M |
+| Utility | Coins / Kill Bonus | 149 | 2.49x | 19.47M |
+| Utility | Coins / Wave | 149 | 150 | 19.47M |
+| Utility | Free Attack Upgrade | 99 | 49.50% | 4.05M |
+| Utility | Free Defense Upgrade | 99 | 49.50% | 4.05M |
+| Utility | Free Utility Upgrade | 99 | 49.50% | 4.05M |
+| Utility | Interest / Wave | 99 | 5.94% | 7.36M |
+| Utility | Recovery Amount | 300 | 134.00% | 1.33T |
+| Utility | Max Recovery | 500 | 16.50x | 15.77T |
+| Utility | Package Chance | 60 | 30.00% | 321.28M |
+| Utility | Enemy Attack Level Skip | 699 | 35.00% | 123.43Q |
+| Utility | Enemy Health Level Skip | 699 | 35.00% | 123.43Q |
+
+**Catalogue reconciliation:** Tower Hub master table contains 48 upgrades: 17 Attack, 18 Defense (including Death Defy), and 13 Utility. The pinned SDK raw `table.json` also contains 48 keys. The SDK public progress-definition map has 47 category-mapped entries; Death Defy is present in raw JSON but not in that 47-entry mapping. This is a mapping-layer difference, not proof that Death Defy is absent from the game or from Tower Hub.
+
+### B. Opening-level cross-check — all MyTower-captured base routes
+
+The following opening purchase prices are from the pinned SDK raw table at index 0; the post-purchase value is index 1. They are reference values for comparison against MyTower's recorded opening rows.
+
+| MyTower-captured route | SDK base value (L0) | SDK value after L1 | SDK L1 price (coins / cash) | MyTower evidence status |
+|---|---:|---:|---:|---|
+| Attack Speed | 1 | 1.05 | 30 / 5 | MyTower L1 and early rows captured; agrees |
+| Critical Chance | 1 | 2 | 50 / 4 | MyTower L1 and early rows captured; agrees |
+| Rend Armor Mult | 0.001 | 0.002 | 600M / 200 | MyTower L1 price captured; value display precision is coarse |
+| Health | 5 | 10 | 30 / 10 | MyTower L1 captured; agrees |
+| Health Regen | 0.0005 | 0.04 | 30 / 5 | MyTower opening value captured rounded; precision caveat |
+| Defense Absolute | 0 | 0.505 | 50 / 3 | MyTower opening value captured rounded; agrees within display precision |
+| Lifesteal | 0 | 0.0992724 | 60 / 10 | MyTower L1 shown approximately 0.10 |
+| Thorns | 0 | 1 | 60 / 10 | MyTower L1 captured; agrees |
+| Land Mine Damage | 100 | 110 | 500 / 25 | MyTower L1 captured; agrees |
+| Multishot Chance | 0 | 0.5 | 60 / 10 | MyTower early rows captured; agrees |
+| Recovery Amount | 0.14 | 0.144 | 1,000 / 30 | MyTower L1 display rounds to 0.14 |
+| Max Recovery | 1.5 | 1.53 | 1,000 / 30 | MyTower L1 captured; agrees |
+| Coins / Kill Bonus | 1 | 1.01 | 50 / 10 | MyTower L1 captured; agrees |
+| Free Utility Upgrade | 0 | 0.5 | 100 / 16 | MyTower opening rows captured; cap/table note corrected elsewhere in this file |
+| Enemy Health Level Skip | 0.0005 | 0.001 | 300M / 240 | MyTower route/control evidence exists; full comparable row capture is incomplete |
+
+The SDK stores some values as binary floating-point decimals. The displayed decimal above is rounded for readability; the source raw precision should be retained when calculating downstream effects.
+
+### C. Enhancement — all 18 routes with v29.0.5 cap, multiplier and full-cost summary
+
+Tower Hub's v29.0.5 table lists all prices before Enhancement Coin Discount labs and Vault discount. For 12 standard Enhancements, the per-level increment is +0.01x and the 600-purchase cap yields x7. Land Mine Damage is the exception in increment size (+0.06x), while sharing the same 600-level standard cost curve.
+
+| Track | Enhancement | Unlock threshold in track | Max purchases | Per-level gain | Max multiplier | Coins to max |
+|---|---|---:|---:|---:|---:|---:|
+| Attack | Damage + | Free with lab | 600 | +0.01x | x7 | 441.24s |
+| Attack | Rend Armor + | 50B | 600 | +0.01x | x7 | 441.24s |
+| Attack | Critical Factor + | 500B | 600 | +0.01x | x7 | 441.24s |
+| Attack | Damage / Meter + | 5T | 600 | +0.01x | x7 | 441.24s |
+| Attack | Super Crit Mult + | 50T | 600 | +0.01x | x7 | 441.24s |
+| Attack | Attack Speed + | 500T | 100 | +0.01x | x2 | 26.62s |
+| Defense | Health + | Free with lab | 600 | +0.01x | x7 | 441.24s |
+| Defense | Health Regen + | 50B | 600 | +0.01x | x7 | 441.24s |
+| Defense | Defense Absolute + | 500B | 600 | +0.01x | x7 | 441.24s |
+| Defense | Land Mine Damage + | 5T | 600 | +0.06x | x37 | 441.24s |
+| Defense | Wall Health + | 50T | 600 | +0.01x | x7 | 441.24s |
+| Defense | Orb Size | 500T | 250 | +0.01x | x3.5 | 336.82s |
+| Utility | Cash Bonus + | Free with lab | 600 | +0.01x | x7 | 441.24s |
+| Utility | Coin Bonus + | 50B | 300 | +0.01x | x4 | 2.99S |
+| Utility | Cells / Kill Bonus + | 500B | 300 | +0.01x | x4 | 2.99S |
+| Utility | Free Upgrades + | 5T | 150 | +0.01x | x2.5 | 734.30s |
+| Utility | Recovery Package + | 50T | 600 | +0.01x | x7 | 441.24s |
+| Utility | Enemy Level Skip + | 500T | 60 | +0.01x | x1.6 | 1.51s |
+
+**Enhancement cost checkpoints available in Tower Hub:** standard 600-level curve: L1 5.00B; L50 9.59T (cumulative 73.23T); L100 2.63q (34.88q); L150 32.31q (698.20q); L200 172.31q (5.13Q); L250 6.57Q (129.09Q); L300 34.88Q (1.03s); L400 330.80Q (15.29s); L500 1.65s (100.89s); L600 5.83s (441.24s). Tower Hub's dedicated Enhancement cost page additionally records the full per-level schedule in its data tables.
+
+Special-curve checkpoints:
+- Attack Speed +: L1 5.00B; L50 2.05Q; L100 2.50s; total 26.62s.
+- Orb Size: L1 5.00B; L125 18.99Q; L250 17.89s; total 336.82s.
+- Coin Bonus + and Cells / Kill Bonus +: L1 5.00B; L150 64.05Q; L300 106.12s; total 2.99S each.
+- Free Upgrades +: L1 5.00B; L75 122.66Q; L150 42.82s; total 734.30s.
+- Enemy Level Skip +: L1 5.00B; L30 271.92q; L60 289.53Q; total 1.51s.
+
+All Enhancements together cost approximately 12.37S coins before discounts, per Tower Hub v29.0.5. Discount context must be kept separate: three independent Enhancement Coin Discount labs (Attack/Defense/Utility), each up to 100 levels and 0.30% per level, plus the Vault reduction. Do not apply a combined discount to these reference totals without the account's actual lab and Vault levels and the exact game's stacking rule.
+
+### D. SDK raw table vs Tower Hub: interpretation of numeric agreement
+
+1. The pinned SDK raw `table.json` contains a complete row schedule for each of its 48 keys, including level values and both coin/cash prices. The correct comparison key is not a naïve same-row price/value comparison: price for purchase L is stored at index L-1; the resulting value is stored at index L.
+2. Tower Hub's base master table gives all 48 max values and total coin costs. Its totals broadly reconcile with the pinned SDK raw table when SDK purchase costs are summed from indices 0 through max-1. Differences at display precision are expected because Tower Hub rounds totals and the SDK contains decimal/floating-point values.
+3. Tower Hub Enhancement references expose the full 18-route cap catalogue and full cost schedules; the pinned SDK auxiliary `enhancement-costs.json` carries a newer cost-array/cap data layer. The pinned SDK runtime TypeScript and tests still encode the older cap family (standard 400, Attack Speed 75, Orb Size 200, Coin/Cells 200, Free Upgrades 100). Do not describe the newer auxiliary JSON as proof that the SDK runtime has adopted those caps.
+4. MyTower captures for 15 base routes and 5 Enhancement routes remain route-specific evidence. Where only an opening sample or page-state total is recorded, it does not prove every intermediate level or a universal no-discount price. The MyTower route's actual table must be captured at matching progress and discount state to establish row-by-row agreement.
+5. In particular, the Free Utility Upgrade earlier capture claiming cap 56 is superseded by later evidence and reference data: current reconciled cap is 99 purchases, level 99 value 49.5. SDK raw purchase costs sum to approximately 4.051M coins and 506.575K cash. Tower Hub lists 4.05M coins; its master summary does not list cash. Keep the earlier indexed 4.05M / 506.57K MyTower total marked as an indexed snapshot until its complete current table is re-captured.
+
+### E. Updated completeness statement
+
+| Audit dimension | Completed evidence | Remaining gap |
+|---|---|---|
+| Base Workshop catalogue | 48/48 cross-referenced against Tower Hub master table and SDK raw keys | None for reference catalogue; Death Defy mapping-layer note retained |
+| Base Workshop max value and total coin cost | 48/48 reference summary rows recorded above | MyTower values/totals still require per-route capture |
+| Base Workshop opening values and L1 prices | All 15 MyTower-captured routes cross-checked against SDK L0/L1 rows | Remaining 33 routes have no MyTower route capture; several captured routes need refreshed full tables |
+| Base Workshop full level-by-level costs/values | Full source schedules exist in pinned SDK raw JSON; Tower Hub has linked individual upgrade pages | Not yet transcribed/reconciled row-by-row against MyTower for all 48 routes |
+| Enhancement catalogue | 18/18 cross-referenced against Tower Hub v29.0.5 and SDK data layers | Runtime/auxiliary SDK version conflict remains |
+| Enhancement caps, gains, total costs | 18/18 v29.0.5 reference rows recorded above | MyTower per-route numeric proof only for 5/18; runtime SDK still old cap family |
+| Enhancement full level-by-level costs/values | Tower Hub cost tables and SDK auxiliary arrays provide full reference schedules | MyTower row-by-row reconciliation still missing for all 18; no claim of parity |
+| Discount reconciliation | Lab/Vault discount architecture documented | Requires actual MyTower page state and account discount levels before net prices can be compared |
+
+**Updated status:** REFERENCE CATALOGUE COMPLETE (48/48 base; 18/18 Enhancements). **MYTOWER NUMERIC RECONCILIATION STILL PARTIAL.** In the strict meaning of “all levels,” no complete claim is made until each MyTower route's entire level table is captured and compared against the matching versioned reference schedule. This is an evidence limitation, not a reason to invent or interpolate data.
