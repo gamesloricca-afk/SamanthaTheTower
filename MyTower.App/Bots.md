@@ -367,7 +367,7 @@ The Bot Bot dedicated page is internally inconsistent and differs from the pinne
 | Duration | 30 levels, 20→35 s | 30 levels, 20→35 s | Agreement |
 | Cooldown | 15 levels, 120→75 s | 15 levels, 120→75 s | Agreement |
 
-The Tower Hub all-Bots overview reports Bot Bot costs **44,440 medals**, which agrees with the SDK catalog's 19-level Bonus and 20-level Range tracks, not the dedicated page's 30-level Bonus and 18-level Range descriptions. The dedicated page's own medal-cost total is therefore not a reliable basis to revise the SDK-derived track caps. Keep the older page text as a preserved source conflict; do not rewrite it as though it said 19/20.
+The Tower Hub all-Bots overview reports Bot Bot costs **44,440 medals**, which agrees with the SDK catalog's 19-level Bonus and 20-level Range tracks, not the dedicated page's 30-level Bonus and 18-level Range descriptions. The dedicated page's described track caps do not reconcile with the 44,440-medal total on the overview page; that combined mismatch is not a reliable basis to revise the SDK-derived track caps. Keep the older page text as a preserved source conflict; do not rewrite it as though it said 19/20.
 
 ### Medal strategy and model limitations
 
