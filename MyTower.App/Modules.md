@@ -68,3 +68,10 @@ This is an order-of-operations statement from MyTower Help, not a complete Core 
 - Module main effects, module substats, and module rarity-dependent behavior are separate data concepts.
 - A module named in this Help article is not evidence that the complete module catalogue has been captured.
 - Keep the exact Help source URL with every interaction and do not promote a third-party description to verified game behavior without corroboration.
+
+
+### Harmony Conductor — Poison Swamp interaction
+
+Ultimate Weapons Help states that Harmony Conductor can cause poisoned enemies to sometimes miss their attacks. This is a Help-described interaction only; this pass did not inspect Harmony Conductor's standalone module detail page, rarity scaling, probability, duration, or exact trigger conditions.
+
+Source: [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons), rechecked 2026-12-05.
