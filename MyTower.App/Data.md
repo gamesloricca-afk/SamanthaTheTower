@@ -223,3 +223,50 @@ Example — Poison Swamp levels 0–5:
 Source: https://mytower.app/uws/Poison%20Swamp
 
 These are selected page snapshots. They are not complete upgrade tables, and the displayed remaining totals depend on the currently selected table state.
+
+
+## Elite spawn reference table
+
+The Elite Spawns page presents single-spawn and double-spawn percentages alongside tier-specific cell ranges and threshold waves. The table is keyed by spawn percentage, with separate values for Single Spawn and Double Spawn. It is a lookup table, not a claim that every run reaches every threshold.
+
+The page currently shows tier cell ranges:
+- T1–T13: 1 to tier number (for example T1 = 1–1, T13 = 1–13)
+- T14: 7–14; T15: 11–15; T16: 12–16; T17: 12–17
+- T18: 12–18; T19: 15–19; T20: 15–20; T21: 15–21
+- T22: 18–22; T23: 18–23; T24: 18–24
+
+Selected threshold examples from the visible table:
+
+| Single spawn | Double spawn | T1 threshold wave | T10 threshold wave | T17 threshold wave | T24 threshold wave |
+|---:|---:|---:|---:|---:|---:|
+| 0% | 0% | 1 | 1 | 1 | — |
+| 1% | 0% | 500 | 194 | 37 | 1 |
+| 4% | 0% | 1,000 | 387 | 93 | 18 |
+| 9% | 0% | 1,500 | 581 | 185 | 44 |
+| 16% | 0% | 2,000 | 775 | 371 | 89 |
+| 25% | 0% | 3,000 | 1,162 | 556 | 177 |
+| 49% | 0% | 5,000 | 1,937 | 927 | 355 |
+| 100% | 1% | 9,000 | 3,099 | 1,482 | 709 |
+
+Source: https://mytower.app/data/elite-spawns
+
+The table contains additional thresholds and tier columns; this is a deliberately selected sample. Do not extrapolate missing cells from the examples.
+
+## Battle Conditions — Tournament Heat
+
+The Battle Conditions data page exposes a Tournament Heat table. Each condition is shown with the heat level at which a value applies. The visible table includes Orb Resistance, Death Ray Resistance, Thorns Resistance, Knockback Resistance, Enemy Speed, Armored Enemies, Enemy Attack Speed, More Enemies, Plasma Cannon Resistance, Energy Shields Down, Death Defy Down, Boss's Ultimate, Basic's Ultimate, and Fast's Ultimate.
+
+Selected examples:
+
+| Condition | Heat 20 | Heat 100 | Heat 500 | Heat 1,000 |
+|---|---|---|---|---|
+| Orb Resistance | L10, 90% dmg | L30, 70% dmg | L80, 20% dmg | L95, 5% dmg |
+| Death Ray Resistance | L15, 85% dmg | L35, 65% dmg | L75, 25% dmg | L99, 1% dmg |
+| Enemy Speed | L15, 30% faster | L35, 70% faster | L75, 150% faster | L95, 190% faster |
+| More Enemies | L5, 5% more | L25, 25% more | L70, 70% more | L100, 100% more |
+| Energy Shields Down | L5, 5% recharge | L25, 25% recharge | L70, 70% recharge | L100, 100% recharge |
+| Death Defy Down | L2, 2% defy | L5, 5% defy | L20, 20% defy | L30, 30% defy |
+
+Source: https://mytower.app/data/battle-conditions?tab=tournament-heat
+
+Important source note: the page explicitly reports that only the Battle Condition Reduction lab shortens Ranged Ultimate silence; Ranged Ultimate reduction lab currently has no effect (bug reported). Treat this as a MyTower page note at inspection time, not an independently verified game-code fact.
