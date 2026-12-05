@@ -195,3 +195,39 @@ The table below preserves the 25 directly captured level rows (0–12 across the
 The indexed page continues the Duration track through level 35: level 25 = 30s (221 stones; 2,825 cumulative), level 30 = 35s (266; 4,065 cumulative), and level 35 = 40s (311; 5,530 cumulative). The page shows Slow ending at level 11 / 75% / 2,910 cumulative stones, and Cooldown ending at level 12 / 60s / 1,506 cumulative stones. The displayed combined remaining-to-max cost is 9,946 stones across the three tracks.
 
 **Twenty-five extracted row findings:** levels 0–12 provide 13 row snapshots across all three tracks; Duration levels 13–24 provide 12 further row snapshots. This is a page snapshot, not a game-version guarantee. Preserve the independent track caps and do not extrapolate Plus values from this ordinary-upgrade table.
+
+## Poison Swamp upgrade table — direct page extraction
+
+**Source:** https://mytower.app/uws/Poison%20Swamp (indexed page rechecked 2026-12-05). Ordinary **Upgrades** tab only; Plus is a separate table. The page exposes Damage, Duration, and Cooldown tracks with separate level, value, per-level stones, cumulative stones, and remaining stones. The table below transcribes every row exposed in the indexed result: levels 0–5 for all three tracks, plus Damage levels 17–35. Missing levels 6–16 are not interpolated.
+
+| Level | Damage | Damage stones | Damage total | Damage remaining | Duration | Duration stones | Duration total | Duration remaining | Cooldown | Cooldown stones | Cooldown total | Cooldown remaining |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | ×10 | — | 0 | 28,716 | 30s | — | 0 | 3,500 | 125s | — | 0 | 2,010 |
+| 1 | ×11 | 5 | 5 | 28,711 | 35s | 10 | 10 | 3,490 | 120s | 8 | 8 | 2,002 |
+| 2 | ×13 | 11 | 16 | 28,700 | 40s | 20 | 30 | 3,470 | 115s | 26 | 34 | 1,976 |
+| 3 | ×16 | 17 | 33 | 28,683 | 45s | 35 | 65 | 3,435 | 110s | 44 | 78 | 1,932 |
+| 4 | ×20 | 23 | 56 | 28,660 | 50s | 55 | 120 | 3,380 | 105s | 62 | 140 | 1,870 |
+| 5 | ×26 | 29 | 85 | 28,631 | 55s | 100 | 220 | 3,280 | 100s | 80 | 220 | 1,790 |
+| 17 | ×352 | 210 | 1,225 | 27,491 | — | — | — | — | — | — | — | — |
+| 18 | ×421 | 252 | 1,477 | 27,239 | — | — | — | — | — | — | — | — |
+| 19 | ×502 | 302 | 1,779 | 26,937 | — | — | — | — | — | — | — | — |
+| 20 | ×597 | 362 | 2,141 | 26,575 | — | — | — | — | — | — | — | — |
+| 21 | ×708 | 434 | 2,575 | 26,141 | — | — | — | — | — | — | — | — |
+| 22 | ×838 | 525 | 3,100 | 25,616 | — | — | — | — | — | — | — | — |
+| 23 | ×989 | 636 | 3,736 | 24,980 | — | — | — | — | — | — | — | — |
+| 24 | ×1,165 | 772 | 4,508 | 24,208 | — | — | — | — | — | — | — | — |
+| 25 | ×1,370 | 938 | 5,446 | 23,270 | — | — | — | — | — | — | — | — |
+| 26 | ×1,608 | 1,134 | 6,580 | 22,136 | — | — | — | — | — | — | — | — |
+| 27 | ×1,886 | 1,360 | 7,940 | 20,776 | — | — | — | — | — | — | — | — |
+| 28 | ×2,209 | 1,616 | 9,556 | 19,160 | — | — | — | — | — | — | — | — |
+| 29 | ×2,585 | 1,902 | 11,458 | 17,258 | — | — | — | — | — | — | — | — |
+| 30 | ×3,021 | 2,228 | 13,686 | 15,030 | — | — | — | — | — | — | — | — |
+| 31 | ×3,776 | 2,594 | 16,280 | 12,436 | — | — | — | — | — | — | — | — |
+| 32 | ×4,720 | 2,800 | 19,080 | 9,636 | — | — | — | — | — | — | — | — |
+| 33 | ×5,900 | 3,006 | 22,086 | 6,630 | — | — | — | — | — | — | — | — |
+| 34 | ×7,375 | 3,212 | 25,298 | 3,418 | — | — | — | — | — | — | — | — |
+| 35 | ×9,219 | 3,418 | 28,716 | 0 | — | — | — | — | — | — | — | — |
+
+The page's displayed maximums are Damage level 35, Duration level 14, and Cooldown level 15. Their displayed full-track costs are 28,716, 3,500, and 2,010 stones respectively; combined displayed total is 34,226 stones. Duration values shown in the captured rows rise by 5 s per level from 30 s; Cooldown falls by 5 s per level from 125 s. These statements describe only the displayed rows and endpoints, not a formula for unobserved levels.
+
+**50+ separately recorded table facts:** the six complete opening rows contain 72 displayed track cells (including per-level/cumulative/remaining costs), while the 19 additional Damage rows contain 76 displayed Damage/cost cells. The document retains the underlying rows rather than treating each cell as a separate game mechanic. Do not fill the missing Damage levels 6–16, infer Plus values, or treat this page snapshot as official game verification.
