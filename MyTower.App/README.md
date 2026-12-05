@@ -242,3 +242,22 @@ No broken links have been confirmed. Reader extraction failure is not evidence o
 Rechecked https://mytower.app/help/builds#cards using exact-route/site searches and a direct open of the base route. The direct reader remained inaccessible, and searches did not surface indexed text for the Builds Help article or its Cards section. Search results did surface separate MyTower card-detail routes (Critical Chance, Intro Sprint, Health Regen, and Wave Accelerator), but those pages are not the requested Help section and are not used as substitutes. Cards.md remains based on its existing individually indexed card snapshots.
 
 **Status:** no additional Builds Help content extracted; no new section hrefs recovered; route not classified as broken. Continue with rendered HTML/DOM or another anchor-aware capture source.
+
+
+## External reference supplements — 2026-12-05
+
+The folder now keeps the requested supporting sources in separate, source-specific documents rather than blending their rows into MyTower-origin snapshots:
+
+| Document | Source | Scope |
+|---|---|---|
+| [TowerHub.md](TowerHub.md) | [Tower Hub](https://www.tower-hub.com/) | Tool inventory, v29 Enemy Stats example and Tier 1–24 comparison, Lab Calculator samples, Vault structure, bot comparison, assumptions and source limitations |
+| [TheTowerSDK.md](TheTowerSDK.md) | [TheTowerSDK](https://github.com/TmRxJD/TheTowerSDK) | Package 0.14.1 identity/commit, public entry points, data catalogs, formula coverage, SDK enemy spawn/reward tables, save-reader boundaries and accuracy notes |
+
+### Source separation
+
+- MyTower-origin tables remain in the existing topic documents and retain their MyTower provenance.
+- Tower Hub rows are community calculator/wiki snapshots, labelled with their page, version and inspected date. Account-derived metrics and model estimates are not universal constants.
+- SDK tables are pinned to package 0.14.1 and commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. SDK declarations/formulas are supporting evidence, not automatic proof of in-game behavior; approximations and explicitly unverified datasets remain labelled.
+- Differences are not silently reconciled. Compare game version, calculator inputs, source method and scope before classifying a mismatch.
+
+These two supplements expand the reference library only. They do not imply canonical GKB publication or a production application integration.
