@@ -278,3 +278,16 @@ Plus costs use a shared sequence for most bots; Amplify Bot Echoing Shot is an e
 Source file links at pinned SDK commit:
 - https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts
 - https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/types.ts
+
+
+### Remaining direct-page gaps after SDK cross-reference — 2026-12-05
+
+Candidate MyTower detail routes for Flame Bot, Amplify Bot and Bot Bot were attempted through the available direct-page reader, but each returned an access error. This is a reader limitation, not proof that the routes are missing or broken. No page table was extracted and no MyTower values were inferred from SDK/Tower Hub.
+
+| Candidate route | Result | Data status |
+|---|---|---|
+| /bots/Flame%20Bot | Direct reader inaccessible | NOT EXTRACTED |
+| /bots/Amplify%20Bot | Direct reader inaccessible | NOT EXTRACTED |
+| /bots/Bot%20Bot | Direct reader inaccessible | NOT EXTRACTED |
+
+The current Bot domain now has source-labelled Tower Hub comparison data and a complete SDK 0.14.1 stat/Bot+ catalog transcription. It is not complete as a MyTower route audit: Golden/Thunder have MyTower Standard snapshots; Plus tables and these three candidate detail routes remain open. The Thunder Bot Linger research cap is also a source discrepancy: Tower Hub's Tier Guide says +13 s, while SDK metadata declares +20 across 20 levels. Do not collapse those claims.
