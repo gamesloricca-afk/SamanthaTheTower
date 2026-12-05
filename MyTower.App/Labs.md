@@ -505,7 +505,7 @@ Source: https://mytower.app/labs/Shatter%20Shards
 
 Source: https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time
 
-**Batch extraction count:** 35 level rows and 408 displayed table fields across seven distinct lab pages. Thunder Bot Linger Time is 20 levels; the other six pages are fully captured at their displayed maxima.
+**Batch extraction count:** 35 level rows and 426 displayed table fields across seven distinct lab pages. Thunder Bot Linger Time is 20 levels; the other six pages are fully captured at their displayed maxima.
 
 
 ## Seven further complete lab tables — external cross-reference sources
@@ -659,3 +659,10 @@ This reference table reports the mastery value and per-level coin list price. It
 Source: https://towercompanion.info/game/masteries/cash-mastery/
 
 **Batch extraction count:** 91 level rows across seven distinct lab tables. SDK-generated rows retain their v29.2.0 provenance; Tower Hub and Tower Companion rows are external cross-references and are not represented as MyTower data.
+
+
+## 25-lab extraction milestone
+
+This file now contains **25 distinct lab tables with all source-displayed levels transcribed**: 18 tables from MyTower indexed pages and 7 separately labelled external cross-reference tables (2 TheTowerSDK-generated pages at game data v29.2.0, 4 Tower Hub tables, and 1 Tower Companion table). These sources are intentionally not collapsed into one provenance class.
+
+Coverage is table-complete for those 25 selected labs, not a claim that the full in-game lab catalogue has been exhausted. MyTower coin/time/gem columns are calculator snapshots; SDK-generated and community-reference tables use their own field sets and version/provenance. Where a source omits a field (for example Cash Mastery research duration), it remains omitted rather than inferred.
