@@ -297,3 +297,43 @@ The complete Data route list remains unavailable. Fleet drop-rate and milestone 
 - Estimated coverage is a displayed derived column. Its algorithm is not exposed by the inspected page output.
 
 The inventory file formatting was normalized in this pass; duplicated route rows and literal escaped line-break artifacts were cleaned up. This is a documentation cleanup, not a change to the MyTower source.
+## 10. Attack/Defense and Bot cross-reference recheck — 2026-12-05
+
+### Additional direct Workshop pages
+
+The following individual pages were surfaced as readable indexed MyTower routes and added to Workshop.md:
+- `/workshop/upgrade/attack/Critical%20Chance` — visible level/value/cost table; maximum level 79 in the captured state.
+- `/workshop/upgrade/attack/Rend%20Armor%20Mult` — visible level/value/cost table; maximum level 299; early values are rounded in the page output.
+- `/workshop/upgrade/defense/Defense%20Absolute` — visible table; maximum level 5,000 in the captured state.
+- `/workshop/upgrade/defense/Lifesteal` — visible table; maximum level 80 in the captured state.
+- `/workshop/upgrade/defense/Thorns` — visible table; maximum level 99 in the captured state.
+
+Earlier direct routes also rechecked:
+- `/workshop/upgrade/attack/Attack%20Speed`
+- `/workshop/upgrade/defense/Health` — page explicitly states levels above 6,000 cannot be bought.
+
+These are individual route observations, not an exhaustive Attack/Defense catalogue or full level extraction.
+
+### Bot evidence surfaced through other MyTower pages
+
+- Lab EHP lists Flame Bot, Thunder Bot, Golden Bot, Amplify Bot, and Bot Bot cooldown/duration research, plus Flame Bot Burn Stack and Thunder Bot Linger Time. The path marks these not ranked for its EHP objective; this is not a global value judgement.
+- Lab Damage describes Amp Bot contribution in terms of uptime and field coverage, with additional value for overlap with Bot Bot; Amp Bot+ and Flame Bot+ use the same uptime/coverage approach.
+- Ultimate Weapons Help says Amplify Bot Echoing Shot (Bot+) repeats Smart Missile and Inner Land Mine hits in its aura and can repeat Death Wave tags.
+
+Sources:
+- https://mytower.app/workshop/upgrade/attack/Critical%20Chance
+- https://mytower.app/workshop/upgrade/attack/Rend%20Armor%20Mult
+- https://mytower.app/workshop/upgrade/defense/Defense%20Absolute
+- https://mytower.app/workshop/upgrade/defense/Lifesteal
+- https://mytower.app/workshop/upgrade/defense/Thorns
+- https://mytower.app/paths/lab-damage
+- https://mytower.app/paths/lab-ehp
+- https://mytower.app/help/ultimate-weapons
+
+### Mastery recheck
+
+- `/labs/Berserker%20Mastery` — direct 9-level table; values 60 through 300 in increments of 30; displayed default total 50.00q coins, 1 year 197 days 12 hours, and 53,110 gems.
+- `/labs/Demon%20Mode%20Mastery` — direct 9-level table; values 2.00 through 6.00.
+- `/labs/Range%20Mastery` — direct 9-level table; values 1.40 through 3.00.
+
+The three pages' captured default cost progression should be treated as page snapshots, not as a universal Mastery cost rule.
