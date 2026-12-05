@@ -77,3 +77,35 @@ Source: https://mytower.app/uws/Poison%20Swamp
 For weapon operation, damage order, cooldown behavior, synchronization, weapon switching, perk-granted UWs, UW perks, and Simulator testing, see [Help.md](Help.md), sourced from [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons).
 
 This file remains focused on unlock and upgrade table structure. The Help article supplies explanatory mechanics; its values and behavior statements are not independent verification of current game behavior. The nine individual UW tables and all Plus tables remain incomplete in this document.
+## Further mechanics extraction from current Help article — 2026-12-05
+
+The current indexed Help article was re-opened and the following distinct mechanics were recorded for cross-reference. They are MyTower's own explanatory statements, not independent confirmation of game-engine behavior.
+
+| # | Finding | Exact scope / caveat |
+|---:|---|---|
+| 1 | Chain Lightning can trigger on a projectile hit even when that hit kills the enemy. | Trigger condition is a projectile hit, not survival of the target. |
+| 2 | A Chain Lightning cast sends bolts to the nearest configured number of enemies with no range limit. | The initially hit enemy is not itself damaged unless Dimension Core is equipped. |
+| 3 | Light Speed Shots groups hits on the same enemy within one frame. | At most one cast roll per enemy per frame, with grouped hit damage carried by the cast. |
+| 4 | Smart Missiles begin on random headings, weave while searching, and home at three times their search speed after a target enters the search circle. | A missile explodes on touching any enemy, not only the selected target. |
+| 5 | Smart Missiles can persist across waves and resume searching if their target dies before impact. | A missile that finds nothing disappears after 30 seconds plus Missile Despawn Time lab. |
+| 6 | Smart Missile launches are capped at 150 missiles in flight. | Further launches are lost while the cap is reached. |
+| 7 | Death Wave tagging follows each effect wave. | The Help text says enemies already certain to die to a projectile in flight are skipped. |
+| 8 | Death Wave's wall uses a shared damage pool. | A surviving enemy consumes the remaining pool and ends the wall; the wall ignores armor. |
+| 9 | A later Death Wave wall can add its pool to a currently live wall. | Enemies already hit by the live wall are not hit again. |
+| 10 | Chrono Field Range changes more than the field circle. | Help says it also shifts the spawn ring, Tower/Wall size, Poison Swamp placement, and Inner Land Mine ring, but does not change Tower Range. |
+| 11 | Chrono Field slow is halved for Saboteurs, Commanders, and Overcharge. | Enemies held in Black Hole are not slowed by Chrono Field. |
+| 12 | Inner Land Mines persist in armed positions across waves. | Cooldown only rearms empty spots; a cooldown with all spots armed is wasted. |
+| 13 | Golden Tower bonus applies to kill rewards during its active window. | It does not increase Coins/Wave, Cash/Wave, interest, or Fetch's coins. |
+| 14 | Golden Combo counts only kills of enemies that spawned during the Golden Tower window. | Enemies already present when the window opens do not add to the combo. |
+| 15 | Poison Swamp poison lasts for the enemy's remaining life. | Poison ticks continue after the enemy leaves the swamp or the swamp disappears. |
+| 16 | Black Hole can catch Protectors, but not several named enemy classes. | Help lists Bosses, Vampires, Scatters, Rays, Saboteurs, Commanders, Overcharge, and certain enemies with active Ultimates as uncapturable. |
+| 17 | Spotlight beams rotate at 2° per second. | Help describes a full revolution every three minutes and no beam range limit. |
+| 18 | Spotlight's lit-angle check includes a Boss allowance. | The Help text says half the beam Angle plus 2°, with an additional 12° for Bosses. |
+| 19 | Multiverse Nexus synchronizes Death Wave, Golden Tower, and Black Hole using the average cooldown of active members. | Rarity offsets are +20 s Epic, +10 s Legendary, +1 s Mythic, and −10 s Ancestral. |
+| 20 | Turning a cooldown UW off resets its timer to full cooldown; turning it back on resumes from the frozen timer. | The article separately says Spotlight's beams continue rotating while switched off. |
+| 21 | The Help article states a limit of 40 UW switches per run. | After the limit, a switch can still turn a weapon on but cannot turn one off. |
+| 22 | A perk-granted UW does not receive its Plus. | Labs, substats, and Vault nodes still apply; the granted weapon's initial timer is not reset by the grant. |
+
+Source: https://mytower.app/help/ultimate-weapons (indexed page rechecked 2026-12-05).
+
+These rows are intentionally compact cross-reference records. More detailed descriptions and the original caveats remain in Help.md. Do not convert the Help statements into VERIFIED game claims without corroborating evidence.
