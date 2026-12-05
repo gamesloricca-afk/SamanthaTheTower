@@ -1,0 +1,172 @@
+# Tower Hub — External Data Reference
+
+**Purpose:** Source-separated reference for Tower Hub tables and calculators that complement the MyTower.app notes. This is not MyTower-origin data and is not canonical GKB content.
+
+## Source identity and provenance
+
+- Website: https://www.tower-hub.com/
+- Tools index: https://www.tower-hub.com/tools
+- Source type: unofficial community/fan project; Tower Hub states it is not affiliated with or endorsed by TechTree Games.
+- Data basis: the site describes its run dataset as coming from one live Legend League account, updated weekly.
+- Snapshot inspected: 2026-12-05.
+- Version labels on inspected calculators/tables: v29; some wiki tables explicitly identify v29.0.1 or v29.1.2.
+- Attribution: link to the relevant Tower Hub page whenever a table or interpretation is reused.
+
+**Evidence rule:** A calculator output is a model result. An account-derived metric is specific to that account and its runs. Neither should be promoted to a universal game constant without separate validation.
+
+## Tool inventory
+
+| Tool | Route | Inputs / purpose | Important limitation |
+|---|---|---|---|
+| Vault Planner | [/tools/vault-planner](https://www.tower-hub.com/tools/vault-planner) | Owned/target levels in Power, Harmony and Enemy trees; calculates keys including group unlocks and prerequisites | Values labelled v29 |
+| Enemy Stats | [/tools/enemy-stats](https://www.tower-hub.com/tools/enemy-stats) | Enemy health/damage by tier, tournament league and wave; level skips and trade-off perks | Base values before enemy labs, Vault and battle conditions |
+| Thunder Bot / Titan Shock | [/tools/thunder-bot](https://www.tower-hub.com/tools/thunder-bot) | Bot strike timing, Titan Shock pause, stacking slows and medal/stones/lab costs | Strike timing and coverage are estimates/simulations |
+| Golden Bot / Bot Bot | [/tools/golden-bot](https://www.tower-hub.com/tools/golden-bot) | Kill coverage, coin multiplier, medal allocation, battle-report calibration | Site explicitly calls output an estimate; Bot Bot comparison cites one account/run |
+| Lab Calculator | [/tools/lab-calculator](https://www.tower-hub.com/tools/lab-calculator) | 217 labs; level-range costs/time with Lab Speed, Labs Coin Discount and relics | v29; six labs, two Bot Bot labs and four Dissonant Echo labs are identified as community-table data |
+| Pulsar Harvester | [/tools/pulsar-harvester](https://www.tower-hub.com/tools/pulsar-harvester) | Proc/level reduction, time estimate, hit savings by rarity | Time depends on user-supplied hits/sec; averages are not guaranteed per enemy |
+| Run Tracker | Listed on [/tools](https://www.tower-hub.com/tools) | Battle-report tracking; farming/tournament/dissonant run separation | Player-entered/imported account data; keep separate from universal reference data |
+| Tower Showcase | Listed on [/tools](https://www.tower-hub.com/tools) | Consolidated tower reference: modules, labs, UWs and tournaments | Account-specific snapshot |
+
+## Enemy Stats — captured example
+
+Source: https://www.tower-hub.com/tools/enemy-stats
+
+The indexed page's displayed example corresponds to Tier 10, wave 1,000 in its all-tier comparison. These are the calculator's base values at that snapshot, before enemy labs, Vault and battle conditions.
+
+| Enemy | Category | Health | Damage per hit |
+|---|---|---:|---:|
+| Basic | Normal | 32.04T | 10.56B |
+| Fast | Normal | 32.04T | 10.56B |
+| Tank | Normal | 160.23T | 10.56B |
+| Ranged | Normal | 32.04T | 10.56B |
+| Protector | Normal | 19.22T | 10.56B |
+| Boss | Boss | 640.94T | 10.56B |
+| Vampire | Elite | 64.09T | 10.56B |
+| Ray | Elite | 32.04T | 21.12B |
+| Scatter | Elite | 64.09T | 5.28B |
+| Scatter child — first split | Elite | 32.04T | 5.28B |
+| Scatter child — second split | Elite | 8.01T | 5.28B |
+| Scatter child — third split | Elite | 3.56T | 5.28B |
+| Scatter child — fourth split | Elite | 2T | 5.28B |
+| Saboteur | Fleet | 640.94T | — |
+| Commander | Fleet | 640.94T | — |
+| Overcharge | Fleet | 640.94T | — |
+
+Tower Hub notes that Saboteurs and Commanders do not attack in this calculator output; Overcharge's hit does not follow the same wave curve. Melee enemies gain 4% damage per hit landed.
+
+### Basic enemy comparison across tiers
+
+Same captured wave comparison; the final column is Tower Hub's wave with equal enemy health.
+
+| Tier | Health | Damage | Same-health wave |
+|---:|---:|---:|---:|
+| 1 | 742.09M | 482.94K | 2,410 |
+| 2 | 14.84B | 9.65M | 2,000 |
+| 3 | 44.52B | 28.97M | 1,838 |
+| 4 | 89.05B | 55.48M | 1,786 |
+| 5 | 178.1B | 110.97M | 1,668 |
+| 6 | 356.2B | 221.95B | 1,598 |
+| 7 | 712.41B | 504.2M | 1,490 |
+| 8 | 1.42T | 1.14B | 1,391 |
+| 9 | 4.27T | 3.42B | 1,251 |
+| 10 | 32.04T | 10.56B | 1,000 |
+| 11 | 2.23q | 139.18B | 580 |
+| 12 | 2.32Q | 9.32T | 141 |
+| 13 | 2.65s | 111.42T | 14 |
+| 14 | 2.09S | 804.89T | Before wave 1 |
+| 15 | 1.76O | 5.89q | Before wave 1 |
+| 16 | 88.4O | 49.13q | Before wave 1 |
+| 17 | 2.65N | 294.78q | Before wave 1 |
+| 18 | 66.3N | 1.47Q | Before wave 1 |
+| 19 | 86.19D | 383.23Q | Before wave 1 |
+| 20 | 103.43aa | 91.97s | Before wave 1 |
+| 21 | 124.12ab | 22.07S | Before wave 1 |
+| 22 | 14.89ad | 529.78O | Before wave 1 |
+| 23 | 1.78af | 12.71D | Before wave 1 |
+| 24 | 214.48ag | 305.15aa | Before wave 1 |
+
+**Correction note:** Tier 6 damage in the page extract is 221.95M (not 221.95B).
+
+Do not compare these values directly with a build that has enemy labs, Vault upgrades or battle conditions applied.
+
+## Lab Calculator — captured examples
+
+Source: https://www.tower-hub.com/tools/lab-calculator
+
+Page states 217 labs and values as of v29. The sample table below is the page's "from level 0 to max, without boosts" view; it excludes Lab Speed and Labs Coin Discount boosts.
+
+| Lab | Max level | Coins | Research time |
+|---|---:|---:|---:|
+| Game Speed | 7 | 1.71M | 45d 7h |
+| Lab Speed | 99 | 472.46M | 1,110d 15h |
+| Labs Coin Discount | 99 | 360.23M | 2,751d |
+| Damage | 100 | 115.99M | 1,495d 6h |
+| Attack Speed | 99 | 111.68M | 1,445d |
+| Health | 100 | 115.99M | 1,495d 6h |
+| Coins / Kill Bonus | 99 | 111.68M | 1,445d |
+| Cash Bonus | 99 | 111.68M | 1,445d |
+| Enemy Attack Level Skip | 20 | 745.21B | 130d 7h |
+| Enemy Health Level Skip | 20 | 745.21B | 130d 7h |
+
+Damage example, first ten displayed level rows:
+
+| Level | Coins | Time |
+|---:|---:|---:|
+| 1 | 30 | 15s |
+| 2 | 71 | 6m |
+| 3 | 178 | 16m |
+| 4 | 398 | 31m |
+| 5 | 772 | 52m |
+| 6 | 1.33K | 1h 20m |
+| 7 | 2.12K | 1h 56m |
+| 8 | 3.17K | 2h 39m |
+| 9 | 4.51K | 3h 31m |
+| 10 | 6.17K | 4h 32m |
+
+The page describes Lab Speed as +0.02 per level (x1.00 to x2.98 at level 99), and Labs Coin Discount as 0.3% per level (29.7% at level 99). It says relic speed bonuses add to one number and multiply with the Lab Speed lab. The calculator excludes cell speedups and gem finishes; coin costs can differ by one coin on a single level due to game rounding.
+
+## Vault — v29 structure snapshot
+
+Source: https://www.tower-hub.com/wiki/system/the-vault
+
+| Tree | Groups | Nodes | Total levels | Group unlock costs |
+|---|---:|---:|---:|---|
+| Power | 4 | 47 | 223 | 25 Keys each |
+| Harmony | 7 | 33 | 65 | Gameplay free; Cards / UWs / Modules 5; Bots / Workshop / Guardian 10 |
+| Enemy | 4 | 36 | 1,080 | Simple free; Advanced 50; Elites 100; Fleets 150 |
+| **Total** | **15** | **116** | **1,368** | **72,987 Keys to max** |
+
+Tower Hub's total is 72,542 Keys for node levels plus 445 Keys for group unlocks. It dates this structure to the v29 rework and identifies the node totals as v29.0.1.
+
+## Bots — community comparison table
+
+Source: https://www.tower-hub.com/wiki/bot
+
+| Bot | Described effect | Base → max effect | Medals to max |
+|---|---|---:|---:|
+| Golden Bot | Coins for enemies killed in its field | x2 → x8 coins | 56,100 |
+| Amplify Bot | Damage against enemies in its field | x3.5 → x15.5 damage | 54,420 |
+| Flame Bot | Reduces damage enemies deal to the tower | 20% → 95% reduction | 46,300 |
+| Bot Bot | Multiplies other bot effects within its field | x1.05 → x2 | 44,440 |
+| Thunder Bot | Stuns enemies, then slows them | 20% → 80% linger slow | 30,600 |
+
+Tower Hub says the five bots are bought/upgraded with event medals. Its page lists unlock costs of 150, 300, 600, 900 and 1,200 medals, and a 25-level cooldown lab reducing cooldown by one second per level. Do not conflate this wiki summary with the Thunder Bot/Titan Shock calculator's separate Bot+ model.
+
+## Tower Hub data and interpretation limits
+
+- The site is explicitly unofficial.
+- Its homepage says its run data is from one Legend League account and updated weekly; those metrics are not representative population averages.
+- Calculator outputs can depend on tier, wave, league, level skips, perks, build values, battle-report percentages or other inputs. Capture those inputs with every copied result.
+- Enemy Stats excludes enemy labs, Vault and battle conditions from its base outputs.
+- Lab Calculator distinguishes game-derived tables from six community-table labs, two Bot Bot labs and four Dissonant Echo labs.
+- Thunder Bot strike timing is a simulation; some movement/coverage inputs are measured estimates.
+- Golden Bot/Bot Bot results are estimates; its cited seven-hour run is one calibration check, not a universal benchmark.
+- Pulsar Harvester hit rate is an assumption and time/hit totals are averages.
+
+## Reuse rules
+
+1. Keep Tower Hub figures in this file or explicitly tagged as Tower Hub when used elsewhere.
+2. Record the route, page version, snapshot date and all input settings.
+3. Do not silently overwrite MyTower or SDK values when they differ.
+4. Classify disagreements as source/version/context differences until the same inputs and version are compared.
+5. Recheck live pages before using these snapshots as current values.
