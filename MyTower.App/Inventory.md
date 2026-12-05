@@ -222,3 +222,14 @@ The direct article https://mytower.app/help/ultimate-weapons has now been inspec
 - Data.md — enemy and Battle Condition exceptions named in Help
 
 This does not close the entire Help section. The /help landing-page article index was not recovered, so other Help articles remain unenumerated and uninspected. The inventory status must not be read as a claim that all Help content is covered.
+
+
+## 8. Supplemental Help recheck — Poison Swamp
+
+On 2026-12-05, the indexed content for [Ultimate Weapons Help](https://mytower.app/help/ultimate-weapons) was rechecked. Additional Poison Swamp detail visible in the current indexed article was copied into existing domain files:
+- Help.md — Swamp Stun, Swamp Rend, enemy-level ordering, Ray/Known bugs qualification, and Harmony Conductor interaction
+- Labs.md — Swamp Rend lab names and stated enemy progression; Swamp Stun values and limits of extraction
+- Modules.md — Harmony Conductor's poisoned-enemy miss interaction
+- Data.md — affected enemy categories and the explicit Ray exception
+
+The page index/search continues to surface the Ultimate Weapons article only. The /help landing page itself remains inaccessible to the current reader, and searches did not recover a complete article catalogue. Therefore this supplemental pass does not establish that other Help articles do not exist, and it does not close Help coverage. Standalone Swamp Rend/Swamp Stun lab pages, Harmony Conductor detail, and the separate Known bugs entry remain uninspected.
