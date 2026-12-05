@@ -53,6 +53,15 @@ The /data, /tools, and /paths category pages were reachable as URLs but did not 
 
 The `/cards/` and `/uws/` route families are now established. The examples above are not a complete card or UW inventory; each item requires separate enumeration.
 
+### Bots
+
+| Page / route | Function | Status |
+|---|---|---|
+| /bots/Golden%20Bot | Golden Bot Standard/Plus upgrade table | Indexed page content inspected |
+| /bots/Thunder%20Bot | Thunder Bot Standard/Plus upgrade table | Indexed page content inspected |
+
+Bot page tables expose multiple stat tracks, medal costs, cumulative/remaining medals, and estimated coverage. Only these two Bot pages were directly identified in this pass; other Bot pages remain to be enumerated.
+
 ### Tools
 
 | Page / route | Function | Status |
