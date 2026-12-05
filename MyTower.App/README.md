@@ -99,3 +99,8 @@ The findings are third-party MyTower Help statements. They are preserved as exte
 ## Standard Bot progression recheck — 2026-12-05
 
 Bots.md now includes intermediate Standard-mode checkpoints for Golden Bot and Thunder Bot (Duration, Cooldown, Bonus/Linger, Range, and Estimated coverage), in addition to the previously captured initial and maximum values. The indexed tables show distinct level caps by track and a visible per-level medal-cost sequence. Plus-mode numeric rows and the Estimated coverage calculation remain unverified; no Plus values were inferred from Standard.
+
+
+## Ultimate Weapon Help — unlock and timing rules — 2026-12-05
+
+Help.md and UltimateWeapons.md were expanded with the nine-position UW/UW+ unlock price sequences, the stat-assembly order and named clamps, and additional cooldown behavior: overshoot carry, activation-start cadence, version-29.1 fresh-run readiness exception, weapon-specific retrigger rules, Galaxy Compressor reduction/exclusion, tournament duration floors, and saved-run continuation. These are MyTower Help statements and remain external-unverified rather than canonical game verification.
