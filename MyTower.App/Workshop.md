@@ -197,7 +197,6 @@ The indexed page shows 56 maximum levels and value increments of 0.5 per level. 
 
 All values in this section are MyTower-displayed table snapshots with the visible default progress/discount context. They are not independently verified game data and should not be generalized to other accounts or versions.
 ## Attack and Defense expansion — direct page recheck, 2026-12-05
-
 The following individual routes were surfaced as readable MyTower pages. The rows below are page-state samples, not complete cost schedules.
 
 ### Attack — Critical Chance
@@ -398,7 +397,6 @@ The following exact pages were attempted with the available direct page reader a
 - `https://mytower.app/workshop/upgrade/defense/Health%20Regen` — **TIDAK DAPAT DIAKSES**
 - `https://mytower.app/workshop/upgrade/defense/Land%20Mine%20Damage` — **TIDAK DAPAT DIAKSES**
 - `https://mytower.app/workshop/enhancement/defense/Health%20%2B` — **TIDAK DAPAT DIAKSES**
-
 The MyTower values already recorded earlier in this file are retained as **indexed text snapshots**, not re-labelled as a successful direct interactive-page inspection. No missing rows are interpolated.
 
 **SDK row alignment used for comparison:** the SDK workshop table stores the purchase cost at zero-based index `L-1` for buying level `L`; the displayed stat value for level `L` is at index `L`. This is documented by the SDK cost helpers and asserted in `tests/data/workshop-cost-conventions.test.ts`. Comparing same-numbered indices for both value and cost would create a false one-level mismatch.
@@ -598,7 +596,6 @@ The SDK raw table is `src/data/workshop/table.json`, blob `9ff130308dcbfa9eb2655
 | Recovery Amount | 301 | 300 purchases | Level 1 = 0.144; 1,000 coins / 30 cash; max 300 | MATCH |
 | Max Recovery | 501 | 500 purchases | Level 1 = 1.53; 1,000 coins / 30 cash; max 500 | MATCH |
 | Enemy Health Level Skip | 700 | 699 purchases | Indexed route exposes progress/controls; full MyTower rows not extracted | STRUCTURE/CAP MATCH; row-by-row comparison incomplete |
-
 The values/costs above are representative row checks, not an assertion that every row in every table was compared. The SDK's 48 raw names include one table (`Death Defy`) not mapped by the 47 public Workshop progress definitions; retain that mapping gap separately.
 
 ### 3. Tower Hub base Workshop cross-check
@@ -652,3 +649,104 @@ The later indexed extract also says the v29.0.5 standard 600-level curve costs 4
 - Keep GRE v39 as structural evidence only unless the raw evidence contains a concrete, independently corroborated value/formula.
 
 **Status: PARTIALLY RECONCILED — NOT COMPLETE.** The active file remains Workshop.md.
+
+
+## Audit consolidation and corrected source-of-truth register — 2026-12-06
+
+This section is the current editorial summary for this file. It consolidates corrections and source-layer distinctions documented above; it does not claim that the remaining Workshop routes or every level table have been extracted.
+
+### 1. Scope and evidence standard
+
+The comparison is limited to the MyTower.app Workshop base upgrades and Workshop Enhancements recorded in this file, checked against:
+
+- MyTower.app indexed page extracts and route-level observations recorded above;
+- TheTowerSDK pinned at `0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`;
+- Tower Hub Workshop and Enhancement references, keeping page revision/verification dates separate.
+
+A row is classified as a match only for the specific fields and levels actually compared. A matching cap does not prove that every intermediate cost/value row matches. Display rounding is not treated as an exact underlying-value match. Snapshot balances, current progress, and discount settings are page-state data, not universal game constants.
+
+### 2. Corrections that supersede earlier provisional notes
+
+| Subject | Earlier/provisional statement | Current reconciled interpretation |
+|---|---|---|
+| Base Free Utility Upgrade cap | An early indexed note interpreted the maximum as 56 | Superseded. The corrected indexed capture contains levels 0–99: 99 purchases plus base row 0. Level 99 value is 49.5. |
+| Base Free Utility Upgrade total | 4.05M coins / 506.57K cash | Retain as MyTower's rounded displayed total. SDK base table purchase rows 0–98 sum to 4,051,023.92 coins and 506,575 cash; this agrees to display rounding. |
+| Health + Enhancement cap | Older sources showed 400 | MyTower indexed capture and newer Tower Hub v29.0.5 extract show 600; SDK auxiliary JSON has 600 rows, but SDK 0.14.1 runtime TypeScript and tests still implement/assert 400. This is a source-layer/version conflict, not a settled SDK runtime cap of 600. |
+| Free Upgrades + Enhancement cap | Older sources showed 100 | MyTower indexed capture and newer Tower Hub v29.0.5 extract show 150; SDK auxiliary JSON has 150 rows, but SDK 0.14.1 runtime TypeScript and tests still implement/assert 100. |
+| “Levels above 6000” on Health / Enemy Health Level Skip | Could be mistaken for a shared Workshop cap | It is page-specific control/limit wording. Health's page explicitly documents a 6,000 cap. The Enemy Health Level Skip control must not be interpreted as proof that EHLS itself has a 6,000 upgrade cap; the SDK/Tower Hub level catalogue records 699 purchases for the ELS tracks. |
+| Land Mine Damage “200” | Could be confused with the displayed stat value | 200 is the number of purchasable levels. The level-12 displayed stat value is 220 (base 100 plus 10 per purchase in the captured display). |
+| SDK table row count | Could be read as purchase count | SDK arrays include the base row. For a 99-purchase upgrade, 100 rows represent index 0 plus 99 purchases. Compare MyTower's Level L post-purchase value with the SDK value row L; the price for purchase L is represented by the preceding cost index as described in the comparison section. |
+
+### 3. Base Workshop comparison — checked sample register
+
+The following register summarizes only the MyTower routes with evidence recorded in this document and compared with SDK/Tower Hub data. “Match” means the stated cap and/or sampled opening rows agree to the precision available; it does not mean a complete row-by-row export was verified.
+
+| Upgrade | MyTower evidence | SDK 0.14.1 raw table | Tower Hub cross-check | Current result |
+|---|---|---:|---|---|
+| Attack Speed | Max 99; L1 = 1.05; 30 coins / 5 cash | 100 rows | 99 purchases; opening costs agree | MATCH — sampled rows/cap |
+| Critical Chance | Max 79; L1 = 2; 50 coins / 4 cash | 80 rows | 79 purchases; opening values/costs agree | MATCH — sampled rows/cap |
+| Health | Max 6,000; L1 = 10; 30 coins / 10 cash | 6,001 rows | 6,000 purchases | MATCH — sampled row/cap |
+| Health Regen | Max 6,000; L1 = 0.04; early rows captured | 6,001 rows | 6,000 purchases; older Tower Hub display rounds early value differently | MATCH — cap; value has display-precision caveat |
+| Defense Absolute | Max 5,000; L1 = 0.5; 50 coins / 3 cash | 5,001 rows | 5,000 purchases | MATCH — sampled row/cap |
+| Lifesteal | Max 80; L1 approximately 0.10; 60 coins / 10 cash | 81 rows | 80 purchases | MATCH — sampled row/cap |
+| Thorns | Max 99; L1 = 1; 60 coins / 10 cash | 100 rows | 99 purchases | MATCH — sampled row/cap |
+| Multishot Chance | Max 99; levels 0–11 captured | 100 rows | Tower Hub Attack catalogue | MATCH — cap; partial level schedule |
+| Rend Armor Mult | Max 299; L1 = 600M coins / 200 cash | 300 rows | Tower Hub Attack catalogue | MATCH — cap; underlying early value is obscured by display rounding |
+| Land Mine Damage | Max 200; L1 = 110; 500 coins / 25 cash | 201 rows | 200 purchases; +10 per level | MATCH — cap/opening rows |
+| Coins / Kill Bonus | Max 149; L1 = 1.01; 50 coins / 10 cash | 150 rows | 149 purchases; 1.00× to 2.49× | MATCH — cap/opening rows |
+| Recovery Amount | Max 300; L1 displayed about 0.14; 1,000 coins / 30 cash | 301 rows | 300 purchases | MATCH — cap/opening row; retain rounding caveat |
+| Max Recovery | Max 500; L1 = 1.53; 1,000 coins / 30 cash | 501 rows | 500 purchases | MATCH — cap/opening row |
+| Free Utility Upgrade | Max 99; full 0–99 indexed table; 4.05M coins / 506.57K cash | 100 rows | 99 purchases | STRONG MATCH — full schedule total reconciles to rounding |
+| Enemy Health Level Skip | Route/control evidence; no complete MyTower row schedule | 700 rows for EHLS | 699 purchases per ELS track; 35% cap | STRUCTURE/CAP CORROBORATED; MyTower row-level check incomplete |
+
+Other raw SDK base-table entries not sampled above remain outside this reconciliation register. Do not infer that omitted routes have been checked merely because the SDK or Tower Hub lists them.
+
+### 4. Enhancement cap reconciliation — versioned evidence
+
+The 18 Enhancement names and newer v29 cap family are recorded below. These caps are not all implemented by the pinned SDK runtime.
+
+| Enhancement | Tower Hub newer v29.0.5 indexed cap | SDK auxiliary JSON | SDK 0.14.1 runtime / tests | MyTower indexed evidence |
+|---|---:|---:|---:|---|
+| Damage + | 600 | 600 | 400 | Not yet fully checked |
+| Rend Armor + | 600 | 600 | 400 | Not yet fully checked |
+| Critical Factor + | 600 | 600 | 400 | Not yet fully checked |
+| Damage / Meter + | 600 | 600 | 400 | Not yet fully checked |
+| Super Crit Mult + | 600 | 600 | 400 | Not yet fully checked |
+| Attack Speed + | 100 | 100 | 75 | Not yet fully checked |
+| Health + | 600 | 600 | 400 | 600 shown; opening costs through L21 captured |
+| Health Regen + | 600 | 600 | 400 | Not yet fully checked |
+| Defense Absolute + | 600 | 600 | 400 | Not yet fully checked |
+| Land Mine Damage + | 600 | 600 | 400 | Not yet fully checked |
+| Wall Health + | 600 | 600 | 400 | Not yet fully checked |
+| Orb Size | 250 | 250 | 200 | Not yet fully checked |
+| Cash Bonus + | 600 | 600 | 400 | 600 shown; opening values and total snapshot captured |
+| Coin Bonus + | 300 | 300 | 200 | 300 shown; opening costs captured |
+| Cells / Kill Bonus + | 300 | 300 | 200 | Not yet fully checked |
+| Free Upgrades + | 150 | 150 | 100 | 150 shown; opening rows captured |
+| Recovery Package + | 600 | 600 | 400 | Not yet fully checked |
+| Enemy Level Skip + | 60 | 60 | 60 | Route and opening levels 1–3 captured; later row 22 surfaced |
+
+**Interpretation:** Tower Hub's newer indexed v29.0.5 text and the SDK auxiliary JSON agree on the newer cap family. The opened Tower Hub HTML snapshot dated 2026-07-29 and the SDK 0.14.1 runtime TypeScript/tests preserve the older cap family. The two SDK data layers must not be merged into a single claim. Until an upstream SDK release or explicit clarification updates the runtime implementation/tests, report runtime caps using the TypeScript/test values and report the auxiliary JSON separately.
+
+### 5. Coverage and outstanding work
+
+| Area | Current evidence coverage | Status |
+|---|---|---|
+| Base Workshop route catalogue | 15 of 48 base upgrade routes recorded in the earlier route inventory | PARTIAL |
+| Base upgrade numeric tables | Several routes have opening rows; Free Utility is the only route here with a full indexed 0–99 schedule reconciled to SDK totals | PARTIAL |
+| Enhancement route catalogue | 5 of 18 enhancement routes were in the original route inventory; later indexed evidence adds further samples | PARTIAL — route count needs a fresh deduplicated inventory before claiming a percentage |
+| Enhancement numeric tables | Selected opening rows/caps for Health +, Coin Bonus +, Cash Bonus +, Free Upgrades + and Enemy Level Skip +; no complete 18-table export | PARTIAL |
+| SDK/Tower Hub version conflict | New/old cap families documented with provenance | IDENTIFIED — upstream resolution pending |
+| MyTower direct page access | Direct page-reader opens failed or returned no readable lines for pages noted above; indexed text remains the evidence type | LIMITED |
+
+The original route-coverage figures (15/48 base and 5/18 enhancements) describe the inventory at that earlier capture point. Because later indexed captures added routes, those percentages must not be reused as the current route count without deduplicating the entire file's route list first. Route presence also does not equal complete numeric-table extraction.
+
+### 6. Audit conclusions
+
+1. The checked MyTower base-upgrade caps and sampled opening values/costs are broadly consistent with the SDK raw base tables and Tower Hub for the routes listed above. The strongest end-to-end numeric reconciliation in this file is Free Utility Upgrade, where the complete indexed MyTower schedule total agrees with the SDK sum to display rounding.
+2. The principal unresolved technical discrepancy is the Enhancement cap split: newer v29.0.5 / auxiliary JSON data versus older Tower Hub HTML / SDK runtime and tests.
+3. MyTower's indexed page captures are useful evidence but are not equivalent to direct live-page inspection. Page-state balances and discounts must remain explicitly contextualized.
+4. The file does not yet establish complete coverage of all 48 base upgrades or all 18 Enhancements, and it does not establish complete level-by-level cost/value agreement for the sampled routes.
+5. No missing values have been interpolated, no formulas have been inferred from a few rows, and no GRE metadata has been promoted to proof of numeric gameplay behavior.
+
+**Current status: PARTIALLY RECONCILED — NOT COMPLETE.** This document remains the active Workshop comparison record. Further work should continue by completing the missing MyTower route captures and full Enhancement tables, then reconciling each numeric row against version-pinned SDK/Tower Hub data.
