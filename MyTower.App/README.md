@@ -235,3 +235,10 @@ Three related MyTower URLs were independently surfaced and tested:
 - Poison Swamp input: https://mytower.app/uws/Poison%20Swamp — indexed content found; direct reader inaccessible.
 
 No broken links have been confirmed. Reader extraction failure is not evidence of a broken destination. Remaining blocker: obtain the article's rendered DOM or another anchor-aware source to recover exact hrefs and test every link individually. See Help.md for the full label-by-label register.
+
+
+## Builds Help — Cards anchor recheck — 2026-12-05
+
+Rechecked https://mytower.app/help/builds#cards using exact-route/site searches and a direct open of the base route. The direct reader remained inaccessible, and searches did not surface indexed text for the Builds Help article or its Cards section. Search results did surface separate MyTower card-detail routes (Critical Chance, Intro Sprint, Health Regen, and Wave Accelerator), but those pages are not the requested Help section and are not used as substitutes. Cards.md remains based on its existing individually indexed card snapshots.
+
+**Status:** no additional Builds Help content extracted; no new section hrefs recovered; route not classified as broken. Continue with rendered HTML/DOM or another anchor-aware capture source.
