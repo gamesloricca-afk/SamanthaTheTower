@@ -296,3 +296,25 @@ This checkpoint supersedes the provisional conflict summary in the preceding Wor
 Updated in `Workshop.md` with source-by-source evidence, index/runtime distinctions, and corrected reconciliation. No SDK source, GRE source, or canonical GKB file was modified. Direct MyTower route opening remains **TIDAK DAPAT DIAKSES** where indicated; readable search-index extracts are separately labelled. Status remains **PARTIALLY RECONCILED — NOT COMPLETE**.
 
 **Next action:** continue checking the remaining individual MyTower base-upgrade and 18 enhancement routes against the pinned SDK data and the latest Tower Hub pages before moving to the next file.
+
+
+## Workshop comparison continuation — expanded base-upgrade pass — 2026-12-05
+
+**Active file remains:** [Workshop.md](Workshop.md)  
+**Tower Hub source notes:** [TowerHub.md](TowerHub.md)  
+**Branch:** `TestAccount`  
+**Status:** **PARTIALLY RECONCILED — NOT COMPLETE**
+
+This continuation expanded the base-upgrade comparisons without moving to another topic:
+
+- Reopened current Workshop, Tower Hub, and SDK source files before editing.
+- Added a base-upgrade matrix to Workshop.md for Attack Speed, Critical Chance, Health, Health Regen, Defense Absolute, Lifesteal, Thorns, Multishot Chance, Land Mine Damage, Coins/Kill Bonus, Free Utility Upgrade, Recovery Amount, Max Recovery and Enemy Health Level Skip.
+- Matched the representative values and purchase prices against SDK raw table `table.json`, using index L-1 for the cost of purchased level L and index L for the post-purchase value.
+- Expanded TowerHub.md with the Workshop/Enhancement page inventory, base caps, versioned enhancement cap table and source limitations.
+- Confirmed direct MyTower page opens still return **TIDAK DAPAT DIAKSES** for the tested exact URLs; existing indexed captures remain separately labelled and are not called live page reads.
+
+**Important version conflict retained:** Tower Hub's opened HTML (page labels 2026-07-29) and SDK 0.14.1 runtime/test still contain older enhancement caps; newer Tower Hub v29.0.5 search-index text and SDK auxiliary JSON contain newer caps. MyTower indexed Health +, Coin Bonus + and Free Upgrades + values support the newer family, but SDK 0.14.1 runtime must not be represented as if it exports those newer caps.
+
+**Implementation:** Workshop.md, TowerHub.md and this README checkpoint were updated on TestAccount. No canonical GKB claims or files were changed.
+
+**Next action in the same file:** finish the remaining Workshop route inventory and capture missing MyTower tables, then inspect all 18 Enhancement pages and compare their full rows, unlock thresholds, caps and discounts. Do not proceed to another topic file until Workshop is fully reviewed.
