@@ -151,3 +151,28 @@ The same Help text says the level-8 description mentions “Scatter and Ray” b
 For Swamp Stun, Help states 5% base chance plus 2.5% per level and 1 s base duration plus 0.3 s per level; Bosses can be stunned and fleet leaders take half duration. It also says the feature has its own in-run switch.
 
 Source: [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons), rechecked 2026-12-05. No individual lab routes, costs, max levels, or full value tables were inspected here.
+## Berserker Mastery — expanded direct table snapshot
+
+Route: https://mytower.app/labs/Berserker%20Mastery
+
+The indexed page exposes a 9-level Mastery table with Value, Coins, cumulative/remaining Coins, Coins/hr, Time, cumulative/remaining Time, and Gems columns. The displayed value progression is:
+
+| Mastery level | Value |
+|---:|---:|
+| 1 | 60 |
+| 2 | 90 |
+| 3 | 120 |
+| 4 | 150 |
+| 5 | 180 |
+| 6 | 210 |
+| 7 | 240 |
+| 8 | 270 |
+| 9 | 300 |
+
+The indexed default snapshot shows the following per-level coin costs: 1.10q, 1.30q, 2.00q, 3.40q, 5.60q, 7.70q, 9.10q, 9.80q, and 10.00q. The page reports 50.00q coins, 1 year 197 days 12 hours, and 53,110 gems to max in that snapshot. These are displayed input-dependent values, not a universal cost formula.
+
+The Lab Damage Path says Berserker Mastery is treated as always active for its peak end-of-run damage model when owned and when the card is equipped. That is a MyTower model assumption, not a claim of permanent activity in every actual run.
+
+Sources:
+- https://mytower.app/labs/Berserker%20Mastery
+- https://mytower.app/paths/lab-damage
