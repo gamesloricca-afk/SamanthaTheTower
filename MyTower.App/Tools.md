@@ -119,3 +119,42 @@ The page reports 34 perks in its priority/bans interface and runs a Monte Carlo 
 Source: https://mytower.app/tools/perk-monte-carlo
 
 The inspected page identifies the inputs and simulation purpose, but the exact sampling algorithm, random-number generator, confidence interval, stopping criteria, and output schema were not exposed in the indexed page text. Do not infer them.
+
+
+## Gem Calculator
+
+Route: https://mytower.app/tools/gem-calculator
+
+Inputs:
+- Days, Hours, Minutes, Seconds
+- Gold Boxes
+- Maxed labs (with reset and refresh-from-save actions)
+
+Outputs:
+- Gem cost to skip the entered duration
+- Gem Rush efficiency
+- Cost multiplier
+- Raw cost before Gold Box reduction
+
+The page states +1.5% efficiency per Gold Box. It presents efficiency and cost multiplier separately; do not replace the displayed output with a simplified formula unless validating the calculator's exact rounding and interaction rules.
+
+## Advanced Enemy Stats
+
+Route: https://mytower.app/tools/enemy-stats/advanced
+
+The page provides Refresh from save and Reset to empty. Its Autofill pulls:
+- Labs
+- Workshop Enhancement + wave-1 upgrade levels
+- Relics
+- Vault
+- Generator module substats (main + assist) and substat efficiency
+
+It has Wave Thresholds and Stats views. Wave Thresholds records EHLS and EALS upgrade counts at the start of specific waves to simulate per-wave skip rates. The page provides bulk ±1 / ±10 adjustments for all EHLS and EALS values, plus Fill to interpolate intermediate rows.
+
+Source: https://mytower.app/tools/enemy-stats/advanced?from=lab-ehp-path
+
+## Perk Monte Carlo
+
+The page's 34-perk priority/bans interface and Generate action are documented above. It exposes Trials, Seed, Target wave, Intro Sprint end wave, Standard Perks Bonus (0–25), Auto Pick Ranking (0–32), Waves Required (0–100), and Perk Option Quantity (0–2). The exact Monte Carlo sampling algorithm and output confidence/statistical treatment were not exposed in the page text.
+
+Source: https://mytower.app/tools/perk-monte-carlo
