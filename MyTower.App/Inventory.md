@@ -40,7 +40,7 @@ The indexed Data category landing page did not expose the complete list of data 
 | /workshop/upgrade/utility/Max%20Recovery | Utility | Indexed table inspected |
 | /workshop/upgrade/utility/Enemy%20Health%20Level%20Skip | Utility | Indexed table inspected |
 | /workshop/upgrade/utility/Coins%20%2F%20Kill%20Bonus | Utility | Indexed table inspected |
-| /workshop/upgrade/utility/Free%20Utility%20Upgrade | Utility | Indexed table inspected |\n| /workshop/upgrade/utility/Coins%20%2F%20Kill%20Bonus | Utility | Indexed table inspected |
+| /workshop/upgrade/utility/Free%20Utility%20Upgrade | Utility | Indexed table inspected |
 | /workshop/upgrade/utility/Cash%20%2F%20Wave | Utility | Indexed route identified |
 
 ### Workshop Enhancements
@@ -50,7 +50,8 @@ The indexed Data category landing page did not expose the complete list of data 
 | /workshop/enhancement/defense/Health%20%2B | Defense | Indexed table inspected |
 | /workshop/enhancement/utility/Coin%20Bonus%20%2B | Utility | Indexed table inspected |
 | /workshop/enhancement/utility/Cash%20Bonus%20%2B | Utility | Indexed table inspected |
-| /workshop/enhancement/utility/Free%20Upgrades%20%2B | Utility | Indexed table inspected |\n| /workshop/enhancement/utility/Enemy%20Level%20Skip%20%2B | Utility | Indexed table inspected |
+| /workshop/enhancement/utility/Free%20Upgrades%20%2B | Utility | Indexed table inspected |
+| /workshop/enhancement/utility/Enemy%20Level%20Skip%20%2B | Utility | Indexed table inspected |
 
 ### Labs and Masteries
 
@@ -256,7 +257,8 @@ A further indexed-page pass surfaced the following MyTower routes and interface 
 - /workshop/upgrade/utility/Recovery%20Amount — per-level/cumulative Coin and Cash columns.
 - /workshop/upgrade/utility/Enemy%20Health%20Level%20Skip — page states levels above 6000 cannot be bought; Table/Graph and purchase-step controls visible.
 - /workshop/upgrade/defense/Health — page also states levels above 6000 cannot be bought.
-- /workshop/enhancement/utility/Free%20Upgrades%20%2B, /workshop/enhancement/utility/Cash%20Bonus%20%2B, /workshop/enhancement/utility/Coin%20Bonus%20%2B, and /workshop/enhancement/utility/Enemy%20Level%20Skip%20%2B — enhancement tables and graph controls; indexed rows inspected.\n- /workshop/upgrade/utility/Coins%20%2F%20Kill%20Bonus — paired Coins/Cash table; selected rows inspected.
+- /workshop/enhancement/utility/Free%20Upgrades%20%2B, /workshop/enhancement/utility/Cash%20Bonus%20%2B, /workshop/enhancement/utility/Coin%20Bonus%20%2B, and /workshop/enhancement/utility/Enemy%20Level%20Skip%20%2B — enhancement tables and graph controls; indexed rows inspected.
+- /workshop/upgrade/utility/Coins%20%2F%20Kill%20Bonus — paired Coins/Cash table; selected rows inspected.
 
 ### Labs / Masteries
 - /labs/Demon%20Mode%20Mastery — indexed 9-level Mastery page with values 2.00 through 6.00, plus level/value, Coin, time, and Gem columns.
@@ -268,7 +270,8 @@ A further indexed-page pass surfaced the following MyTower routes and interface 
 - /bots/Thunder%20Bot — Standard/Plus selector and per-track Duration, Cooldown, Linger, Range, medal costs, cumulative/remaining totals, and Estimated coverage. Standard sample rows captured; Plus values remain unextracted.
 
 ### Data
-- /data/battle-conditions?tab=tournament-heat — indexed Tournament Heat table exposes Start and Heat 20–1,000 columns and condition rows for resistances, enemy speed/attack speed, More Enemies, Energy Shields Down, Death Defy Down, enemy Ultimates, and other condition-specific units. It is a tab-specific snapshot, not a complete Battle Conditions catalogue.\n- /data/elite-spawns — Single/Double Spawn thresholds, T1–T24 cell ranges, and per-tier threshold-wave matrix; selected rows inspected.
+- /data/battle-conditions?tab=tournament-heat — indexed Tournament Heat table exposes Start and Heat 20–1,000 columns and condition rows for resistances, enemy speed/attack speed, More Enemies, Energy Shields Down, Death Defy Down, enemy Ultimates, and other condition-specific units. It is a tab-specific snapshot, not a complete Battle Conditions catalogue.
+- /data/elite-spawns — Single/Double Spawn thresholds, T1–T24 cell ranges, and per-tier threshold-wave matrix; selected rows inspected.
 - Guessed direct paths /data/enemies, /data/fleets, and /data/milestones could not be read by the current page reader. Their route names remain unconfirmed and no page contents are recorded.
 
 ### Coverage status
