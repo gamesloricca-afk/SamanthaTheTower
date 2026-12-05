@@ -89,3 +89,8 @@ Existing domain notes were expanded in place:
 This pass exceeds ten distinct source findings across Workshop page limits and cost tables, Mastery value progression, Bot candidate tracks, Bot uptime/coverage treatment, and the Echoing Shot interaction. All numeric details remain MyTower page snapshots; the path and Help statements remain MyTower model/documentation claims, not independent game verification.
 
 No new folder or branch was created. Changes remain on TestAccount.
+## Ultimate Weapons Help recheck — 2026-12-05
+
+The current indexed Ultimate Weapons Help page was reopened and a further 22+ distinct mechanics details were added to Help.md and UltimateWeapons.md. This pass expands the reference with weapon trigger/target rules, projectile behavior, tagging and damage-pool rules, mine persistence, kill eligibility, poison lifetime, capture exclusions, Spotlight coverage geometry, MVN cooldown offsets, switch behavior, and perk-granted UW limitations.
+
+The findings are third-party MyTower Help statements. They are preserved as external-unverified documentation claims and are not treated as independently verified game mechanics. No folder or branch was added; existing files on TestAccount were updated in place.
