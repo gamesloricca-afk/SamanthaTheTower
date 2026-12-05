@@ -290,4 +290,38 @@ Candidate MyTower detail routes for Flame Bot, Amplify Bot and Bot Bot were atte
 | /bots/Amplify%20Bot | Direct reader inaccessible | NOT EXTRACTED |
 | /bots/Bot%20Bot | Direct reader inaccessible | NOT EXTRACTED |
 
-The current Bot domain now has source-labelled Tower Hub comparison data and a complete SDK 0.14.1 stat/Bot+ catalog transcription. It is not complete as a MyTower route audit: Golden/Thunder have MyTower Standard snapshots; Plus tables and these three candidate detail routes remain open. The Thunder Bot Linger research cap is also a source discrepancy: Tower Hub's Tier Guide says +13 s, while SDK metadata declares +20 across 20 levels. Do not collapse those claims.
+The current Bot domain now has source-labelled Tower Hub comparison data and a complete SDK 0.14.1 stat/Bot+ catalog transcription. It is not complete as a MyTower route audit: Golden/Thunder have MyTower Standard snapshots; Plus tables and these three candidate detail routes remain open. The Thunder Bot Linger research representation differs by source: Tower Hub states +13 s, MyTower displays 3.5→13.0, and SDK metadata records +20 without a unit. Do not interpret the SDK field as seconds or collapse the claims.
+
+
+## MyTower Bot research tables — cross-reference to Labs.md
+
+MyTower's Bot research pages are captured in [Labs.md](Labs.md), which is the source of truth for the full level-by-level cost/time/gem tables. The Bot-specific rows relevant to this document are summarized here to connect each research track to its Bot without duplicating the complete tables.
+
+| Bot | MyTower research page | Levels | Displayed effect values | Default-snapshot total coins | Default-snapshot gems |
+|---|---|---:|---|---:|---:|
+| Flame Bot | [Burn Stack](https://mytower.app/labs/Flame%20Bot%20-%20Burn%20Stack) | 5 | 3, 4, 5, 6, 7 | 567.07T | 29,443 |
+| Thunder Bot | [Linger Time](https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time) | 20 | 3.5 → 13.0; first four values 3.5, 4.0, 4.5, 5.0 | 664.84T | 84,558 |
+
+These are MyTower-displayed lab tables, not official-game verification. Coin/time/gem values depend on the page's speed, discount, relic and speedup inputs. The full 5-row and 20-row tables, including cumulative costs and per-level times, remain in Labs.md; do not copy them here or let the two documents drift.
+
+### Research cross-source reconciliation
+
+| Research | MyTower page | TheTowerSDK 0.14.1 metadata | Tower Hub guidance | Assessment |
+|---|---|---|---|---|
+| Flame Bot — Burn Stack | 5 levels; values 3→7 | Burn Stack max level 5; +5 | Tier guide states Flame Bot stacks up to +7 | Endpoints and level cap agree numerically; the precise semantic unit should follow the game/UI label |
+| Thunder Bot — Linger Time | 20 levels; displayed values 3.5→13.0 | Linger Time max level 20; metadata says +20 | Tier guide states up to +13 s | MyTower's displayed endpoint and Tower Hub's stated endpoint numerically agree at 13; SDK's +20 metadata differs. The sources may describe different units/representations; do not treat +20 as seconds or overwrite the MyTower table without a versioned in-game check |
+| Bot cooldown labs | MyTower Lab EHP path lists Flame, Thunder, Golden, Amplify and Bot Bot cooldown candidates | SDK declares cooldown research metadata per Bot | Tower Hub guide states four standard Bot cooldown labs, each up to −25 s | Bot Bot presence differs between the MyTower candidate list and Tower Hub's four-lab guide; retain source-specific scope |
+
+**Important correction to the earlier shorthand:** SDK's `maxValue: '+20'` is catalog metadata without a unit in that field. It is not evidence for “+20 seconds”. The MyTower Linger Time page and Tower Hub guide display a 13.0 / +13 s endpoint respectively, but the exact mapping between those representations remains unresolved.
+
+### Current Bot detail-page coverage
+
+| Bot | MyTower detail-page status | Available evidence |
+|---|---|---|
+| Golden Bot | Standard table captured; Plus numeric table not captured | MyTower Standard; Tower Hub; SDK catalog |
+| Thunder Bot | Standard table captured; Plus numeric table not captured | MyTower Standard and Linger Time lab; Tower Hub; SDK catalog |
+| Flame Bot | Direct detail route not extracted | MyTower Burn Stack lab; Tower Hub comparison; SDK catalog |
+| Amplify Bot | Direct detail route not extracted | MyTower Lab Damage / Help references; Tower Hub comparison; SDK catalog |
+| Bot Bot | Direct detail route not extracted | MyTower Lab EHP / Lab Damage references; Tower Hub comparison; SDK catalog |
+
+A direct-reader access error is a capture limitation, not proof that a route is absent or broken. Keep the missing MyTower Standard/Plus tables marked NOT EXTRACTED until the page contents can be inspected.
