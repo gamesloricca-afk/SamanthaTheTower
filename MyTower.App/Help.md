@@ -548,3 +548,16 @@ Do **not** label the above direct-reader failures as HTTP 404 or as proof that M
 - Remaining work: obtain the rendered article DOM or another source that exposes anchor hrefs; then test every exact href and record HTTP/page response separately. Do not invent slugs from labels.
 
 **Source attribution:** MyTower identifies itself as a fan-made tool not affiliated with The Tower or Tech Tree Games and requests credit/linkback when its data is reused. Preserve that attribution in any copied material.
+
+
+## Builds Help — Cards anchor recheck — 2026-12-05
+
+Requested URL: https://mytower.app/help/builds#cards
+
+Recheck performed with public web search and direct page opening:
+- Direct open of the base route `/help/builds` remained inaccessible to the available reader. The `#cards` fragment does not yield a separately retrievable document through that reader.
+- Exact searches for `site:mytower.app/help/builds`, the full URL with `Cards`, and MyTower Builds/Cards wording did not return indexed text attributable to the Builds Help article or its Cards section.
+- Search did return separate MyTower card-detail pages, including Critical Chance, Intro Sprint, Health Regen, and Wave Accelerator. These are independent `/cards/...` pages and are **not** evidence of the contents of `/help/builds#cards`.
+- Existing Cards.md already documents the previously captured individual card pages. No new Builds Help text, section links, or exact anchor hrefs were recovered in this pass.
+
+**Result:** Builds Help remains ROUTE IDENTIFIED / SECTION CONTENT NOT EXTRACTED. Do not infer the section from the separate card detail pages or from third-party guides. No claim that the route is broken is warranted; the observed limitation is reader/search extraction. Next useful source is rendered page HTML/DOM or a browser-saved copy with anchor hrefs preserved.
