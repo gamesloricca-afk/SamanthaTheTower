@@ -86,3 +86,49 @@ Sources:
 - Do not infer a formula from a handful of level rows.
 - Full lab catalogue, every mastery, every maximum level, and all complete level tables remain to be enumerated.
 - Mastery pages are not interchangeable: the level values/effects are card-specific even when their cost tables look alike.
+
+
+## Ultimate Weapon labs referenced in the Help article
+
+Source: https://mytower.app/help/ultimate-weapons (inspected 2026-12-05).
+
+The Help article names the following lab effects. This is an interaction index, not a complete lab catalogue or complete level-by-level extraction.
+
+| Lab / research name | Help-described effect |
+|---|---|
+| Light Speed Shots | Groups hits on the same enemy within one frame for Chain Lightning chance rolls; at most one cast per enemy per frame, while the cast carries grouped hit damage |
+| Chain Lightning Shock / Shock Chance / Shock Multiplier | Chain Lightning bolts can apply Shock, increasing damage the affected enemy takes |
+| Chain Thunder | Reduces damage dealt by an enemy that survives Chain Lightning; Help gives formula 5/3 × (Chain Lightning and Smite damage taken ÷ max health) and a lab-level cap |
+| Lightning Amplifier - Scatter | Each Chain Lightning bolt after the first hits Scatter enemies harder |
+| Missile Despawn Time | Adds 1 second per level to the 30-second missile search/despawn lifetime |
+| Missiles Explosion | Adds a small-area explosion around Smart Missile impact |
+| Missile Amplifier | Tracks hits per enemy and increases subsequent Smart Missile damage; Help describes ×1, ×s, ×2s, ×3s progression |
+| Missile Barrage Quantity | Adds five missiles per level to the Missile Barrage volley |
+| Recharge Missile Barrage | Restores the one Missile Barrage charge after a wave interval |
+| Spotlight Missiles | Launches a missile periodically at a random enemy in Spotlight, using Smart Missile Damage and Amplifier |
+| Death Wave Damage Amplifier | Sets the first tag's amplifier and adds that amount for subsequent tags |
+| Death Wave Armor Stripping | Each Death Wave tag strips armor layers according to lab level |
+| Death Wave Health | Sets the cap for the Tower max-health multiplier gained from tagged kills |
+| Death Wave Coin Bonus | Multiplies coins from tagged kills |
+| Death Wave Cells Bonus | Multiplies cells from tagged elite kills |
+| Chrono Field Range | Expands Chrono Field and also changes spawn-ring, Tower/Wall, Poison Swamp, and ILM placement; Help says it does not change Tower Range |
+| Chrono Field Damage Reduction | Reduces damage dealt by enemies inside Chrono Field; Help gives 10% baseline and up to 25% with Chrono Field Reduction % |
+| Inner Mine Blast Radius | Widens Inner Land Mine blast radius |
+| Inner Mine Stun | Stuns enemies hit by an Inner Land Mine blast; Help gives 2.4 seconds and half duration for fleet leaders |
+| Inner Mine Rotation Speed | Rotates the Inner Land Mine ring; Help gives about 14 degrees per second at the top |
+| Golden Tower Bonus | Adds to Golden Tower Bonus before the perk and Vault ordering described in Help |
+| Golden Tower Duration | Adds one second per level to Golden Tower duration |
+| Swamp Radius | Increases Poison Swamp radius |
+| Swamp Stun Chance / Swamp Stun Duration | Sets chance and duration for swamp stun |
+| Black Hole Damage | Removes a percentage of caught enemy max health each second; armor blocks it |
+| Black Hole Coin Bonus | Multiplies coins for enemies that have touched a Black Hole; does not raise cash |
+| Disable Ranged Enemies in Black Hole | Prevents ranged enemies caught in Black Hole from shooting |
+| Extra Black Hole | Adds another Black Hole |
+| Spotlight Coin Bonus | Adds coins for kills of lit enemies |
+
+### Reading limits
+
+- The table preserves Help's names and descriptions; it does not claim every named lab route was individually opened.
+- Some effects are described with interactions, prerequisites, or Plus requirements. Preserve those dependencies when extracting individual lab pages.
+- Do not infer missing max levels, costs, research times, or values from the Help article. Those require the corresponding lab detail page and its selected inputs.
+- The current Labs.md remains a partial page sample, not a full lab inventory.
