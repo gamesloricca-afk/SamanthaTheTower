@@ -360,3 +360,16 @@ The Help article distinguishes live-run views from post-run results:
 Source: [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons) (inspected 2026-12-05).
 
 These are source-attributed explanations. Preserve exact exceptions and the Help URL. They do not by themselves establish official game-engine behavior, and any conflict with GRE, SDK declarations, or other evidence must remain visible rather than being silently reconciled.
+
+
+## Poison Swamp — additional lab and enemy interactions
+
+The currently indexed Ultimate Weapons Help article also exposes the following Poison Swamp details, which are recorded separately from the basic poison lifetime/ramp behavior above:
+
+- **Swamp Stun** uses the Swamp Stun, Swamp Stun Chance, and Swamp Stun Time labs. Each swamp an enemy enters can trigger a stun. The article states a chance of 5% plus 2.5% per level and a duration of 1 s plus 0.3 s per level.
+- Bosses can be stunned; fleet leaders receive half the stated stun duration. The feature has its own in-run switch.
+- **Swamp Rend - Basic Enemies** and **Swamp Rend - Additional Enemies** make poison hits harder, with a stronger effect on enemies carrying Rend Armor stacks.
+- The Basic Enemies lab covers Basic enemies. The Additional Enemies lab adds enemy types in this order by level: Ranged, Fast, Tank, Protector, Boss, Vampire, Scatter children at level 7, Scatter itself at level 8, then Saboteur, Commander, and Overcharge. The Help text says its level-8 wording names “Scatter and Ray”, but also says Rays never receive the effect and points to Known bugs. Preserve this internal qualification rather than resolving it.
+- **Harmony Conductor** is named as a module interaction: poisoned enemies sometimes miss their attacks.
+
+Source: [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons), indexed result rechecked 2026-12-05. These remain third-party Help statements; the separate Known bugs entry and standalone lab/module pages were not inspected in this pass.
