@@ -65,3 +65,38 @@ These are observations about MyTower's interface, not claims about the underlyin
 - The full level ranges, max values, and cumulative medal totals have not been captured.
 - Flame Bot and Amplify Bot detail pages need direct inspection.
 - The calculation behind Estimated coverage is not documented by the inspected page output.
+
+
+## Expanded Standard table limits and medal totals — 2026-12-05
+
+The currently indexed Standard tables expose all track rows and each track's maximum level.
+
+### Golden Bot — Standard
+
+| Track | Maximum level | Maximum value | Total medals shown |
+|---|---:|---:|---:|
+| Duration | 30 | 35.0 s | 20,400 |
+| Cooldown | 15 | 75.0 s | 5,700 |
+| Bonus | 30 | 8.00× | 20,400 |
+| Range | 20 | 60 m | 9,600 |
+
+The page's displayed combined total is **56,100 medals**. Estimated coverage is displayed as its own column; the visible row progression starts at 3.0% (level 0), 5.5% (level 1), and 8.0% (level 2), then rises to 59.4% at the displayed maximum row. These are MyTower table outputs; the page excerpt does not describe the coverage algorithm.
+
+### Thunder Bot — Standard
+
+| Track | Maximum level | Maximum value | Total medals shown |
+|---|---:|---:|---:|
+| Duration | 20 | 15.0 s | 9,600 |
+| Cooldown | 15 | 75.0 s | 5,700 |
+| Linger | 20 | 80% | 9,600 |
+| Range | 15 | 70 m | 5,700 |
+
+The page's displayed combined total is **30,600 medals**. Estimated coverage starts at 9.3% (level 0), 13.1% (level 1), and 16.9% (level 2), then reaches 73.2% at the last row where the page still displays coverage (level 15). Higher Linger levels remain visible while the coverage cells are not displayed.
+
+### Plus mode status
+
+The selector exposes Standard and Plus, but the indexed capture returned the Standard table. No Plus numeric rows, maximums, or costs are transcribed in this section. Do not assume Plus shares Standard track limits, cost progressions, or coverage calculations.
+
+Sources:
+- https://mytower.app/bots/Golden%20Bot
+- https://mytower.app/bots/Thunder%20Bot
