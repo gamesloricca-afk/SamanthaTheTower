@@ -86,3 +86,17 @@ Sources:
 Source: https://mytower.app/cards/wave-accelerator
 
 This page shows a shared copy/gem progression with Intro Sprint, but the value progression and Mastery are card-specific. Continue to store each card's own table rather than infer its effect from rarity or star.
+
+
+## Card interactions explicitly described by Ultimate Weapons Help
+
+Source: https://mytower.app/help/ultimate-weapons (inspected 2026-12-05).
+
+| Card / Mastery interaction | Help-described UW effect | Boundary |
+|---|---|---|
+| Ultimate Crit | Each eligible hit has the card's chance (Help gives 1%–3%) to be multiplied by Tower Crit Factor. For Chain Lightning, it rolls once per cast and applies to every bolt in that cast. | Help flags a Known Bugs note for Chain Lightning Ultimate Crit Mastery; do not infer the bug's current status |
+| Super Tower + Super Tower Bonus lab | While active, multiplies five UW Damage stats and Spotlight Bonus by 35% of the card value, increased by 3% per Super Tower Bonus lab level. Spotlight can make the effect apply again to a UW hit on a lit enemy; Chain Lightning has additional stated multiplicative interactions. | Help statement; keep the described scopes separate |
+| Area of Effect | Multiplies Smart Missile, Inner Land Mine, and Poison Swamp damage. Its Mastery also widens Smart Missile blast and Inner Mine blast radius. | Do not generalize to all UW damage |
+| Intro Sprint | During Golden Combo payout, the coin lump is not paid during Intro Sprint, but the cash lump is. | This is a specific UW Plus interaction, not a complete Intro Sprint specification |
+
+These interactions are cross-references only. The current card detail samples do not establish the complete star values, mastery values, or all card effects for these cards. Keep card-specific progression data in this file and the Help-derived interaction wording attributed to the Help article.
