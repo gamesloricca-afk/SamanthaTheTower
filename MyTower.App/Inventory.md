@@ -93,7 +93,7 @@ The card route family is confirmed, but these examples are not a complete card l
 | /uws/unlocks | Positional UW unlock stone costs | Indexed table inspected |
 | /uws/Chrono%20Field | Duration, Slow %, Cooldown table | Indexed table inspected |
 | /uws/Poison%20Swamp | Damage, Duration, Cooldown table | Indexed table inspected |
-| /help/ultimate-weapons | UW mechanics, timers, formulas, Plus, simulator | Help article inspected in depth |
+| /help/ultimate-weapons | Ultimate Weapon reference | 100 structured numeric field entries indexed in UltimateWeapons.md: 45 unlock/Plus price cells, 45 weapon-mechanics cells, and 10 global operational entries |
 
 The nine-UW route family is established, but individual upgrade and Plus tables for all weapons have not been enumerated.
 
