@@ -270,3 +270,29 @@ Selected examples:
 Source: https://mytower.app/data/battle-conditions?tab=tournament-heat
 
 Important source note: the page explicitly reports that only the Battle Condition Reduction lab shortens Ranged Ultimate silence; Ranged Ultimate reduction lab currently has no effect (bug reported). Treat this as a MyTower page note at inspection time, not an independently verified game-code fact.
+
+
+## Enemy and Battle Condition interactions referenced by Ultimate Weapons Help
+
+Source: https://mytower.app/help/ultimate-weapons (inspected 2026-12-05).
+
+The UW Help article contains enemy-specific exceptions that should be cross-referenced with the relevant enemy and Battle Condition data rather than folded into generic UW formulas.
+
+### Enemy interaction index
+
+- **Armored Enemies:** Help says armor blocks Smite hits and prevents Smart Missile, Inner Land Mine, and Poison Swamp hits from critting an enemy that still has armor.
+- **Saboteur:** Each landed attack removes one level from the first upgrade of an owned UW (including switched-off weapons); at zero, it disables that weapon while its cooldown continues. Removed levels return when the Saboteur dies or leaves.
+- **Commanders and Overcharge:** Help says both receive half Chrono Field slow. Overcharge is also listed among enemies that Black Hole cannot catch.
+- **Ranged enemies:** Ranged enemies caught in Black Hole can still shoot unless the corresponding disable-Ranged-Enemies lab is researched. A ranged enemy that stops short of the Inner Land Mine ring does not trigger a mine.
+- **Bosses, Vampires, Scatters, Rays, Saboteurs, Commanders, and Overcharge:** Listed as not caught by Black Hole. Tanks, Fast, and Ranged enemies are also not caught while their Ultimate is active. Protectors can be caught.
+- **Protector:** Help says Protectors can be caught by Black Hole, while Chrono Loop does not move enemies under a Protector shield.
+- **Fleet leaders:** Inner Mine Stun duration is stated to be half for fleet leaders.
+- **Elites:** Death Wave Cells Bonus applies to cells from tagged elite kills.
+
+### Battle Condition interactions
+
+- **Ultimate Weapon Durations:** Help says this condition shortens Golden Tower, Black Hole, Chrono Field, and Poison Swamp duration, with minimums of 15 s, 15 s, 5 s, and 2 s respectively. Duration is fixed when an activation begins. The condition does not shorten Death Wave.
+- **Armored Enemies:** See the armor-specific hit and crit restrictions above.
+- **Ranged Ultimate:** Help's Black Hole and Chrono Field descriptions include Ranged enemies/Ultimate-specific behavior, but the exact BC level table is a separate Data-page source and should not be inferred from these Help statements.
+
+These are Help-derived cross-references, not a replacement for the Battle Conditions tables. Preserve the enemy class, condition, and exception context; do not flatten them into universal enemy properties.
