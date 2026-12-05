@@ -234,3 +234,31 @@ The inspected default snapshot reports start damage 90 at D0 with Plus locked, a
 Source: https://mytower.app/paths/ilm-plus
 
 The page demonstrates that at least one UW Plus path is a scenario model with explicit burst assumptions and ROI output. It must not be conflated with the general Lab Damage greedy research path.
+
+## Path page recheck — additional visible state and controls
+
+Rechecked on 2026-12-05:
+- https://mytower.app/paths/lab-damage
+- https://mytower.app/paths/lab-ehp
+- https://mytower.app/paths/stone-ehp
+- https://mytower.app/paths/ilm-plus
+
+### Lab Damage Path — visible build snapshot
+
+The indexed result shows a scenario of Farm, T17, target Overcharge, with enemy stats off, 120 FPS, and final game speed ×2.5. It displays a starting Damage/proc DPS value, a build snapshot, Workshop state, counted perks, Relics + Vault, Dissonance bonuses, Lab Speed, Lab Coin Discount, lab-speed relics, and gold boxes.
+
+The visible damage multiplier breakdown includes Base hit, Shock, Spotlight, Bots, Super Tower, Target bonuses, and Smite. The page separates upgrades the path may buy under Evaluated upgrades from parts of the build it reads but never buys. The displayed values are one indexed build snapshot, not default constants for every player.
+
+The control surface includes Batch/Budget run modes and a configurable number of steps/runs. The path only produces its ranked result after Run; an uncomputed page snapshot must not be represented as a completed recommendation.
+
+### EHP path interpretation
+
+The indexed Lab EHP and Stone EHP pages both label their output as a heuristic starting point, not advice or the answer. Their displayed defensive summaries include Max Tower HP, damage reduction, enemy modifier, and Total EHP. Locked/not-owned and unanalyzed inputs are surfaced explicitly, including missing modules/cards/UWs and labs requiring enemy stats.
+
+For Stone EHP, visible stone-lever dependencies include Armor, Generator, and Core assist module effects; Health and Extra Defense Masteries; UW unlocks and UW+; relics; and Vault. Do not treat a locked lever as a zero-value evaluated purchase.
+
+### ILM+ path snapshot boundary
+
+The visible ILM+ page snapshot reports a 500-stone unlock, a 50-step plan totaling 39.89K stones, a modeled burst multiplier ×10,087.2 across 9 mines, and final damage 92.99M. These values belong to the page's displayed scenario and must not be copied as general upgrade prices or universal damage values.
+
+Sources: the four route URLs above. These are page snapshots and declared UI behavior; they do not independently validate game mechanics.
