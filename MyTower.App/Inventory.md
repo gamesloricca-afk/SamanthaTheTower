@@ -81,6 +81,17 @@ The listed upgrade/enhancement pages are sample routes only, not a complete rout
 | /data/elite-spawns | Single/double elite spawn thresholds and tier cell ranges | Indexed table inspected |
 | /data/battle-conditions?tab=tournament-heat | Tournament Heat battle-condition values by heat/level | Indexed table inspected |
 
+### Vault
+
+| Page / route | Harmony category | Status |
+|---|---|---|
+| /vault/Life%20Saving%20Ordering | Cards | Indexed node inspected |
+| /vault/Damage%20Cap%20Slider | Gameplay | Indexed node inspected |
+| /vault/Workshop%20Orb%20Adjuster | Workshop | Indexed node inspected |
+| /vault/Guardian%20Respec%20Discount | Guardian | Indexed node inspected |
+
+The four examples establish that Vault nodes are individual pages grouped by Harmony category and that key cost/remaining-key tables vary by node. They do not establish a complete Vault catalogue.
+
 ### Bots
 
 | Page / route | Function | Status |
@@ -180,7 +191,7 @@ These are discovery leads only. They do not establish current route names, curre
 5. Enumerate all card detail pages and their Mastery tables; enumerate all UW and UW+ detail pages and cost tables.
 6. Enumerate complete Data pages for enemies, fleets, battle conditions, milestones, unlocks, modules, bots, relics, Vault, and perks.
 7. Inspect every Tools calculator and visualizer directly, recording inputs, outputs, formulas, rounding, and edge cases.
-8. Enumerate all Path routes, including Bot, Module, Workshop, UW Plus, and Spotlight Coverage.
+8. Enumerate all Path routes, including Bot, Module, Workshop, UW Plus, Spotlight Coverage, and the Stone EHP path.
 9. Enumerate the Help article index beyond Ultimate Weapons.
 10. Inspect Changelog, Privacy, and Terms directly.
 11. Record whether each route is dynamic, account-gated, save-dependent, or query/tab-dependent.
