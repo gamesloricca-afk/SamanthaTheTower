@@ -100,3 +100,28 @@ Source: https://mytower.app/help/ultimate-weapons (inspected 2026-12-05).
 | Intro Sprint | During Golden Combo payout, the coin lump is not paid during Intro Sprint, but the cash lump is. | This is a specific UW Plus interaction, not a complete Intro Sprint specification |
 
 These interactions are cross-references only. The current card detail samples do not establish the complete star values, mastery values, or all card effects for these cards. Keep card-specific progression data in this file and the Help-derived interaction wording attributed to the Help article.
+
+## Berserker — Mastery progression detail
+
+**Source:** https://mytower.app/cards/berserker (indexed page snapshot, 2026-12-05).
+
+- Rarity: Epic.
+- Mastery cost shown: 750 stones.
+- Card effect wording: increases damage by a multiple of total damage absorbed during the round, with a displayed cap of ×8 tower damage.
+- Mastery name: **Viking Funeral**.
+- The page describes the Mastery as increasing the damage cap from Berserk to ×500 for a limited time after Death Defy.
+
+| Mastery level | Displayed value |
+|---:|---:|
+| 0 | 30 |
+| 1 | 60 |
+| 2 | 90 |
+| 3 | 120 |
+| 4 | 150 |
+| 5 | 180 |
+| 6 | 210 |
+| 7 | 240 |
+| 8 | 270 |
+| 9 | 300 |
+
+Keep the Mastery table distinct from the ordinary Berserker card star values. The indexed page does not establish the duration of the post-Death-Defy window in this excerpt, so no duration is added here. This is MyTower page content, not independent game verification.
