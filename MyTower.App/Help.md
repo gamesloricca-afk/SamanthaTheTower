@@ -97,7 +97,7 @@ These values are source statements from MyTower Help, not independent verificati
 - Damage begins at ×2; Bolts range 1–5; Chance ranges 5%–27.5% before other additions, capped at 100%.
 - Light Speed Shots changes hit rolls: all hits on an enemy in one frame roll together and can cast at most once in that frame.
 - Smite (Plus) gives each bolt another chance roll; a successful hit deals 0.05%–0.60% of a normal enemy's wave health by Plus level. An enemy can take at most 100 Smite hits in its life.
-- Chain Thunder lab damage reduction is described as `5/3 × (Chain Lightning + Smite damage taken / max health)`, capped by lab level: 3% per level, 90% at level 30, reached at 54% of health.
+- Chain Thunder lab damage reduction is described as `(5/3) × ((Chain Lightning damage + Smite damage taken) / max health)`, capped by lab level: 3% per level, 90% at level 30, reached at 54% of health.
 
 ### Smart Missiles
 
