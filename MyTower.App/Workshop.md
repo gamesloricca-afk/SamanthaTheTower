@@ -750,3 +750,124 @@ The original route-coverage figures (15/48 base and 5/18 enhancements) describe 
 5. No missing values have been interpolated, no formulas have been inferred from a few rows, and no GRE metadata has been promoted to proof of numeric gameplay behavior.
 
 **Current status: PARTIALLY RECONCILED — NOT COMPLETE.** This document remains the active Workshop comparison record. Further work should continue by completing the missing MyTower route captures and full Enhancement tables, then reconciling each numeric row against version-pinned SDK/Tower Hub data.
+
+
+## Complete catalogue crosswalk — MyTower route coverage vs SDK raw catalogue — 2026-12-06
+
+This section closes the catalogue-inventory gap left by the representative comparison. It uses the 48 keys in the pinned SDK raw `table.json` as the comparison universe, then marks whether a corresponding MyTower individual route and evidence are present in this document. **SDK presence is not MyTower verification.** A row marked “not captured” must remain unverified on the MyTower side.
+
+### 1. Attack catalogue — 17 SDK tables
+
+| SDK table / upgrade | SDK max purchases | MyTower route evidence in this file |
+|---|---:|---|
+| Damage | 6,000 | NOT CAPTURED |
+| Attack Speed | 99 | CAPTURED — opening rows and cap |
+| Critical Chance | 79 | CAPTURED — opening rows and cap |
+| Critical Factor | 150 | NOT CAPTURED |
+| Range | 79 | NOT CAPTURED |
+| Damage / Meter | 200 | NOT CAPTURED |
+| Multishot Chance | 99 | CAPTURED — levels 0–11 and cap |
+| Multishot Targets | 7 | NOT CAPTURED |
+| Rapid Fire Chance | 85 | NOT CAPTURED |
+| Rapid Fire Duration | 99 | NOT CAPTURED |
+| Bounce Shot Chance | 85 | NOT CAPTURED |
+| Bounce Shot Targets | 7 | NOT CAPTURED |
+| Bounce Shot Range | 60 | NOT CAPTURED |
+| Super Crit Chance | 100 | NOT CAPTURED |
+| Super Crit Mult | 120 | NOT CAPTURED |
+| Rend Armor Chance | 299 | NOT CAPTURED |
+| Rend Armor Mult | 299 | CAPTURED — cap and selected cost/value observations |
+
+### 2. Defense catalogue — 17 SDK tables
+
+| SDK table / upgrade | SDK max purchases | MyTower route evidence in this file |
+|---|---:|---|
+| Health | 6,000 | CAPTURED — opening rows and explicit cap |
+| Health Regen | 6,000 | CAPTURED — levels 0–12 and explicit cap |
+| Defense Percent | 99 | NOT CAPTURED |
+| Defense Absolute | 5,000 | CAPTURED — opening rows and cap |
+| Thorns | 99 | CAPTURED — opening rows and cap |
+| Lifesteal | 80 | CAPTURED — opening rows and cap |
+| Knockback Chance | 80 | NOT CAPTURED |
+| Knockback Force | 40 | NOT CAPTURED |
+| Orb Speed | 38 | NOT CAPTURED |
+| Orbs | 4 | NOT CAPTURED |
+| Shockwave Size | 35 | NOT CAPTURED |
+| Shockwave Frequency | 40 | NOT CAPTURED |
+| Land Mine Chance | 50 | NOT CAPTURED |
+| Land Mine Damage | 200 | CAPTURED — levels 0–12 and cap |
+| Land Mine Radius | 50 | NOT CAPTURED |
+| Wall Health | 1,800 | NOT CAPTURED |
+| Wall Rebuild | 300 | NOT CAPTURED |
+
+### 3. Utility catalogue — 13 SDK tables
+
+| SDK table / upgrade | SDK max purchases | MyTower route evidence in this file |
+|---|---:|---|
+| Cash Bonus | 149 | NOT CAPTURED |
+| Cash / Wave | 149 | NOT CAPTURED — route identified in Inventory.md, but no numeric page capture in this file |
+| Coins / Kill Bonus | 149 | CAPTURED — selected rows and cap |
+| Coins / Wave | 149 | NOT CAPTURED |
+| Free Attack Upgrade | 99 | NOT CAPTURED |
+| Free Defense Upgrade | 99 | NOT CAPTURED |
+| Free Utility Upgrade | 99 | CAPTURED — indexed levels 0–99 and total schedule |
+| Interest / Wave | 99 | NOT CAPTURED |
+| Recovery Amount | 300 | CAPTURED — opening rows and cap |
+| Max Recovery | 500 | CAPTURED — opening rows and cap |
+| Package Chance | 60 | NOT CAPTURED |
+| Enemy Attack Level Skip | 699 | NOT CAPTURED |
+| Enemy Health Level Skip | 699 | CAPTURED — route/control evidence; no complete MyTower numeric schedule |
+
+### 4. SDK raw-only table
+
+| SDK raw key | SDK max purchases | MyTower route evidence | Interpretation |
+|---|---:|---|---|
+| Death Defy | 75 | NOT CAPTURED in the Workshop route inventory | Present in the raw SDK table, but absent from the SDK's 47-entry public Workshop progress-definition mapping inspected at this commit. Do not infer that the in-game upgrade or MyTower route is absent. |
+
+**Count reconciliation:** 17 Attack + 17 Defense + 13 Utility = 47 category-mapped Workshop definitions. The raw SDK JSON contains 48 keys because it additionally contains Death Defy. The 15 MyTower base routes captured in this document therefore leave 32 category-mapped routes without MyTower evidence, plus the raw-only Death Defy entry: 33 items not captured in this document.
+
+SDK caps above are the maximum zero-based row indices in `src/data/workshop/table.json`; each array includes its base row at index 0. Thus, for example, max index 99 means 99 purchases and 100 rows. The cap list is a catalogue crosswalk, not a claim that the MyTower page shows the same cap.
+
+### 5. Enhancement route crosswalk — 18 catalogue entries
+
+| Enhancement | Newer Tower Hub v29.0.5 / SDK auxiliary JSON cap | MyTower route evidence in this file |
+|---|---:|---|
+| Damage + | 600 | NOT CAPTURED |
+| Rend Armor + | 600 | NOT CAPTURED |
+| Critical Factor + | 600 | NOT CAPTURED |
+| Damage / Meter + | 600 | NOT CAPTURED |
+| Super Crit Mult + | 600 | NOT CAPTURED |
+| Attack Speed + | 100 | NOT CAPTURED |
+| Health + | 600 | CAPTURED — cap and costs through level 21 |
+| Health Regen + | 600 | NOT CAPTURED |
+| Defense Absolute + | 600 | NOT CAPTURED |
+| Land Mine Damage + | 600 | NOT CAPTURED |
+| Wall Health + | 600 | NOT CAPTURED |
+| Orb Size | 250 | NOT CAPTURED |
+| Cash Bonus + | 600 | CAPTURED — visible value progression and total-cost snapshot |
+| Coin Bonus + | 300 | CAPTURED — opening levels/costs and cap |
+| Cells / Kill Bonus + | 300 | NOT CAPTURED |
+| Free Upgrades + | 150 | CAPTURED — cap and opening rows |
+| Recovery Package + | 600 | NOT CAPTURED |
+| Enemy Level Skip + | 60 | CAPTURED — route and opening levels 1–3; later level 22 surfaced |
+
+The five captured Enhancement routes are Health +, Cash Bonus +, Coin Bonus +, Free Upgrades + and Enemy Level Skip +. The remaining thirteen are catalogue entries only in this file; no MyTower numeric page evidence is asserted for them.
+
+The cap column in this Enhancement crosswalk deliberately uses the newer Tower Hub v29.0.5 indexed family and SDK auxiliary JSON for inventory comparison. It does **not** replace the older SDK 0.14.1 runtime/test caps documented in section 4 of the audit consolidation above. The runtime-vs-auxiliary conflict remains open.
+
+### 6. Evidence and completion rules for the next pass
+
+For each route still marked NOT CAPTURED, a later update should add evidence only after a MyTower page or indexed page capture establishes at least the route identity and visible data. For a numeric comparison, capture the same fields from each source:
+
+1. Base value and level-1 value;
+2. Per-level coin cost and cash cost, where MyTower exposes both;
+3. Cumulative costs at identical level checkpoints;
+4. Maximum purchasable level and whether the displayed row is a base row or a purchase row;
+5. Applicable lab/vault discount state and current progress context;
+6. Source retrieval type (direct page body vs indexed text) and date.
+
+For Enhancements, additionally capture the exact cap, level-1 and checkpoint costs, displayed multiplier, and lab/vault reduction context. Do not fill missing levels by interpolation or infer a formula from selected checkpoints.
+
+**Updated route inventory status:** 15/48 base routes and 5/18 Enhancement routes have MyTower evidence recorded in this file. Numeric-table completeness is lower than route coverage: route capture alone does not mean the full level schedule has been reconciled.
+
+**Status remains: PARTIALLY RECONCILED — NOT COMPLETE.**
