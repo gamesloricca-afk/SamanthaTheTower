@@ -1,287 +1,210 @@
 # MyTower.app — Page and Feature Inventory
 
 **Inspection date:** 2026-12-05  
-**Scope:** Publicly discoverable MyTower.app routes and features surfaced by direct page indexing, MyTower's own navigation/help, and clearly marked community discovery.  
-**Status:** Expanded but not exhaustive. The app is heavily interactive/dynamic; the search index did not expose a complete route manifest or readable category index pages. No route should be marked fully reviewed solely because it appears in this inventory.
+**Scope:** Publicly discoverable MyTower.app routes and features surfaced by MyTower navigation, indexed individual pages, Help content, and clearly marked community discovery.  
+**Status:** Broad inventory; not certified exhaustive. The Data, Tools, and Paths landing pages returned no readable lines, and no complete route manifest was recovered.
 
 ## 1. Top-level navigation
 
-| Section | Purpose stated by MyTower | Route |
+| Section | Purpose stated by MyTower | Route | Inspection |
+|---|---|---|---|
+| Home | Entry points; load save or enter build | / | Inspected |
+| Data | Upgrade costs/graphs, unlocks, spawns, milestones, game data | /data | URL reachable; no readable page text |
+| Tools | Calculators, planners, visualizers | /tools | URL reachable; no readable page text |
+| Paths | Ranked paths for Labs, Stones, Bots, Modules, Workshop | /paths | URL reachable; no readable page text |
+| Farm | Cross-run farming tracker | /farm | Inspected |
+| Profile | Optional public build/profile | /me | Inspected |
+
+## 2. Individual routes surfaced
+
+### Data tables and reference pages
+
+| Route | Function | Status |
 |---|---|---|
-| Home | Overview and entry points | https://mytower.app/ |
-| Data | Upgrade costs/graphs, unlocks, spawns, milestones, game data | https://mytower.app/data |
-| Tools | Calculators, planners, visualizers | https://mytower.app/tools |
-| Paths | Ranked upgrade paths for Labs, Stones, Bots, Modules, Workshop | https://mytower.app/paths |
-| Farm | Cross-run farming tracker | https://mytower.app/farm |
-| Profile | Optional public build/profile | https://mytower.app/me |
+| /data/elite-spawns | Single/double elite spawn thresholds, tier cell ranges | Indexed table inspected |
+| /data/battle-conditions?tab=tournament-heat | Tournament Heat BC values | Indexed table inspected |
 
-The /data, /tools, and /paths category pages were reachable as URLs but did not return readable lines in the browser inspection. Their child routes are therefore enumerated from indexed individual pages and Help references, not a complete live menu scrape.
+The indexed Data category landing page did not expose the complete list of data tables. MyTower Help and paths refer to enemy health, enemy stats, unlocks, milestones, and other tables, but their complete individual routes were not recovered.
 
-## 2. Individual routes directly surfaced
+### Workshop upgrades
 
-### Data and upgrade tables
-
-| Page / route | Type | Status |
+| Route | Family | Status |
 |---|---|---|
-| /data/battle-conditions?tab=tournament-heat | Battle Condition values, Tournament Heat tab | Indexed page content inspected |
-| /data/elite-spawns | Elite spawn thresholds, tier/cell table | Indexed page content inspected |
-| /workshop/upgrade/utility/Max%20Recovery | Workshop upgrade table | Indexed page content inspected |
-| /workshop/upgrade/utility/Recovery%20Amount | Workshop upgrade table | Indexed page content inspected |
-| /workshop/upgrade/utility/Free%20Utility%20Upgrade | Workshop upgrade table | Indexed page content inspected |
-| /workshop/upgrade/defense/Land%20Mine%20Damage | Workshop upgrade table | Indexed page content inspected |
-| /workshop/enhancement/utility/Free%20Upgrades%20%2B | Workshop Enhancement table | Indexed page content inspected |
-| /labs/Enemy%20Health%20Level%20Skip | Lab table | Identified; partial initial inspection |
-| /labs/Swamp%20Rend%20-%20Additional%20Enemies | Lab table | Indexed page identified |
-| /labs/Auto%20Pick%20Perks | Lab table | Indexed page identified |
-| /labs/Free%20Upgrades%20Mastery | Lab table | Indexed page content inspected |
-| /labs/Flame%20Bot%20-%20Burn%20Stack | Lab table | Indexed page content inspected |
-| /labs/Spotlight%20Coin%20Bonus | Lab table | Indexed page content inspected |
-| /labs/Energy%20Shield%20Extra%20Hit | Lab table | Indexed page content inspected |
+| /workshop/upgrade/attack/Attack%20Speed | Attack | Indexed table inspected |
+| /workshop/upgrade/attack/Critical%20Chance | Attack | Indexed table inspected |
+| /workshop/upgrade/defense/Health | Defense | Indexed table inspected; page cap 6,000 |
+| /workshop/upgrade/defense/Health%20Regen | Defense | Indexed table inspected |
+| /workshop/upgrade/defense/Defense%20Absolute | Defense | Indexed table inspected |
+| /workshop/upgrade/defense/Land%20Mine%20Damage | Defense | Indexed route identified |
+| /workshop/upgrade/utility/Recovery%20Amount | Utility | Indexed table inspected |
+| /workshop/upgrade/utility/Max%20Recovery | Utility | Indexed table inspected |
+| /workshop/upgrade/utility/Enemy%20Health%20Level%20Skip | Utility | Indexed table inspected |
+| /workshop/upgrade/utility/Coins%20%2F%20Kill%20Bonus | Utility | Indexed table inspected |
+| /workshop/upgrade/utility/Free%20Utility%20Upgrade | Utility | Indexed table inspected |
+| /workshop/upgrade/utility/Cash%20%2F%20Wave | Utility | Indexed route identified |
 
-### Cards and Ultimate Weapons
+### Workshop Enhancements
 
-| Page / route | Function | Status |
+| Route | Family | Status |
 |---|---|---|
-| /cards/critical-chance | Card details, rarity, star levels, copies/gems, Mastery | Indexed page content inspected |
-| /cards/intro-sprint | Card details and Mastery | Indexed page content inspected |
-| /cards/berserker | Card details and Mastery | Indexed page content inspected |
-| /cards/health-regen | Card details and Mastery | Indexed page content inspected |
-| /cards/land-mine-stun | Card details and Mastery | Indexed page content inspected |
-| /uws/unlocks | Positional Ultimate Weapon unlock stone costs | Indexed page content inspected |
-| /uws/Chrono%20Field | UW upgrade table: Duration, Slow %, Cooldown | Indexed page content inspected |
-| /uws/Poison%20Swamp | UW upgrade table: Damage, Duration, Cooldown | Indexed page content inspected |
-
-The `/cards/` and `/uws/` route families are now established. The examples above are not a complete card or UW inventory; each item requires separate enumeration.
+| /workshop/enhancement/defense/Health%20%2B | Defense | Indexed table inspected |
+| /workshop/enhancement/utility/Coin%20Bonus%20%2B | Utility | Indexed table inspected |
+| /workshop/enhancement/utility/Cash%20Bonus%20%2B | Utility | Indexed table inspected |
+| /workshop/enhancement/utility/Free%20Upgrades%20%2B | Utility | Indexed table inspected |
 
 ### Labs and Masteries
 
-| Page / route | Function | Status |
+| Route | Type | Status |
 |---|---|---|
-| /labs/Ban%20Perks | Lab table and cost/time/gem progression | Indexed page inspected |
-| /labs/Perk%20Option%20Quantity | Lab table and cost/time/gem progression | Indexed page inspected |
-| /labs/Auto%20Pick%20Perks | Lab table and cost/time/gem progression | Indexed page inspected |
-| /labs/Flame%20Bot%20-%20Burn%20Stack | Bot lab table | Indexed page inspected |
-| /labs/Thunder%20Bot%20-%20Linger%20Time | Bot lab table | Indexed page inspected |
-| /labs/Spotlight%20Coin%20Bonus | UW lab table | Indexed page inspected |
-| /labs/Energy%20Shield%20Extra%20Hit | Lab table | Indexed page inspected |
-| /labs/More%20Round%20Stats | Lab table | Indexed page inspected |
-| /labs/Berserker%20Mastery | Card Mastery table | Indexed page inspected |
-| /labs/Energy%20Net%20Mastery | Card Mastery table | Indexed page inspected |
-| /labs/Free%20Upgrades%20Mastery | Card Mastery table | Indexed page inspected |
+| /labs/Ban%20Perks | Lab | Indexed table inspected |
+| /labs/Perk%20Option%20Quantity | Lab | Indexed table inspected |
+| /labs/Auto%20Pick%20Perks | Lab | Indexed table inspected |
+| /labs/Flame%20Bot%20-%20Burn%20Stack | Bot lab | Indexed table inspected |
+| /labs/Thunder%20Bot%20-%20Linger%20Time | Bot lab | Indexed table inspected |
+| /labs/Spotlight%20Coin%20Bonus | UW lab | Indexed table inspected |
+| /labs/Energy%20Shield%20Extra%20Hit | Lab | Indexed table inspected |
+| /labs/More%20Round%20Stats | Lab | Indexed table inspected |
+| /labs/Berserker%20Mastery | Card Mastery | Indexed table inspected |
+| /labs/Energy%20Net%20Mastery | Card Mastery | Indexed table inspected |
+| /labs/Free%20Upgrades%20Mastery | Card Mastery | Indexed table inspected |
+| /labs/Enemy%20Health%20Level%20Skip | Lab | Identified; partial initial inspection |
+| /labs/Swamp%20Rend%20-%20Additional%20Enemies | Lab | Indexed route identified |
 
-### Workshop and Workshop Enhancements
+### Cards
 
-| Page / route | Function | Status |
+| Route | Function | Status |
 |---|---|---|
-| /workshop/upgrade/attack/Attack%20Speed | Attack upgrade values, coin/cash costs | Indexed page content inspected |
-| /workshop/upgrade/attack/Critical%20Chance | Attack upgrade values, coin/cash costs | Indexed page content inspected |
-| /workshop/upgrade/defense/Health | Defense upgrade values, coin/cash costs; level ceiling 6,000 | Indexed page content inspected |
-| /workshop/upgrade/defense/Health%20Regen | Defense upgrade values, coin/cash costs | Indexed page content inspected |
-| /workshop/upgrade/defense/Defense%20Absolute | Defense upgrade values, coin/cash costs | Indexed page content inspected |
-| /workshop/upgrade/utility/Recovery%20Amount | Utility upgrade values, coin/cash costs | Indexed page content inspected |
-| /workshop/upgrade/utility/Max%20Recovery | Utility upgrade values, coin/cash costs | Indexed page content inspected |
-| /workshop/upgrade/utility/Enemy%20Health%20Level%20Skip | Utility upgrade values, coin/cash costs | Indexed page content inspected |
-| /workshop/upgrade/utility/Coins%20%2F%20Kill%20Bonus | Utility upgrade values, coin/cash costs | Indexed page content inspected |
-| /workshop/upgrade/utility/Free%20Utility%20Upgrade | Utility upgrade values, coin/cash costs | Indexed page content inspected |
-| /workshop/enhancement/defense/Health%20%2B | Enhancement multiplier and coin table | Indexed page content inspected |
-| /workshop/enhancement/utility/Coin%20Bonus%20%2B | Enhancement multiplier and coin table | Indexed page content inspected |
-| /workshop/enhancement/utility/Cash%20Bonus%20%2B | Enhancement multiplier and coin table | Indexed page content inspected |
-| /workshop/enhancement/utility/Free%20Upgrades%20%2B | Enhancement multiplier and coin table | Indexed page content inspected |
+| /cards/critical-chance | Card rarity, stars, copies/gems, Mastery | Indexed page inspected |
+| /cards/intro-sprint | Card effect, stars, copies/gems, Mastery | Indexed page inspected |
+| /cards/berserker | Card effect, rarity, Mastery | Indexed page inspected |
+| /cards/health-regen | Card effect, rarity, Mastery | Indexed page inspected |
+| /cards/land-mine-stun | Card effect, rarity, Mastery | Indexed page inspected |
+| /cards/wave-accelerator | Card effect, stars, copies/gems, Mastery | Indexed page inspected |
 
-The listed upgrade/enhancement pages are sample routes only, not a complete route catalogue.
+The card route family is confirmed, but these examples are not a complete card list.
 
-### Data reference pages
+### Ultimate Weapons
 
-| Page / route | Function | Status |
+| Route | Function | Status |
 |---|---|---|
-| /data/elite-spawns | Single/double elite spawn thresholds and tier cell ranges | Indexed table inspected |
-| /data/battle-conditions?tab=tournament-heat | Tournament Heat battle-condition values by heat/level | Indexed table inspected |
+| /uws/unlocks | Positional UW unlock stone costs | Indexed table inspected |
+| /uws/Chrono%20Field | Duration, Slow %, Cooldown table | Indexed table inspected |
+| /uws/Poison%20Swamp | Damage, Duration, Cooldown table | Indexed table inspected |
+| /help/ultimate-weapons | UW mechanics, timers, formulas, Plus, simulator | Help article inspected in depth |
 
-### Modules and Relics
+The nine-UW route family is established, but individual upgrade and Plus tables for all weapons have not been enumerated.
 
-| Topic | Evidence | Status |
+### Bots
+
+| Route | Function | Status |
 |---|---|---|
-| Modules | UW Help names Dimension Core, Tactical Barrage, Harmony Conductor, Om Chip, Galaxy Compressor, Multiverse Nexus, Space Displacer, Magnetic Hook; path/tools read module substats | Interaction references documented; full catalogue unavailable |
-| Relics | Lab Damage/Lab EHP show attack/defense relic groups; UW Help describes Ultimate Damage relic multiplier | Stat groupings documented; full catalogue unavailable |
+| /bots/Golden%20Bot | Standard/Plus upgrade table, medal costs, coverage | Indexed table inspected |
+| /bots/Thunder%20Bot | Standard/Plus upgrade table, medal costs, coverage | Indexed table inspected |
+
+Only these two Bot detail pages were directly surfaced in this pass. Other Bot pages and Plus tables remain open.
 
 ### Vault
 
-| Page / route | Harmony category | Status |
+| Route | Harmony category | Status |
 |---|---|---|
 | /vault/Life%20Saving%20Ordering | Cards | Indexed node inspected |
 | /vault/Damage%20Cap%20Slider | Gameplay | Indexed node inspected |
 | /vault/Workshop%20Orb%20Adjuster | Workshop | Indexed node inspected |
 | /vault/Guardian%20Respec%20Discount | Guardian | Indexed node inspected |
 
-The four examples establish that Vault nodes are individual pages grouped by Harmony category and that key cost/remaining-key tables vary by node. They do not establish a complete Vault catalogue.
+Vault node pages expose level/key-cost tables, but the full node index and categories were not recovered.
 
-### Cards — additional page
+### Tools and simulators
 
-| Page / route | Function | Status |
+| Route/name | Function | Status |
 |---|---|---|
-| /cards/wave-accelerator | Card star values, copies/gems, Mastery table | Indexed page content inspected |
-
-
-| Page / route | Function | Status |
-|---|---|---|
-| /bots/Golden%20Bot | Golden Bot Standard/Plus upgrade table | Indexed page content inspected |
-| /bots/Thunder%20Bot | Thunder Bot Standard/Plus upgrade table | Indexed page content inspected |
-
-Bot page tables expose multiple stat tracks, medal costs, cumulative/remaining medals, and estimated coverage. Only these two Bot pages were directly identified in this pass; other Bot pages remain to be enumerated.
-
-### Tools
-
-| Page / route | Function | Status |
-|---|---|---|
-| /tools/gem-calculator | Gem Rush duration/cost calculator and Gold Box efficiency | Indexed page content inspected |
-| /tools/enemy-stats/advanced | Advanced enemy stats, save autofill, EHLS/EALS wave thresholds | Indexed page content inspected |
-| /tools/perk-monte-carlo | Monte Carlo simulation of perk selection | Indexed page content inspected |
-
-
-| Page / route | Function | Status |
-|---|---|---|
-| /tools/perk-monte-carlo | Monte Carlo simulation of perk selection | Indexed page content inspected |
-
-
-| Page / route | Function | Status |
-|---|---|---|
-| /tools/gem-calculator | Gem Rush duration/cost calculator | Indexed page content inspected |
-| /tools/enemy-stats/advanced?from=lab-ehp-path | Enemy Stats; Wave Thresholds and Stats | Indexed page content inspected |
-| Range Visualizer | Range/shockwave/Black Hole/ILM/enemy movement visualizer | Announced by community; route not established |
-| Lab Planner | Plan/chart labs | Announced by community; route not established |
-| UW Timing / Sync Visualizer | Weapon cycle synchronization | Named in MyTower Help; standalone route not established |
-| Perma view | Permanent uptime evaluation with Galaxy Compressor/MVN | Named in MyTower Help |
-| MVN Cooldown view | Shared cooldown calculator | Named in MyTower Help |
-| SM Damage Calculator | Smart Missile hit calculator | Named in MyTower Help |
-| Coverage | Weapon field coverage | Named in MyTower Help |
-| Golden Combo | Golden Tower Plus lump calculator | Named in MyTower Help |
-| Upgrade graph/visualizer | Per-level change visualization | Community announcement; Spotlight graph example |
+| /tools/gem-calculator | Gem Rush duration/cost and Gold Box efficiency | Indexed page inspected |
+| /tools/enemy-stats/advanced | Save autofill, Stats and Wave Thresholds, EHLS/EALS | Indexed page inspected |
+| /tools/perk-monte-carlo | Monte Carlo perk selection | Indexed page inspected |
+| UW Timing / Sync Visualizer | Weapon cycles and synchronization | Named in Help; standalone route not established |
+| Perma view | Perma uptime with Galaxy Compressor/MVN | Named in Help |
+| MVN Cooldown view | Shared cooldown calculator | Named in Help |
+| SM Damage Calculator | Smart Missile hit calculation | Named in Help |
+| Coverage | Weapon field coverage | Named in Help |
+| Golden Combo | Golden Tower Plus coin/cash lump | Named in Help |
+| Range Visualizer | Shockwave, Black Hole, ILM, enemy movement | Community announcement; current route not verified |
+| Lab Planner | Plan/chart labs | Community announcement; current route not verified |
 
 ### Paths
 
-| Page / route | Function | Status |
+| Route/name | Function | Status |
 |---|---|---|
-| /paths/lab-damage | Ranked lab path for damage objective | Indexed page content inspected |
-| /paths/lab-ehp | Ranked lab path for EHP objective | Indexed page content inspected |
-| /paths/stone-ehp | Stone path for EHP/defense levers | Indexed page content inspected |
-| /paths/ilm-plus | Inner Land Mines Plus burst path | Indexed page content inspected |
-| UW Plus Path | Ordering of UW Plus upgrades | Named in Help; route not established |
-| Spotlight Coverage Path | Orders Spotlight Angle/Quantity for coverage | Named in Help; route not established |
-| Bot paths | Advertised family | Individual routes not enumerated |
-| Module paths | Advertised family | Individual routes not enumerated |
-| Workshop paths | Advertised family | Individual routes not enumerated |
-| Other Lab/Stone paths | Advertised families | Individual routes not enumerated |
+| /paths/lab-damage | Ranked Lab Damage path | Indexed page inspected in depth |
+| /paths/lab-ehp | Ranked Lab EHP path | Indexed page inspected |
+| /paths/stone-ehp | Stone-lever EHP path | Indexed page inspected |
+| /paths/ilm-plus | ILM+ burst/ROI path | Indexed page inspected |
+| UW Plus Path | Order Plus upgrades | Named in Help; direct route not established |
+| Spotlight Coverage Path | Orders Spotlight Angle/Quantity | Named in Help; direct route not established |
+| Bot paths | Ranked Bot path family | Advertised on home; individual routes not enumerated |
+| Module paths | Ranked Module path family | Advertised on home; individual routes not enumerated |
+| Workshop paths | Ranked Workshop path family | Advertised on home; individual routes not enumerated |
+| Other Stone paths | Ranked Stone path family | Advertised on home; individual routes not enumerated |
 
-### Farm and Profile
+### Farm, Profile, and site information
 
-| Page / route | Function | Status |
+| Route | Function | Status |
 |---|---|---|
-| /farm | Cross-run tracker; import save/manual Battle Report | Indexed page content inspected |
-| /me | Profile configuration entry | Indexed page content inspected |
+| /farm | Import save/manual Battle Report, cross-run tracking | Indexed page inspected |
+| /me | Profile configuration entry | Indexed page inspected |
 | /me/profile | Profile setup/configuration | Identified in prior page inspection |
-| Profile comparison | Compare another shared profile with own tower | Community announcement; exact interface/schema not inspected |
-| Run sharing | Share a farming/tournament run | Community announcement; exact route/schema not inspected |
+| Profile comparison | Compare public profiles | Community announcement; interface/schema not inspected |
+| Run sharing | Share a Farm run | Community announcement; route/schema not inspected |
+| /about/info | Support, creator code, acknowledgements | Indexed page inspected |
+| /help | Help landing/library | URL known; article index not readable |
+| /changelog | Change history | Link on home; route content not accessible in this reader |
+| /privacy | Privacy information | Link on home; route content not accessible in this reader |
+| /terms | Terms and attribution | Link on home; route content not accessible in this reader |
 
-### Help and site information
+## 3. Modules and Relics — evidence without full catalogues
 
-| Page / route | Function | Status |
-|---|---|---|
-| /help | Help landing/library | URL known; full article index not readable |
-| /help/ultimate-weapons | UW mechanics, calculations, timers, simulator | Indexed article content reviewed in depth |
-| /about/info | Support, creator code, acknowledgements | Indexed page content inspected |
-| /changelog | Change history | Link surfaced on home page; entries not enumerated |
-| /privacy | Privacy information | Link surfaced on home page; content not inspected |
-| /terms | Terms and attribution | Link surfaced on home page; content not fully inspected |
+Modules explicitly named in Help include Dimension Core, Tactical Barrage, Harmony Conductor, Om Chip, Galaxy Compressor, Multiverse Nexus, Space Displacer, and Magnetic Hook. The path/tools pages also read module substats and equipped-module state. See Modules.md.
 
-## 3. Community discovery leads — not direct page verification
+Relic stat groupings visible in Lab Damage/Lab EHP include Tower Damage, Attack Speed, Critical Chance, Crit Factor, Super Crit Chance, Super Crit Mult, Ultimate Damage, Tower Health, and Defense %. UW Help describes Ultimate Damage relic multipliers. See Relics.md.
 
-A community announcement about MyTower additions reports:
+Neither the complete Module nor Relic catalogue was recovered.
+
+## 4. Community discovery leads — not direct page verification
+
+A community announcement reports:
 - Milestone page for tier progression unlocks
 - Fleet spawn/drop-rate tables
-- Elite spawn/drop tables
 - Lab Planner
 - Range Visualizer
 - Profile comparison
-- Farm metrics: module shards/hour and reroll shards/hour
+- Farm metrics for module shards/hour and reroll shards/hour
 - Run sharing
-- Per-level upgrade visualizations/graphs
+- Per-level upgrade graphs/visualizations
 
 Source: https://www.reddit.com/r/TheTowerGame/comments/1uyphf5/new_features_and_changes_to_mytowerapp/
 
-These are discovery leads only. They do not establish current route names, current availability, formulas, or complete data fields. Recheck the live MyTower app before relying on them.
+These are discovery leads only; they do not establish current route names, current availability, formulas, or complete data fields.
 
-## 4. Inventory gaps and next review targets
+## 5. Coverage gaps and closure criteria
 
-1. Obtain a complete route list from MyTower's own navigation or a public route manifest; sitemap.xml and robots.txt were not accessible through the current web reader.
-2. Enumerate every Workshop upgrade family and every upgrade route.
-3. Enumerate every Workshop Enhancement family and every enhancement route.
-4. Enumerate every Lab and Mastery page, including all table columns and input defaults.
-5. Enumerate all card detail pages and their Mastery tables; enumerate all UW and UW+ detail pages and cost tables.
-6. Enumerate complete Data pages for enemies, fleets, battle conditions, milestones, unlocks, modules, bots, relics, Vault, and perks.
-7. Inspect every Tools calculator and visualizer directly, recording inputs, outputs, formulas, rounding, and edge cases.
-8. Enumerate all Path routes, including Bot, Module, Workshop, UW Plus, Spotlight Coverage, and the Stone EHP path.
-9. Enumerate the Help article index beyond Ultimate Weapons.
-10. Inspect Changelog, Privacy, and Terms directly.
-11. Record whether each route is dynamic, account-gated, save-dependent, or query/tab-dependent.
+The inventory is not exhaustive. To close it, the following work remains:
 
-## 5. Source and confidence rules
+1. Recover the complete route list from MyTower navigation, a public route manifest, or direct in-app navigation. sitemap.xml and robots.txt were not accessible through the current reader.
+2. Enumerate every Workshop upgrade and Enhancement route, then capture full level tables.
+3. Enumerate every Lab and Mastery page, all columns, defaults, max levels, and complete level tables.
+4. Enumerate every Card, every UW and UW+ detail page, and every Bot page, including Standard/Plus tables.
+5. Recover all Data tables: enemies, fleets, milestones, unlocks, Modules, Relics, Vault, Perks, and all BC tabs.
+6. Inspect every Tool/Visualizer and record input/output behavior, formulas, rounding, assumptions, and edge cases.
+7. Enumerate every path route, including Bot, Module, Workshop, UW Plus, Spotlight Coverage, and any other Stone path.
+8. Recover and inspect the complete Help article index.
+9. Inspect Changelog, Privacy, and Terms contents.
+10. Test account-gated, save-dependent, query-dependent, and tab-dependent states.
 
-- **Direct page:** MyTower page content was visible in search-indexed page output.
-- **Help mention:** A feature is named in MyTower Help, but its own page was not inspected.
-- **Community lead:** A feature was reported in a community post; confirm on MyTower before treating it as current.
-- **Route known, content unavailable:** The URL is known but the page did not expose readable content.
-- **Not enumerated:** No complete route list was recovered; absence from this file does not mean the feature/page does not exist.
+## 6. Source confidence labels
 
-MyTower describes itself as fan-made and not affiliated with The Tower or Tech Tree Games. It requests attribution with a linkback when its data is reused: https://mytower.app/terms
+- **Direct page:** MyTower page content was visible in indexed output.
+- **Help mention:** Feature is named in MyTower Help; its standalone page was not inspected.
+- **Community lead:** Feature was reported in a community post; verify on MyTower before treating as current.
+- **Route known, content unavailable:** URL is known but the reader exposed no content.
+- **Not enumerated:** No complete route list was recovered; absence here does not mean the feature does not exist.
 
-
-## 6. Additional route and table coverage verified in the latest pass
-
-The following routes have now been individually surfaced in MyTower's indexed page output and incorporated into the topic documents:
-
-**Workshop upgrades**
-- /workshop/upgrade/attack/Attack%20Speed
-- /workshop/upgrade/attack/Critical%20Chance
-- /workshop/upgrade/defense/Health
-- /workshop/upgrade/defense/Health%20Regen
-- /workshop/upgrade/defense/Defense%20Absolute
-- /workshop/upgrade/utility/Recovery%20Amount
-- /workshop/upgrade/utility/Max%20Recovery
-- /workshop/upgrade/utility/Enemy%20Health%20Level%20Skip
-- /workshop/upgrade/utility/Coins%20%2F%20Kill%20Bonus
-- /workshop/upgrade/utility/Free%20Utility%20Upgrade
-
-**Workshop Enhancements**
-- /workshop/enhancement/defense/Health%20%2B
-- /workshop/enhancement/utility/Coin%20Bonus%20%2B
-- /workshop/enhancement/utility/Cash%20Bonus%20%2B
-- /workshop/enhancement/utility/Free%20Upgrades%20%2B
-
-**Tools**
-- /tools/gem-calculator
-- /tools/enemy-stats/advanced
-- /tools/perk-monte-carlo
-
-**Data**
-- /data/elite-spawns
-- /data/battle-conditions?tab=tournament-heat
-
-These are verified examples, not proof that each route family is fully enumerated. The category pages for Data, Tools, and Paths returned no readable text in the browser inspection; sitemap.xml and robots.txt were not accessible through the current reader.
-
-
-## 7. Path-family status clarification
-
-The MyTower home page advertises ranked paths for Labs, Stones, Bots, Modules, and Workshop. Individual Lab Damage and Lab EHP pages have been directly inspected. UW Plus Path and Spotlight Coverage Path are named in the Ultimate Weapons Help article. Bot Paths and Module Paths appear as prior discovery leads.
-
-| Path family | Evidence | Status |
-|---|---|---|
-| Lab Damage | Direct page | Inspected in depth |
-| Lab EHP | Direct page | Inspected in depth |
-| UW Plus | Help article mention | Route/configuration not directly inspected |
-| Spotlight Coverage | Help article mention | Route/configuration not directly inspected |
-| Bot | Home-page category and discovery lead | Individual route not confirmed |
-| Module | Home-page category and discovery lead | Individual route not confirmed |
-| Workshop | Home-page category | Individual route not confirmed |
-| Other Stones | Home-page category | Individual route not enumerated |
-
-The category landing page /paths did not expose readable lines, so the route inventory cannot be closed as exhaustive.
+MyTower states it is fan-made and not affiliated with The Tower or Tech Tree Games. It requests attribution with a linkback when its data is reused: https://mytower.app/terms
