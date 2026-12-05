@@ -366,3 +366,52 @@ Source: https://mytower.app/labs/Range%20Mastery
 
 Source: https://mytower.app/labs/Demon%20Mode%20Mastery
 
+
+
+## Additional complete lab tables — indexed default snapshots
+
+The following pages were directly re-opened and their complete visible rows transcribed. Costs, time, and gem columns are the page's configurable default-state outputs (total speed 1×; Gold Box bonus 1.000×), not universal constants. A dash is retained as a source-rendered absent next-level value; it is not zero.
+
+### Ban Perks — all 8 displayed levels
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 1.00 | 10.00M | 10.00M | 1.10q | 180.02K | 1.80M | 2 days, 7h, 33m | 2 days, 7h, 33m | 1 year, 294 days, 17h, 17m, 59s | 347 | 347 | 52,526 |
+| 2 | 2.00 | 100.00M | 110.00M | 1.10q | 900.09K | 9.00M | 4 days, 15h, 6m | 6 days, 22h, 39m | 1 year, 290 days, 2h, 11m, 59s | 670 | 1,017 | 51,856 |
+| 3 | 3.00 | 1.00B | 1.11B | 1.10q | 4.50M | 67.50M | 9 days, 6h, 13m | 16 days, 4h, 52m | 1 year, 280 days, 19h, 58m, 59s | 1,251 | 2,268 | 50,605 |
+| 4 | 4.00 | 15.00B | 16.11B | 1.10q | 30.00M | 200.01M | 20 days, 19h, 59m | 37 days, 51m | 1 year, 259 days, 23h, 59m, 59s | 2,534 | 4,802 | 48,071 |
+| 5 | 5.00 | 100.00B | 116.11B | 1.10q | 100.00M | 1.00B | 41 days, 16h | 78 days, 16h, 51m | 1 year, 218 days, 7h, 59m, 59s | 4,416 | 9,218 | 43,655 |
+| 6 | 6.00 | 1.00T | 1.12T | 1.10q | 500.00M | 50.00B | 83 days, 8h | 162 days, 51m | 1 year, 134 days, 23h, 59m, 59s | 7,506 | 16,724 | 36,149 |
+| 7 | 7.00 | 100.00T | 101.12T | 1.00q | 25.00B | 250.00B | 166 days, 15h, 59m, 59s | 328 days, 16h, 50m, 59s | 333 days, 8h | 12,828 | 29,552 | 23,321 |
+| 8 | 8.00 | 1.00q | 1.10q | 0 | 125.00B | — | 333 days, 8h | 1 year, 297 days, 50m, 59s | 0s | 23,321 | 52,873 | 0 |
+
+Source: https://mytower.app/labs/Ban%20Perks
+
+### Perk Option Quantity — all 2 displayed levels
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 1.00 | 200.00M | 200.00M | 2.00B | 1.67M | 16.75M | 4 days, 23h, 26m | 4 days, 23h, 26m | 10 days, 4h, 26m | 718 | 718 | 1,354 |
+| 2 | 2.00 | 2.00B | 2.20B | 0 | 8.18M | — | 10 days, 4h, 26m | 15 days, 3h, 52m | 0s | 1,354 | 2,072 | 0 |
+
+Source: https://mytower.app/labs/Perk%20Option%20Quantity
+
+### Generator Effect Bans — all 3 displayed levels
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 1.00 | 5.00T | 5.00T | 50.50q | 3.33B | 62 days, 12h | 62 days, 12h | 1 year, 1 day, 16h | 5,961 | 5,961 | 27,754 |
+| 2 | 2.00 | 500.00T | 505.00T | 50.00q | 128.21B | 162 days, 12h | 225 days | 204 days, 4h | 12,565 | 18,526 | 15,189 |
+| 3 | 3.00 | 50.00q | 50.51q | 0 | 10.20T | 204 days, 4h | 1 year, 64 days, 4h | 0s | 15,189 | 33,715 | 0 |
+
+Source: https://mytower.app/labs/Generator%20Effect%20Bans
+
+### More Round Stats — single displayed level
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 1 | 250.00K | 250.00K | 0 | 20.86K | — | 11h, 59m | 11h, 59m | 0s | 82 | 82 | 0 |
+
+Source: https://mytower.app/labs/More%20Round%20Stats
+
+**Extraction count for this batch:** 8 × 13 + 2 × 13 + 3 × 12 + 1 × 13 = **179 displayed field entries** across 14 level rows. Existing short summaries earlier in this file are retained as historical notes; these tables provide the complete indexed row-level snapshots.
