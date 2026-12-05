@@ -2,7 +2,7 @@
 
 **Source theme:** Calculators, planners, simulators, and visualizers  
 **Inspection date:** 2026-12-05  
-**Coverage:** Initial inventory from the home page and indexed tool/help pages.
+**Coverage:** Expanded tool/feature inventory; not every interactive tool has been inspected directly.
 
 ## What the Tools section is for
 
@@ -10,25 +10,33 @@ MyTower describes Tools as calculators and planners for game systems, plus visua
 
 Source: https://mytower.app/
 
-## Inspected tools
+## Directly inspected tools
 
 ### Gem Calculator
 
-The Gem Calculator accepts time fields (days, hours, minutes, seconds) and Gold Boxes. The indexed page displays:
+Inputs:
+- Duration: days, hours, minutes, seconds
+- Gold Boxes
 
-- Gem cost to skip a duration
+Outputs:
+- Gem cost to skip the entered duration
 - Gem Rush efficiency
 - Cost multiplier
 - Raw cost before Gold Box reduction
 
-The page describes Gem Rush efficiency as increasing by 1.5% per Gold Box in the displayed interface.
+The page labels the Gold Box effect as +1.5% per Gold Box. Its displayed relationship is:
+
+- Gem Rush efficiency: 1.0000× at the displayed zero-box state, increasing by 1.5% per Gold Box.
+- Cost multiplier: reciprocal of efficiency, shown as `1 / efficiency`.
+- Raw cost: the cost before Gold Box reduction.
+
+Do not infer an undocumented rounding rule or the full cost formula from this interface label alone.
 
 Source: https://mytower.app/tools/gem-calculator
 
 ### Enemy Stats — Advanced
 
-The advanced Enemy Stats tool exposes Wave Thresholds and Stats views. The indexed page describes save autofill for:
-
+The tool has Wave Thresholds and Stats views. Save autofill pulls:
 - Labs
 - Workshop Enhancement and wave-1 upgrade levels
 - Relics
@@ -36,20 +44,18 @@ The advanced Enemy Stats tool exposes Wave Thresholds and Stats views. The index
 - Generator module substats (main and assist)
 - Substat efficiency
 
-The Wave Thresholds view records EHLS/EALS upgrade counts at the start of specific waves. It includes bulk adjustment controls and a Fill function to estimate intermediate values across gaps.
+Wave Thresholds records EHLS/EALS upgrade counts at the start of specific waves. The interface has bulk ±1 / ±10 controls and a Fill action to estimate intermediate values between rows. The page explicitly frames this as a way to simulate per-wave skip rates.
 
 Source: https://mytower.app/tools/enemy-stats/advanced?from=lab-ehp-path
 
 ### Ultimate Weapon Timing and Simulator
 
-The Ultimate Weapons Help page describes UW Timing views:
-
+The Ultimate Weapons Help article documents these timing views:
 - Sync Visualizer: draws weapon cycles over a run.
 - Perma view: checks continuous uptime in conjunction with Galaxy Compressor and Multiverse Nexus.
 - MVN Cooldown view: calculates the shared cooldown for the build.
 
-The same Help page describes Simulator views/tabs:
-
+Simulator tabs/views:
 - Ultimate Weapons
 - Timers
 - Layers
@@ -57,9 +63,34 @@ The same Help page describes Simulator views/tabs:
 - Events
 - Results
 
-While a run plays, the tool can show active weapons and timing, show/hide weapon effect layers, inspect an enemy's Death Wave amplifier and Spotlight bonus, and log activations. Results include weapon activity and Damage Dealt information.
+During a run, the interface can display weapon activity/timers, toggle effect layers, inspect an enemy's Death Wave amplifier and Spotlight bonus, and log activations. Results include weapon activity and Damage Dealt.
 
 Source: https://mytower.app/help/ultimate-weapons
+
+## Additional tool features reported by MyTower community
+
+A community announcement describing recent MyTower additions reports:
+- Range Visualizer: inspect shockwave size, Black Hole coverage, Inner Land Mine placement, and enemy movement with multiple slows.
+- Lab Planner: plan and chart upcoming labs.
+- Profile comparison: compare a shared public profile with one's own tower.
+- Run sharing from Farm Tracker.
+- Upgrade level visualizations/graphs, with Spotlight graph given as an example.
+- Fleet spawn/drop-rate tables and Elite spawn/drop tables.
+
+These are useful inventory leads but the announcement is not a substitute for inspecting each live tool page. Exact route names, inputs, formulas, and edge cases remain to be captured.
+
+Community discovery source: https://www.reddit.com/r/TheTowerGame/comments/1uyphf5/new-features-and-changes-to-mytowerapp/
+
+## Additional calculator/visualizer names referenced in Help
+
+The Ultimate Weapons Help article names:
+- SM Damage Calculator: works out a Smart Missile hit.
+- Coverage: shows how much of the field the weapons cover.
+- Golden Combo: works out the Golden Tower Plus coin/cash lump for a build.
+- Spotlight Coverage Path: orders Spotlight Angle and Quantity for coverage.
+- UW Plus Path: used to order Plus levels.
+
+These names are source-confirmed mentions in Help. Their standalone routes and full interfaces were not individually inspected in this pass.
 
 ## Tool interpretation rules
 
@@ -67,7 +98,4 @@ Source: https://mytower.app/help/ultimate-weapons
 - Distinguish a calculator's output from a game-measured result.
 - A simulator is a model. Its outputs are not automatically proof that the game engine behaves identically.
 - Preserve the tool's own assumptions, exclusions, and known limitations with any extracted result.
-
-## Not yet inspected
-
-This is not a complete tool catalogue. Other calculator, planner, range, sync, spawn, and visualizer routes advertised by MyTower need individual inspection.
+- A community announcement establishes that a feature was announced, not that its current implementation or formula has been verified.
