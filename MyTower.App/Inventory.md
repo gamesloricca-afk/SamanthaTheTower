@@ -423,3 +423,19 @@ Source: https://mytower.app/labs/Spotlight%20Coin%20Bonus. The displayed cost/ti
 The price progression is slot-based (not weapon-specific). Weapon stat endpoints, lab limits, and operational values remain separately labelled; this appendix does not infer per-level upgrade costs.
 
 Source: https://mytower.app/help/ultimate-weapons (MyTower third-party Help page, snapshot inspected 2026-12-05).
+
+
+### Additional Mastery lab snapshots — three complete tables
+
+| Route | Type | Status |
+|---|---|---|
+| /labs/Free%20Upgrades%20Mastery | Lab Mastery | Complete indexed 9-level snapshot (117 displayed fields) in Labs.md |
+| /labs/Energy%20Net%20Mastery | Lab Mastery | Complete indexed 9-level snapshot (117 displayed fields) in Labs.md |
+| /labs/Berserker%20Mastery | Lab Mastery | Complete indexed 9-level snapshot (117 displayed fields) in Labs.md |
+
+Each table preserves the page's Value, coin costs/totals, coins-per-hour fields, time fields, and gem costs/totals. Time and throughput columns are tied to the captured default inputs (1× total speed, 1.000× Gold Box bonus); they are not universal rates.
+
+Sources:
+- https://mytower.app/labs/Free%20Upgrades%20Mastery
+- https://mytower.app/labs/Energy%20Net%20Mastery
+- https://mytower.app/labs/Berserker%20Mastery
