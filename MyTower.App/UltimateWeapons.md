@@ -156,3 +156,42 @@ The page names three limits: Inner Land Mines cooldown ≥37 s, Chrono Field Slo
 - Resuming a saved run resumes active Black Hole, Golden Tower, Chrono Field, and an in-progress Death Wave volley.
 
 Do not merge these timer rules into a single generic “all UWs behave the same” rule. Preserve weapon-specific queue/restart/overlap behavior and the stated version 29.1 boundary.
+
+## Chrono Field upgrade table — direct MyTower page extraction
+
+**Source:** https://mytower.app/uws/Chrono%20Field  
+**Inspection:** 2026-12-05 indexed page snapshot. The page exposes separate Duration, Slow %, and Cooldown tracks, with independent level/cost/total/remaining columns. The Upgrades and Plus tabs are separate; the values below are the ordinary Upgrades tab, not Plus. Page controls include current progress, value mode, tier, and an option to apply relevant perks.
+
+The table below preserves the 25 directly captured level rows (0–12 across the three tracks, plus Duration levels 13–24). A dash means the track has no row at that level in the returned table; it is not a zero-cost level.
+
+| Level | Duration | Duration stones | Duration total | Slow | Slow stones | Slow total | Cooldown | Cooldown stones | Cooldown total |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 5s | — | 0 | 20% | — | 0 | 180s | — | 0 |
+| 1 | 6s | 5 | 5 | 25% | 15 | 15 | 170s | 10 | 10 |
+| 2 | 7s | 14 | 19 | 30% | 25 | 40 | 160s | 31 | 41 |
+| 3 | 8s | 23 | 42 | 35% | 40 | 80 | 150s | 52 | 93 |
+| 4 | 9s | 32 | 74 | 40% | 60 | 140 | 140s | 73 | 166 |
+| 5 | 10s | 41 | 115 | 45% | 120 | 260 | 130s | 94 | 260 |
+| 6 | 11s | 50 | 165 | 50% | 150 | 410 | 120s | 115 | 375 |
+| 7 | 12s | 59 | 224 | 55% | 200 | 610 | 110s | 136 | 511 |
+| 8 | 13s | 68 | 292 | 60% | 300 | 910 | 100s | 157 | 668 |
+| 9 | 14s | 77 | 369 | 65% | 450 | 1,360 | 90s | 178 | 846 |
+| 10 | 15s | 86 | 455 | 70% | 650 | 2,010 | 80s | 199 | 1,045 |
+| 11 | 16s | 95 | 550 | 75% | 900 | 2,910 | 70s | 220 | 1,265 |
+| 12 | 17s | 104 | 654 | — | — | — | 60s | 241 | 1,506 |
+| 13 | 18s | 113 | 767 | — | — | — | — | — | — |
+| 14 | 19s | 122 | 889 | — | — | — | — | — | — |
+| 15 | 20s | 131 | 1,020 | — | — | — | — | — | — |
+| 16 | 21s | 140 | 1,160 | — | — | — | — | — | — |
+| 17 | 22s | 149 | 1,309 | — | — | — | — | — | — |
+| 18 | 23s | 158 | 1,467 | — | — | — | — | — | — |
+| 19 | 24s | 167 | 1,634 | — | — | — | — | — | — |
+| 20 | 25s | 176 | 1,810 | — | — | — | — | — | — |
+| 21 | 26s | 185 | 1,995 | — | — | — | — | — | — |
+| 22 | 27s | 194 | 2,189 | — | — | — | — | — | — |
+| 23 | 28s | 203 | 2,392 | — | — | — | — | — | — |
+| 24 | 29s | 212 | 2,604 | — | — | — | — | — | — |
+
+The indexed page continues the Duration track through level 35: level 25 = 30s (221 stones; 2,825 cumulative), level 30 = 35s (266; 4,065 cumulative), and level 35 = 40s (311; 5,530 cumulative). The page shows Slow ending at level 11 / 75% / 2,910 cumulative stones, and Cooldown ending at level 12 / 60s / 1,506 cumulative stones. The displayed combined remaining-to-max cost is 9,946 stones across the three tracks.
+
+**Twenty-five extracted row findings:** levels 0–12 provide 13 row snapshots across all three tracks; Duration levels 13–24 provide 12 further row snapshots. This is a page snapshot, not a game-version guarantee. Preserve the independent track caps and do not extrapolate Plus values from this ordinary-upgrade table.
