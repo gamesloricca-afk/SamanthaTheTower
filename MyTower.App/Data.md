@@ -376,3 +376,13 @@ Directly indexed Data pages in the current inspection:
 - /data/battle-conditions?tab=tournament-heat
 
 The Data landing page did not reveal a complete route list. Fleet drop-rate and milestone pages remain community-discovery leads only; the guessed /data/enemies, /data/fleets, and /data/milestones paths remain unconfirmed by direct page content.
+
+
+## External enemy data cross-reference — Tower Hub and TheTowerSDK
+
+The source-separated supplements now hold the external enemy datasets:
+
+- [TowerHub.md](TowerHub.md) captures the Tower Hub v29 Enemy Stats example, Tier 1–24 base-stat comparison, and the calculator's exclusions (enemy labs, Vault and battle conditions).
+- [TheTowerSDK.md](TheTowerSDK.md) captures the SDK 0.14.1 source-derived boss cadence, Fleet spawn rows, Fleet reward rows and enemy-type summaries at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+
+These references extend the MyTower Battle Conditions and Elite Spawns snapshots; they do not replace them. Compare tier, wave, league, level skips, labs, Vault, battle conditions and game version before treating differing enemy values as a conflict. Tower Hub calculator values, SDK source declarations and MyTower page snapshots must retain their own provenance.
