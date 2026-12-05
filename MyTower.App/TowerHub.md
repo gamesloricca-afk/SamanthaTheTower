@@ -65,7 +65,7 @@ Same captured wave comparison; the final column is Tower Hub's wave with equal e
 | 3 | 44.52B | 28.97M | 1,838 |
 | 4 | 89.05B | 55.48M | 1,786 |
 | 5 | 178.1B | 110.97M | 1,668 |
-| 6 | 356.2B | 221.95B | 1,598 |
+| 6 | 356.2B | 221.95M | 1,598 |
 | 7 | 712.41B | 504.2M | 1,490 |
 | 8 | 1.42T | 1.14B | 1,391 |
 | 9 | 4.27T | 3.42B | 1,251 |
@@ -84,8 +84,6 @@ Same captured wave comparison; the final column is Tower Hub's wave with equal e
 | 22 | 14.89ad | 529.78O | Before wave 1 |
 | 23 | 1.78af | 12.71D | Before wave 1 |
 | 24 | 214.48ag | 305.15aa | Before wave 1 |
-
-**Correction note:** Tier 6 damage in the page extract is 221.95M (not 221.95B).
 
 Do not compare these values directly with a build that has enemy labs, Vault upgrades or battle conditions applied.
 
