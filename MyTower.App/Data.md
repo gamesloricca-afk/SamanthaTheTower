@@ -173,3 +173,53 @@ The live site advertises game data for every system. Route enumeration remains i
 - Record table context, selected tab, inputs, and inspection date.
 - Dynamic values must be distinguished from fixed reference data.
 - Do not merge ordinary Workshop upgrades with Workshop Enhancements; MyTower exposes separate route families.
+
+
+## Ultimate Weapon unlock and upgrade tables
+
+The dedicated Ultimate Weapon unlock page confirms that unlock cost is positional: the stone price depends on how many UWs are already owned, not which weapon is selected from the draw.
+
+| Unlock number | Stones | Cumulative stones | Remaining to all nine |
+|---:|---:|---:|---:|
+| 1 | 5 | 5 | 9,700 |
+| 2 | 50 | 55 | 9,650 |
+| 3 | 150 | 205 | 9,500 |
+| 4 | 300 | 505 | 9,200 |
+| 5 | 800 | 1,305 | 8,400 |
+| 6 | 1,250 | 2,555 | 7,150 |
+| 7 | 1,750 | 4,305 | 5,400 |
+| 8 | 2,400 | 6,705 | 3,000 |
+| 9 | 3,000 | 9,705 | 0 |
+
+Source: https://mytower.app/uws/unlocks
+
+Individual UW pages expose a three-stat table (weapon-specific), a separate Plus tab, current-progress controls, value mode, tier selection, and an option to apply relevant perks.
+
+Example — Chrono Field levels 0–6:
+
+| Level | Duration | Duration stones | Slow | Slow stones | Cooldown | Cooldown stones |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 5s | — | 20% | — | 180s | — |
+| 1 | 6s | 5 | 25% | 15 | 170s | 10 |
+| 2 | 7s | 14 | 30% | 25 | 160s | 31 |
+| 3 | 8s | 23 | 35% | 40 | 150s | 52 |
+| 4 | 9s | 32 | 40% | 60 | 140s | 73 |
+| 5 | 10s | 41 | 45% | 120 | 130s | 94 |
+| 6 | 11s | 50 | 50% | 150 | 120s | 115 |
+
+Source: https://mytower.app/uws/Chrono%20Field
+
+Example — Poison Swamp levels 0–5:
+
+| Level | Damage | Damage stones | Duration | Duration stones | Cooldown | Cooldown stones |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | ×10 | — | 30s | — | 125s | — |
+| 1 | ×11 | 5 | 35s | 10 | 120s | 8 |
+| 2 | ×13 | 11 | 40s | 20 | 115s | 26 |
+| 3 | ×16 | 17 | 45s | 35 | 110s | 44 |
+| 4 | ×20 | 23 | 50s | 55 | 105s | 62 |
+| 5 | ×26 | 29 | 55s | 100 | 100s | 80 |
+
+Source: https://mytower.app/uws/Poison%20Swamp
+
+These are selected page snapshots. They are not complete upgrade tables, and the displayed remaining totals depend on the currently selected table state.
