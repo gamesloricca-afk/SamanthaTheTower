@@ -377,3 +377,110 @@ Sources:
 - https://mytower.app/workshop/upgrade/defense/Health%20Regen
 - https://mytower.app/workshop/upgrade/defense/Land%20Mine%20Damage
 - https://mytower.app/workshop/enhancement/defense/Health%20%2B
+
+
+## Three-source reconciliation — GRE / MyTower.app / TheTowerSDK / Tower Hub — 2026-12-05
+
+**Review scope:** this pass reconciles the MyTower rows already captured in this file against the pinned TheTowerSDK package and the relevant Tower Hub pages. It is a representative cross-check, not a complete extraction of every Workshop upgrade or every level. GRE is included as reverse-engineering context, not as a source of proven numeric behavior.
+
+### 1. GRE source review
+
+- `GRE/1/06_workshop.md` and `06_workshop.json`: 35 type records from `Assembly-CSharp.dll` metadata v39.
+- `GRE/1/07_workshop_enhancements.md` and `07_workshop_enhancements.json`: 34 type records from the same metadata version.
+- Both domain notes explicitly classify the material as direct metadata declarations with behavioral meaning unverified. The `UpgradeType` candidate constants distinguish Attack, Defense, Utility, WorkshopAttack/Defense/Utility, and EnhancementAttack/Defense/Utility. `Main` exposes method names including `CalculateEnhancementCosts`, `UpgradeCostCalc`, `UpgradeWorkshopCostCalc`, and `UpgradeEnhancementCostCalc`.
+- **Interpretation limit:** names, enum candidates, offsets, fields, and method names do not reveal the complete runtime formula or prove the in-game cap. GRE therefore supports structural identification only in this pass; it does not independently verify the numeric tables below.
+
+### 2. MyTower.app source status and comparison method
+
+The following exact pages were attempted with the available direct page reader and returned no readable page body:
+
+- `https://mytower.app/workshop/upgrade/attack/Multishot%20Chance` — **TIDAK DAPAT DIAKSES**
+- `https://mytower.app/workshop/upgrade/defense/Health%20Regen` — **TIDAK DAPAT DIAKSES**
+- `https://mytower.app/workshop/upgrade/defense/Land%20Mine%20Damage` — **TIDAK DAPAT DIAKSES**
+- `https://mytower.app/workshop/enhancement/defense/Health%20%2B` — **TIDAK DAPAT DIAKSES**
+
+The MyTower values already recorded earlier in this file are retained as **indexed text snapshots**, not re-labelled as a successful direct interactive-page inspection. No missing rows are interpolated.
+
+**SDK row alignment used for comparison:** the SDK workshop table stores the purchase cost at zero-based index `L-1` for buying level `L`; the displayed stat value for level `L` is at index `L`. This is documented by the SDK cost helpers and asserted in `tests/data/workshop-cost-conventions.test.ts`. Comparing same-numbered indices for both value and cost would create a false one-level mismatch.
+
+### 3. TheTowerSDK 0.14.1 comparison
+
+**Pinned provenance**
+
+- Repository: https://github.com/TmRxJD/TheTowerSDK
+- Package: `thetowersdk@0.14.1`
+- Commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`
+- Relevant source files at that commit:
+  - `src/data/workshop/table.json` — 48 raw stat tables; blob `9ff130308dcbfa9eb2655bea02278aa8ccf63d52`
+  - `src/data/workshop/costs.ts` — runtime cost curves; blob `e3239029677cdee17b67c59c1ec762ca1ae2932a`
+  - `src/data/workshop/progress-definitions.ts` — category/stat mapping; blob `2d4baeb68ff8ab93eeea7ff9e7b9642a212939f5`
+  - `src/data/workshop/enhancement-progress-definitions.ts` — enhancement category and cap mapping; blob `c5f7e3e0bb6bdfd276011fb52b1ddcc7fbecb593`
+  - `src/data/workshop/compute.ts` — max-level and value helpers; blob `706f1f6568e86e7600e7598bb7fea488f672e041`
+  - `src/data/workshop/enhancement-costs.json` — auxiliary cost extract; blob `7a65a4cb83ecdfbd9f6e062c4110e27bc37d73f1`
+
+**Representative table comparison**
+
+| MyTower sample | SDK comparison | Result |
+|---|---|---|
+| Attack Speed, levels 1–6 | Values and coin/cash prices align after the documented index shift | MATCH |
+| Multishot Chance, levels 1–11 | Values and coin/cash prices align | MATCH |
+| Health Regen, levels 1–12 | Values align to MyTower's displayed precision; coin/cash prices align | MATCH |
+| Land Mine Damage, levels 1–12 | Values and coin/cash prices align | MATCH |
+| Coins / Kill Bonus, levels 1–10 | Values and coin/cash prices align | MATCH |
+| Free Utility Upgrade, selected levels 1, 2, 3, 10, 20 and 30 | Values align; some large-number coin displays are rounded in MyTower | MATCH WITH DISPLAY ROUNDING |
+
+These results validate only the listed rows and their table-index interpretation. They do not establish that every one of the 48 raw SDK tables has been compared with a MyTower page.
+
+**Catalog coverage gap:** the SDK raw `table.json` contains 48 named tables, but `progress-definitions.ts` maps 47 of them into the public Workshop stat definitions. `Death Defy` is present in the raw table and absent from that category mapping. This is an SDK mapping gap, not evidence that the in-game upgrade is absent.
+
+**SDK enhancement cap source conflict**
+
+The package contains two different layers of enhancement data:
+
+1. The runtime definitions derive caps from `src/data/workshop/costs.ts` through `enhancement-progress-definitions.ts`. The accompanying `tests/data/enhancement-ladders.test.ts` pins 18 enhancement ladders: eleven at 400 levels; Cash Bonus 300; Orb Size, Coin Bonus and Cells/Kill Bonus 200; Free Upgrades 100; Attack Speed 75; Enemy Level Skip 60.
+2. The separate `src/data/workshop/enhancement-costs.json` says its source is `DVT_Workshop!I1:Z602` and its note defines index 0 as the cost to reach level 1. Its arrays are longer for several names (for example Health and Cash Bonus have 600 entries, Coin Bonus and Orb Size 300/250, Free Upgrades 150). The file is not imported by `src/data/workshop/index.ts`; the public runtime enhancement definitions use the TypeScript cost curves instead.
+
+Therefore, the auxiliary JSON must not be silently treated as the runtime cap. It is retained as an internal SDK source-data discrepancy requiring upstream clarification.
+
+### 4. Tower Hub comparison
+
+**Pages opened in this pass** (all show last verified 2026-07-29):
+
+- [Workshop Upgrades](https://www.tower-hub.com/wiki/workshop/workshop-upgrades) — structure and enhancement unlock overview; 9 data tables.
+- [Workshop Enhancement](https://www.tower-hub.com/wiki/workshop/workshop-enhancement) — 18 enhancement descriptions and cost samples; 10 data tables.
+- [Attack Upgrades](https://www.tower-hub.com/wiki/workshop/attack-upgrades) — 17 data tables.
+- [Defense Upgrades](https://www.tower-hub.com/wiki/workshop/defense-upgrades) and [Utility Upgrades](https://www.tower-hub.com/wiki/workshop/utility-upgrades) — category descriptions and related-page links, not complete category cost tables themselves.
+- [Health](https://www.tower-hub.com/wiki/workshop/health), [Health Regen](https://www.tower-hub.com/wiki/workshop/health-regen), [Land Mine](https://www.tower-hub.com/wiki/workshop/land-mine), [Coins Per Kill Bonus](https://www.tower-hub.com/wiki/workshop/coins-per-kill-bonus), and [Free Upgrades](https://www.tower-hub.com/wiki/workshop/free-upgrades) — individual detail pages used for the sample comparisons.
+
+**Confirmed comparisons and clarifications**
+
+- Attack Speed: Tower Hub shows 99 levels and the same opening value/cost rows as the MyTower and SDK samples.
+- Health and Health Regen: Tower Hub states 6,000 base Workshop levels. Its Health Regen page displays whole-number values at some checkpoints; e.g. its level-1 value is displayed as 0, while the SDK/MyTower value is approximately 0.04. This is a precision/display difference, not evidence of a different underlying increment.
+- Land Mine Damage: Tower Hub explicitly says 200 levels, starting at 100% and adding 10 percentage points per level to 2,100%. This resolves the apparent inconsistency in the MyTower excerpt: its “maximum 200” is the **level cap**, while level 12 legitimately displays 220. The SDK table has indices 0–200 and the same early rows.
+- Coins Per Kill Bonus: Tower Hub states 149 purchased levels and a 1.00× to 2.49× progression. The SDK raw table has 150 zero-based rows (0–149), consistent with 149 purchases plus the base row.
+- Free Utility Upgrade: Tower Hub states 99 purchased levels. SDK has 100 zero-based rows (0–99), likewise consistent with 99 purchases plus the base row. The MyTower indexed snapshot recorded a displayed maximum of 56. That is preserved as a page-state discrepancy; the capture does not establish whether 56 is a current/account-specific limit or a global cap.
+- Health enhancement: Tower Hub states a 400-level cap. The SDK runtime definition/test also states 400. The MyTower indexed Health + page, however, displays a maximum of 600. Its captured early costs through level 21 match the SDK runtime cost curve, but the cap does not. The SDK's unconsumed auxiliary JSON also has a 600-entry Health array. This is an unresolved three-way provenance/version/data-layer discrepancy; do not rewrite MyTower's recorded 600 to 400 or extend the runtime SDK curve to 600 without current in-game evidence.
+
+**Tower Hub limitations:** it is an unofficial fan project and its pages state that numbers are cross-checked against decoded save data and community wiki material. The pages inspected here were last verified 2026-07-29, earlier than this inspection date. Their statements are useful corroboration, not official developer confirmation or proof that they match a later game build.
+
+### 5. Reconciliation register
+
+| Item | Classification | Handling |
+|---|---|---|
+| Sample base-upgrade values/costs listed above | `EXACT_DUPLICATE` for the checked rows, allowing display rounding | Preserve source-specific attribution; no duplicate table copy needed |
+| Land Mine Damage “200” versus level-12 value “220” | `SAME_SUBJECT_REVIEW` resolved by field meaning | 200 is level cap; 220 is level-12 stat value |
+| Health + cap: MyTower 600 vs Tower Hub 400 vs SDK runtime 400 | `CONFLICT` / version-context unresolved | Preserve all three values and provenance |
+| SDK auxiliary enhancement JSON vs SDK runtime caps | `CONFLICT` within SDK package data layers | Treat JSON as auxiliary, not public runtime behavior |
+| Free Utility Upgrade: MyTower displayed 56 vs SDK/Tower Hub 99 | `SAME_SUBJECT_REVIEW` | Keep 56 as snapshot; do not generalize to global cap |
+| GRE metadata names and methods | `INSUFFICIENT_EVIDENCE` for numeric mechanics | Use for structure only, not gameplay verification |
+
+### 6. Remaining gaps and completion status
+
+- This is not a full Workshop catalogue reconciliation. Only representative MyTower rows are checked against the SDK and Tower Hub.
+- Direct MyTower page bodies listed above remain **TIDAK DAPAT DIAKSES**. Obtain a readable rendered page/export before claiming full source revalidation.
+- MyTower page coverage is incomplete for the complete Attack, Defense and Utility upgrade lists and all 18 enhancement tables.
+- The Health + cap and Free Utility Upgrade cap/page-state discrepancies need a versioned in-game or source export to resolve.
+- The SDK's 48 raw table keys versus 47 mapped definitions, and its auxiliary JSON versus runtime cap disagreement, remain recorded rather than silently repaired.
+- No claim in this document is promoted to verified game behavior solely because GRE metadata, SDK declarations, or Tower Hub pages contain it.
+
+**Status: PARTIALLY RECONCILED — NOT COMPLETE.** Continue with the remaining MyTower Workshop pages and cap checks before moving to another documentation file/domain.
