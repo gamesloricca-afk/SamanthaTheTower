@@ -329,7 +329,7 @@ A direct-reader access error is a capture limitation, not proof that a route is 
 
 ## Tower Hub — dedicated Bot detail pages (source-specific snapshot, 2026-12-05)
 
-Tower Hub exposes individual pages for all five Bots. The pages are unofficial community references; their displayed verification dates and internal consistency matter. The detail pages inspected here show a last-verified date of 2026-07-29 (the search-indexed Amplify result separately surfaced 2026-11-01). These are Tower Hub records, not MyTower captures or official-game confirmation.
+Tower Hub exposes individual pages for all five Bots. The pages are unofficial community references; their displayed verification dates and internal consistency matter. The current indexed Golden, Amplify, Flame and Thunder pages each show last verified 2026-11-01; the opened Bot Bot detail page still shows 2026-07-29. The current indexed Thunder page explicitly labels its enemy interaction description v29.1.2. These are Tower Hub records, not MyTower captures or official-game confirmation.
 
 | Bot | Upgrade tracks and Tower Hub endpoints | Medal total | Bot labs / milestone unlocks |
 |---|---|---:|---|
