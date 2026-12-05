@@ -1,0 +1,290 @@
+# MyTower.app — Lab discovery index
+
+**Source:** MyTower's own [Lab EHP path](https://mytower.app/paths/lab-ehp), specifically its `Analyzed labs (current level)` and `Other labs (current level)` sections. This is a first-party discovery list from MyTower itself, not an imported SDK or third-party catalogue.
+
+**Important scope note:** the EHP path is an optimization view. It exposes lab names and current-level/status labels; it does **not** expose every lab's complete level table. A name in this file is a candidate to inspect at its individual `/labs/{name}` route, not proof that the route was opened or all levels captured. Some labs may be locked, unavailable for the current build, or not directly indexed by search.
+
+**Discovery snapshot:** 2026-12-05. The page's visible lists contain 34 entries under Analyzed labs and 196 under Other labs (230 unique names after exact-name deduplication). The list is preserved as shown by MyTower; overlapping names are not counted twice.
+
+## Existing direct MyTower table snapshots
+
+These lab pages already have table data transcribed in [Labs.md](Labs.md):
+- [Death Wave Cells Bonus](https://mytower.app/labs/Death%20Wave%20Cells%20Bonus)
+- [Spotlight Coin Bonus](https://mytower.app/labs/Spotlight%20Coin%20Bonus)
+- [Free Upgrades Mastery](https://mytower.app/labs/Free%20Upgrades%20Mastery)
+- [Energy Net Mastery](https://mytower.app/labs/Energy%20Net%20Mastery)
+- [Berserker Mastery](https://mytower.app/labs/Berserker%20Mastery)
+- [Range Mastery](https://mytower.app/labs/Range%20Mastery)
+- [Demon Mode Mastery](https://mytower.app/labs/Demon%20Mode%20Mastery)
+- [Ban Perks](https://mytower.app/labs/Ban%20Perks)
+- [Perk Option Quantity](https://mytower.app/labs/Perk%20Option%20Quantity)
+- [Generator Effect Bans](https://mytower.app/labs/Generator%20Effect%20Bans)
+- [More Round Stats](https://mytower.app/labs/More%20Round%20Stats)
+- [Auto Pick Perks](https://mytower.app/labs/Auto%20Pick%20Perks)
+- [Energy Shield Extra Hit](https://mytower.app/labs/Energy%20Shield%20Extra%20Hit)
+- [Flame Bot - Burn Stack](https://mytower.app/labs/Flame%20Bot%20-%20Burn%20Stack)
+- [Light Speed Shots](https://mytower.app/labs/Light%20Speed%20Shots)
+- [Swamp Stun](https://mytower.app/labs/Swamp%20Stun)
+- [Shatter Shards](https://mytower.app/labs/Shatter%20Shards)
+- [Thunder Bot - Linger Time](https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time)
+
+## Analyzed labs shown by MyTower's Lab EHP path
+
+| Lab name | Discovery state |
+|---|---|
+| Health | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Health Mastery | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Standard Perks Bonus | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Death Wave Health | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Assist Module Bonus - Armor | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Primary Module Bonus - Armor | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Recovery Package Max | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Wall Health | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Wall Fortification | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Dissonant Echo - Defense | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Chrono Field Damage Reduction | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Chrono Field Reduction % | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Chain Thunder | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Overcharge Enemy Health | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Commander Enemy Health | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Saboteur Enemy Health | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Defense % | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Defense Absolute | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Extra Defense Mastery | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Assist Module Substats - Armor | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Assist Module Substats - Generator | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Improve Trade-off Perks | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Enemy Attack Level Skip | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Battle Condition Reduction | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Enemy Level Skip Reduction | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Basic Enemy Attack | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Fast Enemy Attack | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Ranged Enemy Attack | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Tank Enemy Attack | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Boss Attack | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Vampire Enemy Attack | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Scatter Enemy Attack | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Ray Enemy Attack | Listed under Analyzed labs; individual level table not yet verified in this pass |
+| Overcharge Enemy Attack | Listed under Analyzed labs; individual level table not yet verified in this pass |
+
+## Other labs shown by MyTower's Lab EHP path
+
+| Lab name | Discovery state |
+|---|---|
+| Damage | Listed under Other labs; individual level table not yet verified in this pass |
+| Attack Speed | Listed under Other labs; individual level table not yet verified in this pass |
+| Critical Factor | Listed under Other labs; individual level table not yet verified in this pass |
+| Range | Listed under Other labs; individual level table not yet verified in this pass |
+| Damage / Meter | Listed under Other labs; individual level table not yet verified in this pass |
+| Super Crit Chance | Listed under Other labs; individual level table not yet verified in this pass |
+| Super Crit Mult | Listed under Other labs; individual level table not yet verified in this pass |
+| Health Regen | Listed under Other labs; individual level table not yet verified in this pass |
+| Orbs Speed | Listed under Other labs; individual level table not yet verified in this pass |
+| Land Mine Damage | Listed under Other labs; individual level table not yet verified in this pass |
+| Land Mine Decay | Listed under Other labs; individual level table not yet verified in this pass |
+| Shockwave Size | Listed under Other labs; individual level table not yet verified in this pass |
+| Orbs Boss Hit | Listed under Other labs; individual level table not yet verified in this pass |
+| Recovery Package Amount | Listed under Other labs; individual level table not yet verified in this pass |
+| Cash Bonus | Listed under Other labs; individual level table not yet verified in this pass |
+| Cash / Wave | Listed under Other labs; individual level table not yet verified in this pass |
+| Coins / Kill Bonus | Listed under Other labs; individual level table not yet verified in this pass |
+| Coins / Wave | Listed under Other labs; individual level table not yet verified in this pass |
+| Interest | Listed under Other labs; individual level table not yet verified in this pass |
+| Max Interest | Listed under Other labs; individual level table not yet verified in this pass |
+| Package After Boss | Listed under Other labs; individual level table not yet verified in this pass |
+| Game Speed | Listed under Other labs; individual level table not yet verified in this pass |
+| Starting Cash | Listed under Other labs; individual level table not yet verified in this pass |
+| Workshop Attack Discount | Listed under Other labs; individual level table not yet verified in this pass |
+| Workshop Defense Discount | Listed under Other labs; individual level table not yet verified in this pass |
+| Workshop Utility Discount | Listed under Other labs; individual level table not yet verified in this pass |
+| Labs Coin Discount | Listed under Other labs; individual level table not yet verified in this pass |
+| Labs Speed | Listed under Other labs; individual level table not yet verified in this pass |
+| Buy Multiplier | Listed under Other labs; individual level table not yet verified in this pass |
+| More Round Stats | Listed under Other labs; individual level table not yet verified in this pass |
+| Target Priority | Listed under Other labs; individual level table not yet verified in this pass |
+| Presets | Listed under Other labs; individual level table not yet verified in this pass |
+| Workshop Respec | Listed under Other labs; individual level table not yet verified in this pass |
+| Missile Despawn Time | Listed under Other labs; individual level table not yet verified in this pass |
+| Missiles Explosion | Listed under Other labs; individual level table not yet verified in this pass |
+| Missile Radius | Listed under Other labs; individual level table not yet verified in this pass |
+| Chrono Field Duration | Listed under Other labs; individual level table not yet verified in this pass |
+| Swamp Radius | Listed under Other labs; individual level table not yet verified in this pass |
+| Swamp Stun | Listed under Other labs; individual level table not yet verified in this pass |
+| Swamp Stun Chance | Listed under Other labs; individual level table not yet verified in this pass |
+| Swamp Stun Time | Listed under Other labs; individual level table not yet verified in this pass |
+| Golden Tower Bonus | Listed under Other labs; individual level table not yet verified in this pass |
+| Golden Tower Duration | Listed under Other labs; individual level table not yet verified in this pass |
+| Chain Lightning Shock | Listed under Other labs; individual level table not yet verified in this pass |
+| Shock Chance | Listed under Other labs; individual level table not yet verified in this pass |
+| Shock Multiplier | Listed under Other labs; individual level table not yet verified in this pass |
+| Death Wave Coin Bonus | Listed under Other labs; individual level table not yet verified in this pass |
+| Inner Mine Blast Radius | Listed under Other labs; individual level table not yet verified in this pass |
+| Inner Mine Rotation Speed | Listed under Other labs; individual level table not yet verified in this pass |
+| Chrono Field Range | Listed under Other labs; individual level table not yet verified in this pass |
+| Second Wind Blast | Listed under Other labs; individual level table not yet verified in this pass |
+| Double Death Ray | Listed under Other labs; individual level table not yet verified in this pass |
+| Extra Orb Adjuster | Listed under Other labs; individual level table not yet verified in this pass |
+| Extra Extra Orbs | Listed under Other labs; individual level table not yet verified in this pass |
+| Energy Shield Extra Hit | Listed under Other labs; individual level table not yet verified in this pass |
+| Super Tower Bonus | Listed under Other labs; individual level table not yet verified in this pass |
+| Unlock Perks | Listed under Other labs; individual level table not yet verified in this pass |
+| Waves Required | Listed under Other labs; individual level table not yet verified in this pass |
+| Auto Pick Perks | Listed under Other labs; individual level table not yet verified in this pass |
+| Perk Option Quantity | Listed under Other labs; individual level table not yet verified in this pass |
+| First Perk Choice | Listed under Other labs; individual level table not yet verified in this pass |
+| Ban Perks | Listed under Other labs; individual level table not yet verified in this pass |
+| Missile Amplifier | Listed under Other labs; individual level table not yet verified in this pass |
+| Missile Barrage | Listed under Other labs; individual level table not yet verified in this pass |
+| Missile Barrage Quantity | Listed under Other labs; individual level table not yet verified in this pass |
+| Inner Mine Stun | Listed under Other labs; individual level table not yet verified in this pass |
+| Black Hole Damage | Listed under Other labs; individual level table not yet verified in this pass |
+| Extra Black Hole | Listed under Other labs; individual level table not yet verified in this pass |
+| Black Hole Coin Bonus | Listed under Other labs; individual level table not yet verified in this pass |
+| Spotlight Coin Bonus | Listed under Other labs; individual level table not yet verified in this pass |
+| Spotlight Missiles | Listed under Other labs; individual level table not yet verified in this pass |
+| Recovery Package Chance | Listed under Other labs; individual level table not yet verified in this pass |
+| Flame Bot - Cooldown | Listed under Other labs; individual level table not yet verified in this pass |
+| Thunder Bot - Cooldown | Listed under Other labs; individual level table not yet verified in this pass |
+| Golden Bot - Cooldown | Listed under Other labs; individual level table not yet verified in this pass |
+| Amplify Bot - Cooldown | Listed under Other labs; individual level table not yet verified in this pass |
+| Flame Bot - Burn Stack | Listed under Other labs; individual level table not yet verified in this pass |
+| Thunder Bot - Linger Time | Listed under Other labs; individual level table not yet verified in this pass |
+| Golden Bot - Duration | Listed under Other labs; individual level table not yet verified in this pass |
+| Amplify Bot - Duration | Listed under Other labs; individual level table not yet verified in this pass |
+| Basic Enemy Health | Listed under Other labs; individual level table not yet verified in this pass |
+| Fast Enemy Health | Listed under Other labs; individual level table not yet verified in this pass |
+| Fast Enemy Speed | Listed under Other labs; individual level table not yet verified in this pass |
+| Tank Enemy Health | Listed under Other labs; individual level table not yet verified in this pass |
+| Ranged Enemy Health | Listed under Other labs; individual level table not yet verified in this pass |
+| Boss Health | Listed under Other labs; individual level table not yet verified in this pass |
+| Protector Health | Listed under Other labs; individual level table not yet verified in this pass |
+| Protector Radius | Listed under Other labs; individual level table not yet verified in this pass |
+| Protector Damage Reduction | Listed under Other labs; individual level table not yet verified in this pass |
+| Enemy Health Level Skip | Listed under Other labs; individual level table not yet verified in this pass |
+| Wall Rebuild | Listed under Other labs; individual level table not yet verified in this pass |
+| Wall Regen | Listed under Other labs; individual level table not yet verified in this pass |
+| Wall Thorns | Listed under Other labs; individual level table not yet verified in this pass |
+| Wall Invincibility | Listed under Other labs; individual level table not yet verified in this pass |
+| Max Rend Armor Multiplier | Listed under Other labs; individual level table not yet verified in this pass |
+| Light Speed Shots | Listed under Other labs; individual level table not yet verified in this pass |
+| Black Hole disable Ranged Enemies | Listed under Other labs; individual level table not yet verified in this pass |
+| Common Drop Chance | Listed under Other labs; individual level table not yet verified in this pass |
+| Reroll Shards | Listed under Other labs; individual level table not yet verified in this pass |
+| Daily Mission Shards | Listed under Other labs; individual level table not yet verified in this pass |
+| Module Shard Cost | Listed under Other labs; individual level table not yet verified in this pass |
+| Module Coin Cost | Listed under Other labs; individual level table not yet verified in this pass |
+| Rare Drop Chance | Listed under Other labs; individual level table not yet verified in this pass |
+| Recharge Second Wind | Listed under Other labs; individual level table not yet verified in this pass |
+| Recharge Demon Mode | Listed under Other labs; individual level table not yet verified in this pass |
+| Recharge Missile Barrage | Listed under Other labs; individual level table not yet verified in this pass |
+| Reroll Daily Mission | Listed under Other labs; individual level table not yet verified in this pass |
+| Recharge Nuke | Listed under Other labs; individual level table not yet verified in this pass |
+| Workshop Enhancements | Listed under Other labs; individual level table not yet verified in this pass |
+| Unmerge Module | Listed under Other labs; individual level table not yet verified in this pass |
+| Shatter Shards | Listed under Other labs; individual level table not yet verified in this pass |
+| Auto Pick Ranking | Listed under Other labs; individual level table not yet verified in this pass |
+| Enhancement Attack - Coin Discount | Listed under Other labs; individual level table not yet verified in this pass |
+| Enhancement Defense - Coin Discount | Listed under Other labs; individual level table not yet verified in this pass |
+| Swamp Rend - Basic Enemies | Listed under Other labs; individual level table not yet verified in this pass |
+| Swamp Rend - Additional Enemies | Listed under Other labs; individual level table not yet verified in this pass |
+| Lightning Amplifier - Scatter | Listed under Other labs; individual level table not yet verified in this pass |
+| Damage Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Attack Speed Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Health Regen Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Range Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Cash Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Coins Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Slow Aura Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Critical Chance Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Enemy Balance Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Fortress Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Free Upgrades Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Extra Orb Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Plasma Cannon Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Critical Coin Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Wave Skip Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Intro Sprint Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Land Mine Stun Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Recovery Package Chance Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Death Ray Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Energy Net Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Super Tower Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Second Wind Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Demon Mode Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Energy Shield Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Wave Accelerator Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Berserker Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Ultimate Crit Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Nuke Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Death Wave Cells Bonus | Listed under Other labs; individual level table not yet verified in this pass |
+| Death Wave Damage Amplifier | Listed under Other labs; individual level table not yet verified in this pass |
+| Death Wave Armor Stripping | Listed under Other labs; individual level table not yet verified in this pass |
+| Garlic Thorns | Listed under Other labs; individual level table not yet verified in this pass |
+| Cannon Effect Bans | Listed under Other labs; individual level table not yet verified in this pass |
+| Armor Effect Bans | Listed under Other labs; individual level table not yet verified in this pass |
+| Generator Effect Bans | Listed under Other labs; individual level table not yet verified in this pass |
+| Core Effect Bans | Listed under Other labs; individual level table not yet verified in this pass |
+| Inner Land Mine - Chrono Jump | Listed under Other labs; individual level table not yet verified in this pass |
+| Area Of Effect Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Knockback Resistance | Listed under Other labs; individual level table not yet verified in this pass |
+| Thorns Resistance | Listed under Other labs; individual level table not yet verified in this pass |
+| Orb Resistance | Listed under Other labs; individual level table not yet verified in this pass |
+| Plasma Cannon Resistance | Listed under Other labs; individual level table not yet verified in this pass |
+| Death Ray Resistance | Listed under Other labs; individual level table not yet verified in this pass |
+| Ultimate Weapon Durations | Listed under Other labs; individual level table not yet verified in this pass |
+| Death Defy Down | Listed under Other labs; individual level table not yet verified in this pass |
+| Energy Shields Down | Listed under Other labs; individual level table not yet verified in this pass |
+| Fast's Ultimate | Listed under Other labs; individual level table not yet verified in this pass |
+| Ranged Ultimate | Listed under Other labs; individual level table not yet verified in this pass |
+| Boss's Ultimate | Listed under Other labs; individual level table not yet verified in this pass |
+| Basic's Ultimate | Listed under Other labs; individual level table not yet verified in this pass |
+| Tank's Ultimate | Listed under Other labs; individual level table not yet verified in this pass |
+| Protector's Ultimate | Listed under Other labs; individual level table not yet verified in this pass |
+| Armored Enemies | Listed under Other labs; individual level table not yet verified in this pass |
+| Enemy Speed | Listed under Other labs; individual level table not yet verified in this pass |
+| More Enemies | Listed under Other labs; individual level table not yet verified in this pass |
+| Enemy Attack Speed | Listed under Other labs; individual level table not yet verified in this pass |
+| Ray Enemy Health | Listed under Other labs; individual level table not yet verified in this pass |
+| Vampire Enemy Health | Listed under Other labs; individual level table not yet verified in this pass |
+| Scatter Enemy Health | Listed under Other labs; individual level table not yet verified in this pass |
+| Ranged Enemy Range | Listed under Other labs; individual level table not yet verified in this pass |
+| Enhancement Utility - Coin Discount | Listed under Other labs; individual level table not yet verified in this pass |
+| Bot Bot - Cooldown | Listed under Other labs; individual level table not yet verified in this pass |
+| Bot Bot - Duration | Listed under Other labs; individual level table not yet verified in this pass |
+| Assist Module Substats - Cannon | Listed under Other labs; individual level table not yet verified in this pass |
+| Assist Module Substats - Core | Listed under Other labs; individual level table not yet verified in this pass |
+| Assist Module Bonus - Cannon | Listed under Other labs; individual level table not yet verified in this pass |
+| Assist Module Bonus - Generator | Listed under Other labs; individual level table not yet verified in this pass |
+| Assist Module Bonus - Core | Listed under Other labs; individual level table not yet verified in this pass |
+| Dissonant Echo - Utility | Listed under Other labs; individual level table not yet verified in this pass |
+| Dissonant Echo - Attack | Listed under Other labs; individual level table not yet verified in this pass |
+| Dissonant Echo - Ultimate Weapons | Listed under Other labs; individual level table not yet verified in this pass |
+| Overcharge Exponent Reducer | Listed under Other labs; individual level table not yet verified in this pass |
+| Commander Radius | Listed under Other labs; individual level table not yet verified in this pass |
+| Saboteur Attack Speed | Listed under Other labs; individual level table not yet verified in this pass |
+| Cells Mastery | Listed under Other labs; individual level table not yet verified in this pass |
+| Global Presets | Listed under Other labs; individual level table not yet verified in this pass |
+| Primary Module Bonus - Cannon | Listed under Other labs; individual level table not yet verified in this pass |
+| Primary Module Bonus - Generator | Listed under Other labs; individual level table not yet verified in this pass |
+| Primary Module Bonus - Core | Listed under Other labs; individual level table not yet verified in this pass |
+
+## Additional individually indexed MyTower route found in this pass
+
+- [Enemy Health Level Skip](https://mytower.app/labs/Enemy%20Health%20Level%20Skip) — MyTower search index exposes the route and first rows, but the available extract is truncated before the full level table. Do not mark it complete until every row and column is captured.
+
+## Extraction checklist and rules
+
+1. Open the individual MyTower lab route for each candidate name.
+2. Record the displayed maximum level and every displayed row, including level 0 if shown.
+3. Preserve the exact visible column set for each lab; do not force a common schema if MyTower omits columns.
+4. Record page input state: speedup, lab speed, relic bonus %, lab discount, and Gold Boxes.
+5. Preserve exact displayed coins, cumulative coins, remaining coins, coins/hour, durations, cumulative durations, remaining durations, and gem values when present.
+6. Keep missing columns and inaccessible pages explicit. Never extrapolate missing levels or calculate substitute values.
+7. A page is complete only after the last displayed level and the source-rendered remaining-to-max summary have been checked.
+
+## Current completion status
+
+- Direct MyTower tables already captured: **18 lab/mastery pages** in Labs.md, plus the separately retained 9-row Berserker Mastery value summary.
+- First-party discovery candidates in this index: **230 unique names**.
+- Individual route/page-table verification for the full candidate list: **not complete**.
+- No TheTowerSDK, Tower Hub, Tower Companion, or other external source is used to fill this index or the MyTower tables.
