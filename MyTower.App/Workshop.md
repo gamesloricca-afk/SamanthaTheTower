@@ -1,0 +1,95 @@
+# MyTower.app — Workshop and Enhancements
+
+**Inspection date:** 2026-12-05  
+**Coverage:** Representative individual pages from Attack, Defense, Utility, and Enhancement routes. This is not a full extraction of all upgrade levels.
+
+## Route families
+
+- Workshop upgrades: `/workshop/upgrade/{attack|defense|utility}/{upgrade-name}`
+- Workshop Enhancements: `/workshop/enhancement/{attack|defense|utility}/{enhancement-name}`
+
+Observed individual routes:
+- Attack: Attack Speed, Critical Chance
+- Defense: Health, Health Regen, Defense Absolute
+- Utility: Recovery Amount, Max Recovery, Enemy Health Level Skip, Coins / Kill Bonus, Free Utility Upgrade
+- Enhancements: Health +, Coin Bonus +, Cash Bonus +, Free Upgrades +
+
+## Common Workshop table behavior
+
+The individual upgrade pages expose:
+- Current progress / level input
+- Maximum level indicator
+- Coin cost, cumulative coin cost, and remaining coin cost
+- Cash cost, cumulative cash cost, and remaining cash cost (on pages where applicable)
+- Lab-based discount note for the upgrade family
+- Table / Graph and column controls on pages with expanded table UI
+
+Workshop upgrade tables are not the same as in-run cash upgrades conceptually: these pages show permanent upgrade levels and their cost progression. The exact visible values depend on page, current progress, and applicable discount state.
+
+## Sample — Attack Speed
+
+Source: https://mytower.app/workshop/upgrade/attack/Attack%20Speed
+
+| Level | Value | Coin cost | Cumulative coins | Cash cost | Cumulative cash |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 1.00 | — | 0 | — | 0 |
+| 1 | 1.05 | 30 | 30 | 5 | 5 |
+| 2 | 1.10 | 56 | 86 | 7 | 12 |
+| 3 | 1.15 | 92 | 178 | 10 | 22 |
+| 4 | 1.20 | 140 | 318 | 15 | 37 |
+| 5 | 1.25 | 200 | 518 | 21 | 58 |
+| 6 | 1.30 | 274 | 792 | 28 | 86 |
+
+Page max shown: 99 levels. The table note reports attack discount lab 0 (0% off) in this snapshot.
+
+## Sample — Defense Health
+
+Source: https://mytower.app/workshop/upgrade/defense/Health
+
+- Page max shown: 6,000.
+- The page explicitly states levels above 6,000 cannot be bought.
+- It exposes current progress and a level-above-cap input.
+- The displayed level-0 value is 5; level 1 is 10; level 2 is 15.08.
+- Cost columns include coins and cash, both cumulative and remaining.
+
+## Sample — Utility Recovery Amount
+
+Source: https://mytower.app/workshop/upgrade/utility/Recovery%20Amount
+
+| Level | Value | Coin cost | Cumulative coins | Cash cost | Cumulative cash |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 0.14 | — | 0 | — | 0 |
+| 1 | 0.14 | 1.00K | 1.00K | 30 | 30 |
+| 2 | 0.15 | 1.05K | 2.06K | 41 | 71 |
+| 3 | 0.15 | 1.16K | 3.22K | 57 | 128 |
+| 4 | 0.16 | 1.45K | 4.67K | 80 | 208 |
+| 5 | 0.16 | 2.09K | 6.76K | 112 | 320 |
+
+The page note reports utility discount lab 0 (0% off) in this snapshot.
+
+## Common Enhancement table behavior
+
+Enhancement pages expose:
+- Current progress
+- Batch increments (x1, x5, x10, x100)
+- Table / Graph and column controls
+- Level, multiplier/value, per-level coin cost, cumulative coin cost, and remaining coin cost
+- Coin reduction by lab × vault, shown as a percentage off
+
+Example routes:
+- Health +: https://mytower.app/workshop/enhancement/defense/Health%20%2B
+- Coin Bonus +: https://mytower.app/workshop/enhancement/utility/Coin%20Bonus%20%2B
+- Cash Bonus +: https://mytower.app/workshop/enhancement/utility/Cash%20Bonus%20%2B
+- Free Upgrades +: https://mytower.app/workshop/enhancement/utility/Free%20Upgrades%20%2B
+
+Selected snapshot: Coin Bonus + starts at 1.00× at level 0, 1.01× at level 1 (5.00B coins), 1.02× at level 2 (6.25B coins), and 1.03× at level 3 (12.46B coins). These are page-state values, not a universal price table for other enhancements.
+
+Source: https://mytower.app/workshop/enhancement/utility/Coin%20Bonus%20%2B
+
+## Coverage gaps
+
+- All upgrade names under the three Workshop categories have not been enumerated.
+- All enhancement names under Attack, Defense, and Utility have not been enumerated.
+- Full level tables and exact maximums have not been captured for every item.
+- Current progress, lab discounts, vault discounts, and imported-save state need controlled comparisons before deriving general cost formulas.
+- No cost formula should be inferred from a handful of table rows.
