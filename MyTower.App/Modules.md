@@ -75,3 +75,12 @@ This is an order-of-operations statement from MyTower Help, not a complete Core 
 Ultimate Weapons Help states that Harmony Conductor can cause poisoned enemies to sometimes miss their attacks. This is a Help-described interaction only; this pass did not inspect Harmony Conductor's standalone module detail page, rarity scaling, probability, duration, or exact trigger conditions.
 
 Source: [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons), rechecked 2026-12-05.
+
+
+## Pulsar Harvester — Tower Hub external calculator cross-reference
+
+Tower Hub provides a dedicated calculator at [Pulsar Harvester](https://www.tower-hub.com/tools/pulsar-harvester). Its v29 page models a proc on each projectile hit, reducing one enemy's health and attack level. The page describes a level-400 cap (399 with Light Speed Shots), rarity chances of Epic 1%, Legendary 1.5%, Mythic 2% and Ancestral 2.5%, and an average of 40 hits per proc for its time estimates.
+
+The page explicitly treats hits per second as a user assumption and proc/time totals as averages. It distinguishes flat damage sources that benefit from level reduction from percentage-of-health damage sources that do not. These are Tower Hub model claims, not MyTower table rows or independent game-code verification.
+
+See [TowerHub.md](TowerHub.md) for the source and caveats. Preserve this as a separate cross-reference; do not fill missing MyTower module table rows from the calculator.
