@@ -1,7 +1,7 @@
 # MyTower.app — Labs and Masteries
 
 **Inspection date:** 2026-12-05  
-**Coverage:** Lab page schema and selected ordinary/Mastery pages. Not a complete research index or full extraction of every lab's levels.
+**Coverage:** 25 selected MyTower page tables (225 rows) plus the complete TheTowerSDK 0.14.1 reference catalog in [LabCatalog.SDK.md](LabCatalog.SDK.md): 234 unique lab records and 6,170 level rows. These are separate provenance streams; the SDK snapshot does not replace MyTower's input-dependent page values.
 
 ## Lab page structure
 
@@ -17,6 +17,12 @@ Individual lab pages use `/labs/{lab-name}`. The indexed pages expose:
 - Gems, Total Gems, Remaining Gems
 
 The displayed cost/time/gem totals depend on the current page inputs. A static scrape is a snapshot, not a canonical value for every account.
+
+## Complete SDK lab catalog
+
+The complete per-level SDK snapshot is maintained separately in [LabCatalog.SDK.md](LabCatalog.SDK.md). It contains **234 unique lab records and 6,170 level rows** from `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The SDK describes its catalog as hand-maintained data checked against a community Effective Paths sheet, not as a live game API. Treat its values as supporting reference data, not automatic proof of in-game behavior.
+
+The 25 selected MyTower tables below retain the richer page-specific columns (including rendered coin totals, time, and gems) and their captured page inputs. Do not overwrite those snapshots with SDK cost/duration values. Differences remain visible for reconciliation.
 
 ## Directly surfaced pages
 
@@ -92,7 +98,7 @@ Sources:
 - Lab Speed, relic bonus, lab discount, Gold Boxes, and speedup are independent page inputs and can change displayed duration/cost outputs.
 - Do not compare gem totals across different snapshots unless their speedup and other inputs match.
 - Do not infer a formula from a handful of level rows.
-- Full lab catalogue, every mastery, every maximum level, and all complete level tables remain to be enumerated.
+- The SDK 0.14.1 catalog snapshot is fully transcribed in LabCatalog.SDK.md (234 records / 6,170 level rows). Exhaustive direct inspection of every individual MyTower lab route and its page-specific rendered columns remains separate work; the 25 MyTower page tables here are not presented as 234 direct MyTower inspections.
 - Mastery pages are not interchangeable: the level values/effects are card-specific even when their cost tables look alike.
 
 ## Ultimate Weapon labs referenced in the Help article
