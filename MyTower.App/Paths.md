@@ -214,3 +214,23 @@ The page labels its result as a heuristic starting point, not advice. It require
 Source: https://mytower.app/paths/stone-ehp
 
 This is a different path objective from Lab EHP: it evaluates stone levers rather than ranking lab research.
+
+
+## Inner Land Mines Plus Path
+
+Route: https://mytower.app/paths/ilm-plus
+
+This path models Inner Land Mines damage and ILM+ burst output. Its visible inputs include:
+- Start Damage level (0–35)
+- Start Plus level and ILM+ unlock cost
+- Damage and Quantity Core substats (primary and assist)
+- Substat efficiency
+- Burst scenario: precharge seconds, total mine hits, precharged mines, mine spacing, Chrono Jump lab
+
+Its ranked output includes upgrade type, Damage/Plus levels, per-step and cumulative stones, mine damage, Plus per second, burst multiplier, total damage, percent delta, and ROI per stone.
+
+The inspected default snapshot reports start damage 90 at D0 with Plus locked, a 500-stone unlock, and a 50-step path totaling 39.89K stones. It reports a modeled burst multiplier of ×10,087.2 across 9 mines and final damage 92.99M. These are outputs for the page's default/example configuration, not universal game constants.
+
+Source: https://mytower.app/paths/ilm-plus
+
+The page demonstrates that at least one UW Plus path is a scenario model with explicit burst assumptions and ROI output. It must not be conflated with the general Lab Damage greedy research path.
