@@ -18,12 +18,6 @@ Individual lab pages use `/labs/{lab-name}`. The indexed pages expose:
 
 The displayed cost/time/gem totals depend on the current page inputs. A static scrape is a snapshot, not a canonical value for every account.
 
-## Complete SDK lab catalog
-
-The complete per-level SDK snapshot is maintained separately in [LabCatalog.SDK.md](LabCatalog.SDK.md). It contains **234 unique lab records and 6,170 level rows** from `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The SDK describes its catalog as hand-maintained data checked against a community Effective Paths sheet, not as a live game API. Treat its values as supporting reference data, not automatic proof of in-game behavior.
-
-The 18 MyTower tables among the 25 selected tables below retain richer page-specific columns (including rendered coin totals, time, and gems) and their captured page inputs. Seven other tables are explicitly external cross-references. Do not overwrite MyTower snapshots with SDK cost/duration values. Tower Hub's current overview separately reports 230 labs / 6,037 levels, which differs from the SDK 0.14.1 count; preserve this as an unresolved cross-source discrepancy rather than selecting a winner.
-
 ## Directly surfaced pages
 
 | Route | Type | Max level shown |
@@ -98,7 +92,7 @@ Sources:
 - Lab Speed, relic bonus, lab discount, Gold Boxes, and speedup are independent page inputs and can change displayed duration/cost outputs.
 - Do not compare gem totals across different snapshots unless their speedup and other inputs match.
 - Do not infer a formula from a handful of level rows.
-- The SDK 0.14.1 catalog snapshot is fully transcribed in LabCatalog.SDK.md (234 records / 6,170 level rows). Exhaustive direct inspection of every individual MyTower lab route and its page-specific rendered columns remains separate work; the 25 MyTower page tables here are not presented as 234 direct MyTower inspections.
+- MyTower's own Lab EHP path provides the candidate inventory in LabIndex.md. The 18 direct page tables here are a partial capture; every remaining candidate route still needs individual page inspection.
 - Mastery pages are not interchangeable: the level values/effects are card-specific even when their cost tables look alike.
 
 ## Ultimate Weapon labs referenced in the Help article
@@ -514,10 +508,6 @@ Source: https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time
 **Batch extraction count:** 35 level rows and 426 displayed table fields across seven distinct lab pages. Thunder Bot Linger Time is 20 levels; the other six pages are fully captured at their displayed maxima.
 
 
-## Seven further complete lab tables — external cross-reference sources
-
-**Provenance separation:** the next seven tables are not MyTower snapshots. They are transcribed from the named independent reference pages. The two Poison Swamp tables are generated from TheTowerSDK data and explicitly identify game data version v29.2.0; Tower Hub and Tower Companion tables retain their own source provenance. Do not merge these into a single versionless dataset or treat them as official in-game verification.
-
 ## MyTower-only coverage status
 
 This file now contains only tables transcribed from MyTower pages. The seven cross-reference tables from TheTowerSDK, Tower Hub, and Tower Companion have been excluded from the MyTower dataset.
@@ -527,3 +517,19 @@ This file now contains only tables transcribed from MyTower pages. The seven cro
 **Discovery index:** see [LabIndex.md](LabIndex.md). Its names are transcribed from MyTower's own Lab EHP path page, which shows analyzed labs and other labs. That path is useful as a first-party discovery inventory, but it is not itself a complete page-by-page level-table export. Every candidate still needs its individual MyTower lab page opened and its rendered table captured.
 
 MyTower's individual lab tables include input-dependent outputs (lab speed, relic bonus, lab discount, Gold Boxes and speedup settings). Preserve the displayed input state and do not treat coin/time/gem columns as universal constants. Missing or unindexed page data remains explicitly unfilled.
+
+
+## Enemy Health Level Skip — partial MyTower index extract
+
+**Route:** https://mytower.app/labs/Enemy%20Health%20Level%20Skip  
+**Page state shown by MyTower:** `C 0 T 20 M 20` (20 levels). The search-index extract exposes the first five rows only; rows 6–20 are not available in the current readable extract and are intentionally not inferred.
+
+| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |
+|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|
+| 1 | 0.10 | 900.00M | 900.00M | 744.33B | 54.05M | 16h, 39m | 16h, 39m | 129 days, 14h, 35m | 114 | 114 | 17,460 |
+| 2 | 0.20 | 1.01B | 1.91B | 743.32B | 40.37M | 1 day, 1h, 1m | 1 day, 17h, 40m | 128 days, 13h, 34m | 169 | 283 | 17,291 |
+| 3 | 0.30 | 1.16B | 3.07B | 742.16B | 34.63M | 1 day, 9h, 30m | 3 days, 3h, 10m | 127 days, 4h, 4m | 219 | 502 | 17,072 |
+| 4 | 0.40 | 1.43B | 4.50B | 740.73B | 33.79M | 1 day, 18h, 19m | 4 days, 21h, 29m | 125 days, 9h, 45m | 270 | 772 | 16,802 |
+| 5 | 0.50 | 1.94B | 6.44B | 738.79B | 37.57M | 2 days, 3h, 38m | 7 days, 1h, 7m | 123 days, 6h, 7m | 324 | 1,096 | 16,478 |
+
+**Status:** PARTIAL — 5/20 rows visible. This does not count as a complete lab table.
