@@ -268,7 +268,7 @@ A further indexed-page pass surfaced the following MyTower routes and interface 
 - /bots/Thunder%20Bot — Standard/Plus selector and per-track Duration, Cooldown, Linger, Range, medal costs, cumulative/remaining totals, and Estimated coverage. Standard sample rows captured; Plus values remain unextracted.
 
 ### Data
-- /data/battle-conditions?tab=tournament-heat — indexed Tournament Heat table exposes condition-specific level/value entries, including More Enemies, Plasma Cannon Resistance, Energy Shields Down, and Death Defy Down. It is a tab-specific snapshot, not a complete Battle Conditions catalogue.
+- /data/battle-conditions?tab=tournament-heat — indexed Tournament Heat table exposes Start and Heat 20–1,000 columns and condition rows for resistances, enemy speed/attack speed, More Enemies, Energy Shields Down, Death Defy Down, enemy Ultimates, and other condition-specific units. It is a tab-specific snapshot, not a complete Battle Conditions catalogue.\n- /data/elite-spawns — Single/Double Spawn thresholds, T1–T24 cell ranges, and per-tier threshold-wave matrix; selected rows inspected.
 - Guessed direct paths /data/enemies, /data/fleets, and /data/milestones could not be read by the current page reader. Their route names remain unconfirmed and no page contents are recorded.
 
 ### Coverage status
