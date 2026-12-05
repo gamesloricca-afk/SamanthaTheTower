@@ -191,3 +191,26 @@ Source: https://mytower.app/paths/lab-ehp
 - No complete route list was recovered for Bot, Module, Workshop, or other Lab/Stone path variants.
 - UW Plus Path and Spotlight Coverage Path are Help-confirmed names only; their own configuration and outputs need direct inspection.
 - No general formula for every path family should be inferred from the Lab Damage Path algorithm.
+
+
+## Stone EHP Path
+
+Route: https://mytower.app/paths/stone-ehp
+
+The page computes a defensive build snapshot from current upgrade levels and equipped items. It displays:
+- Max Tower HP
+- Damage reduction
+- Enemy modifier
+- Total EHP
+- Workshop Enhancements
+- Dissonance defense bonus by tier
+- Relics and Vault levels
+- Analyzed stone levers and locked prerequisites
+
+The visible analyzed levers include Armor assist main/substat efficiency, Generator/Core assist substat efficiency, Health Mastery, Extra Defense Mastery, UW unlocks, UW+ levels, and assist-module rarity caps. Some entries are locked when a required module/card/UW is not owned.
+
+The page labels its result as a heuristic starting point, not advice. It requires an imported save or accurately completed input sections.
+
+Source: https://mytower.app/paths/stone-ehp
+
+This is a different path objective from Lab EHP: it evaluates stone levers rather than ranking lab research.
