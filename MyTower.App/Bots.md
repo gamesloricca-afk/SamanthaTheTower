@@ -188,3 +188,22 @@ The visible per-level medal cost sequence begins 100, 140, 180, 220, 260, and co
 Sources:
 - https://mytower.app/bots/Golden%20Bot
 - https://mytower.app/bots/Thunder%20Bot
+
+
+## Tower Hub cross-reference — external community snapshot (v29)
+
+Tower Hub's bot reference provides a five-bot comparison not covered by the two MyTower detail pages currently captured. Keep these values source-labelled; do not insert them into the MyTower Standard tables as though they came from MyTower.
+
+| Bot | Tower Hub base → max effect | Tower Hub medals to max |
+|---|---:|---:|
+| Golden Bot | x2 → x8 coins | 56,100 |
+| Amplify Bot | x3.5 → x15.5 damage | 54,420 |
+| Flame Bot | 20% → 95% damage reduction | 46,300 |
+| Bot Bot | x1.05 → x2 effect multiplier | 44,440 |
+| Thunder Bot | 20% → 80% linger slow | 30,600 |
+
+Source: [Tower Hub — Bots](https://www.tower-hub.com/wiki/bot). Its unlock-cost list is 150 / 300 / 600 / 900 / 1,200 medals, and it describes a 25-level cooldown lab at −1 second per level.
+
+Cross-check: the Tower Hub max-medal totals for Golden Bot (56,100) and Thunder Bot (30,600) match the corresponding MyTower Standard page totals recorded above. This is a numeric agreement between two community tools, not official-game verification. Amplify Bot, Flame Bot and Bot Bot remain Tower Hub-only in this reference set; their MyTower direct pages are still open. Keep Thunder Bot Standard/Linger and Titan Shock Bot+ as distinct tracks.
+
+See [TowerHub.md](TowerHub.md) for source context and [TheTowerSDK.md](TheTowerSDK.md) for pinned SDK data surfaces.
