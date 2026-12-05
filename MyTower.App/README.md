@@ -118,3 +118,10 @@ These are third-party MyTower page snapshots, not independently verified game me
 A direct MyTower Poison Swamp page recheck added 50+ discrete table data points to UltimateWeapons.md: complete visible opening rows for Damage/Duration/Cooldown, plus the indexed higher Damage rows 17–35, including per-level and cumulative stone costs and remaining totals. Displayed caps and total track costs are recorded; missing levels 6–16 and the separate Plus table remain gaps.
 
 This is a third-party page snapshot, not independent game verification.
+
+
+## Death Wave Cells Bonus lab table — 2026-12-05
+
+Labs.md now records the directly indexed 20-level Death Wave Cells Bonus table: level value, per-level and cumulative coin costs, and per-level gem costs (100 displayed numeric data points across five fields), plus the page's remaining-to-max summary. This is one MyTower page snapshot with configurable speedup/lab-speed/relic/discount/Gold Box inputs; it is not an official-game verification or a formula for other labs.
+
+Source: https://mytower.app/labs/Death%20Wave%20Cells%20Bonus
