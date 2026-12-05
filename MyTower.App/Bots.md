@@ -100,3 +100,50 @@ The selector exposes Standard and Plus, but the indexed capture returned the Sta
 Sources:
 - https://mytower.app/bots/Golden%20Bot
 - https://mytower.app/bots/Thunder%20Bot
+## Bot cross-references surfaced outside the Bot detail pages — 2026-12-05
+
+The Bot detail catalogue is still incomplete, but MyTower's own Path and Help pages establish additional named Bot systems and model relationships.
+
+### Bot names and lab tracks visible in Lab EHP
+
+The Lab EHP page lists these Bot research candidates:
+- Flame Bot — Cooldown
+- Thunder Bot — Cooldown
+- Golden Bot — Cooldown
+- Amplify Bot — Cooldown
+- Flame Bot — Burn Stack
+- Thunder Bot — Linger Time
+- Golden Bot — Duration
+- Amplify Bot — Duration
+- Bot Bot — Cooldown
+- Bot Bot — Duration
+
+The EHP page marks these entries as **not ranked / no modeled EHP effect** in that objective. This does not mean they have no damage, economy, or other gameplay value.
+
+Source: https://mytower.app/paths/lab-ehp
+
+### Amplify Bot and Bot Bot in the Lab Damage model
+
+The Lab Damage page states that Amp Bot contribution is evaluated using its uptime and the portion of the field covered by its Range, with additional value when Bot Bot is active with it. Amp Bot+ and Flame Bot+ are evaluated on the same uptime/coverage basis.
+
+This is a declared MyTower model rule. It does not disclose the complete underlying Bot stat tables or a formula for Estimated coverage.
+
+Source: https://mytower.app/paths/lab-damage
+
+### Bot Plus interaction documented by Help
+
+The Ultimate Weapons Help article says Amplify Bot's Echoing Shot (Bot+) repeats Smart Missile and Inner Land Mine hits on enemies in its aura. It also says Echoing Shot can repeat Death Wave tags on enemies in the aura.
+
+Keep this Help-derived interaction separate from Bot page table values. The individual Amplify Bot and Plus detail pages have not yet been directly inspected in this pass.
+
+Source: https://mytower.app/help/ultimate-weapons
+
+### Still unresolved
+
+- Direct Flame Bot and Amplify Bot detail URLs and their complete Standard/Plus tables.
+- Golden Bot and Thunder Bot Plus numeric tables.
+- Bot Bot's full effect, prerequisites, and detail page.
+- Exact Bot path routes and full candidate ranking contract.
+- Estimated coverage calculation and its dependence on Range, duration, cooldown, and battlefield geometry.
+
+Do not create guessed Bot routes or infer missing Plus values from Standard tables.
