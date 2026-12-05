@@ -500,3 +500,19 @@ The current Labs.md milestone contains 25 distinct tables with all source-displa
 | /help/ultimate-weapons | Weapon mechanics, stat calculation order, cooldown/duration, sync, modules/perks, and Simulator guidance | Indexed article rechecked; detailed notes retained in Help.md; not official-game verification |
 
 The landing-page gap must not be treated as evidence that no further Help articles exist. Do not invent article slugs. Continue by capturing the actual rendered /help link list, then inspect every linked article and record per-article status in Help.md. Preserve MyTower linkback attribution.
+
+## User-supplied MyTower Help routes — 2026-12-05
+
+The following exact route list was supplied for the Help-copy task. Status reflects direct inspection with the available public reader, not assumptions based on route existence.
+
+| Route | URL | Coverage status |
+|---|---|---|
+| /help | https://mytower.app/help | Identified; direct reader inaccessible; landing-page contents and article catalogue not copied |
+| /help/ultimate-weapons | https://mytower.app/help/ultimate-weapons | Indexed article text available; existing detailed notes in Help.md rechecked |
+| /help/perks | https://mytower.app/help/perks | Identified; direct reader inaccessible; article content not copied |
+| /help/enemies-and-waves | https://mytower.app/help/enemies-and-waves | Identified; direct reader inaccessible; article content not copied |
+| /help/tower-stats | https://mytower.app/help/tower-stats | Identified; direct reader inaccessible; article content not copied |
+| /help/builds | https://mytower.app/help/builds | Identified; direct reader inaccessible; article content not copied |
+| /help/glossary | https://mytower.app/help/glossary | Identified; direct reader inaccessible; article content not copied |
+
+**Coverage result:** 1 child article rechecked; 5 child articles identified but not copied; Help index identified but not copied. Do not mark this Help set complete. No missing content was inferred. See Help.md for the per-route audit trail and next action.
