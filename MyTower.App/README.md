@@ -104,3 +104,11 @@ Bots.md now includes intermediate Standard-mode checkpoints for Golden Bot and T
 ## Ultimate Weapon Help — unlock and timing rules — 2026-12-05
 
 Help.md and UltimateWeapons.md were expanded with the nine-position UW/UW+ unlock price sequences, the stat-assembly order and named clamps, and additional cooldown behavior: overshoot carry, activation-start cadence, version-29.1 fresh-run readiness exception, weapon-specific retrigger rules, Galaxy Compressor reduction/exclusion, tournament duration floors, and saved-run continuation. These are MyTower Help statements and remain external-unverified rather than canonical game verification.
+
+## Chrono Field and Berserker recheck — 2026-12-05
+
+A direct MyTower page recheck added 25 Chrono Field upgrade-table row snapshots (ordinary Upgrades tab) to UltimateWeapons.md, covering levels 0–12 across Duration/Slow/Cooldown and Duration levels 13–24. The full page's additional Duration checkpoints through level 35, distinct track caps, and combined 9,946-stone remaining cost are also recorded. Plus values were not inferred.
+
+Cards.md now records Berserker's Viking Funeral Mastery name, 750-stone Mastery cost, and its displayed level 0–9 values (30–300). Inventory.md indexes both source routes.
+
+These are third-party MyTower page snapshots, not independently verified game mechanics. Existing files only were edited on TestAccount.
