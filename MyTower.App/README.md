@@ -223,3 +223,15 @@ The requested Help scope is now explicit: /help, /help/ultimate-weapons, /help/p
 The available public reader returned indexed article text only for Ultimate Weapons; the direct reader could not open the landing page or the other five child articles. Existing Ultimate Weapons notes remain the only article content rechecked in this pass. The other five child articles and the index are **identified but not copied**. No content was fabricated from route names or outside sources.
 
 Next: secure readable page text/rendered access for the remaining six routes, then copy into the existing topic files and mark each route complete only after source comparison.
+
+
+## Ultimate Weapons Help — internal-link audit — 2026-12-05
+
+The full indexed text of https://mytower.app/help/ultimate-weapons was rechecked for link references. Twenty-two named references were inventoried in Help.md (including same-article section references). The search-index text does not expose anchor href attributes, so no exact article anchor URL could be recovered from that source alone.
+
+Three related MyTower URLs were independently surfaced and tested:
+- Battle Conditions data: https://mytower.app/data/battle-conditions?tab=tournament-heat — indexed content found; direct reader inaccessible.
+- Chrono Field input: https://mytower.app/uws/Chrono%20Field — indexed content found; page shell opened with no readable lines.
+- Poison Swamp input: https://mytower.app/uws/Poison%20Swamp — indexed content found; direct reader inaccessible.
+
+No broken links have been confirmed. Reader extraction failure is not evidence of a broken destination. Remaining blocker: obtain the article's rendered DOM or another anchor-aware source to recover exact hrefs and test every link individually. See Help.md for the full label-by-label register.
