@@ -66,6 +66,11 @@ Bot page tables expose multiple stat tracks, medal costs, cumulative/remaining m
 
 | Page / route | Function | Status |
 |---|---|---|
+| /tools/perk-monte-carlo | Monte Carlo simulation of perk selection | Indexed page content inspected |
+
+
+| Page / route | Function | Status |
+|---|---|---|
 | /tools/gem-calculator | Gem Rush duration/cost calculator | Indexed page content inspected |
 | /tools/enemy-stats/advanced?from=lab-ehp-path | Enemy Stats; Wave Thresholds and Stats | Indexed page content inspected |
 | Range Visualizer | Range/shockwave/Black Hole/ILM/enemy movement visualizer | Announced by community; route not established |
