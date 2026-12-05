@@ -293,3 +293,20 @@ The page displays numerous current-level inputs as not analyzed and separately m
 - **not ranked / no modeled EHP effect** = excluded from this path's EHP objective, not globally useless.
 
 Source: https://mytower.app/paths/lab-ehp (indexed page rechecked 2026-12-05).
+## Bot model evidence cross-reference — 2026-12-05
+
+The current Lab Damage Path page explicitly includes Bot uptime and field coverage in its damage evaluation:
+- Amp Bot is weighted by the fraction of time it is active and the fraction of the field its Range covers.
+- Additional value is counted where Bot Bot overlaps with Amp Bot.
+- Amp Bot+ and Flame Bot+ are evaluated using the same uptime/coverage approach.
+- The path treats recurring effects by uptime and/or coverage rather than assuming every timed effect is permanently active.
+
+The Lab EHP Path separately lists Flame Bot, Thunder Bot, Golden Bot, Amplify Bot, and Bot Bot cooldown/duration research as not ranked because it has no modeled EHP effect in that path. This is an objective-specific exclusion, not a global judgement of usefulness.
+
+Sources:
+- https://mytower.app/paths/lab-damage
+- https://mytower.app/paths/lab-ehp
+
+## Clarification: not-ranked is not zero-value
+
+The Lab EHP page's "not ranked (no modeled EHP effect)" label means the candidate is outside the defensive objective as modelled by that page. It must not be translated into "useless", "no effect in game", or "zero value" for damage/economy objectives. Likewise, "not analyzed" and "locked" are separate page states.
