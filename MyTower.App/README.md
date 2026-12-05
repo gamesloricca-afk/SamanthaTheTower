@@ -203,3 +203,15 @@ Lab data in this project is sourced only from `mytower.app`. `Labs.md` contains 
 **Status:** repository and existing progress inspected; live-source extraction is **BLOCKED pending readable MyTower page/export access**. Existing notes remain intact. No canonical GKB publication is implied by this MyTower reference task.
 
 **Next action:** provide either (a) the exact MyTower page URLs or exported data files to copy, or (b) an authenticated browser session with the required pages already accessible. Continue appending source-linked observations to the relevant existing topic files and update Inventory.md/this log as each route is completed. Preserve the MyTower attribution/linkback requirement above.
+
+## Help section copy — progress checkpoint — 2026-12-05
+
+Requested source: https://mytower.app/help
+
+- Rechecked the Help-specific work area and the existing Help.md notes.
+- The exact Help landing page did not expose readable content through the available public reader; its complete article catalogue could not be enumerated.
+- The indexed child article https://mytower.app/help/ultimate-weapons was accessible and rechecked. Its major subject sections and the existing captured notes were compared; the file already contains the detailed article material recorded in the earlier extraction.
+- Help.md now records this checkpoint and explicitly distinguishes the accessible Ultimate Weapons article from the inaccessible/unverified top-level catalogue.
+- Inventory.md records the Help landing route and article coverage status.
+
+**Status:** partial Help-source revalidation; not a complete copy of the /help landing page or all Help articles. No unseen article content was inferred. Source claims remain third-party MyTower documentation, not official-game verification. Continue when the rendered index/article links are accessible.
