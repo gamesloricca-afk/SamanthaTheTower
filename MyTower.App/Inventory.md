@@ -491,3 +491,12 @@ The current Labs.md milestone contains 25 distinct tables with all source-displa
 
 **MyTower-only coverage:** the direct tables above are the currently retained page snapshots. The first-party discovery list in [LabIndex.md](LabIndex.md) contains 230 unique names surfaced by MyTower's Lab EHP path; individual page tables beyond the retained snapshots remain to be opened and verified. The Enemy Health Level Skip page is currently only a partial 5/20-row extract.
 
+
+## Help section — focused copy checkpoint — 2026-12-05
+
+| Route | Content/coverage | Status |
+|---|---|---|
+| /help | Help landing page and article catalogue | Route identified; page body not readable through available public reader; catalogue not enumerated |
+| /help/ultimate-weapons | Weapon mechanics, stat calculation order, cooldown/duration, sync, modules/perks, and Simulator guidance | Indexed article rechecked; detailed notes retained in Help.md; not official-game verification |
+
+The landing-page gap must not be treated as evidence that no further Help articles exist. Do not invent article slugs. Continue by capturing the actual rendered /help link list, then inspect every linked article and record per-article status in Help.md. Preserve MyTower linkback attribution.
