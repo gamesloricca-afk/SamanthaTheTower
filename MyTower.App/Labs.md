@@ -1,7 +1,7 @@
 # MyTower.app — Labs and Masteries
 
 **Inspection date:** 2026-12-05  
-**Coverage:** 25 selected MyTower page tables (225 rows) plus the complete TheTowerSDK 0.14.1 reference catalog in [LabCatalog.SDK.md](LabCatalog.SDK.md): 234 unique lab records and 6,170 level rows. These are separate provenance streams; the SDK snapshot does not replace MyTower's input-dependent page values.
+**Coverage:** 25 selected lab tables (18 MyTower tables / 134 rows and 7 external cross-reference tables / 91 rows; 225 rows total), plus one 9-row Berserker Mastery value summary. The complete TheTowerSDK 0.14.1 reference catalog is in [LabCatalog.SDK.md](LabCatalog.SDK.md): 234 unique lab records and 6,170 level rows. These are separate provenance streams.
 
 ## Lab page structure
 
@@ -22,7 +22,7 @@ The displayed cost/time/gem totals depend on the current page inputs. A static s
 
 The complete per-level SDK snapshot is maintained separately in [LabCatalog.SDK.md](LabCatalog.SDK.md). It contains **234 unique lab records and 6,170 level rows** from `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The SDK describes its catalog as hand-maintained data checked against a community Effective Paths sheet, not as a live game API. Treat its values as supporting reference data, not automatic proof of in-game behavior.
 
-The 25 selected MyTower tables below retain the richer page-specific columns (including rendered coin totals, time, and gems) and their captured page inputs. Do not overwrite those snapshots with SDK cost/duration values. Differences remain visible for reconciliation.
+The 18 MyTower tables among the 25 selected tables below retain richer page-specific columns (including rendered coin totals, time, and gems) and their captured page inputs. Seven other tables are explicitly external cross-references. Do not overwrite MyTower snapshots with SDK cost/duration values. Tower Hub's current overview separately reports 230 labs / 6,037 levels, which differs from the SDK 0.14.1 count; preserve this as an unresolved cross-source discrepancy rather than selecting a winner.
 
 ## Directly surfaced pages
 
