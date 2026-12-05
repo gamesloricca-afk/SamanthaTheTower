@@ -214,3 +214,42 @@ Sources:
 - The source page's total-time and gem figures must not be generalized to another account or settings state.
 - This is the Cells Bonus lab's displayed progression. Do not conflate it with Death Wave Damage Amplifier, Armor Stripping, Health, or Coin Bonus labs.
 
+
+
+## Spotlight Coin Bonus — complete indexed level table snapshot
+
+**Direct route:** https://mytower.app/labs/Spotlight%20Coin%20Bonus  
+**Source snapshot:** indexed page rechecked 2026-12-05. The page exposes 20 levels. The following table records five fields per level (level, value, per-level coin cost, cumulative coin cost, per-level gem cost): exactly 100 displayed numeric data points. Values are the page's displayed default-input snapshot, not an official-game verification or universal cost formula.
+
+| Level | Value | Coins | Total coins | Gems |
+|---:|---:|---:|---:|---:|
+| 1 | 1.10 | 20.00M | 20.00M | 256 |
+| 2 | 1.20 | 21.41M | 41.41M | 305 |
+| 3 | 1.30 | 23.12M | 64.53M | 355 |
+| 4 | 1.40 | 26.63M | 91.16M | 407 |
+| 5 | 1.50 | 35.84M | 126.99M | 465 |
+| 6 | 1.60 | 58.25M | 185.24M | 530 |
+| 7 | 1.70 | 106.16M | 291.41M | 607 |
+| 8 | 1.80 | 197.87M | 489.28M | 698 |
+| 9 | 1.90 | 358.88M | 848.15M | 808 |
+| 10 | 2.00 | 623.09M | 1.47B | 940 |
+| 11 | 2.10 | 1.03B | 2.50B | 1,078 |
+| 12 | 2.20 | 1.64B | 4.14B | 1,229 |
+| 13 | 2.30 | 2.52B | 6.66B | 1,409 |
+| 14 | 2.40 | 3.74B | 10.40B | 1,621 |
+| 15 | 2.50 | 5.41B | 15.81B | 1,870 |
+| 16 | 2.60 | 7.63B | 23.44B | 2,161 |
+| 17 | 2.70 | 10.52B | 33.96B | 2,497 |
+| 18 | 2.80 | 14.23B | 48.19B | 2,883 |
+| 19 | 2.90 | 18.93B | 67.12B | 3,325 |
+| 20 | 3.00 | 24.80B | 91.92B | 3,735 |
+
+### Displayed max summary and input context
+
+- Maximum value: 3.00 at level 20.
+- Remaining to max in the captured default state: 91.92B coins, 214 days 1 hour 18 minutes 31 seconds, and 27,179 gems.
+- The table exposes speedup, lab speed, relic bonus %, lab discount, and Gold Boxes inputs. These time/cost outputs are specific to the captured 1× total-speed and 1.000× Gold Box bonus state.
+- Do not apply this table to Death Wave or another lab; it is specifically Spotlight Coin Bonus.
+- The Help article separately describes Spotlight Coin Bonus as adding ×1 plus 0.1 per lab level, up to ×3, for kills on lit enemies. That mechanics description and this cost table are distinct evidence statements.
+
+Source: https://mytower.app/labs/Spotlight%20Coin%20Bonus
