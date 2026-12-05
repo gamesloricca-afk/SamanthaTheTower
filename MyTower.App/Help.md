@@ -492,3 +492,59 @@ The user supplied the following exact MyTower Help URLs for this copy task. Each
 No article contents, headings, definitions, or mechanics have been inferred for inaccessible pages. The five identified child routes are now tracked explicitly so they are not lost as generic “unknown Help pages.” The public reader's failure is an access limitation, not evidence that the pages are empty or absent. These URLs are user-supplied source references; only Ultimate Weapons has readable article content in this inspection pass.
 
 **Next action:** obtain readable rendered content for Perks, Enemies and Waves, Tower Stats, Builds, Glossary, and the Help index, then transcribe each into the appropriate existing topic file and update this coverage table. Preserve MyTower's attribution/linkback and keep all statements classified as third-party documentation unless independently verified.
+
+
+## Internal-link inventory — Ultimate Weapons article — 2026-12-05
+
+**Source inspected:** https://mytower.app/help/ultimate-weapons (full article text returned by the search index on 2026-12-05). The normal page-opening reader still cannot retrieve the article's rendered HTML. The indexed text preserves link labels and surrounding context, but does not expose anchor href attributes. Consequently, this is a link-label inventory, not a claim that every underlying href has been recovered.
+
+### Link labels and target resolution
+
+| Link label / reference in article | Link class | Destination identified | Access/test result | Status |
+|---|---|---|---|---|
+| Ultimate Weapons and Plus Unlocks | MyTower data/reference page | Exact href not exposed by indexed text | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+| Ultimate Weapons cost table | MyTower data/reference page | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+| Ultimate Weapons input page | MyTower data/input page | Related indexed route family: `/uws/{weapon}`; exact landing href not exposed | Indexed weapon input pages exist; direct open may return no readable lines | RELATED ROUTE FOUND; EXACT HREF UNRESOLVED |
+| Battle Conditions | MyTower data page | https://mytower.app/data/battle-conditions?tab=tournament-heat | Search index returned the Tournament Heat table; direct page reader could not open this URL | INDEXED; DIRECT READER INACCESSIBLE |
+| UW Timing | MyTower tool | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+| Damage (for every weapon) | In-page section/reference | Article section “Damage for every weapon” | Present in the indexed article text | IN-PAGE REFERENCE |
+| Golden Combo | MyTower calculator/tool | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+| Spotlight Coverage Path | MyTower path/tool | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+| SM Damage Calculator | MyTower calculator/tool | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+| Coverage | MyTower coverage tool/view | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+| Enemies and waves | Help article | User-supplied route https://mytower.app/help/enemies-and-waves | Direct reader previously returned inaccessible; no article text found in search results | ROUTE KNOWN; CONTENT UNAVAILABLE |
+| Sync Visualizer | MyTower tool/view | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+| Perma view of UW Timing | MyTower tool/view | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+| MVN Cooldown view of UW Timing | MyTower tool/view | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+| Advanced | Help article | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+| Perks | Help article | User-supplied route https://mytower.app/help/perks | Direct reader previously returned inaccessible; no article text found in search results | ROUTE KNOWN; CONTENT UNAVAILABLE |
+| How to test an upgrade | Help article/how-to | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+| UW Plus Path | MyTower path/tool | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+| How a stat adds up | In-page section/reference | Article section “How a stat adds up” | Present in the indexed article text | IN-PAGE REFERENCE |
+| Cooldowns and durations | In-page section/reference | Article section “Cooldowns and durations” | Present in the indexed article text | IN-PAGE REFERENCE |
+| Switching weapons on and off | In-page section/reference | Article section “Switching weapons on and off” | Present in the indexed article text | IN-PAGE REFERENCE |
+| Known bugs | Help/reference page | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
+
+### Additional URL probes from MyTower's indexed pages
+
+These are verified MyTower URLs surfaced by search, but not all can be proven to be the exact href behind a label because the article's anchor metadata is absent.
+
+| URL | Why it is relevant | Search-index result | Direct open result |
+|---|---|---|---|
+| https://mytower.app/data/battle-conditions?tab=tournament-heat | Battle Conditions reference named in the article | Tournament Heat data table indexed | Inaccessible to direct reader |
+| https://mytower.app/uws/Chrono%20Field | Example of the Ultimate Weapon input route family | Chrono Field input/table indexed | Page shell found, zero readable lines |
+| https://mytower.app/uws/Poison%20Swamp | Example of the Ultimate Weapon input route family | Poison Swamp input/table indexed | Inaccessible to direct reader |
+
+Do **not** label the above direct-reader failures as HTTP 404 or as proof that MyTower links are broken. The tool reports an extraction/access limitation, not an authoritative HTTP status. Search indexing confirms that at least some of these destinations contain indexed content.
+
+### Result of this pass
+
+- Link/reference labels identified in the indexed Ultimate Weapons article: 22 (including in-page references).
+- Exact destination URLs recovered and attributable with confidence to the article's anchor tags: 0, because indexed article text omits href attributes.
+- Related MyTower destination URLs independently surfaced and tested: 3.
+- Indexed content found for those 3 related URLs: 3.
+- Direct reader: 1 route returned a page shell with zero readable lines; 2 routes inaccessible.
+- Confirmed broken links: 0.
+- Remaining work: obtain the rendered article DOM or another source that exposes anchor hrefs; then test every exact href and record HTTP/page response separately. Do not invent slugs from labels.
+
+**Source attribution:** MyTower identifies itself as a fan-made tool not affiliated with The Tower or Tech Tree Games and requests credit/linkback when its data is reused. Preserve that attribution in any copied material.
