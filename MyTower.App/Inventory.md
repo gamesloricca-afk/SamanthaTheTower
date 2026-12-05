@@ -365,3 +365,12 @@ These are Standard-mode page values only. The selector exposes Plus, but no Plus
 Sources:
 - https://mytower.app/bots/Golden%20Bot
 - https://mytower.app/bots/Thunder%20Bot
+
+
+## Ultimate Weapon Help — unlock, stat-order, and cooldown rules — 2026-12-05
+
+Help.md and UltimateWeapons.md now record the indexed Help article's nine-step UW and UW+ unlock-price sequences, the order for assembling upgraded stats (table value, labs, selected perk/Vault multipliers, Core substats, damage multipliers, flat perks, clamps), and the named clamps for Inner Land Mines cooldown, Chrono Field Slow %, and Chain Lightning Chance %.
+
+The timer section now distinguishes in-game-time cooldown, overshoot carry, activation-start cadence, fresh-run readiness (including the page's since-29.1 exception), weapon-specific re-trigger behavior, Galaxy Compressor's Recovery Package reduction and Poison Swamp exclusion, tournament duration floors, and saved-run continuation. These remain MyTower Help claims; they are not independently verified game behavior.
+
+Source: https://mytower.app/help/ultimate-weapons. The route is a third-party reference; keep version and exception details attached.
