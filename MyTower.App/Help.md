@@ -2,7 +2,7 @@
 
 **Source theme:** Help articles and mechanics explanations  
 **Inspection date:** 2026-12-05  
-**Coverage:** Ultimate Weapons article reviewed in depth. The full Help article catalogue is not yet enumerated.
+**Coverage:** /help/ultimate-weapons reviewed in depth on 2026-12-05. Detailed weapon behavior, switching, perk, and Simulator sections are captured below; the full Help article catalogue is still not enumerated.
 
 ## Role of Help
 
@@ -229,17 +229,134 @@ For each mechanic extracted later:
 5. Preserve disagreement instead of silently choosing one account.
 
 
+## Expanded weapon behavior captured from the Help article
 
-## Weapon damage formula — Help article statement
+The details below preserve mechanics that are more specific than the numeric summary above. They remain statements made by MyTower Help, not independent verification of the game engine.
 
-For Chain Lightning, Smart Missiles, Death Wave, Inner Land Mines, and Poison Swamp, the article describes damage as:
+### Chain Lightning — target selection and hit handling
 
-current tower damage × weapon Damage × Core module factor × enemy damage-taken modifiers
+- A projectile hit can trigger a cast even if that projectile killed the enemy.
+- Without Light Speed Shots, each hit rolls separately; bounce hits and Echoing Shot repeats count as additional hits.
+- With Light Speed Shots, hits on the same enemy in one frame are grouped into one roll, with at most one cast for that enemy in that frame. The cast carries the grouped hit damage.
+- The enemy hit by the tower projectile is not itself damaged by the Chain Lightning cast unless Dimension Core is equipped. If it is the only enemy present, the cast does nothing even with Dimension Core.
+- A bolt carries the Shock, Spotlight, and other damage-taken modifiers of the enemy that triggered the cast, rather than the modifiers of the enemy the bolt hits.
+- Dimension Core is described as having a 60% chance to strike the initially hit enemy as well, doubling Shock Chance and Shock Multiplier bonus and allowing Shock stacks (5–20 by rarity).
+- Smite proc damage is based on a share of normal enemy wave health and ignores tower damage, crits, and damage-taken modifiers. Enemy-health increases/decreases still affect it. An armor point blocks the hit but still consumes the proc and counts toward the 100-hit lifetime cap.
+- The Help article gives special examples for Bosses/fleets, Protectors, Scatter children, and Rays; those examples should not be generalized beyond the stated health multipliers and conditions.
 
-The current tower damage includes relevant effects such as Berserker, Amplifying Strike, and Project Funding. Enemy damage-taken modifiers include Shock, Spotlight, and related effects.
+### Smart Missiles — flight, retargeting, and supporting systems
 
-The article says crit chance and crit factor count as their average effect, expressed as 1 + crit factor × crit chance; super-crit effects are handled similarly. Thus critical upgrades can affect these UW damage calculations.
+- Missiles launch 0.23 seconds apart, start on random headings, weave while searching, and home at three times their search speed once a target enters the search circle.
+- A missile explodes on touching any enemy, not only its selected target. If its target dies first, it resumes searching from its current position.
+- Missiles can persist across waves and disappear after 30 seconds plus Missile Despawn Time lab.
+- Without Missiles Explosion, a missile hits only the enemy it touches. With the lab, it also damages enemies in a small blast; the Help article says the search circle and blast are fixed sizes and do not grow with Range.
+- Tactical Barrage doubles Missile Radius and Missile Amplifier bonuses. Its periodic homing missile targets the enemy with the most Smart Missile hits (ties: target priority, then nearest); on impact, missiles already in flight switch to that enemy.
+- Spotlight Missiles is a separate lab-driven launch stream: it targets a random enemy in Spotlight and uses Smart Missiles Damage and Missile Amplifier count. It requires Spotlight and has its own run switch.
+- Missile Barrage is a lab/button, not an ordinary UW upgrade. It holds one charge; Recharge Missile Barrage controls recharge by waves. The Vault automation options have distinct trigger behavior.
 
-Source: https://mytower.app/help/ultimate-weapons
+### Death Wave — tags, damage pool, and repeated activations
 
-This is a MyTower Help explanation. Keep it attributed to the article; it is not independent game-code verification.
+- Each effect wave is followed by a tagging pass over enemies currently on the field; enemies already certain to die to a projectile in flight are skipped.
+- Tags last for the enemy's life. Each tag sets/adds Death Wave amplifier according to the Damage Amplifier lab and strips armor layers according to Death Wave Armor Stripping.
+- The damaging wall uses a shared damage pool. Each enemy it reaches is hit once, scaled by that enemy's amplifier. A kill spends the amount used; a surviving enemy consumes the remaining pool and ends the wall. The wall ignores armor.
+- Death Penalty-marked enemies die to the wall without spending its pool.
+- Kill Wall (Plus) multiplies the wall pool. Its multiplier starts at 1 each activation; the first tag sets it to the Plus value and subsequent tags add that value again.
+- A new activation while waves are pending queues its effect waves. Each activation still produces its own wall. If a wall appears while another wall is active, its pool is added to the live wall; enemies already hit by that wall are not hit again.
+- Tagged kills by any source increase Tower max-health multiplier by 0.0005, up to the Death Wave Health lab cap. The article says current Tower health and Wall health grow proportionally; skipped waves repeat the health gain of the wave played.
+- Tagged kills grant the Death Wave Coin Bonus; tagged elite kills receive the Death Wave Cells Bonus.
+
+### Chrono Field — range and Plus behavior
+
+- The Chrono Field Range lab expands the field and also moves the enemy spawn ring, Tower/Wall size, Poison Swamp placement, and Inner Land Mine ring outward. The article explicitly says it does not change Tower Range.
+- Slow multiplies with other slows. Saboteurs, Commanders, and Overcharge receive half the normal slow; enemies caught in Black Hole are not slowed by Chrono Field.
+- Chrono Loop (Plus) makes moving enemies circle the Tower while closing in. Its turning rate is half the Plus value in radians per second and is not reduced by slows; inward speed is reduced by a further 5% per Plus level.
+- Chrono Loop does not move enemies beneath a Protector shield or enemies that are stopped.
+
+### Inner Land Mines — placement and charging
+
+- Mines occupy evenly spaced positions on a ring. Cooldown only rearms empty positions; an armed mine persists across waves until triggered. A cooldown that finds every position armed is wasted.
+- An enemy that stops before reaching the ring does not trigger a mine.
+- A triggered mine hits every enemy in its blast radius once. The blast radius is affected by the Inner Mine Blast Radius lab and Area of Effect Mastery; the Area of Effect card itself multiplies damage.
+- The Extra Inner Mines perk creates a separate outer ring of six mines, rearmed with the normal ring.
+- Charge Mines (Plus) charge while armed and reset their charge when the position rearms. Inner Land Mine - Chrono Jump lab (requires Plus) adds charge after a mine hits, with a larger jump for enemies previously hit by mines.
+- Space Displacer and Magnetic Hook can place additional mines that use Inner Land Mines damage even if the UW is not unlocked.
+
+### Golden Tower — kill eligibility and Golden Combo
+
+- Golden Tower has no area or target requirement: the relevant condition is that the enemy dies during the active window.
+- The bonus applies to kill coins and cash, not Coins/Wave, Cash/Wave, interest, or Fetch's coins. A wave skip copies the previous wave's coin payout, including the boosted amount if that previous wave was affected.
+- Golden Tower multiplies with other coin bonuses, including Black Hole, Spotlight, and Death Wave.
+- Golden Combo counts only enemies that spawned during the active window and were killed during it. Enemies already on the field when the window opens do not increase the combo.
+- At the end of a window with at least one combo, the Plus pays a coin/cash lump based on the extra Golden Tower share multiplied by ((1 + rate)^combo - 1). Each queued activation pays its own lump.
+- During Intro Sprint the coin lump is not paid, but the cash lump is. A run ending during the window pays no lump for that window.
+
+### Poison Swamp — poison lifetime and overlap
+
+- Swamps are placed at a random angle near the Tower. A new activation adds another swamp while older swamps remain; multiple swamps can coexist when duration exceeds cooldown.
+- Touching a swamp applies poison for the enemy's remaining life. The enemy continues to take one poison tick each second even after leaving the swamp or after the swamp disappears, and moves at 75% speed.
+- Swamp Radius lab, Area of Effect Mastery, and Poison Swamp Radius perk affect swamp size. The Swamp Range Slider Vault node can select a lower Swamp Radius level for a run.
+- The Help article distinguishes normal poison ramp (1.5) from Death Creep Plus ramp (1 + Plus value). Do not conflate poison ticks with Swamp Stun or Swamp Rend.
+- Galaxy Compressor does not reduce Poison Swamp cooldown, and Multiverse Nexus does not synchronize it.
+
+### Black Hole — caught enemies and Consume
+
+- Enemies touching a hole are pulled toward its centre at a fixed slow speed, cannot be knocked back, are not slowed by Chrono Field, and melee enemies cannot attack while caught.
+- Enemies are released when they leave the hole or it closes. Ranged enemies can still shoot unless the Black Hole disable-Ranged-Enemies lab is researched.
+- The Help article lists Bosses, Vampires, Scatters, Rays, Saboteurs, Commanders, and Overcharge as uncapturable, plus Tanks/Fast/Ranged enemies while their Ultimate is active. Protectors can be caught.
+- Black Hole Damage removes a percentage of max health per second from caught enemies; armor blocks it and damage bonuses do not raise it.
+- Black Hole Coin Bonus applies to coins of an enemy that has ever touched a hole, even if the enemy cannot be caught (Boss is the example); it does not increase cash. Gilded Sniper is a stated exception to ordinary location/active-hole assumptions.
+- Consume (Plus) damages every enemy still caught when an activation ends, once per enemy, ignoring armor. Lower enemy-health levels also reduce Consume damage.
+
+### Spotlight — coverage and damage exceptions
+
+- Beams rotate at 2 degrees per second, are evenly spaced, and have no range limit. Beam coverage can overlap.
+- The Help article defines a lit enemy by half the beam angle plus 2 degrees, with an additional 12 degrees for Bosses.
+- Spotlight Bonus is a damage stat and receives Ultimate Damage relic/Vault effects and the Spotlight Bonus Vault node. The shared Ultimate Damage/Dissonance/Super Tower multipliers can therefore apply both to the UW hit and again through Spotlight Bonus.
+- Smite is explicitly excluded from Spotlight's damage increase.
+- Om Chip locks a beam to a spawned Boss until it dies; nearby enemies receive the module's additional damage effect.
+
+## Saboteur, uptime, and synchronization
+
+### Saboteur
+
+The article says each Saboteur attack removes one level from the first upgrade of one owned UW (Damage, Bonus, or Size; Chrono Field Slow %), including a weapon that is switched off. If that upgrade is already zero, the attack disables the weapon instead; its cooldown continues but it does not fire. Removed levels return when the Saboteur dies or leaves.
+
+### Perma uptime and synchronization
+
+- A weapon is perma when duration is at least cooldown, after applicable Galaxy Compressor cooldown reductions.
+- Golden Tower and Black Hole queue activations, Chrono Field restarts its duration, and Poison Swamp overlaps swamps; the article describes each as remaining active when its duration exceeds cooldown.
+- Equal cooldowns that start together remain synchronized because timer overshoot carries forward. Unequal cooldowns drift and can realign at a common multiple.
+- Golden Tower's coin value is greatest when its window overlaps with the weapons responsible for the most kills.
+- The Sync Visualizer and Perma views in UW Timing display cycles and uptime; the MVN Cooldown view calculates the shared cooldown.
+
+### Switching weapons on and off
+
+- A switched-off UW has no activations, coin windows, or Plus effect; its timer freezes.
+- Switching a weapon on resumes its frozen timer rather than resetting it. A weapon kept off since run start therefore waits one full cooldown after being turned on, unless it is already ready. Spotlight resumes lighting immediately.
+- Switching a cooldown weapon off resets its timer to full cooldown. Spotlight beams continue rotating while switched off.
+- The article states a limit of 40 switches per run. Once exhausted, a switch can still turn something on but cannot turn something off.
+- With Multiverse Nexus, turning on Death Wave, Golden Tower, or Black Hole during a run recalculates and resets the shared timers for all three.
+- Simulator In-Run Settings exposes the same UW and UW+ switches. Turn On At starts the run with a selected weapon off and turns it on at a configured time or wave; the Events tab records Turned On.
+
+## Perk-granted Ultimate Weapons and UW perks
+
+- Unlock Random Ultimate Weapon grants one unowned UW for the remainder of the run at fixed upgrade levels added to the player's own levels (zero if not owned). Labs, substats, and Vault nodes still apply; Plus does not.
+- The grant does not start or reset the UW timer. The article says the timer was initialized at run start using the level-0 cooldown and remains frozen until the grant; the granted UW then fires after that initial cooldown. A granted Death Wave, Golden Tower, or Black Hole joins the MVN shared timer.
+- A perk-granted Spotlight does not count for target priority.
+- Each UW perk is offered only if the player owns that UW, even if it is switched off; each can be taken once, and labs do not change the perk's stated effect.
+- The nine perk effects are: Chain Lightning Damage ×2; Extra Smart Missiles +4 per volley; Death Wave Bonus Wave +1; Chrono Field Duration +5 s; Extra Inner Mines +6 mines in an outer ring; Golden Tower Bonus ×1.5 on the stone-and-lab portion; Poison Swamp Radius ×1.5; Black Hole Duration +12 s; Spotlight Damage Bonus ×1.5.
+- A perk taken mid-run changes the weapon from that point onward.
+
+## Simulator testing workflow
+
+The Help article distinguishes live-run views from post-run results:
+- During a run: Ultimate Weapons and Timers show activity/timers; Layers toggles visible effects; Inspect shows an enemy's Death Wave amplifier and Spotlight bonus; Events logs activations and switch events.
+- Results: Ultimate Weapons shows when each weapon was active; Damage Dealt shows each weapon's contribution.
+- To test an upgrade, create a scratch build, change the UW level, and compare runs in Simulator.
+- To test a stagger, use Turn On At; to test without a weapon, switch it off in In-Run Settings.
+
+## Source and verification boundary
+
+Source: [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons) (inspected 2026-12-05).
+
+These are source-attributed explanations. Preserve exact exceptions and the Help URL. They do not by themselves establish official game-engine behavior, and any conflict with GRE, SDK declarations, or other evidence must remain visible rather than being silently reconciled.
