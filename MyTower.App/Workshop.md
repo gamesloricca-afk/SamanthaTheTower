@@ -93,3 +93,26 @@ Source: https://mytower.app/workshop/enhancement/utility/Coin%20Bonus%20%2B
 - Full level tables and exact maximums have not been captured for every item.
 - Current progress, lab discounts, vault discounts, and imported-save state need controlled comparisons before deriving general cost formulas.
 - No cost formula should be inferred from a handful of table rows.
+
+
+## Additional Utility upgrade sample — Free Utility Upgrade
+
+Source: https://mytower.app/workshop/upgrade/utility/Free%20Utility%20Upgrade
+
+The page shows a maximum level of 56 and a linear value progression of +0.5 per level (level 0 = 0, level 1 = 0.5, through level 56 = 28). Its table includes per-level and cumulative Coins and Cash, plus remaining amounts. In the indexed default state, the total cost is 4.05M coins and 506.57K cash. The displayed utility discount lab is level 0 (0% off).
+
+Selected rows:
+
+| Level | Value | Coins | Total coins | Cash | Total cash |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 0 | — | 0 | — | 0 |
+| 1 | 0.5 | 100 | 100 | 16 | 16 |
+| 2 | 1 | 143 | 243 | 21 | 37 |
+| 3 | 1.5 | 196 | 439 | 29 | 66 |
+| 10 | 5 | 966 | 4.45K | 147 | 668 |
+| 20 | 10 | 3.66K | 27.18K | 551 | 4.11K |
+| 30 | 15 | 8.63K | 89.09K | 1.26K | 13.27K |
+| 40 | 20 | — | — | — | — |
+| 56 | 28 | — | — | — | — |
+
+The source excerpt does not include the full rows for every level; omitted costs are intentionally not interpolated.
