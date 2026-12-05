@@ -155,7 +155,7 @@ Vault node pages expose level/key-cost tables, but the full node index and categ
 | Profile comparison | Compare public profiles | Community announcement; interface/schema not inspected |
 | Run sharing | Share a Farm run | Community announcement; route/schema not inspected |
 | /about/info | Support, creator code, acknowledgements | Indexed page inspected |
-| /help | Help landing/library | URL known; article index not readable |
+| /help | Help landing/library | Landing index not readable; /help/ultimate-weapons directly inspected in depth |
 | /changelog | Change history | Link on home; route content not accessible in this reader |
 | /privacy | Privacy information | Link on home; route content not accessible in this reader |
 | /terms | Terms and attribution | Link on home; route content not accessible in this reader |
@@ -195,7 +195,7 @@ The inventory is not exhaustive. To close it, the following work remains:
 5. Recover all Data tables: enemies, fleets, milestones, unlocks, Modules, Relics, Vault, Perks, and all BC tabs.
 6. Inspect every Tool/Visualizer and record input/output behavior, formulas, rounding, assumptions, and edge cases.
 7. Enumerate every path route, including Bot, Module, Workshop, UW Plus, Spotlight Coverage, and any other Stone path.
-8. Recover and inspect the complete Help article index.
+8. Complete Help coverage remains open: /help/ultimate-weapons has been inspected in depth; enumerate the landing-page article index and inspect each remaining article.
 9. Inspect Changelog, Privacy, and Terms contents.
 10. Test account-gated, save-dependent, query-dependent, and tab-dependent states.
 
@@ -208,3 +208,17 @@ The inventory is not exhaustive. To close it, the following work remains:
 - **Not enumerated:** No complete route list was recovered; absence here does not mean the feature does not exist.
 
 MyTower states it is fan-made and not affiliated with The Tower or Tech Tree Games. It requests attribution with a linkback when its data is reused: https://mytower.app/terms
+
+
+## 7. Help coverage update — 2026-12-05
+
+The direct article https://mytower.app/help/ultimate-weapons has now been inspected in depth and cross-referenced into:
+- Help.md — full mechanics, calculation order, damage interactions, timers, switching, perks, and Simulator workflow
+- UltimateWeapons.md — link between table data and explanatory mechanics
+- Tools.md — Simulator views, reproducible test workflow, and Help-named calculators
+- Modules.md — UW-related module interactions
+- Labs.md — UW lab effects named in Help
+- Cards.md — card/Mastery interactions named in Help
+- Data.md — enemy and Battle Condition exceptions named in Help
+
+This does not close the entire Help section. The /help landing-page article index was not recovered, so other Help articles remain unenumerated and uninspected. The inventory status must not be read as a claim that all Help content is covered.
