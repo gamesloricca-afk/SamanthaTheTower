@@ -194,3 +194,37 @@ These are discovery leads only. They do not establish current route names, curre
 - **Not enumerated:** No complete route list was recovered; absence from this file does not mean the feature/page does not exist.
 
 MyTower describes itself as fan-made and not affiliated with The Tower or Tech Tree Games. It requests attribution with a linkback when its data is reused: https://mytower.app/terms
+
+
+## 6. Additional route and table coverage verified in the latest pass
+
+The following routes have now been individually surfaced in MyTower's indexed page output and incorporated into the topic documents:
+
+**Workshop upgrades**
+- /workshop/upgrade/attack/Attack%20Speed
+- /workshop/upgrade/attack/Critical%20Chance
+- /workshop/upgrade/defense/Health
+- /workshop/upgrade/defense/Health%20Regen
+- /workshop/upgrade/defense/Defense%20Absolute
+- /workshop/upgrade/utility/Recovery%20Amount
+- /workshop/upgrade/utility/Max%20Recovery
+- /workshop/upgrade/utility/Enemy%20Health%20Level%20Skip
+- /workshop/upgrade/utility/Coins%20%2F%20Kill%20Bonus
+- /workshop/upgrade/utility/Free%20Utility%20Upgrade
+
+**Workshop Enhancements**
+- /workshop/enhancement/defense/Health%20%2B
+- /workshop/enhancement/utility/Coin%20Bonus%20%2B
+- /workshop/enhancement/utility/Cash%20Bonus%20%2B
+- /workshop/enhancement/utility/Free%20Upgrades%20%2B
+
+**Tools**
+- /tools/gem-calculator
+- /tools/enemy-stats/advanced
+- /tools/perk-monte-carlo
+
+**Data**
+- /data/elite-spawns
+- /data/battle-conditions?tab=tournament-heat
+
+These are verified examples, not proof that each route family is fully enumerated. The category pages for Data, Tools, and Paths returned no readable text in the browser inspection; sitemap.xml and robots.txt were not accessible through the current reader.
