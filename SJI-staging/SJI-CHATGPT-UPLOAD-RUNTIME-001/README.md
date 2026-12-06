@@ -24,7 +24,13 @@ The existing run-sdk-extraction.mjs supports npm package mode and prebuilt brows
 
 ## Preset-aware analysis requirement
 
-The save must be interpreted across all available configurations, not just the currently selected one. Inspect Cards, Workshop/Workshop+, Bots, Modules, and Guardian presets separately. Players may maintain at least two presets for these categories and switch configurations for different conditions (for example, farming versus Tournament). Also inspect Global Presets and resolve each category reference independently. Do not infer that a named preset is populated or unlocked without checking its saved contents and status.
+For each player, inspect all saved presets independently for **Cards, Workshop/Workshop+, Bots, Modules, and Guardian**. Distinguish saved, unlocked/usable, and currently selected/active states. Do not infer whole-account progression from one preset's values. Inspect Workshop Attack/Defense/Utility and Enhancements per preset; Bots per-preset unlock/active state and upgrade values; Modules Primary and Assist separately with effects/rarity/locks/empty slots; Guardian preset unlock state, chips, levels, slots, and skin. Do not invent semantic labels for unmapped numeric positions.
+
+Inspect Global Presets as cross-category references and resolve each category index against that category's own preset collection. Report the actual combined configuration, not just the Global Preset name or index. Compare configurations by player-declared or evidenced use (e.g. farming vs Tournament); if purpose is not explicit, label it as a hypothesis. For a particular run, reconcile the run's observed configuration with saved presets where possible; do not assume the current selection proves a historical run's setup. State when the link is unavailable.
+
+## Account- and run-specific random UW requirement
+
+Random UW perk outcomes are specific to the individual account and the individual run. Inspect the perk selection/result for that run. A perk's presence in an available list or auto-pick order is not proof it was selected. Separate permanent UW unlock, temporary current-run activation, and UW+ unlock. A locked UW may be active for that run if **Unlock a Random Ultimate Weapon** granted it. If the exact granted UW is not evidenced, report unknown; never copy another player's or another run's random-UW outcome. Evaluate the run using only temporary UWs/perks actually supported by its data.
 
 Player-facing output should use direct game terminology and explain effects/configurations. Do not include internal implementation wording such as 'according to the SDK'.
 
