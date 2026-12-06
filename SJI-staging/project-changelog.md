@@ -181,3 +181,12 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Reclassified `UNVERIFIED_GAME_VERSION` as provenance metadata only, not an analysis gate.
 - Clarified that SDK catalog labels are a separate interpretation layer and do not modify the exact UAP.
 - Updated existing progress/checkpoint records. No new folder/file/branch; no player save/UAP values committed.
+
+## 2026-12-06 — Preset-aware player interpretation rules
+
+- Updated the SJI entry README, operational design, upload-runtime record, and extraction record in place.
+- Made multiple presets a required part of player analysis for Cards, Workshop/Workshop+, Bots, Modules, and Guardian.
+- Documented different play conditions (including farming and Tournament), independent category preset indexes, and Global Preset cross-category references.
+- Required reading all saved preset contents/statuses rather than reporting only the active preset.
+- Removed player-facing implementation phrasing such as 'according to the SDK'; technical provenance remains internal only.
+- Added progress and checkpoint records. No new files/folders/branches; no player JSON/UAP committed.
