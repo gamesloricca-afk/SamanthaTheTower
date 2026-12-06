@@ -1,6 +1,6 @@
 # SJI — Simplified SDK-to-UAP Operating Flow
 
-**Status:** Approved operating direction; runtime integration pending  
+**Status:** Approved operating direction; current-session Data Analyst SDK execution verified; automatic upload trigger pending  
 **Branch:** `TestAccount`  
 **Folder:** `SJI-staging/SJI-STAGING-002/`  
 **Owner function:** SJI
@@ -98,9 +98,9 @@ Never use a successful GitHub Actions fixture run as evidence that the current C
 
 The desired flow does not authorize a backend, REST API, Samantha server, Context Orchestrator, database, object storage, GitHub Actions ingestion, or a third execution environment.
 
-The code and bundle in GitHub are source/test artifacts; their presence does not make them executable in the ChatGPT upload path. A supported in-session JavaScript/browser execution route must be demonstrated before the live flow can be marked operational.
+The code and bundle in GitHub are source/test artifacts; their presence does not make them executable automatically. In the current Data Analyst session, Python 3.13.5 can invoke Node.js 22.16.0 as a subprocess, and the existing TowerSDK browser bundle successfully processed the uploaded JSON. This is a verified current-session route, not a guarantee for every future session.
 
-If that route is unavailable, state the runtime block. Do not silently fall back to Python, `JSON.parse`, `src/sji.js`, or manual inspection and label that result TowerSDK UAP.
+Use the existing browser bundle and its readSjiBrowserExport(Blob) API or the updated runner's --bundle mode. Python may orchestrate Node.js, but native Python JSON parsing must not replace TowerSDK or be labeled SDK output. If Node.js or the bundle is unavailable in a future session, report BLOCKED_SDK_RUNTIME_UNAVAILABLE.
 
 ## 6. Existing assets and their role
 
@@ -129,11 +129,12 @@ Synthetic tests, CI runs, and prior local extraction do not alone satisfy this e
 
 ## 8. Current implementation status
 
-**TARGET FLOW DEFINED / LIVE CHATGPT SDK RUNTIME NOT PROVEN.**
+**CURRENT-SESSION SDK EXECUTION VERIFIED / AUTOMATIC UPLOAD TRIGGER NOT ESTABLISHED.**
 
 Existing evidence:
 - TowerSDK 0.14.1 public API has been exercised in browser/CI tests against synthetic inputs and repository fixtures.
 - A prior local execution record documents TowerSDK 0.14.1 extraction against the uploaded `Loricca-3dec2026.JSON`.
-- The ChatGPT upload runtime probe documents that a supported in-session Node/browser runtime and automatic SDK handoff were not established.
+- On 2026-12-06, Data Analyst Python 3.13.5 invoked Node.js 22.16.0 and the existing TowerSDK 0.14.1 browser bundle against uploaded Loricca-3dec2026.JSON: 552,610 bytes, 456 SDK root fields, and seven extractors completed without exception. Compatibility remains UNVERIFIED_GAME_VERSION.
+- The UAP object was retained in the active Data Analyst execution context.
 
-Therefore the design is clear, but live upload-triggered SDK execution and handoff to Samantha remain the blocking implementation item. No claim of end-to-end readiness is made.
+The current-session runtime path is verified. An automatic upload-triggered hook, future-session availability, and permanent/cross-session UAP persistence are not established.
