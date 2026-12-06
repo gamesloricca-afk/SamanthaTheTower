@@ -220,6 +220,14 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **UAP integrity:** exact SDK fields/values/types/structure remain unchanged. SDK-backed labels are presentation/interpretation only.
 - **Scope:** existing TestAccount/SJI-staging documentation only; no new branch/folder/file and no player JSON/UAP committed.
 
+## 2026-12-06 — Ultimate Weapon run-activation checkpoint
+
+- **Owner clarification:** CF and PS were active in the inspected run because the **Unlock a Random Ultimate Weapon** perk granted them temporarily.
+- **Interpretation:** permanent unlock (`ultimateWeaponUnlocked`) and run activation (`ultimateWeaponOn`) are independent. A locked UW may be active for the current run without being permanently unlocked.
+- **UW+:** retain UW+ unlock as a separate status dimension.
+- **Disposition:** the CF/PS state is valid; remove the prior inconsistency warning. Do not claim either UW is permanently unlocked.
+- **Scope:** existing TestAccount/SJI-staging documentation only; no new folder/file/branch and no player JSON/UAP committed.
+
 ## 2026-12-06 — Preset-aware analysis checkpoint
 
 - **Operating rule:** never treat the currently selected preset as the player's only build. Inspect Cards, Workshop/Workshop+, Bots, Modules, and Guardian preset collections separately.
