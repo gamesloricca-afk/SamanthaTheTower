@@ -153,3 +153,13 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Probe reports aggregate-only file metadata and explicitly marks TowerSDK execution as `BLOCKED_SDK_RUNTIME_UNAVAILABLE`.
 - Actual user-uploaded attachment handoff remains untested; no user JSON was supplied.
 - No player save data, CI workflow, backend, API, server, database, storage, third environment, new branch, or other-branch change.
+
+
+## 2026-12-06 — Replaced SJI operating flow with direct SDK-to-UAP model
+
+- Updated the existing SJI entry README and `SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md` in place.
+- New flow: upload JSON → TowerSDK reader/extractors → exact SDK output is UAP → Samantha analysis → findings/recommendations.
+- Explicitly removed second-schema/field-mapping requirements from the target flow; exact SDK fields and return structures must be preserved.
+- Reclassified Python parser, legacy SJI parser/validator, manifest, registry, and adapters as existing staging/reference assets rather than the direct UAP ingestion path.
+- Kept the live runtime gate explicit: ChatGPT upload-triggered SDK execution and UAP handoff remain unproven; no false operational-ready claim.
+- No new folder, branch, backend, API, database, storage, or player-save commit.
