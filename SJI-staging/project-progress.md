@@ -235,3 +235,13 @@ The new probe is a bounded native Python JSON inspector, not a TowerSDK implemen
 - Updated the existing SJI entry README and operational design in place. No new folder or branch created.
 - Runtime gate remains open: live ChatGPT upload → TowerSDK execution → Samantha handoff is not yet proven. GitHub Actions and prior local extraction evidence do not prove current-session integration.
 - No backend, REST API, server, database, object storage, or third runtime environment introduced.
+
+
+## 2026-12-06 — Data Analyst Node.js + TowerSDK runtime verified
+
+- Current Data Analyst Python 3.13.5 runtime exposes Node.js 22.16.0 and npm. The npm TowerSDK package is not installed; the prebuilt browser bundle is available in the session.
+- Extracted the existing browser bundle into a temporary runtime directory and invoked its public readSjiBrowserExport(Blob) API through Node.js.
+- Uploaded Loricca-3dec2026.JSON: 552,610 bytes; SDK 0.14.1; 456 normalized root fields; all seven extractors returned without exception; compatibility remains UNVERIFIED_GAME_VERSION.
+- Updated the existing SDK runner to support pinned npm package mode and prebuilt browser-bundle mode. Updated existing runtime, extraction, design, navigation, progress, checkpoint, and changelog records.
+- Current-session Data Analyst-to-Node-to-TowerSDK execution is verified. Automatic upload-triggered execution, future-session availability, and cross-session UAP persistence are not established.
+- No new folder, file, or branch. No player JSON/UAP values committed. No backend, REST API, server, database, object storage, or third runtime environment introduced.
