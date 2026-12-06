@@ -65,3 +65,26 @@ For base Ultimate Weapons, distinguish permanent unlock from current-run activat
 - Do not send player JSON or UAP to GitHub, CI, workflow artifacts, or GKB.
 - No backend, API, Samantha server, database, object storage, or third execution environment is introduced.
 - No new branch or folder is required.
+
+
+## Authorized UAP test-case publication — 2026-12-06
+
+**Project Owner authorization:** The Project Owner explicitly authorized a one-time exception to publish the complete TowerSDK extraction output for the Loricca test case, for test-case retention and UAP-template creation. This is a narrowly scoped exception; it does not change the default player-data privacy rule.
+
+Published artifact:
+- File: `Loricca-3dec2026-TowerSDK-UAP-0.14.1.json`
+- Branch/path: `TestAccount/SJI-staging/SJI-SDK-UPLOADED-JSON-EXTRACTION-001/`
+- Size: 579,502 bytes
+- SHA-256: `c3fb29663c7601a0186b68c81fcb59587e999f5be76afeb77b73d256651226ba`
+- Git blob SHA: `6700c7b3a0ddaa1a466df49b4e66de4db296c9b8`
+- Verified against the locally prepared artifact: byte count, SHA-256, and Git blob hash match.
+
+The published UAP contains the SDK envelope, the 456-field `sdkRoot`, and the seven extractor outputs: Workshop, Modules, Cards, Labs, Perks, Relics, and Battle History. It is the complete SDK extraction output, not the original uploaded save JSON.
+
+**Scope and privacy boundary**
+- This publication is authorized only for this Loricca test case and UAP-template purpose.
+- It does not authorize publishing other players' saves/UAP, additional Loricca-derived private analysis, or future player data.
+- The original `Loricca-3dec2026.JSON` source save is not included.
+- Do not copy this artifact into CI fixtures, workflow artifacts, logs, GKB, or other branches.
+- Future player UAP remains private by default and requires its own explicit authorization before repository publication.
+- No branch or folder was created; only existing documentation files were updated.
