@@ -172,3 +172,12 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Updated existing upload-runtime README, SJI operational design, root README, progress, and checkpoint to record the verified current-session Python → Node.js → TowerSDK route.
 - Verified Node.js 22.16.0 executed TowerSDK 0.14.1 against uploaded Loricca-3dec2026.JSON (552,610 bytes): 456 root fields, seven extractors, no exceptions; game-version compatibility remains unverified.
 - No new folder/file/branch; no player JSON committed; no backend/API/server/database/storage/third runtime environment added.
+
+
+## 2026-12-06 — SDK-first interpretation policy aligned
+
+- Updated existing SJI entry, operational design, runtime, and extraction documentation to make the player's game version non-prerequisite.
+- Established TowerSDK output and SDK-shipped catalogs/lookups as the best available extraction/interpretation source until a specific limitation notice is issued.
+- Reclassified `UNVERIFIED_GAME_VERSION` as provenance metadata only, not an analysis gate.
+- Clarified that SDK catalog labels are a separate interpretation layer and do not modify the exact UAP.
+- Updated existing progress/checkpoint records. No new folder/file/branch; no player save/UAP values committed.
