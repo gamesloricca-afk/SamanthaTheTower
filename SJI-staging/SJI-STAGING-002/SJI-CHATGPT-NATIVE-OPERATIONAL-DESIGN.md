@@ -62,12 +62,13 @@ Preserve without alteration:
 - `null`, `false`, zero, empty strings, and empty arrays;
 - separation between extractor outputs;
 - SDK warnings, errors, and partial results.
+- SDK-provided catalogs/lookup functions may be used as a separate interpretation layer; this must not rewrite the UAP.
 
 Do not:
 - rename or translate SDK fields;
 - replace SDK fields with game-feature labels;
 - flatten nested objects or arrays;
-- infer enum, index, rarity, or ID meanings without authoritative SDK definitions;
+- invent enum, index, rarity, or ID meanings when the SDK provides no definition; use the SDK's own catalog/lookup functions whenever available;
 - fill absent values or reinterpret `null`;
 - claim that retained fields are semantically understood merely because the SDK returned them.
 
@@ -90,7 +91,9 @@ No second UAP mapping, Python compatibility parser, legacy SJI parser, or hand-a
 | `SDK_EXTRACTION_PARTIAL` | SDK processed the file but one or more extractors failed or returned partial results |
 | `SDK_EXTRACTION_FAILED` | SDK reader or extraction failed |
 | `BLOCKED_SDK_RUNTIME_UNAVAILABLE` | No supported runtime can execute TowerSDK against the uploaded file in the current flow |
-| `VERSION_UNVERIFIED` | The SDK ran, but compatibility with the file's game version has not been established |
+| `SDK_RESULT_ACCEPTED` | The SDK ran and its output is accepted as the best available result; game-version knowledge is not required |
+
+`UNVERIFIED_GAME_VERSION` may still appear inside SDK metadata. It is not an execution failure, warning that blocks analysis, or a reason to suppress interpretation.
 
 Never use a successful GitHub Actions fixture run as evidence that the current ChatGPT upload was processed. GitHub Actions remains CI only.
 
@@ -134,7 +137,7 @@ Synthetic tests, CI runs, and prior local extraction do not alone satisfy this e
 Existing evidence:
 - TowerSDK 0.14.1 public API has been exercised in browser/CI tests against synthetic inputs and repository fixtures.
 - A prior local execution record documents TowerSDK 0.14.1 extraction against the uploaded `Loricca-3dec2026.JSON`.
-- On 2026-12-06, Data Analyst Python 3.13.5 invoked Node.js 22.16.0 and the existing TowerSDK 0.14.1 browser bundle against uploaded Loricca-3dec2026.JSON: 552,610 bytes, 456 SDK root fields, and seven extractors completed without exception. Compatibility remains UNVERIFIED_GAME_VERSION.
+- On 2026-12-06, Data Analyst Python 3.13.5 invoked Node.js 22.16.0 and the existing TowerSDK 0.14.1 browser bundle against uploaded Loricca-3dec2026.JSON: 552,610 bytes, 456 SDK root fields, and seven extractors completed without exception. The SDK's `UNVERIFIED_GAME_VERSION` metadata is retained as provenance only; it does not block use of the SDK result or account analysis.
 - The UAP object was retained in the active Data Analyst execution context.
 
 The current-session runtime path is verified. An automatic upload-triggered hook, future-session availability, and permanent/cross-session UAP persistence are not established.
