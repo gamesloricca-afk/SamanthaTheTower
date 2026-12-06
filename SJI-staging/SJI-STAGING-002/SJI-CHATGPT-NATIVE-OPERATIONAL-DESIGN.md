@@ -76,15 +76,19 @@ No second UAP mapping, Python compatibility parser, legacy SJI parser, or hand-a
 
 ### 3.4 Preset-aware account interpretation
 
-Treat presets as first-class player configuration data. Players may maintain multiple presets for different play conditions; the analysis must not collapse them into one 'current build'. Inspect all available preset entries, names, selected flags/indexes, unlock/availability state, and per-preset contents for:
+Treat each player's preset collection as a set of independent, category-specific configurations. Inspect every saved preset for **Cards, Workshop/Workshop+, Bots, Modules, and Guardian**, including its name, contents, selected state, and unlocked/usable state. Players may maintain multiple configurations for different play conditions such as farming and Tournament; never collapse them into one current build.
 
-- Cards;
-- Workshop and Workshop+ (Enhancements);
-- Bots;
-- Modules (Primary and Assist slots);
-- Guardian (chips, levels, slots, and skin where present).
+- **Cards:** assignments, slots, levels/masteries where present.
+- **Workshop/Workshop+:** Attack, Defense, Utility, and Enhancement values per preset. A zero in one preset is not proof that the account has no investment in that category.
+- **Bots:** unlocked and active bots plus their upgrade values. Do not invent labels for numeric upgrade positions without authoritative mapping.
+- **Modules:** inspect Primary and Assist independently, including module identity, level, rarity, effects, lock state, and empty slots.
+- **Guardian:** inspect saved/unlocked/selected state, chip assignments and levels, available slots, and skin. A saved preset is not automatically usable.
 
-At least two configurations may be maintained for a category, and the player may switch them according to conditions such as farming and Tournament. Read the actual save data rather than assuming that the first two presets are always populated or that matching numeric indexes across categories refer to the same setup. Inspect Global Presets as cross-category references and resolve their Workshop, Cards, Bots, Modules, and Guardian indexes against each category's own preset collection. Distinguish a saved preset from an unlocked/usable preset and from the currently selected preset. Compare configurations and explain their practical differences before recommending changes.
+Distinguish saved, unlocked/usable, and currently selected/active states. Preset indexes are category-local; the same index across categories does not establish a shared strategy. Inspect Global Presets as cross-category orchestrators, resolve each stored index against its own category, and then describe the combined configuration. A Global Preset does not replace inspection of the underlying category preset contents; empty/default references are not a configured strategy.
+
+Associate configurations with farming, Tournament, or other situations only when supported by explicit labels or player context. Otherwise state the observed configuration and qualify the proposed use as a hypothesis. For a specific run, establish the run's observed category configurations where available, compare them with saved presets, and do not assume today's selected preset proves the setup used in a historical run. If the run-to-preset link is unavailable, say so.
+
+Recommendations must be conditional on actual account unlocks, saved contents, selected configuration, and target play condition. Explain which category preset or Global Preset is involved and preserve trade-offs between different purposes.
 
 ### 3.5 Samantha analysis
 
