@@ -255,6 +255,14 @@ The new probe is a bounded native Python JSON inspector, not a TowerSDK implemen
 - Preserve the exact SDK UAP. Apply SDK catalog names only in the separate analysis/display layer; never rewrite indices or raw values in the UAP.
 - Detailed account interpretation of Loricca-3dec2026.JSON is being delivered in the current analysis response; personal JSON/UAP values remain out of GitHub.
 
+## 2026-12-06 — Ultimate Weapon run-activation clarification
+
+- [x] Recorded Project Owner clarification: Chrono Field (CF) and Poison Swamp (PS) can be active during a run while remaining permanently locked because the **Unlock a Random Ultimate Weapon** perk grants a random UW temporarily for that run.
+- [x] Corrected interpretation rule: `ultimateWeaponUnlocked` represents permanent unlock; `ultimateWeaponOn` represents run activation. These are not contradictory when the random-UW perk is involved.
+- [x] Kept UW+ unlock status independent from base-UW permanent unlock and run activation.
+- [x] Removed the prior false-positive interpretation that CF/PS flags indicate inconsistent saved status.
+- Scope: documentation-only update to existing TestAccount/SJI-staging files; no player JSON/UAP values committed and no new folder/file/branch.
+
 ## 2026-12-06 — Preset-aware interpretation and extended domain analysis
 
 - [x] Added mandatory preset-aware interpretation rules for Cards, Workshop/Workshop+, Bots, Modules, and Guardian.
