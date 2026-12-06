@@ -30,6 +30,10 @@ A player may maintain multiple configurations for different play conditions. Tre
 
 Player-facing reports should describe features, levels, effects, and recommendations directly. Do not burden players with implementation provenance such as 'according to the SDK'; retain technical provenance only in internal diagnostics when necessary.
 
+## Ultimate Weapon permanent unlock vs run activation
+
+Interpret Ultimate Weapon status as two independent dimensions. `ultimateWeaponUnlocked = false` means the UW is not permanently unlocked. `ultimateWeaponOn = true` may still be valid during a run when the player obtains that UW temporarily through the perk **Unlock a Random Ultimate Weapon**. Project Owner clarified that this is why Chrono Field (CF) and Poison Swamp (PS) appear active in the inspected run despite remaining permanently locked. Do not flag this state pair as contradictory, do not infer permanent unlock from run activation, and keep UW+ unlock status separate.
+
 ## UAP preservation rules
 
 1. Treat the SDK output itself as UAP; do not create a second canonical schema or field crosswalk in this flow.
