@@ -43,6 +43,14 @@ When the uploaded bundle ZIP and player JSON are available in Data Analyst, extr
 
 Temporary files and Python variables do not persist automatically into a new session. The bundle and uploaded JSON must be available to that session.
 
+## Interpretation coverage and preset handling
+
+The seven extractor results are not the entire account. Interpret the additional root domains when present, including Ultimate Weapons and UW+, Vault/Power/Harmony Nodes, Guardian, Bots, Global Presets, Tournament, Events, Milestones, targeting, and round statistics. Use the matching catalogs/lookups available in the pinned SDK bundle to resolve names and effects. Preserve raw UAP values; translated names and formatted effects belong only in the player-facing interpretation layer.
+
+Preset analysis is mandatory: inspect all available Cards, Workshop/Workshop+, Bots, Modules, and Guardian presets, including at least two configurations where the save provides them. Compare them by play condition (e.g. farming and Tournament), inspect Global Presets as cross-category links, and never report only the active preset as the player's complete build.
+
+Player-facing reports must not say 'according to the SDK' or explain extraction internals. Report the game feature and its meaning directly. Internal technical records may retain exact package/version provenance.
+
 ## Failure and privacy
 
 - Bundle/API mismatch or SDK exception: stop and report failure; do not silently substitute another parser.
