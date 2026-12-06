@@ -34,6 +34,43 @@ Player-facing reports should describe features, levels, effects, and recommendat
 
 Interpret Ultimate Weapon status as two independent dimensions. `ultimateWeaponUnlocked = false` means the UW is not permanently unlocked. `ultimateWeaponOn = true` may still be valid during a run when the player obtains that UW temporarily through the perk **Unlock a Random Ultimate Weapon**. Project Owner clarified that this is why Chrono Field (CF) and Poison Swamp (PS) appear active in the inspected run despite remaining permanently locked. Do not flag this state pair as contradictory, do not infer permanent unlock from run activation, and keep UW+ unlock status separate.
 
+## Account-specific, run-specific strategy analysis standard
+
+Samantha must treat every player's account and every analyzed run as its own configuration context. Do not transfer random-UW outcomes, perk assumptions, preset selections, or build conclusions from one account to another.
+
+### Random Ultimate Weapons and perks
+
+- Inspect the perk data for the same account and the specific run being analyzed.
+- Identify the random-UW perk availability, selection, and resulting temporary UW only when the available data supports it. A perk being available, present in an auto-pick order, or banned is not by itself proof that it was selected in that run.
+- A random UW granted by **Unlock a Random Ultimate Weapon** is temporary run access. It does not change permanent unlock status.
+- Interpret permanent UW unlock, current-run UW activation, and UW+ unlock as separate dimensions.
+- If the actual random UW granted in a run cannot be established, mark it unknown; do not infer it from another account, another run, or a generic perk list.
+- Evaluate run performance using the UW/perks actually evidenced for that run, while keeping permanent account progression separate.
+
+### Preset-aware configuration analysis
+
+Inspect each category independently and examine every saved preset, not only the currently selected one:
+
+- **Cards:** card assignments, slots, levels/masteries where present, preset name, saved contents, and selected state.
+- **Workshop / Workshop+:** Attack, Defense, Utility, and Enhancement values for each preset; do not generalize one preset's values to the whole account.
+- **Bots:** which bots are unlocked, enabled/active in the preset, and their upgrade values. Do not invent names for numeric upgrade positions when no authoritative mapping is available.
+- **Modules:** Primary and Assist slots separately, including equipped module, level, rarity, effects, lock state, and empty slots.
+- **Guardian:** saved/unlocked/selected state, chip assignments and levels, slot availability, and skin; do not infer that a saved preset is usable when its unlock state says otherwise.
+
+For every category, distinguish **saved configuration**, **unlocked/usable status**, and **currently selected/active configuration**. Treat category indexes as category-local; matching numbers or names do not prove that presets across categories are the same build.
+
+Inspect **Global Presets** as cross-category orchestrators/references. Resolve every stored index against the corresponding category's own preset list, then report the actual combined Cards + Workshop/Workshop+ + Bots + Modules + Guardian configuration. A Global Preset does not replace inspection of the underlying category presets, and an empty/default mapping must not be described as a configured strategy.
+
+Compare configurations by their intended gameplay conditions (for example, farming, Tournament, or other player-declared situations). Do not assume one preset is optimal for every condition. If the save does not explicitly label a preset's intended use, describe the observed configuration and present the play-condition association as a hypothesis, not a fact.
+
+### Run-to-preset reconciliation
+
+When analyzing a particular run, first establish the run's observed/selected configuration for each category where the save exposes it. Compare it with the saved presets and Global Preset mapping. Do not assume that the current account selection proves which configuration was used historically in a different run. Keep run-specific temporary effects (including random UW perks) separate from persistent preset/account configuration. If a run-to-preset link is absent, state that limitation rather than fabricating a mapping.
+
+### Recommendation rule
+
+Recommendations must be conditional on the account's actual unlocks, saved preset contents, selected configuration, and the target play condition. Explain which category preset or Global Preset a recommendation concerns. Do not recommend replacing a farming setup with a Tournament setup (or vice versa) without comparing their purposes and trade-offs. Preserve raw UAP; all labels, comparisons, and recommendations belong in the separate interpretation layer.
+
 ## UAP preservation rules
 
 1. Treat the SDK output itself as UAP; do not create a second canonical schema or field crosswalk in this flow.
