@@ -245,3 +245,12 @@ The new probe is a bounded native Python JSON inspector, not a TowerSDK implemen
 - Updated the existing SDK runner to support pinned npm package mode and prebuilt browser-bundle mode. Updated existing runtime, extraction, design, navigation, progress, checkpoint, and changelog records.
 - Current-session Data Analyst-to-Node-to-TowerSDK execution is verified. Automatic upload-triggered execution, future-session availability, and cross-session UAP persistence are not established.
 - No new folder, file, or branch. No player JSON/UAP values committed. No backend, REST API, server, database, object storage, or third runtime environment introduced.
+
+
+## 2026-12-06 — SDK-first interpretation policy
+
+- Current policy: the player's game version is not required or expected to be known.
+- Accept TowerSDK 0.14.1 output and SDK-shipped catalogs/lookups as the best available extraction and interpretation source until a specific SDK/project-owner limitation notice is issued.
+- `UNVERIFIED_GAME_VERSION` remains provenance metadata only; it does not block analysis or interpretation.
+- Preserve the exact SDK UAP. Apply SDK catalog names only in the separate analysis/display layer; never rewrite indices or raw values in the UAP.
+- Detailed account interpretation of Loricca-3dec2026.JSON is being delivered in the current analysis response; personal JSON/UAP values remain out of GitHub.
