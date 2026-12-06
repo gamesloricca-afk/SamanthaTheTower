@@ -210,3 +210,10 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Required category-specific inspection, Global Preset reference resolution, run-to-preset reconciliation, and conditional comparisons/recommendations for farming, Tournament, and other player-specific situations.
 - Updated existing SJI README, operational design, upload-runtime, extraction, progress, checkpoint, and changelog documents in place.
 - No new folder/file/branch; no changes outside TestAccount/SJI-staging; no player JSON/UAP values committed.
+
+
+## 2026-12-06 — One-time authorized Loricca UAP template artifact
+- Project Owner authorized a one-time exception to publish the complete TowerSDK UAP for Loricca as a test case and UAP template.
+- Verified repository artifact at `SJI-SDK-UPLOADED-JSON-EXTRACTION-001/Loricca-3dec2026-TowerSDK-UAP-0.14.1.json`: 579,502 bytes; SHA-256 `c3fb29663c7601a0186b68c81fcb59587e999f5be76afeb77b73d256651226ba`; Git blob SHA `6700c7b3a0ddaa1a466df49b4e66de4db296c9b8`, matching the local artifact.
+- Original source save JSON was not published. The exception is limited to this artifact; other player data remains private by default.
+- No new branch/folder; existing TestAccount SJI documentation only.
