@@ -252,3 +252,40 @@ Source files, pinned commit:
 - https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts
 - https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/bots/read.ts
 - https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/catalogs/bots.ts
+
+
+## Additional SDK source audit — Labs, Vault, Paths and calculator registry — 2026-12-06
+
+Pinned source remains TheTowerSDK 0.14.1 at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+
+### Labs
+
+- `src/data/labs/catalog.data.ts` contains 230 literal level-table records.
+- It spreads in four additional Primary Module Bonus records from `src/data/labs/primary-module-bonus.ts`, making the runtime `LAB_CATALOG` 234 records.
+- `src/data/generated/labs-research.generated.ts` declares 260 save/research index slots. This is an identity/index layer, not a level-table count.
+- A comment in `src/data/labs/research.ts` still describes the hand catalogue as 231 of 253 labs. That comment conflicts with the current visible source composition (230 + 4); treat it as stale or unresolved until a test or generated manifest establishes the intended count.
+- The level catalogue stores absolute coin costs and durations. It is hand-owned front-end data; the file states there is no upstream Lab API.
+
+### Vault
+
+The pinned SDK `src/data/vault/tree.ts` has 46 Power nodes and 48 Harmony nodes, with no Enemy tree. The literal cost arrays sum to 4,560 Power Keys and 745 Harmony Keys (5,305 total), with 112 Power cost slots and 48 Harmony slots. This differs materially from Tower Hub v29.0.1's three-tree 116-node / 1,368-level / 72,987-Key model. Do not describe the pinned SDK Vault data as a current v29 catalogue.
+
+### Effective Paths
+
+The SDK's `src/mechanics/effective-paths/planner.ts` implements a generic greedy planner. It repeatedly evaluates each eligible next level, divides gain by a configured cost/denominator, chooses the best score, applies the level and re-evaluates the settled state. It supports candidate exclusions, skip reasons, alternative relative-gain ranking and tie handling. Its own comments warn that greedy is not globally optimal.
+
+The eDamage implementation is a port of the community Effective Paths workbook. Its documented composition adds bullet and UW damage as separate components, applies Spotlight coverage to the bullet component, then scales the combined result by Slow. This model must not be conflated with a MyTower page's selected-UW Lab Damage evaluation window.
+
+### Calculator registry
+
+The SDK's `src/calculators/registry.ts` declares a selective calculator metadata registry. `src/calculators/run.ts` dispatches handles through explicit imported functions rather than dynamic evaluation. The source says this is not a sandbox. This is SDK architecture, not evidence about MyTower's own tools.
+
+### Source-specific links
+
+- [SDK Lab catalogue](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/catalog.data.ts)
+- [SDK Primary Module Bonus labs](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs/primary-module-bonus.ts)
+- [SDK generated lab research index](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/labs-research.generated.ts)
+- [SDK Vault tree](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/vault/tree.ts)
+- [SDK generic path planner](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/planner.ts)
+- [SDK calculator registry](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/calculators/registry.ts)
+- [SDK calculator runner](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/calculators/run.ts)
