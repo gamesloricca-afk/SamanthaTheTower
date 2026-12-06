@@ -293,3 +293,13 @@ The new probe is a bounded native Python JSON inspector, not a TowerSDK implemen
 - [x] Existing SJI task and root staging records updated; no new file, folder, or branch.
 - [ ] Complete separate semantic review and derive a structural test contract from the immutable UAP.
 - [ ] Keep all other player-derived data private unless separately authorized.
+
+
+## 2026-12-07 — SJI player report standard
+- [x] Authorized report-standard folder and nine documentation files created.
+- [x] Agreed 10-section output, display rules, SDK/UAP discipline, module calculation rules, and validation gate documented.
+- [x] SJI staging README linked to the standard.
+- [ ] Re-fetch and verify all files after publication.
+- [ ] Verify exact UAP field paths and formulas against the pinned SDK source.
+- [ ] Add golden-output regression coverage for the full report.
+- [ ] Validate all ten report sections against a fresh SDK execution.
