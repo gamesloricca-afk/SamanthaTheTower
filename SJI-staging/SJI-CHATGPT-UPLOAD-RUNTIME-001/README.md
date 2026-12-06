@@ -1,59 +1,37 @@
 # SJI-CHATGPT-UPLOAD-RUNTIME-001
 
-**Status:** ChatGPT-session Python file-inspection probe verified with synthetic input; actual user attachment and TowerSDK execution remain unverified/blocked.  
-**Branch:** `TestAccount`  
-**Owner function:** SJI  
+**Status:** Data Analyst file handoff and TowerSDK browser-bundle execution verified in the current session.
+**Branch:** TestAccount
+**Owner function:** SJI
 **Authorization:** Project Owner approval, 2026-12-05
 
-## Objective
+## Verified in the current session — 2026-12-06
 
-Establish what the current ChatGPT session can actually do with a JSON file, without inventing an SDK runtime or introducing a third environment.
+- Python 3.13.5, Linux; Node.js 22.16.0 and npm are available.
+- The npm package thetowersdk/save is not installed (ERR_MODULE_NOT_FOUND).
+- The existing browser bundle ZIP SJI-TowerSDK-browser-bundle-0.14.1.zip was extracted to a temporary directory.
+- Uploaded Loricca-3dec2026.JSON was available at /mnt/data/Loricca-3dec2026.JSON; size 552,610 bytes.
+- Node.js imported public readSjiBrowserExport and passed the uploaded file as a Blob.
+- TowerSDK 0.14.1 returned successfully: 456 root fields; all seven extractors completed without exception.
+- The result object was retained in the active Python/Data Analyst session.
+- Bundle compatibility label: UNVERIFIED_GAME_VERSION.
 
-## Verified in the current session
+This is direct evidence of SDK execution against the uploaded file in this session, not merely a JSON parse or GitHub CI result.
 
-- A Python execution tool was available (Python 3.13.5, Linux).
-- A temporary synthetic JSON file was created, read back from the session runtime, decoded as UTF-8, and parsed successfully.
-- The synthetic probe reported 206 bytes, 7 root fields, 14 JSON nodes, depth 5, and the presence of the three version marker keys.
-- The probe did not print or persist account values. The temporary file was removed after the check.
-- The helper's 10 unit tests passed in the current ChatGPT Python execution session.
+## Reproducible execution
 
-This verifies a synthetic local-file read in the current session. No user-uploaded attachment was supplied during this task, so actual attachment mounting/handoff remains unverified.
+The existing run-sdk-extraction.mjs supports npm package mode and prebuilt browser-bundle mode with --bundle. Data Analyst can extract sji-towersdk-browser.mjs from the available ZIP and invoke the runner with Node.js, or call the bundle API directly.
 
-## What this does not prove
+## Boundaries
 
-- It does not execute TowerSDK 0.14.1. TowerSDK is a JavaScript package and no Node/browser runtime was established in the Python execution tool.
-- It does not call the GitHub repository code automatically. The GitHub copy remains a separate source until explicitly made available to a runtime.
-- It does not prove that all ChatGPT plans, sessions, or user environments expose the same Python capability.
-- It does not provide an upload-triggered hook, background process, backend, API, server, database, object storage, or cross-session persistence.
-- It does not validate Tower game semantics or establish game-version compatibility.
-
-## Prototype
-
-`upload_probe.py` performs bounded, read-only JSON inspection:
-- UTF-8/UTF-8-BOM decoding.
-- Strict JSON parsing; duplicate keys and non-standard NaN/Infinity values are rejected.
-- Object-root requirement.
-- Default 25 MiB byte limit, depth limit 128, and node limit 1,000,000.
-- Returns aggregate metadata only; does not return raw content or account values.
-- Explicitly sets `sdkExecutionStatus=BLOCKED_SDK_RUNTIME_UNAVAILABLE`.
-
-Run tests:
-
-```bash
-python -m unittest discover -s . -p 'test_*.py' -v
-```
+- This verifies the current session's Python-to-Node subprocess route, not every future ChatGPT session or plan.
+- The successful path used the prebuilt browser bundle; the npm package was not installed.
+- The bundle and upload must be available in the active session. Temporary files and Python variables are not guaranteed to persist across sessions.
+- No automatic upload trigger or background hook has been established; Data Analyst execution must be invoked for the uploaded file.
+- Game-version semantic compatibility is unverified.
+- GitHub remains source/docs/tests/CI only. No player save or UAP values are committed.
+- No backend, REST API, server, MCP server, database, object storage, or third runtime environment is introduced.
 
 ## Operational status
 
-`CHATGPT_SESSION_PYTHON_FILE_PROBE_VERIFIED / ACTUAL_ATTACHMENT_HANDOFF_UNVERIFIED / TOWER_SDK_EXECUTION_BLOCKED`
-
-The next meaningful live check requires the Project Owner to upload a synthetic Tool Export JSON file in a ChatGPT conversation where Python execution is available. That would test actual attachment handoff. It still would not prove TowerSDK execution; that requires a supported JavaScript runtime or another approved execution route within the two-environment architecture.
-
-## Architecture guardrails
-
-- ChatGPT remains the user-facing interaction and available in-session file inspection environment.
-- GitHub remains source, docs, tests and CI only.
-- GitHub Actions is not Samantha runtime.
-- No personal save data, identifiers or account values are committed to this folder.
-- No new branch, backend, API, MCP server, database, object storage, or third environment was created.
-- Player-Declared Authority remains the decision authority; file observations are supporting evidence only.
+CURRENT_SESSION_NODE_RUNTIME_VERIFIED / TOWER_SDK_UPLOAD_EXECUTION_VERIFIED / AUTOMATIC_UPLOAD_TRIGGER_NOT_ESTABLISHED / GAME_VERSION_COMPATIBILITY_UNVERIFIED
