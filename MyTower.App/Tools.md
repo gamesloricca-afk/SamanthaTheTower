@@ -202,3 +202,39 @@ The page presents Trials, Seed, Target wave, Intro Sprint end wave, four Perk La
 The visible controls establish the exposed configuration surface only. No result rows or graph output were readable in this capture, and no simulation internals, RNG behavior, statistical confidence, or output data contract were exposed. Treat the Seed as a user-facing input label, not proof of a specific reproducibility guarantee.
 
 Sources: direct MyTower routes linked above. These are interface observations, not independent validation of the underlying game formulas.
+
+
+## TheTowerSDK calculator registry cross-reference — 0.14.1 — 2026-12-06
+
+The pinned SDK calculator layer was inspected in:
+- `src/calculators/registry.ts`
+- `src/calculators/run.ts`
+- `src/calculators/specs.generated.ts`
+
+The SDK separates calculator metadata/specifications from the execution table:
+- `registry.ts` declares the calculators and the inputs/outputs/rationale that make them relevant.
+- `run.ts` maps calculator handles to explicit imported functions in a hand-written dispatch table.
+- The source comments state that the runner does not use dynamic dispatch or `eval`, and that it is not a sandbox; it calls shipped SDK functions with supplied arguments.
+- The registry is intentionally selective: it documents functions whose outputs are shown to a player or decide something, rather than mirroring every pure helper.
+
+This is an SDK software architecture observation only. It does not establish that MyTower's UI tools share the same registry, execution model, safety guarantees or formula implementations.
+
+### MyTower UI contract vs SDK calculator implementation
+
+| MyTower tool | Direct MyTower evidence captured | What remains unknown |
+|---|---|---|
+| Gem Calculator | Input/output surface and visible cost calculations | Full underlying formulas and all special-case behavior |
+| Enemy Stats — Advanced | Wave Thresholds view, EHLS/EALS controls, autofill inputs and table surface | Fill interpolation, enemy-stat formulas, full Stats output schema |
+| Perk Monte Carlo | Trials, Seed, target wave, Intro Sprint end wave, four Perk Labs, 34-perk priority/ban controls | RNG implementation, statistical method, reproducibility guarantees, result schema |
+| Ultimate Weapon Timing / Simulator | Help-linked workflow and some displayed controls | Full route coverage, all calculation assumptions and internal formula validation |
+
+Do not treat a MyTower control label such as Seed, Fill or Generate as evidence of the exact algorithm behind it. The page must expose the result contract or the implementation must be available before those claims can be audited.
+
+### Audit disposition
+
+- MyTower's visible controls and page behavior are recorded separately from its internal formulas.
+- SDK's explicit registry/runner is a useful comparison for a deterministic calculator API, but is not a MyTower implementation reference.
+- No SDK calculator output has been copied into a MyTower tool observation.
+- Formula validation remains incomplete for the MyTower Gem Calculator, Enemy Stats — Advanced, Perk Monte Carlo and UW tools.
+
+**Disposition:** the MyTower Tools inventory is expanded at the interface-contract level; internal implementation and result-level verification remain open.
