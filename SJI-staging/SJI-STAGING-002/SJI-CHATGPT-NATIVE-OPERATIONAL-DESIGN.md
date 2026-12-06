@@ -109,6 +109,16 @@ At least two configurations may be maintained for a category, and the player may
 
 Never use a successful GitHub Actions fixture run as evidence that the current ChatGPT upload was processed. GitHub Actions remains CI only.
 
+## 4A. Ultimate Weapon status interpretation
+
+Permanent unlock and current-run activation are separate states:
+
+- `ultimateWeaponUnlocked = false`: the UW is not permanently unlocked.
+- `ultimateWeaponOn = true`: the UW is active in the current run; this can occur when the player obtains a temporary random UW from the **Unlock a Random Ultimate Weapon** perk.
+- UW+ unlock status is a separate dimension and must not be inferred from either base-UW flag.
+
+**Owner clarification applied to the Loricca run:** Chrono Field (CF) and Poison Swamp (PS) were active during the run because the random-UW perk granted them, even though both remain permanently locked. This is a valid gameplay state, not a save-data inconsistency. Samantha must preserve both facts in analysis and must not label CF/PS as permanently unlocked.
+
 ## 5. Runtime and architecture constraints
 
 The desired flow does not authorize a backend, REST API, Samantha server, Context Orchestrator, database, object storage, GitHub Actions ingestion, or a third execution environment.
