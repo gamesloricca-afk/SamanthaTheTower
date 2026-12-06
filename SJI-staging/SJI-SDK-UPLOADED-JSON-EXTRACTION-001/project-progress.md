@@ -48,3 +48,10 @@ The uploaded player save was read locally. It was not copied into the repository
 - [x] Added run instructions and documented privacy exception boundaries.
 - [ ] Execute the test using Node.js against the pinned UAP; do not mark passed before runtime evidence exists.
 - [ ] Keep semantic compatibility review separate from structural validation.
+
+
+## Structural audit result
+- [x] Re-read the published UAP from GitHub.
+- [x] Ran equivalent JavaScript structural checks against the actual parsed UAP: 13/13 passed, zero errors.
+- [x] Confirmed null values and empty arrays remain distinct in the observed sample.
+- [ ] Run the committed `test-uap-structure.mjs` with Node.js locally; not yet claimed as executed.
