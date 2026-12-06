@@ -188,3 +188,13 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **Privacy:** Aggregate-only result; no raw values persisted; temporary file removed.
 - **Not proven:** actual user-uploaded attachment mount, Node/browser runtime for TowerSDK, automatic repository-code execution, or end-to-end Samantha upload operation.
 - **Next:** Owner supplies a synthetic Tool Export JSON as an actual ChatGPT attachment for read-only handoff test. Do not use player save data for that test.
+
+
+## 2026-12-06 — Current operating direction supersedes earlier manual/hybrid flow
+
+- **Current target:** JSON upload → TowerSDK public API → exact SDK output treated as UAP → Samantha analysis and decision support.
+- **UAP rule:** SDK output itself is the UAP. Preserve names, values, types, nulls, arrays, nested structure, and extractor boundaries; do not rename, translate, normalize, or remap.
+- **Legacy assets:** Python parser, `src/sji.js`, manifest, version registry, and adapters are not the primary ingestion/UAP path.
+- **Runtime status:** live ChatGPT upload-triggered TowerSDK execution and handoff remain NOT PROVEN. Use `BLOCKED_SDK_RUNTIME_UNAVAILABLE` if no supported runtime is available. CI fixture runs and prior local extraction do not establish live integration.
+- **Files updated in place:** `SJI-staging/README.md` and `SJI-staging/SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md`.
+- No new folder/branch and no player JSON committed.
