@@ -249,3 +249,12 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **Global Presets:** resolve each category reference against that category's own preset collection and inspect the referenced category contents. Global Preset records are not a substitute for underlying configurations.
 - **Run reconciliation:** link a run to saved presets only where evidence exists. Current selection does not prove historical run selection. Condition recommendations on actual configuration and target play situation; avoid one-build-fits-all assumptions.
 - **Scope:** existing TestAccount/SJI-staging files only; no new folder/file/branch and no player JSON/UAP committed.
+
+
+## 2026-12-06 — UAP template publication checkpoint
+- **Status:** One-time authorized Loricca UAP artifact is present and hash-verified in the existing SDK extraction task folder.
+- **Artifact:** `Loricca-3dec2026-TowerSDK-UAP-0.14.1.json`, 579,502 bytes.
+- **SHA-256:** `c3fb29663c7601a0186b68c81fcb59587e999f5be76afeb77b73d256651226ba`.
+- **Git blob SHA:** `6700c7b3a0ddaa1a466df49b4e66de4db296c9b8` (matches local Git blob hash).
+- **Authorization boundary:** This single Loricca artifact only, for test-case and UAP-template use. Original source save JSON not published. No blanket authorization for other player data.
+- **Open:** semantic compatibility review and structural template/test-contract derivation; do not infer semantic correctness from hash verification.
