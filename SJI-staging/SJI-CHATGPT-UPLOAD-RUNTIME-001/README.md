@@ -28,6 +28,10 @@ The save must be interpreted across all available configurations, not just the c
 
 Player-facing output should use direct game terminology and explain effects/configurations. Do not include internal implementation wording such as 'according to the SDK'.
 
+## Ultimate Weapon status clarification
+
+Do not treat `ultimateWeaponUnlocked = false` together with `ultimateWeaponOn = true` as inherently inconsistent. A player can receive a temporarily available random UW during a run through the **Unlock a Random Ultimate Weapon** perk. Project Owner confirmed this explains Chrono Field (CF) and Poison Swamp (PS) being active in the inspected run while still permanently locked. Report permanent unlock and run activation separately; report UW+ unlock separately as well.
+
 ## Boundaries
 
 - This verifies the current session's Python-to-Node subprocess route, not every future ChatGPT session or plan.
