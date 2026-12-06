@@ -16,7 +16,7 @@ The current Data Analyst Python runtime exposed Node.js, allowing the existing p
 - Workshop, Modules, Cards, Labs, Perks, Relics, and Battle History all returned without exception.
 - SDK metadata: `UNVERIFIED_GAME_VERSION`. Retain this label as provenance only; it is not a gate. The project does not require knowing the player's game version and accepts the SDK output as the best available result unless a specific limitation notice is issued.
 
-The successful execution used the bundle public readSjiBrowserExport(Blob) API. The returned UAP object was retained in the active Data Analyst execution context. Only aggregate metadata is recorded here; no account values or raw save data are committed.
+The successful execution used the bundle public readSjiBrowserExport(Blob) API. The returned UAP object was retained in the active Data Analyst execution context. At the time of the initial runtime record, only aggregate metadata was recorded; the later one-time, separately authorized UAP test artifact is documented in the publication section below. The original source save JSON was not committed.
 
 ## Repeatable runner
 
@@ -31,7 +31,7 @@ Package mode:
     npm install --ignore-scripts --no-audit --no-fund
     node run-sdk-extraction.mjs /absolute/path/tool_export.json
 
-An optional final argument writes the UAP JSON locally. Treat it as private player data; never upload it to GitHub, CI, fixtures, or project artifacts.
+An optional final argument writes the UAP JSON locally. Treat it as private player data by default; never upload it to GitHub, CI, fixtures, or project artifacts unless the Project Owner gives explicit, artifact-specific written authorization. The Loricca UAP publication documented below is a one-time exception only.
 
 ## UAP contract
 
@@ -62,7 +62,7 @@ For base Ultimate Weapons, distinguish permanent unlock from current-run activat
 ## Failure and privacy
 
 - Bundle/API mismatch or SDK exception: stop and report failure; do not silently substitute another parser.
-- Do not send player JSON or UAP to GitHub, CI, workflow artifacts, or GKB.
+- Do not send player JSON or UAP to GitHub, CI, workflow artifacts, or GKB by default. The one-time, artifact-specific Loricca exception documented above/below does not authorize any other player data.
 - No backend, API, Samantha server, database, object storage, or third execution environment is introduced.
 - No new branch or folder is required.
 
@@ -88,3 +88,17 @@ The published UAP contains the SDK envelope, the 456-field `sdkRoot`, and the se
 - Do not copy this artifact into CI fixtures, workflow artifacts, logs, GKB, or other branches.
 - Future player UAP remains private by default and requires its own explicit authorization before repository publication.
 - No branch or folder was created; only existing documentation files were updated.
+
+
+## Structural contract and regression test — 2026-12-06
+
+Two authorized files define and exercise the pinned TowerSDK 0.14.1 UAP structural profile:
+
+- `uap-structure-contract.mjs`: exports `validateUap0141` and `UAP_0141_CONTRACT`. It checks the envelope, SDK/source metadata, seven extractor domains, their top-level key sets, and selected nested value types.
+- `test-uap-structure.mjs`: repeatable Node.js test for the pinned Loricca artifact. It checks the fixture byte length and SHA-256, validates the structural contract, and guards sample-specific collection counts and null/empty distinctions.
+
+Run from this folder:
+
+    node test-uap-structure.mjs
+
+The contract deliberately does not treat the sample's 456 root fields or collection lengths as universal requirements. It preserves nulls, empty arrays, primitive types, nested objects, and array order; it does not establish semantic correctness or game-version compatibility. No npm dependency or CI workflow was added.
