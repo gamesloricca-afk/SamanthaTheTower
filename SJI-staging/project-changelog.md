@@ -190,3 +190,12 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Required reading all saved preset contents/statuses rather than reporting only the active preset.
 - Removed player-facing implementation phrasing such as 'according to the SDK'; technical provenance remains internal only.
 - Added progress and checkpoint records. No new files/folders/branches; no player JSON/UAP committed.
+
+
+## 2026-12-06 — Ultimate Weapon run-activation interpretation corrected
+
+- Recorded Project Owner clarification that Chrono Field (CF) and Poison Swamp (PS) were active in the inspected run because the **Unlock a Random Ultimate Weapon** perk granted them temporarily.
+- Separated permanent UW unlock (`ultimateWeaponUnlocked`) from current-run activation (`ultimateWeaponOn`); a locked UW can validly be active for one run through the random-UW perk.
+- Kept UW+ unlock status independent. Removed the prior false-positive classification of CF/PS as inconsistent save data.
+- Updated existing SJI entry, operational design, upload-runtime, extraction, progress, and checkpoint documents in place.
+- Documentation-only change in existing TestAccount/SJI-staging files. No new folder/file/branch; no player JSON/UAP values committed.
