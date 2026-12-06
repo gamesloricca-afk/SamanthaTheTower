@@ -219,3 +219,13 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **Metadata handling:** `UNVERIFIED_GAME_VERSION` is retained as provenance only; it is not a blocker or reason to suppress analysis.
 - **UAP integrity:** exact SDK fields/values/types/structure remain unchanged. SDK-backed labels are presentation/interpretation only.
 - **Scope:** existing TestAccount/SJI-staging documentation only; no new branch/folder/file and no player JSON/UAP committed.
+
+## 2026-12-06 — Preset-aware analysis checkpoint
+
+- **Operating rule:** never treat the currently selected preset as the player's only build. Inspect Cards, Workshop/Workshop+, Bots, Modules, and Guardian preset collections separately.
+- **Player behavior:** multiple configurations (at least two where present) can serve different conditions such as farming and Tournament.
+- **Global Presets:** interpret as cross-category references; resolve each index against the corresponding category's own preset list.
+- **Player-facing language:** omit implementation provenance phrases such as 'according to the SDK'; explain the actual feature, level, effect, and consequence.
+- **Loricca interpretation:** read-only pass completed for UW/UW+, Module equipped effects, Guardian, Bots, and preset structures. Exact findings are in the active analysis conversation; player-specific data was not committed.
+- **Remaining:** compare all category presets and Global Preset combinations; do not infer Bot upgrade names or Guardian chip-level meanings where the save/catalog relationship is not yet established.
+- **Repository scope:** existing TestAccount/SJI-staging files only; no new folder, file, branch, or changes to the other six branches.
