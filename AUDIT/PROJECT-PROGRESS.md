@@ -1072,3 +1072,13 @@ Owner authorization received for README alignment across all seven branches and 
 - No non-AUDIT branch, code, schema, fixture, workflow, player JSON, canonical GKB data, PR, merge, or runtime changed. No test/CI was executed in this task.
 - **Status:** AUDIT documentation refresh complete; P5/P6/P7/P8 and MyTower work remain open as individually stated. Samantha remains NOT OPERATIONAL.
 - **Next:** UO-11 synthetic golden-output validation; then reconcile SJI and SDE staging evidence and execute P8 scenarios.
+
+
+## 2026-12-07 — SJI player report standard
+- [x] Recorded Project Owner authorization for SJI-PLAYER-REPORT-STANDARD-001.
+- [x] Added REC-SJI-REPORT-001 to the central recommendation backlog.
+- [x] Recorded the 10-section report standard and links to the TestAccount SJI staging folder.
+- [x] Clarified SDK extraction execution vs full report validation and automatic-upload limitations.
+- [ ] Complete post-write verification of all TestAccount and AUDIT files.
+- [ ] Reconcile exact field paths and formulas with pinned TowerSDK source.
+- [ ] Establish golden-output regression coverage and validate all ten sections against a fresh SDK execution.
