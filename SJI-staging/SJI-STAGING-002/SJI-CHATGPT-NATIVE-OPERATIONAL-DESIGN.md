@@ -74,7 +74,19 @@ Do not:
 
 No second UAP mapping, Python compatibility parser, legacy SJI parser, or hand-authored crosswalk is part of this simplified path.
 
-### 3.4 Samantha analysis
+### 3.4 Preset-aware account interpretation
+
+Treat presets as first-class player configuration data. Players may maintain multiple presets for different play conditions; the analysis must not collapse them into one 'current build'. Inspect all available preset entries, names, selected flags/indexes, unlock/availability state, and per-preset contents for:
+
+- Cards;
+- Workshop and Workshop+ (Enhancements);
+- Bots;
+- Modules (Primary and Assist slots);
+- Guardian (chips, levels, slots, and skin where present).
+
+At least two configurations may be maintained for a category, and the player may switch them according to conditions such as farming and Tournament. Read the actual save data rather than assuming that the first two presets are always populated or that matching numeric indexes across categories refer to the same setup. Inspect Global Presets as cross-category references and resolve their Workshop, Cards, Bots, Modules, and Guardian indexes against each category's own preset collection. Distinguish a saved preset from an unlocked/usable preset and from the currently selected preset. Compare configurations and explain their practical differences before recommending changes.
+
+### 3.5 Samantha analysis
 
 - Samantha consumes the SDK output as account context.
 - Analyze only fields and relationships present in, or authoritatively defined by, the SDK output.
