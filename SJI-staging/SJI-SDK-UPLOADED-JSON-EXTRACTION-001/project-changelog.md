@@ -34,3 +34,10 @@
 - Added `test-uap-structure.mjs`, a Node.js built-in-only regression test pinned to the authorized Loricca UAP artifact by byte length and SHA-256.
 - Contract preserves nulls, empty arrays, primitive types, nested objects, and array order. It does not impose sample-specific collection lengths as universal limits and does not claim semantic or game-version compatibility.
 - No raw UAP changes, no new folder/branch, no CI workflow, and no changes outside the existing TestAccount SJI task folder.
+
+
+## 2026-12-06 — Structural audit of the published UAP
+- Re-read the exact repository UAP and checked the same envelope, extractor key sets, and selected nested type constraints represented by the new contract.
+- Result: 13/13 structural checks passed against the actual JSON; no structural errors were found.
+- Observed fixture edge cases were retained: nullable perk/shard values remain null, while Cards `presetSlots` remains an empty array.
+- This was a JavaScript-runtime structural audit of the actual artifact, not execution of the committed Node CLI test file. The repeatable Node CLI test remains pending local execution.
