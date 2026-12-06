@@ -293,7 +293,7 @@ These lab pages already have table data transcribed in [Labs.md](Labs.md):
 
 ## Cross-source name reconciliation checkpoint — 2026-12-06
 
-The pinned TheTowerSDK 0.14.1 `LAB_CATALOG` contains 230 named level-table definitions across 15 categories. A normalized-name comparison with the 230 MyTower discovery names gives 216 common labels and 14 unmatched labels on each side. This is a *name-level* comparison only: it is not a page-availability check and not a proof that the unmatched labels represent 28 different labs.
+The pinned TheTowerSDK 0.14.1 runtime `LAB_CATALOG` contains 234 level-table records: 230 literal records in `catalog.data.ts` plus four Primary Module Bonus records imported from `primary-module-bonus.ts`. A normalized-name comparison with the 230 MyTower discovery names gives 220 common labels, 10 MyTower-only labels and 14 SDK-only labels. This is a *name-level* comparison only: it is not a page-availability check and not a proof that the unmatched labels represent 28 different labs.
 
 Likely spelling/alias differences include:
 - Berserker Mastery / Berzerker Mastery
@@ -302,8 +302,8 @@ Likely spelling/alias differences include:
 - Overcharge Enemy Attack / Overcharge Enemy Damage
 - MyTower's possessive Ultimate labels (Basic's Ultimate, Fast's Ultimate, etc.) versus SDK's shorter weapon labels
 
-The four Primary Module Bonus labels, Card Presets/Presets, Card Mastery and the three enemy-defense lab labels need stable-index/slug reconciliation before any names are merged. Keep both source strings unchanged.
+Card Presets/Presets, Card Mastery and the enemy-defense lab labels need stable-index/slug reconciliation before any names are merged. The four Primary Module Bonus labels are present in both catalogues; they were initially missed because the SDK defines them in a separate file and spreads them into `LAB_CATALOG`. Keep both source strings unchanged.
 
-**Important:** Tower Hub's Lab Calculator count is 217, not 230. Its inclusion rules differ from both the MyTower discovery index and SDK's level catalogue. The three counts must remain source-labelled.
+**Important:** Tower Hub's Lab Calculator count is 217, MyTower's discovery index has 230 names, and the SDK runtime catalogue has 234 records. Their inclusion rules differ. The three counts must remain source-labelled.
 
 **Capture status unchanged:** 18 complete MyTower tables, 1 partial table (Enemy Health Level Skip 5/20), and 211 candidate names without a complete direct table.
