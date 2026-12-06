@@ -39,3 +39,23 @@ These may be schema/version semantics, not parser defects. No conclusion is made
 
 ## Privacy / governance
 The player save was processed locally and was not uploaded to GitHub. No existing project files outside this task folder were changed. No branch was created.
+
+
+## CP-003 — Authorized UAP template artifact verified
+**Date:** 2026-12-06  
+**State:** Published artifact verified; semantic compatibility review remains pending.
+
+- Project Owner granted one-time authorization to publish the complete Loricca TowerSDK UAP as a test case and UAP template.
+- Repository artifact: `Loricca-3dec2026-TowerSDK-UAP-0.14.1.json`.
+- Size: 579,502 bytes.
+- SHA-256: `c3fb29663c7601a0186b68c81fcb59587e999f5be76afeb77b73d256651226ba`.
+- Git blob SHA: `6700c7b3a0ddaa1a466df49b4e66de4db296c9b8`; independently matches `git hash-object` of the local artifact.
+- The file contains the SDK UAP envelope, 456-field sdkRoot, and seven extractor outputs.
+- The original player save JSON was not uploaded.
+- The exception is limited to this named test case/template. Other player data remains private unless separately authorized.
+- Semantic compatibility for export tuple 1/1301/35 remains unverified; successful extraction and artifact identity do not establish semantic correctness.
+
+### Next
+1. Use this artifact as the concrete UAP shape/template reference for SJI test design.
+2. Keep raw SDK output immutable; interpretation and test expectations must be separate.
+3. Obtain separate authorization before publishing any other player-derived data or expanding scope.
