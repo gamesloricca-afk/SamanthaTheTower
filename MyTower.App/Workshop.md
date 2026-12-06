@@ -1103,3 +1103,66 @@ The canonical GKB already preserves the earlier SDK statements as source-specifi
 | Enhancement discounts | SDK lab/Vault limits and multiplicative single-level formula recorded | No readable MyTower discount state in this pass |
 
 **Status: REFERENCE CATALOGUE COMPLETE; MYTOWER NUMERIC RECONCILIATION NOT COMPLETE.** The explicit MyTower access condition has been honored: unavailable page values remain unknown and are not filled from another source. Completion of the MyTower portion requires readable individual page tables or user-provided page captures for the inaccessible routes, followed by matching-progress and matching-discount comparison.
+
+## Direct MyTower base Workshop page recheck — 2026-12-07
+
+All 48 base Workshop routes in the Attack, Defense, and Utility catalogue were attempted individually using `/workshop/upgrade/{category}/{name}`. No readable page body or numeric table was returned in this pass.
+
+- **46/48:** `TIDAK DAPAT DIAKSES` — page request returned an access/internal error.
+- **2/48:** page shell/metadata opened, but no readable lines or table were available: Defense Absolute and Enemy Health Level Skip.
+- **Usable MyTower numeric extraction in this pass: 0/48.**
+
+| Category | Upgrade | MyTower direct recheck |
+|---|---|---|
+| Attack | Damage | TIDAK DAPAT DIAKSES |
+| Attack | Attack Speed | TIDAK DAPAT DIAKSES |
+| Attack | Critical Chance | TIDAK DAPAT DIAKSES |
+| Attack | Critical Factor | TIDAK DAPAT DIAKSES |
+| Attack | Range | TIDAK DAPAT DIAKSES |
+| Attack | Damage / Meter | TIDAK DAPAT DIAKSES |
+| Attack | Multishot Chance | TIDAK DAPAT DIAKSES |
+| Attack | Multishot Targets | TIDAK DAPAT DIAKSES |
+| Attack | Rapid Fire Chance | TIDAK DAPAT DIAKSES |
+| Attack | Rapid Fire Duration | TIDAK DAPAT DIAKSES |
+| Attack | Bounce Shot Chance | TIDAK DAPAT DIAKSES |
+| Attack | Bounce Shot Targets | TIDAK DAPAT DIAKSES |
+| Attack | Bounce Shot Range | TIDAK DAPAT DIAKSES |
+| Attack | Super Crit Chance | TIDAK DAPAT DIAKSES |
+| Attack | Super Crit Mult | TIDAK DAPAT DIAKSES |
+| Attack | Rend Armor Chance | TIDAK DAPAT DIAKSES |
+| Attack | Rend Armor Mult | TIDAK DAPAT DIAKSES |
+| Defense | Health | TIDAK DAPAT DIAKSES |
+| Defense | Health Regen | TIDAK DAPAT DIAKSES |
+| Defense | Defense % | TIDAK DAPAT DIAKSES |
+| Defense | Defense Absolute | PAGE SHELL ONLY — no readable table |
+| Defense | Thorns | TIDAK DAPAT DIAKSES |
+| Defense | Lifesteal | TIDAK DAPAT DIAKSES |
+| Defense | Knockback Chance | TIDAK DAPAT DIAKSES |
+| Defense | Knockback Force | TIDAK DAPAT DIAKSES |
+| Defense | Orb Speed | TIDAK DAPAT DIAKSES |
+| Defense | Orbs | TIDAK DAPAT DIAKSES |
+| Defense | Shockwave Size | TIDAK DAPAT DIAKSES |
+| Defense | Shockwave Frequency | TIDAK DAPAT DIAKSES |
+| Defense | Land Mine Chance | TIDAK DAPAT DIAKSES |
+| Defense | Land Mine Damage | TIDAK DAPAT DIAKSES |
+| Defense | Land Mine Radius | TIDAK DAPAT DIAKSES |
+| Defense | Death Defy | TIDAK DAPAT DIAKSES |
+| Defense | Wall Health | TIDAK DAPAT DIAKSES |
+| Defense | Wall Rebuild | TIDAK DAPAT DIAKSES |
+| Utility | Cash Bonus | TIDAK DAPAT DIAKSES |
+| Utility | Cash / Wave | TIDAK DAPAT DIAKSES |
+| Utility | Coins / Kill Bonus | TIDAK DAPAT DIAKSES |
+| Utility | Coins / Wave | TIDAK DAPAT DIAKSES |
+| Utility | Free Attack Upgrade | TIDAK DAPAT DIAKSES |
+| Utility | Free Defense Upgrade | TIDAK DAPAT DIAKSES |
+| Utility | Free Utility Upgrade | TIDAK DAPAT DIAKSES |
+| Utility | Interest / Wave | TIDAK DAPAT DIAKSES |
+| Utility | Recovery Amount | TIDAK DAPAT DIAKSES |
+| Utility | Max Recovery | TIDAK DAPAT DIAKSES |
+| Utility | Package Chance | TIDAK DAPAT DIAKSES |
+| Utility | Enemy Attack Level Skip | TIDAK DAPAT DIAKSES |
+| Utility | Enemy Health Level Skip | PAGE SHELL ONLY — no readable table |
+
+This records the result of the current direct retrieval attempt only. The 15/48 historical indexed MyTower route captures and their page-state samples remain preserved above; this pass does not invalidate them, but it also does not turn them into full level-by-level tables.
+
+**Combined direct retrieval result for this pass:** 66/66 routes attempted (48 base Workshop + 18 Enhancements); 62 returned `TIDAK DAPAT DIAKSES`, four returned only page shell/metadata without readable table content, and zero returned a usable numeric table. Reference-side SDK/Tower Hub data remains separate from MyTower evidence.
