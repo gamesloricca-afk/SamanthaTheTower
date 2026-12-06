@@ -56,9 +56,9 @@ If SDK execution is blocked or fails, do not substitute another parser while pre
 
 ## Current readiness
 
-**Target flow defined; live ChatGPT upload → TowerSDK execution → Samantha UAP handoff is not yet proven.**
+**Current-session Data Analyst → Node.js → TowerSDK execution is verified; automatic upload trigger and future-session availability are not guaranteed.**
 
-The known TowerSDK CI and local extraction evidence must not be conflated with a live upload runtime. See [the operational design](SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md), [upload runtime probe](SJI-CHATGPT-UPLOAD-RUNTIME-001/README.md), and [SDK extraction record](SJI-SDK-UPLOADED-JSON-EXTRACTION-001/README.md).
+The current session successfully ran the existing TowerSDK 0.14.1 browser bundle through Node.js 22.16.0 against the uploaded JSON. This is direct current-session execution evidence, not an automatic upload hook or a guarantee for future sessions. See [the operational design](SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md), [upload runtime probe](SJI-CHATGPT-UPLOAD-RUNTIME-001/README.md), and [SDK extraction record](SJI-SDK-UPLOADED-JSON-EXTRACTION-001/README.md).
 
 ## Project records
 
