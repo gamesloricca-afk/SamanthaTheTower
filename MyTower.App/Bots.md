@@ -699,3 +699,54 @@ No Plus values, caps, costs, or coverage figures have been estimated from Standa
 - **No route-existence conclusion:** reader errors are not proof that a route is missing or unavailable to a normal browser session.
 
 **Disposition:** the remaining MyTower-only Bot audit is blocked by source accessibility. Keep these exact gaps visible; do not mark the MyTower table audit complete until readable page captures are available.
+
+
+## SDK source-structure revalidation — 2026-12-06
+
+The pinned TheTowerSDK 0.14.1 bot source was reopened and structurally checked against this document. It declares exactly five base Bots in `BOT_UPGRADES_DATA`: Flame, Thunder, Golden, Amplify and Bot Bot. Each has four base stat tracks, but individual stat caps differ; the 31-entry shared medal-cost array is only a common lookup ladder and does not mean every stat can be upgraded to level 30.
+
+### Cost and unlock constants in SDK 0.14.1
+
+| Mechanic | SDK value | Interpretation |
+|---|---:|---|
+| Base Bot unlock sequence | 150 / 300 / 600 / 900 / 1,200 medals | Ordered unlock costs; not the per-stat upgrade ladder |
+| Base stat upgrade ladder | 100, 140, 180, 220 … 1,300 medals | Shared sequence through level 30; rows above a stat's own cap are not purchasable |
+| Bot+ unlock | 1,250 stones per Bot | Separate unlock currency from base Bot medals |
+| Standard Bot+ level cost | 100, 150, 200, 250 … 1,300 medals | Shared ladder for Wildfire, Titan Shock, Bonus Cell and Maximum Power |
+| Amplify Bot+ Echoing Shot | 100, 300, 500 … 1,700 medals | Explicit exception; 9 levels, not the standard Bot+ ladder |
+| Synchronicity unlock | 1,500 stones | Separate from Bot+ unlocks |
+| Synchronicity extra slot costs | 0 / 0 / 1,500 / 1,500 / 1,500 stones | First two slots are included with unlock; total additional slot upgrades for five slots = 4,500 stones |
+
+### Bot+ caps and stat labels
+
+| Bot | Bot+ ability | Max level | Level 0 | Per level | SDK endpoint |
+|---|---|---:|---:|---:|---:|
+| Flame Bot | Wildfire | 20 | 1.5× | +0.1× | 3.5× |
+| Thunder Bot | Titan Shock | 20 | 5% | +1 percentage point | 25% |
+| Golden Bot | Bonus Cell | 25 | 1.25× | +0.05× | 2.50× |
+| Amplify Bot | Echoing Shot | 9 | 3× | +1× | 12× |
+| Bot Bot | Maximum Power | 20 | 1.25× | +0.05× | 2.25× |
+
+SDK constants `BOT_PLUS_MAX_LEVEL_V29` are `[20, 20, 25, 9, 20]` in order Flame, Thunder, Golden, Amplify, Bot Bot. This agrees with the individual Bot+ table already recorded above. It does not provide MyTower Plus-mode numeric page evidence: MyTower's Standard/Plus selector and Bot+ in-game feature are not necessarily the same representation as the MyTower page's Plus selector. Keep the terminology/source context explicit.
+
+### Bot source cautions confirmed
+
+- Flame Bot has no Duration stat in the SDK; the SDK models a fixed 3-second duration. Do not invent a Flame Duration upgrade track.
+- SDK's Flame Bot stat named `Damage` has 50× base and +8× per level to 290×; its source comment says this relates to Enflamed amplification duration in practice. Do not relabel it as burn DPS.
+- Thunder base Linger is 20% + 3 percentage points per level to 80%; Titan Shock is a separate Bot+ effect from 5% to 25%.
+- Bot Bot base Bonus is 1.05× + 0.05× per level to 2.00× at level 19; this is the pinned SDK version and must remain separate from the older Tower Hub dedicated-page narrative conflict.
+- The base shared medal ladder contains levels 0–30, but each stat is clamped to its own maximum. Reading array length as an upgrade cap would overstate costs and progression.
+
+### MyTower page capture status remains unchanged
+
+| Capture dimension | MyTower evidence |
+|---|---|
+| Golden Bot Standard | Complete indexed table |
+| Thunder Bot Standard | Complete indexed table |
+| Flame Bot Standard | Not extracted |
+| Amplify Bot Standard | Not extracted |
+| Bot Bot Standard | Not extracted |
+| Plus-mode numeric tables | 0/5 extracted |
+| Bot+ source reference | SDK and Tower Hub only; not a substitute for MyTower page capture |
+
+The Bot data model and source constants are now revalidated, but the direct MyTower capture backlog is still open.
