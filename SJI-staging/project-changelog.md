@@ -217,3 +217,11 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Verified repository artifact at `SJI-SDK-UPLOADED-JSON-EXTRACTION-001/Loricca-3dec2026-TowerSDK-UAP-0.14.1.json`: 579,502 bytes; SHA-256 `c3fb29663c7601a0186b68c81fcb59587e999f5be76afeb77b73d256651226ba`; Git blob SHA `6700c7b3a0ddaa1a466df49b4e66de4db296c9b8`, matching the local artifact.
 - Original source save JSON was not published. The exception is limited to this artifact; other player data remains private by default.
 - No new branch/folder; existing TestAccount SJI documentation only.
+
+
+## 2026-12-07 — SJI-PLAYER-REPORT-STANDARD-001
+- Project Owner authorized a dedicated report-standard folder under the existing TestAccount/SJI-staging path.
+- Added the 10-section report specification, template, field mapping, calculation rules, validation checklist, and task records.
+- Updated SJI staging README to make this standard the default for player-account reports.
+- Clarified that SDK extraction execution and full report validation are separate acceptance states.
+- No code, parser, schema, runtime, CI, new branch, or player data added.
