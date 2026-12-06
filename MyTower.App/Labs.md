@@ -551,15 +551,15 @@ This section compares *catalogue identities and source coverage*. It does not co
 | Tower Hub Lab Calculator | v29 reference captured in TowerHub.md | 217 | Community calculator's listed labs; it explicitly identifies additional community-table data and its own coverage scope |
 | MyTower individual tables captured here | 2026-12-05 | 18 complete + 1 partial | Direct page evidence: 134 complete table rows plus Enemy Health Level Skip 5/20 rows |
 
-The SDK generated research index contains 260 indexed slots, including blank/unresolved identity rows; its slot count must not be described as 260 complete labs. The SDK's hand-owned level catalogue contains 230 named records. Its source comment says the research identity index and hand catalogue are different layers: stable save index/identity versus level cost/time data.
+The SDK generated research index contains 260 indexed slots, including blank/unresolved identity rows; its slot count must not be described as 260 complete labs. The SDK's runtime level catalogue contains 234 records when the four separately defined Primary Module Bonus labs are included. A comment in `research.ts` still describes the hand catalogue as 231 of 253 labs, which does not match the current 230 + 4 source composition; treat that comment as stale or unresolved, not as a replacement count. Its source comment says the research identity index and hand catalogue are different layers: stable save index/identity versus level cost/time data.
 
 ### SDK level-catalogue category distribution
 
-The pinned SDK `LAB_CATALOG` has 230 named records across 15 category labels:
+The pinned SDK runtime `LAB_CATALOG` contains 234 records: 230 literal records in `catalog.data.ts` plus four Primary Module Bonus records spread in from `primary-module-bonus.ts`. The category distribution below includes those four records:
 
 | Bots | 10 |
 | Card Mastery | 32 |
-| Modules | 20 |
+| Modules | 24 |
 | Battle Condition (Enemy/Spawn Buffs) | 4 |
 | Attack | 9 |
 | Perks | 9 |
@@ -578,17 +578,13 @@ This is a catalogue taxonomy, not a count of MyTower detail pages or a claim tha
 ### Name-level comparison against MyTower's 230 discovery candidates
 
 A case-insensitive comparison after normalizing punctuation, spaces, apostrophes and hyphens yields:
-- 216 names in common.
-- 14 MyTower discovery names without an exact normalized SDK catalogue-name match.
+- 220 names in common.
+- 10 MyTower discovery names without an exact normalized SDK catalogue-name match.
 - 14 SDK catalogue names without an exact normalized MyTower discovery-name match.
 
 The unmatched sets are not proof of missing labs. They contain likely naming/alias differences, such as singular/plural, legacy display names, Ultimate Weapon shorthand, and a few potentially different records. They must be reconciled by stable research index/slug or individual source page rather than fuzzy name replacement.
 
 **MyTower-only unmatched discovery labels:**
-- Primary Module Bonus - Armor
-- Primary Module Bonus - Cannon
-- Primary Module Bonus - Generator
-- Primary Module Bonus - Core
 - Overcharge Enemy Attack
 - Presets
 - Missile Despawn Time
@@ -601,7 +597,6 @@ The unmatched sets are not proof of missing labs. They contain likely naming/ali
 - Protector's Ultimate
 
 **SDK-only unmatched catalogue labels:**
-- Primary Module Bonus - Armor is not present in this unmatched list after normalization only when exact source spelling is retained; check the SDK catalogue record and alias table before treating it as a distinct gap.
 - Basic
 - Fast
 - Boss
@@ -644,11 +639,11 @@ The SDK source explicitly says this catalogue is hand-owned/front-end data and t
 
 | Dimension | Result |
 |---|---|
-| SDK named level-table catalogue | **230/230 enumerated** |
+| SDK runtime level-table catalogue | **234/234 enumerated (230 literal + 4 Primary Module Bonus)** |
 | SDK catalogue category distribution | **15 categories enumerated** |
 | MyTower discovery names | **230/230 retained in LabIndex.md** |
-| Normalized name intersection | **216/230** |
-| Name differences requiring identity resolution | **14 per side** |
+| Normalized name intersection | **220/230 MyTower names** |
+| Name differences requiring identity resolution | **10 MyTower-only; 14 SDK-only** |
 | Tower Hub Lab Calculator | **217 reference count; separate scope** |
 | MyTower complete page tables | **18** |
 | MyTower partial page tables | **1 (Enemy Health Level Skip 5/20)** |
