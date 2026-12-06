@@ -51,6 +51,10 @@ Preset analysis is mandatory: inspect all available Cards, Workshop/Workshop+, B
 
 Player-facing reports must not say 'according to the SDK' or explain extraction internals. Report the game feature and its meaning directly. Internal technical records may retain exact package/version provenance.
 
+## Ultimate Weapon status interpretation
+
+For base Ultimate Weapons, distinguish permanent unlock from current-run activation. A locked UW (`ultimateWeaponUnlocked = false`) can be active during a run (`ultimateWeaponOn = true`) if the **Unlock a Random Ultimate Weapon** perk temporarily grants it. Project Owner confirmed this explains CF and PS in the inspected run; it is not a data inconsistency and must not be interpreted as permanent unlock. UW+ unlock remains an independent status.
+
 ## Failure and privacy
 
 - Bundle/API mismatch or SDK exception: stop and report failure; do not silently substitute another parser.
