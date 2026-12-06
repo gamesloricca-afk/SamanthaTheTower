@@ -318,3 +318,15 @@ This continuation expanded the base-upgrade comparisons without moving to anothe
 **Implementation:** Workshop.md, TowerHub.md and this README checkpoint were updated on TestAccount. No canonical GKB claims or files were changed.
 
 **Next action in the same file:** finish the remaining Workshop route inventory and capture missing MyTower tables, then inspect all 18 Enhancement pages and compare their full rows, unlock thresholds, caps and discounts. Do not proceed to another topic file until Workshop is fully reviewed.
+
+
+## Audit continuation policy — supersedes earlier Workshop-only next-action note — 2026-12-06
+
+The earlier note above that said not to proceed to another topic file until Workshop was fully reviewed is superseded by the current audit direction. If a MyTower.app route or table is inaccessible, do not block the whole audit on that source. Record the exact access limitation and its missing evidence, then continue with the next relevant MyTower.App document/domain using available MyTower captures, Tower Hub and the pinned TheTowerSDK as clearly separated references.
+
+This does **not** mean filling MyTower gaps with third-party values. Maintain three evidence classes:
+1. MyTower direct/indexed observation.
+2. External reference (Tower Hub / TheTowerSDK, with version or commit).
+3. Unresolved/inaccessible or source-conflicting item.
+
+A domain can have a complete external reference catalogue and still remain incomplete as a MyTower page audit. The Workshop-specific reconciliation remains open; it no longer blocks audits of Labs, Bots, Vault or other domains.
