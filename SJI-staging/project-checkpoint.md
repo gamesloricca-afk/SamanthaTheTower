@@ -237,3 +237,15 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **Loricca interpretation:** read-only pass completed for UW/UW+, Module equipped effects, Guardian, Bots, and preset structures. Exact findings are in the active analysis conversation; player-specific data was not committed.
 - **Remaining:** compare all category presets and Global Preset combinations; do not infer Bot upgrade names or Guardian chip-level meanings where the save/catalog relationship is not yet established.
 - **Repository scope:** existing TestAccount/SJI-staging files only; no new folder, file, branch, or changes to the other six branches.
+
+
+## 2026-12-06 — Account-specific run and preset analysis checkpoint
+
+- **Random UW rule:** outcomes from **Unlock a Random Ultimate Weapon** are specific to the individual account and run. Inspect actual selection/result evidence for each run; do not transfer assumptions between players or runs.
+- **Evidence discipline:** available perk lists, auto-pick order, and banned perks do not independently prove which random UW was granted. If the run's result is not established, record unknown.
+- **UW state dimensions:** permanent unlock, current-run activation, and UW+ unlock remain separate. A locked UW can be temporarily active due to the random-UW perk.
+- **Preset coverage:** inspect every saved preset for Cards, Workshop/Workshop+, Bots, Modules, and Guardian. Distinguish saved, unlocked/usable, and currently selected/active configurations.
+- **Category detail:** compare Workshop/Workshop+ values per preset; Bots unlock/active states and upgrade values; Module Primary/Assist slots, effects, rarity, lock and empty slots; Guardian availability, chip assignments/levels, slots and skin.
+- **Global Presets:** resolve each category reference against that category's own preset collection and inspect the referenced category contents. Global Preset records are not a substitute for underlying configurations.
+- **Run reconciliation:** link a run to saved presets only where evidence exists. Current selection does not prove historical run selection. Condition recommendations on actual configuration and target play situation; avoid one-build-fits-all assumptions.
+- **Scope:** existing TestAccount/SJI-staging files only; no new folder/file/branch and no player JSON/UAP committed.
