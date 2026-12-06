@@ -76,3 +76,11 @@ The player save was processed locally and was not uploaded to GitHub. No existin
 1. Execute `node test-uap-structure.mjs` in a local Node.js runtime with the pinned UAP artifact.
 2. Fix any implementation/test failures without altering the raw UAP.
 3. Only after a successful run, update checkpoint status to test-passed.
+
+
+### Structural audit evidence — 2026-12-06
+- Re-read the committed UAP from the repository and ran an equivalent JavaScript structural audit against its actual parsed content.
+- **Result:** 13/13 checks passed; no errors.
+- Verified the six-part envelope, SDK/source metadata, 456-field sdkRoot object, seven extractor domains, and selected nested types.
+- Verified nullable and empty distinctions: `firstTradeOffPerkIndex=null`, `modules.shards.cannon=null`, and `cards.presetSlots=[]`.
+- This does **not** mean the committed `test-uap-structure.mjs` has been executed by Node.js. Its local CLI run remains pending.
