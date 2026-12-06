@@ -210,3 +210,12 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - Existing run-sdk-extraction.mjs supports --bundle <bundle.mjs> <save.json> and pinned npm package mode.
 - Remaining: no automatic upload trigger; runtime/bundle availability in future sessions is not guaranteed. Re-run in the active Data Analyst session for each new uploaded file.
 - No account values or player JSON committed to GitHub.
+
+
+## 2026-12-06 — SDK-first interpretation policy checkpoint
+
+- **Policy:** game version is unknown by design and is not a prerequisite for analysis.
+- **Accepted source:** TowerSDK output plus catalogs/lookups shipped by the same SDK are treated as the best available extraction/interpretation until an explicit limitation notice is issued.
+- **Metadata handling:** `UNVERIFIED_GAME_VERSION` is retained as provenance only; it is not a blocker or reason to suppress analysis.
+- **UAP integrity:** exact SDK fields/values/types/structure remain unchanged. SDK-backed labels are presentation/interpretation only.
+- **Scope:** existing TestAccount/SJI-staging documentation only; no new branch/folder/file and no player JSON/UAP committed.
