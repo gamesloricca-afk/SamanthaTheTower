@@ -40,3 +40,11 @@ The uploaded player save was read locally. It was not copied into the repository
 - [x] Recorded the one-time exception and continuing privacy boundary in the existing project records.
 - [ ] Conduct a separate semantic review of the extracted data against SDK behavior; hash identity alone does not prove semantic correctness.
 - [ ] Use this artifact to derive a structural UAP template/test contract without modifying the raw UAP.
+
+
+## 2026-12-06 — UAP contract implementation
+- [x] Added `uap-structure-contract.mjs` for the observed TowerSDK 0.14.1 UAP structure.
+- [x] Added `test-uap-structure.mjs` with pinned fixture integrity and structural regression assertions.
+- [x] Added run instructions and documented privacy exception boundaries.
+- [ ] Execute the test using Node.js against the pinned UAP; do not mark passed before runtime evidence exists.
+- [ ] Keep semantic compatibility review separate from structural validation.
