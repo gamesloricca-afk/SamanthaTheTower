@@ -59,3 +59,20 @@ The player save was processed locally and was not uploaded to GitHub. No existin
 1. Use this artifact as the concrete UAP shape/template reference for SJI test design.
 2. Keep raw SDK output immutable; interpretation and test expectations must be separate.
 3. Obtain separate authorization before publishing any other player-derived data or expanding scope.
+
+
+## CP-004 — Structural contract and regression test authored
+**Date:** 2026-12-06  
+**State:** Two authorized test files committed; local Node.js execution evidence pending.
+
+- Added `uap-structure-contract.mjs` for the pinned TowerSDK 0.14.1 UAP profile.
+- Added `test-uap-structure.mjs` to check the published Loricca fixture's byte length, SHA-256, envelope, seven extractor domains, selected nested types, and fixture-specific edge cases.
+- The contract distinguishes universal shape constraints from sample observations. 456 sdkRoot fields and sample collection counts are regression diagnostics, not general player limits.
+- Null, empty array, number, boolean, string, object, and array distinctions are preserved. No normalization, flattening, inferred values, or mutation.
+- No CI workflow was added; GitHub is repository storage, not the SJI upload/runtime engine.
+- **Not yet claimed:** test script execution on Node.js, semantic correctness of SDK values, or game-version compatibility.
+
+### Next
+1. Execute `node test-uap-structure.mjs` in a local Node.js runtime with the pinned UAP artifact.
+2. Fix any implementation/test failures without altering the raw UAP.
+3. Only after a successful run, update checkpoint status to test-passed.
