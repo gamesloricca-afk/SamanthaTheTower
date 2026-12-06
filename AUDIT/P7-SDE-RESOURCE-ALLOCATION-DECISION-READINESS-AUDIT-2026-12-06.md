@@ -202,3 +202,175 @@ Tests must cover:
 This capability is ready only when SJI and upstream analysis provide traceable decision context; resource balances, income, costs, and prerequisites are evidenced; saving horizons are enforced; SAVE/SPEND NOW/PARTIAL SAVE are compared; Farming and Tournament effects are evaluated separately; opportunity cost and dynamic income are modeled; missing/contradictory evidence triggers abstention or clarification; calculations are reproducible; tests pass in a verified environment; and the Player receives rationale and conditions that could change the decision.
 
 Final assessment: Saving-versus-spending is explicit in the client prompt and audit specification. SDE's ability to perform it remains unverified and depends on decision-ready upstream context plus contract and test work.
+
+
+---
+
+## 13. Follow-up audit — Economic affordability must be evaluated, not inherited
+
+- Follow-up date: 2026-12-06
+- Scope: SJI economic-data readiness and SDE economic evaluation/feasibility.
+- Inspection status: Repository source, contracts, policy, and selected tests inspected. The Node.js test suite and evaluator were not executed in this follow-up.
+- SJI protocol inspected at branch snapshot: `SJI`, file `SJI_PROTOCOL.md`, blob SHA `4dd0643fd03d3299f28a81701e44673529ca30d1`.
+- SDE source/contracts inspected at branch snapshot: `SDE`; relevant blob SHAs are listed below.
+
+### 13.1 Executive conclusion
+
+The current inspected artifacts do not establish that SDE can make a valid SAVE versus SPEND NOW decision from player economics. SDE has useful request validation, evidence-reference checks, hard-constraint evaluation, multidimensional criteria, cost/benefit representation, opportunity-cost handling, and sensitivity analysis. However, the inspected evaluator does not itself calculate player balances, income rates, shortfalls, time-to-afford, or resource accumulation across the permitted saving horizon.
+
+The central gap is a missing mandatory economic verification layer between account reconstruction and strategic evaluation. SDE can receive alternatives whose constraint checks have already been marked `pass`; checking that a referenced evidence item exists and is eligible does not independently prove that the player can afford the action.
+
+**Auditor decision: NOT READY for verified economic resource-allocation decisions.** This is not a finding that all SDE functionality is absent. It is a scoped finding that economic affordability and saving-versus-spending capability are not established by the inspected implementation.
+
+### 13.2 SJI upstream readiness
+
+The inspected `SJI_PROTOCOL.md` explicitly says its implementation status is a behavioral requirement, not evidence that a parser, validator, schema registry, or runtime integration exists. Its operational-status rule says documentation alone is insufficient and SJI remains `DOCUMENTATION-ONLY / NOT VERIFIED` until parser, validator, schema/version registry, UAP representation, and runtime handoff are implemented and tested.
+
+The protocol's intended handoff is sound: UAP/relevant account subset, processing and validation status, provenance, game/schema compatibility, missing/unknown/unsupported/invalid/conflicted fields, extraction limitations, and separation of raw, user-reported, and derived values. It also requires downstream analysis to use only suitably validated account fields and to disclose insufficient data.
+
+But the protocol is not proof that these capabilities are implemented. Consequently, SDE must not infer economic readiness from the existence of the protocol or from an upstream `validated` label alone.
+
+### 13.3 SDE feasibility is not economic affordability
+
+Inspected source: `SDE/src/feasibility/check-feasibility.mjs`.
+
+The function evaluates supplied constraint checks against supplied constraints and resolves evidence references. It distinguishes failed, unknown/indeterminate, and passing hard constraints. This is useful for validating declared conditions.
+
+It does not calculate:
+- Current available or reserved resource balances.
+- Target cost shortfall.
+- Net income after existing commitments.
+- Coins earned per hour/day over a stated measurement window.
+- Keys or Stones earned per Tournament run.
+- Number of runs/days required to afford a target.
+- Whether the target is reachable within the Coins 7-day or Keys/Stones 10-run horizon.
+- The effect of spending now on later affordability or future income.
+
+Therefore, a caller-provided `constraintChecks.status = pass` is not an economic proof. An evidence reference may be valid and eligible while the referenced evidence still does not establish affordability.
+
+A further logic risk exists when a candidate has no applicable hard-constraint checks: a feasibility routine that sees no failed or unknown hard constraint can return a passing/feasible result without any economic test having been supplied. This is a vacuous-feasibility risk. The contract and evaluator should require explicit economic checks for resource-consuming decisions rather than treating an empty constraint set as proof of affordability.
+
+### 13.4 Request contract does not require a complete economic packet
+
+Inspected contract: `SDE/contracts/decision-request.v3.schema.json`, blob SHA `e93081c5ec6973de0d701423c0aec621a56293f5`.
+
+The request requires `accountContext.owner` and `accountContext.status`; `facts` is optional. It does not require an economic-domain completeness declaration or mandatory balance, income, measurement-window, existing-commitment, shortfall, or time-to-afford fields.
+
+Alternative `costs` carry resource, amount, unit, cost type, and provenance, but the amount schema permits number, string, or null. This supports representing incomplete information, but it does not guarantee that a resource decision has a computable cost. No required structure in the inspected request contract establishes a player-specific resource balance plus income rate and saving horizon.
+
+The contract can therefore admit a structurally valid request that is insufficient to establish affordability. Schema validity must not be confused with economic sufficiency.
+
+### 13.5 Evaluator calculates supplied benefit deltas, not player affordability
+
+Inspected source: `SDE/src/evaluation/evaluate-decision-v3.mjs`.
+
+The evaluator can calculate an incremental benefit from supplied baseline and expected values (expected minus baseline). It does not derive those values from the save, and it does not calculate the resource accumulation needed to purchase an alternative.
+
+The inspected sensitivity implementation likewise varies supplied low/base/high assumptions. It does not discover income, calculate time-to-afford, or simulate a resource budget from account observations.
+
+Thus the current components are downstream evaluators of prepared claims and assumptions, not a demonstrated economic-analysis engine.
+
+### 13.6 Formula/calculation consistency gap
+
+The request contract accepts a non-empty formula string for a known benefit. The inspected evaluator performs its defined baseline/expected calculation; the formula text is not itself executed as an arbitrary expression or proven equivalent to the calculation performed.
+
+The unit test demonstrates the expected-minus-baseline case, but does not establish rejection of a deliberately mismatched formula string. This creates a traceability risk: the returned formula description may not accurately describe the operation used.
+
+Required correction: replace free-form formula as the authoritative calculation definition with a finite, versioned calculation type or formula identifier, validate its parameters and units, execute that defined calculation, and emit a trace that can be independently reproduced. If free text remains for explanation, it must not override the executable calculation definition.
+
+### 13.7 SAVE / SPEND NOW / PARTIAL SAVE assessment
+
+The inspected SDE artifacts do not establish a dedicated economic comparison for these three strategies. Generic alternatives can represent them, but that alone does not ensure that the three options are constructed or compared using the same verified account state and economic assumptions.
+
+| Required capability | Follow-up finding |
+|---|---|
+| Verify spend-now affordability | Not established |
+| Calculate Coins time-to-afford within 7 days | Not found in inspected evaluator/contracts |
+| Calculate Keys time-to-afford within 10 Tournament runs | Not found in inspected evaluator/contracts |
+| Calculate Stones time-to-afford within 10 Tournament runs | Not found in inspected evaluator/contracts |
+| Compare SAVE against SPEND NOW using opportunity cost | Fields exist; end-to-end economic calculation not established |
+| Compute PARTIAL SAVE allocation | Not found in inspected evaluator |
+| Recalculate future income after an intermediate upgrade | Not found |
+| Return indeterminate when required income data is missing | General abstention exists; economic-specific completeness gate not established |
+
+The saving horizons must be represented as machine-checkable decision constraints, not only narrative prompt instructions. These horizons are maximum evaluation windows, not automatic spend deadlines. Any proposal beyond the horizon requires explicit Player approval.
+
+### 13.8 Required economic-analysis handoff
+
+Before SDE evaluates a resource-consuming alternative, upstream analysis must provide a traceable economic packet for each relevant resource:
+
+1. Current balance and timestamp/source.
+2. Reserved or committed balance and known future obligations.
+3. Target cost, unit, and source.
+4. Net available income and its measurement window.
+5. Income variability or confidence range where material.
+6. Shortfall after available balance.
+7. Time-to-afford or Tournament runs-to-afford.
+8. Saving horizon and whether the target is reachable within it.
+9. Prerequisites and competing resource uses.
+10. Whether an intermediate purchase changes future income or the target cost.
+11. Provenance for every material input and derived value.
+12. Explicit unknown/conflicting/stale states.
+
+SDE must verify the packet's structural and semantic sufficiency, resource/unit consistency, provenance eligibility, calculation trace, and horizon compliance. It must not accept a caller's `feasible` flag as a substitute for this verification.
+
+### 13.9 Minimum economic calculation requirements
+
+For a simple stable-income case, the calculation may begin with:
+
+`shortfall = max(0, target_cost - available_balance)`
+
+`time_to_afford = shortfall / net_income_per_time_unit`
+
+For Tournament-derived resources:
+
+`runs_to_afford = ceil(shortfall / net_resource_per_tournament_run)`
+
+These are only valid when the income/rate assumptions are evidenced and applicable to the selected horizon. Existing spending, reserved balances, variability, and dynamic income must be considered. A static rate must not be assumed when evidence indicates material variation or an intervening upgrade changes the rate.
+
+The calculation trace must record inputs, units, formula/calculation identifier, provenance, intermediate values, rounding rule, horizon comparison, and result. Unknown or conflicting material inputs must lead to `indeterminate` or a targeted clarification, not a fabricated numeric estimate.
+
+### 13.10 Additional acceptance tests required
+
+Add tests specifically proving economic sufficiency, not just request shape or hard-constraint status:
+
+- ECO-01: Candidate is affordable from current available balance.
+- ECO-02: Candidate becomes affordable within the Coins 7-day horizon.
+- ECO-03: Candidate is not affordable within 7 days and cannot be marked horizon-feasible.
+- ECO-04: Coins boundary exactly at 7 days.
+- ECO-05: Keys target exactly at 10 Tournament runs.
+- ECO-06: Keys target beyond 10 runs.
+- ECO-07: Stones target exactly at 10 Tournament runs.
+- ECO-08: Stones target beyond 10 runs.
+- ECO-09: Missing income rate produces indeterminate, not feasible.
+- ECO-10: Existing commitments/reserved balance reduce available balance.
+- ECO-11: Variable income is represented with a supported range or explicit uncertainty.
+- ECO-12: Intermediate upgrade changes future income and triggers recalculation.
+- ECO-13: PARTIAL SAVE is explicitly constructed and compared with both extremes.
+- ECO-14: A caller-supplied pass with no economic evidence cannot prove affordability.
+- ECO-15: Empty hard-constraint list cannot silently prove economic feasibility for a resource-consuming action.
+- ECO-16: Mismatched formula identifier/parameters are rejected.
+- ECO-17: JSON observation conflicts with Player declaration and is not silently substituted.
+- ECO-18: A valid evidence reference that does not prove the claimed balance/income is rejected for that economic claim.
+- ECO-19: Calculation trace reproduces the returned amount and time/run estimate.
+- ECO-20: Farming and Tournament impacts remain separately visible in the integrated comparison.
+
+Run these at unit, contract, and end-to-end levels. Record runtime version, exact command, commit, test output, and fixture provenance. No PASS claim is allowed before execution.
+
+### 13.11 Source artifact references for this follow-up
+
+- `SJI/SJI_PROTOCOL.md` — blob `4dd0643fd03d3299f28a81701e44673529ca30d1`.
+- `SDE/src/evaluation/evaluate-decision.mjs` — blob `931a529f6ba208f01a274086179e07f32fd20c6c`.
+- `SDE/src/validation/validate-request.mjs` — blob `5d5b91a97383015853591a55792cede27cd1b9d9`.
+- `SDE/src/validation/validate-result.mjs` — blob `2b10ba53944db2045b2213189598cfa22e26811a`.
+- `SDE/src/validation/evidence-manifest.mjs` — blob `c811bdfa95fdc25e55f0b699a95b1beb81ce9065`.
+- `SDE/src/sensitivity/analyze-sensitivity.mjs` — blob `d7f0b85fb1aa0e8441065dfb23d1370bec810e62`.
+- `SDE/contracts/decision-request.v3.schema.json` — blob `e93081c5ec6973de0d701423c0aec621a56293f5`.
+- `SDE/tests/unit/evaluate-decision.test.mjs` — blob `4b02773fbda2798f180d31a35865948d7f3b6cf0`.
+- `SDE/tests/unit/validate-request.test.mjs` — blob `8e1345a1de0b9056e54ce639e597f8df4e63eb0a`.
+
+### 13.12 Final follow-up assessment
+
+SDE has a useful decision-evaluation foundation, but the inspected implementation does not prove that SAVE, SPEND NOW, or PARTIAL SAVE is evaluated against the player's actual economic capacity. SJI's inspected protocol also explicitly remains unverified as an implementation. The critical work is to establish a validated economic handoff and require SDE to verify affordability and horizon constraints before it can accept a resource-consuming alternative as feasible.
+
+**Status remains NOT READY for economic resource-allocation decisions until the economic packet, affordability verification, horizon enforcement, calculation trace, and ECO acceptance tests are implemented and executed.**
