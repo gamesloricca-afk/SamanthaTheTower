@@ -706,3 +706,34 @@ Detailed report: `AUDIT/SDE-README-V3-ALIGNMENT-2026-12-04.md`.
 | Samantha operational acceptance | NOT ESTABLISHED | MasterPrompt end-to-end criteria still require one reproducible scenario with SJI, GKB, REL, context assembly and SDE |
 
 Detailed report: `AUDIT/SDE-CHATGPT-NATIVE-HANDOFF-READINESS-AUDIT-2026-12-04.md`.
+
+
+## 2026-12-06 — Current disposition after AUDIT-REFRESH-001
+
+This section is the current status overlay. Earlier entries are retained as historical records and must not override the following refreshed evidence.
+
+| Workstream | Current status | Next evidence gate |
+|---|---|---|
+| Governance baseline | REFRESHED on AUDIT | Continue updating after each meaningful audit milestone |
+| P5 account workflow | SPECIFICATION DOCUMENTED / ACCEPTANCE PENDING | Execute all six input/mode combinations |
+| P6 SJI | PARTIAL SYNTHETIC EVIDENCE / NOT OPERATIONAL | Verify actual attachment handoff, semantic reconstruction, domain coverage and provenance |
+| UAP presentation | CONTRACT DOCUMENTED / CONFORMANCE NOT VERIFIED | Run UO-11 golden-output synthetic test |
+| SJI Labs/Workshop | ADAPTER + REPORT CONTRACT SYNTHETIC TESTS REPORTED PASS | Prove supported source-to-report path and preserve distinction from raw-save/ChatGPT SDK execution |
+| SDE manual native exercise | BOUNDED COMPARATIVE-ONLY PASS | Keep scope limited; do not infer JS evaluator parity |
+| SDE evaluator compatibility | HARNESS PREPARED / EXECUTION PENDING | Execute source-bound harness in a supported authorized runtime or record blocker |
+| SDE economic feasibility | NOT READY | Economic packet, affordability, reserved balance, income uncertainty, horizon and ECO-01..ECO-20 |
+| P8 | PLAN DOCUMENTED / TESTS PENDING | Run six combinations and integrated Economy/Farming/Tournament assertions |
+| MyTower data | PARTIAL / CONFLICTS OPEN | Phase A metadata/provenance and discrepancy register; then Workshop, Enhancements, Labs, Vault |
+| Repository protection | BRANCH METADATA SAYS protected=false | Inspect rulesets and actual permissions; no settings change authorized |
+
+### Immediate execution order
+
+1. UO-11 synthetic UAP golden-output validation.
+2. SJI current-staging reconciliation and actual attachment handoff acceptance.
+3. SDE source-bound evaluator compatibility execution.
+4. Economic packet and ECO acceptance.
+5. P8 six-scenario end-to-end acceptance.
+6. MyTower Phase A provenance/version contract and discrepancy register.
+7. Repository ruleset/permission audit.
+
+**Global status:** Samantha remains NOT OPERATIONAL. Synthetic tests, bounded manual acceptance, documentation, and CI evidence must not be conflated with live end-to-end operation.
