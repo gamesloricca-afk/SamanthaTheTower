@@ -1018,3 +1018,88 @@ All Enhancements together cost approximately 12.37S coins before discounts, per 
 | Discount reconciliation | Lab/Vault discount architecture documented | Requires actual MyTower page state and account discount levels before net prices can be compared |
 
 **Updated status:** REFERENCE CATALOGUE COMPLETE (48/48 base; 18/18 Enhancements). **MYTOWER NUMERIC RECONCILIATION STILL PARTIAL.** In the strict meaning of “all levels,” no complete claim is made until each MyTower route's entire level table is captured and compared against the matching versioned reference schedule. This is an evidence limitation, not a reason to invent or interpolate data.
+
+## Direct MyTower page recheck — 2026-12-07
+
+### Method and access result
+
+Each of the 18 Enhancement routes was attempted individually using the MyTower route family `/workshop/enhancement/{attack|defense|utility}/{name}`. The web retrieval layer did not return a readable page body or numeric table for any route.
+
+- **16/18:** `TIDAK DAPAT DIAKSES` — the individual page request returned an access/internal error.
+- **2/18:** page shell/metadata opened, but returned no readable lines or table: Attack Speed + and Coin Bonus +.
+- **Usable MyTower numeric extraction in this pass: 0/18.** No missing MyTower level, price, threshold, discount, or cap is filled from SDK or Tower Hub.
+
+| Track | Enhancement | MyTower direct recheck |
+|---|---|---|
+| Attack | Damage + | TIDAK DAPAT DIAKSES |
+| Attack | Rend Armor | TIDAK DAPAT DIAKSES |
+| Attack | Critical Factor + | TIDAK DAPAT DIAKSES |
+| Attack | Damage / Meter + | TIDAK DAPAT DIAKSES |
+| Attack | Super Crit Mult + | TIDAK DAPAT DIAKSES |
+| Attack | Attack Speed + | PAGE SHELL ONLY — no readable table |
+| Defense | Health + | TIDAK DAPAT DIAKSES |
+| Defense | Health Regen + | TIDAK DAPAT DIAKSES |
+| Defense | Defense Absolute + | TIDAK DAPAT DIAKSES |
+| Defense | Land Mine Damage + | TIDAK DAPAT DIAKSES |
+| Defense | Wall Health + | TIDAK DAPAT DIAKSES |
+| Defense | Orb Size | TIDAK DAPAT DIAKSES |
+| Utility | Cash Bonus + | TIDAK DAPAT DIAKSES |
+| Utility | Coin Bonus + | PAGE SHELL ONLY — no readable table |
+| Utility | Cells / Kill Bonus + | TIDAK DAPAT DIAKSES |
+| Utility | Free Upgrades + | TIDAK DAPAT DIAKSES |
+| Utility | Recovery Package + | TIDAK DAPAT DIAKSES |
+| Utility | Enemy Level Skips + | TIDAK DAPAT DIAKSES |
+
+This is a current retrieval/access result, not evidence that the routes do not exist. The five earlier indexed MyTower captures remain historical source evidence (Health +, Cash Bonus +, Coin Bonus +, Free Upgrades +, Enemy Level Skip +); they are not upgraded to full-table captures by this recheck.
+
+### Tower Hub v29.0.5 — 18-entry catalogue cross-check
+
+The Tower Hub Workshop Enhancement page was rechecked as a community reference. It identifies its table as v29.0.5, last verified 2026-11-01, and states that listed costs are before Enhancement Coin Discount labs and Vault reduction. The complete 18-entry catalogue, unlock thresholds, per-level gains, caps, and coins-to-max are already recorded in section **C. Enhancement — all 18 routes with v29.0.5 cap, multiplier and full-cost summary** above. The following clarifications apply:
+
+- Unlock thresholds are cumulative coins spent **within the same category track**, not a shared global total.
+- The first enhancement in each track is free after the Workshop Enhancement lab: Damage +, Health +, and Cash Bonus +.
+- The next track thresholds are 50B, 500B, 5T, 50T, and 500T, in the order listed in section C.
+- Tower Hub reports the Enhancement feature itself unlocks at Tier 12 Wave 60 after the Workshop Enhancement lab; the lab research cost is reported as 5B coins.
+- Tower Hub's total costs are undiscounted reference values. They are not MyTower page-state prices and must not be represented as such.
+
+### TheTowerSDK 0.14.1 — pinned data and source-layer discrepancy
+
+SDK identity used for this pass:
+
+- Package: `thetowersdk@0.14.1`
+- Release commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`
+- Commit message/date: `Release thetowersdk 0.14.1`, 2026-11-06
+- Pinned repository copy: `TheTowerData/upstream/thetowersdk/0.14.1/`
+
+The raw `src/data/workshop/enhancement-costs.json` file contains all 18 named coin-cost arrays. Their table lengths are: 12 arrays of 600 rows, two arrays of 300, one of 250, one of 150, one of 100, and one of 60. Every array begins with a 5.00B level-1 price. The per-level arrays remain the authoritative SDK source for the individual table prices; they are not copied or interpolated from MyTower.
+
+**Important SDK discrepancy — do not collapse these fields into one “cap”:**
+
+1. `enhancement-costs.json` is the price-array dataset. Its array length is the cost-table coverage.
+2. `src/mechanics/effective-paths/enhancement-costs.ts` exposes `enhancementMaxLevel()` as the cost-table length and reads the newer arrays. Its tests assert Health = 600, Attack Speed = 100, and Enemy Level Skips = 60, and verify all 18 cost keys.
+3. `src/data/workshop/enhancement-progress-definitions.ts` obtains its `maxLevel` through `getWorkshopMaxLevelByKey()` from `src/data/workshop/costs.ts`. The companion `tests/data/enhancement-ladders.test.ts` retains the older oracle cap family: eleven at 400, Cash Bonus 300, Orb Size/Coin Bonus/Cells per Kill 200, Free Upgrades 100, Attack Speed 75, and Enemy Level Skip 60.
+4. Therefore the pinned SDK contains a **source-layer/versioned disagreement** between the newer price-array coverage/effective-paths layer and the older progression-definition/test layer. This is not evidence that all 600-row arrays are gameplay caps. Preserve the old SDK cap claim and the newer Tower Hub v29.0.5 table separately until a version-matched game observation resolves applicability.
+
+The canonical GKB already preserves the earlier SDK statements as source-specific claims; this pass does not silently overwrite them.
+
+### Enhancement discount reconciliation
+
+- SDK `discount-normalize.ts`: Enhancement section lab discount maximum 30%, in 0.3-percentage-point steps; Enhancement Vault discount maximum 25%, in 2.5-percentage-point steps.
+- The SDK Effective Paths single-level cost helper applies the category lab factor and Vault/global factor multiplicatively: `base × (1 − 0.003 × categoryLabLevel) × (1 − vaultDiscountPct)`.
+- The SDK tests explicitly check multiplicative stacking (for example, 3% lab and 10% Vault gives 0.97 × 0.90 = 0.873 of base, not an additive 0.87).
+- The SDK cumulative enhancement-spend helper deliberately applies the Vault/global factor only and omits the category lab factor. Do not calculate category unlock spend by summing the lab-discounted per-level prices.
+- Tower Hub confirms that both category labs and the Vault reduction affect individual prices, but the MyTower page state could not be read in this pass. No account-specific net price is asserted.
+
+### Workshop and Enhancement completion ledger
+
+| Audit dimension | Reference-side result | MyTower-side result |
+|---|---|---|
+| Base Workshop catalogue | 48/48 cross-referenced (17 Attack, 18 Defense, 13 Utility) against Tower Hub and SDK raw table | 15/48 routes have historical indexed captures; full per-level MyTower reconciliation remains incomplete |
+| Base Workshop caps and total coin costs | 48/48 reference summary rows recorded in section A | Not independently recaptured from all MyTower pages |
+| Enhancement catalogue | 18/18 in Tower Hub v29.0.5 and 18/18 SDK price arrays | 18 routes attempted; 0 readable numeric tables in this direct pass |
+| Enhancement unlock thresholds | 18/18 source table entries recorded in section C | No new direct MyTower threshold evidence |
+| Enhancement cost schedules | Full SDK arrays exist for all 18; Tower Hub supplies reference totals and checkpoints | Full row-by-row MyTower comparison remains incomplete |
+| Enhancement caps | Tower Hub v29.0.5 table recorded; SDK source-layer discrepancy preserved | No new direct MyTower cap evidence |
+| Enhancement discounts | SDK lab/Vault limits and multiplicative single-level formula recorded | No readable MyTower discount state in this pass |
+
+**Status: REFERENCE CATALOGUE COMPLETE; MYTOWER NUMERIC RECONCILIATION NOT COMPLETE.** The explicit MyTower access condition has been honored: unavailable page values remain unknown and are not filled from another source. Completion of the MyTower portion requires readable individual page tables or user-provided page captures for the inaccessible routes, followed by matching-progress and matching-discount comparison.
