@@ -786,3 +786,11 @@ Owner authorization received for README alignment across all seven branches and 
 - Recorded current SJI synthetic probe/adapter/report evidence, bounded SDE manual comparative-only acceptance, pending SDE JavaScript compatibility harness, pending P8 end-to-end tests, and open MyTower data/source conflicts.
 - Kept all historical entries intact; new current dispositions explicitly supersede stale summaries without rewriting history.
 - AUDIT-only documentation changes. No non-AUDIT branch, code, schema, fixture, workflow, player data, canonical GKB data, PR, merge, or runtime changed. No tests/CI run.
+
+
+## 2026-12-07 — SJI-PLAYER-REPORT-STANDARD-001 tracking
+- Project Owner authorized the report standard under existing TestAccount/SJI-staging and separately requested AUDIT tracking.
+- Added REC-SJI-REPORT-001 to PROJECT-RECOMMENDATION-BACKLOG.md; updated AUDIT checkpoint and progress.
+- The standard fixes the agreed 10-section report order and records SDK/UAP preservation, field mapping, module calculation, and validation requirements.
+- Execution evidence is bounded to the recorded TowerSDK 0.14.1 Loricca upload/session. Automatic upload and full report-output acceptance remain unverified/pending.
+- AUDIT documentation only; no other branch, runtime, SDK, parser, schema, CI, player data, merge, or branch operation changed.
