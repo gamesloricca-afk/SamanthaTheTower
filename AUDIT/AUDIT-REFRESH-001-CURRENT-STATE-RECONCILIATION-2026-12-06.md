@@ -1,0 +1,191 @@
+# AUDIT-REFRESH-001 — Current Repository State & Governance Reconciliation
+
+**Recorded:** 2026-12-06 WIB (exact minute not captured)  
+**Task ID:** AUDIT-REFRESH-001  
+**Status:** COMPLETED — AUDIT DOCUMENTATION UPDATED / READ-ONLY CROSS-BRANCH INSPECTION  
+**Write scope:** Branch `AUDIT` only. No other branch, source code, schema, fixture, workflow, player data, canonical GKB data, PR, merge, deployment, or runtime was changed.
+
+## 1. Objective and method
+
+Reconcile the central AUDIT tracking records with the repository state visible on 2026-12-06, prevent stale checkpoints from being treated as current, and identify the next evidence-based work.
+
+Actions:
+1. Refreshed the AUDIT branch ref and recent commit history.
+2. Re-read `AUDIT/MasterPrompt.md` in full.
+3. Re-fetched checkpoint, progress, changelog, decision log, recommendation backlog, and P5–P8 / MyTower audit reports.
+4. Refreshed all official branch heads.
+5. Compared TestAccount from its previously recorded baseline to its current HEAD.
+6. Reviewed the current TestAccount staging summaries and available GitHub Actions run metadata.
+7. Updated only the AUDIT report and central tracking documents.
+
+## 2. Verified repository facts
+
+### 2.1 AUDIT identity
+
+- Repository: `gamesloricca-afk/SamanthaTheTower`
+- Branch: `AUDIT`
+- Pre-write HEAD: `a3ac1fc8dd3c5be656483d2196422235cbc24c02`
+- MasterPrompt blob: `de1bce65266864127f454c1c0badcb497d985dc9`
+- Recent AUDIT commits:
+  - `a3ac1fc8dd3c5be656483d2196422235cbc24c02` — append SJI-to-SDE economic feasibility findings to P7.
+  - `aae6251f695222cab44d4779803e50f8bd9edfe7` — MyTower data coverage/source reconciliation.
+  - `314832c50cb92e4d386e99f25972937d4e281ff1` — P8 end-to-end acceptance plan.
+  - `26801734771761b6d1404ea042e3648b5bb80fd2` — P7 SDE resource allocation decision audit.
+  - `b8565a412be092670c5922fb4349f04efa58c25f` — P6 SJI reconstruction readiness audit.
+  - `edddb44e36d77ea91f4504082008d72672cc6afc` — P5 universal account workflow audit.
+- Comparison against the previously recorded baseline `a92dd8762d6aee55ebb8c1749de57963926e0d0d`: 225 commits ahead, 0 behind. This is a historical comparison baseline, not a claim that the baseline is the current parent of every branch.
+
+### 2.2 Refreshed official branch heads
+
+| Branch | HEAD |
+|---|---|
+| AUDIT | `a3ac1fc8dd3c5be656483d2196422235cbc24c02` |
+| GKB | `71790b472e5865f2a81cb91318d3296202613d2b` |
+| SDE | `db9b0c3824fab7d65005085da2f4637d7d262ddd` |
+| SJI | `cc87bc078dc250b456cddef898664c8b34db5eb0` |
+| SOP | `c6b9a2b6bb705f5ebccb7fe27a67feff28ccc4c3` |
+| TestAccount | `9b1948721f349fbf32aefab5024b86edd84ce4f4` |
+| main | `4dca3d58284c37ddebd7dd18ed6066112c54c152` |
+
+GitHub branch metadata reported `protected=false` for all seven branches. This field alone does not establish whether repository rulesets or other enforcement exist; ruleset enforcement was not inspected in this task.
+
+### 2.3 TestAccount delta since the prior recorded final REC-INT-001 baseline
+
+Comparison:
+- Base: `8b700a6d8d81bc5d3ad477015827c725269f8ce7`
+- Head: `9b1948721f349fbf32aefab5024b86edd84ce4f4`
+- Result: 319 commits ahead, 0 behind.
+
+The comparison shows substantial additions beyond the older REC-INT-001 work, including:
+- `MyTower.App/` domain documentation for Workshop, Enhancements/Labs, Vault, Relics, Bots, Cards, Modules, Data, Paths, Tools, Farm, Profile, Inventory, Help, Ultimate Weapons, TowerSDK and TowerHub references.
+- SJI staging work for upload probing, Labs/Workshop adapters and report contracts.
+- SDE staging work for a bounded ChatGPT-native manual acceptance exercise and a source-bound evaluator compatibility harness.
+- A workflow change for the SJI Python parser.
+
+These are repository artifacts and scoped staging work. Their presence does not by itself establish complete module integration or player-facing runtime.
+
+## 3. Current workstream dispositions
+
+### 3.1 P5 — Universal account understanding workflow
+
+**Verified report state:** the P5 audit defines six input/mode combinations, account reconstruction before recommendations, mandatory Economy/Farming/Tournament reporting, Player-Declared Authority, and traceable resource decisions.
+
+**Remaining:** all six combinations still require acceptance evidence. The report states that the revised client prompt specification was updated on `main`; this task refreshed the main branch HEAD but did not independently inspect every client prompt artifact. Do not treat the P5 specification as runtime acceptance.
+
+**Disposition:** SPECIFICATION DOCUMENTED / END-TO-END ACCEPTANCE PENDING.
+
+### 3.2 P6 — SJI account reconstruction
+
+The older P6 assessment correctly records that SJI must preserve raw fields, unknowns, version, provenance, units, validation status, Player Declarations, and resource-rate evidence. The TestAccount branch has since advanced materially and the old P6 conclusion must not be read as a complete description of all current staging artifacts.
+
+Current inspected staging evidence includes:
+- `SJI-CHATGPT-UPLOAD-RUNTIME-001`: a synthetic JSON file-inspection probe in a ChatGPT Python session; report records 10/10 helper unit tests passing. Actual uploaded attachment handoff was not tested; TowerSDK execution remains blocked/unavailable in that probe.
+- `SJI-LABS-WORKSHOP-ADAPTER-001`: a narrow SDK-output-to-report adapter; report records synthetic CI run `47388040015` successful. It consumes supplied SDK extraction output and does not parse raw player saves or prove SDK execution by ChatGPT.
+- `SJI-LABS-WORKSHOP-REPORT-001`: report contract; report records CI run `47385734096` successful with 6/6 tests. It does not prove raw-save parsing or full SJI operation.
+- The broader Python compatibility reader and Module Effects crosswalk remain partial according to the current TestAccount documentation; full Python/TowerSDK parity is explicitly NOT PROVEN.
+
+**Disposition:** PARTIAL SYNTHETIC CAPABILITY EVIDENCE / FULL ACCOUNT RECONSTRUCTION AND LIVE ATTACHMENT HANDOFF NOT VERIFIED.
+
+### 3.3 P7 — SDE decision readiness and economic feasibility
+
+The P7 follow-up is materially more specific than the earlier SDE readiness notes. It identifies that contract-level feasibility is not the same as player affordability and that an evaluator accepting caller-supplied feasibility does not prove affordability.
+
+Required economic handoff includes observed balance, reserved/committed balance, income rates and uncertainty, candidate costs, horizon, intermediate-upgrade income changes, and reproducible calculation traces. ECO-01..ECO-20 are proposed acceptance assertions; they are not test results.
+
+Current TestAccount SDE staging contains:
+- `SDE-CHATGPT-NATIVE-ACCEPTANCE-001`: a bounded manual synthetic ChatGPT interpretation marked PASS for a comparative-only outcome with no unsupported scalar winner. The report explicitly says no JavaScript evaluator, formal JSON Schema validator, or live SJI/GKB/REL handoff was executed.
+- `SDE-CHATGPT-NATIVE-EVALUATOR-COMPATIBILITY-001`: source-bound harness prepared to compare ChatGPT's semantic projection against actual SDE JavaScript modules. Its README says execution is pending and no parity PASS is claimed.
+
+**Disposition:** BOUNDED MANUAL SYNTHETIC INTERPRETATION PASS / ECONOMIC AFFORDABILITY AND JAVASCRIPT PARITY NOT VERIFIED / NOT READY FOR RESOURCE-ALLOCATION DECISIONS.
+
+### 3.4 P8 — End-to-end acceptance
+
+P8 defines six input/mode combinations, stage assertions, fixture requirements, economy tests, Farming/Tournament assertions, SDE checks, abstention tests, and a release gate.
+
+The plan itself explicitly says all tests remain pending until executed and recorded.
+
+**Disposition:** ACCEPTANCE PLAN DOCUMENTED / EXECUTION NOT ESTABLISHED.
+
+### 3.5 MyTower data coverage
+
+The MyTower audit records incomplete catalogues and unresolved source discrepancies. Important open risks include:
+- Workshop and Enhancement level/cost coverage.
+- Labs inventory mismatch (230 vs 217).
+- Vault tree/node/version mismatch between SDK and Tower Hub.
+- Relics aggregate conflict (71%, 79%, 92%).
+- Incomplete Bots, Cards/Mastery, Modules/substats, Data routes, calculator schemas and Farm/Profile contracts.
+- Greedy path optimization not proven globally optimal.
+
+These are findings and source claims recorded in the MyTower audit, not independently re-extracted data in this task. No source conflict was resolved by choosing a winner.
+
+**Disposition:** PARTIALLY DOCUMENTED / SOURCE-VERSION ALIGNMENT AND DATASET COMPLETENESS OPEN.
+
+## 4. Consolidated project status
+
+| Area | Current disposition |
+|---|---|
+| Governance / MasterPrompt | Current authority re-read; tracking records refreshed by this task |
+| GKB | Existing branch HEAD refreshed; no new canonical-data audit performed here |
+| SJI | Partial synthetic reader/adapter/report evidence; complete account reconstruction not proven |
+| REL | Live ChatGPT handoff not demonstrated by the inspected evidence |
+| SDE | Bounded manual comparative-only exercise passed; economic affordability and JS parity remain open |
+| SOP | Branch HEAD refreshed; no SOP implementation audit performed here |
+| MyTower | Broad documentation added; multiple catalogues and source conflicts remain open |
+| P8 end-to-end | Plan exists; full execution and acceptance pending |
+| Samantha overall | **NOT OPERATIONAL** |
+
+## 5. Source classification
+
+### Verified facts
+- Branch refs and SHAs listed in this report were returned by GitHub during this task.
+- The cited file blobs were fetched from the named branch.
+- TestAccount comparison returned 319 commits ahead / 0 behind and the listed changed paths.
+- The current staging READMEs explicitly state the boundaries and validation claims summarized above.
+
+### Source claims
+- CI outcomes and ChatGPT-session probe results are reported by the relevant TestAccount staging documents. They were not re-executed in this audit task.
+- MyTower catalogue totals and discrepancies are reproduced from the MyTower audit report and were not independently re-scraped here.
+
+### Inferences
+- The 319-commit TestAccount delta means the older checkpoint and P6/P7 summaries are incomplete as a description of current staging activity; the newer staging evidence must be reflected without overstating operational readiness.
+- A manual ChatGPT-native comparative-only PASS is useful evidence for that narrow scenario, but it does not establish evaluator parity or full Samantha integration.
+
+### Unknown / not verified
+- Actual uploaded player attachment handoff in the current session.
+- TowerSDK execution against an actual player save in ChatGPT.
+- Full SJI semantic validation and domain reconstruction.
+- Live GKB/REL/SJI-to-SDE handoff.
+- Execution of the SDE source-bound compatibility harness.
+- Full P8 six-combination acceptance.
+- Repository ruleset enforcement beyond the branch metadata `protected` field.
+- Whether all P5 client prompt changes on `main` match every current AUDIT requirement.
+
+### Conflicts retained
+- Labs inventory 230 vs 217.
+- Vault SDK 0.14.1 vs Tower Hub v29 structure.
+- Relics aggregate 71% vs 79% vs 92%.
+- Any unresolved source/version discrepancy must remain explicit until item-level evidence resolves it.
+
+## 6. Work performed and validation
+
+- Read-only cross-branch inspection completed.
+- No Node.js, AJV, Python project test, CI workflow, SDK parser, or live account parser was executed as part of this task.
+- No player JSON was opened or modified.
+- No non-AUDIT branch was written.
+- This report and the five central tracking documents are the only intended write scope.
+
+## 7. Next work — ordered
+
+1. **UAP golden-output validation (UO-11):** synthetic fixtures first; compare raw/display values, label status, provenance, units, zero/missing/empty/unknown/unsupported/conflicted states, coverage and derived calculations against the output contract.
+2. **SJI acceptance delta:** reconcile current TestAccount reader, upload-probe, Labs/Workshop adapter, report, and Module Effects crosswalk; separate tests that passed from actual attachment and semantic acceptance still missing.
+3. **SDE evaluator compatibility:** execute the source-bound harness in an authorized supported runtime if available; otherwise record the runtime blocker. Do not infer parity from the manual ChatGPT acceptance.
+4. **Economic packet and ECO tests:** define and validate balance, reservations, income rates/ranges, horizon, candidate costs, intermediate-upgrade effects, and calculation trace.
+5. **P8 end-to-end matrix:** run all six combinations with synthetic/non-sensitive fixtures and retain exact evidence.
+6. **MyTower Phase A:** standardize provenance/version metadata and create an item-level discrepancy register before expanding catalog extraction.
+7. **Governance hardening review:** inspect repository rulesets and actual permissions separately; do not change settings without a dedicated approval.
+
+## 8. Closeout
+
+**AUDIT-REFRESH-001 is complete for the bounded AUDIT documentation refresh.** It does not close P5, P6, P7, P8, MyTower data work, or Samantha operational acceptance.
+
+No non-AUDIT branch was changed. No tests were executed in this task. Samantha remains **NOT OPERATIONAL**.
