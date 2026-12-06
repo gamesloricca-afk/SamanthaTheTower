@@ -22,6 +22,12 @@ This is direct evidence of SDK execution against the uploaded file in this sessi
 
 The existing run-sdk-extraction.mjs supports npm package mode and prebuilt browser-bundle mode with --bundle. Data Analyst can extract sji-towersdk-browser.mjs from the available ZIP and invoke the runner with Node.js, or call the bundle API directly.
 
+## Preset-aware analysis requirement
+
+The save must be interpreted across all available configurations, not just the currently selected one. Inspect Cards, Workshop/Workshop+, Bots, Modules, and Guardian presets separately. Players may maintain at least two presets for these categories and switch configurations for different conditions (for example, farming versus Tournament). Also inspect Global Presets and resolve each category reference independently. Do not infer that a named preset is populated or unlocked without checking its saved contents and status.
+
+Player-facing output should use direct game terminology and explain effects/configurations. Do not include internal implementation wording such as 'according to the SDK'.
+
 ## Boundaries
 
 - This verifies the current session's Python-to-Node subprocess route, not every future ChatGPT session or plan.
