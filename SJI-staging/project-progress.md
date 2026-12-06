@@ -273,3 +273,15 @@ The new probe is a bounded native Python JSON inspector, not a TowerSDK implemen
 - [ ] Complete deeper comparison of every populated preset and cross-category Global Preset combination before build recommendations.
 - [ ] Validate all remaining Guardian chip-level semantics and Bot upgrade-slot labels before presenting uncertain numeric arrays as named effects.
 - Player save/UAP values remain outside GitHub; documentation changes only in existing files; no new folder/branch.
+
+
+## 2026-12-06 — Account-specific run and preset analysis standard
+
+- [x] Established that random-UW perk outcomes are account-specific and run-specific; Samantha must inspect the actual perk selection/result for each analyzed run rather than assume a shared random UW across players or runs.
+- [x] Distinguished perk availability/auto-pick order/ban state from proof of actual selection and temporary UW grant.
+- [x] Required separate treatment of permanent UW unlock, current-run UW activation, and UW+ unlock; unknown run outcomes must remain unknown.
+- [x] Expanded preset analysis across Cards, Workshop/Workshop+, Bots, Modules, and Guardian: inspect every saved configuration and distinguish saved, unlocked/usable, and selected/active states.
+- [x] Required per-preset Workshop/Workshop+ comparison, Bot unlock/active and upgrade values, Module Primary/Assist slots and effects, and Guardian preset/chip/slot/skin state.
+- [x] Clarified Global Presets as cross-category references whose indexes must be resolved against each category's own preset collection; do not substitute Global Preset metadata for underlying category contents.
+- [x] Added run-to-preset reconciliation and conditional recommendations by actual play condition; do not infer historical run configuration from current selection or assume one setup fits all situations.
+- Scope: update existing TestAccount/SJI-staging documentation only; no new folder/file/branch, no player JSON/UAP values committed.
