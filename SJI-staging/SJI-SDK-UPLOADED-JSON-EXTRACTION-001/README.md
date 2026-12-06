@@ -1,6 +1,6 @@
 # SJI-SDK-UPLOADED-JSON-EXTRACTION-001
 
-**Status:** TowerSDK 0.14.1 executed successfully in the current ChatGPT Data Analyst runtime; semantic game-version compatibility remains unverified.
+**Status:** TowerSDK 0.14.1 executed successfully in the current ChatGPT Data Analyst runtime; SDK metadata is retained as provenance and game-version knowledge is not required.
 **Branch:** TestAccount
 **Input:** Loricca-3dec2026.JSON
 
@@ -35,7 +35,7 @@ An optional final argument writes the UAP JSON locally. Treat it as private play
 
 ## UAP contract
 
-The UAP envelope contains sdk, source, compatibilityStatus, sourceAuthority, sdkRoot, and extracts. Seven extractor return values are preserved as returned. Do not rename, translate, flatten, replace nulls, or invent missing values. The envelope metadata is provenance; sdkRoot and extracts contain the SDK result data.
+The UAP envelope contains sdk, source, compatibilityStatus, sourceAuthority, sdkRoot, and extracts. Seven extractor return values are preserved as returned. Do not rename, translate, flatten, replace nulls, or invent missing values. The envelope metadata is provenance; sdkRoot and extracts contain the SDK result data. Use catalogs/lookups shipped by the same SDK (for example, the Perk catalog) as a separate interpretation/display layer; never rewrite raw UAP indices or values.
 
 ## Data Analyst invocation
 
