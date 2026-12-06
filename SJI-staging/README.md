@@ -107,6 +107,10 @@ Recommendations must be conditional on the account's actual unlocks, saved prese
 
 The current session successfully ran the existing TowerSDK 0.14.1 browser bundle through Node.js 22.16.0 against the uploaded JSON. This is direct current-session execution evidence, not an automatic upload hook or a guarantee for future sessions. See [the operational design](SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md), [upload runtime probe](SJI-CHATGPT-UPLOAD-RUNTIME-001/README.md), and [SDK extraction record](SJI-SDK-UPLOADED-JSON-EXTRACTION-001/README.md).
 
+## Standard player report
+
+Use [SJI-PLAYER-REPORT-STANDARD-001](SJI-PLAYER-REPORT-STANDARD-001/README.md) as the default format for player-account reports. Its 10-section order, SDK field-mapping rules, module calculation rules, template, and validation checklist are normative for this report format. A short request to create a Samantha report is sufficient; do not ask the player to repeat these requirements.
+
 ## Project records
 
 - [Project progress](project-progress.md)
