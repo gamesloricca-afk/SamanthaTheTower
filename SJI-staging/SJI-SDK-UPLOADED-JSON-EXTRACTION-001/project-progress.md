@@ -4,16 +4,29 @@
 - [x] Project scope authorized by Project Owner on 2026-12-06.
 - [x] Confirmed existing SDK public API import names from SJI-BROWSER-TEST-003.
 - [x] Added a local read-only runner using pinned TowerSDK 0.14.1.
-- [x] Documented that the uploaded player save is not to be placed in GitHub.
-- [x] Recorded runtime and execution limitations honestly.
+- [x] Obtained the existing, previously built TowerSDK 0.14.1 browser bundle from the successful GitHub Actions artifact; no npm package install was needed for the actual run.
+- [x] Executed the SDK bundle against the Project Owner's uploaded `Loricca-3dec2026.JSON` (552,610 bytes).
+- [x] SDK JSON reader returned a root object with 456 fields.
+- [x] All seven public extractors returned successfully: Workshop, Modules, Cards, Labs, Perks, Relics, and Battle History.
+- [x] SDK warning arrays were empty for Workshop, Modules, Cards, Labs, and Relics.
+- [x] Recorded the actual extraction summary in the conversation.
+
+## Actual execution result
+- SDK: `thetowersdk@0.14.1`, source commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+- Export tuple: `ExportVersion=1, VersionNumber=1301, DataVersion=35`.
+- ExportedAt: `2026-12-03T13:39:52.492Z`.
+- Root fields: 456.
+- Extracted: Workshop (48 workshop stats, 18 enhancement stats), Modules (190 inventory records, 8 equipped slot records), Cards (40 definitions, 16 equipped), Labs (260 research records, 5 active queue entries), Perks (8 banned indices, 34 auto-pick entries), Relics (350 records, 224 unlocked), Battle History (14 records).
+- Compatibility status returned by the SDK browser wrapper: `UNVERIFIED_GAME_VERSION`.
+- No extractor threw. The SDK returned no warning entries for the five warning-bearing domains.
 
 ## Pending
-- [ ] Obtain an available Node.js runtime with the exact uploaded attachment accessible as a local file.
-- [ ] Install/resolve the pinned `thetowersdk@0.14.1` dependency.
-- [ ] Execute the SDK JSON reader against `Loricca-3dec2026.JSON`.
-- [ ] Capture the actual root metadata and all seven extractor return values.
-- [ ] Analyze unsupported fields, exceptions, and version tuple compatibility from actual SDK output.
-- [ ] Report results to Project Owner.
+- [ ] Compare the tuple (1, 1301, 35) against the current SJI version registry and SDK evidence; do not add compatibility support without authorization.
+- [ ] Review unusual-looking but non-error output shapes (Workshop presets=1 despite five preset names; Cards presetSlots=0; assist:Cannon empty; several shard values null) against source fields and SDK semantics before classifying anything as a defect.
+- [ ] Reconcile any findings with Player-Declared Authority; SDK extraction does not grant decision authority.
+- [ ] Decide whether a separately authorized version-registry or adapter task is needed.
 
 ## Evidence boundary
-No SDK result against the uploaded save exists yet. Existing fixture workflow results are not evidence for this uploaded file. The new runner has been committed but not executed.
+This is now a real SDK execution against the uploaded save, not a fixture test or basic JSON parse. The SDK wrapper itself explicitly reports game-version compatibility as unverified. A successful extraction proves the reader and seven extractors returned values; it does not prove that every decoded value is semantically correct for game version 1301 / data version 35.
+
+The uploaded player save was read locally. It was not copied into the repository, uploaded to GitHub Actions, or committed. No UAP manifest, version registry, existing parser, or other project component was modified.
