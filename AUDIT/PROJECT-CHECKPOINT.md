@@ -1341,3 +1341,21 @@ Owner authorization received for README alignment across all seven branches and 
 
 - **Post-review correction:** the contract's illustrative verified mapping is explicitly generic (not a claim about a specific GRE identifier); the candidate module-rarity example now preserves the exact GRE spelling `Ancestral2`.
 - **Final documentation commits:** contract example correction `249b8cd337d99417cfa3227f29f5966fb25fbe2a`; design status alignment `be9abb39c9a15ca06ad103e724da70607bf59b50`.
+
+
+## 2026-12-06 — AUDIT-REFRESH-001 — current repository checkpoint
+
+- **Recorded:** 2026-12-06 WIB; exact minute not captured.
+- **Pre-write AUDIT HEAD:** `a3ac1fc8dd3c5be656483d2196422235cbc24c02`.
+- **MasterPrompt:** current blob `de1bce65266864127f454c1c0badcb497d985dc9`; re-read in full for this task.
+- **Refreshed branch heads:** AUDIT `a3ac1fc8dd3c5be656483d2196422235cbc24c02`; GKB `71790b472e5865f2a81cb91318d3296202613d2b`; SDE `db9b0c3824fab7d65005085da2f4637d7d262ddd`; SJI `cc87bc078dc250b456cddef898664c8b34db5eb0`; SOP `c6b9a2b6bb705f5ebccb7fe27a67feff28ccc4c3`; TestAccount `9b1948721f349fbf32aefab5024b86edd84ce4f4`; main `4dca3d58284c37ddebd7dd18ed6066112c54c152`.
+- **TestAccount movement:** 319 commits ahead / 0 behind from prior recorded baseline `8b700a6d8d81bc5d3ad477015827c725269f8ce7). Newer artifacts include MyTower domain docs, SJI upload-probe and Labs/Workshop staging, and SDE native acceptance/compatibility staging. These are not all operational integrations.
+- **Current SJI evidence:** synthetic ChatGPT Python file probe is documented with 10/10 helper tests; actual uploaded attachment handoff and TowerSDK execution in ChatGPT remain unverified/blocked. Labs/Workshop adapter and report tests have bounded synthetic CI evidence; neither proves raw-save parsing or full SJI operation.
+- **Current SDE evidence:** bounded manual synthetic comparative-only exercise is marked PASS; no formal schema validator or JavaScript evaluator was executed in that exercise. Source-bound evaluator compatibility harness is prepared but execution pending. Economic affordability and ECO acceptance remain open.
+- **P5/P8:** workflow and end-to-end plans are documented; all six input/mode combinations and full release gate remain unexecuted/not established.
+- **MyTower:** expanded documentation is present; incomplete catalogue coverage and Labs/Vault/Relics source discrepancies remain open. No conflicting value was selected as canonical.
+- **Branch protection:** GitHub branch metadata returned `protected=false` for all seven official branches. Ruleset enforcement and actual permissions remain UNKNOWN because they were not inspected.
+- **Audit report:** `AUDIT/AUDIT-REFRESH-001-CURRENT-STATE-RECONCILIATION-2026-12-06.md`.
+- **Work performed:** AUDIT documentation only. No non-AUDIT branch, code, schema, fixture, workflow, player JSON, canonical GKB data, PR, merge, deployment, or runtime changed. No tests/CI run.
+- **Next:** UO-11 synthetic golden-output test; SJI attachment/semantic acceptance; SDE source-bound compatibility; economic packet/ECO tests; P8 six-scenario acceptance; MyTower Phase A.
+- **Status:** AUDIT-REFRESH-001 documentation closeout complete. P5/P6/P7/P8 and MyTower work remain open. Samantha remains NOT OPERATIONAL.
