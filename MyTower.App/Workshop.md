@@ -758,65 +758,65 @@ This section closes the catalogue-inventory gap left by the representative compa
 
 ### 1. Attack catalogue — 17 SDK tables
 
-| SDK table / upgrade | SDK max purchases | MyTower route evidence in this file |
-|---|---:|---|
-| Damage | 6,000 | NOT CAPTURED |
-| Attack Speed | 99 | CAPTURED — opening rows and cap |
-| Critical Chance | 79 | CAPTURED — opening rows and cap |
-| Critical Factor | 150 | NOT CAPTURED |
-| Range | 79 | NOT CAPTURED |
-| Damage / Meter | 200 | NOT CAPTURED |
-| Multishot Chance | 99 | CAPTURED — levels 0–11 and cap |
-| Multishot Targets | 7 | NOT CAPTURED |
-| Rapid Fire Chance | 85 | NOT CAPTURED |
-| Rapid Fire Duration | 99 | NOT CAPTURED |
-| Bounce Shot Chance | 85 | NOT CAPTURED |
-| Bounce Shot Targets | 7 | NOT CAPTURED |
-| Bounce Shot Range | 60 | NOT CAPTURED |
-| Super Crit Chance | 100 | NOT CAPTURED |
-| Super Crit Mult | 120 | NOT CAPTURED |
-| Rend Armor Chance | 299 | NOT CAPTURED |
-| Rend Armor Mult | 299 | CAPTURED — cap and selected cost/value observations |
+| SDK table / upgrade | SDK max purchases | MyTower route evidence in this file  Akses langsung MyTower (2026-12-07) |
+|---|---:|------|
+| Damage | 6,000 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Attack Speed | 99 | CAPTURED — opening rows and cap  TIDAK DAPAT DIAKSES |
+| Critical Chance | 79 | CAPTURED — opening rows and cap  TIDAK DAPAT DIAKSES |
+| Critical Factor | 150 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Range | 79 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Damage / Meter | 200 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Multishot Chance | 99 | CAPTURED — levels 0–11 and cap  TIDAK DAPAT DIAKSES |
+| Multishot Targets | 7 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Rapid Fire Chance | 85 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Rapid Fire Duration | 99 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Bounce Shot Chance | 85 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Bounce Shot Targets | 7 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Bounce Shot Range | 60 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Super Crit Chance | 100 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Super Crit Mult | 120 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Rend Armor Chance | 299 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Rend Armor Mult | 299 | CAPTURED — cap and selected cost/value observations  TIDAK DAPAT DIAKSES |
 
 ### 2. Defense catalogue — 17 SDK tables
 
-| SDK table / upgrade | SDK max purchases | MyTower route evidence in this file |
-|---|---:|---|
-| Health | 6,000 | CAPTURED — opening rows and explicit cap |
-| Health Regen | 6,000 | CAPTURED — levels 0–12 and explicit cap |
-| Defense Percent | 99 | NOT CAPTURED |
-| Defense Absolute | 5,000 | CAPTURED — opening rows and cap |
-| Thorns | 99 | CAPTURED — opening rows and cap |
-| Lifesteal | 80 | CAPTURED — opening rows and cap |
-| Knockback Chance | 80 | NOT CAPTURED |
-| Knockback Force | 40 | NOT CAPTURED |
-| Orb Speed | 38 | NOT CAPTURED |
-| Orbs | 4 | NOT CAPTURED |
-| Shockwave Size | 35 | NOT CAPTURED |
-| Shockwave Frequency | 40 | NOT CAPTURED |
-| Land Mine Chance | 50 | NOT CAPTURED |
-| Land Mine Damage | 200 | CAPTURED — levels 0–12 and cap |
-| Land Mine Radius | 50 | NOT CAPTURED |
-| Wall Health | 1,800 | NOT CAPTURED |
-| Wall Rebuild | 300 | NOT CAPTURED |
+| SDK table / upgrade | SDK max purchases | MyTower route evidence in this file  Akses langsung MyTower (2026-12-07) |
+|---|---:|------|
+| Health | 6,000 | CAPTURED — opening rows and explicit cap  TIDAK DAPAT DIAKSES |
+| Health Regen | 6,000 | CAPTURED — levels 0–12 and explicit cap  TIDAK DAPAT DIAKSES |
+| Defense Percent | 99 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Defense Absolute | 5,000 | CAPTURED — opening rows and cap  TIDAK DAPAT DIAKSES — hanya shell; tabel tidak terbaca |
+| Thorns | 99 | CAPTURED — opening rows and cap  TIDAK DAPAT DIAKSES |
+| Lifesteal | 80 | CAPTURED — opening rows and cap  TIDAK DAPAT DIAKSES |
+| Knockback Chance | 80 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Knockback Force | 40 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Orb Speed | 38 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Orbs | 4 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Shockwave Size | 35 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Shockwave Frequency | 40 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Land Mine Chance | 50 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Land Mine Damage | 200 | CAPTURED — levels 0–12 and cap  TIDAK DAPAT DIAKSES |
+| Land Mine Radius | 50 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Wall Health | 1,800 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Wall Rebuild | 300 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
 
 ### 3. Utility catalogue — 13 SDK tables
 
-| SDK table / upgrade | SDK max purchases | MyTower route evidence in this file |
-|---|---:|---|
-| Cash Bonus | 149 | NOT CAPTURED |
-| Cash / Wave | 149 | NOT CAPTURED — route identified in Inventory.md, but no numeric page capture in this file |
-| Coins / Kill Bonus | 149 | CAPTURED — selected rows and cap |
-| Coins / Wave | 149 | NOT CAPTURED |
-| Free Attack Upgrade | 99 | NOT CAPTURED |
-| Free Defense Upgrade | 99 | NOT CAPTURED |
-| Free Utility Upgrade | 99 | CAPTURED — indexed levels 0–99 and total schedule |
-| Interest / Wave | 99 | NOT CAPTURED |
-| Recovery Amount | 300 | CAPTURED — opening rows and cap |
-| Max Recovery | 500 | CAPTURED — opening rows and cap |
-| Package Chance | 60 | NOT CAPTURED |
-| Enemy Attack Level Skip | 699 | NOT CAPTURED |
-| Enemy Health Level Skip | 699 | CAPTURED — route/control evidence; no complete MyTower numeric schedule |
+| SDK table / upgrade | SDK max purchases | MyTower route evidence in this file  Akses langsung MyTower (2026-12-07) |
+|---|---:|------|
+| Cash Bonus | 149 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Cash / Wave | 149 | NOT CAPTURED — route identified in Inventory.md, but no numeric page capture in this file  TIDAK DAPAT DIAKSES |
+| Coins / Kill Bonus | 149 | CAPTURED — selected rows and cap  TIDAK DAPAT DIAKSES |
+| Coins / Wave | 149 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Free Attack Upgrade | 99 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Free Defense Upgrade | 99 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Free Utility Upgrade | 99 | CAPTURED — indexed levels 0–99 and total schedule  TIDAK DAPAT DIAKSES |
+| Interest / Wave | 99 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Recovery Amount | 300 | CAPTURED — opening rows and cap  TIDAK DAPAT DIAKSES |
+| Max Recovery | 500 | CAPTURED — opening rows and cap  TIDAK DAPAT DIAKSES |
+| Package Chance | 60 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Enemy Attack Level Skip | 699 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Enemy Health Level Skip | 699 | CAPTURED — route/control evidence; no complete MyTower numeric schedule  TIDAK DAPAT DIAKSES — hanya shell; tabel tidak terbaca |
 
 ### 4. SDK raw-only table
 
@@ -830,26 +830,26 @@ SDK caps above are the maximum zero-based row indices in `src/data/workshop/tabl
 
 ### 5. Enhancement route crosswalk — 18 catalogue entries
 
-| Enhancement | Newer Tower Hub v29.0.5 / SDK auxiliary JSON cap | MyTower route evidence in this file |
-|---|---:|---|
-| Damage + | 600 | NOT CAPTURED |
-| Rend Armor + | 600 | NOT CAPTURED |
-| Critical Factor + | 600 | NOT CAPTURED |
-| Damage / Meter + | 600 | NOT CAPTURED |
-| Super Crit Mult + | 600 | NOT CAPTURED |
-| Attack Speed + | 100 | NOT CAPTURED |
-| Health + | 600 | CAPTURED — cap and costs through level 21 |
-| Health Regen + | 600 | NOT CAPTURED |
-| Defense Absolute + | 600 | NOT CAPTURED |
-| Land Mine Damage + | 600 | NOT CAPTURED |
-| Wall Health + | 600 | NOT CAPTURED |
-| Orb Size | 250 | NOT CAPTURED |
-| Cash Bonus + | 600 | CAPTURED — visible value progression and total-cost snapshot |
-| Coin Bonus + | 300 | CAPTURED — opening levels/costs and cap |
-| Cells / Kill Bonus + | 300 | NOT CAPTURED |
-| Free Upgrades + | 150 | CAPTURED — cap and opening rows |
-| Recovery Package + | 600 | NOT CAPTURED |
-| Enemy Level Skip + | 60 | CAPTURED — route and opening levels 1–3; later level 22 surfaced |
+| Enhancement | Newer Tower Hub v29.0.5 / SDK auxiliary JSON cap | MyTower route evidence in this file  Akses langsung MyTower (2026-12-07) |
+|---|---:|------|
+| Damage + | 600 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Rend Armor + | 600 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Critical Factor + | 600 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Damage / Meter + | 600 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Super Crit Mult + | 600 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Attack Speed + | 100 | NOT CAPTURED  TIDAK DAPAT DIAKSES — hanya shell; tabel tidak terbaca |
+| Health + | 600 | CAPTURED — cap and costs through level 21  TIDAK DAPAT DIAKSES |
+| Health Regen + | 600 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Defense Absolute + | 600 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Land Mine Damage + | 600 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Wall Health + | 600 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Orb Size | 250 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Cash Bonus + | 600 | CAPTURED — visible value progression and total-cost snapshot  TIDAK DAPAT DIAKSES |
+| Coin Bonus + | 300 | CAPTURED — opening levels/costs and cap  TIDAK DAPAT DIAKSES — hanya shell; tabel tidak terbaca |
+| Cells / Kill Bonus + | 300 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Free Upgrades + | 150 | CAPTURED — cap and opening rows  TIDAK DAPAT DIAKSES |
+| Recovery Package + | 600 | NOT CAPTURED  TIDAK DAPAT DIAKSES |
+| Enemy Level Skip + | 60 | CAPTURED — route and opening levels 1–3; later level 22 surfaced  TIDAK DAPAT DIAKSES |
 
 The five captured Enhancement routes are Health +, Cash Bonus +, Coin Bonus +, Free Upgrades + and Enemy Level Skip +. The remaining thirteen are catalogue entries only in this file; no MyTower numeric page evidence is asserted for them.
 
@@ -883,56 +883,56 @@ This section expands the reference-side reconciliation from a list of caps into 
 
 Coins-to-max are Tower Hub's listed totals before Workshop discount. Max level means number of purchases, with the base value at level 0 excluded from the purchase count. The SDK raw table includes level 0 and one row per purchase; for purchase L, the price is stored at index L-1 and the post-purchase value at index L.
 
-| Category | Upgrade | Max purchases | Value at max | Coins to max |
-|---|---|---:|---:|---:|
-| Attack | Damage | 6,000 | 71.11M | 816.09T |
-| Attack | Attack Speed | 99 | 5.95 | 3.60M |
-| Attack | Critical Chance | 79 | 80% | 1.41M |
-| Attack | Critical Factor | 150 | 16.20x | 259.20B |
-| Attack | Range | 79 | 69.5 m | 1.46M |
-| Attack | Damage / Meter | 200 | x0.059 | 315.60T |
-| Attack | Multishot Chance | 99 | 49.5% | 4.26M |
-| Attack | Multishot Targets | 7 | 9 | 529.95K |
-| Attack | Rapid Fire Chance | 85 | 34.0% | 2.79M |
-| Attack | Rapid Fire Duration | 99 | 5.55s | 4.63M |
-| Attack | Bounce Shot Chance | 85 | 68.0% | 3.23M |
-| Attack | Bounce Shot Targets | 7 | 8 | 970.70K |
-| Attack | Bounce Shot Range | 60 | 8 m | 3.81T |
-| Attack | Super Critical Chance | 100 | 20.00% | 5.63T |
-| Attack | Super Critical Multi | 120 | 13.20x | 214.50T |
-| Attack | Rend Armor Chance | 299 | 30.00% | 418.97q |
-| Attack | Rend Armor Mult | 299 | 0.3000x | 418.97q |
-| Defense | Health | 6,000 | 6.71B | 748.26T |
-| Defense | Health Regen | 6,000 | 10.17B | 74.83T |
-| Defense | Defense % | 99 | 49.50% | 2.77M |
-| Defense | Defense Absolute | 5,000 | 80.21M | 1.23T |
-| Defense | Thorn Damage | 99 | 99.00% | 2.33M |
-| Defense | Lifesteal | 80 | 4.46% | 1.48M |
-| Defense | Knockback Chance | 80 | 80.00% | 1.60M |
-| Defense | Knockback Force | 40 | 6.08 | 184.33K |
-| Defense | Orb Speed | 38 | 6.10 | 342.98K |
-| Defense | Orbs | 4 | 4 | 493.00K |
-| Defense | Shockwave Size | 35 | 2.35 | 600.13K |
-| Defense | Shockwave Frequency | 40 | 14.00s | 973.74K |
-| Defense | Land Mine Chance | 50 | 30.00% | 15.46M |
-| Defense | Land Mine Damage | 200 | 2100.00% | 2.45q |
-| Defense | Land Mine Radius | 50 | 1.50 | 77.52B |
-| Defense | Death Defy | 75 | 30% | 1.72B |
-| Defense | Wall Health | 1,800 | 200.00% | 3.21q |
-| Defense | Wall Rebuild | 300 | 600s | 40.37T |
-| Utility | Cash Bonus | 149 | 2.49x | 14.82M |
-| Utility | Cash / Wave | 149 | 596 | 14.82M |
-| Utility | Coins / Kill Bonus | 149 | 2.49x | 19.47M |
-| Utility | Coins / Wave | 149 | 150 | 19.47M |
-| Utility | Free Attack Upgrade | 99 | 49.50% | 4.05M |
-| Utility | Free Defense Upgrade | 99 | 49.50% | 4.05M |
-| Utility | Free Utility Upgrade | 99 | 49.50% | 4.05M |
-| Utility | Interest / Wave | 99 | 5.94% | 7.36M |
-| Utility | Recovery Amount | 300 | 134.00% | 1.33T |
-| Utility | Max Recovery | 500 | 16.50x | 15.77T |
-| Utility | Package Chance | 60 | 30.00% | 321.28M |
-| Utility | Enemy Attack Level Skip | 699 | 35.00% | 123.43Q |
-| Utility | Enemy Health Level Skip | 699 | 35.00% | 123.43Q |
+| Category | Upgrade | Max purchases | Value at max | Coins to max  Akses langsung MyTower (2026-12-07) |
+|---|---|---:|---:|---:---|
+| Attack | Damage | 6,000 | 71.11M | 816.09T  TIDAK DAPAT DIAKSES |
+| Attack | Attack Speed | 99 | 5.95 | 3.60M  TIDAK DAPAT DIAKSES |
+| Attack | Critical Chance | 79 | 80% | 1.41M  TIDAK DAPAT DIAKSES |
+| Attack | Critical Factor | 150 | 16.20x | 259.20B  TIDAK DAPAT DIAKSES |
+| Attack | Range | 79 | 69.5 m | 1.46M  TIDAK DAPAT DIAKSES |
+| Attack | Damage / Meter | 200 | x0.059 | 315.60T  TIDAK DAPAT DIAKSES |
+| Attack | Multishot Chance | 99 | 49.5% | 4.26M  TIDAK DAPAT DIAKSES |
+| Attack | Multishot Targets | 7 | 9 | 529.95K  TIDAK DAPAT DIAKSES |
+| Attack | Rapid Fire Chance | 85 | 34.0% | 2.79M  TIDAK DAPAT DIAKSES |
+| Attack | Rapid Fire Duration | 99 | 5.55s | 4.63M  TIDAK DAPAT DIAKSES |
+| Attack | Bounce Shot Chance | 85 | 68.0% | 3.23M  TIDAK DAPAT DIAKSES |
+| Attack | Bounce Shot Targets | 7 | 8 | 970.70K  TIDAK DAPAT DIAKSES |
+| Attack | Bounce Shot Range | 60 | 8 m | 3.81T  TIDAK DAPAT DIAKSES |
+| Attack | Super Critical Chance | 100 | 20.00% | 5.63T  TIDAK DAPAT DIAKSES |
+| Attack | Super Critical Multi | 120 | 13.20x | 214.50T  TIDAK DAPAT DIAKSES |
+| Attack | Rend Armor Chance | 299 | 30.00% | 418.97q  TIDAK DAPAT DIAKSES |
+| Attack | Rend Armor Mult | 299 | 0.3000x | 418.97q  TIDAK DAPAT DIAKSES |
+| Defense | Health | 6,000 | 6.71B | 748.26T  TIDAK DAPAT DIAKSES |
+| Defense | Health Regen | 6,000 | 10.17B | 74.83T  TIDAK DAPAT DIAKSES |
+| Defense | Defense % | 99 | 49.50% | 2.77M  TIDAK DAPAT DIAKSES |
+| Defense | Defense Absolute | 5,000 | 80.21M | 1.23T  TIDAK DAPAT DIAKSES — hanya shell; tabel tidak terbaca |
+| Defense | Thorn Damage | 99 | 99.00% | 2.33M  TIDAK DAPAT DIAKSES |
+| Defense | Lifesteal | 80 | 4.46% | 1.48M  TIDAK DAPAT DIAKSES |
+| Defense | Knockback Chance | 80 | 80.00% | 1.60M  TIDAK DAPAT DIAKSES |
+| Defense | Knockback Force | 40 | 6.08 | 184.33K  TIDAK DAPAT DIAKSES |
+| Defense | Orb Speed | 38 | 6.10 | 342.98K  TIDAK DAPAT DIAKSES |
+| Defense | Orbs | 4 | 4 | 493.00K  TIDAK DAPAT DIAKSES |
+| Defense | Shockwave Size | 35 | 2.35 | 600.13K  TIDAK DAPAT DIAKSES |
+| Defense | Shockwave Frequency | 40 | 14.00s | 973.74K  TIDAK DAPAT DIAKSES |
+| Defense | Land Mine Chance | 50 | 30.00% | 15.46M  TIDAK DAPAT DIAKSES |
+| Defense | Land Mine Damage | 200 | 2100.00% | 2.45q  TIDAK DAPAT DIAKSES |
+| Defense | Land Mine Radius | 50 | 1.50 | 77.52B  TIDAK DAPAT DIAKSES |
+| Defense | Death Defy | 75 | 30% | 1.72B  TIDAK DAPAT DIAKSES |
+| Defense | Wall Health | 1,800 | 200.00% | 3.21q  TIDAK DAPAT DIAKSES |
+| Defense | Wall Rebuild | 300 | 600s | 40.37T  TIDAK DAPAT DIAKSES |
+| Utility | Cash Bonus | 149 | 2.49x | 14.82M  TIDAK DAPAT DIAKSES |
+| Utility | Cash / Wave | 149 | 596 | 14.82M  TIDAK DAPAT DIAKSES |
+| Utility | Coins / Kill Bonus | 149 | 2.49x | 19.47M  TIDAK DAPAT DIAKSES |
+| Utility | Coins / Wave | 149 | 150 | 19.47M  TIDAK DAPAT DIAKSES |
+| Utility | Free Attack Upgrade | 99 | 49.50% | 4.05M  TIDAK DAPAT DIAKSES |
+| Utility | Free Defense Upgrade | 99 | 49.50% | 4.05M  TIDAK DAPAT DIAKSES |
+| Utility | Free Utility Upgrade | 99 | 49.50% | 4.05M  TIDAK DAPAT DIAKSES |
+| Utility | Interest / Wave | 99 | 5.94% | 7.36M  TIDAK DAPAT DIAKSES |
+| Utility | Recovery Amount | 300 | 134.00% | 1.33T  TIDAK DAPAT DIAKSES |
+| Utility | Max Recovery | 500 | 16.50x | 15.77T  TIDAK DAPAT DIAKSES |
+| Utility | Package Chance | 60 | 30.00% | 321.28M  TIDAK DAPAT DIAKSES |
+| Utility | Enemy Attack Level Skip | 699 | 35.00% | 123.43Q  TIDAK DAPAT DIAKSES |
+| Utility | Enemy Health Level Skip | 699 | 35.00% | 123.43Q  TIDAK DAPAT DIAKSES — hanya shell; tabel tidak terbaca |
 
 **Catalogue reconciliation:** Tower Hub master table contains 48 upgrades: 17 Attack, 18 Defense (including Death Defy), and 13 Utility. The pinned SDK raw `table.json` also contains 48 keys. The SDK public progress-definition map has 47 category-mapped entries; Death Defy is present in raw JSON but not in that 47-entry mapping. This is a mapping-layer difference, not proof that Death Defy is absent from the game or from Tower Hub.
 
@@ -964,26 +964,26 @@ The SDK stores some values as binary floating-point decimals. The displayed deci
 
 Tower Hub's v29.0.5 table lists all prices before Enhancement Coin Discount labs and Vault discount. For 12 standard Enhancements, the per-level increment is +0.01x and the 600-purchase cap yields x7. Land Mine Damage is the exception in increment size (+0.06x), while sharing the same 600-level standard cost curve.
 
-| Track | Enhancement | Unlock threshold in track | Max purchases | Per-level gain | Max multiplier | Coins to max |
-|---|---|---:|---:|---:|---:|---:|
-| Attack | Damage + | Free with lab | 600 | +0.01x | x7 | 441.24s |
-| Attack | Rend Armor + | 50B | 600 | +0.01x | x7 | 441.24s |
-| Attack | Critical Factor + | 500B | 600 | +0.01x | x7 | 441.24s |
-| Attack | Damage / Meter + | 5T | 600 | +0.01x | x7 | 441.24s |
-| Attack | Super Crit Mult + | 50T | 600 | +0.01x | x7 | 441.24s |
-| Attack | Attack Speed + | 500T | 100 | +0.01x | x2 | 26.62s |
-| Defense | Health + | Free with lab | 600 | +0.01x | x7 | 441.24s |
-| Defense | Health Regen + | 50B | 600 | +0.01x | x7 | 441.24s |
-| Defense | Defense Absolute + | 500B | 600 | +0.01x | x7 | 441.24s |
-| Defense | Land Mine Damage + | 5T | 600 | +0.06x | x37 | 441.24s |
-| Defense | Wall Health + | 50T | 600 | +0.01x | x7 | 441.24s |
-| Defense | Orb Size | 500T | 250 | +0.01x | x3.5 | 336.82s |
-| Utility | Cash Bonus + | Free with lab | 600 | +0.01x | x7 | 441.24s |
-| Utility | Coin Bonus + | 50B | 300 | +0.01x | x4 | 2.99S |
-| Utility | Cells / Kill Bonus + | 500B | 300 | +0.01x | x4 | 2.99S |
-| Utility | Free Upgrades + | 5T | 150 | +0.01x | x2.5 | 734.30s |
-| Utility | Recovery Package + | 50T | 600 | +0.01x | x7 | 441.24s |
-| Utility | Enemy Level Skip + | 500T | 60 | +0.01x | x1.6 | 1.51s |
+| Track | Enhancement | Unlock threshold in track | Max purchases | Per-level gain | Max multiplier | Coins to max  Akses langsung MyTower (2026-12-07) |
+|---|---|---:|---:|---:|---:|---:---|
+| Attack | Damage + | Free with lab | 600 | +0.01x | x7 | 441.24s  TIDAK DAPAT DIAKSES |
+| Attack | Rend Armor + | 50B | 600 | +0.01x | x7 | 441.24s  TIDAK DAPAT DIAKSES |
+| Attack | Critical Factor + | 500B | 600 | +0.01x | x7 | 441.24s  TIDAK DAPAT DIAKSES |
+| Attack | Damage / Meter + | 5T | 600 | +0.01x | x7 | 441.24s  TIDAK DAPAT DIAKSES |
+| Attack | Super Crit Mult + | 50T | 600 | +0.01x | x7 | 441.24s  TIDAK DAPAT DIAKSES |
+| Attack | Attack Speed + | 500T | 100 | +0.01x | x2 | 26.62s  TIDAK DAPAT DIAKSES — hanya shell; tabel tidak terbaca |
+| Defense | Health + | Free with lab | 600 | +0.01x | x7 | 441.24s  TIDAK DAPAT DIAKSES |
+| Defense | Health Regen + | 50B | 600 | +0.01x | x7 | 441.24s  TIDAK DAPAT DIAKSES |
+| Defense | Defense Absolute + | 500B | 600 | +0.01x | x7 | 441.24s  TIDAK DAPAT DIAKSES |
+| Defense | Land Mine Damage + | 5T | 600 | +0.06x | x37 | 441.24s  TIDAK DAPAT DIAKSES |
+| Defense | Wall Health + | 50T | 600 | +0.01x | x7 | 441.24s  TIDAK DAPAT DIAKSES |
+| Defense | Orb Size | 500T | 250 | +0.01x | x3.5 | 336.82s  TIDAK DAPAT DIAKSES |
+| Utility | Cash Bonus + | Free with lab | 600 | +0.01x | x7 | 441.24s  TIDAK DAPAT DIAKSES |
+| Utility | Coin Bonus + | 50B | 300 | +0.01x | x4 | 2.99S  TIDAK DAPAT DIAKSES — hanya shell; tabel tidak terbaca |
+| Utility | Cells / Kill Bonus + | 500B | 300 | +0.01x | x4 | 2.99S  TIDAK DAPAT DIAKSES |
+| Utility | Free Upgrades + | 5T | 150 | +0.01x | x2.5 | 734.30s  TIDAK DAPAT DIAKSES |
+| Utility | Recovery Package + | 50T | 600 | +0.01x | x7 | 441.24s  TIDAK DAPAT DIAKSES |
+| Utility | Enemy Level Skip + | 500T | 60 | +0.01x | x1.6 | 1.51s  TIDAK DAPAT DIAKSES |
 
 **Enhancement cost checkpoints available in Tower Hub:** standard 600-level curve: L1 5.00B; L50 9.59T (cumulative 73.23T); L100 2.63q (34.88q); L150 32.31q (698.20q); L200 172.31q (5.13Q); L250 6.57Q (129.09Q); L300 34.88Q (1.03s); L400 330.80Q (15.29s); L500 1.65s (100.89s); L600 5.83s (441.24s). Tower Hub's dedicated Enhancement cost page additionally records the full per-level schedule in its data tables.
 
