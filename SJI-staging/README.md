@@ -24,6 +24,12 @@ Use `SDK_EXECUTED` only when the SDK has actually processed the uploaded file in
 
 If SDK execution is blocked or fails, do not substitute another parser while presenting the result as SDK UAP. Explain the block and wait for an approved runtime path.
 
+## Preset-aware player analysis
+
+A player may maintain multiple configurations for different play conditions. Treat preset analysis as a required part of account interpretation, not as optional metadata. At minimum, inspect the available presets for **Cards, Workshop/Workshop+, Bots, Modules, and Guardian**; account for at least two configurations where present. Farming, Tournament, and other play conditions may use different combinations. Read every saved preset and its name, selected state, contents, and availability; do not analyze only the currently selected preset. Also inspect Global Presets as cross-category configuration references, then resolve each referenced category preset. Never assume that a preset name alone proves its contents or that all categories share the same preset index.
+
+Player-facing reports should describe features, levels, effects, and recommendations directly. Do not burden players with implementation provenance such as 'according to the SDK'; retain technical provenance only in internal diagnostics when necessary.
+
 ## UAP preservation rules
 
 1. Treat the SDK output itself as UAP; do not create a second canonical schema or field crosswalk in this flow.
