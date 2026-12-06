@@ -27,3 +27,10 @@
 - Artifact contains the complete SDK UAP envelope, sdkRoot, and seven extractor outputs. Original source save JSON was not published.
 - This is a one-time, artifact-specific exception; it does not change the default privacy policy for other or future player data.
 - No new branch or folder; existing documentation only.
+
+
+## 2026-12-06 — UAP structural contract and repeatable test added
+- Added `uap-structure-contract.mjs`, a dependency-free structural validator for the observed TowerSDK 0.14.1 envelope and seven extractor output boundaries.
+- Added `test-uap-structure.mjs`, a Node.js built-in-only regression test pinned to the authorized Loricca UAP artifact by byte length and SHA-256.
+- Contract preserves nulls, empty arrays, primitive types, nested objects, and array order. It does not impose sample-specific collection lengths as universal limits and does not claim semantic or game-version compatibility.
+- No raw UAP changes, no new folder/branch, no CI workflow, and no changes outside the existing TestAccount SJI task folder.
