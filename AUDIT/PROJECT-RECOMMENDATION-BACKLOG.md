@@ -737,3 +737,17 @@ This section is the current status overlay. Earlier entries are retained as hist
 7. Repository ruleset/permission audit.
 
 **Global status:** Samantha remains NOT OPERATIONAL. Synthetic tests, bounded manual acceptance, documentation, and CI evidence must not be conflated with live end-to-end operation.
+
+
+### REC-SJI-REPORT-001 — Standardize the 10-section Samantha player report
+
+- **Category:** SJI reporting / repeatability / data interpretation
+- **Priority:** P2
+- **Status:** IN_PROGRESS — documentation standard published to TestAccount; field/formula reconciliation and full golden-output acceptance remain open.
+- **Origin:** Project Owner authorization on 2026-12-07 following the agreed 10-section player report.
+- **Evidence:** TestAccount/SJI-staging/SJI-PLAYER-REPORT-STANDARD-001/ contains the report specification, template, field-mapping procedure, calculation rules, validation checklist, and project records. SJI staging README links to it as the default report standard.
+- **Recommendation:** Use this standard by default so the player need not restate report structure. Preserve exact SDK UAP values; distinguish SDK extraction from Samantha interpretation/calculation; validate all ten sections.
+- **Affected owner:** SJI; AUDIT tracks status and boundaries.
+- **Dependencies:** Reconcile exact field paths and formulas against the pinned TowerSDK source; establish a synthetic/golden-output report test; validate all ten sections against a fresh SDK execution.
+- **Next action:** Complete post-write verification, then conduct the field/formula and report-output validation without publishing new player data.
+- **Approval boundary:** Documentation scope authorized only. No SDK/parser/runtime/schema/CI implementation, no new branch, and no additional player-data publication is authorized by this item.
