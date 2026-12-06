@@ -225,3 +225,13 @@ Documentation only; no tests executed.
 | Production/end-to-end Samantha | NOT ESTABLISHED | No upload trigger or SDK handoff proven |
 
 The new probe is a bounded native Python JSON inspector, not a TowerSDK implementation. GitHub Actions remains CI only. See `SJI-CHATGPT-UPLOAD-RUNTIME-001/README.md`.
+
+
+## 2026-12-06 — Simplified direct TowerSDK-to-UAP flow
+
+- Project direction is simplified to: player uploads JSON → TowerSDK public reader/extractors run on that upload → actual SDK return values are the UAP → Samantha analyzes the UAP and returns findings/recommendations.
+- The UAP is not a second schema: preserve exact SDK field names, values, types, nulls, arrays, object nesting, and extractor boundaries. No rename/translation/crosswalk is part of this path.
+- Existing Python reader, `src/sji.js`, manifest, registry, and adapters remain legacy/staging assets; they are not alternate parsers for this flow.
+- Updated the existing SJI entry README and operational design in place. No new folder or branch created.
+- Runtime gate remains open: live ChatGPT upload → TowerSDK execution → Samantha handoff is not yet proven. GitHub Actions and prior local extraction evidence do not prove current-session integration.
+- No backend, REST API, server, database, object storage, or third runtime environment introduced.
