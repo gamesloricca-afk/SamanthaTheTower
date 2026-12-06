@@ -535,3 +535,123 @@ MyTower's individual lab tables include input-dependent outputs (lab speed, reli
 | 5 | 0.50 | 1.94B | 6.44B | 738.79B | 37.57M | 2 days, 3h, 38m | 7 days, 1h, 7m | 123 days, 6h, 7m | 324 | 1,096 | 16,478 |
 
 **Status:** PARTIAL — 5/20 rows visible. This does not count as a complete lab table.
+
+
+## Cross-source catalogue audit — MyTower, Tower Hub and TheTowerSDK 0.14.1 — 2026-12-06
+
+This section compares *catalogue identities and source coverage*. It does not convert SDK/Tower Hub rows into MyTower page observations.
+
+### Source counts are not interchangeable
+
+| Source | Source snapshot | Count | What the count means |
+|---|---|---:|---|
+| MyTower Lab EHP path / LabIndex.md | 2026-12-05 | 230 | Unique first-party discovery names (34 Analyzed + 196 Other before deduplication) |
+| TheTowerSDK hand-owned `LAB_CATALOG` | 0.14.1, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` | 230 | Named level-table definitions with level costs and durations |
+| TheTowerSDK generated research index | Same pinned commit | 260 slots | Save/research index slots; not 260 complete level tables |
+| Tower Hub Lab Calculator | v29 reference captured in TowerHub.md | 217 | Community calculator's listed labs; it explicitly identifies additional community-table data and its own coverage scope |
+| MyTower individual tables captured here | 2026-12-05 | 18 complete + 1 partial | Direct page evidence: 134 complete table rows plus Enemy Health Level Skip 5/20 rows |
+
+The SDK generated research index contains 260 indexed slots, including blank/unresolved identity rows; its slot count must not be described as 260 complete labs. The SDK's hand-owned level catalogue contains 230 named records. Its source comment says the research identity index and hand catalogue are different layers: stable save index/identity versus level cost/time data.
+
+### SDK level-catalogue category distribution
+
+The pinned SDK `LAB_CATALOG` has 230 named records across 15 category labels:
+
+| Bots | 10 |
+| Card Mastery | 32 |
+| Modules | 20 |
+| Battle Condition (Enemy/Spawn Buffs) | 4 |
+| Attack | 9 |
+| Perks | 9 |
+| Battle Condition (Enemy Ultimates) | 6 |
+| Main | 23 |
+| Ultimate Weapon | 39 |
+| Enemies | 31 |
+| Cards | 10 |
+| Utility | 12 |
+| Battle Condition (Durations/Reductions) | 4 |
+| Battle Condition (Resistances) | 5 |
+| Defense | 16 |
+
+This is a catalogue taxonomy, not a count of MyTower detail pages or a claim that each category is exposed as a separate MyTower navigation section.
+
+### Name-level comparison against MyTower's 230 discovery candidates
+
+A case-insensitive comparison after normalizing punctuation, spaces, apostrophes and hyphens yields:
+- 216 names in common.
+- 14 MyTower discovery names without an exact normalized SDK catalogue-name match.
+- 14 SDK catalogue names without an exact normalized MyTower discovery-name match.
+
+The unmatched sets are not proof of missing labs. They contain likely naming/alias differences, such as singular/plural, legacy display names, Ultimate Weapon shorthand, and a few potentially different records. They must be reconciled by stable research index/slug or individual source page rather than fuzzy name replacement.
+
+**MyTower-only unmatched discovery labels:**
+- Primary Module Bonus - Armor
+- Primary Module Bonus - Cannon
+- Primary Module Bonus - Generator
+- Primary Module Bonus - Core
+- Overcharge Enemy Attack
+- Presets
+- Missile Despawn Time
+- Missile Radius
+- Berserker Mastery
+- Basic's Ultimate
+- Fast's Ultimate
+- Boss's Ultimate
+- Tank's Ultimate
+- Protector's Ultimate
+
+**SDK-only unmatched catalogue labels:**
+- Primary Module Bonus - Armor is not present in this unmatched list after normalization only when exact source spelling is retained; check the SDK catalogue record and alias table before treating it as a distinct gap.
+- Basic
+- Fast
+- Boss
+- Tank
+- Protector
+- Card Presets
+- Missiles Despawn Time
+- Missiles Radius
+- Overcharge Enemy Damage
+- Ray Enemy Defense
+- Scatter Enemy Defense
+- Vampire Enemy Defense
+- Card Mastery
+- Berzerker Mastery
+
+The list above is a raw normalized-name diff. Several pairs are plausible aliases (for example, MyTower's "Berserker Mastery" vs SDK's "Berzerker Mastery", and MyTower's "Missile Despawn Time" vs SDK's "Missiles Despawn Time"). Do not count those as substantive catalogue gaps until the research index confirms identity. The four Primary Module Bonus labels also require exact recheck against the pinned catalog; a parser-level diff is not sufficient to infer absence.
+
+### SDK data-model rules relevant to MyTower reconciliation
+
+The pinned SDK lab catalogue explicitly defines:
+- `slug`: stable research/save lookup identity; use it rather than display text for joins.
+- `name`: player-facing display name.
+- `category`: catalogue grouping.
+- `base` and `value`: lab effect model; for linear labs the SDK describes value as `base + value × level`.
+- `levels[]`: per-level absolute coin cost and duration.
+- `cost`: absolute coins, not a pre-scaled B/T/q suffix. Formatting is a display concern.
+- `duration`: may use both `HH:MM:SS` and `Xd Yh Zm` strings; parse both forms rather than assuming a single format.
+
+The SDK source explicitly says this catalogue is hand-owned/front-end data and that there is no lab API to refresh it. It references the community Effective Paths sheet as a check for costs/times. This makes the pinned SDK catalogue useful as a third-party software dataset, but not independent official-game confirmation.
+
+### Formula and data-quality cautions
+
+1. MyTower page cost/time/gem columns depend on Lab Speed, relic bonus, lab discount, Gold Boxes and speedup state. SDK's neutral `LAB_CATALOG` cost/time rows should not be compared directly to modified MyTower output without matching those inputs.
+2. MyTower page output includes gems and remaining-to-max summaries; SDK's hand-owned level catalogue stores base coin cost and duration, not necessarily the same display-derived gem and cumulative fields.
+3. Tower Hub's 217-lab calculator count, SDK's 230 hand catalogue records, and MyTower's 230 discovery names have different inclusion rules. Equal counts do not establish identical coverage.
+4. The four Primary Module Bonus labs in SDK are version-labelled game 29.1.0, with levels 1–30; their costs are extreme and their durations are expressed in days. They are a distinct Modules category and should not be mixed with Assist Module Bonus/Substats labs.
+5. The 18 direct MyTower tables captured remain the only complete MyTower page tables documented here. The 211 outstanding discovery candidates remain outstanding until direct page tables are captured.
+
+### Audit disposition
+
+| Dimension | Result |
+|---|---|
+| SDK named level-table catalogue | **230/230 enumerated** |
+| SDK catalogue category distribution | **15 categories enumerated** |
+| MyTower discovery names | **230/230 retained in LabIndex.md** |
+| Normalized name intersection | **216/230** |
+| Name differences requiring identity resolution | **14 per side** |
+| Tower Hub Lab Calculator | **217 reference count; separate scope** |
+| MyTower complete page tables | **18** |
+| MyTower partial page tables | **1 (Enemy Health Level Skip 5/20)** |
+| MyTower remaining candidates | **211 without complete page tables** |
+
+**Disposition:** the SDK/Tower Hub comparison improves the lab discovery map, but it does not close the MyTower page-capture backlog. Do not mark Labs or LabIndex complete.
