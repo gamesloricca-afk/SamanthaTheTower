@@ -579,3 +579,25 @@ Sources:
 - https://mytower.app/workshop/upgrade/defense/Health%20Regen
 - https://mytower.app/workshop/upgrade/defense/Land%20Mine%20Damage
 - https://mytower.app/workshop/enhancement/defense/Health%20%2B
+
+
+## Audit continuation checkpoint — Labs, Bots, Vault, Paths and Tools — 2026-12-06
+
+The Workshop MyTower page-capture limitation no longer blocks work on other domains. This checkpoint records the latest source-separated status; it does not change the original route observations above.
+
+| Domain | MyTower evidence | External reference cross-check | Remaining gap |
+|---|---|---|---|
+| Labs / Masteries | 18 complete page tables (134 rows) + Enemy Health Level Skip partial 5/20; 230 discovery names | SDK runtime catalog 234 records (230 literal + 4 Primary Module Bonus); Tower Hub Lab Calculator 217 | 211 candidates still lack complete MyTower page tables; 10 MyTower-only and 14 SDK-only normalized names need identity reconciliation |
+| Bots | Golden and Thunder Standard complete; other 3 Standard pages inaccessible; Plus numeric tables 0/5 | Tower Hub and SDK five-Bot / Bot+ catalog cross-checked | Direct MyTower Standard/Plus detail tables remain incomplete |
+| Vault | Four direct node examples | Tower Hub v29.0.1 three trees: 116 nodes / 1,368 levels / 72,987 Keys; pinned SDK has an older/different two-tree model: 94 nodes / 160 cost slots / 5,305 summed Keys | Full MyTower node index absent; SDK and Tower Hub are not version-aligned |
+| Paths | Lab Damage, Lab EHP, Stone EHP and ILM+ indexed page observations | SDK generic greedy planner and separate eDamage/eHP models inspected | MyTower internal formulas and all path families are not independently validated |
+| Tools | Gem Calculator, Enemy Stats Advanced and Perk Monte Carlo input surfaces captured; UW tools Help-referenced | SDK calculator registry/runner architecture inspected | MyTower output schemas, formulas, RNG and edge-case behavior remain unverified |
+| Workshop | Indexed partial captures and external catalogues retained | Tower Hub/SDK references already expanded | Direct MyTower numeric reconciliation remains incomplete; no longer blocks other domains |
+
+### Current evidence policy
+
+- A page listed as inaccessible remains **not extracted**, not "route broken".
+- An SDK/Tower Hub catalogue may complete the reference side while MyTower direct-page capture remains partial.
+- Name-count equality does not establish identical coverage; join by stable IDs/slugs or page evidence.
+- Preserve source version, retrieval method, cost currency, input state and known conflicts.
+- No missing MyTower value has been filled from an external reference.
