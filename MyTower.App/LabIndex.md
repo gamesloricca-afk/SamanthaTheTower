@@ -289,3 +289,21 @@ These lab pages already have table data transcribed in [Labs.md](Labs.md):
 - Remaining candidates without a complete direct page table: **211**.
 - First-party discovery candidates in this index: **230 unique names**.
 - No TheTowerSDK, Tower Hub, Tower Companion, or other external source is used to fill this index or the MyTower tables.
+
+
+## Cross-source name reconciliation checkpoint — 2026-12-06
+
+The pinned TheTowerSDK 0.14.1 `LAB_CATALOG` contains 230 named level-table definitions across 15 categories. A normalized-name comparison with the 230 MyTower discovery names gives 216 common labels and 14 unmatched labels on each side. This is a *name-level* comparison only: it is not a page-availability check and not a proof that the unmatched labels represent 28 different labs.
+
+Likely spelling/alias differences include:
+- Berserker Mastery / Berzerker Mastery
+- Missile Despawn Time / Missiles Despawn Time
+- Missile Radius / Missiles Radius
+- Overcharge Enemy Attack / Overcharge Enemy Damage
+- MyTower's possessive Ultimate labels (Basic's Ultimate, Fast's Ultimate, etc.) versus SDK's shorter weapon labels
+
+The four Primary Module Bonus labels, Card Presets/Presets, Card Mastery and the three enemy-defense lab labels need stable-index/slug reconciliation before any names are merged. Keep both source strings unchanged.
+
+**Important:** Tower Hub's Lab Calculator count is 217, not 230. Its inclusion rules differ from both the MyTower discovery index and SDK's level catalogue. The three counts must remain source-labelled.
+
+**Capture status unchanged:** 18 complete MyTower tables, 1 partial table (Enemy Health Level Skip 5/20), and 211 candidate names without a complete direct table.
