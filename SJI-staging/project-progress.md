@@ -285,3 +285,11 @@ The new probe is a bounded native Python JSON inspector, not a TowerSDK implemen
 - [x] Clarified Global Presets as cross-category references whose indexes must be resolved against each category's own preset collection; do not substitute Global Preset metadata for underlying category contents.
 - [x] Added run-to-preset reconciliation and conditional recommendations by actual play condition; do not infer historical run configuration from current selection or assume one setup fits all situations.
 - Scope: update existing TestAccount/SJI-staging documentation only; no new folder/file/branch, no player JSON/UAP values committed.
+
+
+## 2026-12-06 — Authorized UAP template artifact
+- [x] One-time Project Owner authorization recorded.
+- [x] Existing Loricca UAP artifact verified by size, SHA-256, and Git blob SHA against the local prepared file.
+- [x] Existing SJI task and root staging records updated; no new file, folder, or branch.
+- [ ] Complete separate semantic review and derive a structural test contract from the immutable UAP.
+- [ ] Keep all other player-derived data private unless separately authorized.
