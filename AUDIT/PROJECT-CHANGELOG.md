@@ -777,3 +777,12 @@ Owner authorization received for README alignment across all seven branches and 
 - Added UO-11 golden-output acceptance criterion.
 - Documentation only; no non-AUDIT branch, code, schema, fixture, workflow, player JSON, canonical GKB, PR, merge, deployment, or runtime changed.
 - No implementation conformance or actual JSON re-read is claimed.
+
+
+## 2026-12-06 — AUDIT-REFRESH-001 — current-state reconciliation
+
+- Added `AUDIT/AUDIT-REFRESH-001-CURRENT-STATE-RECONCILIATION-2026-12-06.md`.
+- Updated central checkpoint, progress, decision log, and recommendation backlog to reflect current branch heads and the 319-commit TestAccount delta since the prior REC-INT-001 baseline.
+- Recorded current SJI synthetic probe/adapter/report evidence, bounded SDE manual comparative-only acceptance, pending SDE JavaScript compatibility harness, pending P8 end-to-end tests, and open MyTower data/source conflicts.
+- Kept all historical entries intact; new current dispositions explicitly supersede stale summaries without rewriting history.
+- AUDIT-only documentation changes. No non-AUDIT branch, code, schema, fixture, workflow, player data, canonical GKB data, PR, merge, or runtime changed. No tests/CI run.
