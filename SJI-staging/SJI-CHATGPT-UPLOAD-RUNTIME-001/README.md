@@ -14,7 +14,7 @@
 - Node.js imported public readSjiBrowserExport and passed the uploaded file as a Blob.
 - TowerSDK 0.14.1 returned successfully: 456 root fields; all seven extractors completed without exception.
 - The result object was retained in the active Python/Data Analyst session.
-- Bundle compatibility label: UNVERIFIED_GAME_VERSION.
+- SDK metadata includes `UNVERIFIED_GAME_VERSION`; this is provenance only and does not block analysis. The project does not require the player's game version to be known.
 
 This is direct evidence of SDK execution against the uploaded file in this session, not merely a JSON parse or GitHub CI result.
 
@@ -28,7 +28,7 @@ The existing run-sdk-extraction.mjs supports npm package mode and prebuilt brows
 - The successful path used the prebuilt browser bundle; the npm package was not installed.
 - The bundle and upload must be available in the active session. Temporary files and Python variables are not guaranteed to persist across sessions.
 - No automatic upload trigger or background hook has been established; Data Analyst execution must be invoked for the uploaded file.
-- Game-version semantic compatibility is unverified.
+- The game version is not a prerequisite. Treat the SDK result as the best available extraction unless a specific SDK/project-owner notice identifies a limitation.
 - GitHub remains source/docs/tests/CI only. No player save or UAP values are committed.
 - No backend, REST API, server, MCP server, database, object storage, or third runtime environment is introduced.
 
