@@ -19,3 +19,11 @@
 - Compatibility remains `UNVERIFIED_GAME_VERSION` for tuple 1/1301/35.
 - The player save was processed locally and was not uploaded to GitHub or committed.
 - No UAP manifest, version registry, parser, or files outside this task folder were modified.
+
+
+## 2026-12-06 — One-time authorized UAP test-case publication
+- Project Owner explicitly authorized publishing the complete Loricca TowerSDK extraction output as a one-time exception, limited to test-case retention and UAP-template creation.
+- Verified the existing repository artifact `Loricca-3dec2026-TowerSDK-UAP-0.14.1.json` against the locally prepared output: 579,502 bytes; SHA-256 `c3fb29663c7601a0186b68c81fcb59587e999f5be76afeb77b73d256651226ba`; Git blob SHA `6700c7b3a0ddaa1a466df49b4e66de4db296c9b8`. Both hashes match the local file.
+- Artifact contains the complete SDK UAP envelope, sdkRoot, and seven extractor outputs. Original source save JSON was not published.
+- This is a one-time, artifact-specific exception; it does not change the default privacy policy for other or future player data.
+- No new branch or folder; existing documentation only.
