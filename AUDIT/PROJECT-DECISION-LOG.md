@@ -574,3 +574,13 @@ The Project Owner explicitly authorized alignment of README documentation across
 - **Data integrity:** raw values/types remain preserved; source-formatted game suffix strings are not silently rewritten; no guessed units, scales, conversions, or labels.
 - **Architecture:** documentation only on AUDIT. No third runtime, no TestAccount/GKB/SJI/SDE writes, no parser/adapter/schema/fixture/workflow/player JSON/canonical GKB changes.
 - **Acceptance:** contract documentation does not prove implementation conformance. Add UO-11 golden-output validation and keep end-to-end reading/SDK handoff gates open.
+
+
+## 2026-12-06 — AUDIT-REFRESH-001 — Owner authorization and scope
+
+- **Decision:** The Owner instruction “Perbaiki branch AUDIT agar sesuai dengan kondisi sekarang” authorizes the bounded current-state reconciliation and documentation updates on branch `AUDIT`.
+- **Authorized scope:** create the AUDIT-REFRESH-001 report and update `PROJECT-CHECKPOINT.md`, `PROJECT-PROGRESS.md`, `PROJECT-CHANGELOG.md`, `PROJECT-DECISION-LOG.md`, and `PROJECT-RECOMMENDATION-BACKLOG.md`.
+- **Excluded:** all non-AUDIT branches; source code, schemas, fixtures, workflows, player JSON, canonical GKB data, permissions/rulesets, PR, merge, publishing, deployment, and runtime changes.
+- **Architecture:** retain ChatGPT + GitHub only. No server/backend/API/database/third runtime proposal is introduced.
+- **Validation boundary:** repository metadata, branch refs, document content, and compare results were inspected. No code tests or CI were executed in this task.
+- **Disposition:** documentation refresh authorized and executed within AUDIT only. Operational status remains NOT OPERATIONAL.
