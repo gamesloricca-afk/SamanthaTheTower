@@ -258,3 +258,11 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **Git blob SHA:** `6700c7b3a0ddaa1a466df49b4e66de4db296c9b8` (matches local Git blob hash).
 - **Authorization boundary:** This single Loricca artifact only, for test-case and UAP-template use. Original source save JSON not published. No blanket authorization for other player data.
 - **Open:** semantic compatibility review and structural template/test-contract derivation; do not infer semantic correctness from hash verification.
+
+
+## 2026-12-07 — SJI player report standard checkpoint
+- Task: SJI-PLAYER-REPORT-STANDARD-001.
+- Approved folder created: SJI-PLAYER-REPORT-STANDARD-001/ under existing TestAccount/SJI-staging.
+- Nine documentation files define the fixed report order, field-mapping procedure, template, calculation rules, validation gate, and project records.
+- SJI staging README now points to the standard as the default player-report format.
+- SDK extraction execution evidence remains specific to the recorded TowerSDK 0.14.1 Loricca upload/session; complete 10-section report regression acceptance remains pending.
