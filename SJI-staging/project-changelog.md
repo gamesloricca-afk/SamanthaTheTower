@@ -199,3 +199,14 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Kept UW+ unlock status independent. Removed the prior false-positive classification of CF/PS as inconsistent save data.
 - Updated existing SJI entry, operational design, upload-runtime, extraction, progress, and checkpoint documents in place.
 - Documentation-only change in existing TestAccount/SJI-staging files. No new folder/file/branch; no player JSON/UAP values committed.
+
+
+## 2026-12-06 — Account-specific run and full preset analysis standard
+
+- Expanded SJI operating rules to require account- and run-specific analysis of random UW perk outcomes. The random UW granted to one player/run must never be assumed for another player/run; actual selection/result evidence is required.
+- Clarified that perk availability, auto-pick order, and ban state do not alone prove the temporary UW granted. Unknown outcomes remain unknown.
+- Standardized the separation of permanent UW unlock, current-run activation, and UW+ unlock.
+- Expanded required preset analysis to every saved Cards, Workshop/Workshop+, Bots, Modules, and Guardian configuration, distinguishing saved, unlocked/usable, and selected/active states.
+- Required category-specific inspection, Global Preset reference resolution, run-to-preset reconciliation, and conditional comparisons/recommendations for farming, Tournament, and other player-specific situations.
+- Updated existing SJI README, operational design, upload-runtime, extraction, progress, checkpoint, and changelog documents in place.
+- No new folder/file/branch; no changes outside TestAccount/SJI-staging; no player JSON/UAP values committed.
