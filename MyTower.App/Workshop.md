@@ -1166,3 +1166,19 @@ All 48 base Workshop routes in the Attack, Defense, and Utility catalogue were a
 This records the result of the current direct retrieval attempt only. The 15/48 historical indexed MyTower route captures and their page-state samples remain preserved above; this pass does not invalidate them, but it also does not turn them into full level-by-level tables.
 
 **Combined direct retrieval result for this pass:** 66/66 routes attempted (48 base Workshop + 18 Enhancements); 62 returned `TIDAK DAPAT DIAKSES`, four returned only page shell/metadata without readable table content, and zero returned a usable numeric table. Reference-side SDK/Tower Hub data remains separate from MyTower evidence.
+
+## Tower Hub page snapshot reconciliation — 2026-12-07
+
+A direct open of the Tower Hub Enhancement page returned an older page snapshot marked **Last verified 2026-07-29**. That snapshot reports the older cap family: the standard enhancements cap at 400 levels / x5 (Land Mine Damage 400 / x25), Attack Speed 75 / x1.75, Orb Size 200 / x3, Coin Bonus and Cells/Kill Bonus 200 / x3, Free Upgrades 100 / x2, and Enemy Level Skips 60 / x1.6.
+
+The search-indexed Tower Hub content for the same canonical Enhancement page returned a later snapshot marked **Last verified 2026-11-01**, explicitly scoped to **v29.0.5**. That later table reports: twelve 600-level enhancements at x7 (Land Mine Damage x37), Attack Speed 100 / x2, Orb Size 250 / x3.5, Coin Bonus and Cells/Kill Bonus 300 / x4, Free Upgrades 150 / x2.5, and Enemy Level Skips 60 / x1.6.
+
+These are preserved as **dated source snapshots / VERSION_VARIANT**, not silently merged. The older July page has no explicit game-version label in the retrieved page body; the later November result explicitly says v29.0.5. The later table is therefore the version-scoped reference for v29.0.5, while the July snapshot remains historical evidence. Neither source is promoted to Samantha `VERIFIED`.
+
+The Tower Hub Workshop master page also returned a July 2026 page body on direct open, while its later search-indexed result reports an October 2026 verification date and v29 context. This reinforces the need to keep page verification date and applicable game version separate. The master page is a category/structure overview; it does not replace the per-upgrade cost schedules in the pinned SDK tables or the individual MyTower page tables.
+
+Source snapshots:
+- Tower Hub — Workshop Enhancement, direct-open page snapshot, last verified 2026-07-29: https://www.tower-hub.com/wiki/workshop/workshop-enhancement
+- Tower Hub — Workshop Enhancement, later indexed page snapshot, last verified 2026-11-01 and explicitly v29.0.5: https://www.tower-hub.com/wiki/workshop/workshop-enhancement
+- Tower Hub — Workshop Upgrades, direct-open page snapshot, last verified 2026-07-29: https://www.tower-hub.com/wiki/workshop/workshop-upgrades
+- Tower Hub — Workshop Upgrades, later indexed page snapshot, last verified 2026-10-28: https://www.tower-hub.com/wiki/workshop/workshop-upgrades
