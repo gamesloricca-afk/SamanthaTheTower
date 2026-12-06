@@ -125,3 +125,106 @@ These interactions are cross-references only. The current card detail samples do
 | 9 | 300 |
 
 Keep the Mastery table distinct from the ordinary Berserker card star values. The indexed page does not establish the duration of the post-Death-Defy window in this excerpt, so no duration is added here. This is MyTower page content, not independent game verification.
+
+
+## Full card catalogue cross-check — Tower Hub and TheTowerSDK 0.14.1 — 2026-12-06
+
+The reference catalogue is now enumerated independently of the MyTower detail-page sample. Sources:
+- Tower Hub Cards master page, last verified 2026-10-13: https://www.tower-hub.com/wiki/card
+- Tower Hub individual card pages (Critical Chance and Intro Sprint, both last verified 2026-11-01).
+- TheTowerSDK 0.14.1, pinned commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, file `src/data/cards/data.ts`.
+
+### Reference catalogue: 32 cards
+
+The table records SDK level-1 and level-7 values and SDK mastery labels; mastery stone costs are from Tower Hub's card master table. Values are raw displayed values; the unit/meaning is card-specific (percent, multiplier, duration, flat value). Do not compare raw numbers across different cards without their stat type.
+
+| Card | Rarity | SDK L1 | SDK L7 | SDK mastery label | Tower Hub mastery cost (stones) |
+|---|---|---:|---:|---|---:|
+| Damage | Common | 1.5 | 4 | Damage+ | 750 |
+| Attack Speed | Common | 1.25 | 2.15 | Attack Speed+ | 750 |
+| Health | Common | 1.5 | 4 | Health+ | 750 |
+| Health Regen | Common | 1.4 | 2.6 | Health Regen+ | 750 |
+| Range | Common | 1.15 | 1.45 | Damage / Meter | 750 |
+| Cash | Common | 1.2 | 2.4 | Elite Farming | 500 |
+| Coins | Common | 1.15 | 1.45 | Coins+ | 1,250 |
+| Slow Aura | Common | 13 | 31 | Slow Attack | 1,000 |
+| Critical Chance | Common | 5 | 11 | Slow Attack* | 750 |
+| Enemy Balance | Common | 1.3 | 1.9 | Elite Balance | 1,000 |
+| Extra Defense | Common | 5 | 11 | Extra Defense+ | 1,000 |
+| Fortress | Common | 1.3 | 2.2 | Fortress Walls | 750 |
+| Free Upgrades | Rare | 4 | 10 | Locked Upgrade | 500 |
+| Extra Orb | Rare | 0.3 | 0.9 | Coin Orb | 750 |
+| Plasma Cannon | Rare | 30 | 54 | Elite Cannon | 1,250 |
+| Critical Coin | Rare | 15 | 33 | Double Coins | 1,000 |
+| Wave Skip | Rare | 9 | 19 | Double Wave Skip | 1,000 |
+| Intro Sprint | Rare | 20 | 100 | Warp Speed | 1,250 |
+| Land Mine Stun | Rare | 1.4 | 3.8 | Flashbang | 1,000 |
+| Recovery Package Chance | Rare | 15 | 33 | Care Package | 1,000 |
+| Cells | Rare | 2 | 14 | Cells+ | 1,000 |
+| Death Ray | Epic | 2.3 | 4.9 | Enhanced Ray | 750 |
+| Energy Net | Epic | 2.5 | 4.3 | Electrified Net | 750 |
+| Super Tower | Epic | 2.5 | 5 | Ultimate Tower | 1,000 |
+| Second Wind | Epic | 10 | 40 | Angel Wings | 1,000 |
+| Demon Mode | Epic | 180 | 300 | Demon Revenge | 1,000 |
+| Energy Shield | Epic | 20 | 8 | Repel | 1,000 |
+| Wave Accelerator | Epic | 30 | 54 | Spawn Accelerator | 1,000 |
+| Berserker | Epic | 0.8 | 1.4 | Viking Funeral | 750 |
+| Ultimate Crit | Epic | 1 | 3 | Ultimate Crit+ | 750 |
+| Nuke | Epic | 25 | 100 | Radiation | 750 |
+| Area of Effect | Epic | 5 | 25 | Blast Zone | 1,000 |
+
+**Catalogue count:** 32 cards = 12 Common + 9 Rare + 11 Epic. The pinned SDK `CARD_TEMPLATES` count is 32 and its rarity grouping is derived from the templates. Tower Hub's master page also lists 32 cards and the same rarity counts. This closes the *reference catalogue* count, not MyTower's direct-page capture coverage.
+
+*SDK metadata anomaly:* the SDK `Critical Chance` card object labels `masteryName` as `Slow Attack`, the same label used by Slow Aura. However, the same object's mastery description says it increases Crit Chance, Super Crit Chance and Super Crit Factor; MyTower's Critical Chance page names the mastery **Super Critical Chance**, and Tower Hub's Critical Chance page confirms those three affected stats but does not show a mastery name in the captured text. Treat the SDK mastery label as a likely metadata naming defect, not as evidence that Critical Chance and Slow Aura share a mastery.
+
+### Shared card acquisition and slot economics
+
+| Item | Reconciled reference |
+|---|---:|
+| Card pull cost | 20 gems |
+| Copies to reach 7★ | 80 |
+| Gems represented by 80 pulls | 1,600 |
+| Star cumulative copies | 1, 3, 8, 16, 28, 48, 80 |
+| Star cumulative gems | 20, 60, 160, 320, 560, 960, 1,600 |
+| Rarity chance in SDK | Common 80%, Rare 17%, Epic 3% |
+| Gem-purchased slots | 22 |
+| Total cost for 22 slots | 58,400 gems |
+| Additional Harmony Vault slots | 6 |
+| Maximum slots including Vault | 28 |
+
+Tower Hub notes that maxed cards leave the draw pool; the 80/17/3 split is the base rarity chance, not a fixed per-card probability for every account state. The 1,600-gem figure is the value of 80 card pulls, not a guarantee that 1,600 gems will produce 80 copies of one selected card while other cards remain unmaxed.
+
+### MyTower sample vs reference status
+
+| MyTower page sample | Direct MyTower detail data in this file | SDK/Tower Hub comparison |
+|---|---|---|
+| Critical Chance | Star values 5–11; mastery effect values 1–10; mastery cost 750 stones | Card values and mastery effect values match SDK and Tower Hub. MyTower mastery name differs from SDK metadata label. |
+| Intro Sprint | Star values 20–100; mastery values x1.8–x18; copy/gem progression also recorded | Star and mastery values match SDK and Tower Hub. The recorded MyTower cumulative copy figures conflict from 2★ onward; see discrepancy below. |
+| Berserker | Effect description/cap and Viking Funeral mastery values 30–300 | Mastery values match SDK. Preserve ordinary card-star effect values separately from Mastery values. |
+| Health Regen | Common rarity; mastery name Health Regen+; 750-stone cost | SDK catalogue supports rarity, L1/L7 values and mastery label; full MyTower detail table remains a sample only. |
+| Land Mine Stun | Rare rarity; 40% stun chance; mastery Flashbang; 1,000-stone cost | SDK catalogue supports rarity, L1/L7 values and mastery label. |
+| Wave Accelerator | Epic rarity; L1–L7 values 30–54; mastery Spawn Accelerator values 110–200 | Values and mastery label match SDK catalogue. |
+
+### Explicit discrepancy: Intro Sprint copy progression
+
+The Intro Sprint subsection above currently records cumulative copies as **1, 4, 9, 17, 29, 49, 81** and cumulative gems as **20, 80, 180, 340, 580, 980, 1,620**. That sequence conflicts with:
+- MyTower's own Critical Chance progression recorded earlier in this file: **1, 3, 8, 16, 28, 48, 80**;
+- Tower Hub's card cost table: 1, 3, 8, 16, 28, 48, 80 copies and 20, 60, 160, 320, 560, 960, 1,600 gems;
+- SDK `CARD_MAX_COPIES = 80`.
+
+Therefore, do not silently reuse the Intro Sprint copy figures as the universal progression, and do not overwrite the historical MyTower transcription without a fresh source capture. The most likely explanations are a MyTower indexed extraction/transcription error or a route-specific display anomaly; the evidence currently does not decide which. The reference progression is 80 total copies / 1,600 gems.
+
+### Completeness and audit disposition
+
+| Audit dimension | Status |
+|---|---|
+| Tower Hub + SDK card catalogue | **32/32 reference entries cross-checked** |
+| Rarity distribution | **12/9/11 matches** |
+| SDK L1/L7 values and mastery labels | **32/32 extracted from pinned SDK templates** |
+| Tower Hub mastery stone costs | **32/32 transcribed from master table** |
+| MyTower direct card detail pages | **6 samples recorded; not a full route inventory** |
+| MyTower full card catalogue/index | **Still not recovered** |
+| All MyTower mastery pages and every level table | **Not complete** |
+| Card-copy discrepancy | **Open: Intro Sprint snapshot conflicts with 80-copy reference** |
+
+**Disposition:** the reference-side Card catalogue is complete for this pinned source comparison. The MyTower-only Cards audit remains partial. No unobserved MyTower page data have been filled from SDK or Tower Hub.
