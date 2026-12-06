@@ -79,7 +79,7 @@ No second UAP mapping, Python compatibility parser, legacy SJI parser, or hand-a
 - Samantha consumes the SDK output as account context.
 - Analyze only fields and relationships present in, or authoritatively defined by, the SDK output.
 - Base recommendations and decisions on the available UAP.
-- Explain when missing, null, partial, unknown, or unverified data limits a conclusion.
+- Explain when missing, null, partial, or unknown data limits a conclusion. Do not treat unknown game version as a blocker; accept SDK output and SDK-provided catalogs as the best available basis until a specific limitation notice is issued.
 - Keep player-specific account information separate from universal GKB knowledge.
 - The UAP is working context in the active conversation; this design does not create permanent storage or cross-session persistence.
 
@@ -111,7 +111,7 @@ Use the existing browser bundle and its readSjiBrowserExport(Blob) API or the up
 |---|---|
 | `SJI-BROWSER-TEST-003/browser-entry.mjs` | Reference for public TowerSDK reader and extractor imports |
 | `SJI-SDK-UPLOADED-JSON-EXTRACTION-001/` | Existing pinned SDK runner and record of a local uploaded-file extraction |
-| `SJI-CHATGPT-UPLOAD-RUNTIME-001/` | Evidence of ChatGPT file-inspection capability and current SDK runtime limitation |
+| `SJI-CHATGPT-UPLOAD-RUNTIME-001/` | Evidence of current-session Data Analyst → Node.js → TowerSDK execution; automatic upload trigger remains unestablished |
 | `src/sji.js`, manifest, schemas, registry | Legacy/staging parser and validator; not in the direct SDK-to-UAP path |
 | `SJI-PYTHON-PARSER-001/` | Partial compatibility reader; not an alternate source of SDK UAP |
 | GitHub Actions workflows | CI evidence only |
@@ -125,7 +125,7 @@ The simplified flow is operational only when all criteria are demonstrated:
 3. The public extractors run against the SDK reader's returned root.
 4. Their actual return values are handed to Samantha as UAP without field renaming or structural rewriting.
 5. Samantha can analyze those returned values and identify extraction limitations.
-6. The execution report identifies SDK version, input, extractor outcomes, and game-version compatibility status.
+6. The execution report identifies SDK version, input, extractor outcomes, and SDK metadata. The player's game version is not required.
 7. No player save is sent to GitHub or persisted outside the authorized active-conversation context.
 
 Synthetic tests, CI runs, and prior local extraction do not alone satisfy this end-to-end acceptance test.
