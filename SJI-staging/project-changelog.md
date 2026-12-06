@@ -163,3 +163,12 @@ Pending execution of the staging test suite. Do not mark this work verified unti
 - Reclassified Python parser, legacy SJI parser/validator, manifest, registry, and adapters as existing staging/reference assets rather than the direct UAP ingestion path.
 - Kept the live runtime gate explicit: ChatGPT upload-triggered SDK execution and UAP handoff remain unproven; no false operational-ready claim.
 - No new folder, branch, backend, API, database, storage, or player-save commit.
+
+
+## 2026-12-06 — Prepare and verify current Data Analyst SDK runtime
+
+- Updated existing run-sdk-extraction.mjs to support pinned npm package mode and prebuilt browser-bundle mode via --bundle; output is the SDK UAP envelope without extractor field remapping.
+- Updated existing extraction README with repeatable Data Analyst invocation instructions and current execution evidence.
+- Updated existing upload-runtime README, SJI operational design, root README, progress, and checkpoint to record the verified current-session Python → Node.js → TowerSDK route.
+- Verified Node.js 22.16.0 executed TowerSDK 0.14.1 against uploaded Loricca-3dec2026.JSON (552,610 bytes): 456 root fields, seven extractors, no exceptions; game-version compatibility remains unverified.
+- No new folder/file/branch; no player JSON committed; no backend/API/server/database/storage/third runtime environment added.
