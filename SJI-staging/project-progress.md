@@ -254,3 +254,14 @@ The new probe is a bounded native Python JSON inspector, not a TowerSDK implemen
 - `UNVERIFIED_GAME_VERSION` remains provenance metadata only; it does not block analysis or interpretation.
 - Preserve the exact SDK UAP. Apply SDK catalog names only in the separate analysis/display layer; never rewrite indices or raw values in the UAP.
 - Detailed account interpretation of Loricca-3dec2026.JSON is being delivered in the current analysis response; personal JSON/UAP values remain out of GitHub.
+
+## 2026-12-06 — Preset-aware interpretation and extended domain analysis
+
+- [x] Added mandatory preset-aware interpretation rules for Cards, Workshop/Workshop+, Bots, Modules, and Guardian.
+- [x] Documented that players maintain multiple configurations (at least two where available) for different play conditions such as farming and Tournament.
+- [x] Required inspection of all saved presets and Global Presets; numeric preset indexes must be resolved independently for each category.
+- [x] Clarified player-facing language: describe game features directly; do not burden players with implementation provenance such as 'according to the SDK'.
+- [x] Executed a read-only interpretation pass over Loricca's root save fields and existing seven extractor outputs, including Ultimate Weapons/UW+, Modules and their effect catalog, Guardian, Bots, and preset collections.
+- [ ] Complete deeper comparison of every populated preset and cross-category Global Preset combination before build recommendations.
+- [ ] Validate all remaining Guardian chip-level semantics and Bot upgrade-slot labels before presenting uncertain numeric arrays as named effects.
+- Player save/UAP values remain outside GitHub; documentation changes only in existing files; no new folder/branch.
