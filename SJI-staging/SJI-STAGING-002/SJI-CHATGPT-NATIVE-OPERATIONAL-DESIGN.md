@@ -113,15 +113,19 @@ Recommendations must be conditional on actual account unlocks, saved contents, s
 
 Never use a successful GitHub Actions fixture run as evidence that the current ChatGPT upload was processed. GitHub Actions remains CI only.
 
-## 4A. Ultimate Weapon status interpretation
+## 4A. Account-specific random UW and run activation
 
-Permanent unlock and current-run activation are separate states:
+Random UW outcomes are **account-specific and run-specific**. Never assume that two players, or two different runs by the same player, receive the same random UW.
 
-- `ultimateWeaponUnlocked = false`: the UW is not permanently unlocked.
-- `ultimateWeaponOn = true`: the UW is active in the current run; this can occur when the player obtains a temporary random UW from the **Unlock a Random Ultimate Weapon** perk.
-- UW+ unlock status is a separate dimension and must not be inferred from either base-UW flag.
+- Inspect the perk information for the account and the particular run under analysis.
+- Distinguish a perk being available, appearing in an auto-pick order, being banned, and being actually selected. Only claim a temporary UW when the run evidence supports it.
+- The **Unlock a Random Ultimate Weapon** perk can grant temporary access to a UW that is not permanently unlocked.
+- `ultimateWeaponUnlocked` describes permanent unlock; `ultimateWeaponOn` may describe current-run activation. A false permanent-unlock flag together with true run activation is valid when the random-UW perk granted that UW.
+- Keep UW+ unlock as a third, independent status.
+- If the exact random UW granted in a run is not established, report it as unknown. Do not infer it from another account, run, or generic perk order.
+- Analyze run performance using only the temporary UW/perks actually evidenced for that run, while keeping permanent progression separate.
 
-**Owner clarification applied to the Loricca run:** Chrono Field (CF) and Poison Swamp (PS) were active during the run because the random-UW perk granted them, even though both remain permanently locked. This is a valid gameplay state, not a save-data inconsistency. Samantha must preserve both facts in analysis and must not label CF/PS as permanently unlocked.
+**Owner-confirmed example:** CF and PS were active in the inspected Loricca run because the random-UW perk granted them. This explains that account/run's state; it is not a universal assumption about other accounts or runs.
 
 ## 5. Runtime and architecture constraints
 
