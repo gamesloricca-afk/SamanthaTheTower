@@ -1,50 +1,51 @@
 # SJI-SDK-UPLOADED-JSON-EXTRACTION-001
 
-**Status:** SDK extraction completed; game-version semantic compatibility review pending.  
-**Branch:** TestAccount  
-**SDK:** thetowersdk 0.14.1  
-**Input:** Project attachment `Loricca-3dec2026.JSON`
+**Status:** TowerSDK 0.14.1 executed successfully in the current ChatGPT Data Analyst runtime; semantic game-version compatibility remains unverified.
+**Branch:** TestAccount
+**Input:** Loricca-3dec2026.JSON
 
-## Objective
+## Current runtime result — 2026-12-06
 
-Run the published TowerSDK JSON reader and seven public save extractors against the Project Owner's uploaded JSON, without copying the save into GitHub or changing the UAP manifest.
+The current Data Analyst Python runtime exposed Node.js, allowing the existing prebuilt browser ESM bundle to execute directly without installing the npm package.
 
-## Scope
+- Python 3.13.5; Node.js 22.16.0.
+- SDK bundle: SJI-TowerSDK-browser-bundle-0.14.1.zip.
+- SDK 0.14.1, source commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+- Input: 552,610 bytes.
+- SDK reader completed; normalized root has 456 fields.
+- Workshop, Modules, Cards, Labs, Perks, Relics, and Battle History all returned without exception.
+- Compatibility: UNVERIFIED_GAME_VERSION.
 
-1. Read the supplied JSON bytes locally.
-2. Call the SDK JSON reader.
-3. Call the public extractors: Workshop, Modules, Cards, Labs, Perks, Relics, and Battle History.
-4. Preserve actual SDK return values and failures.
-5. Record the export tuple and report compatibility as unverified unless supported by direct SDK evidence.
+The successful execution used the bundle public readSjiBrowserExport(Blob) API. The returned UAP object was retained in the active Data Analyst execution context. Only aggregate metadata is recorded here; no account values or raw save data are committed.
 
-## Actual execution
+## Repeatable runner
 
-The run used the already-built browser ESM bundle from the existing GitHub Actions artifact `SJI-TowerSDK-browser-bundle-0.14.1`, because installing the npm package in this environment timed out. The bundle exposes the public `readSjiBrowserExport(File/Blob)` function, which invokes the pinned SDK JSON reader and all seven extractors.
+The existing run-sdk-extraction.mjs supports both the pinned npm package and the prebuilt browser bundle.
 
-- Input size: 552,610 bytes.
-- Runtime: Node.js v22.16.0.
-- SDK: 0.14.1, source commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
-- Root: 456 fields.
-- Version tuple: 1 / 1301 / 35.
-- Extractors: all seven returned; no thrown errors.
-- Counts: Workshop 48 + 18 stats; Modules 190 inventory / 8 slots; Cards 40 definitions / 16 equipped; Labs 260 research / 5 active queue entries; Perks 8 banned indices / 34 auto-pick entries; Relics 350 records / 224 unlocked; Battle History 14 records.
-- SDK compatibility label: `UNVERIFIED_GAME_VERSION`.
+Bundle mode:
 
-See `project-progress.md` and `project-checkpoint.md` for detailed output summaries and pending review items.
+    node run-sdk-extraction.mjs --bundle /absolute/path/sji-towersdk-browser.mjs /absolute/path/tool_export.json
 
-## Run with npm package (when registry access is available)
+Package mode:
 
-```sh
-npm install --ignore-scripts --no-audit --no-fund
-node run-sdk-extraction.mjs /absolute/path/to/tool_export.json
-```
+    npm install --ignore-scripts --no-audit --no-fund
+    node run-sdk-extraction.mjs /absolute/path/tool_export.json
 
-The local runner writes the SDK extraction report to stdout and, optionally, to a local report file. It does not upload the player save or report to GitHub. The report contains player save data and must be handled as private.
+An optional final argument writes the UAP JSON locally. Treat it as private player data; never upload it to GitHub, CI, fixtures, or project artifacts.
 
-## Explicit non-goals
+## UAP contract
 
-- No new branch.
-- No changes outside this folder.
-- No changes to UAP schemas, version registry, manifests, or existing parser.
-- No uploading the player's JSON to GitHub Actions or repository fixtures.
-- No claim of game-version compatibility merely because extraction succeeded.
+The UAP envelope contains sdk, source, compatibilityStatus, sourceAuthority, sdkRoot, and extracts. Seven extractor return values are preserved as returned. Do not rename, translate, flatten, replace nulls, or invent missing values. The envelope metadata is provenance; sdkRoot and extracts contain the SDK result data.
+
+## Data Analyst invocation
+
+When the uploaded bundle ZIP and player JSON are available in Data Analyst, extract only sji-towersdk-browser.mjs to a temporary directory, invoke Node.js with the existing runner in --bundle mode (or call readSjiBrowserExport(new Blob([bytes])) directly), retain the returned object in the active analysis session, and pass it to Samantha's analysis. Do not print the full UAP unless required.
+
+Temporary files and Python variables do not persist automatically into a new session. The bundle and uploaded JSON must be available to that session.
+
+## Failure and privacy
+
+- Bundle/API mismatch or SDK exception: stop and report failure; do not silently substitute another parser.
+- Do not send player JSON or UAP to GitHub, CI, workflow artifacts, or GKB.
+- No backend, API, Samantha server, database, object storage, or third execution environment is introduced.
+- No new branch or folder is required.
