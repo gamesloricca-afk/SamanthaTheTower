@@ -198,3 +198,15 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - **Runtime status:** live ChatGPT upload-triggered TowerSDK execution and handoff remain NOT PROVEN. Use `BLOCKED_SDK_RUNTIME_UNAVAILABLE` if no supported runtime is available. CI fixture runs and prior local extraction do not establish live integration.
 - **Files updated in place:** `SJI-staging/README.md` and `SJI-staging/SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md`.
 - No new folder/branch and no player JSON committed.
+
+
+## 2026-12-06 — Runtime checkpoint: current-session TowerSDK execution passed
+
+- Python 3.13.5; Node.js 22.16.0; TowerSDK 0.14.1 browser bundle.
+- Uploaded input Loricca-3dec2026.JSON: 552,610 bytes.
+- Public readSjiBrowserExport(Blob) completed; 456 root fields; seven extractors completed without exception.
+- SDK result object retained in the active Data Analyst execution context; no field mapping or Python parser substitution.
+- Compatibility: UNVERIFIED_GAME_VERSION.
+- Existing run-sdk-extraction.mjs supports --bundle <bundle.mjs> <save.json> and pinned npm package mode.
+- Remaining: no automatic upload trigger; runtime/bundle availability in future sessions is not guaranteed. Re-run in the active Data Analyst session for each new uploaded file.
+- No account values or player JSON committed to GitHub.
