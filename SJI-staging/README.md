@@ -13,7 +13,7 @@
 - **Input:** the JSON file uploaded by the player in the active ChatGPT conversation.
 - **Reader/extractor:** pinned TowerSDK public API. Do not silently substitute Python, native JSON parsing, `src/sji.js`, or a hand-written parser and call it SDK output.
 - **UAP:** the actual TowerSDK return value. Preserve its property names, values, types, nulls, arrays, object nesting, and extractor boundaries. Do not rename, translate, normalize, or invent fields.
-- **Samantha:** consume the SDK output as the account context, analyze only what the output supports, and explain missing, partial, warning, or unverified data.
+- **Samantha:** consume the SDK output as the account context, analyze what the output supports, and explain missing, partial, warning, or unknown data. Use SDK-provided catalogs/lookups as a separate interpretation layer when available; do not rewrite the UAP.
 - **Output:** analysis and recommendations grounded in the available UAP, with material limitations stated.
 
 ## Runtime truth and execution gate
@@ -41,7 +41,7 @@ If SDK execution is blocked or fails, do not substitute another parser while pre
 |---|---|
 | `SJI-SDK-UPLOADED-JSON-EXTRACTION-001/` | Existing pinned TowerSDK extraction runner and record of the uploaded-save extraction |
 | `SJI-BROWSER-TEST-003/` | Existing public browser API import and synthetic browser tests |
-| `SJI-CHATGPT-UPLOAD-RUNTIME-001/` | Evidence about ChatGPT file inspection and the currently blocked SDK runtime |
+| `SJI-CHATGPT-UPLOAD-RUNTIME-001/` | Evidence of current-session Data Analyst → Node.js → TowerSDK execution; automatic upload trigger remains unestablished |
 | `SJI-STAGING-002/` | Operational design and historical CI evidence |
 | `src/sji.js`, schemas, version registry | Legacy/staging parser and validation work; not the primary UAP path in the simplified flow |
 | `SJI-PYTHON-PARSER-001/` | Partial compatibility reader; not a substitute for TowerSDK |
