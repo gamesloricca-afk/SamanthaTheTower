@@ -31,7 +31,7 @@ If SDK execution is blocked or fails, do not substitute another parser while pre
 3. Preserve `null`, `false`, zero, empty strings, and empty arrays.
 4. Keep extractor results separate by their actual SDK API names.
 5. Do not infer game meaning from enum/index values without SDK-supported definitions.
-6. Mark SDK/game-version compatibility as unverified unless direct evidence establishes it.
+6. Do not require the player or Samantha to know the game version. Treat the SDK's successful output as the best available extraction/interpretation unless the SDK or project owner issues a specific limitation notice. A technical compatibility label may be retained as provenance, but it is not an analysis gate.
 7. Keep player account data in the active conversation context only; do not commit it to GitHub, fixtures, CI logs, artifacts, or GKB.
 8. Do not claim permanent or cross-session storage.
 
@@ -56,7 +56,7 @@ If SDK execution is blocked or fails, do not substitute another parser while pre
 
 ## Current readiness
 
-**Current-session Data Analyst → Node.js → TowerSDK execution is verified; automatic upload trigger and future-session availability are not guaranteed.**
+**Current-session Data Analyst → Node.js → TowerSDK execution is verified; automatic upload trigger and future-session availability are not guaranteed. Game-version knowledge is not a prerequisite for analysis.**
 
 The current session successfully ran the existing TowerSDK 0.14.1 browser bundle through Node.js 22.16.0 against the uploaded JSON. This is direct current-session execution evidence, not an automatic upload hook or a guarantee for future sessions. See [the operational design](SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md), [upload runtime probe](SJI-CHATGPT-UPLOAD-RUNTIME-001/README.md), and [SDK extraction record](SJI-SDK-UPLOADED-JSON-EXTRACTION-001/README.md).
 
