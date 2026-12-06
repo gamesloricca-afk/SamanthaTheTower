@@ -1060,3 +1060,15 @@ Owner authorization received for README alignment across all seven branches and 
 - Added UO-11 golden-output acceptance criterion. No parser/adapter implementation was changed or claimed conformant.
 - **Status:** AUDIT documentation contract recorded; implementation and actual JSON-to-UAP output conformance not verified.
 - **Next:** before re-reading the player JSON, run a non-sensitive/synthetic golden-output check against the contract; then perform the authorized actual JSON read once and report conformance gaps.
+
+
+## 2026-12-06 — AUDIT-REFRESH-001 — current-state reconciliation
+
+- Re-read current `AUDIT/MasterPrompt.md` (blob `de1bce65266864127f454c1c0badcb497d985dc9`) and refreshed all seven official branch HEADs.
+- Pre-write AUDIT HEAD: `a3ac1fc8dd3c5be656483d2196422235cbc24c02`. TestAccount current HEAD: `9b1948721f349fbf32aefab5024b86edd84ce4f4`.
+- TestAccount comparison from prior recorded REC-INT-001 baseline `8b700a6d8d81bc5d3ad477015827c725269f8ce7`: 319 commits ahead / 0 behind. New work includes MyTower domain documentation, SJI upload probe and Labs/Workshop staging, plus SDE native acceptance and evaluator-compatibility staging.
+- Refreshed current dispositions: SJI has bounded synthetic file-probe and Labs/Workshop adapter/report evidence, but actual uploaded attachment handoff and full account reconstruction remain unverified; SDE has a bounded manual synthetic comparative-only PASS, but JavaScript evaluator parity and economic affordability remain unverified; P8 acceptance plan exists but execution remains pending; MyTower catalogue/source conflicts remain open.
+- Created `AUDIT/AUDIT-REFRESH-001-CURRENT-STATE-RECONCILIATION-2026-12-06.md` with evidence classes, exact refs, boundaries, and next work.
+- No non-AUDIT branch, code, schema, fixture, workflow, player JSON, canonical GKB data, PR, merge, or runtime changed. No test/CI was executed in this task.
+- **Status:** AUDIT documentation refresh complete; P5/P6/P7/P8 and MyTower work remain open as individually stated. Samantha remains NOT OPERATIONAL.
+- **Next:** UO-11 synthetic golden-output validation; then reconcile SJI and SDE staging evidence and execute P8 scenarios.
