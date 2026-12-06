@@ -30,3 +30,13 @@
 This is now a real SDK execution against the uploaded save, not a fixture test or basic JSON parse. The SDK wrapper itself explicitly reports game-version compatibility as unverified. A successful extraction proves the reader and seven extractors returned values; it does not prove that every decoded value is semantically correct for game version 1301 / data version 35.
 
 The uploaded player save was read locally. It was not copied into the repository, uploaded to GitHub Actions, or committed. No UAP manifest, version registry, existing parser, or other project component was modified.
+
+
+## 2026-12-06 — One-time authorized UAP publication verified
+- [x] Received explicit Project Owner authorization for this single Loricca UAP artifact as a test case and UAP template.
+- [x] Confirmed the artifact exists in the existing TestAccount SJI extraction folder.
+- [x] Verified exact size (579,502 bytes), SHA-256, and Git blob SHA against the locally prepared file.
+- [x] Confirmed scope: complete SDK UAP only; original source save JSON not included.
+- [x] Recorded the one-time exception and continuing privacy boundary in the existing project records.
+- [ ] Conduct a separate semantic review of the extracted data against SDK behavior; hash identity alone does not prove semantic correctness.
+- [ ] Use this artifact to derive a structural UAP template/test contract without modifying the raw UAP.
