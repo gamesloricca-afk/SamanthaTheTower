@@ -310,3 +310,70 @@ Sources:
 ## Clarification: not-ranked is not zero-value
 
 The Lab EHP page's "not ranked (no modeled EHP effect)" label means the candidate is outside the defensive objective as modelled by that page. It must not be translated into "useless", "no effect in game", or "zero value" for damage/economy objectives. Likewise, "not analyzed" and "locked" are separate page states.
+
+
+## TheTowerSDK Effective Paths implementation cross-check — 0.14.1 — 2026-12-06
+
+The pinned SDK implementation was inspected in:
+- `src/mechanics/effective-paths/planner.ts`
+- `src/mechanics/effective-paths/edamage-plan.ts`
+- `src/mechanics/effective-paths/edamage-model.ts`
+- `src/mechanics/effective-paths/ehp-plan.ts`
+- `src/mechanics/effective-paths/path-display.ts`
+
+These files implement a port of the community Effective Paths workbook. They are useful for understanding a related optimization model, but they are **not MyTower's source code** and do not prove that MyTower uses identical internals.
+
+### Planner algorithm comparison
+
+| Dimension | MyTower Lab Damage Path (indexed page evidence) | TheTowerSDK Effective Paths planner |
+|---|---|---|
+| Candidate evaluation | Tries enabled upgrade candidates from the current simulated build | Evaluates each eligible next level against current levels |
+| Gain | Damage gain or estimated waves gained when enemy stats enabled | Difference between candidate evaluation and current whole-model value; some candidates can use a relative-gain override |
+| Cost | Research time or gems; coins can act as an eligibility cap | Variant-specific cost function: time, coins, stones or other supported currency |
+| Ranking | Page states gain / cost | Default score gain / denominator; optional relative-gain ranking and ranking-cost override |
+| Iteration | Applies best next step and repeats | Applies best score, then re-evaluates the settled state |
+| Stopping | No positive gain or configured run limit | No valid candidate, requested step limit, or all upgrades capped |
+| Optimality | Explicitly described as greedy/local, not a whole-budget optimum | Explicitly described as greedy and not globally optimal |
+
+The two descriptions share a greedy next-step structure. That does not prove equivalence of their candidate lists, input state, evaluation formula, costs, tie-breaking, or final recommendation.
+
+SDK planner details worth preserving:
+- It uses an explicit `evaluate` and `cost` function; the generic planner does not itself define what eHP/eDamage/eEcon means.
+- It can reject candidates as capped, unavailable/withdrawn, unpriced or unevaluable, and can report skip reasons.
+- Its default tie behavior keeps the earliest candidate unless a later score is strictly greater (with optional soft tie margin).
+- It recomputes the settled whole-model value after purchase instead of carrying forward a candidate's priced estimate. This matters when a candidate evaluation uses a special shadow/override.
+- A missing or non-finite score is treated as unevaluable; it should not silently become a free/zero-cost candidate.
+
+### SDK eDamage model is a separate workbook model
+
+The SDK's documented eDamage composition is:
+
+`eDamage = Base × (Crit × BulletDmgMulti × Spotlight + UWs × UWCrit) × Slow`
+
+The source explicitly explains:
+- Bullet damage and Ultimate Weapon damage are added as separate damage sources, not multiplied together.
+- Spotlight coverage multiplies the bullet component, not the UW component.
+- Slow scales the combined result.
+- The effective-damage model includes module main/assist stats, substats, unique effects, cards, perks, Dissonance, Workshop Enhancements, Vault key levels, and weapon-specific calculations.
+
+MyTower's Lab Damage Path page describes its own selected-source evaluation windows (Chain Lightning DPS, Smart Missiles over a configured enemy window, ILM burst, Poison Swamp ticks) and can optionally compare damage to enemy health at an end wave. Do not substitute the SDK's full workbook eDamage composition for MyTower's selected-UW Lab Damage objective. They answer related but different questions.
+
+### SDK eHP path scope
+
+The SDK's `ehp-plan.ts` uses a shared planner and a separate `computeEffectiveHealth` model. Its variants determine eligible upgrades and whether cost means lab time, lab coins or stones. This supports the general separation between:
+- the objective function (what state is valued),
+- candidate eligibility and unlock requirements,
+- the cost/currency model,
+- the greedy planner that chooses the next step.
+
+It does not validate every MyTower EHP value, ranking or not-ranked state. MyTower's direct EHP page observations remain the evidence for MyTower's UI and stated model scope.
+
+### Reconciliation rules
+
+1. Compare MyTower and SDK only after aligning save/build state, selected objective, tier, run mode, target, enemy stats, perks, module/substats, Vault, Workshop, unlocks and currency.
+2. Compare a single candidate's before/after value and its exact cost before comparing a multi-step path. Greedy paths can diverge after the first differing pick.
+3. Preserve MyTower's own warnings: peak/end-of-run heuristic, assumptions about always-active Masteries/Amplifying Strike, and uptime/coverage estimates for recurring effects.
+4. Do not describe a greedy output as globally optimal or as guaranteed in-run performance.
+5. Keep MyTower's not-ranked/locked/not-analyzed states distinct from zero gain.
+
+**Disposition:** the SDK cross-check confirms a similar greedy planner architecture but not identical implementation. MyTower's Path page snapshots remain the primary evidence for MyTower behavior; SDK formula code is a separate, version-pinned comparison source.
