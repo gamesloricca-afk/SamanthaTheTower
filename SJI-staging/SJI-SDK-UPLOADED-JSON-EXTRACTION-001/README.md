@@ -14,7 +14,7 @@ The current Data Analyst Python runtime exposed Node.js, allowing the existing p
 - Input: 552,610 bytes.
 - SDK reader completed; normalized root has 456 fields.
 - Workshop, Modules, Cards, Labs, Perks, Relics, and Battle History all returned without exception.
-- Compatibility: UNVERIFIED_GAME_VERSION.
+- SDK metadata: `UNVERIFIED_GAME_VERSION`. Retain this label as provenance only; it is not a gate. The project does not require knowing the player's game version and accepts the SDK output as the best available result unless a specific limitation notice is issued.
 
 The successful execution used the bundle public readSjiBrowserExport(Blob) API. The returned UAP object was retained in the active Data Analyst execution context. Only aggregate metadata is recorded here; no account values or raw save data are committed.
 
