@@ -405,7 +405,7 @@ The earlier indexed MyTower captures for ordinary Chrono Field and Poison Swamp 
 | Smart Missiles | 39,177 | 39,177 | 12,650 | 12,650 | Aggregate match |
 | Chain Lightning | 18,375 | 18,375 | 12,650 | 12,650 | Aggregate match |
 
-Tower Hub values in this comparison are the newer indexed page snapshots marked v29.0.5 / last verified 2026-11-01, not the older opened-HTML snapshots marked 2026-07-29. The older HTML snapshots remain historically preserved elsewhere in this document. Current indexed Tower Hub and SDK agree at aggregate level for eight ordinary UWs and all nine UW+ tracks. Inner Land Mines remains the sole ordinary aggregate conflict: Tower Hub 23,032 versus SDK 23,042. Do not overwrite either source.
+Tower Hub values in this comparison are the newer indexed page snapshots dated 2026-11-01. The v29.0.5 label is retained only where the relevant page/table explicitly states it; the date alone is not used to infer a game version. These are distinct from older opened-HTML snapshots dated 2026-07-29. The older HTML snapshots remain historically preserved elsewhere in this document. Current indexed Tower Hub and SDK agree at aggregate level for eight ordinary UWs and all nine UW+ tracks. Inner Land Mines remains the sole ordinary aggregate conflict: Tower Hub 23,032 versus SDK 23,042. Do not overwrite either source.
 
 ### Spotlight
 
