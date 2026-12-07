@@ -506,3 +506,12 @@ A site-restricted search retry for 10 P1 names surfaced only the Lab EHP discove
 ## Labs SDK identity-only exceptions — 2026-12-07
 
 The four SDK identity-only candidates are now named explicitly in Labs.md and the crosswalk: Overcharge Exponent Reducer, Commander Radius, Saboteur Attack Speed and Global Presets. The SDK research index has identity/cap data but no per-level cost/time arrays for them. Presets/Card Presets and Overcharge Enemy Attack/Damage remain separate identity/subject review cases; no values or equivalences were inferred.
+
+
+## Workshop SDK reference arrays completed — 2026-12-07
+
+The folder now stores exact pinned TheTowerSDK 0.14.1 copies of the complete base Workshop table data (48 tables, 31,155 level-indexed rows) and all 18 Workshop Enhancement price arrays (8,360 level costs):
+- [SDK-Workshop-Catalog-0.14.1.json](SDK-Workshop-Catalog-0.14.1.json)
+- [SDK-Workshop-Enhancement-Costs-0.14.1.json](SDK-Workshop-Enhancement-Costs-0.14.1.json)
+
+These are external SDK reference artifacts, not MyTower captures. See [Workshop.md](Workshop.md) for source blobs, array indexing, the 47-runtime + raw-only Death Defy distinction, and the limits on treating SDK values as game verification.
