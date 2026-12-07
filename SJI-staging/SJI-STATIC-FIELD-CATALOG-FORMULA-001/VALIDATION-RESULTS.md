@@ -1,6 +1,6 @@
 # Validation Results
 
-**Status:** Static reconciliation artifact completed with open mappings preserved  
+**Status:** Static reconciliation complete with open mappings preserved  
 **Live test:** Deferred by owner; not executed
 
 ## Static source checks
@@ -18,14 +18,20 @@
 | Assist substat formula and independent caps | PASS | `mechanics/effective-paths/assist-efficiency.ts`. |
 | UW target-specific formulas | PASS | `mechanics/effective-paths/ultimate-weapons.ts`. |
 | Workshop name/scale caveats | PASS | `mechanics/effective-paths/workshop-values.ts`. |
-| Ten-section source completeness | PARTIAL | Six-plus specific gaps remain listed in FIELD-CATALOG-RECONCILIATION.md. |
+| Ten-section source completeness | PARTIAL | Specific gaps remain listed in FIELD-CATALOG-RECONCILIATION.md. |
 | Full Core→UW and module→Workshop formula coverage | OPEN | Source inspection establishes examples and caveats, not complete target mapping. |
-| Tournament rank/league source mapping | OPEN | Relevant tournament-specific source/catalog was not fully reconciled. |
+| Tournament rank/league source mapping | OPEN | Tournament-specific source/catalog not fully reconciled. |
 
-## Synthetic report cases
-- 10/10 cases authored with expected safe behavior.
-- These are acceptance expectations, not executed SDK tests.
-- No player JSON was loaded and no SDK function was invoked in this task.
+## Synthetic report-case structural validation
+**<badge>6/6 PASS</badge>** Static assertions were executed against SYNTHETIC-REPORT-CASES.md:
+1. Exactly ten case rows exist.
+2. Case IDs are unique.
+3. IDs are ordered SR-01 through SR-10.
+4. Every case row has the expected table-column structure.
+5. Every case contains a non-empty expected-behavior statement.
+6. Negative assertions explicitly cover inference and false SDK-execution claims.
+
+This verifies the synthetic test registry's structure and coverage only. It does not execute the SDK, render a full ten-section report, or validate live account output.
 
 ## Explicitly not established
 - No current save SDK execution.
@@ -36,4 +42,4 @@
 - Samantha remains **NOT OPERATIONAL**.
 
 ## Completion interpretation
-This task is complete as a static reconciliation pass, not as complete report implementation or operational validation. Open mapping items remain backlog work.
+This task is complete as a static source reconciliation and synthetic-case registry check, not as complete report implementation or operational validation. Open mapping items remain backlog work.
