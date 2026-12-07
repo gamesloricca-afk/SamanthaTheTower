@@ -751,3 +751,14 @@ This section is the current status overlay. Earlier entries are retained as hist
 - **Dependencies:** Reconcile exact field paths and formulas against the pinned TowerSDK source; establish a synthetic/golden-output report test; validate all ten sections against a fresh SDK execution.
 - **Next action:** Complete post-write verification, then conduct the field/formula and report-output validation without publishing new player data.
 - **Approval boundary:** Documentation scope authorized only. No SDK/parser/runtime/schema/CI implementation, no new branch, and no additional player-data publication is authorized by this item.
+
+
+
+### REC-SJI-REPORT-001 — Owner-confirmed report workflow update (2026-12-07)
+
+- **Current status:** PRESENTATION/CREATION DOCUMENTATION UPDATED — FIELD/FORMULA RECONCILIATION AND GOLDEN-OUTPUT ACCEPTANCE OPEN.
+- **Evidence:** TestAccount task standard version 1.1.0 now defines the accepted ten-section report, complete single-response delivery, one combined Bots-Tourney table, exact section-specific table layouts, and the prohibition on unsolicited Raw JSON fields tables/footnotes.
+- **Related documents updated:** `README.md`, `REPORT-SPECIFICATION.md`, `REPORT-TEMPLATE.md`, `FIELD-MAPPING.md`, `CALCULATION-RULES.md`, `REPORT-VALIDATION-CHECKLIST.md`, and project records in `SJI-PLAYER-REPORT-STANDARD-001/`; `SJI-staging/README.md` now points to the v1.1.0 workflow.
+- **Scope:** documentation only, in existing TestAccount/SJI-staging and existing AUDIT tracking files. No new branch/folder, no executable parser/SDK/runtime/schema/CI work, and no player data published.
+- **Next gate:** post-write re-fetch verification; then separately reconcile field paths/formulas and establish golden-output acceptance for all ten sections.
+- **Approval boundary:** Existing documentation authorization only. Executable implementation and new player-data publication remain unauthorized.
