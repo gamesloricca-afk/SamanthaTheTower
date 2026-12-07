@@ -146,3 +146,21 @@ The legacy `src/data/vault/tree.ts` is a different model and does not contain al
 - Do not label the 116-node external catalogue as a complete MyTower page capture.
 
 **Disposition:** The previous SDK comparison was incomplete and is corrected here. Reference-side v29 structure and totals now reconcile; MyTower-only node-page capture remains partial.
+
+
+## Tower Hub internal Vault total discrepancy — 2026-12-07
+
+A current indexed Tower Hub glossary result gives a different Vault aggregate from Tower Hub's dedicated Vault wiki page and Vault Planner:
+
+| Tower Hub source | Harmony levels | Total Vault Keys | Scope / label |
+|---|---:|---:|---|
+| Dedicated Vault wiki | 65 | 72,987 | v29.0.1 structure; 72,542 node-level Keys + 445 group unlock Keys |
+| Vault Planner | Not stated as an aggregate row in the retrieved snippet | 72,987 | Values as of v29; counts group unlocks and prerequisite nodes |
+| Glossary | 67 | 73,022 | General glossary entry; no matching version/date label exposed in the retrieved text |
+| SDK v0.14.1 generated v29 tree | 65 in the recorded Power/Harmony/Enemy structure | 72,987 | `VAULT_V29_VERIFIED = false`; in-game spot-checks pending |
+
+**Discrepancy:** the Tower Hub Glossary is 35 Keys higher and states Harmony has 67 levels rather than the dedicated Vault wiki's 65. This is an internal Tower Hub source inconsistency, not evidence that the dedicated wiki or SDK is necessarily wrong. The SDK's generated Vault tree also carries an explicit unverified flag, so the 72,987 agreement between dedicated Tower Hub pages and SDK generated data is not independent in-game verification.
+
+**Disposition:** retain the dedicated Vault wiki / Planner total of 72,987 as one source dataset and the Glossary's 73,022 / 67 Harmony levels as a separate conflicting statement. Do not calculate or infer the missing 35-Key source rows from the arithmetic difference. MyTower direct node coverage remains four examples; neither external source closes the MyTower page-capture gap.
+
+Sources: [Tower Hub Vault wiki](https://www.tower-hub.com/wiki/system/the-vault) · [Tower Hub Vault Planner](https://www.tower-hub.com/tools/vault-planner) · [Tower Hub Glossary](https://www.tower-hub.com/glossary) · [SDK generated Vault tree](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/vault-v29.generated.ts).
