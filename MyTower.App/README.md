@@ -12,6 +12,12 @@
 - Inspection date: 2026-12-07.
 - Scope status: expanded route and feature inventory with a completed external-reference catalogue for Workshop (48 base upgrades) and Workshop Enhancements (18 routes). The direct MyTower recheck attempted all 66 routes but yielded no readable numeric tables: 62 inaccessible and four page-shell-only. Historical indexed captures remain separately identified; the MyTower numeric audit is not complete.
 
+## P1–P3 priority pass — 2026-12-07
+
+[Priority-Roadmap.md](Priority-Roadmap.md) is the central status page for the 211-candidate Labs priority sequence: P1 34, P2 52 and P3 125. Cross-source identity reconciliation is complete for all 211 candidates: 205 have pinned SDK 0.14.1 per-level arrays, four remain SDK identity-only, and two remain explicit name/subject review cases. The Tower Hub wiki mapping is also recorded for all 211 candidates.
+
+This closes the **P1–P3 cross-source reconciliation queue** (211 → 0). It does **not** close the separate MyTower direct-page capture queue: 18 MyTower tables remain complete, one remains partial, and 211 candidate routes remain uninspected. External SDK/Tower Hub references are not counted as MyTower observations. The Tower Hub fallback tables in Labs.md now cover 16 candidates (15 multi-level first-10 extracts and one complete one-level table); Health Mastery effect values are tracked separately.
+
 ## Current audit status — 2026-12-07
 
 **Latest active work:** [Labs.md](Labs.md) and [LabIndex.md](LabIndex.md) — the pinned SDK 0.14.1 catalogue and Tower Hub comparison are cross-referenced; direct MyTower page capture remains partial. [Workshop.md](Workshop.md) remains a complete reference catalogue with unresolved direct MyTower numeric access.
@@ -49,6 +55,7 @@ Continue the Workshop audit only when readable MyTower page tables or user-provi
 | [LabIndex.md](LabIndex.md) | First-party lab discovery candidates from MyTower's Lab EHP path; not yet a complete page-table extraction |
 | [SDK-Lab-Catalog-0.14.1.md](SDK-Lab-Catalog-0.14.1.md) | Complete pinned TheTowerSDK 0.14.1 lab level reference (234 runtime records; external software data) |
 | [LabBacklog-Crosswalk-2026-12-07.md](LabBacklog-Crosswalk-2026-12-07.md) | 211-candidate MyTower ↔ SDK ↔ Tower Hub name, cap, category and capture-priority crosswalk |
+| [Priority-Roadmap.md](Priority-Roadmap.md) | Central P1–P3 priority definitions, completion ledger and non-overlapping backlog accounting |
 | [Modules.md](Modules.md) | Module names and mechanics referenced by Help and calculator pages; catalogue gaps |
 | [Relics.md](Relics.md) | Relic stat groupings and integrations referenced by paths and Help; catalogue gaps |
 | [UltimateWeapons.md](UltimateWeapons.md) | UW unlock prices and per-weapon upgrade tables |
@@ -450,7 +457,7 @@ The active Labs review has localized two known cross-source timing discrepancies
 
 ## Folder-wide source audit register — 2026-12-07
 
-A first-pass coverage register now accounts for all 23 files in this folder (21 Markdown files and two SDK JSON reference artifacts). The 22 non-Profile files are in scope; `Profile.md` is excluded from content inspection under the personal-data privacy boundary. It distinguishes reference-side coverage (SDK/Tower Hub) from MyTower page capture, records known source conflicts, and lists per-file remaining work in [Inventory.md](Inventory.md#folder-wide-source-comparison-register--first-pass-2026-12-07). `Profile.md` is excluded from content inspection under the repository's personal-data privacy boundary. This is an inventory checkpoint, not a declaration that every row-level comparison is complete.
+A first-pass coverage register now accounts for all 23 files in this folder (21 Markdown files and two SDK JSON reference artifacts). The 23 non-Profile files are in scope; `Profile.md` is excluded from content inspection under the personal-data privacy boundary. It distinguishes reference-side coverage (SDK/Tower Hub) from MyTower page capture, records known source conflicts, and lists per-file remaining work in [Inventory.md](Inventory.md#folder-wide-source-comparison-register--first-pass-2026-12-07). `Profile.md` is excluded from content inspection under the repository's personal-data privacy boundary. This is an inventory checkpoint, not a declaration that every row-level comparison is complete.
 
 
 ## Enemy and tier source refresh — 2026-12-07
@@ -544,7 +551,7 @@ The new 28-module SDK matrix in [Modules.md](Modules.md) has been checked for un
 
 ## Folder-wide comparison ledger — 2026-12-07
 
-The current full file-by-file status is recorded in [Inventory.md](Inventory.md). All 22 non-Profile files in this folder have been included in the audit register; `Profile.md` remains excluded to avoid copying private account/save data. This pass adds complete SDK reference ladders for Cards and unique Modules, exact SDK Workshop base/Enhancement JSON tables, the 40 visible Tower Hub module substat rows, and the Tower Hub-to-SDK relic join for orders 306–321. The principal remaining gaps are still MyTower direct page captures, the 33 Tower Hub module rows not exposed in the retrieved page body, the full Relics 305:332 join, and the incomplete MyTower Farm schema / Help article coverage.
+The current full file-by-file status is recorded in [Inventory.md](Inventory.md). All 23 non-Profile files in this folder have been included in the audit register; `Profile.md` remains excluded to avoid copying private account/save data. This pass adds complete SDK reference ladders for Cards and unique Modules, exact SDK Workshop base/Enhancement JSON tables, the 40 visible Tower Hub module substat rows, and the Tower Hub-to-SDK relic join for orders 306–321. The principal remaining gaps are still MyTower direct page captures, the 33 Tower Hub module rows not exposed in the retrieved page body, the full Relics 305:332 join, and the incomplete MyTower Farm schema / Help article coverage.
 
 **No source substitution:** SDK and Tower Hub data remain labelled as external reference values. They do not count as MyTower observations, and no missing MyTower value has been inferred from them.
 
