@@ -788,3 +788,8 @@ The Vault comparison now records that the current Tower Hub indexed page (v29.0.
 ## Labs P1 Tower Hub detail fallback — 2026-12-07
 
 [Labs.md](Labs.md) now includes Tower Hub first-10-level fallback tables for 10 multi-level P1 candidates (Health, Wall Health, Wall Fortification, Protector Health, Protector Damage Reduction, Chain Thunder, Chrono Field Reduction %, Chrono Field Range, Death Wave Health and Death Wave Coin Bonus) and the complete one-level Chrono Field Damage Reduction table. First-10 coin costs and effect values align with pinned SDK 0.14.1 at displayed precision; minute-rounded Tower Hub times remain lower precision than SDK seconds. This is external reference enrichment only: MyTower direct coverage remains 18 complete + 1 partial, and 211 candidates still lack complete MyTower detail tables.
+
+
+## Labs P1 fallback expansion — second pass — 2026-12-07
+
+The Tower Hub external fallback set in [Labs.md](Labs.md) now covers **15 MyTower backlog candidates**: 14 multi-level tables with the first 10 rows retained, plus the complete one-level Chrono Field Damage Reduction table. The second pass adds Defense Absolute, Defense %, Dissonant Echo - Defense and Recovery Package Max; the latter is based on search-index text because its page body could not be reopened. These are external references, not MyTower page captures. Direct MyTower coverage remains 18 complete + 1 partial and 211 candidates remain without complete MyTower detail tables.
