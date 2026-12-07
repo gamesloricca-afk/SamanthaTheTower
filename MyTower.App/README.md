@@ -9,8 +9,31 @@
 - Source type: independent, fan-made tool for *The Tower: Idle Tower Defense*.
 - Affiliation: MyTower states that it is not affiliated with The Tower or Tech Tree Games.
 - Attribution: MyTower requests credit with a linkback when its data is used in another tool or resource. Keep the source links in this folder and provide a visible linkback.
-- Inspection date: 2026-12-05.
-- Scope status: expanded route and feature inventory; not every dynamically generated item/page has been enumerated or individually inspected.
+- Inspection date: 2026-12-07.
+- Scope status: expanded route and feature inventory with a completed external-reference catalogue for Workshop (48 base upgrades) and Workshop Enhancements (18 routes). The direct MyTower recheck attempted all 66 routes but yielded no readable numeric tables: 62 inaccessible and four page-shell-only. Historical indexed captures remain separately identified; the MyTower numeric audit is not complete.
+
+## Current audit status — 2026-12-07
+
+**Latest active domain:** [Workshop.md](Workshop.md) — reference catalogue complete; MyTower numeric reconciliation remains incomplete.
+
+| Area | Reference-side coverage | MyTower direct recheck (2026-12-07) | Status |
+|---|---:|---:|---|
+| Base Workshop | 48/48 upgrades catalogued (17 Attack, 18 Defense, 13 Utility) against versioned Tower Hub and pinned SDK references | 48 routes attempted: 46 inaccessible, 2 page shells without readable tables, 0 usable numeric tables | Reference catalogue complete; MyTower audit incomplete |
+| Workshop Enhancements | 18/18 routes catalogued against Tower Hub v29.0.5 and SDK 0.14.1 source layers | 18 routes attempted: 16 inaccessible, 2 page shells without readable tables, 0 usable numeric tables | Reference catalogue complete; MyTower audit incomplete |
+| Combined | 66/66 routes represented in the reference crosswalks | 66 attempted: 62 `TIDAK DAPAT DIAKSES`, 4 shell-only, 0 numeric tables extracted in this direct pass | No missing MyTower values have been inferred |
+
+The main Workshop summary and crosswalk tables now include an explicit **“Akses langsung MyTower (2026-12-07)”** status column. The four shell-only routes are Base Workshop **Defense Absolute** and **Enemy Health Level Skip**, plus Enhancements **Attack Speed +** and **Coin Bonus +**. All other routes are marked **TIDAK DAPAT DIAKSES** for this direct retrieval pass. This records reader access, not route existence.
+
+Earlier indexed MyTower evidence is retained separately: historical captures exist for 15/48 base upgrades and 5/18 enhancements. These captures are not upgraded to full level-by-level tables by the latest direct recheck.
+
+**Reference provenance**
+- TheTowerSDK: `thetowersdk@0.14.1`, release commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`; raw cost arrays, effective-paths helpers, and progression definitions/tests remain distinct source layers.
+- Tower Hub: newer Enhancement snapshot is explicitly v29.0.5 and last verified 2026-11-01. Older 2026-07-29 page snapshots are retained as dated version variants rather than merged.
+- Neither SDK declarations nor community reference tables are automatically treated as verified in-game behavior or as MyTower page values.
+
+**Repository state:** the latest Workshop access-status table update is on `TestAccount`, commit `25dfbe0c4a097e24ce33fb6cedfa863762c0b99d`. No canonical `GKB` publication is implied by this MyTower.App documentation update.
+
+Continue the Workshop audit only when readable MyTower page tables or user-provided captures become available; keep inaccessible values unknown and preserve each source's provenance.
 
 ## Documents
 
@@ -330,3 +353,16 @@ This does **not** mean filling MyTower gaps with third-party values. Maintain th
 3. Unresolved/inaccessible or source-conflicting item.
 
 A domain can have a complete external reference catalogue and still remain incomplete as a MyTower page audit. The Workshop-specific reconciliation remains open; it no longer blocks audits of Labs, Bots, Vault or other domains.
+
+
+## Workshop direct-access status update — 2026-12-07
+
+Workshop.md was updated in the main numeric summary and crosswalk tables to show the direct MyTower access result for every route. The update covers all 48 base Workshop upgrades and all 18 Workshop Enhancements. The status is recorded at row level rather than inferred from the reference-side SDK or Tower Hub data.
+
+- Base Workshop: 46 routes returned no accessible page body; Defense Absolute and Enemy Health Level Skip returned only a page shell/metadata.
+- Enhancements: 16 routes returned no accessible page body; Attack Speed + and Coin Bonus + returned only a page shell/metadata.
+- No usable numeric table was extracted from any of the 66 direct attempts.
+- Historical indexed MyTower captures remain available as prior evidence and are not discarded.
+- Reference tables remain clearly separated from MyTower observations. The SDK's newer cost-array/effective-paths layer and older progression-definition/test layer remain a documented source-layer discrepancy; dated Tower Hub snapshots remain version variants.
+
+This update changes the documentation/access ledger only. It does not assert that MyTower routes are absent, does not fill inaccessible MyTower values from external sources, and does not publish claims to canonical GKB.
