@@ -589,7 +589,7 @@ The Workshop MyTower page-capture limitation no longer blocks work on other doma
 |---|---|---|---|
 | Labs / Masteries | 18 complete page tables (134 rows) + Enemy Health Level Skip partial 5/20; 230 discovery names | SDK runtime catalog 234 records (230 literal + 4 Primary Module Bonus); Tower Hub Lab Calculator 217 | 211 candidates still lack complete MyTower page tables; 10 MyTower-only and 14 SDK-only normalized names need identity reconciliation |
 | Bots | Golden and Thunder Standard complete; other 3 Standard pages inaccessible; Plus numeric tables 0/5 | Tower Hub and SDK five-Bot / Bot+ catalog cross-checked | Direct MyTower Standard/Plus detail tables remain incomplete |
-| Vault | Four direct node examples | Tower Hub v29.0.1 three trees: 116 nodes / 1,368 levels / 72,987 Keys; pinned SDK has an older/different two-tree model: 94 nodes / 160 cost slots / 5,305 summed Keys | Full MyTower node index absent; SDK and Tower Hub are not version-aligned |
+| Vault | Four direct node examples | SDK generated v29.0.0 and Tower Hub v29.0.1 both: 3 trees / 116 nodes / 1,368 levels / 72,542 node Keys + 445 group Keys = 72,987; SDK legacy API tree remains a separate 2-tree model | Full MyTower node index absent; generated SDK reference remains VAULT_V29_VERIFIED=false |
 | Paths | Lab Damage, Lab EHP, Stone EHP and ILM+ indexed page observations | SDK generic greedy planner and separate eDamage/eHP models inspected | MyTower internal formulas and all path families are not independently validated |
 | Tools | Gem Calculator, Enemy Stats Advanced and Perk Monte Carlo input surfaces captured; UW tools Help-referenced | SDK calculator registry/runner architecture inspected | MyTower output schemas, formulas, RNG and edge-case behavior remain unverified |
 | Workshop | Indexed partial captures and external catalogues retained | Tower Hub/SDK references already expanded | Direct MyTower numeric reconciliation remains incomplete; no longer blocks other domains |
@@ -601,3 +601,40 @@ The Workshop MyTower page-capture limitation no longer blocks work on other doma
 - Name-count equality does not establish identical coverage; join by stable IDs/slugs or page evidence.
 - Preserve source version, retrieval method, cost currency, input state and known conflicts.
 - No missing MyTower value has been filled from an external reference.
+
+
+## Cross-source audit checkpoint — 2026-12-07
+
+This checkpoint records what is complete on the **reference side** versus what remains missing from direct MyTower page captures. It is not a claim that every MyTower route has been captured.
+
+| MyTower.App file | SDK reference coverage | Tower Hub reference coverage | Remaining MyTower-side gap / disposition |
+|---|---|---|---|
+| README.md | Version/provenance links | Source index links | Navigation/status document; no numeric catalogue expected |
+| Bots.md | Five-bot and Bot+ data inspected | Five bot pages and overview cross-checked | Direct detail pages remain incomplete; Bot Bot and Thunder source-version conflicts retained |
+| Cards.md | 32 cards, level 1/7 values and mastery metadata | 32 cards, mastery costs and slot economics | Six MyTower detail samples only; full MyTower page catalogue absent |
+| Data.md | Enemy and battle-condition supporting data inspected | Enemy Stats v29 calculator captured | Only Elite Spawns and Tournament Heat direct Data pages confirmed; route inventory incomplete |
+| Farm.md | No directly matching SDK dataset | No directly matching Tower Hub table | Descriptive MyTower farm-tool notes; no external numeric table to import |
+| Help.md | SDK code provides selected mechanics context | UW/card/module pages provide contextual comparisons | Help prose remains MyTower-sourced; not every statement has independent source corroboration |
+| Inventory.md | Source/version counts tracked | Source/version counts tracked | Inventory/navigation artifact, not a game-stat table |
+| LabBacklog-Crosswalk-2026-12-07.md | SDK lab names/cost tables crosswalked | Tower Hub wiki/calculator names crosswalked | 211 MyTower candidates still lack complete direct tables |
+| LabIndex.md | 234 SDK runtime records indexed | 230 Wiki / 217 Calculator counts indexed | Discovery inventory is not proof of direct page capture |
+| Labs.md | Full pinned SDK level catalogue linked and compared | Wiki aggregate and calculator reference compared | 18 complete direct tables + 1 partial; 211 candidate pages remain |
+| Modules.md | 52 named modules and 73 substat definitions (72 chart-mirrored + 1 SDK data-only) | Four families and 73 substats | Nine named MyTower modules are Help/path references, not full detail-page captures; Critical Chance and other literal mismatches retained |
+| Paths.md | Generic planner and formula source inspected | Supporting calculators referenced | Internal MyTower formulas and path-family coverage remain partial |
+| Profile.md | No directly matching SDK dataset | No directly matching Tower Hub table | Account/profile display notes; no external numeric table to import |
+| Relics.md | Full 305-template SDK catalogue transcribed | Tower Hub v29.2.1 count 332; event subset 262 | 27-entry version/count gap unresolved; MyTower individual relic pages absent |
+| SDK-Lab-Catalog-0.14.1.md | Full SDK lab tables | Crosswalk to Tower Hub counts | SDK reference appendix complete for its pinned source, not a MyTower capture |
+| TheTowerSDK.md | Pinned source index and code/data provenance | Links to Tower Hub comparisons | SDK source comments/version variants retained; not official game verification |
+| Tools.md | Calculator registry and selected SDK implementations | Tool inventory and selected calculator outputs | MyTower formulas/output edge cases not fully validated |
+| TowerHub.md | SDK comparisons and provenance notes | External source inventory refreshed | Tower Hub remains unofficial; per-page version dates must travel with copied data |
+| UltimateWeapons.md | All nine ordinary UW ladders and nine UW+ ladders indexed from SDK | All nine individual UW pages linked and aggregate costs compared | Only Chrono Field and Poison Swamp have direct MyTower table captures; seven UWs and all Plus pages remain unextracted; ILM total differs by 10 stones |
+| Vault.md | Generated v29.0.0 3-tree reference + legacy API tree separated | v29.0.1 3-tree summary | Four direct MyTower node examples only; full MyTower node catalogue absent |
+| Workshop.md | Base and enhancement catalogues inspected | v29.0.5 full enhancement reference | Direct MyTower numeric tables remain unavailable/incomplete |
+
+### Rules for the remaining fill work
+
+1. Fill missing **reference-side** values only when the SDK or Tower Hub source exposes the complete table and the source/version can be named.
+2. Keep external reference values in clearly labelled sections; never insert them into a MyTower-observed table as if they came from MyTower.
+3. Where a full Tower Hub table is hidden behind a page control or only a partial indexed extract is available, record the count and exact visible rows; do not fabricate the unexposed rows.
+4. Do not silently reconcile source conflicts: retain the source literals, their versions, and the affected fields.
+5. Continue direct MyTower capture separately for the remaining Labs, UW, Modules, Relics, Vault, Bots, Cards and Data page gaps.
