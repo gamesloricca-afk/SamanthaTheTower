@@ -62,3 +62,28 @@ Samantha: **NOT OPERATIONAL**.
 - [ ] Only after mapping gates close, run synthetic ten-section report assembly.
 
 **Status:** source catalog coverage advanced; account-dependent and consumer-formula blockers remain. No live/player data used; no report assembly executed.
+
+
+
+## 2026-12-07 — Consolidated current progress (supersedes earlier OPEN checklist wording)
+
+### Completed source-level findings
+- [x] Current-balance field identities located in player-data schema: `coins`, `cash`, `gems`, `stones`, `cells`, `keys`, `medals`, `tokens`; module reroll currency and four module shard balances identified separately.
+- [x] `tournamentPreset:int` existence verified.
+- [x] IDS Cards Presets parser verified for preset names and ordered card slots.
+- [x] IDS Workshop+ (`WS+`) enhancement parser and preset-name extraction verified.
+- [x] Module effect-ID resolver chain to catalog cluster, label, category, and rarity verified.
+- [x] Tournament schema candidate fields `leagueID`, `highestLeague`, `lastAttempt`, `tournamentRecords` identified.
+- [x] Previous baseline findings retained: typed reader contracts, positional/index rules, Assist efficiency formula, thirteen parameter-specific UW formula behaviors, Workshop scaling/refusal rules, and battle-history canonical normalization.
+
+### Remaining work / gates
+- [ ] Verify every current-balance field is consumed and emitted by the SJI report extractor.
+- [ ] Trace `tournamentPreset` through global preset selection into each domain loadout; identify a distinct Guardian selector or document its absence.
+- [ ] Resolve Min Range and relevant Workshop+ preset names/content from authorized account IDS data; no account-specific semantic conclusion yet.
+- [ ] Complete Core effect-ID → consumer → final formula coverage (catalog identity alone is not formula coverage).
+- [ ] Complete non-Core module effect-ID → Workshop consumer/formula mapping.
+- [ ] Locate typed inner structure/reader for Tournament Records and establish rank/latest-result semantics.
+- [ ] Only after mapping gates close, execute synthetic ten-section report assembly.
+- [ ] Live attachment/report test remains deferred unless Owner explicitly reverses the decision.
+
+**Current status:** static source mapping is advanced but PARTIAL/BLOCKED. Synthetic case registry structural checks remain 6/6 PASS; full ten-section assembly has NOT been executed. No player data, live test, or runtime implementation used. Samantha remains NOT OPERATIONAL.
