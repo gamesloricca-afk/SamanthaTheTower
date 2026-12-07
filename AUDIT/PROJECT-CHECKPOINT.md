@@ -1398,3 +1398,13 @@ Owner authorization received for README alignment across all seven branches and 
 - Current SJI next work: source-bound static field/catalog/formula reconciliation and synthetic ten-section report validation. Live attachment acceptance is not scheduled unless the Owner reverses the deferral.
 - No player data published; no SDK/parser/runtime/schema/CI implementation changed; only existing AUDIT records updated.
 - Samantha remains NOT OPERATIONAL. Live-test deferral does not change operational status.
+
+
+## 2026-12-07 — SJI static field/catalog/formula reconciliation
+
+- Completed source-level reconciliation against pinned TowerSDK 0.14.1 source (commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`).
+- Recorded verified raw save keys and typed SDK extract shapes for Lifetime, Bots, UW/UW+, Cards, Workshop, Modules, and Battle History; catalog/index and positional ordering constraints are documented.
+- Verified Assist substat efficiency source equation/caps and representative parameter-specific UW formulas; documented Workshop unit/mapping caveats.
+- Added ten synthetic report-section cases with expected safe behavior. They are authored expectations, not runtime test results.
+- Open items: current balance mapping, Tourney/Guardian preset resolution, Min Range preset contents, Workshop+, complete Core→UW and module→Workshop formula maps, tournament results.
+- No live test, player JSON, runtime/parser/SDK/schema implementation, or player-data publication. Samantha remains NOT OPERATIONAL.
