@@ -712,3 +712,39 @@ Two app-facing files received a source comparison against the pinned SDK and the
 The SDK's RunTrackerDemo contains illustrative sample rows, not actual game run data. The SDK's separate game-stat coins/hour helper averages the three best eligible runs; this is not the same as the demo's aggregate coins divided by aggregate duration. Tower Hub explicitly separates Farming, Tournament and Dissonant runs. These differences are recorded rather than normalized into a single shared model.
 
 Sources and pinned commit details are recorded in the two domain files. No player-specific run data were copied into the repository.
+
+
+## Folder-wide source comparison register — first pass, 2026-12-07
+
+Scope: all 21 files listed in `MyTower.App/` on `TestAccount`. This is a file-level coverage register based on the current documents and their explicit audit notes; it is **not yet a claim that every row in every source table has been independently rechecked**. `Profile.md` is excluded from content inspection to avoid processing personal account information; its privacy boundary remains in force.
+
+| File | MyTower-side coverage recorded | TheTowerSDK comparison | Tower Hub comparison | Open work / disposition |
+|---|---|---|---|---|
+| `Bots.md` | Golden + Thunder Standard tables; no Plus numeric tables | Five-Bot base/Bot+ catalog and mechanics fixtures inspected | Five-Bot references; Bot Bot source conflict preserved | MyTower Standard 2/5; Plus 0/5; Tower Hub page revisions/conflict need careful version matching |
+| `Cards.md` | Six sample pages; full MyTower index/mastery capture missing | 32 card templates and mastery values compared | Newer 32-card index vs older 31-card HTML retained | MyTower catalogue/mastery pages still missing; Intro Sprint copy discrepancy open |
+| `Data.md` | Selected Elite Spawns and 17 Tournament Heat condition rows | 30 heat-condition keys, aliases and heat model inspected | Enemy Stats calculator is related but not a substitute for MyTower heat tables | Complete MyTower heat matrix and Data route inventory remain incomplete |
+| `Farm.md` | Tracker controls and empty-state sample; schema incomplete | BattleHistory reader, report-field mapping and derived rates now compared | Run Tracker ingestion and run-type separation now compared | MyTower full schema, aggregation, archive/tag/share and persistence details remain unknown |
+| `Help.md` | Ultimate Weapons article deeply captured; other Help articles not copied | One related SDK formula/source reference; not a substitute for article text | No Help article-equivalent source captured | Enumerate and inspect every accessible Help article; keep inaccessible article content unknown |
+| `Inventory.md` | Route and feature inventory | Cross-source catalogues linked | Cross-source catalogues linked | Keep updating from each completed file batch; do not treat route leads as inspected pages |
+| `LabBacklog-Crosswalk-2026-12-07.md` | 18 complete + 1 partial; 211 detail candidates | 234 runtime records and SDK exceptions crosswalked | 230-lab wiki / 217-lab calculator scopes recorded | 211 candidate detail pages still not captured; identity aliases require review |
+| `LabIndex.md` | 230 MyTower discovery names | SDK name/category mapping | Tower Hub category references | 10 MyTower-only and 14 SDK-only normalized names remain to identity-resolve; no candidate auto-promoted to a captured table |
+| `Labs.md` | 18 complete tables + 1 partial | 234 runtime records; pinned catalogue and timing conflicts reviewed | 230 wiki labs / 217 calculator labs; timing cross-check | 211 detail candidates remain; two time discrepancies preserved, not resolved |
+| `Modules.md` | Standalone MyTower module detail pages not captured | 52 named records; 72 chart entries + 1 Core data-only exception | Four families total 73; text capture exposes only first 10 rows per family | Remaining Tower Hub row values and full MyTower module pages need capture; Critical Chance rarity mismatch remains |
+| `Paths.md` | Four individual paths identified; broader route list incomplete | Related Effective Paths planner/model inspected | No one-to-one Tower Hub path equivalent established | Bot Paths / Module Paths and complete route inventory remain unknown; do not equate SDK planner with MyTower |
+| `README.md` | Folder-level status and links | Pinned SDK provenance | Tower Hub provenance | Update only after domain batches and verify all linked counts |
+| `Relics.md` | No full MyTower relic catalogue/detail tables | 305 templates and literal aggregate arrays | 332 v29.2.1 headline; 11 extra named rows captured; aggregates partial | Residual 16 count delta not identity-resolved; aggregate differences and MyTower catalogue gap remain |
+| `SDK-Lab-Catalog-0.14.1.md` | Not a MyTower observation file | 234 runtime records and level rows documented | Tower Hub lab counts compared in Labs files | Keep as pinned SDK appendix; no mixing with later SDK wiki/version rows |
+| `TheTowerSDK.md` | Source/provenance guide for MyTower comparisons | Package 0.14.1, commit pinned; data/mechanics/source layers sampled across domains | Cross-reference pointers | Continue auditing any SDK family not yet represented in its domain file; retain SDK's own warnings and tests' fixture provenance |
+| `Tools.md` | Four principal MyTower tools and Help-linked utilities | Selective calculator registry/runner compared | Current tools directory mapped to closest MyTower tools | MyTower formula/result contracts remain incomplete for Gem Calculator, Enemy Stats, Perk Monte Carlo and UW Simulator |
+| `TowerHub.md` | External source register only | SDK version/source pointers | Wiki index and page snapshots; 239 current indexed pages vs earlier 234 HTML snapshot | Keep every retrieval date and page verification date separate; no index page count used as game-item count |
+| `UltimateWeapons.md` | Two partial MyTower ordinary tables; Plus tabs not captured | All 27 ordinary tracks + 9 UW+ tracks populated from pinned SDK | Aggregate cross-check for nine weapons | MyTower direct 2/9 partial, Plus 0/9; ILM ordinary 10-stone conflict remains |
+| `Vault.md` | Four direct node examples | Generated v29.0.0 reference: 116 nodes / 72,987 total Keys incl. groups; separately marked unverified | v29.0.1 counts/aggregates match SDK | MyTower full node pages remain incomplete; do not confuse SDK legacy API tree with generated v29 tree |
+| `Workshop.md` | 15/48 historical indexed base-upgrade captures; 5 earlier enhancement captures; fresh direct pass returned no readable tables | 48 raw base table names (47 public mapped definitions + raw-only Death Defy); all 18 enhancement price arrays; SDK cap-layer conflict retained | Base catalogue and v29.0.5 enhancement summary/caps | Reference catalogue is filled, but MyTower per-level reconciliation remains incomplete; raw-only Death Defy and SDK enhancement cap-layer mismatch remain explicit |
+| `Profile.md` | Not inspected in this pass | Not compared | Not compared | Privacy-protected; do not copy personal account data into repository reference files |
+
+### Working rule for completing the folder
+
+- A file is **reference-complete** only when its relevant SDK and Tower Hub records have been enumerated, compared by identity/level/unit/version, and discrepancies are logged.
+- A file is **MyTower-complete** only when the corresponding MyTower page/table or an explicit MyTower source export has been captured at the required granularity. External references do not satisfy this condition.
+- A missing Tower Hub row is not silently filled from SDK and vice versa. If one source does not expose the full table, record the exact exposed range and leave the remainder pending.
+- Continue file-by-file, preserving earlier snapshots. Update this register after each batch; do not mark the whole folder complete while any row-level or source-identity gap remains.
