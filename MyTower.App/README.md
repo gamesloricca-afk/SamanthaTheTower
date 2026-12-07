@@ -429,3 +429,8 @@ UltimateWeapons.md now distinguishes Tower Hub's older opened 30-level ILM damag
 ## Ultimate Weapons direct-page retry — 2026-12-07
 
 The seven remaining individual UW pages were retried: five were inaccessible to the current reader and two returned page shells without readable lines. No new numeric upgrade rows were extracted. The existing MyTower direct numeric coverage remains Chrono Field and Poison Swamp only (2/9), with all UW+ numeric tables still open. The Help article is readable but does not replace individual per-level stone-cost tables. This is an access limitation, not evidence that the routes are absent. SDK 0.14.1 and Tower Hub values remain separate supporting references; no missing MyTower values were inferred.
+
+
+## Ultimate Weapons — reference fallback populated — 2026-12-07
+
+The inaccessible MyTower individual pages were supplemented with complete per-level ordinary and UW+ upgrade ladders for all nine weapons from pinned TheTowerSDK 0.14.1 (commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`). Tower Hub v29.0.5 indexed aggregates were cross-checked: eight ordinary UW totals match, all nine UW+ totals match, and ILM ordinary total remains disputed (SDK 23,042 vs Tower Hub 23,032). The full tables and provenance are in [UltimateWeapons.md](UltimateWeapons.md). These fallback values are not presented as MyTower observations or official-game verification.
