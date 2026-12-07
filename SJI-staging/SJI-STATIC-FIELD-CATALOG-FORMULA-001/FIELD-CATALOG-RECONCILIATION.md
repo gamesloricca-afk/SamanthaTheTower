@@ -77,3 +77,43 @@ Pinned source recheck: TowerSDK 0.14.1, commit `9a95672578fa064d71ddd54fad2ce502
 - Preset matrices use corresponding `presetUpgradeWorkshop*` and `presetEnhancement*` keys.
 - Active preset index: `currentWorkshopPreset`; names: `workshopPresetName`; reader caps imported snapshots at five.
 - These are base Workshop/enhancement fields, not evidence for Workshop+.
+
+
+## 2026-12-07 — Consumer/catalog crosswalk follow-up
+
+Pinned SDK source: TowerSDK 0.14.1 under `TheTowerData/upstream/thetowersdk/0.14.1/src/`.
+
+### Current balances — source fields found
+
+The generated player-data schema `data/player-stats/fields.data.ts` declares current-value fields (distinct from Lifetime earned counters):
+
+| Save field | Schema type | Domain / evidence |
+|---|---|---|
+| `coins` | `double` | player-data schema |
+| `cash` | `double` | player-data schema |
+| `gems` | `int` | player-data schema |
+| `stones` | `int` | player-data schema |
+| `cells` | `int` | player-data schema |
+| `keys` | `int` | `vault` domain |
+| `medals` | `int` | player-data schema |
+| `tokens` | `long` | player-data schema; retain as its own currency field |
+| `moduleRerollCurrency` | `int` | Modules reader |
+| `moduleCannonShards`, `moduleArmorShards`, `moduleGeneratorShards`, `moduleCoreShards` | `int` each | Modules reader shard balances |
+
+**Decision:** current balance field identities are now **VERIFIED at schema level**. Lifetime reader still must not be used for these balances. This does not yet mean the SJI report extractor emits every balance: its reader/assembler integration must be checked separately. Also keep semantically distinct currencies separate; do not collapse tokens, medals, reroll currency, or module shards into a generic balance.
+
+### Tournament preset selector
+
+Schema declares `tournamentPreset` as `int`, alongside `globalPresets`, `currentGlobalPreset`, `globalPresetApplied`, `tierPreset`, and `dissonantPreset`. **Selector existence is VERIFIED.** The inspected source has not yet established the full index→global preset→domain loadout consumer contract, nor a distinct Guardian preset selector. Do not infer Guardian selection from `tournamentPreset`.
+
+### Cards preset semantic names / Min Range
+
+`readIdsCardPresets(grid)` reads the `Cards Presets` block and returns `presetNames[]` plus ordered `slots[]` carrying `presetIndex`, `presetName`, `slotIndex`, `cardName`, and resolved `saveIndex`. This supplies a grounded way to identify a named preset such as Min Range **when the player's IDS grid is available**. Save-root `readCardsFromSaveRoot` independently resolves assigned slots through `slotPresetCardInt[preset][slot]` gated by `slotPresetCardAssignedBool`. Static SDK contract verified; account-specific Min Range name/content remains **DATA-DEPENDENT / OPEN** until the relevant IDS/account rows are provided and matched.
+
+### Workshop+ source
+
+The IDS progression reader exports `readIdsEnhancements(grid)` for the `WS+` block. It resolves names against `getWorkshopEnhancementDefinitions()`, records category/categoryIndex, and reads each preset's level column. The column immediately after the name is a resulting multiplier, not the level; the parser deliberately reads level columns marked `WS+` (or the documented fallback columns). `readIdsPresetNames(grid, 'WS+', 'WS+')` reads corresponding preset names. **Workshop+ source and positional extraction are VERIFIED for IDS.** The save-root Workshop reader remains a separate path; do not claim WS+ is read from the save root unless another explicit save field/reader is located.
+
+### Tournament result fields
+
+Schema declares `leagueID:int`, `highestLeague:int`, `lastAttempt:object`, and `tournamentRecords:list`, in addition to tournament flags/counters. This verifies candidate save fields for current league/history. The schema does not type the inner `tournamentRecords` list or expose a verified rank/result row reader in the inspected battle-history functions. **Current league fields VERIFIED at schema level; rank/latest-result interpretation remains OPEN.**
