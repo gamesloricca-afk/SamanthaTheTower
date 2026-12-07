@@ -456,3 +456,26 @@ The Tower Hub Relics search-index result, labelled **Last verified 2026-11-27**,
 **Version conflict retained:** the older opened Tower Hub HTML snapshot reports 288 rows and a 2026-07-29 verification date; the later search-index result reports 332 rows at v29.2.1 and a 2026-11-27 verification date. These are separate source snapshots, not a correction to the historical 288-row transcription.
 
 Source: [Tower Hub Relics — current indexed v29.2.1 result](https://www.tower-hub.com/wiki/system/relics) · [pinned SDK relic data.ts](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts).
+
+
+## Tower Hub v29.2.1 aggregate-total cross-check — 2026-12-07
+
+A fresh indexed read of the current Tower Hub Relics page confirms the page's **332-relic** catalogue and exposes the following aggregate totals. This is a new Tower Hub snapshot, separate from the older 2026-07-29 HTML capture and from the SDK's manually transcribed aggregate table.
+
+| Bonus category / stat | Tower Hub v29.2.1 | SDK 0.14.1 literal aggregate | Difference (Tower Hub − SDK) |
+|---|---:|---:|---:|
+| Misc — Lab Speed | 79% | 79% | 0 pp |
+| Misc — Bot Range | 12m | 10m | +2m |
+| Damage — Damage | 144% | 116% | +28 pp |
+| Damage — Ultimate Damage | 52% | 50% | +2 pp |
+| Damage — Attack Speed | 20% | 19% | +1 pp |
+| Damage — Critical Chance | 18% | 16% | +2 pp |
+| Damage — Critical Factor | 120% | 107% | +13 pp |
+| Damage — Damage / Meter | 98% | 83% | +15 pp |
+| Damage — Super Critical Chance | 6% | 6% | 0 pp |
+
+**Interpretation:** these are source-to-source aggregate differences, not evidence that MyTower displays these totals, nor proof that the SDK's individual relic templates are wrong. The SDK's aggregate arrays are explicitly manually transcribed and carry an internal warning that aggregate totals and template sums can disagree; the literal arrays in the pinned commit are dated 2026-08-20. Tower Hub labels its current aggregate table v29.2.1 and last verified 2026-11-27. Keep the source versions attached to every value.
+
+The current Tower Hub search extract exposes only part of its aggregate table. No values for unexposed rows are inferred here. The 332-vs-305 count difference also remains an unresolved identity join: the eleven rows 322–332 are individually captured, but the nominal residual sixteen is not a confirmed list of sixteen relics.
+
+Sources: [Tower Hub Relics — v29.2.1](https://www.tower-hub.com/wiki/system/relics) · [TheTowerSDK pinned relic data.ts — 0.14.1](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts).
