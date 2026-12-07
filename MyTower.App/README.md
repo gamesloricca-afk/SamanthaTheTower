@@ -552,3 +552,8 @@ The current full file-by-file status is recorded in [Inventory.md](Inventory.md)
 ## Tower Hub run-upload field disclosure — 2026-12-07
 
 [Farm.md](Farm.md) now records the current Tower Hub Privacy-page upload-field disclosure (last 10 Battle Reports, selected account/build context, tournament results and lifetime totals). It is explicitly separated from the Run Tracker's undocumented internal row schema and from MyTower's still-unknown live record schema; no fields are inferred into MyTower.
+
+
+## Module substat discrepancy QA — 2026-12-07
+
+[Modules.md](Modules.md) now compares the exact Tower Hub-visible first 10 rows in each family against the pinned SDK 0.14.1 raw literals. In addition to the previously recorded Critical Chance mismatch, it records the Cannon Critical Factor Epic value difference, Common Multishot Chance availability/value difference, Legendary Golden Tower cooldown difference, the raw SDK Chrono Field Duration literal (`43s` vs Tower Hub `+4s`), and the unresolved Damage / Meter unit/scale comparison. The remaining 33 Tower Hub rows remain unobserved; no SDK values are copied into Tower Hub columns and no source is selected as authoritative.
