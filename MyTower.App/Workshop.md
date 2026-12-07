@@ -1,7 +1,21 @@
 # MyTower.app — Workshop and Enhancements
 
-**Inspection date:** 2026-12-05  
-**Coverage:** Representative individual pages from Attack, Defense, Utility, and Enhancement routes. This is not a full extraction of all upgrade levels.
+**Original inspection:** 2026-12-05  
+**Latest audit update:** 2026-12-07  
+**Coverage:** Complete reference-side catalogue crosswalk for 48 base Workshop upgrades and 18 Enhancements. Historical MyTower indexed captures cover 15/48 base routes and 5/18 Enhancement routes; the 2026-12-07 direct retrieval pass attempted all 66 routes but returned 62 inaccessible results, four shell-only pages, and zero readable numeric tables. This is not a complete MyTower level-by-level extraction.
+
+
+
+## Current audit status — 2026-12-07
+
+- **Reference catalogue:** 48/48 base Workshop upgrades and 18/18 Enhancements cross-referenced against the pinned SDK and versioned Tower Hub references.
+- **MyTower evidence:** historical indexed captures remain 15/48 base routes and 5/18 Enhancements. The latest direct retrieval attempt returned 62 `TIDAK DAPAT DIAKSES`, four page shells without readable tables, and zero usable numeric tables.
+- **Shell-only routes:** base Defense Absolute and Enemy Health Level Skip; Enhancement Attack Speed + and Coin Bonus +. Shell-only means the page shell was returned but no table content was readable.
+- **SDK provenance:** `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. Preserve the auxiliary cost-array/effective-paths layer separately from the older progression-definition/test layer.
+- **Version handling:** Tower Hub's 2026-07-29 snapshot and its later v29.0.5 snapshot (verified 2026-11-01) are retained as dated variants, not merged.
+- **Completion:** reference catalogue complete; MyTower numeric reconciliation incomplete. Inaccessible MyTower values remain unknown and are not substituted with SDK/Tower Hub values.
+
+**Editorial chronology:** sections dated 2026-12-05 and earlier 2026-12-06 checkpoints are retained as an audit trail. Where they state provisional gaps or next actions that differ from this current status, use the later consolidation (2026-12-06), numeric reference pass (2026-12-06), and direct-access audit (2026-12-07). In particular, the earlier Free Utility Upgrade cap interpretation of 56 is superseded by 99 purchases; its remaining cap discrepancy is resolved to the extent documented in the later cross-check.
 
 ## Route families
 
@@ -477,11 +491,11 @@ Therefore, the auxiliary JSON must not be silently treated as the runtime cap. I
 - This is not a full Workshop catalogue reconciliation. Only representative MyTower rows are checked against the SDK and Tower Hub.
 - Direct MyTower page bodies listed above remain **TIDAK DAPAT DIAKSES**. Obtain a readable rendered page/export before claiming full source revalidation.
 - MyTower page coverage is incomplete for the complete Attack, Defense and Utility upgrade lists and all 18 enhancement tables.
-- The Health + cap and Free Utility Upgrade cap/page-state discrepancies need a versioned in-game or source export to resolve.
+- At this checkpoint, the Health + cap and Free Utility Upgrade cap/page-state discrepancies were still listed as unresolved. The later audit consolidation below supersedes the Free Utility Upgrade concern: the corrected indexed capture and SDK/Tower Hub totals support 99 purchases. The Health + source-layer/version discrepancy remains open.
 - The SDK's 48 raw table keys versus 47 mapped definitions, and its auxiliary JSON versus runtime cap disagreement, remain recorded rather than silently repaired.
 - No claim in this document is promoted to verified game behavior solely because GRE metadata, SDK declarations, or Tower Hub pages contain it.
 
-**Status: PARTIALLY RECONCILED — NOT COMPLETE.** Continue with the remaining MyTower Workshop pages and cap checks before moving to another documentation file/domain.
+**Historical checkpoint status (2026-12-05): PARTIALLY RECONCILED — NOT COMPLETE.** This checkpoint is superseded by the later audit consolidation and direct-access audit below; it is retained for chronology, not as the current status.
 
 
 ## Revalidation correction — current MyTower tables and v29 enhancement caps — 2026-12-05
@@ -749,7 +763,7 @@ The original route-coverage figures (15/48 base and 5/18 enhancements) describe 
 4. The file does not yet establish complete coverage of all 48 base upgrades or all 18 Enhancements, and it does not establish complete level-by-level cost/value agreement for the sampled routes.
 5. No missing values have been interpolated, no formulas have been inferred from a few rows, and no GRE metadata has been promoted to proof of numeric gameplay behavior.
 
-**Current status: PARTIALLY RECONCILED — NOT COMPLETE.** This document remains the active Workshop comparison record. Further work should continue by completing the missing MyTower route captures and full Enhancement tables, then reconciling each numeric row against version-pinned SDK/Tower Hub data.
+**Status at this 2026-12-06 checkpoint: PARTIALLY RECONCILED — NOT COMPLETE.** The later numeric reference completion pass and 2026-12-07 access audit below update this checkpoint. The catalogue is now complete on the reference side, while MyTower's full numeric reconciliation remains incomplete.
 
 
 ## Complete catalogue crosswalk — MyTower route coverage vs SDK raw catalogue — 2026-12-06
