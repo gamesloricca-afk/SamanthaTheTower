@@ -165,3 +165,112 @@ The existing MyTower content describes Help/path interactions for these modules,
 | Critical Chance substat rarity values | **Open source discrepancy (Epic–Mythic)** |
 
 **Disposition:** reference-side module catalogue and system structure have been expanded. The MyTower-only Modules audit remains partial because no complete standalone detail-page capture was obtained. No SDK or Tower Hub value is represented as a MyTower observation.
+
+
+## Complete SDK module substat value tables — pinned 0.14.1 — 2026-12-07
+
+The following tables transcribe the pinned SDK `src/data/modules/substats.ts` catalog. This fills the **SDK reference-value** layer, not missing MyTower standalone pages. Empty cells mean the SDK catalog does not list that rarity for the effect; they are not zero values. Source commit: `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+
+### Cannon (17 SDK chart entries)
+
+| Substat | Common | Rare | Epic | Legendary | Mythic | Ancestral |
+|---|---:|---:|---:|---:|---:|---:|
+| Attack Speed | +0.3 | +0.5 | +0.7 | +1 | +3 | +5 |
+| Critical Chance | +2% | +3% | +6% | +8% | +10% | +10% |
+| Critical Factor | +2x | +4x | +5x | +8x | +12x | +15x |
+| Attack Range | +2m | +4m | +8m | +12m | +20m | +30m |
+| Damage / Meter | +3% | +5% | +7% | +14% | +20% | +30% |
+| Multishot Chance | +0.3 | +3% | +5% | +7% | +10% | +13% |
+| Multishot Targets | — | — | +1 | +2 | +3 | +4 |
+| Rapid Fire Chance | — | +2% | +4% | +6% | +9% | +12% |
+| Rapid Fire Duration | — | +0.4s | +0.8s | +1.4s | +2.5s | +3.5s |
+| Bounce Shot Chance | — | +2% | +3% | +5% | +9% | +12% |
+| Bounce Shot Targets | — | — | +1 | +2 | +3 | +4 |
+| Bounce Shot Range | — | +0.5m | +0.8m | +1.2m | +1.6m | +2m |
+| Super Crit Chance | — | — | +3% | +5% | +7% | +10% |
+| Super Crit Multi | — | — | +2x | +3x | +5x | +7x |
+| Rend Armor Chance | — | — | — | +2% | +5% | +8% |
+| Rend Armor Multi | — | — | — | +2% | +5% | +8% |
+| Max Rend Armor Multi | — | — | — | +2x | +3x | +5x |
+
+### Defense (17 SDK chart entries)
+
+| Substat | Common | Rare | Epic | Legendary | Mythic | Ancestral |
+|---|---:|---:|---:|---:|---:|---:|
+| Health Regen | +0.2x | +0.4x | +0.6x | +1x | +2x | +4x |
+| Defense % | +1% | +2% | +3% | +5% | +6% | +8% |
+| Defense Absolute | 0.15x | 0.25x | +0.4x | +1x | +5x | +10x |
+| Thorns Damage | — | — | +2% | +4% | +7% | +10% |
+| Lifesteal | — | — | +0.3% | +0.5% | +1.5% | +2% |
+| Knockback Chance | — | — | +2% | +4% | +6% | +9% |
+| Knockback Force | — | — | +0.1 | +0.4 | +0.9 | +1.5 |
+| Orb Speed | — | — | +1 | 1.5 | +2 | +3 |
+| Orbs | — | — | — | — | +1 | +2 |
+| Shockwave Size | — | — | +0.1 | +0.3 | +0.7 | +1 |
+| Shockwave Frequency | — | — | -1 | -2 | +-3 | -4 |
+| Land Mine Damage | — | +0.3x | +0.5x | +1.5x | +5x | +8x |
+| Land Mine Chance | — | +1.5% | +3% | +6% | +9% | +12% |
+| Land Mine Radius | — | +0.1 | +0.15 | +0.3 | +0.75 | +1 |
+| Death Defy | — | — | — | +1.5% | +3.5% | +5% |
+| Wall Health | — | — | +0.2x | +0.4x | +0.9x | +1.2x |
+| Wall Rebuild | — | — | -20s | -40s | -60s | -100s |
+
+### Generator (13 SDK chart entries)
+
+| Substat | Common | Rare | Epic | Legendary | Mythic | Ancestral |
+|---|---:|---:|---:|---:|---:|---:|
+| Cash Bonus | +0.1x | +0.2x | +0.3x | +0.5x | +1.2x | +2.5x |
+| Cash / Wave | +30 | +50 | +100 | +200 | +500 | +1000 |
+| Coins / Kill Bonus | +0.1x | +0.2x | +0.3x | +0.4x | +0.5x | +0.6x |
+| Coins / Wave | +20 | +35 | +60 | +120 | +200 | +350 |
+| Free Attack Upgrade | +2% | +4% | +6% | +8% | +10% | +12% |
+| Free Defense Upgrade | +2% | +4% | +6% | +8% | +10% | +12% |
+| Free Utility Upgrade | +2% | +4% | +6% | +8% | +10% | +12% |
+| Interest / Wave | — | — | +2% | +4% | +6% | +8% |
+| Recovery Amount | — | — | +3% | +5% | +7% | +10% |
+| Max Recovery | — | — | +0.4x | +0.7x | +1x | +1.5x |
+| Package Chance | — | — | +5% | +8% | +11% | +15% |
+| Enemy Health Level Skip | — | — | +2% | +4% | +6% | +8% |
+| Enemy Attack Level Skip | — | — | +2% | +4% | +6% | +8% |
+
+### Core (25 SDK chart entries)
+
+| Substat | Common | Rare | Epic | Legendary | Mythic | Ancestral |
+|---|---:|---:|---:|---:|---:|---:|
+| Golden Tower - Bonus | — | — | +1x | +2x | +3x | +4x |
+| Golden Tower - Duration | — | — | — | +2s | +4s | +7s |
+| Golden Tower - Cooldown | — | — | — | -6s | -8s | -12s |
+| Black Hole - Size | +2m | +4m | +6m | +8m | +10m | +12m |
+| Black Hole - Duration | — | — | — | +2s | +3s | +4s |
+| Black Hole - Cooldown | — | — | — | -2s | -3s | -4s |
+| Spotlight - Bonus | +1.2x | +2.5x | +3.5x | +10x | +15x | +20x |
+| Spotlight - Angle | — | — | +3° | +6° | +11° | +15° |
+| Chrono Field - Duration | — | — | — | 43s | +7s | +10s |
+| Chrono Field - Speed Reduction | — | — | +3% | +8% | +11% | +15% |
+| Chrono Field - Cooldown | — | — | — | -4s | -7s | -10s |
+| Death Wave - Damage | +8x | +15x | +25x | +50x | +100x | +250x |
+| Death Wave - Cooldown | — | — | — | -6s | -10s | -13s |
+| Smart Missiles - Damage | +8x | +15x | +25x | +50x | +100x | +250x |
+| Smart Missiles - Quantity | — | — | 1 | +2 | +4 | +5 |
+| Smart Missiles - Cooldown | — | — | — | -2s | -4s | -6s |
+| Inner Land Mines - Damage | +2x | +5x | +15x | +40x | +100x | +150x |
+| Inner Land Mines - Quantity | — | — | — | 1 | +2 | +3 |
+| Inner Land Mines - Cooldown | — | — | -5s | -8s | -10s | -13s |
+| Poison Swamp - Damage | +0.5x | +0.8x | +1.5x | +4x | +10x | +20x |
+| Poison Swamp - Duration | — | — | — | +5s | +10s | +13s |
+| Poison Swamp - Chance | — | +3% | +4% | +8% | +11% | +15% |
+| Chain Lightning - Damage | +8x | +15x | +25x | +50x | +100x | +250x |
+| Chain Lightning - Quantity | — | — | +1 | +2 | +3 | +4 |
+| Chain Lightning - Chance | +2% | +4% | +6% | +9% | +12% | +15% |
+
+### SDK data-only exception not listed in its chart-mirrored catalogue
+
+| Category | Substat | Common | Rare | Epic | Legendary | Mythic | Ancestral | Note |
+|---|---|---|---|---|---|---|---|---|
+| Core | Death Wave - Quantity | — | — | +1 | +2 | +3 | +4 | Present in SDK save/module cluster data; omitted from the chart-mirrored `MODULE_SUBSTAT_CANONICAL_DATA` and exposed separately as `MODULE_SUBSTATS_MISSING_FROM_CHART` |
+
+**SDK count:** 72 chart-mirrored entries (Cannon, Defense, Generator, Core) plus one Core data-only exception = 74 SDK definitions. Tower Hub labels its visible substat catalogue as 73 effects; this count difference is not silently reconciled because the SDK explicitly calls Death Wave - Quantity missing from the chart. The prior 73 count in the cross-reference is Tower Hub's page count, not a claim that both source catalogues have identical membership.
+
+**Tower Hub overlap and discrepancy controls:** the opened Tower Hub page shows only the first 10 of each family in its text capture, despite “Show all” counts of 17 Cannon, 17 Armor, 13 Generator and 26 Core. The previously documented Critical Chance rarity mismatch remains open (Epic/Legendary/Mythic: Tower Hub +4/+6/+8%; SDK +6/+8/+10%). Values such as Defense Absolute are represented in different units (Tower Hub 15/25/40/100/500/1000; SDK 0.15x/0.25x/0.4x/1x/5x/10x) and should be normalized before being called conflicts. Do not claim all 73 Tower Hub rows have been compared until their full table rows are accessible.
+
+Source links: [SDK substats.ts](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/substats.ts) · [Tower Hub Sub-Module Effects](https://www.tower-hub.com/wiki/module/sub-module-effects).
