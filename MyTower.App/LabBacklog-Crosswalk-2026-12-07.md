@@ -400,3 +400,26 @@ The four candidates counted as identity-only are explicitly:
 The cap is from the generated SDK research identity/index, not evidence that a matching number of cost/time rows exists. Do not synthesize level data for these records.
 
 The two review rows remain separate: #34 Overcharge Enemy Attack vs Overcharge Enemy Damage is a subject review; #65 Presets vs Card Presets is a label/identity review. Do not conflate Presets with the distinct Global Presets record.
+
+
+## P1–P3 processing and backlog separation — 2026-12-07
+
+The P1–P3 cross-source reconciliation pass is complete for all 211 candidates in this crosswalk. The priority counts and SDK data disposition are:
+
+| Priority | Candidates | SDK per-level arrays | SDK identity-only | Identity/subject review |
+|---|---:|---:|---:|---:|
+| P1 | 34 | 33 | 0 | 1 subject review |
+| P2 | 52 | 49 | 3 | 0 |
+| P3 | 125 | 123 | 1 | 1 name/identity review |
+| **Total** | **211** | **205** | **4** | **2** |
+
+The four SDK identity-only records remain **Overcharge Exponent Reducer**, **Commander Radius**, **Saboteur Attack Speed**, and **Global Presets**. The two review cases remain **Overcharge Enemy Attack vs Overcharge Enemy Damage** (subject review) and **Presets vs Card Presets** (name/identity review). These are documented gaps, not silently completed values.
+
+Tower Hub crosswalk disposition remains 197 direct/normalized wiki matches, 12 wiki-only entries, one label variant, and one subject review. Its 230-lab wiki catalogue, 217-lab v29 calculator, and the pinned SDK catalogue are separate datasets; aggregate level/time/coin summaries must not be represented as individual MyTower observations.
+
+**Backlog accounting (do not double-count):**
+- P1–P3 **cross-source reconciliation backlog: 0/211 remaining**. All 211 candidate identities have been classified against the pinned SDK and Tower Hub references; per-level SDK arrays are available for 205.
+- **MyTower direct-page capture backlog: 211 uninspected candidate routes** remains open. This is a different workstream. The folder still has 18 complete direct page tables and one partial direct table; external SDK/Tower Hub references do not reduce this count.
+- Tower Hub detail-page fallback tables are now 16 candidates in [Labs.md](Labs.md): 15 multi-level first-10 extracts and one complete one-level table. These remain external fallback rows, not MyTower captures.
+
+This closes the P1–P3 cross-source reconciliation work without claiming that all 211 individual MyTower pages have been opened or that the 4 SDK identity-only and 2 review cases have numeric tables.
