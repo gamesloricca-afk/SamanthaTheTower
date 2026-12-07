@@ -535,3 +535,8 @@ These are external SDK reference artifacts, not MyTower captures. See [Workshop.
 ## Modules unique-effect matrix QA — 2026-12-07
 
 The new 28-module SDK matrix in [Modules.md](Modules.md) has been checked for unresolved template placeholders and percentage formatting. Multiverse Nexus rarity offsets and Gilded Sniper's 10%–40% chance description are now rendered explicitly; the underlying SDK numeric rarity values remain unchanged.
+
+
+## Modules Tower Hub visible rows captured — 2026-12-07
+
+[Modules.md](Modules.md) now contains all 40 Tower Hub rows exposed in the retrieved first-10-per-family page body. The remaining 33 Tower Hub rows (7 Cannon, 7 Armor, 3 Generator, 16 Core) are explicitly marked as not exposed; SDK values are not substituted into Tower Hub columns. The Tower Hub/SDK Critical Chance discrepancy remains unresolved.
