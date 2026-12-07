@@ -40,3 +40,12 @@ The latest source-only review narrows the unresolved items:
 **Still OPEN:** current balance source, Tournament/Guardian selector, account Min Range semantic resolution, Workshop+, complete Core effect-ID crosswalk, complete module→Workshop effect crosswalk, Tournament rank/league/latest result source.
 
 **Next gate:** full synthetic ten-section assembly remains blocked until those source mappings are resolved. Live test remains deferred. No runtime or player data changes. Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-07 — Consumer/catalog tracing checkpoint
+
+Newly verified: schema-level current balance field names; `tournamentPreset` selector existence; IDS named Cards preset parser; IDS Workshop+ parser; module effect-ID→cluster→label/category/rarity resolver; Tournament current league schema fields.
+
+Still blocked: report extractor integration for balances; mapping Tournament selector to global/domain preset and a Guardian selector; account-specific Min Range and WS+ preset resolution; all Core effect→consumer formula paths; non-Core module→Workshop contribution formulas; typed Tournament Records rank/latest-result interpretation.
+
+No player IDS or save was used. No report assembly/live test executed. Samantha remains NOT OPERATIONAL.
