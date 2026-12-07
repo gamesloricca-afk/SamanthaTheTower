@@ -587,3 +587,10 @@ The Owner has declared the remaining 211 P1–P3 MyTower route checks complete a
 [Help.md](Help.md#tower-stats--condensed-owner-provided-notes) now contains the owner-provided condensed Tower Stats summary attributed to https://mytower.app/help/tower-stats.md. [Data.md](Data.md#tower-stats--help-reference) indexes it. The summary preserves the supplied attack and defense formulas, numbers, hit-resolution order, frame-rate caveats and related links.
 
 **Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live URL was not independently retrieved during this update. This is not a direct page capture or independent gameplay verification. No SDK/Tower Hub values were substituted, no game-version applicability was inferred, and no canonical GKB publication is implied.
+
+
+## Glossary Help transcription — 2026-12-08
+
+[Help.md](Help.md#glossary--owner-provided-transcription) now includes the owner-provided Glossary transcription from https://mytower.app/help/glossary, and [Data.md](Data.md#glossary--help-reference) indexes it. It preserves notation conventions and the supplied short forms across game mechanics, modules, resources, builds and site terminology.
+
+**Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live URL was not independently retrieved; this is not a direct page capture or gameplay verification. Account/save-dependent outputs remain out of scope for static reference notes.
