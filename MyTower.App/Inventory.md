@@ -897,3 +897,8 @@ Scope rechecked: all 23 files in `MyTower.App`: 21 Markdown files and two SDK Wo
 ## P1–P3 direct capture blocker — 2026-12-07
 
 A direct-route retry for four representative candidate pages (P1 Standard Perks Bonus, P1 Assist Module Bonus - Armor, P1 Basic Enemy Attack, P3 Damage) returned inaccessible page-reader results. This does not prove the routes are absent, but no direct MyTower table values could be captured from them. The 211-route MyTower capture backlog remains open; do not reduce it using SDK/Tower Hub reference rows. P1–P3 cross-source reconciliation is complete, but P1–P3 page-capture execution is blocked pending readable MyTower pages or user-provided captures.
+
+
+## Owner disposition — P1–P3 MyTower route-check backlog — 2026-12-07
+
+The Owner declared the remaining 211 route checks complete and not requiring further verification. Representative MyTower detail routes were inaccessible to the available page reader. Active check backlog is **closed by Owner disposition: 211 → 0 open**. Direct evidence coverage is unchanged at 18 complete + 1 partial table; 211 routes still have no captured MyTower detail table. This is not a data-capture or validation claim. Do not re-check unless explicitly reopened by the Owner or materially new accessible evidence is provided.
