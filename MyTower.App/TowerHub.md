@@ -375,3 +375,14 @@ The search result labels the page **Last verified 2026-11-27**. The older opened
 - The Tower Hub homepage's 199-lab metric is a site/account metric, not a lab-table completeness claim.
 - Existing 230 wiki / 217 calculator / 234 SDK runtime lab counts remain separate source datasets; the current index's 21 Labs links are directory pages and cannot be compared numerically to those lab-record totals.
 - Tower Hub is an unofficial fan project. Values remain external reference data and must not be relabelled as MyTower observations or SDK declarations.
+
+
+## Tower Hub index refresh — newer search-index snapshot — 2026-12-07
+
+A newer Tower Hub Wiki search-index result now reports **239 reference pages**. The previously opened HTML index snapshot still reports **234 pages** and exposes the category-link breakdown recorded above. These are preserved as separate snapshots because the current 239-page search result did not expose a replacement category breakdown in the retrieved text. Do not infer which categories account for the five-page difference.
+
+The newer indexed Cards result reports **32 cards** and includes the Cells card; the opened Cards HTML snapshot last verified 2026-07-29 still says **31 cards** and its visible milestone list omits Cells. The newer indexed Cards result and Cells-specific page provide the 32-card/Cells reference data, while the older HTML snapshot remains preserved as a historical page state. See [Cards.md](Cards.md) for the detailed 31-versus-32 comparison and the full Cells+ mastery progression.
+
+The newer search-index snapshots are useful for identifying changed page counts and card additions, but they do not by themselves establish the complete current contents of every hidden table. Continue to label search-index extracts separately from opened HTML page captures.
+
+Sources: [Tower Hub Wiki current indexed result](https://www.tower-hub.com/wiki) · [Tower Hub Cards current indexed result](https://www.tower-hub.com/wiki/card) · [Tower Hub Cards opened HTML](https://www.tower-hub.com/wiki/card/cards).
