@@ -270,3 +270,79 @@ Sources:
 - [Tower Hub Card Masteries HTML snapshot](https://www.tower-hub.com/wiki/card/card-masteries)
 - [SDK card templates — pinned 0.14.1](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts)
 - [SDK card template types](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/types.ts)
+
+
+## Complete SDK card and mastery level ladders — pinned 0.14.1 — 2026-12-07
+
+The preceding 32-card crosswalk records level-1 and level-7 endpoints. This table fills the missing intermediate levels and all ten mastery effect values from the pinned SDK source. It is a complete **SDK reference table**, not a claim that MyTower exposed all 32 card routes or that Tower Hub's older HTML snapshot contained all 32.
+
+**Provenance:** `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, `src/data/cards/data.ts`; schema: `src/data/cards/types.ts`. The SDK defines seven card levels (L1–L7), nine Mastery Lab levels (M1–M9), and ten mastery effects (M0–M9), because unlocking a mastery grants M0 before any lab research. Values retain the SDK's raw numeric representation; interpret them using the two type columns. Percent values are percentage points where the card/mastery type is `percent`; `multi` values are multipliers; `duration` values are seconds; `flat` values are raw counts or flat values.
+
+| Card | Rarity | Card value type | L1 / L2 / L3 / L4 / L5 / L6 / L7 | Mastery | Mastery value type | M0 / M1 / M2 / M3 / M4 / M5 / M6 / M7 / M8 / M9 |
+|---|---|---|---|---|---|---|---|
+| Damage | common | multi | 1.5 / 2 / 2.4 / 2.8 / 3.2 / 3.6 / 4 | Damage+ | multi | 1.4 / 1.8 / 2.2 / 2.6 / 3 / 3.4 / 3.8 / 4.2 / 4.6 / 5 |
+| Attack Speed | common | multi | 1.25 / 1.4 / 1.55 / 1.7 / 1.85 / 2 / 2.15 | Attack Speed+ | multi | 1.03 / 1.06 / 1.09 / 1.12 / 1.15 / 1.18 / 1.21 / 1.24 / 1.27 / 1.3 |
+| Health | common | multi | 1.5 / 2 / 2.4 / 2.8 / 3.2 / 3.6 / 4 | Health+ | multi | 1.2 / 1.4 / 1.6 / 1.8 / 2 / 2.2 / 2.4 / 2.6 / 2.8 / 3 |
+| Health Regen | common | multi | 1.4 / 1.6 / 1.8 / 2 / 2.2 / 2.4 / 2.6 | Health Regen+ | multi | 1.4 / 1.8 / 2.2 / 2.6 / 3 / 3.4 / 3.8 / 4.2 / 4.6 / 5 |
+| Range | common | multi | 1.15 / 1.2 / 1.25 / 1.3 / 1.35 / 1.4 / 1.45 | Damage / Meter | multi | 1.2 / 1.4 / 1.6 / 1.8 / 2 / 2.2 / 2.4 / 2.6 / 2.8 / 3 |
+| Cash | common | multi | 1.2 / 1.4 / 1.6 / 1.8 / 2 / 2.2 / 2.4 | Elite Farming | percent | 0.4 / 0.8 / 1.2 / 1.6 / 2 / 2.24 / 2.8 / 3.2 / 3.6 / 4 |
+| Coins | common | multi | 1.15 / 1.2 / 1.25 / 1.3 / 1.35 / 1.4 / 1.45 | Coins+ | multi | 1.03 / 1.06 / 1.09 / 1.12 / 1.15 / 1.18 / 1.21 / 1.24 / 1.27 / 1.3 |
+| Slow Aura | common | percent | 13 / 16 / 19 / 22 / 25 / 28 / 31 | Slow Attack | percent | 5 / 10 / 15 / 20 / 25 / 30 / 35 / 40 / 45 / 50 |
+| Critical Chance | common | percent | 5 / 6 / 7 / 8 / 9 / 10 / 11 | Slow Attack | percent | 1 / 2 / 3 / 4 / 5 / 6 / 7 / 8 / 9 / 10 |
+| Enemy Balance | common | multi | 1.3 / 1.4 / 1.5 / 1.6 / 1.7 / 1.8 / 1.9 | Elite Balance | percent | 6 / 12 / 18 / 24 / 30 / 36 / 42 / 48 / 54 / 60 |
+| Extra Defense | common | percent | 5 / 6 / 7 / 8 / 9 / 10 / 11 | Extra Defense+ | percent | 0.7 / 1.4 / 2.1 / 2.8 / 3.5 / 4.2 / 4.9 / 5.6 / 6.3 / 7 |
+| Fortress | common | multi | 1.3 / 1.45 / 1.6 / 1.75 / 1.9 / 2.05 / 2.2 | Fortress Walls | duration | 10 / 20 / 30 / 40 / 50 / 60 / 70 / 80 / 90 / 100 |
+| Free Upgrades | rare | percent | 4 / 5 / 6 / 7 / 8 / 9 / 10 | Locked Upgrade | flat | 1 / 2 / 3 / 4 / 5 / 6 / 7 / 8 / 9 / 10 |
+| Extra Orb | rare | flat | 0.3 / 0.4 / 0.5 / 0.6 / 0.7 / 0.8 / 0.9 | Coin Orb | multi | 1.04 / 1.08 / 1.12 / 1.16 / 1.2 / 1.24 / 1.28 / 1.32 / 1.36 / 1.4 |
+| Plasma Cannon | rare | percent | 30 / 34 / 38 / 42 / 46 / 50 / 54 | Elite Cannon | percent | 5 / 10 / 15 / 20 / 25 / 30 / 35 / 40 / 45 / 50 |
+| Critical Coin | rare | percent | 15 / 18 / 21 / 24 / 27 / 30 / 33 | Double Coins | percent | 10 / 20 / 30 / 40 / 50 / 60 / 70 / 80 / 90 / 100 |
+| Wave Skip | rare | percent | 9 / 10 / 11 / 13 / 15 / 17 / 19 | Double Wave Skip | percent | 10 / 15 / 20 / 25 / 30 / 35 / 40 / 45 / 50 / 55 |
+| Intro Sprint | rare | flat | 20 / 30 / 40 / 50 / 60 / 80 / 100 | Warp Speed | multi | 1.8 / 3.6 / 5.4 / 7.2 / 9 / 10.8 / 12.6 / 14.4 / 16.2 / 18 |
+| Land Mine Stun | rare | duration | 1.4 / 1.8 / 2.2 / 2.6 / 3 / 3.4 / 3.8 | Flashbang | percent | 2.7 / 5.4 / 8.1 / 10.8 / 13.5 / 16.2 / 18.9 / 21.6 / 24.3 / 27 |
+| Recovery Package Chance | rare | percent | 15 / 18 / 21 / 24 / 27 / 30 / 33 | Care Package | percent | 0.4 / 0.8 / 1.2 / 1.4 / 1.8 / 2.4 / 2.8 / 3.2 / 3.6 / 4 |
+| Cells | rare | flat | 2 / 4 / 6 / 8 / 10 / 12 / 14 | Cells+ | multi | 1.05 / 1.08 / 1.11 / 1.14 / 1.17 / 1.2 / 1.23 / 1.26 / 1.29 / 1.32 |
+| Death Ray | epic | duration | 2.3 / 2.7 / 3.1 / 3.5 / 3.9 / 4.4 / 4.9 | Enhanced Ray | percent | 5 / 10 / 15 / 20 / 25 / 30 / 35 / 40 / 45 / 50 |
+| Energy Net | epic | duration | 2.5 / 2.8 / 3.1 / 3.4 / 3.7 / 4 / 4.3 | Electrified Net | multi | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20 |
+| Super Tower | epic | multi | 2.5 / 2.9 / 3.3 / 3.7 / 4.1 / 4.5 / 5 | Ultimate Tower | duration | 3 / 6 / 9 / 12 / 15 / 18 / 21 / 24 / 27 / 30 |
+| Second Wind | epic | duration | 10 / 15 / 20 / 25 / 30 / 35 / 40 | Angel Wings | multi | 1.9 / 2.8 / 3.7 / 4.6 / 5.5 / 6.4 / 7.3 / 8.2 / 9.1 / 10 |
+| Demon Mode | epic | duration | 180 / 200 / 220 / 240 / 260 / 280 / 300 | Demon Revenge | multi | 1.5 / 2 / 2.5 / 3 / 3.5 / 4 / 4.5 / 5 / 5.5 / 6 |
+| Energy Shield | epic | duration | 20 / 18 / 16 / 14 / 12 / 10 / 8 | Repel | percent | 5 / 10 / 15 / 20 / 25 / 30 / 35 / 40 / 45 / 50 |
+| Wave Accelerator | epic | percent | 30 / 34 / 38 / 42 / 46 / 50 / 54 | Spawn Accelerator | percent | 110 / 120 / 130 / 140 / 150 / 160 / 170 / 180 / 190 / 200 |
+| Berserker | epic | percent | 0.8 / 0.9 / 1 / 1.1 / 1.2 / 1.3 / 1.4 | Viking Funeral | duration | 30 / 60 / 90 / 120 / 150 / 180 / 210 / 240 / 270 / 300 |
+| Ultimate Crit | epic | percent | 1 / 1.33 / 1.66 / 2 / 2.33 / 2.66 / 3 | Ultimate Crit+ | percent | 0.3 / 0.7 / 1 / 1.3 / 1.7 / 2 / 2.3 / 2.7 / 3 / 3.3 |
+| Nuke | epic | percent | 25 / 35 / 45 / 55 / 65 / 80 / 100 | Radiation | percent | 5 / 10 / 15 / 20 / 25 / 30 / 35 / 40 / 45 / 50 |
+| Area of Effect | epic | percent | 5 / 8 / 11 / 14 / 17 / 20 / 25 | Blast Zone | percent | 2.5 / 5 / 7.5 / 10 / 12.5 / 15 / 17.5 / 20 / 22.5 / 25 |
+
+### Shared Card Mastery Lab time and coin costs — Tower Hub opened HTML snapshot
+
+Tower Hub's opened Cards HTML page (last verified 2026-07-29) states that all card Mastery Labs share the same nine research costs and times. The rows below are transcribed from that page, not derived from the SDK.
+
+| Mastery Lab level | Research time | Coin cost |
+|---:|---|---:|
+| 1 | 20d 20h 0m 0s | 1.10q |
+| 2 | 31d 6h 0m 0s | 1.30q |
+| 3 | 41d 16h 0m 0s | 2.00q |
+| 4 | 52d 2h 0m 0s | 3.40q |
+| 5 | 62d 12h 0m 0s | 5.60q |
+| 6 | 72d 22h 0m 0s | 7.70q |
+| 7 | 83d 8h 0m 0s | 9.10q |
+| 8 | 93d 18h 0m 0s | 9.80q |
+| 9 | 104d 4h 0m 0s | 10.00q |
+
+This nine-row cost table is separate from the ten mastery effect values in the SDK table above. In particular, M0 is granted on unlock and has no Mastery Lab research cost.
+
+### Tower Hub card source-version boundary
+
+The opened Tower Hub Cards HTML page says 31 cards, 49,600 Gems to max, and 31 mastery rows (last verified 2026-07-29). The current indexed Cards result says 32 cards and includes Cells; the current indexed Cells page supplies the Cells card's Tier 4 Wave 40 unlock and Cells+ mastery. Therefore:
+- The SDK table above has 32 card records, including Cells.
+- The opened Tower Hub HTML snapshot remains a 31-card historical snapshot.
+- The newer indexed Tower Hub catalogue is 32 cards, but the opened HTML table does not expose the complete 32-row mastery matrix.
+- Tower Hub's opened mastery overview displays only its first 10 rows in the readable capture; it is not sufficient to independently verify all 32 mastery ladders.
+- The Cells mastery is separately cross-checked against Tower Hub's indexed page; other full M0–M9 ladders in this appendix are SDK-sourced unless a MyTower sample above independently captures them.
+
+Sources:
+- [Pinned SDK card data](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts)
+- [Pinned SDK card types](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/types.ts)
+- [Tower Hub Cards HTML snapshot](https://www.tower-hub.com/wiki/card/cards)
+- [Tower Hub current indexed Cards page](https://www.tower-hub.com/wiki/card)
+- [Tower Hub Cells card](https://www.tower-hub.com/wiki/card/cards-cells)
