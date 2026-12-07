@@ -374,7 +374,7 @@ This update changes the documentation/access ledger only. It does not assert tha
 
 The SDK/Tower Hub reference comparison has been expanded across the MyTower.App files:
 - [Modules.md](Modules.md): all 73 pinned SDK substat definitions are now represented (72 chart-mirrored + one SDK data-only entry), with source anomalies and known Tower Hub differences retained.
-- [Relics.md](Relics.md): all 305 pinned SDK relic templates are transcribed; Tower Hub's current indexed 332 count remains a 27-entry unresolved version gap.
+- [Relics.md](Relics.md): all 305 pinned SDK relic templates are transcribed; Tower Hub's 332 rows now include 16 explicit SDK matches (orders 306–321) and 11 named Tower Hub-only rows (322–332); the full 305:332 join remains pending.
 - [UltimateWeapons.md](UltimateWeapons.md): all nine ordinary UW upgrade tracks and all nine UW+ ladders have reference-side caps, aggregate costs and Tower Hub links; Inner Land Mines retains a 10-stone aggregate discrepancy.
 - [Vault.md](Vault.md): the legacy SDK API tree is separated from the versioned generated v29.0.0 three-tree reference; the generated reference and Tower Hub v29.0.1 agree on 116 nodes, 1,368 levels and 72,987 total Keys, while SDK verification remains explicitly false.
 - [Data.md](Data.md): added the pinned SDK's 30-key Battle Condition index, tournament heat-effectiveness table, ELS Reduction alias/cap logic and an internal SDK comment inconsistency; the MyTower heat table remains separately sourced.
@@ -384,13 +384,13 @@ These additions complete several **reference-side catalogues**, not the MyTower 
 
 ## Tower Hub follow-up — wiki inventory and relic delta — 2026-12-07
 
-A follow-up source pass added the Tower Hub wiki index snapshot to [TowerHub.md](TowerHub.md) and transcribed 11 Tower Hub v29.2.1 relic rows (orders 322–332) absent by name from the pinned SDK 0.14.1 catalogue into a separate reference table in [Relics.md](Relics.md).
+A follow-up source pass added the Tower Hub wiki index snapshot to [TowerHub.md](TowerHub.md), matched Tower Hub orders 306–321 to 16 pinned SDK 0.14.1 relic templates, and transcribed orders 322–332 as 11 Tower Hub-only names in [Relics.md](Relics.md).
 
 Important scope distinctions:
 - Tower Hub's opened wiki index lists 234 reference pages across 11 categories. These are page-link counts, not counts of game items or numeric tables.
 - The Cards category's 35 linked pages include system pages; they are not 35 card items.
 - Tower Hub currently shows 199 labs tracked on its home page, while earlier source surfaces separately list 230 wiki labs and 217 calculator labs. These scopes are not merged.
-- The 11 relic rows reduce the unjoined headline count difference from 27 to a nominal 16, but do not resolve the remaining 16 by identity. The older 288-row Tower Hub HTML snapshot remains preserved separately from the later 332-row v29.2.1 search-index result.
+- The previous nominal 16-row arithmetic residual is now identified as Tower Hub orders 306–321, which match 16 SDK templates. The 11 rows 322–332 are absent by name from the SDK. An exhaustive 305:332 join remains pending. The older 288-row Tower Hub HTML snapshot remains preserved separately from the later 332-row v29.2.1 search-index result.
 
 No Tower Hub values were represented as direct MyTower observations or SDK declarations. The remaining MyTower page-capture gaps are unchanged.
 
