@@ -1035,3 +1035,270 @@ Used by the Paths:
 - [Simulator](https://mytower.app/tools/simulator)
 
 **Account-specific caution:** upgrade costs, next-buy rankings and build/run outcomes depend on the player's save and game version. Do not quote account-specific outputs from memory or from these notes. Use the player's own MyTower save and the site's available tools in the browser.
+
+
+## Glossary — owner-provided transcription
+
+**Source:** https://mytower.app/help/glossary  
+**Source title:** Glossary  
+**Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The repository owner supplied the complete text in the conversation; the live URL was not independently retrieved in this update. This is not a direct page capture or independent verification of game behavior. The page's own caveat says save-dependent costs, rankings and run outcomes must be obtained from the player's live save and current game version, not quoted from static notes.
+
+### Reading short forms
+
+- A `+` after a weapon or bot short form (GT+, BH+, Bot+) means its Plus upgrade, bought with stones. A `+` after a workshop name (Damage +, Enemy Level Skip +) means a coin-bought Workshop Enhancement.
+- Lowercase `r` before a weapon means a run-only copy granted by Unlock Random Ultimate Weapon (for example, rDW).
+- Lowercase `p` before a weapon means it is permanently active (pBH).
+- Lowercase letters after a weapon identify stats: `d` = duration (or damage), `c` = cooldown, `q` = quantity. Examples: GTd, BHc.
+- `#` after a card means its mastery; a number after # is the mastery lab level (ST#3).
+- `TO` means trade-off (CTO, RTO).
+- A trailing number usually counts or sizes something (ES3, pPS2, CF90).
+
+### Ultimate Weapons
+
+- **Barrage** — Missile Barrage lab for Smart Missiles; manually fired when ready.
+- **BH** — Black Hole; BH+ is Consume, dealing a share of wave enemy health to affected enemies when the hole ends.
+- **CF** — Chrono Field; CF+ is Chrono Loop, making enemies in the field spiral toward the tower.
+- **Chrono Jump** — Inner Land Mine - Chrono Jump lab.
+- **CL** — Chain Lightning; CL+ is Smite, with each hit having a chance to deal extra damage based on a share of wave enemy health, up to 100 hits per enemy. CL Thunder = Chain Thunder lab.
+- **DW** — Death Wave; DW+ = Kill Wall.
+- **GT** — Golden Tower; GT+ = Golden Combo, adding eligible kills to a combo paid as extra cash and coins when the activation ends.
+- **ILM** — Inner Land Mines; ILM+ = Charge Mines, increasing mine damage with time alive.
+- **d / c / q** — weapon duration (or damage), cooldown and quantity; also used for module substats (GTd, BHc).
+- **GTB** — Golden Tower Bonus upgrade or the perk of that name.
+- **Perma** — an Ultimate Weapon that stays active without gaps; the Perma tool checks BH, GT and DW.
+- **pBH / pGT / pPS / pCF** — the named weapon permanently active. pPS2 means two Poison Swamps active together; example: 100 s duration on 50 s cooldown. pCF90 / CF90 means permanent Chrono Field with 90% slow. 360 SL means Spotlight angle covers 360°.
+- **PS** — Poison Swamp (called “Swamp” in lab names); PS+ = Death Creep, making poison ticks ramp faster.
+- **rUW / rDW / rBH / rGT** — an unowned UW granted for one run by Unlock Random Ultimate Weapon. The perk copy has fixed upgrade levels above a newly unlocked weapon's level 0, but no labs or Plus. A perk-granted DW still gives its base coin and tower-health bonuses.
+- **SL** — Spotlight; SL+ = Light Range, boosting Spotlight damage bonus by Damage / Meter.
+- **SLM** — Spotlight Missiles lab, launching missiles at enemies in Spotlight; it has its own run switch.
+- **SM** — Smart Missiles; SM+ = Cover Fire, adding one missile every few seconds.
+- **Sync** — matching weapon (or bot) cooldowns so they activate together. Multiverse Nexus syncs DW, GT and BH. UW timing Sync is time-based; bot Synchronicity is spatial.
+- **TD** — The Dome (introduced in game version 30.0); TD+ = Preservation, retaining some activations after a hit resets The Dome.
+- **UW** — Ultimate Weapon. The ten listed are BH, CF, CL, DW, GT, ILM, PS, SL, SM and TD.
+- **UW+** — a weapon's Plus upgrade; each successive Plus unlock costs more stones.
+
+### Bots and Guardian
+
+- **AB** — Amplify Bot; Bot+ = Echoing Shot.
+- **BB** — Bot Bot; Bot+ = Maximum Power.
+- **Bot+** — a bot's Plus ability, unlocked with stones and levelled with medals.
+- **CD / Dur** — cooldown / duration (for example, Amp Bot CD or Gold Bot Dur).
+- **FB** — Flame Bot; Bot+ = Wildfire.
+- **GB** — Golden Bot; Bot+ = Bonus Cells.
+- **Guardian** — companion that runs chips: Attack, Summon, Scout, Bounty, Ally and Fetch. Chips and slots cost bits.
+- **Stun Bot** — condensed lab-name term for Thunder Bot.
+- **Synchronicity** — stone-bought upgrade available after all five Bot+ abilities are owned; buys 2–5 slots that keep bots spatially stacked so their areas overlap.
+- **TB** — Thunder Bot; Bot+ = Titan Shock.
+
+### Workshop and stats
+
+- **ASpd** — Attack Speed.
+- **CPK** — Coins / Kill Bonus workshop upgrade and lab.
+- **CPW** — Coins / Wave.
+- **Def % / Def Abs** — Defense % (workshop label: Defense Percent) / Defense Absolute.
+- **DPM** — Damage / Meter, distance-based bonus damage.
+- **EALS** — Enemy Attack Level Skip, workshop upgrade and lab.
+- **EHLS** — Enemy Health Level Skip; each wave adds its percentage to a running total and each full 100% skips one level of enemy-health growth.
+- **ELS** — Enemy Level Skip, meaning EHLS and EALS together. Enemy Level Skip + is the enhancement for both; “ELS Only” in Simulator buys both.
+- **Enhancements / WS+** — coin upgrades layered on workshop rows (Damage +, Health +, Coin Bonus +); Workshop Enhancements lab unlocks them. The source notes that an additional in-run stat level generally beats a 1% enhancement, with ELS as an exception requiring tier/run-length balancing.
+- **Frup** — free upgrades: chance a wave grants a free level to an attack, defense or utility upgrade. “Free-up locked” upgrades cannot be selected by free upgrades.
+- **Interest** — Interest / Wave, extra cash per wave as a percentage of held cash, up to a cap.
+- **KB** — Knockback Chance and Knockback Force.
+- **LM** — Land Mine, covering workshop Land Mine Chance, Damage and Radius; distinct from Inner Land Mines.
+- **Max Rend** — Max Rend Armor Multiplier lab.
+- **OBH** — Orbs Boss Hit lab; lets orbs damage Bosses and Tanks under Tank's Ultimate, removing a share of max health rather than killing outright.
+- **Pkg** — Recovery Package (Package Chance, Recovery Amount, Max Recovery).
+- **Regen** — Health Regen.
+- **SCC / SCM** — Super Crit Chance / Super Crit Mult.
+- **SW** — Shockwave in SW Size; Second Wind in SW Mastery and Recharge SW. Interpret by context.
+- **Wall Fort / Wall Invinc** — Wall Fortification / Wall Invincibility labs.
+- **Workshop / WS** — permanent coin upgrades in Attack, Defense and Utility; in-run levels are bought with cash.
+
+### Cards
+
+- **AoE** — Area of Effect card.
+- **CC** — Critical Chance card (also Crowd Control in run/build context).
+- **DDR** — Double Death Ray lab.
+- **DM** — Demon Mode card.
+- **DR** — Death Ray card.
+- **EB** — Enemy Balance card.
+- **EN** — Energy Net card.
+- **ES** — Energy Shield card; Extra ES = Energy Shield Extra Hit lab; ES2 / ES3 = shield that takes 2 / 3 hits.
+- **IS** — Intro Sprint card.
+- **Life savers** — Death Defy, Energy Shield, Second Wind, Demon Mode and Nuke.
+- **LMS** — Land Mine Stun card.
+- **#** — card mastery marker; Damage# = Damage Mastery, ST#3 = Super Tower Mastery lab level 3. Some players use + (ST+3), but # is less ambiguous.
+- **Mastery** — card mastery, unlocked with stones then researched as a lab; Berserker's mastery is Viking Funeral.
+- **PC** — Plasma Cannon card; some pages also use PC for Primordial Collapse module.
+- **SA** — Slow Aura card.
+- **ST** — Super Tower card.
+- **SW** — Second Wind card in card/mastery names.
+- **WA** — Wave Accelerator card.
+- **WS** — Wave Skip card or Workshop; use context.
+
+### Modules
+
+- **ACP** — Anti-Cube Portal (Armor): enemies touched by Shockwave take increased damage for 7 s.
+- **Anc** — Ancestral rarity; “Anc 5★” = Ancestral with five stars.
+- **AS** — Amplifying Strike (Cannon): tower damage ×5 briefly after Boss or Elite kill.
+- **AD** — Astral Deliverance (Cannon): each Bounce Shot hop multiplies projectile damage again; at Ancestral the stated factor is 1.8 per hop.
+- **Assist module** — second module of same type contributing a share of its effects; Assist Module labs increase that share.
+- **BA** — Being Annihilator (Cannon): increases Super Crit Chance; each super crit makes the next five shots super crits.
+- **BHD** — Black Hole Digestor (Generator): adds Coins / Kill Bonus for each free upgrade that wave, but free upgrades cannot raise Range.
+- **DC** — Dimension Core (Core): changes Chain Lightning and stacks its Shock.
+- **DP** — Death Penalty (Cannon): chance to mark each spawning enemy to die in one hit.
+- **Fodder** — copies spent to raise module rarity.
+- **GC** — usually Glass Cannon; sometimes Galaxy Compressor (Generator), where each Recovery Package reduces UW cooldowns except Poison Swamp.
+- **GS** — Gilded Sniper (Cannon): chance on each kill to apply all coin bonuses even out of range. In Income Breakdown, GS perk means Increase Max Game Speed.
+- **HB** — Havoc Bringer (Cannon): chance to max Rend Armor at once.
+- **HC** — Harmony Conductor (Core): poisoned enemies can miss attacks.
+- **IT** — Infinity Threshold (Generator): free upgrades can raise Damage, Health and Health Regen beyond the in-run level limit.
+- **MH** — Magnetic Hook (Core): fires Inner Land Mines at Bosses entering range.
+- **MVN** — Multiverse Nexus (Core): DW, GT and BH share a cooldown equal to their average plus rarity offset.
+- **NMP** — Negative Mass Projector (Armor): Orb hits lower enemy damage and speed, stacking to 50%.
+- **OA** — Orbital Augment (Armor): orbiting electrons deal a share of enemies' remaining health.
+- **OM** — Om Chip (Core): Spotlight follows Bosses and the Boss boosts damage to nearby enemies; distinct from OC (Overcharge).
+- **PC** — Primordial Collapse (Core): adds a Black Hole and reduces damage from enemies in BH range; PC can also mean Plasma Cannon card.
+- **PF** — Project Funding (Generator): multiplies tower damage by log10 of cash; the source notes smooth growth, not discrete jumps at powers of ten.
+- **PH** — Pulsar Harvester (Generator): projectile hits may lower enemy health and attack level by one.
+- **RB** — Restorative Bonus (Generator): each Recovery Package grants +50% Attack Speed temporarily.
+- **RR** — reroll, usually reroll shards or rerolling module substats.
+- **SD** — Space Displacer (Armor): Land Mines can spawn as Inner Land Mines.
+- **SF** — Sharp Fortitude (Armor): increases Wall health/regen and grants Wall Thorns that grow with hits.
+- **SH** — Singularity Harness (Generator): increases bot range; enemies burned by Flame Bot take double damage for the rest of their life.
+- **SP** — Sentry Protocol (Armor): Orbs stop moving and fire mini-orbs.
+- **SR** — Shrink Ray (Cannon): hits can shrink enemy mass.
+- **TB** — Tactical Barrage (Core), boosts Smart Missiles; TB can also mean Thunder Bot.
+- **Pity** — forced module pulls: 10 consecutive pulls without a Rare forces one; 150 without an Epic forces one.
+- **Pri Bonus / Ass Bonus / Ass Sub** — condensed names for Primary Module Bonus, Assist Module Bonus and Assist Module Substats labs; Gen = Generator.
+- **Rarity** — Common, Rare, Rare+, Epic, Epic+, Legendary, Legendary+, Mythic, Mythic+, Ancestral, then Ancestral with one to five stars. Unique effect begins at Epic.
+- **Shards** — module shards (Cannon, Armor, Generator, Core) level modules; reroll shards reroll substats.
+- **Substat** — extra effect rolled on a module; Effect Bans labs exclude selected effects from rolls.
+- **Unique effect** — named effect of an Epic-or-better module, such as MVN cooldown synchronization.
+- **Unique module / natural epic** — named module starting at Epic, obtained from gem pulls on module banners, with a unique effect; commonly called by initials.
+- **WR / WHR** — Wormhole Redirector (Armor): Health Regen can heal up to a share of Recovery Packages' Max Recovery.
+
+### Perks
+
+- **50/50 / 55/50** — Enemy Damage / Tower Damage trade-off: enemies deal 50% less damage (55% with max Improve Trade-off Perks), while tower damage is also reduced by 50%.
+- **Ban** — a perk excluded by Ban Perks lab.
+- **CTO** — Coins / Max Health trade-off: coins ×1.8 (×1.98 with max Improve Trade-off Perks), tower max health −70%.
+- **FPC** — First Perk Choice lab and the selected perk placed in the first offer (levels 2 and 3, since 30.0, also affect the second and third offers).
+- **Perk preset** — saved set of first perks, bans and priority list, added with Presets lab level 6 in 30.0.
+- **PWR** — Perk Wave Requirement perk, lowering waves required for each next perk; Wave Req lab does likewise.
+- **rUW** — Unlock Random Ultimate Weapon perk or the UW it grants.
+- **RTO** — Health Regen / Max Health trade-off.
+- **SPB** — Standard Perks Bonus lab.
+- **TO** — trade-off, as in CTO and RTO.
+- **Trade-off perk** — perk with upside and downside, e.g. Tower Damage / Boss Health; Improve Trade-off Perks lab strengthens them.
+- **UW perk** — perk for one UW, e.g. Golden Tower Bonus or Black Hole Duration; tournaments have no perks.
+
+### Enemies and battle conditions
+
+- **BC** — Battle Conditions, enemy modifiers in tournaments and high farm tiers (e.g. More Fleets, Armored Enemies); BC Reduction = Battle Condition Reduction lab.
+- **DD down / ES down** — Death Defy Down / Energy Shields Down battle conditions.
+- **EAS** — Enemy Attack Speed battle condition.
+- **Elite** — Ray, Vampire and Scatter enemies; they drop cells.
+- **Fleet** — Saboteur, Commander and Overcharge ships; they drop module shards.
+- **OC** — Overcharge fleet enemy.
+- **Prot / Sab / Vamp** — Protector / Saboteur / Vampire in lab names. Saboteur drains a random UW main stat on hit.
+- **Skip Decay** — battle condition that lowers level-skip rates every specified number of waves.
+- **Ult** — Ultimate, in enemy-Ultimate conditions and labs (Fast Ult, Tank Ult, Boss Ult).
+- **Enemy references** — Enemy Types lists enemies; Enemies and Waves explains scaling.
+
+### Resources
+
+- **Bits** — Guardian bits, spent on chips and chip slots.
+- **Cash** — run currency spent on in-run upgrades; does not carry over.
+- **Cells** — currency dropped by Elite enemies.
+- **Coins** — main currency for Workshop, Enhancements, labs and module levels.
+- **CPD** — coins per day; can be more useful than CPH for runs that fit a player's schedule.
+- **CPH** — coins per hour, farm-run income measure.
+- **Gems** — currency earned or bought, including for lab speedups.
+- **Keys** — spent on Vault.
+- **Medals** — spent on bots, bot upgrades and Bot+ levels.
+- **Milestones** — free and premium rewards at set waves for each tier.
+- **Reroll shards / RR** — spent to reroll module substats.
+- **Relics** — permanent bonuses from milestones and other sources.
+- **Stones** — spent on UWs/Plus, card masteries, assist modules and Bot+ unlocks.
+- **Tokens** — guild tokens.
+
+### Runs and build styles
+
+- **ARR** — auto-restart run.
+- **CC / Crowd control** — slowing or holding enemies (e.g. BH and CF); CC can also mean Critical Chance card.
+- **Devo / hoarding** — keeping stats low and avoiding kills so enemies accumulate, then killing the group during BH with bonuses active. Variants: orb devo and reverse orb devo.
+- **Dissonance / disco / disso / diss / DN** — run with one category disabled: Attack, Defense, Utility or Ultimate Weapons; Dissonant Echo labs are DN Echo.
+- **Econ** — economy/coins per hour; an econ build/path prioritizes income over waves.
+- **EHP** — effective HP, health with defenses included; how large a hit can be survived.
+- **EREC / eRec** — effective recovery; healing rate with defenses included.
+- **Farm** — normal-tier income run.
+- **Glass cannon / GC** — build that survives beyond the point where one enemy hit kills it, relying on crowd control and life savers; damage determines progress.
+- **Intro Sprint** — card skipping 10 waves at a time at run start; no coins earned during it; sprint end is the stopping wave.
+- **League** — tournament bracket: Copper, Silver, Gold, Platinum, Champion, Legend and Mythic.
+- **Orbless** — build without Orbs, aiming for more kills with Spotlight bonus.
+- **Overheal** — health above maximum, e.g. from Recovery Packages.
+- **Push** — run aimed at a higher wave/tier rather than income.
+- **SLIME** — Spotlight and Inner Land Mines; older orbless coin strategy built around Spotlight and Charge Mines (ILM+), synced with BH/GT/DW and Golden Bot.
+- **SMAX** — build syncing Smart Missiles with Black Hole so missiles kill when BH fires.
+- **Smile** — older build using rotating ILM to stun Bosses near tower so Smart Missiles target them; described as rarely used now.
+- **T14 / W5000** — Tier 14 / Wave 5000; tier relics may be written by tier (e.g. T:I).
+- **Tournament / tourney** — ranked league run with battle conditions and no perks.
+- **Wall build** — build relying on Wall health and regen to hold enemies at the Wall.
+
+### Site terms
+
+- **Compare** — runs two or more builds/presets in Simulator under the same luck.
+- **Est. wave** — estimated wave after each step on a path with Use enemy stats enabled.
+- **From save** — field follows loaded save until changed.
+- **In-Run Upgrades** — Simulator setting that spends run cash on upgrades.
+- **Live save / scratch build** — loaded game build / what-if copy editable without changing the live save.
+- **One-hit wave** — highest wave whose hit the full health pool survives on an EHP path.
+- **Path** — page ranking next purchases for Damage, EHP, EREC or Econ using one resource.
+- **Pays Back In / Payback date** — time for an econ-path upgrade to earn back its cost, including lab time.
+- **Preset** — saved game loadout; global preset sets every section at once.
+- **ROI** — return on investment, gain relative to upgrade cost.
+- **Scratch** — scratch build/preset for testing a change.
+- **Sim** — Simulator or using it (“sim it”).
+- **Starting CPH** — coins per hour before any path step.
+- **Target** — level being worked toward on an Input page.
+- **Use enemy stats** — path option ranking upgrades by additional waves gained.
+
+### Commonly misnamed terms
+
+- **Ancient** means **Ancestral** (module rarity).
+- **Mystic** means **Mythic** (module rarity or league).
+- **Enchantments** means **Enhancements** (coin upgrades layered on Workshop).
+- **Submod / submodule** means **substat** (rolled module effect).
+
+### Condensed lab-name words
+
+- **Amp** — Amplify or Amplifier.
+- **Atk** — Attack.
+- **Disc** — Discount (e.g. Enh Atk Disc = Enhancement Attack - Coin Discount).
+- **Dmg** — Damage.
+- **Enh** — Enhancement.
+- **HP** — Health.
+- **Mult** — Multiplier.
+- **Reduc** — Reduction.
+- **Resist** — Resistance.
+- **Spd** — Speed.
+- **Unlock** — one-level lab that enables a feature (e.g. PS Stun Unlock).
+- **Util** — Utility.
+
+### Related pages
+
+- https://mytower.app/help/ultimate-weapons.md
+- https://mytower.app/help/perks.md
+- https://mytower.app/help/enemies-and-waves.md
+- https://mytower.app/help/tower-stats.md
+- https://mytower.app/help/economy.md
+- https://mytower.app/help/builds.md
+- https://mytower.app/help/cards.md
+- https://mytower.app/help/bots.md
+- https://mytower.app/help/modules.md
+- https://mytower.app/help/enemies.md
+- https://mytower.app/help/battle-conditions.md
+- https://mytower.app/tools/simulator
+
+**Account-specific caution:** costs, recommendations and run outcomes depend on the player's save and game version. Use the live MyTower tools with that save; do not infer account outputs from this static glossary.
