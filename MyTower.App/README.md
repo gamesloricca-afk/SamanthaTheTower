@@ -424,3 +424,8 @@ A raw reinspection of the attached save JSON corrected the previous Bot Bot cool
 ## Ultimate Weapons ILM source-version refresh — 2026-12-07
 
 UltimateWeapons.md now distinguishes Tower Hub's older opened 30-level ILM damage table from its later v29.0.5 35-level indexed table and the pinned SDK 0.14.1 35-level ladder. The latter two totals differ by 10 stones on Damage; no source was selected as winner, and the MyTower direct table remains unextracted.
+
+
+## Ultimate Weapons direct-page retry — 2026-12-07
+
+The seven remaining individual UW pages were retried: five were inaccessible to the current reader and two returned page shells without readable lines. No new numeric upgrade rows were extracted. The existing MyTower direct numeric coverage remains Chrono Field and Poison Swamp only (2/9), with all UW+ numeric tables still open. The Help article is readable but does not replace individual per-level stone-cost tables. This is an access limitation, not evidence that the routes are absent. SDK 0.14.1 and Tower Hub values remain separate supporting references; no missing MyTower values were inferred.
