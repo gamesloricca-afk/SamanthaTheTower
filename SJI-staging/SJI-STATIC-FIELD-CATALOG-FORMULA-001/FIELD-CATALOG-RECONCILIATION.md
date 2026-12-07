@@ -47,3 +47,33 @@
 - Complete Core→UW and module→Workshop supported target map, including all rounding/caps.
 - Tournament Results source mapping.
 - Synthetic section test is not equivalent to live SDK or player report acceptance.
+
+
+## 2026-12-07 — Mapping closure review (source-only)
+
+Pinned source recheck: TowerSDK 0.14.1, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+
+### Closure decisions
+
+| Previously open item | Source evidence | Closure status | Safe report rule |
+|---|---|---|---|
+| Six current Lifetime balances | `save/lifetime/read.ts` exports `LIFETIME_SAVE_FIELD_ROWS`; rows map `totalCoinsEarned`, `totalCashEarned`, `totalStonesEarned`, `totalKeysEarned`, `totalCellsEarned_v2` (fallback `totalCellsEarned`), and `moduleRerollCurrencyLifetime`. They are all lifetime earned/cumulative counters. No current-balance contract is exposed by this reader. | **CLOSED AS UNSUPPORTED BY THIS READER; CURRENT BALANCE FIELD MAPPING REMAINS OPEN** | Never relabel these counters as current balances. A different authoritative save reader/field source is required. |
+| Tourney / Guardian preset selection | `save/workshop/read.ts` reads `currentWorkshopPreset`, `workshopPresetName`, and up to five Workshop snapshots. It does not establish which preset is Tournament or Guardian. | **OPEN** | Use only explicit saved preset index/name/content. Do not infer a semantic role from index or name. |
+| Min Range Cards preset | `save/cards/read.ts` reads `currentPreset`, `presetName`, `slotPresetCardInt`, and `slotPresetCardAssignedBool`; it emits `presetSlots[]` with `presetIndex`, `slotIndex`, `cardIndex`, and resolved card. It does not label any preset “Min Range”. | **CLOSED AS NOT INFERABLE FROM SDK CONTRACT; ACCOUNT PRESET RESOLUTION OPEN** | Resolve only from the actual account's saved preset rows and explicit owner-provided meaning. No fixed preset index assumption. |
+| Workshop+ | The inspected `save/workshop/read.ts` exports base Workshop and enhancement keys/matrices; no Workshop+ reader/key was established in this source review. | **OPEN — SOURCE NOT LOCATED** | Do not derive Workshop+ from base Workshop or module values. |
+| Tournament rank / league / latest result | `save/battle/history-normalize.ts` canonicalizes farm/run fields including `realTime`, `coinsEarned`, `cellsEarned`, `rerollShardsEarned`, `totalEnemies`, and other run counters. It does not define Tournament rank/league/result contract. | **OPEN — TOURNAMENT-SPECIFIC SOURCE REQUIRED** | Battle history is not proof of tournament ranking. Do not infer rank/league from farm runs. |
+
+### Confirmed positional contract for Cards
+
+- `slotPresetCardInt[presetIndex][slotIndex]` is read only when the parallel `slotPresetCardAssignedBool[presetIndex][slotIndex]` is true.
+- Unassigned positions become `cardIndex: null`; do not treat stored integer values in unassigned positions as equipped cards.
+- Assigned card indices resolve against the `cards[]` array built from the SDK catalog index.
+- Preset name/index alone does not prove that a preset is Min Range.
+
+### Confirmed Workshop reader boundary
+
+- Active Workshop levels: `upgradeWorkshopLevel`, `upgradeWorkshopDefenseLevel`, `upgradeWorkshopUtilityLevel`.
+- Active enhancement levels: `enhancementLevel`, `enhancementDefenseLevel`, `enhancementUtilityLevel`.
+- Preset matrices use corresponding `presetUpgradeWorkshop*` and `presetEnhancement*` keys.
+- Active preset index: `currentWorkshopPreset`; names: `workshopPresetName`; reader caps imported snapshots at five.
+- These are base Workshop/enhancement fields, not evidence for Workshop+.
