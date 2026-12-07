@@ -320,3 +320,45 @@ This is implemented in `src/mechanics/effective-paths/ultimate-weapons.ts` at co
 **Coverage limit:** the current Tower Hub text extract still exposes only 10 of 26 Core rows. This formula note does not fill the remaining Core table rows, and it does not close the missing MyTower standalone module pages. The full SDK table and the Tower Hub visible-row range remain separately labelled.
 
 Source: [SDK Effective Paths UW stat application](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ultimate-weapons.ts) · [Tower Hub Sub-Module Effects](https://www.tower-hub.com/wiki/module/sub-module-effects).
+
+
+## Complete SDK unique-module rarity values — pinned 0.14.1 — 2026-12-07
+
+The existing SDK catalogue lists all 52 module names but does not put every unique-effect rarity value in one numeric table. This section adds all **28 unique module templates** from the pinned SDK. The values are in Epic / Legendary / Mythic / Ancestral order. The final column preserves the SDK's static effect description (with its default/max placeholder resolved where the source uses a dynamic rarity value); raw numeric values are not unit-normalized across modules.
+
+**Provenance:** `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, `src/data/modules/templates.ts`, source blob `b1e351e0b4ec826a678ddea5c6475d76213ce322`. All 28 unique templates have minimum rarity Epic and maximum rarity Ancestral 5 in this SDK source.
+
+| Family | Unique module | SDK rarity values (Epic / Legendary / Mythic / Ancestral) | SDK effect description |
+|---|---|---|---|
+| Cannon | Astral Deliverance | 20 / 40 / 60 / 80 | Bounce Shot's range is increased by 3% of the Tower's total range. Each bounce increases the projectile damage by +80%. |
+| Cannon | Being Annihilator | 5 / 7 / 10 / 14 | Gain 14% Super Crit chance. When you Super Crit, your next 5 shots are guaranteed Super Crits. |
+| Cannon | Death Penalty | 5 / 8 / 11 / 15 | Chance of 15% to mark an enemy for death when it spawns, causing the first hit to destroy it. |
+| Cannon | Havoc Bringer | 10 / 13 / 15 / 20 | 20% chance for Rend Armor to instantly go to max. |
+| Cannon | Shrink Ray | 10 / 20 / 30 / 40 | Attacks have a 1% chance to apply a non-stacking effect that decreases the enemy mass by 40%. |
+| Cannon | Amplifying Strike | 5 / 11 / 18 / 26 | Killing a Boss, Elite, or Fleet enemy increases Tower damage by 5x for 26 seconds. |
+| Armor | Anti-Cube Portal | 10 / 15 / 20 / 25 | Enemies take x25 damage for 7s after they are hit by a shockwave. |
+| Armor | Negative Mass Projector | 1 / 1.5 / 2 / 2.5 | If an orb doesn't kill the enemy it will apply a stacking debuff, reducing its damage and speed by 2.5% per hit, to a max reduction of 50%. |
+| Armor | Wormhole Redirector | 25 / 50 / 75 / 100 | Health Regen can heal up to 100% of Package Max Recovery. |
+| Armor | Space Displacer | 15 / 20 / 25 / 30 | Landmines have a 30% chance to spawn as Inner Land Mines (20 max) instead of a normal mine. These mines autonomously move and organize around the tower. |
+| Armor | Sharp Fortitude | 1.25 / 1.5 / 2 / 2.5 | Increases wall's health and regen by x2.5. Enemies take +1% increased damage from wall thorns per subsequent hit. |
+| Armor | Orbital Augment | 2 / 4 / 6 / 8 | Adds 8 orbiting Electrons around the tower. Each Electron deals damage equal to 10% of wave health to any enemies they hit. |
+| Generator | Singularity Harness | 5 / 8 / 11 / 15 | Increases the range of each bot by +15m. Enemies hit by the Flame bot receive double damage. |
+| Generator | Galaxy Compressor | 10 / 13 / 17 / 20 | Collecting a recovery package reduces the cooldown of all Ultimate Weapons by 20s. |
+| Generator | Pulsar Harvester | 1 / 1.5 / 2 / 2.5 | Each time a projectile hits an enemy, there is a 2.5% chance that it will reduce the enemy's Health and Attack level by 1. |
+| Generator | Black Hole Digestor | 3 / 5 / 7 / 10 | Temporarily get +10% extra Coins/Kill bonus for each free upgrade you got on the current wave. Free upgrades cannot increase the Tower Range. |
+| Generator | Project Funding | 12.5 / 25 / 50 / 100 | Tower damage is multiplied by 100% of the number of digits in your current cash. |
+| Generator | Restorative Bonus | 15 / 20 / 25 / 30 | Packages grant a 50% attack speed boost for 30s, decaying for 60 seconds. |
+| Core | Om Chip | 2 / 4 / 7 / 15 | Spotlight will rotate to focus a boss. Boss reflects the light around it to nearby enemies, increasing by x15 the damage they receive. |
+| Core | Harmony Conductor | 15 / 20 / 25 / 30 | 30% chance of poisoned enemies to miss attack. Boss chance is halved. |
+| Core | Dimension Core | 5 / 10 / 15 / 20 | Chain Lightning have 60% chance of hitting the initial target. Shock chance and miltiplier is doubled. If the shock is applied to the same enemy the shock multiplier will add up to a max stack of 20. |
+| Core | Multiverse Nexus | 20 / 10 / 1 / -10 | Death Wave, Golden Tower and Black Hole will always activate at the same time, but the cooldown will be the average of those ${value !== undefined && value >= 0 ? '+' : ''}-10s. |
+| Core | Magnetic Hook | 1 / 2 / 3 / 4 | 4 Inner Land Mines are fired when Fleets and Bosses enter Tower range. 25% of Elites have Inner Land Mines fired at them as they enter tower range. |
+| Core | Primordial Collapse | 60 / 65 / 75 / 90 | Spawns one additional Black Hole. Damage from enemies within a Black Hole is decreased by 90%. |
+| Armor | Sentry Protocol | 1 / 2 / 3 / 4 | Reduces orb speed to zero; orbs fire 4 mini orbs at enemies instead. |
+| Cannon | Gilded Sniper | 0.1 / 0.2 / 0.3 / 0.4 | On enemy death, has a 0.4%% chance to apply all active coin bonuses, even outside their range. |
+| Core | Tactical Barrage | 14 / 10 / 6 / 2 | Doubles Smart Missile's Radius and Amplifier lab bonuses. Fires a Homing Missile every 2s, targeting the enemy with highest missile stack and focusing active Smart Missiles to the new target. |
+| Generator | Infinity Threshold | 1000 / 2000 / 3000 / 4000 | Free upgrades can grant 4000 extra levels to Damage, Health, and Health Regen. |
+
+**Interpretation:** the four rarity values are source literals, not a universal unit. Depending on the module, a value can represent a percentage, seconds, multiplier, count, range or another effect parameter. Use the accompanying effect description and the exact module-specific mechanics; never compare these raw numbers between different modules. Descriptions and rarity values are SDK declarations, not direct MyTower captures. Tower Hub's individual module pages remain a separately versioned external source, and the known differences in module substats (for example Critical Chance Epic–Mythic) remain unresolved as documented above.
+
+This table fills the SDK unique-effect numeric-reference gap. It does not fill missing MyTower standalone module detail pages, and it does not change the 73 substat catalogue reconciliation.
