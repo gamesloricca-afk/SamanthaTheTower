@@ -96,7 +96,7 @@ The three exported tree constants were inspected and counted from their literal 
 | Enemy | 36 | 1,080 | 59,832 |
 | **Total** | **116** | **1,368** | **72,542** |
 
-The generated category records add 445 group-unlock Keys, giving 72,987 Keys including group unlocks. The source provenance string says the v29.0.0 reference was cross-confirmed 80/80 nodes against MyTower.app, but it also explicitly says in-game spot-checks remain pending. Treat that as dataset provenance, not a verified live-game result.
+The generated category records add 445 group-unlock Keys, giving 72,987 Keys including group unlocks. The source provenance string says 80/80 nodes were cross-confirmed against MyTower.app. That count equals the Power + Harmony nodes (47 + 33); it does not establish the 36-node Enemy tree. The same source explicitly says in-game spot-checks remain pending. Treat this as limited dataset provenance, not a verified live-game result.
 
 ### Legacy SDK API tree — separate data layer
 
