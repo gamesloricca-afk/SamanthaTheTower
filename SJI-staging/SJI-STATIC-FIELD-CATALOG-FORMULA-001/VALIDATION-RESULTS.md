@@ -67,3 +67,22 @@ This task is complete as a static source reconciliation and synthetic-case regis
 No synthetic report assembly was run. No player JSON, live SDK execution, or live attachment test was used. Existing six synthetic-case-registry structural assertions remain 6/6 PASS; they are not evidence of ten-section rendering.
 
 **Gate decision:** DO NOT START full synthetic ten-section report assembly yet. Required source mappings remain open for balances, semantic presets, Workshop+, complete effect crosswalks, and Tournament Results. Samantha remains **NOT OPERATIONAL**.
+
+
+## 2026-12-07 — Consumer/catalog crosswalk follow-up
+
+| Item | Result | Evidence / boundary |
+|---|---|---|
+| Current balance field names | PASS — schema-level | `coins`, `cash`, `gems`, `stones`, `cells`, `keys`, `medals`, `tokens`; module currencies/shards separately identified. |
+| Current balance report extractor integration | OPEN | Schema declaration is not proof the report reads/emits every field. |
+| Tournament preset selector | PARTIAL | `tournamentPreset:int` exists; global preset consumer/index mapping not fully verified. |
+| Guardian preset selector | OPEN | No distinct selector/consumer confirmed. |
+| Min Range named Cards preset | PARTIAL | IDS reader returns names and ordered card rows; actual account preset rows are required to identify the correct named preset. |
+| Workshop+ | PASS — IDS source-level | `readIdsEnhancements`, `getWorkshopEnhancementDefinitions`, and WS+ preset-name extraction verified. Save-root WS+ reader not established. |
+| Core effect ID → target label | PASS — catalog-level | Effect ID resolves through asset row clusterIndex to category/label/rarity. |
+| Core effect → final formula coverage | PARTIAL | Not all 27 Core catalog effects have an identified final-value consumer formula. |
+| Module → Workshop contribution | OPEN | No complete consumer formula map; label similarity is insufficient. |
+| Tournament current league | PASS — schema-level | `leagueID:int`, `highestLeague:int`. |
+| Tournament rank/latest result | OPEN | `tournamentRecords:list` and `lastAttempt:object` lack a verified inner schema/reader in reviewed source. |
+
+No player IDS/account data was used to resolve the data-dependent items. No runtime test or ten-section report assembly was run.
