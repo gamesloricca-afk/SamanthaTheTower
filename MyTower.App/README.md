@@ -530,3 +530,8 @@ These are external SDK reference artifacts, not MyTower captures. See [Workshop.
 ## Modules unique-effect reference matrix completed — 2026-12-07
 
 [Modules.md](Modules.md) now records all 28 SDK unique module templates with rarity values at Epic, Legendary, Mythic and Ancestral, plus the SDK effect descriptions. The table is pinned to `thetowersdk@0.14.1` and is external reference data, not MyTower-observed page content. The Tower Hub vs SDK Critical Chance substat mismatch remains preserved separately.
+
+
+## Modules unique-effect matrix QA — 2026-12-07
+
+The new 28-module SDK matrix in [Modules.md](Modules.md) has been checked for unresolved template placeholders and percentage formatting. Multiverse Nexus rarity offsets and Gilded Sniper's 10%–40% chance description are now rendered explicitly; the underlying SDK numeric rarity values remain unchanged.
