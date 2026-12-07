@@ -398,3 +398,8 @@ No Tower Hub values were represented as direct MyTower observations or SDK decla
 ## Relics aggregate comparison update — 2026-12-07
 
 The current Tower Hub v29.2.1 indexed Relics page exposes aggregate totals that are now cross-referenced against the pinned SDK 0.14.1 literal totals in [Relics.md](Relics.md). The captured rows include Damage 144% vs SDK 116%, Damage / Meter 98% vs 83%, Critical Factor 120% vs 107%, and Bot Range 12m vs 10m; Lab Speed and Super Critical Chance match in the visible extract. These are dated source deltas, not direct MyTower values or independent game verification. The full Tower Hub aggregate table and the 332-to-305 relic identity join remain incomplete.
+
+
+## Modules reference update — 2026-12-07
+
+Modules.md now captures additional Tower Hub sub-module rules and explicit hard-cap notes from the page last verified 2026-10-28. This does not close the full Tower Hub row extraction gap (only 10 of each family's 17/17/13/26 rows are exposed in the current text capture) or any direct MyTower module-page capture gap.
