@@ -57,3 +57,10 @@ The direct capture status remains **18 complete MyTower page tables + 1 partial 
 ## Next action
 
 Continue with direct MyTower route capture when page bodies or user-provided captures become readable. For the six SDK exceptions, resolve only with a source that explicitly establishes the identity/effect or supplies the missing per-level array. P0 and P4–P9 are intentionally left undefined until a separate priority model is approved; this roadmap defines only the existing P1–P3 scheme.
+
+
+## Overall priority execution status
+
+<badge>BLOCKED — direct capture incomplete</badge>
+
+P1, P2 and P3 are **not fully complete as page-capture priorities**. The cross-source reconciliation is complete, but individual MyTower detail pages remain uninspected for the 211 candidate routes. A fresh direct-route retry for representative P1 and P3 candidates returned inaccessible pages; this is a reader-access limitation, not proof that routes do not exist. Do not close the MyTower direct-capture backlog using SDK or Tower Hub values. The next action is to obtain readable MyTower page bodies or user-provided page captures and then process candidates in P1 → P2 → P3 order.
