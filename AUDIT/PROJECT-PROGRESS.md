@@ -1133,3 +1133,18 @@ Owner authorization received for README alignment across all seven branches and 
 - [x] Ten synthetic section cases pass 6/6 static structural assertions.
 - [ ] Full synthetic ten-section report assembly remains open.
 - [deferred] Live attachment and report acceptance remain deferred by Project Owner.
+
+
+
+## 2026-12-07 — SJI mapping closure review
+- [x] Rechecked Lifetime, Cards, Workshop, battle-history, Core→UW formula, and Workshop-value source boundaries.
+- [x] Recorded thirteen target-specific Core→UW formula behaviors.
+- [x] Recorded explicit Cards/Workshop preset reader contracts and refusal boundaries.
+- [ ] Resolve authoritative current-balance source.
+- [ ] Resolve Tournament/Guardian preset selection and Min Range semantic preset.
+- [ ] Locate Workshop+ source.
+- [ ] Complete Core effect-ID→UW and module effect-ID→Workshop crosswalks.
+- [ ] Locate Tournament rank/league/latest-result reader.
+- [ ] Run full synthetic ten-section report assembly only after mapping blockers close.
+
+Status: mapping review advanced but still BLOCKED/PARTIAL; no report assembly or live test executed.
