@@ -365,3 +365,17 @@ The selected P1 fallback pass found individual Tower Hub tables for the followin
 The captured first-10 coin costs and effect values agree with the pinned SDK 0.14.1 rows at displayed precision. Tower Hub duration values are rounded to the minute on several pages, while the SDK stores seconds. Do not treat those rounded durations as exact equality. Tower Hub page verification labels in the opened snapshots range from 2026-07-29 to 2026-08-02.
 
 This supplement does not reduce the MyTower backlog: the 211 candidates still require direct MyTower page tables or explicit account/export evidence. The full row-level tables are in [Labs.md](Labs.md#tower-hub-detail-page-fallback--priority-p1-sample-tables--2026-12-07).
+
+
+### Additional Tower Hub P1 page rows — 2026-12-07
+
+A second pass adds four candidate-level fallback sources:
+
+| MyTower candidate | Tower Hub source | Rows retained | Table cap | Retrieval limitation |
+|---|---|---:|---:|---|
+| Defense Absolute | [Defense Absolute](https://www.tower-hub.com/wiki/workshop/defense-absolute) | 10 | 100 | Opened HTML, last verified 2026-07-29 |
+| Defense % | [Defense Percent](https://www.tower-hub.com/wiki/workshop/defense-percent) | 10 | 50 | Search index last verified 2026-11-01; opened HTML snapshot 2026-07-29 |
+| Dissonant Echo - Defense | [Echo Lab](https://www.tower-hub.com/wiki/lab/echo-lab) | 10 | 20 | Search index last verified 2026-11-19; opened HTML snapshot 2026-07-29 |
+| Recovery Package Max | [Recovery Packages](https://www.tower-hub.com/wiki/workshop/recovery-packages) | 10 | 20 | Search-index text only; page body not reopened |
+
+The selected fallback set now covers 15 candidates total (14 multi-level first-10 extracts and one complete one-level table). Values and coin costs align with the pinned SDK 0.14.1 rows at displayed precision. Time precision and source snapshot age remain explicit; no fallback row is MyTower-observed.
