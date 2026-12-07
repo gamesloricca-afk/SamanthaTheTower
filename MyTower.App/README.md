@@ -547,3 +547,8 @@ The new 28-module SDK matrix in [Modules.md](Modules.md) has been checked for un
 The current full file-by-file status is recorded in [Inventory.md](Inventory.md). All 22 non-Profile files in this folder have been included in the audit register; `Profile.md` remains excluded to avoid copying private account/save data. This pass adds complete SDK reference ladders for Cards and unique Modules, exact SDK Workshop base/Enhancement JSON tables, the 40 visible Tower Hub module substat rows, and the Tower Hub-to-SDK relic join for orders 306–321. The principal remaining gaps are still MyTower direct page captures, the 33 Tower Hub module rows not exposed in the retrieved page body, the full Relics 305:332 join, and the incomplete MyTower Farm schema / Help article coverage.
 
 **No source substitution:** SDK and Tower Hub data remain labelled as external reference values. They do not count as MyTower observations, and no missing MyTower value has been inferred from them.
+
+
+## Tower Hub run-upload field disclosure — 2026-12-07
+
+[Farm.md](Farm.md) now records the current Tower Hub Privacy-page upload-field disclosure (last 10 Battle Reports, selected account/build context, tournament results and lifetime totals). It is explicitly separated from the Run Tracker's undocumented internal row schema and from MyTower's still-unknown live record schema; no fields are inferred into MyTower.
