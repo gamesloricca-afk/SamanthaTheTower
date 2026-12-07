@@ -527,3 +527,18 @@ The newly supplied tenth-weapon details are indexed in [Help.md](Help.md#the-dom
 - The Dome+ / Preservation retention of up to eleven activations.
 
 **Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live Help URL was not independently retrieved in this update. These are source-attributed Help statements, not direct page capture or independent gameplay verification. Do not promote them to verified game behavior or use SDK/Tower Hub values to fill gaps.
+
+
+
+## Perks — Help reference update
+
+The repository owner supplied the article text attributed to [MyTower Help — Perks](https://mytower.app/help/perks). The detailed source-attributed summary is recorded in [Help.md](Help.md#perks--owner-provided-help-transcription--2026-12-08).
+
+Coverage includes:
+- Pick schedule and wave-step rules, including Waves Required, Perk Wave Requirement, Standard Perks Bonus, Wave Skip and Intro Sprint interactions.
+- Offer-generation probabilities and group fallback behavior; standard, Ultimate Weapon and trade-off groups; eligibility filters and copy limits.
+- Perk labs, auto-pick ranking window, priority list, bans and First Perk Choice slots.
+- Stacking/value examples, Defense % 98% offer cutoff, Increase Max Game Speed and Unlock Random Ultimate Weapon.
+- Tournament exclusion and Perk Monte-Carlo / Simulator testing modes.
+
+**Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live Help page was not independently retrieved in this update. Preserve the supplied numbers and mechanics as attributed documentation, not verified game behavior. No SDK/Tower Hub values were substituted and no canonical GKB claims were created or published.
