@@ -86,3 +86,26 @@ No synthetic report assembly was run. No player JSON, live SDK execution, or liv
 | Tournament rank/latest result | OPEN | `tournamentRecords:list` and `lastAttempt:object` lack a verified inner schema/reader in reviewed source. |
 
 No player IDS/account data was used to resolve the data-dependent items. No runtime test or ten-section report assembly was run.
+
+
+
+## 2026-12-07 — Validation status correction and consolidation
+
+This entry supersedes earlier rows that treated the current-balance source, Workshop+ parser, or Core effect target identity as entirely unlocated. Later source inspection found schema/catalog/IDS-level evidence; the remaining integration and consumer contracts are still open.
+
+| Area | Latest result | What is and is not proven |
+|---|---|---|
+| Current balance names | PASS — schema-level | `coins`, `cash`, `gems`, `stones`, `cells`, `keys`, `medals`, `tokens` exist in player-data schema. |
+| Module currencies/shards | PASS — reader/schema-level | Reroll currency and Cannon/Armor/Generator/Core shard fields are separate. |
+| Balance report integration | OPEN | SJI report extractor consumption/output not verified. |
+| Tournament preset | PARTIAL | `tournamentPreset:int` exists; global/domain consumer chain remains unverified. |
+| Guardian selector | OPEN | No distinct selector/consumer established. |
+| Named Cards preset parser | PASS — IDS-level | Preset names and ordered slot rows are returned; actual Min Range account selection requires IDS data. |
+| Workshop+ parser | PASS — IDS-level | `readIdsEnhancements` and WS+ preset-name extraction verified; save-root reader not established. |
+| Module effect target identity | PASS — catalog-level | Effect ID → row → clusterIndex → label/category/rarity verified. |
+| Core final formula coverage | PARTIAL | Not all Core catalog effects have a verified consumer/final-value formula. |
+| Module→Workshop contribution | OPEN | Complete consumer/formula map not found. |
+| Tournament league fields | PASS — schema-level | `leagueID`, `highestLeague` exist. |
+| Tournament rank/latest result | OPEN | `tournamentRecords` inner schema and result reader not verified. |
+
+**Test boundary:** No player IDS/save data used. No runtime test or ten-section report assembly run. Synthetic case registry structural assertions remain 6/6 PASS only. Live test remains deferred by Owner. Samantha remains NOT OPERATIONAL.
