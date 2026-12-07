@@ -886,3 +886,18 @@ The follow-up source trace in `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-
 - **Dependencies:** Existing SJI player-report standard v1.1.0; closure of remaining source-bound field/catalog/formula mappings under REC-SJI-STATIC-FIELD-CATALOG-FORMULA-001; synthetic ten-section report assembly; explicit GKB/SDE input/output contracts and evidence traceability.
 - **Next action:** Add this as a player-value acceptance criterion to the next SJI report review; reconcile the listed numerical/source discrepancies against exact SDK field paths before treating them as account facts. Then assess whether the reconstructed profile can support account analysis and strategic evaluation without inventing conclusions.
 - **Approval boundary:** This is an AUDIT finding and recommendation only. It does not authorize SJI/GKB/SDE code, schema, parser, runtime, test, workflow, player-data, or other-branch changes. Any implementation or new staging artifact requires separate explicit Project Owner authorization.
+
+
+### REC-SJI-PARSER-TEST-COVERAGE-001 — Close legacy parser regression coverage gap
+
+- **Category:** SJI staging / regression testing / schema provenance
+- **Priority:** P2
+- **Status:** IN_PROGRESS — scoped changes committed; final CI execution pending.
+- **Origin:** Project Owner authorization on 2026-12-07 following the SJI implementation review.
+- **Evidence:** `AUDIT/SJI-PARSER-TEST-COVERAGE-REPAIR-2026-12-07.md`; TestAccount final HEAD `dce6b281665ea5b10dd212b0fff3720ea2e7b514`.
+- **Finding:** The existing parser's Player-Declared Authority behavior was newer than the standalone regression assertions; that suite was not included in the CI command. The registry fingerprint also referenced the root manifest rather than the exact snapshot loaded by the parser.
+- **Changes:** updated regression assertions; added correction-history and 1/1301/35 unsupported-version coverage; aligned registry fingerprint to the consumed snapshot; included the standalone suite in the existing CI command; added manifest fingerprint integration test.
+- **Affected owner:** SJI staging on TestAccount; AUDIT tracks status.
+- **Dependencies:** GitHub Actions run against final TestAccount HEAD; resolve any failures without widening scope.
+- **Next action:** verify the combined CI result and record exact test count/outcome. Keep 1/1301/35 unsupported unless separately validated against authoritative schema/semantic evidence.
+- **Approval boundary:** No parser runtime, workflow YAML, player data, canonical GKB, SJI owner branch, live attachment, or cross-branch integration changes were authorized or performed by this item.
