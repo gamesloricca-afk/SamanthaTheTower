@@ -119,3 +119,30 @@ This is a Workshop level-to-value adapter, **not** a complete module effect-ID �
 - Assist substat efficiency and Assist multiplier efficiency are separate APIs/caps.
 - A decoded module substat display value is not itself proof of final effective contribution.
 - Preserve each target's rounding, caps, vault/perk/relic modifiers, and override paths; never use one generic additive formula.
+
+
+## 2026-12-07 — Module effect-ID catalog crosswalk
+
+The source chain is now explicit:
+
+1. `save/modules/read.ts` reads the positional `effects[]` entries from equipped/inventory module records.
+2. `data/modules/effect-resolver.ts:getModuleEffectRow(saveIndex)` resolves a saved effect ID against `MODULE_EFFECTS_TABLE[String(saveIndex)]`.
+3. `findModuleEffect(saveIndex)` resolves the row's `clusterIndex` through `MODULE_SUBSTATS_CLUSTER`, returning label, category, rarity, benefit value/type, module type, and cluster index.
+4. `data/modules/enums.data.ts` defines cluster values and labels. Core labels explicitly name UW targets (e.g. Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Golden Tower, Poison Swamp, Black Hole, Spotlight). This verifies the **effect-ID→cluster→display target identity** path at catalog level.
+
+The Core cluster catalog contains values 48–74 and labels:
+- Chain Lightning: Damage, Quantity, Chance
+- Smart Missiles: Damage, Quantity, Cooldown
+- Death Wave: Damage, Quantity, Cooldown
+- Chrono Field: Duration, Speed Reduction, Cooldown
+- Inner Land Mines: Damage, Quantity, Cooldown
+- Golden Tower: Bonus, Duration, Cooldown
+- Poison Swamp: Damage, Duration, Cooldown
+- Black Hole: Size, Duration, Cooldown
+- Spotlight: Bonus, Angle, Quantity
+
+The effect resolver establishes identity and rarity, not final gameplay contribution. Existing Effective Paths formula helpers cover only their documented parameters; do not assume the listed labels all have a verified formula in `mechanics/effective-paths/ultimate-weapons.ts`. **Catalog crosswalk VERIFIED; complete effect→consumer→final-value formula coverage remains PARTIAL/OPEN.**
+
+### Non-Core Module → Workshop crosswalk
+
+The cluster catalog labels Cannon, Armor, and Generator effects explicitly. Direct name matches with Workshop definitions can be considered candidate targets, but the inspected adapter `workshopStatValue` is not a consumer of equipped module effects and rejects diverging stats. A label match alone does not prove that a module effect modifies that Workshop stat or how it composes. Keep complete module→Workshop gameplay contribution mapping **OPEN**; only report effect label/category/rarity/value/type from the resolver until the corresponding consumer formula is located.
