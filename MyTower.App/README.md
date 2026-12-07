@@ -515,3 +515,8 @@ The folder now stores exact pinned TheTowerSDK 0.14.1 copies of the complete bas
 - [SDK-Workshop-Enhancement-Costs-0.14.1.json](SDK-Workshop-Enhancement-Costs-0.14.1.json)
 
 These are external SDK reference artifacts, not MyTower captures. See [Workshop.md](Workshop.md) for source blobs, array indexing, the 47-runtime + raw-only Death Defy distinction, and the limits on treating SDK values as game verification.
+
+
+## Cards level and mastery ladders completed on the reference side — 2026-12-07
+
+[Cards.md](Cards.md) now contains all 7 card levels and all 10 mastery effect levels (M0–M9) for 32 SDK card records, plus the shared 9-level Mastery Lab time/coin schedule from Tower Hub's opened HTML snapshot. This closes the SDK reference-array gap, not the MyTower route-capture gap. The older Tower Hub HTML snapshot has 31 cards; the newer indexed result and pinned SDK contain 32 including Cells. Full provenance and version separation are recorded in Cards.md.
