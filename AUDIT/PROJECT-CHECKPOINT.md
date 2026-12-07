@@ -1457,3 +1457,19 @@ Synthetic case registry structural checks remain 6/6 PASS. Full ten-section asse
 - Evidence boundary: this is a review of user-supplied report text. The underlying tool_export.json was not re-read in this task, and no fresh TowerSDK/SJI execution, report assembly, or end-to-end test is claimed.
 - Existing SJI gates remain: source-bound mapping gaps and full synthetic ten-section report assembly are open; live attachment acceptance remains deferred by Owner, not PASS. Samantha remains NOT OPERATIONAL.
 - Scope: AUDIT documentation only. No new branch/folder, no SJI/GKB/SDE implementation, no player data publication, and no non-AUDIT change.
+
+
+## 2026-12-07 — SJI-PARSER-TEST-COVERAGE-001 checkpoint
+
+- **Task status:** PARTIAL — targeted TestAccount changes committed; new CI verification pending.
+- **Authorization:** Project Owner approved the proposed SJI staging scope (parser/manifest/schema/tests) and AUDIT reporting. Live attachment testing remains deferred.
+- **MasterPrompt:** re-read in full before work; blob SHA `de1bce65266864127f454c1c0badcb497d985dc9`.
+- **AUDIT baseline:** `16d89f0a9d82a8db9714df9cf470da26e49b3014`.
+- **TestAccount baseline:** `41396c7106157183c16c2610b6d99261fae6fd51`; final HEAD: `dce6b281665ea5b10dd212b0fff3720ea2e7b514`.
+- **Changed paths:** `SJI-staging/tests/sji.test.js`, `SJI-staging/schemas/version-registry.json`, `SJI-staging/SJI-STAGING-002/package.json`, `SJI-staging/SJI-STAGING-002/sji-integration-tests.mjs`. Exactly four paths; TestAccount compare: 5 ahead / 0 behind.
+- **Changes:** aligned legacy hybrid tests to Player-Declared Authority; added correction-history and 1/1301/35 unsupported-version assertions; updated registry manifest fingerprint to the parser-consumed snapshot; included the legacy suite in the existing CI test command; added fingerprint and fail-closed integration assertions.
+- **Important correction:** prior CI run `47748267422` did execute `SJI-staging/src/sji.js` through the integration suite (10/10 PASS). It did not include the separate `SJI-staging/tests/sji.test.js` suite. New combined test command has not yet been executed.
+- **Validation:** GitHub compare and latest commit diff verified. No new workflow run observed for final HEAD; local clone/test blocked by unavailable DNS. New CI result is PENDING, not PASS.
+- **Guardrails:** no 1/1301/35 registry entry; no player data, parser runtime source, owner SJI branch, GKB/SDE/SOP, workflow YAML, live attachment test, merge, PR, or deployment changed.
+- **Next:** obtain CI run for final TestAccount HEAD; if successful, record test count and result. Continue remaining account reconstruction mappings only after source evidence.
+- **Status:** SJI staging only; Samantha remains NOT OPERATIONAL.
