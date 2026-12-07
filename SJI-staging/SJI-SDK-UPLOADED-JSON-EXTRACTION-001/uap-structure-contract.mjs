@@ -74,60 +74,7 @@ export function validateUapMarkdownSections(markdown) {
     }
   }
 
-  return {
-    valid: errors.length === 0,
-    errors,
-    sectionHeadings: UAP_PRESENTATION_SECTIONS,
-  };
-}
-
-const isRecord = (value) =>
-");
-    const pattern = new RegExp(`^##\\\\s+${index + 1}\\\\.\\\\s+${escaped}\\\\s*/**
- * SJI UAP structural contract for the pinned TowerSDK 0.14.1 output shape.
- *
- * This describes the UAP envelope and the seven extractor result boundaries
- * observed from the official SDK. It deliberately does not impose fixed
- * player-specific collection lengths, game-version compatibility, or
- * semantic interpretations on sdkRoot values.
- *
- * Nulls, empty arrays, numeric values, and nested objects are valid raw data.
- */
-
-const EXPECTED_ENVELOPE_KEYS = [
-  "sdk", "source", "compatibilityStatus", "sourceAuthority", "sdkRoot", "extracts",
-];
-
-const EXTRACTOR_KEYS = {
-  workshop: ["meta", "active", "presets", "workshopStatCount", "enhancementStatCount", "warnings"],
-  modules: ["shards", "equipped", "inventory", "warnings"],
-  cards: ["slotsUnlocked", "cardsBoughtTotal", "currentPreset", "presetNames", "cards", "equippedCards", "presetSlots", "warnings"],
-  labs: ["labsUnlocked", "researchesComplete", "totalCoinsSpentOnResearch", "speedUpSpeed", "speedUpRemainingSeconds", "activeQueue", "hasActiveQueueData", "researches", "researchedCount", "maxedCount", "namedResearchCount", "hiddenUnnamedCount", "favoriteLabs", "hasFavoriteLabs", "warnings"],
-  perks: ["bannedIndices", "firstPerkIndex", "firstTradeOffPerkIndex", "autoPickPerk", "autoPickOrder"],
-  relics: ["relics", "profileRelicIndices", "unlockedCount", "warnings"],
-  battleHistory: null, // SDK returns this domain as an array, not an object.
-};
-
-, "gm");
-    const matches = [...markdown.matchAll(pattern)];
-    if (matches.length !== 1) {
-      errors.push(`Section ${index + 1} (${section}) must appear exactly once; found ${matches.length}`);
-    }
-    if (matches[0]) positions.push({ index, position: matches[0].index });
-  }
-
-  for (let index = 1; index < positions.length; index += 1) {
-    if (positions[index].position <= positions[index - 1].position) {
-      errors.push("The 16 UAP sections are not in the required order");
-      break;
-    }
-  }
-
-  return {
-    valid: errors.length === 0,
-    errors,
-    sectionHeadings: UAP_PRESENTATION_SECTIONS,
-  };
+  return { valid: errors.length === 0, errors, sectionHeadings: UAP_PRESENTATION_SECTIONS };
 }
 
 const isRecord = (value) =>
