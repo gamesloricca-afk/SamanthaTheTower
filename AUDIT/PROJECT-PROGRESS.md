@@ -1165,3 +1165,17 @@ Status: mapping review advanced but still BLOCKED/PARTIAL; no report assembly or
 - [ ] Run synthetic ten-section assembly only after blockers close.
 
 Status remains BLOCKED/PARTIAL; no player/live data or report assembly.
+
+
+## 2026-12-07 — SJI static mapping consolidated progress
+- [x] Current balance schema field names identified; report integration remains open.
+- [x] Tournament preset selector field existence identified; consumer chain remains open.
+- [x] IDS named Cards preset parser verified; Min Range account resolution remains data-dependent.
+- [x] IDS Workshop+ parser verified; account preset resolution remains data-dependent.
+- [x] Module effect ID→catalog cluster/label/category/rarity resolver verified; final formulas remain partial.
+- [x] Tournament current-league/history candidate fields identified; rank/latest-result parser remains open.
+- [ ] Complete remaining consumer and account-dependent mappings.
+- [ ] Execute synthetic ten-section report assembly only after mapping gates close.
+- [ ] Live acceptance remains deferred unless Owner reverses decision.
+
+No player data or runtime change. Samantha remains NOT OPERATIONAL.
