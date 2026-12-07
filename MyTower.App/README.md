@@ -381,3 +381,15 @@ The SDK/Tower Hub reference comparison has been expanded across the MyTower.App 
 - [Inventory.md](Inventory.md): refreshed file-by-file audit matrix distinguishes reference-side coverage from direct MyTower capture gaps.
 
 These additions complete several **reference-side catalogues**, not the MyTower page capture itself. No SDK/Tower Hub values have been relabelled as MyTower observations. See each domain file for source version, retrieval date and unresolved discrepancies.
+
+## Tower Hub follow-up — wiki inventory and relic delta — 2026-12-07
+
+A follow-up source pass added the Tower Hub wiki index snapshot to [TowerHub.md](TowerHub.md) and transcribed 11 Tower Hub v29.2.1 relic rows (orders 322–332) absent by name from the pinned SDK 0.14.1 catalogue into a separate reference table in [Relics.md](Relics.md).
+
+Important scope distinctions:
+- Tower Hub's opened wiki index lists 234 reference pages across 11 categories. These are page-link counts, not counts of game items or numeric tables.
+- The Cards category's 35 linked pages include system pages; they are not 35 card items.
+- Tower Hub currently shows 199 labs tracked on its home page, while earlier source surfaces separately list 230 wiki labs and 217 calculator labs. These scopes are not merged.
+- The 11 relic rows reduce the unjoined headline count difference from 27 to a nominal 16, but do not resolve the remaining 16 by identity. The older 288-row Tower Hub HTML snapshot remains preserved separately from the later 332-row v29.2.1 search-index result.
+
+No Tower Hub values were represented as direct MyTower observations or SDK declarations. The remaining MyTower page-capture gaps are unchanged.
