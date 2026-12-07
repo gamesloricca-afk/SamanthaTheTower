@@ -383,3 +383,967 @@ A separate direct retry was made for the Plus tab variants of the two currently 
 The earlier indexed MyTower captures for ordinary Chrono Field and Poison Swamp upgrades remain valid as historical source snapshots already transcribed above. This retry does not invalidate those captures; it only means the Plus tables and a fresh unlock-page snapshot could not be independently re-read in this pass. The Help article's positional Plus unlock sequence remains a separate readable Help claim, not a replacement for the dedicated unlock page or per-level UW+ tables.
 
 **Updated direct table coverage:** ordinary UW numeric tables: 2/9 (partial snapshots for Chrono Field and Poison Swamp); UW+ numeric tables: 0/9. No new numeric table rows were extracted. Keep the missing values unknown.
+
+
+## Complete SDK per-level UW and UW+ reference — 2026-12-07
+
+**Purpose:** fill the seven unavailable MyTower weapon pages and all unavailable Plus tabs with an explicitly labelled supporting reference. The tables below are transcribed from the pinned TheTowerSDK stone ladder, not from MyTower. Every level's value and stone cost is retained. The first three tracks per weapon are ordinary UW upgrades; the fourth track is that weapon's UW+ ability (Spotlight's fourth track is Light Range).
+
+**SDK provenance:** `thetowersdk@0.14.1`; commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`; file `src/data/ultimate-weapons/stones.data.ts`; blob `c39910b1c4507363978d8a84ac81ef5ede49b8b9`. Level 0 is the unlocked/base value and has no incremental stone cost. Per-level totals sum only numeric costs from levels above 0. The SDK's type contract represents each row as `{level, value, cost}`; it does not by itself establish official game behavior.
+
+### Aggregate cross-check against Tower Hub
+
+| UW | SDK ordinary stones | Tower Hub ordinary stones | SDK UW+ stones | Tower Hub UW+ stones | Disposition |
+|---|---:|---:|---:|---:|---|
+| Spotlight | 53,486 | 53,486 | 37,050 | 37,050 | Aggregate match |
+| Black Hole | 9,723 | 9,723 | 19,050 | 19,050 | Aggregate match |
+| Poison Swamp | 34,226 | 34,226 | 23,800 | 23,800 | Aggregate match |
+| Golden Tower | 27,186 | 27,186 | 20,070 | 20,070 | Aggregate match |
+| Chrono Field | 9,946 | 9,946 | 16,350 | 16,350 | Aggregate match |
+| Inner Land Mines | 23,042 | 23,032 | 18,570 | 18,570 | Ordinary total differs by 10 stones; preserve both |
+| Death Wave | 29,391 | 29,391 | 19,050 | 19,050 | Aggregate match |
+| Smart Missiles | 39,177 | 39,177 | 12,650 | 12,650 | Aggregate match |
+| Chain Lightning | 18,375 | 18,375 | 12,650 | 12,650 | Aggregate match |
+
+Tower Hub values in this comparison are the newer indexed page snapshots marked v29.0.5 / last verified 2026-11-01, not the older opened-HTML snapshots marked 2026-07-29. The older HTML snapshots remain historically preserved elsewhere in this document. Current indexed Tower Hub and SDK agree at aggregate level for eight ordinary UWs and all nine UW+ tracks. Inner Land Mines remains the sole ordinary aggregate conflict: Tower Hub 23,032 versus SDK 23,042. Do not overwrite either source.
+
+### Spotlight
+
+**Ordinary — Multiplier:** 30 upgrade levels; max level 30, value x50.0; SDK cumulative incremental cost 20,071 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x8.0 | Unlock/base |
+| 1 | x9.4 | 5 |
+| 2 | x10.8 | 13 |
+| 3 | x12.2 | 21 |
+| 4 | x13.6 | 30 |
+| 5 | x15.0 | 40 |
+| 6 | x16.4 | 52 |
+| 7 | x17.8 | 65 |
+| 8 | x19.2 | 80 |
+| 9 | x20.6 | 95 |
+| 10 | x22.0 | 112 |
+| 11 | x23.4 | 133 |
+| 12 | x24.8 | 150 |
+| 13 | x26.2 | 180 |
+| 14 | x27.6 | 220 |
+| 15 | x29.0 | 280 |
+| 16 | x30.4 | 320 |
+| 17 | x31.8 | 360 |
+| 18 | x33.2 | 420 |
+| 19 | x34.6 | 500 |
+| 20 | x36.0 | 600 |
+| 21 | x37.4 | 720 |
+| 22 | x38.8 | 850 |
+| 23 | x40.2 | 1,000 |
+| 24 | x41.6 | 1,175 |
+| 25 | x43.0 | 1,400 |
+| 26 | x44.4 | 1,650 |
+| 27 | x45.8 | 1,925 |
+| 28 | x47.2 | 2,225 |
+| 29 | x48.6 | 2,550 |
+| 30 | x50.0 | 2,900 |
+
+**Ordinary — Angle:** 60 upgrade levels; max level 60, value 90; SDK cumulative incremental cost 29,690 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 30 | Unlock/base |
+| 1 | 31 | 5 |
+| 2 | 32 | 16 |
+| 3 | 33 | 27 |
+| 4 | 34 | 38 |
+| 5 | 35 | 49 |
+| 6 | 36 | 60 |
+| 7 | 37 | 71 |
+| 8 | 38 | 82 |
+| 9 | 39 | 93 |
+| 10 | 40 | 104 |
+| 11 | 41 | 115 |
+| 12 | 42 | 126 |
+| 13 | 43 | 137 |
+| 14 | 44 | 148 |
+| 15 | 45 | 159 |
+| 16 | 46 | 170 |
+| 17 | 47 | 181 |
+| 18 | 48 | 192 |
+| 19 | 49 | 203 |
+| 20 | 50 | 214 |
+| 21 | 51 | 225 |
+| 22 | 52 | 236 |
+| 23 | 53 | 247 |
+| 24 | 54 | 258 |
+| 25 | 55 | 269 |
+| 26 | 56 | 280 |
+| 27 | 57 | 291 |
+| 28 | 58 | 302 |
+| 29 | 59 | 313 |
+| 30 | 60 | 324 |
+| 31 | 61 | 337 |
+| 32 | 62 | 352 |
+| 33 | 63 | 369 |
+| 34 | 64 | 388 |
+| 35 | 65 | 409 |
+| 36 | 66 | 432 |
+| 37 | 67 | 457 |
+| 38 | 68 | 484 |
+| 39 | 69 | 513 |
+| 40 | 70 | 544 |
+| 41 | 71 | 577 |
+| 42 | 72 | 612 |
+| 43 | 73 | 649 |
+| 44 | 74 | 688 |
+| 45 | 75 | 729 |
+| 46 | 76 | 772 |
+| 47 | 77 | 817 |
+| 48 | 78 | 864 |
+| 49 | 79 | 913 |
+| 50 | 80 | 964 |
+| 51 | 81 | 1,017 |
+| 52 | 82 | 1,072 |
+| 53 | 83 | 1,129 |
+| 54 | 84 | 1,188 |
+| 55 | 85 | 1,249 |
+| 56 | 86 | 1,312 |
+| 57 | 87 | 1,377 |
+| 58 | 88 | 1,444 |
+| 59 | 89 | 1,513 |
+| 60 | 90 | 1,584 |
+
+**Ordinary — Quantity:** 3 upgrade levels; max level 3, value x4; SDK cumulative incremental cost 3,725 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x1 | Unlock/base |
+| 1 | x2 | 375 |
+| 2 | x3 | 850 |
+| 3 | x4 | 2,500 |
+
+**UW+ — Light Range:** 19 upgrade levels; max level 19, value x0.20; SDK cumulative incremental cost 37,050 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x0.01 | Unlock/base |
+| 1 | x0.02 | 400 |
+| 2 | x0.03 | 500 |
+| 3 | x0.04 | 610 |
+| 4 | x0.05 | 730 |
+| 5 | x0.06 | 860 |
+| 6 | x0.07 | 1,000 |
+| 7 | x0.08 | 1,150 |
+| 8 | x0.09 | 1,300 |
+| 9 | x0.10 | 1,500 |
+| 10 | x0.11 | 1,700 |
+| 11 | x0.12 | 1,950 |
+| 12 | x0.13 | 2,200 |
+| 13 | x0.14 | 2,450 |
+| 14 | x0.15 | 2,700 |
+| 15 | x0.16 | 3,000 |
+| 16 | x0.17 | 3,300 |
+| 17 | x0.18 | 3,600 |
+| 18 | x0.19 | 3,900 |
+| 19 | x0.20 | 4,200 |
+
+### Black Hole
+
+**Ordinary — Size:** 20 upgrade levels; max level 20, value 70m; SDK cumulative incremental cost 2,291 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 30m | Unlock/base |
+| 1 | 32m | 5 |
+| 2 | 34m | 12 |
+| 3 | 36m | 19 |
+| 4 | 38m | 26 |
+| 5 | 40m | 34 |
+| 6 | 42m | 43 |
+| 7 | 44m | 53 |
+| 8 | 46m | 64 |
+| 9 | 48m | 76 |
+| 10 | 50m | 89 |
+| 11 | 52m | 103 |
+| 12 | 54m | 118 |
+| 13 | 56m | 134 |
+| 14 | 58m | 151 |
+| 15 | 60m | 169 |
+| 16 | 62m | 189 |
+| 17 | 64m | 211 |
+| 18 | 66m | 236 |
+| 19 | 68m | 264 |
+| 20 | 70m | 295 |
+
+**Ordinary — Duration:** 23 upgrade levels; max level 23, value 38s; SDK cumulative incremental cost 5,392 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 15s | Unlock/base |
+| 1 | 16s | 5 |
+| 2 | 17s | 14 |
+| 3 | 18s | 23 |
+| 4 | 19s | 32 |
+| 5 | 20s | 41 |
+| 6 | 21s | 50 |
+| 7 | 22s | 59 |
+| 8 | 23s | 68 |
+| 9 | 24s | 77 |
+| 10 | 25s | 86 |
+| 11 | 26s | 95 |
+| 12 | 27s | 104 |
+| 13 | 28s | 113 |
+| 14 | 29s | 122 |
+| 15 | 30s | 131 |
+| 16 | 31s | 165 |
+| 17 | 32s | 224 |
+| 18 | 33s | 308 |
+| 19 | 34s | 417 |
+| 20 | 35s | 551 |
+| 21 | 36s | 710 |
+| 22 | 37s | 894 |
+| 23 | 38s | 1,103 |
+
+**Ordinary — Cooldown:** 15 upgrade levels; max level 15, value 50s; SDK cumulative incremental cost 2,040 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 200s | Unlock/base |
+| 1 | 190s | 10 |
+| 2 | 180s | 28 |
+| 3 | 170s | 46 |
+| 4 | 160s | 64 |
+| 5 | 150s | 82 |
+| 6 | 140s | 100 |
+| 7 | 130s | 118 |
+| 8 | 120s | 136 |
+| 9 | 110s | 154 |
+| 10 | 100s | 172 |
+| 11 | 90s | 190 |
+| 12 | 80s | 208 |
+| 13 | 70s | 226 |
+| 14 | 60s | 244 |
+| 15 | 50s | 262 |
+
+**UW+ — Consume:** 14 upgrade levels; max level 14, value 0.75%; SDK cumulative incremental cost 19,050 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 0.05% | Unlock/base |
+| 1 | 0.10% | 400 |
+| 2 | 0.15% | 500 |
+| 3 | 0.20% | 610 |
+| 4 | 0.25% | 730 |
+| 5 | 0.30% | 860 |
+| 6 | 0.35% | 1,000 |
+| 7 | 0.40% | 1,150 |
+| 8 | 0.45% | 1,300 |
+| 9 | 0.50% | 1,500 |
+| 10 | 0.55% | 1,700 |
+| 11 | 0.60% | 1,950 |
+| 12 | 0.65% | 2,200 |
+| 13 | 0.70% | 2,450 |
+| 14 | 0.75% | 2,700 |
+
+### Poison Swamp
+
+**Ordinary — Damage:** 35 upgrade levels; max level 35, value x9,219; SDK cumulative incremental cost 28,716 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x10 | Unlock/base |
+| 1 | x11 | 5 |
+| 2 | x13 | 11 |
+| 3 | x16 | 17 |
+| 4 | x20 | 23 |
+| 5 | x26 | 29 |
+| 6 | x34 | 35 |
+| 7 | x43 | 41 |
+| 8 | x55 | 47 |
+| 9 | x69 | 53 |
+| 10 | x87 | 61 |
+| 11 | x108 | 71 |
+| 12 | x134 | 84 |
+| 13 | x164 | 100 |
+| 14 | x200 | 120 |
+| 15 | x243 | 144 |
+| 16 | x293 | 174 |
+| 17 | x352 | 210 |
+| 18 | x421 | 252 |
+| 19 | x502 | 302 |
+| 20 | x597 | 362 |
+| 21 | x708 | 434 |
+| 22 | x838 | 525 |
+| 23 | x989 | 636 |
+| 24 | x1,165 | 772 |
+| 25 | x1,370 | 938 |
+| 26 | x1,608 | 1,134 |
+| 27 | x1,886 | 1,360 |
+| 28 | x2,209 | 1,616 |
+| 29 | x2,585 | 1,902 |
+| 30 | x3,021 | 2,228 |
+| 31 | x3,776 | 2,594 |
+| 32 | x4,720 | 2,800 |
+| 33 | x5,900 | 3,006 |
+| 34 | x7,375 | 3,212 |
+| 35 | x9,219 | 3,418 |
+
+**Ordinary — Duration:** 14 upgrade levels; max level 14, value 100s; SDK cumulative incremental cost 3,500 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 30s | Unlock/base |
+| 1 | 35s | 10 |
+| 2 | 40s | 20 |
+| 3 | 45s | 35 |
+| 4 | 50s | 55 |
+| 5 | 55s | 100 |
+| 6 | 60s | 120 |
+| 7 | 65s | 150 |
+| 8 | 70s | 200 |
+| 9 | 75s | 260 |
+| 10 | 80s | 330 |
+| 11 | 85s | 410 |
+| 12 | 90s | 500 |
+| 13 | 95s | 600 |
+| 14 | 100s | 710 |
+
+**Ordinary — Cooldown:** 15 upgrade levels; max level 15, value 50s; SDK cumulative incremental cost 2,010 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 125s | Unlock/base |
+| 1 | 120s | 8 |
+| 2 | 115s | 26 |
+| 3 | 110s | 44 |
+| 4 | 105s | 62 |
+| 5 | 100s | 80 |
+| 6 | 95s | 98 |
+| 7 | 90s | 116 |
+| 8 | 85s | 134 |
+| 9 | 80s | 152 |
+| 10 | 75s | 170 |
+| 11 | 70s | 188 |
+| 12 | 65s | 206 |
+| 13 | 60s | 224 |
+| 14 | 55s | 242 |
+| 15 | 50s | 260 |
+
+**UW+ — Death Creep:** 14 upgrade levels; max level 14, value 1110%; SDK cumulative incremental cost 23,800 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 120% | Unlock/base |
+| 1 | 190% | 300 |
+| 2 | 260% | 375 |
+| 3 | 330% | 475 |
+| 4 | 400% | 600 |
+| 5 | 470% | 725 |
+| 6 | 540% | 925 |
+| 7 | 610% | 1,150 |
+| 8 | 680% | 1,450 |
+| 9 | 750% | 1,800 |
+| 10 | 820% | 2,200 |
+| 11 | 890% | 2,650 |
+| 12 | 960% | 3,150 |
+| 13 | 1030% | 3,700 |
+| 14 | 1110% | 4,300 |
+
+### Golden Tower
+
+**Ordinary — Multiplier:** 20 upgrade levels; max level 20, value x21.0; SDK cumulative incremental cost 8,434 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x5.0 | Unlock/base |
+| 1 | x5.8 | 5 |
+| 2 | x6.6 | 13 |
+| 3 | x7.4 | 22 |
+| 4 | x8.2 | 32 |
+| 5 | x9.0 | 43 |
+| 6 | x9.8 | 55 |
+| 7 | x10.6 | 68 |
+| 8 | x11.4 | 82 |
+| 9 | x12.2 | 98 |
+| 10 | x13.0 | 116 |
+| 11 | x13.8 | 138 |
+| 12 | x14.6 | 162 |
+| 13 | x15.4 | 250 |
+| 14 | x16.2 | 350 |
+| 15 | x17.0 | 500 |
+| 16 | x17.8 | 700 |
+| 17 | x18.6 | 950 |
+| 18 | x19.4 | 1,250 |
+| 19 | x20.2 | 1,600 |
+| 20 | x21.0 | 2,000 |
+
+**Ordinary — Duration:** 38 upgrade levels; max level 38, value 53s; SDK cumulative incremental cost 14,052 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 15s | Unlock/base |
+| 1 | 16s | 5 |
+| 2 | 17s | 14 |
+| 3 | 18s | 23 |
+| 4 | 19s | 32 |
+| 5 | 20s | 41 |
+| 6 | 21s | 50 |
+| 7 | 22s | 59 |
+| 8 | 23s | 68 |
+| 9 | 24s | 77 |
+| 10 | 25s | 87 |
+| 11 | 26s | 98 |
+| 12 | 27s | 110 |
+| 13 | 28s | 123 |
+| 14 | 29s | 137 |
+| 15 | 30s | 152 |
+| 16 | 31s | 168 |
+| 17 | 32s | 185 |
+| 18 | 33s | 203 |
+| 19 | 34s | 222 |
+| 20 | 35s | 242 |
+| 21 | 36s | 263 |
+| 22 | 37s | 285 |
+| 23 | 38s | 308 |
+| 24 | 39s | 332 |
+| 25 | 40s | 356 |
+| 26 | 41s | 380 |
+| 27 | 42s | 404 |
+| 28 | 43s | 428 |
+| 29 | 44s | 452 |
+| 30 | 45s | 476 |
+| 31 | 46s | 530 |
+| 32 | 47s | 614 |
+| 33 | 48s | 728 |
+| 34 | 49s | 872 |
+| 35 | 50s | 1,046 |
+| 36 | 51s | 1,250 |
+| 37 | 52s | 1,484 |
+| 38 | 53s | 1,748 |
+
+**Ordinary — Cooldown:** 20 upgrade levels; max level 20, value 100s; SDK cumulative incremental cost 4,700 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 300s | Unlock/base |
+| 1 | 290s | 10 |
+| 2 | 280s | 28 |
+| 3 | 270s | 46 |
+| 4 | 260s | 64 |
+| 5 | 250s | 82 |
+| 6 | 240s | 100 |
+| 7 | 230s | 118 |
+| 8 | 220s | 136 |
+| 9 | 210s | 154 |
+| 10 | 200s | 172 |
+| 11 | 190s | 190 |
+| 12 | 180s | 208 |
+| 13 | 170s | 226 |
+| 14 | 160s | 244 |
+| 15 | 150s | 262 |
+| 16 | 140s | 300 |
+| 17 | 130s | 368 |
+| 18 | 120s | 476 |
+| 19 | 110s | 644 |
+| 20 | 100s | 872 |
+
+**UW+ — Golden Combo:** 14 upgrade levels; max level 14, value 0.45%; SDK cumulative incremental cost 20,070 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 0.03% | Unlock/base |
+| 1 | 0.06% | 300 |
+| 2 | 0.09% | 360 |
+| 3 | 0.12% | 430 |
+| 4 | 0.15% | 510 |
+| 5 | 0.18% | 620 |
+| 6 | 0.21% | 750 |
+| 7 | 0.24% | 900 |
+| 8 | 0.27% | 1,100 |
+| 9 | 0.30% | 1,350 |
+| 10 | 0.33% | 1,650 |
+| 11 | 0.36% | 2,050 |
+| 12 | 0.39% | 2,600 |
+| 13 | 0.42% | 3,300 |
+| 14 | 0.45% | 4,150 |
+
+### Chrono Field
+
+**Ordinary — Duration:** 35 upgrade levels; max level 35, value 40s; SDK cumulative incremental cost 5,530 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 5s | Unlock/base |
+| 1 | 6s | 5 |
+| 2 | 7s | 14 |
+| 3 | 8s | 23 |
+| 4 | 9s | 32 |
+| 5 | 10s | 41 |
+| 6 | 11s | 50 |
+| 7 | 12s | 59 |
+| 8 | 13s | 68 |
+| 9 | 14s | 77 |
+| 10 | 15s | 86 |
+| 11 | 16s | 95 |
+| 12 | 17s | 104 |
+| 13 | 18s | 113 |
+| 14 | 19s | 122 |
+| 15 | 20s | 131 |
+| 16 | 21s | 140 |
+| 17 | 22s | 149 |
+| 18 | 23s | 158 |
+| 19 | 24s | 167 |
+| 20 | 25s | 176 |
+| 21 | 26s | 185 |
+| 22 | 27s | 194 |
+| 23 | 28s | 203 |
+| 24 | 29s | 212 |
+| 25 | 30s | 221 |
+| 26 | 31s | 230 |
+| 27 | 32s | 239 |
+| 28 | 33s | 248 |
+| 29 | 34s | 257 |
+| 30 | 35s | 266 |
+| 31 | 36s | 275 |
+| 32 | 37s | 284 |
+| 33 | 38s | 293 |
+| 34 | 39s | 302 |
+| 35 | 40s | 311 |
+
+**Ordinary — Speed:** 11 upgrade levels; max level 11, value 75%; SDK cumulative incremental cost 2,910 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 20% | Unlock/base |
+| 1 | 25% | 15 |
+| 2 | 30% | 25 |
+| 3 | 35% | 40 |
+| 4 | 40% | 60 |
+| 5 | 45% | 120 |
+| 6 | 50% | 150 |
+| 7 | 55% | 200 |
+| 8 | 60% | 300 |
+| 9 | 65% | 450 |
+| 10 | 70% | 650 |
+| 11 | 75% | 900 |
+
+**Ordinary — Cooldown:** 12 upgrade levels; max level 12, value 60s; SDK cumulative incremental cost 1,506 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 180s | Unlock/base |
+| 1 | 170s | 10 |
+| 2 | 160s | 31 |
+| 3 | 150s | 52 |
+| 4 | 140s | 73 |
+| 5 | 130s | 94 |
+| 6 | 120s | 115 |
+| 7 | 110s | 136 |
+| 8 | 100s | 157 |
+| 9 | 90s | 178 |
+| 10 | 80s | 199 |
+| 11 | 70s | 220 |
+| 12 | 60s | 241 |
+
+**UW+ — Chrono Loop:** 13 upgrade levels; max level 13, value 75%; SDK cumulative incremental cost 16,350 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 10% | Unlock/base |
+| 1 | 15% | 400 |
+| 2 | 20% | 500 |
+| 3 | 25% | 610 |
+| 4 | 30% | 730 |
+| 5 | 35% | 860 |
+| 6 | 40% | 1,000 |
+| 7 | 45% | 1,150 |
+| 8 | 50% | 1,300 |
+| 9 | 55% | 1,500 |
+| 10 | 60% | 1,700 |
+| 11 | 65% | 1,950 |
+| 12 | 70% | 2,200 |
+| 13 | 75% | 2,450 |
+
+### Inner Land Mines
+
+**Ordinary — Damage:** 35 upgrade levels; max level 35, value x9,219; SDK cumulative incremental cost 20,817 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x10 | Unlock/base |
+| 1 | x11 | 5 |
+| 2 | x13 | 11 |
+| 3 | x16 | 17 |
+| 4 | x20 | 23 |
+| 5 | x26 | 29 |
+| 6 | x34 | 35 |
+| 7 | x43 | 41 |
+| 8 | x55 | 47 |
+| 9 | x69 | 53 |
+| 10 | x87 | 61 |
+| 11 | x108 | 71 |
+| 12 | x134 | 84 |
+| 13 | x164 | 100 |
+| 14 | x200 | 120 |
+| 15 | x243 | 144 |
+| 16 | x293 | 174 |
+| 17 | x352 | 210 |
+| 18 | x421 | 254 |
+| 19 | x502 | 308 |
+| 20 | x597 | 374 |
+| 21 | x708 | 454 |
+| 22 | x838 | 540 |
+| 23 | x989 | 632 |
+| 24 | x1,165 | 730 |
+| 25 | x1,370 | 834 |
+| 26 | x1,608 | 944 |
+| 27 | x1,886 | 1,060 |
+| 28 | x2,209 | 1,182 |
+| 29 | x2,585 | 1,312 |
+| 30 | x3,021 | 1,448 |
+| 31 | x3,776 | 1,592 |
+| 32 | x4,720 | 1,742 |
+| 33 | x5,900 | 1,898 |
+| 34 | x7,375 | 2,060 |
+| 35 | x9,219 | 2,228 |
+
+**Ordinary — Quantity:** 3 upgrade levels; max level 3, value x6; SDK cumulative incremental cost 425 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x3 | Unlock/base |
+| 1 | x4 | 50 |
+| 2 | x5 | 125 |
+| 3 | x6 | 250 |
+
+**Ordinary — Cooldown:** 15 upgrade levels; max level 15, value 50s; SDK cumulative incremental cost 1,800 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 200s | Unlock/base |
+| 1 | 190s | 8 |
+| 2 | 180s | 24 |
+| 3 | 170s | 40 |
+| 4 | 160s | 56 |
+| 5 | 150s | 72 |
+| 6 | 140s | 88 |
+| 7 | 130s | 104 |
+| 8 | 120s | 120 |
+| 9 | 110s | 136 |
+| 10 | 100s | 152 |
+| 11 | 90s | 168 |
+| 12 | 80s | 184 |
+| 13 | 70s | 200 |
+| 14 | 60s | 216 |
+| 15 | 50s | 232 |
+
+**UW+ — Charged Mines:** 14 upgrade levels; max level 14, value 50.90/s; SDK cumulative incremental cost 18,570 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 0.50/s | Unlock/base |
+| 1 | 1.50/s | 300 |
+| 2 | 2.90/s | 360 |
+| 3 | 4.70/s | 430 |
+| 4 | 6.90/s | 510 |
+| 5 | 9.50/s | 620 |
+| 6 | 12.50/s | 750 |
+| 7 | 15.90/s | 900 |
+| 8 | 19.70/s | 1,100 |
+| 9 | 23.90/s | 1,350 |
+| 10 | 28.50/s | 1,650 |
+| 11 | 33.50/s | 2,000 |
+| 12 | 38.90/s | 2,400 |
+| 13 | 44.70/s | 2,850 |
+| 14 | 50.90/s | 3,350 |
+
+### Death Wave
+
+**Ordinary — Damage:** 30 upgrade levels; max level 30, value x9,119; SDK cumulative incremental cost 17,591 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x2 | Unlock/base |
+| 1 | x3 | 5 |
+| 2 | x5 | 11 |
+| 3 | x9 | 17 |
+| 4 | x14 | 23 |
+| 5 | x22 | 29 |
+| 6 | x32 | 35 |
+| 7 | x46 | 41 |
+| 8 | x63 | 47 |
+| 9 | x85 | 53 |
+| 10 | x113 | 61 |
+| 11 | x148 | 71 |
+| 12 | x191 | 84 |
+| 13 | x244 | 100 |
+| 14 | x309 | 120 |
+| 15 | x387 | 144 |
+| 16 | x482 | 174 |
+| 17 | x596 | 210 |
+| 18 | x723 | 254 |
+| 19 | x877 | 308 |
+| 20 | x1,064 | 374 |
+| 21 | x1,290 | 452 |
+| 22 | x1,569 | 558 |
+| 23 | x1,916 | 694 |
+| 24 | x2,356 | 880 |
+| 25 | x2,919 | 1,126 |
+| 26 | x3,637 | 1,432 |
+| 27 | x4,544 | 1,813 |
+| 28 | x5,678 | 2,269 |
+| 29 | x7,078 | 2,800 |
+| 30 | x9,119 | 3,406 |
+
+**Ordinary — Quantity:** 4 upgrade levels; max level 4, value x5; SDK cumulative incremental cost 2,950 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x1 | Unlock/base |
+| 1 | x2 | 200 |
+| 2 | x3 | 500 |
+| 3 | x4 | 850 |
+| 4 | x5 | 1,400 |
+
+**Ordinary — Cooldown:** 25 upgrade levels; max level 25, value 50s; SDK cumulative incremental cost 8,850 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 300s | Unlock/base |
+| 1 | 290s | 8 |
+| 2 | 280s | 24 |
+| 3 | 270s | 40 |
+| 4 | 260s | 56 |
+| 5 | 250s | 72 |
+| 6 | 240s | 88 |
+| 7 | 230s | 104 |
+| 8 | 220s | 120 |
+| 9 | 210s | 136 |
+| 10 | 200s | 152 |
+| 11 | 190s | 168 |
+| 12 | 180s | 184 |
+| 13 | 170s | 200 |
+| 14 | 160s | 216 |
+| 15 | 150s | 232 |
+| 16 | 140s | 248 |
+| 17 | 130s | 264 |
+| 18 | 120s | 280 |
+| 19 | 110s | 346 |
+| 20 | 100s | 512 |
+| 21 | 90s | 688 |
+| 22 | 80s | 874 |
+| 23 | 70s | 1,070 |
+| 24 | 60s | 1,276 |
+| 25 | 50s | 1,492 |
+
+**UW+ — Kill Wall:** 14 upgrade levels; max level 14, value x108; SDK cumulative incremental cost 19,050 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x3 | Unlock/base |
+| 1 | x4 | 400 |
+| 2 | x6 | 500 |
+| 3 | x9 | 610 |
+| 4 | x13 | 730 |
+| 5 | x18 | 860 |
+| 6 | x24 | 1,000 |
+| 7 | x31 | 1,150 |
+| 8 | x39 | 1,300 |
+| 9 | x48 | 1,500 |
+| 10 | x58 | 1,700 |
+| 11 | x69 | 1,950 |
+| 12 | x81 | 2,200 |
+| 13 | x94 | 2,450 |
+| 14 | x108 | 2,700 |
+
+### Smart Missiles
+
+**Ordinary — Damage:** 35 upgrade levels; max level 35, value x9,219; SDK cumulative incremental cost 29,661 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x10 | Unlock/base |
+| 1 | x11 | 5 |
+| 2 | x13 | 11 |
+| 3 | x16 | 17 |
+| 4 | x20 | 23 |
+| 5 | x26 | 29 |
+| 6 | x34 | 35 |
+| 7 | x43 | 41 |
+| 8 | x55 | 47 |
+| 9 | x69 | 53 |
+| 10 | x87 | 61 |
+| 11 | x108 | 71 |
+| 12 | x134 | 84 |
+| 13 | x164 | 100 |
+| 14 | x200 | 120 |
+| 15 | x243 | 144 |
+| 16 | x293 | 174 |
+| 17 | x352 | 210 |
+| 18 | x421 | 252 |
+| 19 | x502 | 302 |
+| 20 | x597 | 362 |
+| 21 | x708 | 432 |
+| 22 | x838 | 528 |
+| 23 | x989 | 654 |
+| 24 | x1,165 | 810 |
+| 25 | x1,370 | 996 |
+| 26 | x1,608 | 1,222 |
+| 27 | x1,886 | 1,488 |
+| 28 | x2,209 | 1,804 |
+| 29 | x2,585 | 2,180 |
+| 30 | x3,021 | 2,636 |
+| 31 | x3,776 | 2,742 |
+| 32 | x4,720 | 2,848 |
+| 33 | x5,900 | 2,954 |
+| 34 | x7,375 | 3,060 |
+| 35 | x9,219 | 3,166 |
+
+**Ordinary — Quantity:** 15 upgrade levels; max level 15, value x20; SDK cumulative incremental cost 6,966 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x5 | Unlock/base |
+| 1 | x6 | 4 |
+| 2 | x7 | 12 |
+| 3 | x8 | 35 |
+| 4 | x9 | 70 |
+| 5 | x10 | 120 |
+| 6 | x11 | 180 |
+| 7 | x12 | 275 |
+| 8 | x13 | 350 |
+| 9 | x14 | 420 |
+| 10 | x15 | 500 |
+| 11 | x16 | 600 |
+| 12 | x17 | 750 |
+| 13 | x18 | 950 |
+| 14 | x19 | 1,200 |
+| 15 | x20 | 1,500 |
+
+**Ordinary — Cooldown:** 16 upgrade levels; max level 16, value 20s; SDK cumulative incremental cost 2,550 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 180s | Unlock/base |
+| 1 | 170s | 8 |
+| 2 | 160s | 24 |
+| 3 | 150s | 40 |
+| 4 | 140s | 56 |
+| 5 | 130s | 72 |
+| 6 | 120s | 88 |
+| 7 | 110s | 104 |
+| 8 | 100s | 120 |
+| 9 | 90s | 136 |
+| 10 | 80s | 152 |
+| 11 | 70s | 168 |
+| 12 | 60s | 184 |
+| 13 | 50s | 200 |
+| 14 | 40s | 216 |
+| 15 | 30s | 232 |
+| 16 | 20s | 750 |
+
+**UW+ — Cover Fire:** 11 upgrade levels; max level 11, value 2s; SDK cumulative incremental cost 12,650 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 13s | Unlock/base |
+| 1 | 12s | 300 |
+| 2 | 11s | 375 |
+| 3 | 10s | 475 |
+| 4 | 9s | 600 |
+| 5 | 8s | 725 |
+| 6 | 7s | 925 |
+| 7 | 6s | 1,150 |
+| 8 | 5s | 1,450 |
+| 9 | 4s | 1,800 |
+| 10 | 3s | 2,200 |
+| 11 | 2s | 2,650 |
+
+### Chain Lightning
+
+**Ordinary — Damage:** 31 upgrade levels; max level 31, value x7,961; SDK cumulative incremental cost 15,710 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x2 | Unlock/base |
+| 1 | x3 | 5 |
+| 2 | x5 | 11 |
+| 3 | x9 | 17 |
+| 4 | x14 | 23 |
+| 5 | x22 | 29 |
+| 6 | x32 | 35 |
+| 7 | x46 | 41 |
+| 8 | x63 | 47 |
+| 9 | x85 | 53 |
+| 10 | x113 | 61 |
+| 11 | x148 | 71 |
+| 12 | x191 | 84 |
+| 13 | x244 | 100 |
+| 14 | x309 | 120 |
+| 15 | x387 | 144 |
+| 16 | x482 | 174 |
+| 17 | x596 | 210 |
+| 18 | x733 | 252 |
+| 19 | x898 | 302 |
+| 20 | x1,094 | 362 |
+| 21 | x1,328 | 434 |
+| 22 | x1,607 | 525 |
+| 23 | x1,937 | 636 |
+| 24 | x2,329 | 767 |
+| 25 | x2,794 | 923 |
+| 26 | x3,342 | 1,109 |
+| 27 | x3,990 | 1,295 |
+| 28 | x4,755 | 1,521 |
+| 29 | x5,655 | 1,787 |
+| 30 | x6,715 | 2,103 |
+| 31 | x7,961 | 2,469 |
+
+**Ordinary — Quantity:** 4 upgrade levels; max level 4, value x5; SDK cumulative incremental cost 655 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | x1 | Unlock/base |
+| 1 | x2 | 30 |
+| 2 | x3 | 75 |
+| 3 | x4 | 150 |
+| 4 | x5 | 400 |
+
+**Ordinary — Chance:** 15 upgrade levels; max level 15, value 27.5%; SDK cumulative incremental cost 2,010 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 5.0% | Unlock/base |
+| 1 | 6.5% | 8 |
+| 2 | 8.0% | 26 |
+| 3 | 9.5% | 44 |
+| 4 | 11.0% | 62 |
+| 5 | 12.5% | 80 |
+| 6 | 14.0% | 98 |
+| 7 | 15.5% | 116 |
+| 8 | 17.0% | 134 |
+| 9 | 18.5% | 152 |
+| 10 | 20.0% | 170 |
+| 11 | 21.5% | 188 |
+| 12 | 23.0% | 206 |
+| 13 | 24.5% | 224 |
+| 14 | 26.0% | 242 |
+| 15 | 27.5% | 260 |
+
+**UW+ — Smite:** 11 upgrade levels; max level 11, value 0.60%; SDK cumulative incremental cost 12,650 stones.
+
+| Level | Value | Stone cost |
+|---:|---:|---:|
+| 0 | 0.05% | Unlock/base |
+| 1 | 0.10% | 300 |
+| 2 | 0.15% | 375 |
+| 3 | 0.20% | 475 |
+| 4 | 0.25% | 600 |
+| 5 | 0.30% | 725 |
+| 6 | 0.35% | 925 |
+| 7 | 0.40% | 1,150 |
+| 8 | 0.45% | 1,450 |
+| 9 | 0.50% | 1,800 |
+| 10 | 0.55% | 2,200 |
+| 11 | 0.60% | 2,650 |
+
+**Tower Hub source links:** [Ultimate Weapons overview](https://www.tower-hub.com/wiki/uw); [Black Hole](https://www.tower-hub.com/wiki/uw/black-hole); [Chain Lightning](https://www.tower-hub.com/wiki/uw/chain-lightning); [Chrono Field](https://www.tower-hub.com/wiki/uw/chrono-field); [Death Wave](https://www.tower-hub.com/wiki/uw/death-wave); [Golden Tower](https://www.tower-hub.com/wiki/uw/golden-tower); [Inner Land Mines](https://www.tower-hub.com/wiki/uw/inner-land-mines); [Poison Swamp](https://www.tower-hub.com/wiki/uw/poison-swamp); [Smart Missiles](https://www.tower-hub.com/wiki/uw/smart-missiles); [Spotlight](https://www.tower-hub.com/wiki/uw/spotlight).
+
+**Use limitation:** these complete SDK ladders close the reference-data gap for this pinned SDK version, but they do not turn the seven unreadable MyTower pages or nine Plus tabs into direct MyTower captures. For any future version change, re-run the source comparison and retain a separate version snapshot rather than silently updating these rows.
