@@ -332,3 +332,33 @@ All references below use the pinned TheTowerSDK 0.14.1 commit `9a95672578fa064d7
 - [Module substats](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/substats.ts)
 - [Relic templates and totals](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts)
 - [Card catalogue](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts)
+
+
+### Bot mechanics/formula implementation — additional source audit — 2026-12-07
+
+The pinned source also includes `facts/v29.0.0/bots.json` and `facts/v29.0.0/bot-formulas.json`, plus formula helpers under `src/mechanics/bots/`. These fixtures are the SDK's versioned reference contract; tests in the repository compare implementation to those bundled fixtures and are regression checks, not a new independent capture of the game binary.
+
+| Formula area | SDK representation | Important boundary |
+|---|---|---|
+| Stat value | `baseBenefit + benefitPerLevel × purchasedLevel` | Each bot has its own stat slots; only Range and Cooldown are common across all five |
+| Standard cooldown | `max(50, 120 − 3 × level − cooldownLabLevel)` seconds | Applies to Thunder, Golden, Amplify and Bot Bot; purchased cooldown level is capped at 15 and lab at 25 |
+| Flame cooldown | Base ladder `max(30, 75 − 3 × level)`, then cooldown lab with a 5s floor | Flame starts at 75s; fixed 3s activation duration, no Duration stat/lab |
+| Thunder duration | `min(15, 5 + 0.5 × level)` seconds | Level 0–20; SDK formula has no duration-lab term |
+| Other duration | `20 + 0.5 × level + 0.5 × durationLabLevel` seconds | Golden, Amplify and Bot Bot; stat level 0–30, duration lab 0–20 |
+| Uptime | `durationSeconds / cooldownSeconds` | Flame uses fixed 3s duration |
+| Bot Bot base amplification | `baseEffect × (1 + (Bonus − 1) × P)` | SDK fixture applies to Amplify Bonus, Golden coin bonus and Thunder Linger; excludes Flame damage reduction |
+| Bot Bot application fraction | Temporal overlap × spatial overlap | Spatial share alone is not the probability an enemy is in range |
+
+**Range model:** the SDK fixture interpolates a tower factor from 0.7 to 1.3 over internal tower max-distance 3–12 world units; bot world radius is `(rangeStat / 10) × towerFactor × 0.5`; roam-disc radius is `1.3 × sqrt(towerMaxDistanceWorldUnits)`; spatial share is the clamped square of radius ratio. The source cautions that enemy distribution is not uniform over the roam disc and Bot Bot must be active. This is not interchangeable with MyTower's undisclosed Estimated coverage formula.
+
+**External inputs:** the fixture lists Singularity Harness as an additive modifier to the five Range slots, Vault Bot Range as additive, and Vault cooldown sliders as a selected-cooldown control rather than a multiplier. Save data distinguishes purchased `levels` from `selectedLevels`; do not treat them as the same state.
+
+**Bot+ axes:** the SDK maps Wildfire to damage, Titan Shock to survivability, Bonus Cells to cells, Echoing Shot to Amplify's core damage axis, and Maximum Power to other Bots' Bot+ abilities. These are not one shared multiplier on every base Bot stat. The SDK's player-weighting logic for off-axis values is a planner assumption, not an in-game constant.
+
+Additional pinned sources:
+- https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json
+- https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bot-formulas.json
+- https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/bots/compute.ts
+- https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/bots/overlap.ts
+- https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/bots/geometry.ts
+- https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/bot-formulas-match-the-game.test.ts
