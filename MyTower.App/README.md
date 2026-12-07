@@ -413,3 +413,8 @@ Bots.md and TheTowerSDK.md now record the pinned SDK's formula fixtures and impl
 ## Cards reference snapshot update — 2026-12-07
 
 Cards.md now records the Cells card's mastery progression and the source-version difference between Tower Hub's newer 32-card indexed result and its older opened 31-card HTML page. The SDK 0.14.1 Cells template agrees with the +2 to +14 card values and Cells+ 1.05×–1.32× mastery values. The direct MyTower card route retry returned access errors; the MyTower-only catalogue and mastery capture remains incomplete.
+
+
+## Bot save provenance correction — 2026-12-07
+
+A raw reinspection of the attached save JSON corrected the previous Bot Bot cooldown-selected-field absence note. Bots.md now records the field as present while intentionally omitting its personal numeric value, consistent with the Profile.md privacy boundary.
