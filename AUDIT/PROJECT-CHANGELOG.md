@@ -869,3 +869,16 @@ Owner authorization received for README alignment across all seven branches and 
 - Flagged source reconciliation for Tier 12 highest wave 10,333/tier progression and Tournament identifiers 312–315; retained UW/UW+ combinations as anomalies requiring semantic verification rather than declaring corruption.
 - Evidence boundary: report text supplied in the conversation only. No underlying JSON re-read, fresh SDK/SJI execution, synthetic report assembly, or end-to-end acceptance is claimed. Existing live-test deferral remains unchanged; Samantha remains NOT OPERATIONAL.
 - AUDIT-only documentation update. No new branch/folder; no non-AUDIT files, code, schema, runtime, workflow, player data, PR, merge, or deployment changed.
+
+
+## 2026-12-07 — SJI parser regression coverage and manifest provenance repair
+
+- Task `SJI-PARSER-TEST-COVERAGE-001` executed under the Owner-approved TestAccount SJI staging scope.
+- Updated stale hybrid assertions to match the existing Player-Declared Authority contract; added JSON observation retention and correction-history coverage.
+- Added explicit fail-closed coverage for unregistered export tuple 1/1301/35; no compatibility entry was added.
+- Corrected `version-registry.json` so `manifestBlobSha` identifies the exact `uap-schema-snapshot.json` consumed by `src/sji.js`.
+- Added the previously omitted `SJI-staging/tests/sji.test.js` suite to the existing SJI Node test command and added manifest-fingerprint integration coverage.
+- TestAccount final HEAD: `dce6b281665ea5b10dd212b0fff3720ea2e7b514`; five commits ahead / zero behind baseline; exactly four changed paths.
+- Baseline CI run `47748267422` was SUCCESS (10/10) and did exercise `src/sji.js` through the integration suite, but predates these changes and did not execute the separate legacy test suite.
+- No new CI run was available for final HEAD at report time; new combined suite remains NOT YET VERIFIED. No local test result is claimed.
+- No parser runtime source, workflow YAML, SJI owner branch, player data, canonical GKB, or live attachment flow changed. Samantha remains NOT OPERATIONAL.
