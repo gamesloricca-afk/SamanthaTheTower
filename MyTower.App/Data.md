@@ -507,3 +507,10 @@ The supplied transcription covers:
 The repository owner supplied condensed notes attributed to [MyTower Help — Tower Stats](https://mytower.app/help/tower-stats.md). The full working summary, including attack/defense formulas, numeric rules, hit-resolution order, frame-rate caveats and related pages, is recorded in [Help.md](Help.md#tower-stats--condensed-owner-provided-notes).
 
 **Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live URL was not independently retrieved during this update. This is not a direct page capture or independent gameplay verification. Preserve its formulas and numbers as source-attributed notes; do not substitute SDK/Tower Hub values or use these notes for account-specific save-derived outputs.
+
+
+## Glossary — Help reference
+
+The repository owner supplied the glossary text attributed to [MyTower Help — Glossary](https://mytower.app/help/glossary). The transcription in [Help.md](Help.md#glossary--owner-provided-transcription) covers notation conventions and short forms across Ultimate Weapons, Bots/Guardians, Workshop/stats, Cards, Modules, Perks, Enemies/Battle Conditions, Resources, Runs/build styles, site terms, common misnamings and condensed lab-name words.
+
+**Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live URL was not independently retrieved in this update. The text is not a direct page capture or independent gameplay verification. Save-dependent costs, rankings and run outcomes must be queried from the player's live save and current game version.
