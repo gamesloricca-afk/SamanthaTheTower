@@ -362,3 +362,95 @@ The existing SDK catalogue lists all 52 module names but does not put every uniq
 **Interpretation:** the four rarity values are source literals, not a universal unit. Depending on the module, a value can represent a percentage, seconds, multiplier, count, range or another effect parameter. Use the accompanying effect description and the exact module-specific mechanics; never compare these raw numbers between different modules. Descriptions and rarity values are SDK declarations, not direct MyTower captures. Tower Hub's individual module pages remain a separately versioned external source, and the known differences in module substats (for example Critical Chance Epic–Mythic) remain unresolved as documented above.
 
 This table fills the SDK unique-effect numeric-reference gap. It does not fill missing MyTower standalone module detail pages, and it does not change the 73 substat catalogue reconciliation.
+
+
+## Tower Hub visible sub-module rows — full transcription of retrieved first 10 per family — 2026-12-07
+
+The earlier Tower Hub comparison recorded the family counts and the fact that only the first 10 rows were exposed. This supplement now transcribes those **40 visible Tower Hub rows** from the opened HTML capture and cross-checks the retrieval against the newer indexed extract. The opened HTML page is labelled last verified 2026-07-29; the newer indexed result is labelled last verified 2026-10-28. The first-10 values below are the same in both retrieved representations.
+
+Values are in Common / Rare / Epic / Legendary / Mythic / Ancestral order. Preserve Tower Hub's displayed units and labels exactly; do not normalize them silently into the SDK representation.
+
+### Cannon — Tower Hub rows 1–10 of 17
+
+| Substat | Common | Rare | Epic | Legendary | Mythic | Ancestral |
+|---|---:|---:|---:|---:|---:|---:|
+| Attack Speed | 0.3 | 0.5 | 0.7 | 1 | 3 | 5 |
+| Crit Chance [%] | 2 | 3 | 4 | 6 | 8 | 10 |
+| Crit Factor | 2 | 4 | 6 | 8 | 12 | 15 |
+| Attack Range [m] | 2 | 4 | 8 | 12 | 20 | 30 |
+| Damage / Meter [m] | 0.005 | 0.01 | 0.025 | 0.04 | 0.075 | 0.15 |
+| Multishot Chance [%] | n/a | 3 | 5 | 7 | 10 | 13 |
+| Multishot Targets | n/a | n/a | 1 | 2 | 3 | 4 |
+| Rapid Fire Chance [%] | n/a | 2 | 4 | 6 | 9 | 12 |
+| Rapid Fire Duration | n/a | 0.4s | 0.8s | 1.4s | 2.5s | 3.5s |
+| Bounce Shot Chance | n/a | 2% | 3% | 5% | 9% | 12% |
+
+**Not visible in this Tower Hub capture:** 7 Cannon rows. Their identities may be present in the SDK list, but no Tower Hub values are inferred here.
+
+### Armor — Tower Hub rows 1–10 of 17
+
+| Substat | Common | Rare | Epic | Legendary | Mythic | Ancestral |
+|---|---:|---:|---:|---:|---:|---:|
+| Health Regen [%] | 20 | 40 | 60 | 100 | 200 | 400 |
+| Defense [%] | 1 | 2 | 3 | 5 | 6 | 8 |
+| Defense Absolute [%] | 15 | 25 | 40 | 100 | 500 | 1000 |
+| Thorns Damage | n/a | n/a | 2 | 4 | 7 | 10 |
+| Lifesteal [%] | n/a | n/a | 0.3 | 0.5 | 1.5 | 2.0 |
+| Knockback Chance [%] | n/a | n/a | 2 | 4 | 6 | 9 |
+| Knockback Force | n/a | n/a | 0.1 | 0.4 | 0.9 | 1.5 |
+| Orb Speed | n/a | n/a | 1 | 1.5 | 2 | 3 |
+| Orbs | n/a | n/a | n/a | n/a | 1 | 2 |
+| Shockwave Size | n/a | n/a | 0.1 | 0.3 | 0.7 | 1 |
+
+**Not visible in this Tower Hub capture:** 7 Armor rows.
+
+### Generator — Tower Hub rows 1–10 of 13
+
+| Substat | Common | Rare | Epic | Legendary | Mythic | Ancestral |
+|---|---:|---:|---:|---:|---:|---:|
+| Cash Bonus | 0.1 | 0.2 | 0.3 | 0.5 | 1.2 | 2.5 |
+| Cash / Wave | 30 | 50 | 100 | 200 | 500 | 1000 |
+| Coins / Kill Bonus | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 |
+| Coins / Wave | 20 | 35 | 60 | 120 | 200 | 350 |
+| Free Attack Upgrade [%] | 2 | 4 | 6 | 8 | 10 | 12 |
+| Free Defense Upgrade [%] | 2 | 4 | 6 | 8 | 10 | 12 |
+| Free Utility Upgrade [%] | 2 | 4 | 6 | 8 | 10 | 12 |
+| Interest / Wave [%] | n/a | n/a | 2 | 4 | 6 | 8 |
+| Recovery Amount [%] | n/a | n/a | 3 | 5 | 7 | 10 |
+| Max Recovery | n/a | n/a | 0.4 | 0.7 | 1.0 | 1.5 |
+
+**Not visible in this Tower Hub capture:** 3 Generator rows.
+
+### Core — Tower Hub rows 1–10 of 26
+
+| Substat | Common | Rare | Epic | Legendary | Mythic | Ancestral |
+|---|---:|---:|---:|---:|---:|---:|
+| Golden Tower - Bonus | n/a | n/a | 1 | 2 | 3 | 4 |
+| Golden Tower - Duration [s] | n/a | n/a | n/a | 2 | 4 | 7 |
+| Golden Tower - Cooldown [s] | n/a | n/a | n/a | -5 | -8 | -12 |
+| Black Hole - Size [m] | 2 | 4 | 6 | 8 | 10 | 12 |
+| Black Hole - Duration [s] | n/a | n/a | n/a | 2 | 3 | 4 |
+| Black Hole - Cooldown [s] | n/a | n/a | n/a | -2 | -3 | -4 |
+| Spotlight - Bonus | 1.2 | 2.5 | 3.5 | 10 | 15 | 20 |
+| Spotlight - Angle* | n/a | n/a | 3 | 6 | 11 | 15 |
+| Chrono Field - Duration [s]* | n/a | n/a | n/a | 4 | 7 | 10 |
+| Chrono Field - Speed Reduction [%] | n/a | n/a | 3 | 8 | 11 | 15 |
+
+**Not visible in this Tower Hub capture:** 16 Core rows.
+
+### Row-visibility accounting and unresolved comparisons
+
+| Family | Tower Hub family count | Rows transcribed | Rows not exposed in retrieved page body |
+|---|---:|---:|---:|
+| Cannon | 17 | 10 | 7 |
+| Armor | 17 | 10 | 7 |
+| Generator | 13 | 10 | 3 |
+| Core | 26 | 10 | 16 |
+| **Total** | **73** | **40** | **33** |
+
+The 33 unexposed Tower Hub rows remain **not observed**, even though the SDK provides a full reference table. This is the precise remaining Tower Hub row-visibility gap. The existing Critical Chance Epic/Legendary/Mythic discrepancy remains: Tower Hub shows +4/+6/+8%, while SDK 0.14.1 shows +6/+8/+10%. Other representation differences (for example Defense Absolute and Damage / Meter) need unit-aware comparison rather than text equality.
+
+Sources:
+- [Tower Hub Sub-Module Effects HTML snapshot](https://www.tower-hub.com/wiki/module/sub-module-effects), last verified 2026-07-29.
+- [Tower Hub current indexed Sub-Module Effects result](https://www.tower-hub.com/wiki/module/sub-module-effects), last verified 2026-10-28.
+- [Pinned SDK substats.ts](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/substats.ts).
