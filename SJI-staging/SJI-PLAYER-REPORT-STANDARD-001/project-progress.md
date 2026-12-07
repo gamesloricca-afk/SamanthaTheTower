@@ -2,19 +2,22 @@
 
 ## Completed
 - [x] Project Owner authorization received.
-- [x] Agreed 10-section order and display conventions documented.
-- [x] SDK execution and UAP preservation rules documented.
-- [x] Template, mapping discipline, module calculations, and validation checklist authored.
-- [x] Extraction-vs-report-validation distinction recorded.
+- [x] Owner-confirmed ten-section report order and presentation rules documented.
+- [x] Bots-Tourney combined single-table layout documented.
+- [x] Full report template aligned to the accepted report.
+- [x] SDK execution, UAP preservation, mapping, and calculation boundaries documented.
+- [x] Rule against unsolicited Raw JSON fields table/footnote documented.
+- [x] Complete-report/no-artificial-stop workflow documented.
+- [x] SJI staging entry point updated to point to the detailed creation standard.
 
 ## In progress
-- [ ] Publish and re-fetch task files on TestAccount.
-- [ ] Add pointer from SJI staging README.
-- [ ] Update AUDIT backlog and project records.
+- [ ] Re-fetch and verify all updated TestAccount and AUDIT documents.
+- [ ] Reconcile exact field paths and formulas against pinned TowerSDK source.
+- [ ] Verify all section data mappings and display calculations.
 
 ## Next
-1. Verify every created file on GitHub.
-2. Reconcile exact field paths and formulas against pinned TowerSDK source.
-3. Build synthetic/golden expected report tests without exposing player data in logs.
-4. Validate Sections 1–10 against a fresh SDK execution.
+1. Finish post-write verification of documentation.
+2. Build synthetic/golden expected-report tests without exposing player data in logs.
+3. Validate Sections 1–10 against a fresh SDK execution.
+4. Record unresolved mapping/formula gaps without fabricating values.
 5. Seek separate authorization before executable code, fixtures, CI, or runtime work.
