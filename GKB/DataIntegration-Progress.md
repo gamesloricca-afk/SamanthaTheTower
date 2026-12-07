@@ -11,7 +11,8 @@
 
 ## Inspected repository baseline
 - `TestAccount` HEAD: `ec648d4ebbb9f24de01d656df867b4360f0736ff`
-- `GKB` HEAD before these planning-file commits: `71790b472e5865f2a81cb91318d3296202613d2b`
+- `GKB` baseline HEAD before planning files: `71790b472e5865f2a81cb91318d3296202613d2b`
+- Planning commits: Progress created at `4eeaca586f6b92940a0d2c86bf33e0ef68715699`; Plan created and compacted at `47d678b7d2c5e1b1967d32d8faa110d35ec141d2`.
 - MyTower.App README blob: `cfbcbd24daa126da0bd9bec39b659943bb518f30`
 - GRE Audit README blob: `559ceb9f8812d910abb9e4099260867acf6ffe75`
 - GKB domain registry: 20 registered canonical domains.
@@ -44,6 +45,10 @@ Add rows for the remaining registered domains by editing this existing file only
 No integration batches executed yet.
 
 For each batch, record: batch ID; domain(s); source and commit/version; candidate counts by reconciliation class; review decisions; validation commands and actual results; published claim IDs; commit SHA; canonical before/after counts; remaining conflicts and gaps.
+
+## Planning artifact status
+- `DataIntegration-Plan.md`: created on GKB; 4,876 characters (within the 5,000-character instruction limit).
+- `DataIntegration-Progress.md`: created on GKB and updated with this baseline. No other files were created by this task.
 
 ## Next action
 Start Domain 01 only after re-reading this file and `DataIntegration-Plan.md`. Inspect current GRE Domain 01 evidence, relevant MyTower.App files, pinned SDK 0.14.1 provenance, and all canonical Game Fundamentals claims. Reconcile before staging; do not assume any candidate is new.
