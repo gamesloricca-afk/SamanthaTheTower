@@ -802,3 +802,194 @@ Tower Hub's Module Labs table lists level 1 = 62d 12h, level 2 = 125d, and level
 - MyTower: [Death Wave Cells Bonus direct page](https://mytower.app/labs/Death%20Wave%20Cells%20Bonus). Its indexed snapshot remains first-party page evidence, but only the fields transcribed in the table above are retained here.
 
 **Audit effect:** this adds version/level localization for two known timing conflicts. It does not add a direct MyTower table, change the 18 complete + 1 partial count, reduce the 211-candidate backlog, or certify any SDK/Tower Hub value as official game truth.
+
+
+## Tower Hub detail-page fallback — priority P1 sample tables — 2026-12-07
+
+This section adds individual Tower Hub lab rows for selected candidates in the MyTower Analyzed/P1 backlog. These are **Tower Hub external-reference snapshots**, not MyTower page captures. The opened pages identify their own last-verification dates (mostly 2026-07-29; Chain Lightning 2026-08-02). Tables below retain only the first 10 rows where Tower Hub exposes “Show all N rows”; they are deliberately marked partial when the cap exceeds 10. SDK comparisons use the pinned `thetowersdk@0.14.1` appendix at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+
+### Health — Tower Hub rows 1–10 of 100
+
+Source: [Tower Hub Health](https://www.tower-hub.com/wiki/workshop/health), page last verified 2026-07-29; lab table lines 75–91 of the opened snapshot.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 0d 0h 0m | 30 | 1.03 |
+| 2 | 0d 0h 6m | 71 | 1.06 |
+| 3 | 0d 0h 16m | 178 | 1.09 |
+| 4 | 0d 0h 31m | 398 | 1.12 |
+| 5 | 0d 0h 52m | 772 | 1.15 |
+| 6 | 0d 1h 20m | 1,340 | 1.18 |
+| 7 | 0d 1h 56m | 2,120 | 1.21 |
+| 8 | 0d 2h 39m | 3,170 | 1.24 |
+| 9 | 0d 3h 31m | 4,510 | 1.27 |
+| 10 | 0d 4h 32m | 6,170 | 1.30 |
+
+### Wall Health — Tower Hub rows 1–10 of 50
+
+Source: [Tower Hub Wall Labs](https://www.tower-hub.com/wiki/lab/wall-labs), page last verified 2026-07-29. Tower Hub's localized cost formatting is normalized here (for example, “1,2B” → 1.20B); the numeric SDK values provide the cross-check.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 0d 5h 33m | 1.00B | +2% |
+| 2 | 0d 5h 37m | 1.20B | +4% |
+| 3 | 0d 5h 46m | 1.40B | +6% |
+| 4 | 0d 5h 59m | 1.60B | +8% |
+| 5 | 0d 6h 19m | 1.81B | +10% |
+| 6 | 0d 6h 45m | 2.02B | +12% |
+| 7 | 0d 7h 19m | 2.24B | +14% |
+| 8 | 0d 8h 1m | 2.46B | +16% |
+| 9 | 0d 8h 51m | 2.70B | +18% |
+| 10 | 0d 9h 50m | 2.94B | +20% |
+
+### Wall Fortification — Tower Hub rows 1–10 of 60
+
+Source: [Tower Hub Wall Labs](https://www.tower-hub.com/wiki/lab/wall-labs), page last verified 2026-07-29.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 2d 7h 33m | 300.00B | 20% |
+| 2 | 2d 10h 4m | 300.07B | 40% |
+| 3 | 2d 12h 40m | 300.44B | 60% |
+| 4 | 2d 15h 25m | 301.41B | 80% |
+| 5 | 2d 18h 22m | 303.28B | 100% |
+| 6 | 2d 21h 33m | 306.35B | 120% |
+| 7 | 3d 1h 0m | 310.92B | 140% |
+| 8 | 3d 4h 46m | 317.29B | 160% |
+| 9 | 3d 8h 53m | 325.76B | 180% |
+| 10 | 3d 13h 23m | 336.62B | 200% |
+
+### Protector Health — Tower Hub rows 1–10 of 30
+
+Source: [Tower Hub Protector Labs](https://www.tower-hub.com/wiki/enemy/protector-labs), page last verified 2026-07-29.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 2d 7h 33m | 40.00B | -0.30% |
+| 2 | 2d 15h 54m | 80.01B | -0.60% |
+| 3 | 3d 0h 27m | 120.07B | -0.90% |
+| 4 | 3d 9h 34m | 160.33B | -1.20% |
+| 5 | 3d 19h 44m | 200.97B | -1.50% |
+| 6 | 4d 7h 36m | 242.26B | -1.80% |
+| 7 | 4d 21h 51m | 284.53B | -2.10% |
+| 8 | 5d 15h 19m | 328.13B | -2.40% |
+| 9 | 6d 12h 53m | 373.51B | -2.70% |
+| 10 | 7d 15h 31m | 421.14B | -3.00% |
+
+### Protector Damage Reduction — Tower Hub rows 1–10 of 20
+
+Source: [Tower Hub Protector Labs](https://www.tower-hub.com/wiki/enemy/protector-labs), page last verified 2026-07-29.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 2d 18h 39m | 80.00B | -0.30% |
+| 2 | 3d 3h 1m | 150.00B | -0.60% |
+| 3 | 3d 11h 34m | 220.07B | -0.90% |
+| 4 | 3d 20h 40m | 290.33B | -1.20% |
+| 5 | 4d 6h 51m | 360.97B | -1.50% |
+| 6 | 4d 18h 43m | 432.26B | -1.80% |
+| 7 | 5d 8h 58m | 504.53B | -2.10% |
+| 8 | 6d 2h 26m | 578.13B | -2.40% |
+| 9 | 7d 0h 0m | 653.51B | -2.70% |
+| 10 | 8d 2h 38m | 731.14B | -3.00% |
+
+### Chain Thunder — Tower Hub rows 1–10 of 30
+
+Source: [Tower Hub Chain Lightning](https://www.tower-hub.com/wiki/uw/chain-lightning), page last verified 2026-08-02.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 8d 7h 59m | 100.00B | 3% |
+| 2 | 9d 8h 0m | 150.00B | 6% |
+| 3 | 10d 10h 52m | 225.00B | 9% |
+| 4 | 11d 16h 59m | 337.50B | 12% |
+| 5 | 13d 2h 42m | 506.25B | 15% |
+| 6 | 14d 16h 28m | 759.38B | 18% |
+| 7 | 16d 10h 45m | 1.14T | 21% |
+| 8 | 18d 10h 8m | 1.71T | 24% |
+| 9 | 20d 15h 11m | 2.56T | 27% |
+| 10 | 23d 2h 36m | 3.84T | 30% |
+
+### Chrono Field Damage Reduction — Tower Hub complete one-level table
+
+Source: [Tower Hub Chrono Field](https://www.tower-hub.com/wiki/uw/chrono-field), page last verified 2026-07-29.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---|
+| 1 | 0d 16h 40m | 750,000 | Unlocked |
+
+### Chrono Field Reduction % — Tower Hub rows 1–10 of 30
+
+Source: [Tower Hub Chrono Field](https://www.tower-hub.com/wiki/uw/chrono-field), page last verified 2026-07-29.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 0d 20h 0m | 250,000 | 10.50% |
+| 2 | 0d 23h 21m | 285,000 | 11.00% |
+| 3 | 1d 2h 53m | 496,983 | 11.50% |
+| 4 | 1d 6h 55m | 1,451,215 | 12.00% |
+| 5 | 1d 11h 49m | 4,230,235 | 12.50% |
+| 6 | 1d 18h 6m | 10,504,107 | 13.00% |
+| 7 | 2d 2h 17m | 22,584,546 | 13.50% |
+| 8 | 2d 12h 59m | 43,469,902 | 14.00% |
+| 9 | 3d 2h 50m | 76,884,092 | 14.50% |
+| 10 | 3d 20h 32m | 127,311,123 | 15.00% |
+
+### Chrono Field Range — Tower Hub rows 1–10 of 20
+
+Source: [Tower Hub Chrono Field](https://www.tower-hub.com/wiki/uw/chrono-field), page last verified 2026-07-29.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 0d 20h 0m | 250,000 | 3 |
+| 2 | 1d 4h 21m | 560,000 | 6 |
+| 3 | 1d 12h 53m | 1,101,067 | 9 |
+| 4 | 1d 21h 55m | 2,804,299 | 12 |
+| 5 | 2d 7h 49m | 7,753,460 | 15 |
+| 6 | 2d 19h 6m | 19,541,418 | 18 |
+| 7 | 3d 8h 17m | 43,583,965 | 21 |
+| 8 | 3d 23h 59m | 87,406,201 | 24 |
+| 9 | 4d 18h 50m | 160,909,043 | 27 |
+| 10 | 5d 17h 32m | 276,620,352 | 30 |
+
+### Death Wave Health — Tower Hub rows 1–10 of 30
+
+Source: [Tower Hub Death Wave](https://www.tower-hub.com/wiki/uw/death-wave), page last verified 2026-07-29.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 0d 19h 59m 59s | 250,000 | 525% |
+| 2 | 1d 4h 21m 9s | 560,000 | 550% |
+| 3 | 1d 12h 53m 11s | 1,100,000 | 575% |
+| 4 | 1d 21h 54m 33s | 2,800,000 | 600% |
+| 5 | 2d 7h 49m 19s | 7,750,000 | 625% |
+| 6 | 2d 19h 6m 5s | 19,540,000 | 650% |
+| 7 | 3d 8h 17m 16s | 43,580,000 | 675% |
+| 8 | 3d 23h 58m 44s | 87,410,000 | 700% |
+| 9 | 4d 18h 49m 30s | 160,910,000 | 725% |
+| 10 | 5d 17h 31m 29s | 276,620,000 | 750% |
+
+### Death Wave Coin Bonus — Tower Hub rows 1–10 of 20
+
+Source: [Tower Hub Death Wave](https://www.tower-hub.com/wiki/uw/death-wave), page last verified 2026-07-29.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 0d 20h 0m 0s | 250,000 | 1.55 |
+| 2 | 1d 4h 21m 9s | 560,000 | 1.60 |
+| 3 | 1d 12h 53m 11s | 1,100,000 | 1.65 |
+| 4 | 1d 21h 54m 33s | 2,800,000 | 1.70 |
+| 5 | 2d 7h 49m 19s | 7,750,000 | 1.75 |
+| 6 | 2d 19h 6m 5s | 19,540,000 | 1.80 |
+| 7 | 3d 8h 17m 16s | 43,580,000 | 1.85 |
+| 8 | 3d 23h 58m 44s | 87,410,000 | 1.90 |
+| 9 | 4d 18h 49m 30s | 160,910,000 | 1.95 |
+| 10 | 5d 17h 31m 29s | 276,620,000 | 2.00 |
+
+### Reconciliation and limits of this supplement
+
+- The first 10 level values and coin costs in these tables agree with the corresponding pinned SDK level rows at the precision shown. Tower Hub's duration columns are commonly rounded to the nearest minute; the SDK preserves second-level base durations, so minute-only displays must not be treated as exact duration equality.
+- The tables above add external reference rows for 11 backlog candidates. They do **not** increase MyTower direct coverage, because none of these rows was observed on a MyTower detail page in this pass.
+- For Health, Wall Health, Wall Fortification, Protector Health, Protector Damage Reduction, Chain Thunder, Chrono Field Reduction %, Chrono Field Range, Death Wave Health and Death Wave Coin Bonus, only the first 10 of the stated maximum rows are transcribed. The remaining levels are already present in the complete pinned SDK appendix, but remain absent from the Tower Hub page extracts retained here.
+- Chrono Field Damage Reduction is a one-level table and is fully represented in the Tower Hub snapshot.
+- This is a selected P1 supplement, not a full re-scrape of every Tower Hub page or a replacement for the 211-row MyTower capture backlog. Do not relabel any table above as MyTower data.
