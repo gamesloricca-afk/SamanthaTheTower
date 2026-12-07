@@ -368,3 +368,18 @@ The same retrieval pass re-opened the Help article, which remains readable and r
 **Result:** seven routes attempted; five inaccessible and two page-shell-only; zero new numeric table rows. Existing direct table coverage remains 2/9 UWs, with all nine UW+ numeric tables unextracted. Keep the SDK 0.14.1 and Tower Hub cross-reference as separately labelled reference evidence. Do not infer missing MyTower values.
 
 Source links: https://mytower.app/uws/Black%20Hole ; https://mytower.app/uws/Chain%20Lightning ; https://mytower.app/uws/Death%20Wave ; https://mytower.app/uws/Golden%20Tower ; https://mytower.app/uws/Inner%20Land%20Mines ; https://mytower.app/uws/Smart%20Missiles ; https://mytower.app/uws/Spotlight ; https://mytower.app/help/ultimate-weapons
+
+
+## MyTower Plus-tab and unlock-route retry — 2026-12-07
+
+A separate direct retry was made for the Plus tab variants of the two currently captured individual weapon pages and for the unlock table route:
+
+| Route | Direct result | New numeric values |
+|---|---|---:|
+| /uws/Chrono%20Field?tab=plus | Not accessible to the current reader | 0 |
+| /uws/Poison%20Swamp?tab=plus | Not accessible to the current reader | 0 |
+| /uws/unlocks | Not accessible to the current reader in this retry | 0 |
+
+The earlier indexed MyTower captures for ordinary Chrono Field and Poison Swamp upgrades remain valid as historical source snapshots already transcribed above. This retry does not invalidate those captures; it only means the Plus tables and a fresh unlock-page snapshot could not be independently re-read in this pass. The Help article's positional Plus unlock sequence remains a separate readable Help claim, not a replacement for the dedicated unlock page or per-level UW+ tables.
+
+**Updated direct table coverage:** ordinary UW numeric tables: 2/9 (partial snapshots for Chrono Field and Poison Swamp); UW+ numeric tables: 0/9. No new numeric table rows were extracted. Keep the missing values unknown.
