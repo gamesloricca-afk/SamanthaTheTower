@@ -423,6 +423,7 @@ The Help article gives unlock prices by the number of UWs already owned, not by 
 | 7 | 1,750 | 2,200 |
 | 8 | 2,400 | 2,900 |
 | 9 | 3,000 | 3,800 |
+| 10 | 3,650 | 4,800 |
 
 The page says each weapon has three ordinary upgrades purchased level-by-level with stones, while Plus has its own levels and separate Plus cost table. These unlock-price sequences are not per-weapon upgrade-level costs.
 
@@ -445,6 +446,7 @@ The article specifically names these clamps:
 - Inner Land Mines cooldown cannot fall below 37 s.
 - Chrono Field Slow % cannot exceed 90%.
 - Chain Lightning Chance % cannot exceed 100%.
+- The Dome Block % cannot exceed 85% (including Core substats).
 
 ### Cooldown timer behavior
 
@@ -1302,3 +1304,63 @@ Used by the Paths:
 - https://mytower.app/tools/simulator
 
 **Account-specific caution:** costs, recommendations and run outcomes depend on the player's save and game version. Use the live MyTower tools with that save; do not infer account outputs from this static glossary.
+
+
+## The Dome and 30.0 Ultimate Weapons update — owner-provided Help transcription — 2026-12-08
+
+The repository owner supplied a full updated transcription attributed to [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons). This supplement records the newly supplied The Dome mechanics and the updated ten-weapon unlock schedule. Existing sections above already capture the supplied article's nine earlier weapon families, their Plus effects, damage model, timer behavior, switching, synchronization, perk grants and Simulator workflow; retain those sections as the detailed reference rather than duplicating them wholesale.
+
+### Ten-weapon unlock schedule
+
+The supplied article states that unlock prices depend on the number of weapons already owned, not weapon identity. The full ordinary unlock sequence is **5, 50, 150, 300, 800, 1,250, 1,750, 2,400, 3,000, 3,650 stones** for weapons one through ten. Plus upgrades become available after owning nine weapons; the stated Plus unlock sequence is **500, 625, 750, 975, 1,250, 1,650, 2,200, 2,900, 3,800, 4,800 stones**. The tenth row is now included in the unlock table above. These are unlock prices, not per-level weapon upgrade costs.
+
+### The Dome
+
+The supplied article identifies The Dome as the tenth Ultimate Weapon, introduced in game version 30.0. It is always on and blocks part of each enemy hit on the Tower and Wall. Its **Block %** applies continuously. Every **Cooldown** seconds, an activation adds **Amplification %** reduction to the damage that remains after the existing block; activations accumulate until a hit costs health, at which point the accumulated activations reset to the base Block %.
+
+The remaining share of a hit is:
+
+`(1 - Block %) × (1 - Amplification) ^ activations`
+
+Example from the supplied article: 50% Block %, 10% Amplification and five activations leave `0.5 × 0.9^5 ≈ 0.30`, or about 30% of the original hit (about 70% blocked). Activations have no count cap, but The Dome's total block is capped below 100% at 99.99%.
+
+**Base upgrade ranges and progression stated by the source:**
+- Block %: 25% at level 0 to 80% at level 35. It rises by 3 percentage points per level through 40% at level 5, by 2 points per level through 60% at level 15, then by 1 point per level.
+- Amplification: 1% to 20%, increasing by 1 percentage point per level.
+- Cooldown: 300 s to 50 s, decreasing by 10 s per level.
+- The Block % stat is capped at 85% after Core substats.
+
+**Core module substats** can modify all three stats from both the main and assist module:
+- The Dome - Block %: +5% at Ancestral.
+- The Dome - Amplification: +1% at Mythic and +1.5% at Ancestral.
+- The Dome - Cooldown: −5 s at Mythic and −10 s at Ancestral.
+
+The **The Dome Cooldown** perk multiplies cooldown by 0.8 after substats. The supplied article says no lab, Vault node or relic changes The Dome.
+
+**Damage resolution and reset rules:**
+- The Dome cuts the hit before Defense %, other percentage reductions and Defense Absolute.
+- A hit on the Tower or Wall that costs health resets accumulated activations, including a hit that breaks the Wall.
+- A hit that costs no health preserves activations if Defense Absolute covers the remaining damage, or if a separate effect prevents a hit that would otherwise have cost health after The Dome's cut. Named examples: Energy Shield, a life saver, Second Wind, Demon Mode, Wall Invincibility for Wall hits, the Nuke's 15 seconds of immortality, and Harmony Conductor or Flashbang misses.
+- Attacks that deal no damage, including Saboteur and Commander attacks, preserve activations. Vampire drain is not reduced by The Dome and does not reset it.
+- If The Dome's own reduction is what brings a hit to zero, that hit still resets activations.
+- A Saboteur drains Block % levels. At level 0 it switches The Dome off; while disabled it provides no block and its timer adds no activations.
+
+**Timer and run-state behavior:**
+- The Dome's timer counts down like the other cooldown timers, is affected by Galaxy Compressor, and starts at its full cooldown at run start.
+- When its timer expires, it adds one activation rather than firing a projectile or applying a separate attack.
+- If The Dome activated during the wave that just ended, each wave skipped by the next wave skip adds one activation.
+- Switching The Dome off clears its accumulated activations and restarts its cooldown. Switching it on does not clear activations. A fresh run starts with zero activations.
+- The game's Damage Blocked statistic has a separate The Dome row.
+
+### The Dome+
+
+Also called **Preservation**. A hit that resets The Dome leaves it at up to the Plus level's retained activation count: one activation at level 0, rising to eleven at the top level. Preservation has levels 0–10, is purchased with stones after the Plus unlock, and only functions while The Dome+ is unlocked and its own switch is on.
+
+### Global timer and stat-order additions from the supplied update
+
+- The Dome's timer is included with cooldown timers; expiry adds an activation instead of a weapon firing.
+- The supplied stat-order list adds The Dome Block %'s 85% cap after Core substats.
+- The supplied article describes seven timed firing weapons (Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Golden Tower, Poison Swamp and Black Hole), Chain Lightning and Spotlight as always-on effects, and The Dome as always-on blocking with cooldown-driven amplification.
+- The article's game-version references (including The Dome's introduction in 30.0 and the 29.1 ready-at-start rule for selected duration weapons) are preserved as MyTower Help statements, not independently verified game-version facts.
+
+**Provenance:** the full text was supplied by the repository owner on 2026-12-08. The live URL was not independently retrieved in this update. Treat all newly transcribed details as **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not as a direct page capture or independent gameplay verification. No SDK/Tower Hub values were substituted, no missing values were inferred, and no canonical GKB claim was created or published.
