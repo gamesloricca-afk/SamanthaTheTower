@@ -78,40 +78,71 @@ Source: [Tower Hub — The Vault](https://www.tower-hub.com/wiki/system/the-vaul
 This is a separate community reference snapshot (v29.0.1), not a replacement for the individual MyTower node snapshots above. The full MyTower node catalogue remains incomplete. The SDK's generated v29 Vault tables are separately marked unverified in the pinned 0.14.1 source; do not treat the two third-party sources as independent verification of those unverified rows.
 
 
-## SDK Vault structure cross-check — pinned TheTowerSDK 0.14.1 — 2026-12-06
+## SDK Vault cross-check — legacy API tree vs versioned v29 reference — 2026-12-07
 
-The pinned SDK `src/data/vault/tree.ts` was opened and its node arrays counted independently. This source contains only two trees; it does **not** contain the three-tree v29 structure documented by Tower Hub.
+The pinned TheTowerSDK 0.14.1 commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` contains **two different Vault data layers**. They must not be conflated:
 
-| Source | Tree | Nodes | Cost levels / slots | Reported or calculated key total |
-|---|---|---:|---:|---:|
-| TheTowerSDK 0.14.1 | Power | 46 | 112 | 4,560 |
-| TheTowerSDK 0.14.1 | Harmony | 48 | 48 | 745 |
-| TheTowerSDK 0.14.1 | Enemy | Not present | Not present | Not present |
-| TheTowerSDK 0.14.1 | **Total represented** | **94** | **160** | **5,305** |
-| Tower Hub v29.0.1 | Power | 47 | 223 | Included in total |
-| Tower Hub v29.0.1 | Harmony | 33 | 65 | Included in total |
-| Tower Hub v29.0.1 | Enemy | 36 | 1,080 | Included in total |
-| Tower Hub v29.0.1 | **Total** | **116** | **1,368** | **72,987** (72,542 node levels + 445 group unlocks) |
+1. `src/data/vault/tree.ts` is the legacy/runtime API tree model. Its source header explicitly describes only Power and Harmony.
+2. `src/data/generated/vault-v29.generated.ts` is a separate versioned v29.0.0 key-cost reference. It contains Power, Harmony and Enemy trees, but explicitly sets `VAULT_V29_VERIFIED = false` because in-game spot-checks remain pending.
 
-SDK totals above are calculated by summing the literal cost values in its node arrays. Where a node cost is an array, each array entry is counted as a level cost. They are not presented as a current in-game total. Tower Hub's totals are a separate v29.0.1 community snapshot. The large structural difference means these two sources are **not independent corroboration of the same Vault version**.
+### Versioned SDK v29.0.0 generated reference
 
-### MyTower node examples vs SDK node names
+The three exported tree constants were inspected and counted from their literal node arrays and per-level `levelCosts`:
 
-| MyTower directly observed node | SDK tree name match | SDK cost entry | Assessment |
-|---|---|---:|---|
-| Life Saving Ordering | Not found | — | MyTower evidence only in this comparison |
-| Damage Cap Slider | Present | 35 Keys | Name match; not proof the current MyTower level/cost matches SDK |
-| Workshop Orb Adjuster | Present | 20 Keys | Name match; not proof the current MyTower level/cost matches SDK |
-| Guardian Respec Discount | Not found | — | MyTower evidence only in this comparison |
+| SDK generated tree | Nodes | Cost levels | Sum of node-level Keys |
+|---|---:|---:|---:|
+| Power | 47 | 223 | 11,405 |
+| Harmony | 33 | 65 | 1,305 |
+| Enemy | 36 | 1,080 | 59,832 |
+| **Total** | **116** | **1,368** | **72,542** |
 
-The SDK node definitions carry stable node IDs, display names, one numeric or per-level cost array, grid coordinates and parent-node IDs. Its traversal helper builds breadth-first order for save serialization; this is a separate ordering from visual row/column display order. A future MyTower node reconciliation should join by stable node identity where available, not assume display order equals save-array index.
+The generated category records add 445 group-unlock Keys, giving 72,987 Keys including group unlocks. The source provenance string says the v29.0.0 reference was cross-confirmed 80/80 nodes against MyTower.app, but it also explicitly says in-game spot-checks remain pending. Treat that as dataset provenance, not a verified live-game result.
+
+### Legacy SDK API tree — separate data layer
+
+The separate `src/data/vault/tree.ts` arrays contain:
+
+| Legacy API tree | Nodes | Cost entries | Sum of literal Keys |
+|---|---:|---:|---:|
+| Power | 46 | 112 | 4,560 |
+| Harmony | 48 | 48 | 745 |
+| Enemy | Not represented | Not represented | Not represented |
+| **Total** | **94** | **160** | **5,305** |
+
+These values describe the legacy API model and must not be used as the SDK's v29.0.0 Vault reference. The previous version of this document compared only this API tree with Tower Hub and therefore understated the SDK's versioned v29 coverage. This section corrects that comparison.
+
+### Tower Hub comparison
+
+Tower Hub's v29.0.1 snapshot reports the same top-level structure as the SDK generated v29.0.0 reference: 47 Power nodes / 223 levels, 33 Harmony / 65, and 36 Enemy / 1,080; 72,542 node-level Keys plus 445 group-unlock Keys, 72,987 total.
+
+| Comparison | SDK generated v29.0.0 | Tower Hub v29.0.1 | Result |
+|---|---:|---:|---|
+| Power nodes / levels | 47 / 223 | 47 / 223 | Counts match |
+| Harmony nodes / levels | 33 / 65 | 33 / 65 | Counts match |
+| Enemy nodes / levels | 36 / 1,080 | 36 / 1,080 | Counts match |
+| Node-level Keys | 72,542 | 72,542 | Aggregate matches |
+| Group unlock Keys | 445 | 445 | Aggregate matches |
+| Total Keys | 72,987 | 72,987 | Aggregate matches |
+
+This is strong structural and aggregate agreement between two versioned reference datasets, but it is **not two independent in-game verifications**: the SDK source records MyTower cross-confirmation for 80/80 nodes, while Tower Hub describes its own account/community-data basis. Preserve both provenance chains.
+
+### Four direct MyTower node examples — exact source comparison
+
+| MyTower directly observed node | MyTower cost | SDK generated v29.0.0 | Tower Hub v29 reference | Assessment |
+|---|---:|---:|---:|---|
+| Life Saving Ordering | 50 | 50 | Listed | Numeric match |
+| Damage Cap Slider | 25 | 25 | 25 | Numeric match |
+| Workshop Orb Adjuster | 15 | 15 | 15 | Numeric match |
+| Guardian Respec Discount | 5 / 10 / 15 | 5 / 10 / 15 | 5 / 10 / 15 | Per-level match |
+
+The legacy `src/data/vault/tree.ts` is a different model and does not contain all four of these v29 node definitions. For the four direct MyTower examples, compare against the versioned generated v29 reference, not only the legacy tree API.
 
 ### Audit conclusion
 
-- The MyTower file still contains only four directly inspected examples; no complete MyTower node inventory has been recovered.
-- Tower Hub v29.0.1 provides a broad three-tree reference snapshot (116 nodes / 1,368 levels).
-- The pinned SDK 0.14.1 source contains an older/different two-tree model (94 nodes / 160 represented cost slots) and no Enemy tree.
-- The SDK model therefore cannot validate Tower Hub's current v29 Enemy tree or the 72,987-key total.
-- Do not fill missing MyTower nodes from either source. Keep the current four direct examples and external source tables separate.
+- MyTower direct page coverage remains **four node examples**, not a complete MyTower Vault catalogue.
+- The pinned SDK 0.14.1 has both a legacy two-tree API model and a separate three-tree generated v29.0.0 reference.
+- SDK generated v29.0.0 and Tower Hub v29.0.1 match at the node, level and aggregate-cost counts above.
+- The SDK generated reference remains explicitly unverified in-game; Tower Hub remains an unofficial community source.
+- Do not label the 116-node external catalogue as a complete MyTower page capture.
 
-**Disposition:** Vault reference coverage has been expanded, but MyTower-only node capture remains partial and SDK/Tower Hub version alignment remains unresolved.
+**Disposition:** The previous SDK comparison was incomplete and is corrected here. Reference-side v29 structure and totals now reconcile; MyTower-only node-page capture remains partial.
