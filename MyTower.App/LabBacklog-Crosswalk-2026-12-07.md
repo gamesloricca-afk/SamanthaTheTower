@@ -384,3 +384,19 @@ The selected fallback set now covers 15 candidates total (14 multi-level first-1
 ### MyTower route search retry — 2026-12-07
 
 A site-restricted search retry for 10 P1 labels (Health Mastery, Standard Perks Bonus, Assist Module Bonus - Armor, Primary Module Bonus - Armor, Recovery Package Max, Dissonant Echo - Defense, Overcharge Enemy Health, Commander Enemy Health, Saboteur Enemy Health and Enemy Attack Level Skip) returned the Lab EHP discovery page, not individual numeric detail tables. That result contains save-derived account-specific states, which were not copied. This is not evidence that routes are absent; it is a failed attempt to surface their detail-table bodies through search. No direct MyTower coverage count changes.
+
+
+### Exact four SDK research-index-only candidates — 2026-12-07
+
+The four candidates counted as identity-only are explicitly:
+
+| # | MyTower name | SDK slug | SDK research-index cap | Missing SDK data |
+|---:|---|---|---:|---|
+| 204 | Overcharge Exponent Reducer | `overcharge_exponent_reducer` | 30 | No `LAB_CATALOG` level-cost/time array |
+| 205 | Commander Radius | `commander_radius` | 30 | No `LAB_CATALOG` level-cost/time array |
+| 206 | Saboteur Attack Speed | `saboteur_attack_speed` | 30 | No `LAB_CATALOG` level-cost/time array |
+| 208 | Global Presets | `global_presets` | 1 | No `LAB_CATALOG` level-cost/time array |
+
+The cap is from the generated SDK research identity/index, not evidence that a matching number of cost/time rows exists. Do not synthesize level data for these records.
+
+The two review rows remain separate: #34 Overcharge Enemy Attack vs Overcharge Enemy Damage is a subject review; #65 Presets vs Card Presets is a label/identity review. Do not conflate Presets with the distinct Global Presets record.
