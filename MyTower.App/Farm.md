@@ -127,3 +127,22 @@ Sources:
 - [Tower Hub homepage / Run Tracker overview](https://www.tower-hub.com/)
 - [Tower Hub privacy page](https://www.tower-hub.com/privacy)
 - [MyTower Farm Tracker](https://mytower.app/farm)
+
+
+## Tower Hub privacy disclosure — account-upload fields, not Run Tracker schema — 2026-12-07
+
+A current search-indexed capture of Tower Hub's Privacy page adds a useful boundary for the account data Tower Hub says may be included in an upload. This is **not** a field-by-field specification of the Run Tracker's internal record model, and it must not be copied into the MyTower column.
+
+The disclosure lists these per-upload/account-summary fields:
+
+- Upload date; lab levels and currently researching labs; Ultimate Weapon levels; current tier and wave; best wave per tier; Stones on hand.
+- Equipped modules and their substats; cards owned, card stars, equipped cards, and unlocked masteries.
+- The last 10 Battle Report runs: tier, wave, time, coins, coins by source, cells, cash, gems, reroll shards, enemies, damage, and what killed the tower.
+- The last 10 tournament results and the player's league.
+- Lifetime totals: coins, cells, damage, waves, enemies, research, and Stones earned.
+
+The same privacy disclosure says the accompanying Ultimate Weapon screen adds best Dissonance wave per tier, unlocked relics that raise UW damage, UW Vault upgrades, and the Black Hole size slider; it explicitly says no other relics or Vault upgrades are sent.
+
+**Interpretation:** these fields describe the disclosed upload payload/context for Tower Hub's account-sharing workflow. They do not establish that every field is stored in each Run Tracker row, how run metrics are aggregated, or whether MyTower exposes matching fields. The Run Tracker tool description still only establishes Battle Report ingestion, Farming/Tournament/Dissonant separation, and upgrade-change comparison. MyTower's own full run schema remains unknown from the inspected page.
+
+Source: [Tower Hub Privacy](https://www.tower-hub.com/privacy) (retrieved 2026-12-07); [Tower Hub Tools](https://www.tower-hub.com/tools).
