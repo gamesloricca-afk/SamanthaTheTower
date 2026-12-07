@@ -19,3 +19,15 @@
 - Verified Workshop unit scales/refusal behavior; retained OPEN status for complete module-effect target mapping.
 - Confirmed battle-history canonicalization does not establish Tournament rank/league/latest result.
 - Full ten-section synthetic assembly remains blocked; no live test or player data used.
+
+
+
+## 2026-12-07 — Consumer/catalog trace status update
+- Extended the source review beyond the initially inspected readers into player-data schema, IDS parsers, module effect resolver/catalog, and Tournament schema fields.
+- Verified current-balance field identities at schema level: `coins`, `cash`, `gems`, `stones`, `cells`, `keys`, `medals`, `tokens`; module reroll currency and module shard balances are separate.
+- Verified `tournamentPreset:int` exists, but not its complete global/domain consumer chain or a Guardian selector.
+- Verified IDS named Cards preset rows and Workshop+ (`WS+`) enhancement parsing. Account-specific Min Range/WS+ selection remains data-dependent.
+- Verified module effect ID → catalog row → clusterIndex → label/category/rarity. Full effect-to-consumer formulas remain incomplete.
+- Verified Tournament schema candidates `leagueID`, `highestLeague`, `lastAttempt`, `tournamentRecords`; typed rank/latest-result parsing remains open.
+- Supersedes earlier broad statements that current balance source, Workshop+ parser, and Core target identity were entirely unlocated: schema/IDS/catalog-level evidence now exists, while report integration and full formula/consumer contracts remain open.
+- No report assembly, runtime test, live test, or player-data use. Samantha remains NOT OPERATIONAL.
