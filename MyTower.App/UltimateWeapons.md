@@ -326,3 +326,24 @@ The SDK's UW+ per-level ladders are separate from the ordinary three tracks abov
 **Coverage result:** the external reference catalogue now accounts for all nine ordinary UW stat tracks and all nine UW+ abilities. This does **not** close the MyTower-only page gap: only Chrono Field and Poison Swamp have direct MyTower indexed table captures in this file, and both are partial snapshots rather than a guarantee that every displayed level/column was retrieved. For the remaining seven weapons, their individual MyTower numeric tables and Plus tabs remain unextracted.
 
 **Tower Hub version boundary:** the individual pages linked above are mostly marked last verified 2026-11-01; some UW+ tables state v29.0.5 and the combined UW overview has a newer v29.1.2 UW+ summary. Keep the page-level verification date with each reused table. Tower Hub is an unofficial community source; SDK declarations are software reference data, not independent proof of in-game behavior.
+
+
+
+## Inner Land Mines Tower Hub HTML snapshot recheck — 2026-12-07
+
+The opened Tower Hub Inner Land Mines HTML page currently displays **Last verified 2026-07-29** and a materially older ordinary-upgrade table than the later v29.0.5 search-index snapshot already recorded above.
+
+| Source snapshot | Damage track | Quantity | Cooldown | Total ordinary stones |
+|---|---:|---:|---:|---:|
+| Tower Hub opened HTML, last verified 2026-07-29 | 30 levels; 11,297 stones | 3 levels; 425 stones | 15 levels; 1,800 stones | 13,522 |
+| Tower Hub indexed page, last verified 2026-11-01 / v29.0.5 | 35 levels; 20,807 stones | 3 levels; 425 stones | 15 levels; 1,800 stones | 23,032 |
+| TheTowerSDK 0.14.1, pinned commit 9a95672578fa064d71ddd54fad2ce5027a310b3a | 35 levels; 20,817 stones | 3 levels; 425 stones | 15 levels; 1,800 stones | 23,042 |
+
+The older opened HTML snapshot agrees with the pre-extension 30-level damage track. The later Tower Hub indexed snapshot and the pinned SDK both expose the five added damage levels through x9,219, but their damage-track cost totals differ by 10 stones (20,807 vs 20,817). The SDK source comment documents the extension from level 30 to 35 and says the pre-extension level-30 cost of 1,448 matches the old table; the five appended SDK costs are 1,592, 1,742, 1,898, 2,060 and 2,228. The 10-stone difference against Tower Hub v29.0.5 remains unresolved because the retrieved current Tower Hub index exposes only the first 10 of 37 rows, not the full tail costs.
+
+**Disposition:** retain all three source snapshots. Do not use the July 2026 total as the v29.0.5 total; do not overwrite the 10-stone difference by choosing one source; and do not claim MyTower has exposed the full ILM upgrade table. The direct MyTower numeric table gap for ILM remains open.
+
+Sources:
+- [Tower Hub opened ILM HTML snapshot](https://www.tower-hub.com/wiki/uw/inner-land-mines)
+- [Tower Hub indexed v29.0.5 ILM snapshot](https://www.tower-hub.com/wiki/uw/inner-land-mines)
+- [Pinned SDK ILM stone ladders](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts)
