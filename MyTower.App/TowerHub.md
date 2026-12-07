@@ -448,3 +448,8 @@ Sources:
 ## Vault glossary aggregate conflict — 2026-12-07
 
 The current Tower Hub Glossary search result states **73,022 Keys** and **67 Harmony levels**, while Tower Hub's dedicated Vault wiki and Vault Planner state **72,987 Keys**; the dedicated wiki lists Harmony at **65 levels**. The dedicated wiki gives 72,542 node-level Keys plus 445 group-unlock Keys. Preserve the glossary statement as a separate conflicting source extract; no missing 35-Key rows or two Harmony levels are inferred. See [Vault.md](Vault.md#tower-hub-internal-vault-total-discrepancy--2026-12-07) for the source comparison and the SDK generated tree's unverified flag.
+
+
+## Vault page snapshot divergence — 2026-12-07
+
+The current indexed Vault page (last verified 2026-10-28) describes the v29 three-tree structure with 116 nodes, 1,368 levels and 72,987 Keys across 16 data tables. Opening the same public URL through the older HTML capture returns a page last verified 2026-07-29, with only Power and Harmony trees and one Harmony description table. This is a historical pre-rework snapshot, not a contradiction to the later v29 index. Keep both captures separately dated; do not combine their row contents or count their visible tables as if they came from one revision. See [Vault.md](Vault.md#tower-hub-page-rendering-snapshot-caveat--2026-12-07).
