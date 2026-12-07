@@ -308,3 +308,29 @@ The v29.0.5 extract says the twelve standard 600-level enhancements cost 441.24s
 - Tower Hub pages often show selected checkpoints, not necessarily every row in a table.
 - These pages support cross-checking and discovery, but are not official developer confirmation.
 
+
+
+## Tower Hub source refresh — 2026-12-07
+
+The live indexed Tower Hub pages were rechecked on 2026-12-07. This section records newer page-version labels and catalog scope without deleting the earlier 2026-12-05 snapshot history above.
+
+| Reference | Current indexed result | Scope and version boundary |
+|---|---|---|
+| [Labs Wiki](https://www.tower-hub.com/wiki/lab) | 230 labs / 6,037 levels | Aggregate base research time and coin totals; base lab speed and before Labs Coin Discount, relics and boosts |
+| [Lab Calculator](https://www.tower-hub.com/tools/lab-calculator) | 217 labs | Per-level calculations and planning, values as of v29; selected inputs modify output |
+| [Vault](https://www.tower-hub.com/wiki/system/the-vault) | 3 trees, 15 groups, 116 nodes, 1,368 levels; 72,987 Keys | Power 47/223; Harmony 33/65; Enemy 36/1,080; v29.0.1 structure |
+| [Relics](https://www.tower-hub.com/wiki/system/relics) | 332 relics | Current indexed page reports v29.2.1 and 30 aggregate bonus rows; older opened HTML snapshot remains separately dated |
+| [Cards](https://www.tower-hub.com/wiki/card) | 32 cards | Seven card levels each; Level 1/Level 7 effects and mastery stone costs in the indexed overview |
+| [Modules](https://www.tower-hub.com/wiki/module/modules) | Four module families | Acquisition, merge progression, main effects, sub-module effects and unique effects; dedicated page is last verified 2026-10-28 |
+| [Module Sub-Module Effects](https://www.tower-hub.com/wiki/module/sub-module-effects) | 73 substats | Rarity tables for Cannon, Armor, Generator and Core; last verified 2026-10-28 |
+| [Ultimate Weapons](https://www.tower-hub.com/wiki/uw/ultimate-weapons) | Nine UWs and nine UW+ abilities | Basic stat endpoints, unlock order, UW+ unlock pricing and level-cost ladders; current indexed result includes v29.1.2 UW+ tables |
+| [Workshop Enhancements](https://www.tower-hub.com/wiki/workshop/workshop-upgrades) | 18 enhancements | v29 caps, unlock thresholds and aggregate coin costs; enhancement cost detail page carries its own verification date |
+
+### Interpretation and version controls
+
+- The live indexed Labs Wiki aggregate and Lab Calculator have different counts (230 vs 217); do not treat one as an error or assume identical coverage. The calculator explicitly states v29.
+- Tower Hub's Relics index now reports 332 relics at v29.2.1, while the previously opened HTML snapshot was older and listed 288. Retain the page-version difference; do not replace historical snapshots without noting it.
+- Tower Hub's Cards overview lists 32 cards and seven levels each. Its Card Mastery page is a separate reference for mastery effects, stone costs and shared lab costs.
+- Module Sub-Module Effects is a distinct 73-entry dataset; do not conflate its effect count with the number of named modules.
+- UW overview and individual UW pages may carry different last-verified dates and version labels. Preserve each page's date and don't assume every stone table was refreshed together.
+- Tower Hub is an unofficial fan reference. Its indexed snippets and opened HTML can expose different revisions; record retrieval date and page's own verification date separately.
