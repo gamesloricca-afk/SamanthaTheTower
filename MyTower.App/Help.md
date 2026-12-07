@@ -561,3 +561,57 @@ Recheck performed with public web search and direct page opening:
 - Existing Cards.md already documents the previously captured individual card pages. No new Builds Help text, section links, or exact anchor hrefs were recovered in this pass.
 
 **Result:** Builds Help remains ROUTE IDENTIFIED / SECTION CONTENT NOT EXTRACTED. Do not infer the section from the separate card detail pages or from third-party guides. No claim that the route is broken is warranted; the observed limitation is reader/search extraction. Next useful source is rendered page HTML/DOM or a browser-saved copy with anchor hrefs preserved.
+
+
+## UW damage and timer cross-check — SDK 0.14.1 and Tower Hub — 2026-12-07
+
+This cross-check preserves the MyTower Help article as the primary source for what MyTower says. SDK and Tower Hub are separate references; they do not replace or silently rewrite the Help text.
+
+### Activation timer behavior
+
+| Point | MyTower Help | Tower Hub UW overview | SDK 0.14.1 | Reconciliation |
+|---|---|---|---|---|
+| Automatic activation | Timer counts in game time; when it passes zero, weapon fires and a full cooldown is added; overshoot carries over | Weapon activates at cooldown zero; timer resets immediately even if the weapon remains active | SDK has stat ladders and selected uptime/planner calculations; the reviewed source files do not implement a full live-run activation event simulator | The descriptions are compatible at the cycle level; Tower Hub explicitly states the timer reset while the active effect continues |
+| Chain Lightning | No cooldown; projectile hits can trigger casts | Rolls on every projectile hit; no cooldown | SDK damage-rate model treats Chain Lightning as a per-bullet proc and makes its rate depend on firing stats/FPS | Broad agreement; per-frame grouping depends on Light Speed Shots and is described in MyTower Help / SDK model separately |
+| Weapon toggling | Help documents in-run switching and the 40-switch limit in the Simulator workflow | Turning a UW off resets its cooldown when reactivated | No matching live toggle-event behavior was established from the inspected SDK files | Keep the reset-on-reactivation rule as a Tower Hub statement unless another SDK source directly confirms it |
+
+### Critical / super-critical multiplier — wording ambiguity
+
+MyTower Help states that average critical contribution is:
+
+`1 + (crit factor × crit chance)`
+
+It then says the same form applies to super crits. The Help excerpt does not explicitly state whether the super-critical chance is conditional on a critical hit or whether it already includes the critical chance term.
+
+Tower Hub's current indexed UW overview gives the displayed damage formula as:
+
+`UW Multiplier × Core Module Multiplier × Damage × (1 + Critical Factor × Critical Chance) × (1 + Super Crit Mult × Super Crit Chance × Critical Chance)`
+
+The pinned SDK 0.14.1 Effective Paths implementation expresses the UW-specific critical multiplier as:
+
+`(1 + criticalChance × criticalFactor) × (1 + criticalChance × superCritChance × superCritMultiplier)`
+
+The SDK test `tests/mechanics/effective-paths-damage-stats.test.ts` checks this function against its Effective Paths sheet fixtures. That test supports consistency with the captured Effective Paths sheet model; it is not an independent in-game capture.
+
+**Disposition:** Tower Hub and SDK agree on the explicit extra `criticalChance` factor in the super-critical term. MyTower Help's prose is shorter/ambiguous and could be shorthand for the same conditional model, so this is recorded as **AMBIGUOUS / POTENTIAL_CONFLICT**, not as a proven contradiction. Do not rewrite the MyTower Help wording or calculate a definitive MyTower result from it without a more explicit formula or worked example from that source.
+
+### Scope of damage formula comparison
+
+MyTower Help gives the shared UW damage chain as tower damage × UW damage × Core module factor × enemy damage-taken multipliers, with critical and super-critical averages applied. Tower Hub expands this into explicit critical terms. The SDK Effective Paths implementation separately exports `ultimateWeaponCriticalMultiplier`; its broader UW DPS helpers are scenario calculators, not a frame-by-frame game-engine simulator. Keep the layers separate:
+
+- **MyTower Help:** explanatory model and numeric examples, source statement.
+- **Tower Hub:** current indexed UW formula statement; page last verified 2026-11-01.
+- **SDK 0.14.1:** pinned formula implementation and sheet-fixture tests, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+
+### Stone-table context
+
+The Tower Hub UW overview lists 9,705 Stones to unlock all nine UWs and its individual weapon pages expose per-level upgrade ladders. The SDK pinned `stones.data.ts` exposes all per-level value/cost rows. The existing [UltimateWeapons.md](UltimateWeapons.md) comparison already contains the 36 SDK tracks and the Tower Hub aggregate cross-check; it retains the 10-Stone Inner Land Mines ordinary-total conflict (SDK 23,042 vs Tower Hub v29.0.5 23,032). The Help article's numeric stat ranges do not substitute for those per-level stone tables.
+
+### Sources and provenance
+
+- [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons)
+- [Tower Hub — Ultimate Weapons overview](https://www.tower-hub.com/wiki/uw/ultimate-weapons) (last verified 2026-11-01)
+- [SDK Effective Paths damage stats](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/damage-stats.ts)
+- [SDK UW damage-rate model](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/uw-dps.ts)
+- [SDK damage-stat tests](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/effective-paths-damage-stats.test.ts)
+- [SDK UW stone ladders](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts)
