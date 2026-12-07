@@ -912,4 +912,14 @@ The Owner declared the remaining 211 route checks complete and not requiring fur
 - The supplied source note describes /data/enemy-types and /data/enemy-effects as browser-rendered pages and calls the Help article their readable equivalent. This equivalence has not been independently checked.
 - Do not conflate this exact /help/enemies.md source with the separately inventoried /help/enemies-and-waves route. The latter remains listed in the earlier user-supplied route audit as inaccessible to the available reader.
 - Data.md now points to the full transcription. No new standalone file was created; no SDK/Tower Hub values were substituted and no canonical GKB claims were published.
+---
 
+## Tower Stats Help notes — owner-provided — 2026-12-08
+
+- Added the condensed Tower Stats notes to [Help.md](Help.md#tower-stats--condensed-owner-provided-notes).
+- [Data.md](Data.md#tower-stats--help-reference) now indexes the Help summary.
+- Coverage includes core stat composition; Tower Damage, Attack Speed, target priority, Rapid Fire, Multishot, critical hits, Range, Damage/Meter, Bounce Shot, Rend Armor, hit resolution, Orbs, Land Mines, Thorns, Knockback, Shockwave and frame-rate behavior; and defense mechanics for Health, Health Regen, hit ordering, Defense %, Defense Absolute, reductions, Wall, Lifesteal, Recovery Packages, life savers, eHP and eRec.
+- The notes preserve the supplied formulas, numeric examples, thresholds, multipliers, timing values, tool links and related Help references. They are a condensed working summary, not a full copy of the source article.
+- Source URL: https://mytower.app/help/tower-stats.md.
+- The text was supplied by the repository owner. The live page was not independently retrieved during this update; status is **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not direct MyTower page capture and not independent gameplay verification.
+- No SDK/Tower Hub data was substituted, no game-version applicability was inferred, and no canonical GKB claim was created or published. Account/save-dependent values remain excluded from universal reference claims.
