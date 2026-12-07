@@ -568,6 +568,7 @@ Tower Hub exposes two different lab surfaces: its calculator states 217 labs (v2
 | TheTowerSDK hand-owned `LAB_CATALOG` | 0.14.1, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` | 230 | Named level-table definitions with level costs and durations |
 | TheTowerSDK generated research index | Same pinned commit | 260 slots | Save/research index slots; not 260 complete level tables |
 | Tower Hub Lab Calculator | v29, rechecked 2026-12-07 | 217 | Calculator surface; all levels for its listed scope |
+| Tower Hub Labs wiki | retrieved 2026-12-07 | 230 labs / 6,037 levels | Separate wiki index; aggregate base-time and coin totals |
 | MyTower individual tables captured here | 2026-12-05 | 18 complete + 1 partial | Direct page evidence: 134 complete table rows plus Enemy Health Level Skip 5/20 rows |
 
 The SDK generated research index contains 260 indexed slots, including blank/unresolved identity rows; its slot count must not be described as 260 complete labs. The SDK's runtime level catalogue contains 234 records when the four separately defined Primary Module Bonus labs are included. A comment in `research.ts` still describes the hand catalogue as 231 of 253 labs, which does not match the current 230 + 4 source composition; treat that comment as stale or unresolved, not as a replacement count. Its source comment says the research identity index and hand catalogue are different layers: stable save index/identity versus level cost/time data.
