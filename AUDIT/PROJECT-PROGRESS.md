@@ -1179,3 +1179,18 @@ Status remains BLOCKED/PARTIAL; no player/live data or report assembly.
 - [ ] Live acceptance remains deferred unless Owner reverses decision.
 
 No player data or runtime change. Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-07 — SJI player-value acceptance review
+
+- [x] Reviewed the supplied Loricca report as a player-facing Account Profile candidate.
+- [x] Recorded the distinction between JSON readability, Account Reconstruction, Account Analysis, and Strategic Recommendation.
+- [x] Added REC-SJI-PLAYER-VALUE-001 to the AUDIT backlog with evidence boundaries and approval limits.
+- [ ] Reconcile Tier 12 highest-wave value and tier progression against exact source fields and prior supplied summaries.
+- [ ] Map Tournament identifiers 312–315 to actual record identity/date/league fields and reconcile earlier supplied summaries.
+- [ ] Close remaining SJI source-bound field/catalog/formula mappings.
+- [ ] Execute full synthetic ten-section report assembly when its mapping blockers close.
+- [ ] Establish evidence traceability from account facts through GKB interpretation and SDE strategic evaluation to player recommendations.
+- [deferred] Fresh live attachment/report acceptance remains deferred by Project Owner; not PASS.
+
+**Evidence boundary:** only the supplied report text was reviewed in this entry. No source JSON re-read, fresh SDK/SJI execution, full report assembly, or end-to-end test is claimed. Samantha remains NOT OPERATIONAL. AUDIT documentation only; no non-AUDIT implementation or player data changed.
