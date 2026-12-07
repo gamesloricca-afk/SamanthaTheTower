@@ -134,6 +134,15 @@ The Tower Hub page displays Critical Chance as +2%, +3%, +4%, +6%, +8%, +10% fro
 
 Other values can differ in representation without being a real disagreement. Example: Tower Hub may display Defense Absolute as percentage-style 15/25/40/100/500/1000 while SDK represents equivalent multiplier-like strings 0.15x/0.25x/0.4x/1x/5x/10x. Normalize units before comparing; do not flag those as conflicts solely because the notation differs.
 
+Additional SDK literal anomalies and overlaps to preserve:
+- **Multishot Chance — Common:** SDK records `+0.3`, while Tower Hub's table marks Common as unavailable (n/a). Do not assume this is a valid Common roll without a matching current in-game capture.
+- **Damage / Meter:** Tower Hub displays 0.005 / 0.01 / 0.025 / 0.04 / 0.075 / 0.15 under a meter-labelled column; SDK stores +3% / +5% / +7% / +14% / +20% / +30%. These are not directly comparable without resolving the unit and scale convention.
+- **Chrono Field - Duration, Legendary:** SDK's literal is `43s`; Tower Hub displays +4s. This may be a malformed SDK transcription, but retain the raw SDK literal and flag it rather than silently correcting it.
+- **Orb Speed, Legendary:** SDK literal is `1.5` without a leading plus sign, while Tower Hub displays 1.5; likely a formatting-only difference.
+- **Shockwave Frequency, Mythic:** SDK literal is `+-3`; preserve as a source anomaly until checked against the game display.
+
+The Tower Hub page's text capture exposes only the first 10 rows in each family despite its “Show all” counts. The full SDK tables above complete the pinned SDK side; they do not establish that every Tower Hub row has been compared.
+
 ### MyTower-to-reference mapping
 
 | Module named in MyTower pages | SDK catalogue | Tower Hub family | MyTower direct detail table |
