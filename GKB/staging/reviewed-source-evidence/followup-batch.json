@@ -678,8 +678,136 @@
           }
         }
       ]
+    },
+    {
+      "domainNumber": 3,
+      "domainId": "battle-conditions",
+      "key": "d03-mytower-tournament-heat",
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "baseCommit": "62c5ab0fd10eca7ba5e2ecd5bf52e8eedd8e2e5e",
+        "batchKey": "d03-mytower-tournament-heat",
+        "claimCount": 2,
+        "claimIds": [
+          "CLM-D03-MYTOWER-TOURNAMENT-HEAT-001",
+          "CLM-D03-MYTOWER-UW-DURATIONS-001"
+        ],
+        "authorizationNote": "One-time owner-directed Domain 03 reviewed-source publication gate. Both claims are explicitly reviewed APPROVE and remain EXTERNAL-UNVERIFIED; publication remains conditional on the read-only duplicate guard, canonical publisher, integrity audit, and full validator."
+      },
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Battle Conditions Tournament Heat indexed reference table",
+              "sourceReference": "https://mytower.app/data/battle-conditions?tab=tournament-heat",
+              "sourceVersion": "Indexed page transcription inspected 2026-12-05; page release and game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "TestAccount/MyTower.App/Data.md, blob 9186170e45336f8e9b521aa9f5d7b4f664efbf70, indexed page https://mytower.app/data/battle-conditions?tab=tournament-heat; source snapshot inspected 2026-12-05. The expanded section records the 19 column labels, 17 condition names, selected heat examples and the Ranged Ultimate reduction-lab note. The earlier summary table lists 14 conditions and reports Enemy Speed L95 / 190% faster at Heat 1,000, whereas the later expanded section reports L99 / 198% faster.",
+              "limitations": [
+                "Independent fan-made reference; not developer-official and not independent proof of live in-game behavior.",
+                "The source is an indexed page transcription retained in TestAccount/MyTower.App/Data.md; direct rendered HTML was inaccessible to the available reader and the complete 19-column table values are not captured.",
+                "The Data.md source inspection date is 2026-12-05; page publication date, source release version, and applicable game version are unknown.",
+                "The same source file has an internal coverage discrepancy: its earlier summary lists 14 conditions, while the later expanded inventory lists 17 and adds Protector's Ultimate, Tank's Ultimate, and Ranged Ultimate.",
+                "The same source file has an internal Enemy Speed discrepancy at Heat 1,000: L95 / 190% faster in the selected-example table versus L99 / 198% faster in the expanded section. Preserve both statements; do not select a winner.",
+                "Heat-level columns in the MyTower table are not directly comparable to the SDK tournament-heat wave-effectiveness breakpoints; they are different source fields and units.",
+                "Only the selected examples in the source transcription are retained; no missing cells are inferred, interpolated, or filled from SDK data.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-07",
+            "note": "SAME_SUBJECT_REVIEW against the pinned SDK tournament-heat model and its heat-index claims. Retain the MyTower condition-level table as an independent community-source transcription; preserve its 14-vs-17 row-list discrepancy and Enemy Speed Heat 1,000 discrepancy. Do not compare the MyTower heat-level axis directly with the SDK wave-effectiveness table or infer missing cells.",
+            "canonical": {
+              "claimId": "CLM-D03-MYTOWER-TOURNAMENT-HEAT-001",
+              "domain": "battle-conditions",
+              "subject": "battleConditions.tournamentHeat.myTower-indexed-table-2026-12-05",
+              "claim": "MyTower.app's indexed Tournament Heat reference describes 19 columns (Start and Heat 20, 40, 60, 80, 100, 150, 200, 250, 300, 350, 400, 450, 500, 600, 700, 800, 900, and 1,000). Its expanded inventory lists 17 visible condition rows: Orb Resistance, Death Ray Resistance, Thorns Resistance, Knockback Resistance, Enemy Speed, Armored Enemies, Enemy Attack Speed, More Enemies, Plasma Cannon Resistance, Energy Shields Down, Death Defy Down, Protector's Ultimate, Tank's Ultimate, Boss's Ultimate, Basic's Ultimate, Fast's Ultimate, and Ranged Ultimate. The earlier summary in the same source lists 14 rows and omits Protector's Ultimate, Tank's Ultimate, and Ranged Ultimate. Selected examples report Orb Resistance L10 / 90% damage at Heat 20 and L95 / 5% at Heat 1,000; Death Ray Resistance L15 / 85% at Heat 20 and L99 / 1% at Heat 1,000; Enemy Speed L15 / 30% faster at Heat 20; More Enemies L5 / 5% more at Heat 20 and L100 / 100% more at Heat 1,000; Energy Shields Down L5 / 5% recharge at Heat 20 and L100 / 100% recharge at Heat 1,000; and Death Defy Down L2 / 2% defy at Heat 20 and L30 / 30% at Heat 1,000. For Enemy Speed at Heat 1,000, one selected-example table says L95 / 190% faster while the expanded section says L99 / 198% faster. Other expanded Heat 1,000 examples are Armored Enemies L20 / 20 hits; Enemy Attack Speed L100 / 500%; Protector's Ultimate and Tank's Ultimate each L100 / 300s / 300s; Boss's Ultimate L100 / 100% overheal; Basic's Ultimate L100 / 10/10/5/1/1%; Fast's Ultimate L100 / 10 buffed; and Ranged Ultimate L100 / 1.0s. This records the source's partial indexed table transcription and its internal inconsistencies, not a complete table or independently verified game behavior.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "TestAccount/MyTower.App/Data.md, blob 9186170e45336f8e9b521aa9f5d7b4f664efbf70, indexed page https://mytower.app/data/battle-conditions?tab=tournament-heat; source snapshot inspected 2026-12-05. The expanded section records the 19 column labels, 17 condition names, selected heat examples and the Ranged Ultimate reduction-lab note. The earlier summary table lists 14 conditions and reports Enemy Speed L95 / 190% faster at Heat 1,000, whereas the later expanded section reports L99 / 198% faster.",
+              "relatedClaims": [
+                "CLM-D03-SDK-BC-017",
+                "CLM-D03-SDK-BC-018",
+                "CLM-D03-SDK-BC-019",
+                "CLM-D03-SDK-BC-020"
+              ],
+              "relationships": [],
+              "limitations": [
+                "Independent fan-made reference; not developer-official and not independent proof of live in-game behavior.",
+                "The source is an indexed page transcription retained in TestAccount/MyTower.App/Data.md; direct rendered HTML was inaccessible to the available reader and the complete 19-column table values are not captured.",
+                "The Data.md source inspection date is 2026-12-05; page publication date, source release version, and applicable game version are unknown.",
+                "The same source file has an internal coverage discrepancy: its earlier summary lists 14 conditions, while the later expanded inventory lists 17 and adds Protector's Ultimate, Tank's Ultimate, and Ranged Ultimate.",
+                "The same source file has an internal Enemy Speed discrepancy at Heat 1,000: L95 / 190% faster in the selected-example table versus L99 / 198% faster in the expanded section. Preserve both statements; do not select a winner.",
+                "Heat-level columns in the MyTower table are not directly comparable to the SDK tournament-heat wave-effectiveness breakpoints; they are different source fields and units.",
+                "Only the selected examples in the source transcription are retained; no missing cells are inferred, interpolated, or filled from SDK data.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Ultimate Weapons Help",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "Indexed Help article inspected 2026-12-05; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "TestAccount/MyTower.App/Help.md, blob 59291fd58fd61f66d235c2bc1827f30b200075bf, indexed article https://mytower.app/help/ultimate-weapons, inspected 2026-12-05. The tournament condition paragraph explicitly lists Golden Tower, Black Hole, Chrono Field, and Poison Swamp minimum durations, says the duration is fixed when activation starts, and excludes Death Wave.",
+              "limitations": [
+                "Independent fan-made reference; not developer-official and not independent proof of live in-game behavior.",
+                "The Help article is represented by indexed text in TestAccount/MyTower.App/Help.md; the rendered page was inaccessible to the available direct reader.",
+                "The source inspection date is 2026-12-05; page publication date and applicable game version are unknown.",
+                "Preserve the tournament-only context and the distinction between activation duration and cooldown; do not generalize the statement to other modes or later versions.",
+                "This Battle Condition statement also has Ultimate Weapon cross-domain relevance; retain its condition scope here and cross-reference Domain 05 when that domain is processed.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-07",
+            "note": "SAME_SUBJECT_REVIEW against the SDK tier-condition definition for Ultimate Weapon Durations. MyTower supplies additional source-scoped minimum-duration values and an explicit Death Wave exclusion; retain as community evidence without promoting to VERIFIED.",
+            "canonical": {
+              "claimId": "CLM-D03-MYTOWER-UW-DURATIONS-001",
+              "domain": "battle-conditions",
+              "subject": "battleCondition.ultimateWeaponDurations.myTower-help-2026-12-05",
+              "claim": "MyTower Help reports that, in tournaments, the Ultimate Weapon Durations battle condition shortens Golden Tower, Black Hole, Chrono Field, and Poison Swamp durations to minimums of 15 s, 15 s, 5 s, and 2 s respectively; the duration is fixed when an activation begins, and Death Wave is not shortened.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "TestAccount/MyTower.App/Help.md, blob 59291fd58fd61f66d235c2bc1827f30b200075bf, indexed article https://mytower.app/help/ultimate-weapons, inspected 2026-12-05. The tournament condition paragraph explicitly lists Golden Tower, Black Hole, Chrono Field, and Poison Swamp minimum durations, says the duration is fixed when activation starts, and excludes Death Wave.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Independent fan-made reference; not developer-official and not independent proof of live in-game behavior.",
+                "The Help article is represented by indexed text in TestAccount/MyTower.App/Help.md; the rendered page was inaccessible to the available direct reader.",
+                "The source inspection date is 2026-12-05; page publication date and applicable game version are unknown.",
+                "Preserve the tournament-only context and the distinction between activation duration and cooldown; do not generalize the statement to other modes or later versions.",
+                "This Battle Condition statement also has Ultimate Weapon cross-domain relevance; retain its condition scope here and cross-reference Domain 05 when that domain is processed.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        }
+      ]
     }
   ],
-  "authorizationRevision": 4,
-  "activePublishBatchKey": "d02-mytower-elite"
+  "authorizationRevision": 5,
+  "activePublishBatchKey": "d03-mytower-tournament-heat"
 }
