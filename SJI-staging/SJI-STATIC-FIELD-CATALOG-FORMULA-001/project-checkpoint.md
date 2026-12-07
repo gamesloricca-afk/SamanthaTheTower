@@ -11,15 +11,16 @@
 - UW 3-stat-per-slot layout and chart-index lookup.
 - Module primary/assist category order and positional effect/lock behavior.
 - Assist substat efficiency equation/caps and target-specific UW formula examples.
-- Ten synthetic section cases documented.
+- Ten synthetic section cases documented; static registry validation 6/6 PASS.
 
 ## Open
 - Current balances for Lifetime Resources.
-- Exact Tourney preset and Guardian preset resolution.
+- Exact Tourney and Guardian preset selection.
 - Min Range card preset index/slot assignment.
 - Workshop+ mapping.
 - Full Core→UW and module→Workshop target maps/formulas.
 - Tournament rank/league/latest result mapping.
+- Full synthetic ten-section report assembly.
 
 ## Guardrails
 - Live test deferred by owner; no live execution attempted.
