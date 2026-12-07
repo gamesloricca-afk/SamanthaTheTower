@@ -933,3 +933,16 @@ The Owner declared the remaining 211 route checks complete and not requiring fur
 - The text was supplied by the repository owner. The live page was not independently retrieved in this update; status is **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not a direct MyTower capture and not independent gameplay verification.
 - Preserve the glossary's distinction between time-based UW Sync and spatial bot Synchronicity, context-sensitive abbreviations (e.g. CC, GC, PC, SW, WS, TB), and the explicit account/save-specific data caveat.
 - No SDK/Tower Hub values were substituted, no game-version applicability was inferred, no new files were created, and no canonical GKB claims were created or published.
+
+
+## Ultimate Weapons Help update — The Dome / Preservation — 2026-12-08
+
+- The repository owner supplied the full updated article text attributed to https://mytower.app/help/ultimate-weapons.
+- Existing Help.md notes already contain the detailed source statements for the nine earlier Ultimate Weapon families, their Plus upgrades, stat calculation order, timers, synchronization, switching, perk grants and Simulator testing. The new transcription was reconciled against those existing notes to avoid duplicating the entire article.
+- Added the tenth weapon's new source-attributed coverage: The Dome (introduced in 30.0 per the supplied text), Block % / Amplification / Cooldown progression, compounding block formula, Core substats, perk modifier, hit-resolution and reset rules, Saboteur and Vampire exceptions, wave-skip behavior, switch behavior, Damage Blocked row, and The Dome+ / Preservation.
+- Added the tenth ordinary unlock price (3,650 stones) and tenth Plus unlock price (4,800 stones); the full ten-step schedules are retained in Help.md.
+- Added The Dome's 85% Block % cap to the stat-order/clamp reference.
+- [Data.md](Data.md#the-dome--ultimate-weapons-help-update) now indexes the update.
+- Source URL: https://mytower.app/help/ultimate-weapons.
+- The full text was supplied by the repository owner. The live page was not independently retrieved during this update; status is **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not a direct MyTower capture or independent gameplay verification. The stated game-version references remain source claims only.
+- No SDK/Tower Hub values were substituted, no missing weapon values were inferred, no new files were created, and no canonical GKB claims were created or published.
