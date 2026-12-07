@@ -283,3 +283,20 @@ The following tables transcribe the pinned SDK `src/data/modules/substats.ts` ca
 **Tower Hub overlap and discrepancy controls:** the opened Tower Hub page shows only the first 10 of each family in its text capture, despite “Show all” counts of 17 Cannon, 17 Armor, 13 Generator and 26 Core. The previously documented Critical Chance rarity mismatch remains open (Epic/Legendary/Mythic: Tower Hub +4/+6/+8%; SDK +6/+8/+10%). Values such as Defense Absolute are represented in different units (Tower Hub 15/25/40/100/500/1000; SDK 0.15x/0.25x/0.4x/1x/5x/10x) and should be normalized before being called conflicts. Do not claim all 73 Tower Hub rows have been compared until their full table rows are accessible.
 
 Source links: [SDK substats.ts](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/substats.ts) · [Tower Hub Sub-Module Effects](https://www.tower-hub.com/wiki/module/sub-module-effects).
+
+
+## Tower Hub sub-module effects page refresh — 2026-12-07
+
+The current indexed Tower Hub page identifies its Sub-Module Effects reference as **last verified 2026-10-28**, with four family tables and 73 total effects: Cannon 17, Armor 17, Generator 13 and Core 26. The text capture exposes the first 10 rows in each family; the “Show all” counts expose family sizes but do not reveal the remaining row values in this capture. The full SDK table remains transcribed separately above.
+
+### Additional rules exposed by the current Tower Hub page
+
+- Each sub-module effect rolls its rarity independently of the module's own rarity.
+- A sub-module effect cannot exceed the rarity of its parent module; an Epic module can therefore carry Common, Rare or Epic effects, but not Legendary or higher.
+- Assist Module sub-module bonuses do not break hard caps.
+- The page explicitly lists these hard caps: Defense 98%; Chrono Field speed reduction 90%; Wall rebuild 150s; Shockwave Frequency 7s; Inner Land Mine cooldown 37s.
+- For Core damage effects (Death Wave, Smart Missiles, Inner Land Mines, Poison Swamp and Chain Lightning), Tower Hub says the effect is added to that weapon's own Damage multiplier, not multiplied with it.
+
+These are Tower Hub reference statements, not direct MyTower page observations. Keep them external-unverified unless independently supported by current in-game evidence. The page's own note says its numbers and mechanics were checked against its own account data and the community wiki; that provenance is not the same as first-party source code or a MyTower capture.
+
+Source: [Tower Hub — Sub-Module Effects](https://www.tower-hub.com/wiki/module/sub-module-effects) (last verified 2026-10-28).
