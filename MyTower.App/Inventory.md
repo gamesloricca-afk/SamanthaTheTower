@@ -648,7 +648,12 @@ A second Tower Hub index/relic check was added after the earlier cross-source ch
 | Wiki index | 234 reference pages: 10 UW, 48 Workshop, 21 Labs, 5 Bots, 35 Cards, 6 Modules, 14 Enemies, 11 Currencies, 32 Guides, 28 Patch Notes and 24 Game Systems | Directory-link counts only; do not treat them as game-item counts or table counts |
 | Labs | Homepage shows 199 labs tracked; wiki directory has 21 linked category/pages; earlier wiki/calculator snapshots list 230 / 217 lab records | Three different scopes; preserve separately, do not normalize into one count |
 | Cards | Cards directory has 35 linked pages including overview, slots, presets and mastery pages | Not 35 individual card items; existing card catalogue remains separately reconciled |
-| Relics | v29.2.1 search-index result exposes Tower Hub rows 322–332, now transcribed in Relics.md | 11 Tower Hub-only named rows absent from pinned SDK 0.14.1 catalogue; nominal residual count difference 16 remains unjoined |
+| Relics | v29.2.1 page states 332 relics; 11 rows (322–332) transcribed; visible aggregate totals cross-checked against SDK 0.14.1 | 11 named late rows captured; nominal residual 16 remains identity-unresolved; aggregate deltas recorded separately |
 | Relics historical snapshot | Opened HTML says 288 rows / last verified 2026-07-29; later index says 332 / last verified 2026-11-27 | Preserve as separate page revisions |
 
 The 11 relic rows are a reference-side addition only. The 16 residual count difference is arithmetic, not proof of 16 specific missing relics. Direct MyTower page-capture gaps remain open and no external values have been inserted into MyTower-observed tables.
+
+
+## Tower Hub relic aggregate refresh — 2026-12-07
+
+Relics.md now records the visible Tower Hub v29.2.1 aggregate totals alongside the pinned SDK 0.14.1 literal aggregate values. The page shows 79% Lab Speed, 12m Bot Range, 144% Damage, 52% Ultimate Damage, 20% Attack Speed, 18% Critical Chance, 120% Critical Factor, 98% Damage / Meter and 6% Super Critical Chance in the current indexed extract. The SDK literal aggregate table differs on several rows; these are preserved as source/version deltas, not MyTower observations or verified game totals. The complete Tower Hub aggregate table is not exposed in the current text extract. The identity-level relic join remains incomplete.
