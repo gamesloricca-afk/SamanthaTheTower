@@ -785,7 +785,7 @@ Scope: all 21 files listed in `MyTower.App/` on `TestAccount`. This is a file-le
 The Vault comparison now records that the current Tower Hub indexed page (v29.0.1, last verified 2026-10-28) describes 116 nodes across three trees, while the opened HTML capture for the same URL is an older 2026-07-29 two-tree page with one visible Harmony table. The older HTML is preserved as historical pre-rework evidence, not merged into the current v29 reference. Vault.md also now contains all 116 SDK-generated v29.0.0 node-cost rows (1,368 level costs) and separately preserves the Tower Hub Glossary 73,022-Key / 67-Harmony conflict.
 
 
-## Labs P1 Tower Hub detail fallback — 2026-12-07
+## Labs Tower Hub detail fallback — selected backlog — 2026-12-07
 
 [Labs.md](Labs.md) now includes Tower Hub first-10-level fallback tables for 10 multi-level P1 candidates (Health, Wall Health, Wall Fortification, Protector Health, Protector Damage Reduction, Chain Thunder, Chrono Field Reduction %, Chrono Field Range, Death Wave Health and Death Wave Coin Bonus) and the complete one-level Chrono Field Damage Reduction table. First-10 coin costs and effect values align with pinned SDK 0.14.1 at displayed precision; minute-rounded Tower Hub times remain lower precision than SDK seconds. This is external reference enrichment only: MyTower direct coverage remains 18 complete + 1 partial, and 211 candidates still lack complete MyTower detail tables.
 
