@@ -615,3 +615,180 @@ The Tower Hub UW overview lists 9,705 Stones to unlock all nine UWs and its indi
 - [SDK UW damage-rate model](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/uw-dps.ts)
 - [SDK damage-stat tests](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/mechanics/effective-paths-damage-stats.test.ts)
 - [SDK UW stone ladders](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts)
+ 
+
+## Enemy Types and Enemy Effects — owner-provided Help transcription
+
+**Source URL supplied with this transcription:** https://mytower.app/help/enemies.md  
+**Source note supplied:** the Data pages /data/enemy-types and /data/enemy-effects render only in a browser; this Help page is described as the readable equivalent.  
+**Provenance:** full text supplied by the repository owner in the Samantha GKB Builder conversation. The live MyTower URL was not independently readable in this pass. Treat all statements below as **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not as independently captured MyTower output or verified game behavior. Preserve the source wording and values; no missing values have been inferred.
+
+The supplied text states that values are multipliers of the wave base, before the player's labs. Exact health and damage at any tier and wave are said to come from https://mytower.app/tools/enemy-stats.
+
+### 1. Enemy Types: health and damage multipliers
+
+| Enemy | Group | Health | Contact damage | Notes |
+|---|---|---:|---:|---|
+| Basic | Spawn table | 1x | 1x | Melee every 2 s, each attack 4% stronger than the last |
+| Fast | Spawn table / Saboteur escort | 1x | 1x | About 2x Basic speed, extra speed from wave 100 |
+| Tank | Spawn table / Commander escort | 5x | 1x | About half Basic speed, heavy (less knockback) |
+| Ranged | Spawn table / Overcharge escort | 1x | 1x | Stops at firing distance, shoots every 2.5 s, no 4% ramp |
+| Protector | Spawn table, from T2 | 0.6x | 1x | Max 1 per wave, max 10 alive; bubble: enemies inside take 60% damage |
+| Boss | Every wave multiple of 10 | 20x | 1x | Slow and heavy; more often with More Bosses |
+| Vampire | Elite | 2x | 1x | Drains 0.2% tower max health every 0.1 s when close, stops health regen |
+| Ray | Elite | 1x | 1x | Stops at about 86% of range, charged shot every 30 s for 2x damage |
+| Scatter | Elite | 2x | 0.5x | Splits into 2 Scatter Children on death |
+| Scatter Child | From Scatter | 1x down to 0.125x | 0.5x | 4 generations, 30 children total, max 20 alive; each generation has half the health of the one before; drops no cells |
+| Saboteur | Fleet leader | 20x | none | Attacks do no damage; each hit takes one level off a random Ultimate Weapon's main stat |
+| Commander | Fleet leader | 20x | none | Pulses every 10 s (down to 2 s by wave 4001), making nearby enemies tougher and faster; never attacks |
+| Overcharge | Fleet leader | 20x | none | Charges 3 s, fires a bolt; each bolt 1.4x the previous, no cap; parting blow on death |
+
+Fleets arrive from T14 in farm runs and in Legend and Mythic tournaments. Elites follow a schedule rolled at the start of the run. Elites drop cells; fleet leaders drop module shards or reroll shards.
+
+### 2. Enemy Effects: what does and does not affect each enemy
+
+"Partly" means the effect applies with a reduction or a condition. "Ultimate" means the enemy's own ultimate battle condition (see https://mytower.app/help/battle-conditions.md).
+
+Not in the table: Golden Tower, Golden Bot, Bot Bot, the Fetch, Summon and Scout chips (they work on rewards, bots or damage, not on an enemy), and module effects.
+
+#### Basic
+
+- Affected by: Tower shots, Knockback, Rend Armor, Thorns, Shockwave push, Land Mines, Nuke, Land Mine Stun, Slow Aura, Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Inner Mine Stun, Poison Swamp, Swamp Stun, Black Hole, Spotlight, Flame Bot, Thunder Bot stun, Thunder Bot slow, Amplify Bot, Guardian Attack, Guardian Ally.
+- Orbs: destroyed on contact; under Orb Resistance it loses that share of max health instead. Safe inside a Protector's bubble.
+- Death Ray: destroyed on contact; under Death Ray Resistance it loses that share of max health instead. Inside a Protector's bubble, only the card mastery’s damage.
+- Not affected by: Plasma Cannon, Energy Net, Guardian Bounty.
+- Ultimate: a spawning Basic can turn into a Fast, Tank, Ranged, Boss or Protector. Changes nothing in the effects list.
+
+#### Fast
+
+- Affected by: same list as Basic, plus Guardian Bounty.
+- Orbs and Death Ray: same as Basic.
+- Not affected by: Plasma Cannon, Energy Net.
+- Ultimate: each Fast links nearby enemies, which then move at its speed. While it is on:
+  - Thorns: half damage.
+  - Orbs: counts as a Boss (loses the Orbs Boss Hit lab's share of max health, nothing without that lab).
+  - Death Ray: ignored.
+  - Black Hole: never captured.
+  - Thunder Bot slow: the linger is 1% weaker per level of Fast's Ultimate; no lab cuts that level.
+
+#### Tank
+
+- Affected by: same list as Fast (including Guardian Bounty).
+- Orbs and Death Ray: same as Basic.
+- Not affected by: Plasma Cannon, Energy Net.
+- Ultimate: in windows (effective level x 3 seconds of every 300), Tanks are treated like Bosses and stop at the distance ranged enemies fire from under the Ranged Distance / Ranged Damage trade-off perk, whether or not the player took it. The Ranged Enemy Range lab and vault node also change where they stop. While the window is open:
+  - Knockback: no.
+  - Thorns: half damage.
+  - Shockwave push: not pushed.
+  - Orbs: counts as a Boss.
+  - Death Ray: ignored.
+  - Land Mine Stun: no.
+  - Black Hole: not captured (one already inside is captured again when the window closes).
+  - Guardian Ally: no.
+  - Guardian Bounty: no.
+
+#### Ranged
+
+- Affected by: same list as Fast (including Guardian Bounty).
+- Orbs and Death Ray: same as Basic.
+- Not affected by: Plasma Cannon, Energy Net.
+- Ultimate: a Ranged hit on the tower silences it for a moment. While it is on:
+  - Thorns: half damage.
+  - Orbs: counts as a Boss.
+  - Death Ray: ignored.
+  - Black Hole: never captured.
+
+#### Protector
+
+- Affected by: Tower shots, Knockback, Rend Armor, Shockwave push, Land Mines, Nuke, Land Mine Stun, Slow Aura, Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Inner Mine Stun, Poison Swamp, Swamp Stun, Black Hole, Spotlight, Flame Bot, Thunder Bot stun, Thunder Bot slow, Amplify Bot, Guardian Attack, Guardian Ally, Guardian Bounty.
+- Thorns (partly): 70% of the damage; the Protector Damage Reduction lab raises it. Same cut for enemies in its bubble.
+- Death Ray (partly): only the Death Ray mastery's damage, a share of max health.
+- Not affected by: Plasma Cannon, Energy Net, Orbs (orbs never hurt Protectors).
+- Ultimate: in windows (effective level x 3 s of every 300), Protectors and the enemies in their bubbles, except Vampires and Rays, move at one fixed speed. While the window is open:
+  - Knockback: no (also for enemies in the bubble, Vampires included).
+  - Thorns: half of its 70%.
+  - Shockwave push: no (also in the bubble).
+  - Land Mine Stun, Inner Mine Stun, Swamp Stun, Thunder Bot stun: the stun lands but the fixed speed keeps it moving.
+  - Slow Aura, Chrono Field, Thunder Bot slow: ignored by the fixed speed.
+  - Poison Swamp: takes damage but not the slow.
+  - Black Hole: held but takes no Black Hole damage (also in the bubble).
+  - Guardian Ally and Guardian Bounty: no.
+
+#### Boss
+
+- Affected by: Tower shots, Rend Armor, Land Mines, Nuke, Plasma Cannon, Energy Net, Slow Aura, Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Poison Swamp, Spotlight, Flame Bot, Amplify Bot. Inner Mine Stun and Swamp Stun work on Bosses too.
+- Partly: Thorns (half damage); Orbs (loses the Orbs Boss Hit lab's share of max health per contact, nothing without the lab); Thunder Bot slow (full slow inside the field, linger a quarter as strong); Guardian Attack (half damage).
+- Not affected by: Death Ray, Land Mine Stun, Thunder Bot stun, Guardian Ally, Guardian Bounty. Never knocked back. Not pushed by Shockwave (the Anti-Cube Portal module's damage boost still applies). Never captured by Black Hole, so it takes no Black Hole damage.
+- Drops: 15% chance of reroll shards (none within 5 waves of the last reroll shard drop), and a chance of a Common or Rare module.
+- Ultimate: Bosses spawn with extra health. Changes nothing in the effects list.
+
+#### Vampire (elite)
+
+- Affected by: Tower shots, Rend Armor, Land Mines, Nuke, Land Mine Stun, Slow Aura, Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Inner Mine Stun, Poison Swamp, Swamp Stun, Spotlight, Flame Bot, Amplify Bot, Guardian Attack.
+- Knockback: heavy, so the push is small.
+- Thorns: on its melee hits, and with the Garlic Thorns lab on its drain too.
+- Partly: Plasma Cannon (only with the card's mastery, scaled by the Plasma Cannon Mastery lab); Thunder Bot slow (linger a quarter as strong).
+- Not affected by: Orbs, Death Ray, Energy Net, Thunder Bot stun, Guardian Ally, Guardian Bounty. Not pushed by Shockwave. Never captured by Black Hole.
+- Ultimate: Vampires drain more. Thorns half damage while on.
+
+#### Ray (elite)
+
+- Affected by: Tower shots, Rend Armor, Thorns, Land Mines, Nuke, Land Mine Stun, Slow Aura, Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Inner Mine Stun, Poison Swamp, Swamp Stun, Spotlight, Flame Bot, Amplify Bot, Guardian Attack.
+- Partly: Plasma Cannon (only with mastery); Thunder Bot slow (linger a quarter as strong).
+- Not affected by: Orbs, Death Ray, Energy Net, Thunder Bot stun, Guardian Ally, Guardian Bounty. Never knocked back. Not pushed by Shockwave. Never captured by Black Hole.
+- Ultimate: Rays charge their shot faster. Thorns half damage while on.
+
+#### Scatter (elite)
+
+- Affected by: Tower shots, Rend Armor, Thorns, Land Mines, Nuke, Land Mine Stun, Slow Aura, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Inner Mine Stun, Poison Swamp, Swamp Stun, Spotlight, Flame Bot, Amplify Bot, Guardian Attack.
+- Knockback: heavy, so the push is small.
+- Chain Lightning: the Lightning Amplifier - Scatter lab makes each later bolt on it hit harder.
+- Partly: Plasma Cannon (only with mastery); Thunder Bot slow (linger a quarter as strong).
+- Not affected by: Orbs, Death Ray, Energy Net, Thunder Bot stun, Guardian Ally, Guardian Bounty. Not pushed by Shockwave. Never captured by Black Hole.
+- Ultimate: Scatter Children get more health. Thorns half damage while on.
+
+#### Scatter Child
+
+- Same as Scatter, except: Plasma Cannon does not affect it (only the parent Scatter is a target), and it drops no cells.
+- Ultimate: Scatter Children get more health. Thorns half damage while on.
+
+#### Saboteur (fleet leader)
+
+- Affected by: Tower shots, Rend Armor, Land Mines, Nuke, Slow Aura, Chain Lightning, Smart Missiles, Death Wave, Inner Land Mines, Poison Swamp, Spotlight, Flame Bot, Amplify Bot.
+- Partly: Knockback (pushed by normal shots, not by shots under the Light Speed Shots lab; heavy); Thorns (15% of the usual share, read from current health rather than max; Thorns Resistance does not apply); Land Mine Stun, Inner Mine Stun, Swamp Stun (half the stun time); Chrono Field (half the slow); Thunder Bot slow (linger a quarter as strong).
+- Not affected by: Orbs, Death Ray, Plasma Cannon, Energy Net, Thunder Bot stun, Guardian Attack, Guardian Ally, Guardian Bounty. Not pushed by Shockwave. Never captured by Black Hole.
+- Escorts: ordinary Fast enemies.
+- Ultimate: a Saboteur can attack through the wall. Changes nothing in the effects list.
+
+#### Commander (fleet leader)
+
+- Affected by: same list as Saboteur, except Thorns.
+- Partly: Knockback, Land Mine Stun, Inner Mine Stun, Swamp Stun, Chrono Field, Thunder Bot slow (same reductions as Saboteur).
+- Not affected by: Orbs, Death Ray, Plasma Cannon, Energy Net, Thunder Bot stun, Guardian Attack, Guardian Ally, Guardian Bounty. Thorns never fire (it never attacks). Not pushed by Shockwave. Never captured by Black Hole.
+- Escorts: ordinary Tank enemies.
+- Ultimate: in windows, each Commander pulse takes a level off the player's workshop Damage and Health for the rest of the run. Changes nothing in the effects list.
+
+#### Overcharge (fleet leader)
+
+- Affected by / partly / not affected by: same as Saboteur (including Thorns at 15%).
+- Escorts: ordinary Ranged enemies.
+- Pulsar Harvester is the only effect that lowers the bolt itself (it can go below the wave 1 value; later bolts grow from the lowered value). Chain Thunder also cuts each bolt.
+- Tools: https://mytower.app/tools/overcharge-survival (which bolt breaks defense or kills) and https://mytower.app/tools/enemy-stats.
+- Ultimate: each Overcharge bolt grows faster than the last. Changes nothing in the effects list.
+
+### 3. Quick matrix: who is immune to what
+
+| Effect | Immune enemies |
+|---|---|
+| Plasma Cannon | Basic, Fast, Tank, Ranged, Protector, all fleet leaders, Scatter Child (elites only with mastery) |
+| Energy Net | All except Boss |
+| Orbs | Protector, all elites, all fleet leaders |
+| Death Ray | Boss, all elites, all fleet leaders |
+| Thunder Bot stun | Boss, all elites, all fleet leaders |
+| Guardian Ally | Boss, all elites, all fleet leaders |
+| Guardian Bounty | Basic, Boss, all elites, all fleet leaders |
+| Guardian Attack | Saboteur, Commander, Overcharge |
+| Black Hole capture | Boss, all elites, all fleet leaders |
+| Shockwave push | Boss, all elites, all fleet leaders |
+
+**Source and verification boundary:** this section records the owner-provided text attributed to MyTower Help. It has not been independently retrieved from the live page in this pass. The stated URL, page equivalence, numeric values, and behavior remain unverified here. Do not silently merge these statements with the separately inspected Ultimate Weapons Help, Tower Hub, or SDK records.
