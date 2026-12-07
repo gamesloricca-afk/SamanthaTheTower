@@ -1125,3 +1125,27 @@ Accounting remains: 205 of 211 candidates have SDK per-level arrays (including f
 | 9 | x3.0 |
 
 The pinned SDK 0.14.1 catalogue identifies `Health Mastery` (`health_mastery`) as a 9-level Card Mastery record. The SDK level catalogue's cost/time schedule is separate from this effect-value table; the shared Card Mastery schedule is already documented in [Cards.md](Cards.md). Do not treat this Tower Hub effect table as evidence that MyTower's individual `/labs/Health%20Mastery` route has been opened or captured.
+
+
+## P1 — Vampire Enemy Attack — Tower Hub first-10-level fallback — 2026-12-07
+
+**MyTower discovery candidate:** Vampire Enemy Attack (P1, candidate #31 in [LabBacklog-Crosswalk-2026-12-07.md](LabBacklog-Crosswalk-2026-12-07.md)).
+
+**Tower Hub source:** [Enemies — Enemy Details: Vampire Enemy Attack](https://www.tower-hub.com/wiki/enemy/enemies), page last verified 2026-07-29. The page identifies this as a 30-level lab unlocked at Tier 19, Wave 60, and says it reduces Vampire attack by a percentage per level but does not affect the drain effect. The following are the first 10 of 30 displayed rows; the remaining 20 are not exposed in the retrieved page text.
+
+| Level | Time | Cost (Q) | Value |
+|---:|---:|---:|---:|
+| 1 | 10d 19h 11m | 0.25 | -0.40% |
+| 2 | 21d 14h 22m | 0.50 | -0.80% |
+| 3 | 32d 9h 33m | 0.75 | -1.20% |
+| 4 | 43d 4h 45m | 1.00 | -1.60% |
+| 5 | 53d 23h 56m | 1.25 | -2.00% |
+| 6 | 64d 19h 7m | 1.50 | -2.40% |
+| 7 | 75d 14h 19m | 1.75 | -2.80% |
+| 8 | 86d 9h 30m | 2.00 | -3.20% |
+| 9 | 97d 4h 41m | 2.25 | -3.60% |
+| 10 | 107d 23h 53m | 2.50 | -4.00% |
+
+**Pinned SDK comparison:** thetowerSDK 0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, record vampire_enemy_attack. The first 10 base durations and costs match Tower Hub at the displayed precision; SDK values are raw decimal fractions (-0.004 to -0.040), corresponding to Tower Hub's -0.40% to -4.00%. SDK absolute coin costs are preserved in [SDK-Lab-Catalog-0.14.1.md](SDK-Lab-Catalog-0.14.1.md).
+
+**Limits:** This is an external Tower Hub/SDK cross-check, not a direct MyTower page capture or independent in-game verification. The 20 unexposed Tower Hub rows remain untranscribed.
