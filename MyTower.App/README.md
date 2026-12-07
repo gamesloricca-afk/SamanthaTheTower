@@ -520,3 +520,8 @@ These are external SDK reference artifacts, not MyTower captures. See [Workshop.
 ## Cards level and mastery ladders completed on the reference side — 2026-12-07
 
 [Cards.md](Cards.md) now contains all 7 card levels and all 10 mastery effect levels (M0–M9) for 32 SDK card records, plus the shared 9-level Mastery Lab time/coin schedule from Tower Hub's opened HTML snapshot. This closes the SDK reference-array gap, not the MyTower route-capture gap. The older Tower Hub HTML snapshot has 31 cards; the newer indexed result and pinned SDK contain 32 including Cells. Full provenance and version separation are recorded in Cards.md.
+
+
+## Tower Hub index revalidation — 2026-12-07
+
+[TowerHub.md](TowerHub.md) now records the current 239-page Wiki index and distinguishes article/category counts from game-object counts in the Tier List Maker. In particular, "Cards 37" on the wiki navigation is not the in-game card count; the item catalogue and Tier List Maker show 32 cards. The current retrieved version anchors include Relics v29.2.1 (332), Tiers v29.1.2 (24), Labs wiki 230 labs / 6,037 levels, Module Sub-Module Effects 73 rows, and Vault 116 nodes / 72,987 Keys (with the separate glossary discrepancy retained). No MyTower data is inferred from these sources.
