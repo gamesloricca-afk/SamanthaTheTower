@@ -319,3 +319,7 @@ The 211 names without direct MyTower detail-table coverage have now been reconci
 - One SDK cap discrepancy is recorded: Swamp Rend - Additional Enemies has catalogue levels through 9 while the generated research index declares max 11.
 
 See the full 211-row mapping, SDK slugs/categories/caps, Tower Hub name variants and capture priority in [LabBacklog-Crosswalk-2026-12-07.md](LabBacklog-Crosswalk-2026-12-07.md).
+
+## P1 direct-route access follow-up — 2026-12-07
+
+The current browser reader was also unable to open seven P1 individual MyTower URLs (Health, Health Mastery, Standard Perks Bonus, Death Wave Health, Assist Module Bonus - Armor, Primary Module Bonus - Armor, and Recovery Package Max). This records a reader limitation only; it does not establish that the pages are missing, locked, or inaccessible in a normal browser. No new MyTower table rows were captured. Keep all 211 candidate counts and the 18-complete / 1-partial direct-table status unchanged. See the [route attempt log and Tower Hub category cross-check](LabBacklog-Crosswalk-2026-12-07.md#follow-up-capture-attempt-and-tower-hub-category-verification--2026-12-07).
