@@ -793,3 +793,8 @@ The Vault comparison now records that the current Tower Hub indexed page (v29.0.
 ## Labs P1 fallback expansion — second pass — 2026-12-07
 
 The Tower Hub external fallback set in [Labs.md](Labs.md) now covers **15 MyTower backlog candidates**: 14 multi-level tables with the first 10 rows retained, plus the complete one-level Chrono Field Damage Reduction table. The second pass adds Defense Absolute, Defense %, Dissonant Echo - Defense and Recovery Package Max; the latter is based on search-index text because its page body could not be reopened. These are external references, not MyTower page captures. Direct MyTower coverage remains 18 complete + 1 partial and 211 candidates remain without complete MyTower detail tables.
+
+
+## Labs MyTower route-search retry — 2026-12-07
+
+A fresh site-restricted search for 10 P1 lab names returned the Lab EHP discovery page but no individual numeric lab-detail tables. The search result contained save-derived personal states and was not copied. No new MyTower rows were captured; the direct count remains 18 complete + 1 partial and 211 candidates without complete detail tables.
