@@ -662,3 +662,8 @@ Relics.md now records the visible Tower Hub v29.2.1 aggregate totals alongside t
 ## Module sub-stat rules refresh — 2026-12-07
 
 Modules.md now includes Tower Hub's 2026-10-28 sub-module effect rule snapshot: rarity ceiling tied to parent module rarity, assist substat bonuses do not break hard caps, and the stated caps for Defense (98%), Chrono Field speed reduction (90%), Wall rebuild (150s), Shockwave Frequency (7s), and Inner Land Mine cooldown (37s). The page's four family counts remain 17/17/13/26 (73 total); the current text capture still exposes only the first 10 rows in each family. These are Tower Hub statements, not MyTower direct observations.
+
+
+## Bots mechanics formula and accessibility refresh — 2026-12-07
+
+Bots.md and TheTowerSDK.md now include the pinned SDK's v29.0.0 mechanics fixtures and implementation cross-check: cooldown/duration/uptime formulas, Bot Bot amplification targets, separate Bot+ effect axes, the SDK range/roam model, and save-state distinctions between purchased and selected levels. These are SDK-side formula/reference claims; the SDK tests compare implementation against bundled fixtures and are not independent live-game verification. A fresh direct page-open retry for all five MyTower Bot routes returned access errors. Existing indexed MyTower Standard tables remain captured for Golden and Thunder only; Plus tables remain 0/5. Direct MyTower Bot detail audit remains partial.
