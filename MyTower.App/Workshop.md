@@ -1203,7 +1203,7 @@ Source snapshots:
 The prior catalogue crosswalk and representative numeric tables did not retain every per-level base Workshop row or every Enhancement price. The pinned SDK source exposes those arrays, so both complete source artifacts have now been copied into this folder as explicitly labelled SDK references:
 
 1. [SDK-Workshop-Catalog-0.14.1.json](SDK-Workshop-Catalog-0.14.1.json) — exact copy of SDK `src/data/workshop/table.json`, source blob `9ff130308dcbfa9eb2655bea02278aa8ccf63d52`. It contains **48 named tables and 31,155 level-indexed records**. The 48 keys comprise 47 runtime-mapped Workshop upgrades plus the raw-only `Death Defy` key. Each level row retains the source's `value`, `cash` and `coins` fields. Rows are indexed from level 0; the row count therefore includes the base row.
-2. [SDK-Workshop-Enhancement-Costs-0.14.1.json](SDK-Workshop-Enhancement-Costs-0.14.1.json) — exact copy of SDK `src/data/workshop/enhancement-costs.json`, source blob `7a65a4cb83ecdfbd9f6e062c4110e27bc37d73f1`. It contains all **18 Enhancement cost arrays** and **8,?** level prices in total. Array index 0 is the price to reach Enhancement level 1; this is explicitly documented in the SDK JSON `note`. These arrays are costs only, not a full effect-value table.
+2. [SDK-Workshop-Enhancement-Costs-0.14.1.json](SDK-Workshop-Enhancement-Costs-0.14.1.json) — exact copy of SDK `src/data/workshop/enhancement-costs.json`, source blob `7a65a4cb83ecdfbd9f6e062c4110e27bc37d73f1`. It contains all **18 Enhancement cost arrays** and **8,360** level prices in total. Array index 0 is the price to reach Enhancement level 1; this is explicitly documented in the SDK JSON `note`. These arrays are costs only, not a full effect-value table.
 
 ### Enhancement array lengths
 
@@ -1228,7 +1228,7 @@ The prior catalogue crosswalk and representative numeric tables did not retain e
 | Recovery Package | 600 |
 | Enemy Level Skips | 60 |
 
-The JSON arrays contain 8,? entries in total; the per-track lengths above are the authoritative count. (No total is inferred from the number of Enhancement names.)
+The JSON arrays contain 8,360 entries in total; the per-track lengths above are the authoritative count. (No total is inferred from the number of Enhancement names.)
 
 ### Evidence boundary
 
