@@ -461,3 +461,8 @@ Data.md and TowerHub.md now compare the current Tower Hub Enemies and Tiers inde
 ## UW Help cross-source note — 2026-12-07
 
 Help.md now records a version-pinned comparison of MyTower's UW timer/damage explanation with Tower Hub's UW overview and SDK 0.14.1's Effective Paths code. A potential wording ambiguity in the super-critical multiplier is preserved rather than silently normalized: SDK and Tower Hub explicitly include Critical Chance in that term, while MyTower Help says the same average form applies without spelling out the conditional factor.
+
+
+## Paths planner comparison — 2026-12-07
+
+Paths.md now separates MyTower's own greedy Lab Damage Path from the SDK Effective Paths formula layer, Tower Hub's own Tower Advisor, and the separately listed community Effective Paths tool. Tower Hub's public summary confirms ROI-ranked UW/lab advice but does not expose enough detail to reproduce its ranking algorithm.
