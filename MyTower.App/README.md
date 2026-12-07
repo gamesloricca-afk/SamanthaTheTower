@@ -488,14 +488,14 @@ Vault.md now contains all 116 SDK-generated v29.0.0 node entries and all 1,368 p
 Vault.md now includes all 116 SDK v29.0.0 nodes / 1,368 level-cost entries, the Tower Hub Glossary aggregate conflict, and a version boundary between the current three-tree indexed Vault page and the older two-tree HTML snapshot (last verified 2026-07-29). MyTower direct page capture remains four node examples; reference-side completion does not imply MyTower page completeness.
 
 
-## Labs P1 fallback tables — 2026-12-07
+## Labs selected backlog fallback tables — 2026-12-07
 
 [Labs.md](Labs.md) now records Tower Hub first-10-level tables for 10 multi-level P1 candidates plus the complete one-level Chrono Field Damage Reduction table. The first-10 coin costs and effect values agree with pinned TheTowerSDK 0.14.1 at displayed precision; Tower Hub durations are often minute-rounded. These additions improve external reference coverage but do not change MyTower's 18 complete + 1 partial direct tables or the 211-candidate MyTower capture backlog. Source verification dates and table caps are preserved in Labs.md and the LabBacklog crosswalk.
 
 
 ## Labs P1 fallback expansion — second pass — 2026-12-07
 
-The Tower Hub fallback reference set now covers 15 MyTower backlog candidates: 14 multi-level tables with first 10 rows transcribed and one complete one-level table. The second pass adds Defense Absolute, Defense %, Dissonant Echo - Defense and Recovery Package Max. The Recovery Package Max evidence is search-index text only; other sources preserve their opened-page or indexed/HTML snapshot dates. MyTower direct coverage and the 211-candidate capture backlog are unchanged.
+The Tower Hub fallback reference set now covers 15 MyTower backlog candidates: 11 P1, 2 P2 and 2 P3; 14 multi-level tables have their first 10 rows transcribed and one one-level table is complete. The second pass adds Defense Absolute, Defense %, Dissonant Echo - Defense and Recovery Package Max. The Recovery Package Max evidence is search-index text only; other sources preserve their opened-page or indexed/HTML snapshot dates. MyTower direct coverage and the 211-candidate capture backlog are unchanged.
 
 
 ## Labs MyTower route-search retry — 2026-12-07
