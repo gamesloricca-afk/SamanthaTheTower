@@ -44,8 +44,8 @@ export const UAP_PRESENTATION_SECTIONS = Object.freeze([
 
 /**
  * Validate the mandatory heading skeleton of a chat-rendered UAP Markdown.
- * This checks section presence/order only; it does not validate account values,
- * semantic mappings, coverage truthfulness, calculations, or provenance content.
+ * Checks section presence and order only; semantic values, coverage truthfulness,
+ * calculations, and provenance content require separate review.
  */
 export function validateUapMarkdownSections(markdown) {
   const errors = [];
@@ -53,10 +53,35 @@ export function validateUapMarkdownSections(markdown) {
     return { valid: false, errors: ["UAP Markdown must be a string"], sectionHeadings: [] };
   }
 
+  const lines = markdown.split(/\r?\n/);
   const positions = [];
   for (let index = 0; index < UAP_PRESENTATION_SECTIONS.length; index += 1) {
-    const section = UAP_PRESENTATION_SECTIONS[index];
-    const escaped = section.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\const isRecord = (value) =>
+    const heading = `## ${index + 1}. ${UAP_PRESENTATION_SECTIONS[index]}`;
+    const matches = [];
+    for (let lineIndex = 0; lineIndex < lines.length; lineIndex += 1) {
+      if (lines[lineIndex].trim() === heading) matches.push(lineIndex);
+    }
+    if (matches.length !== 1) {
+      errors.push(`Section ${index + 1} (${UAP_PRESENTATION_SECTIONS[index]}) must appear exactly once; found ${matches.length}`);
+    }
+    if (matches.length > 0) positions.push({ index, position: matches[0] });
+  }
+
+  for (let index = 1; index < positions.length; index += 1) {
+    if (positions[index].position <= positions[index - 1].position) {
+      errors.push("The 16 UAP sections are not in the required order");
+      break;
+    }
+  }
+
+  return {
+    valid: errors.length === 0,
+    errors,
+    sectionHeadings: UAP_PRESENTATION_SECTIONS,
+  };
+}
+
+const isRecord = (value) =>
 ");
     const pattern = new RegExp(`^##\\\\s+${index + 1}\\\\.\\\\s+${escaped}\\\\s*/**
  * SJI UAP structural contract for the pinned TowerSDK 0.14.1 output shape.
