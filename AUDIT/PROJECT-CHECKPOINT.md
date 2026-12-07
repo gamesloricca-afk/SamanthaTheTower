@@ -1473,3 +1473,18 @@ Synthetic case registry structural checks remain 6/6 PASS. Full ten-section asse
 - **Guardrails:** no 1/1301/35 registry entry; no player data, parser runtime source, owner SJI branch, GKB/SDE/SOP, workflow YAML, live attachment test, merge, PR, or deployment changed.
 - **Next:** obtain CI run for final TestAccount HEAD; if successful, record test count and result. Continue remaining account reconstruction mappings only after source evidence.
 - **Status:** SJI staging only; Samantha remains NOT OPERATIONAL.
+
+
+## SJI-UAP-CHAT-OUTPUT-001 — Owner-approved UAP chat delivery decision (2026-12-07 (WIB; exact operation time not exposed by GitHub connector))
+
+- **Authorization:** Project Owner instructed Samantha to update AUDIT documentation after confirming the chat-first UAP flow and optional structured JSON offer. Scope is AUDIT documentation only.
+- **AUDIT pre-write HEAD:** `1679f821813725823894723acfc854991290685d`.
+- **MasterPrompt blob read:** `de1bce65266864127f454c1c0badcb497d985dc9`; related UAP presentation contract, JSON-to-UAP design, checkpoint, progress, decision log, changelog, and SJI parser coverage report were re-read.
+- **Decision:** Display `Unified-Account-Profile.md` directly in ChatGPT as copy-friendly Markdown; it is not a default downloadable document. Always display all 16 UAP sections with truthful section-level statuses where content is absent, empty, uninspected, unsupported, unavailable, or partial.
+- **Optional export:** After displaying UAP, offer `UAP-Structured-Data.json`. Generate only after affirmative user consent; if declined, do not create it. JSON must be ChatGPT-readable, descriptive, traceable, and semantically identical to the chat UAP.
+- **Reuse:** Prefer user-saved/re-uploaded structured JSON or copied UAP text in later conversations. Do not routinely request original player JSON unless a new export or source-level revalidation is required. Do not claim durable context, automatic sync, or permanent storage.
+- **Conflict resolution:** Supersedes the previous UAP rule allowing unsupported sections to be omitted. Preserves all raw/display, mapping, field-state, numeric, provenance, privacy, and fail-safe requirements. The relationship between the 16-section UAP and separate ten-section SJI Player Report v1.1.0 remains an explicit reconciliation item.
+- **Files in scope:** AUDIT MasterPrompt, UAP presentation contract, JSON-to-UAP design, this report, project checkpoint/progress/decision/changelog, and recommendation backlog.
+- **Excluded:** no SJI/TestAccount or other non-AUDIT branch changes; no parser/schema implementation, fixtures, tests, workflows, player JSON, GKB canonical data, SDE/SOP changes, PR, merge, publishing, deployment, or runtime work.
+- **Validation boundary:** documentation consistency and GitHub content/diff verification only. No player JSON was read; no SDK execution, UAP generation, optional JSON generation, CI, or end-to-end acceptance was performed. Samantha remains NOT OPERATIONAL.
+- **Next:** reconcile the UAP 16-section and separate SJI Player Report 10-section specifications; prepare implementation/acceptance scope only under separate authorization. Keep live attachment acceptance deferred unless the Owner reverses that deferral.
