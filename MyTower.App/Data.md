@@ -500,4 +500,10 @@ The supplied transcription covers:
 - a quick immunity matrix for Plasma Cannon, Energy Net, Orbs, Death Ray, Thunder Bot stun, Guardian effects, Black Hole capture, and Shockwave push.
 
 **Provenance boundary:** the full text was supplied by the repository owner; the live Help URL was not independently readable in this pass. These statements are recorded as user-provided, external-unverified reference text, not as direct MyTower page capture or verified game behavior. The supplied note says exact health/damage at a tier and wave should be obtained from https://mytower.app/tools/enemy-stats. Do not infer missing values from SDK or Tower Hub records, and do not treat the existing Elite Spawns table as a substitute for per-enemy stats.
+---
 
+## Tower Stats — Help reference
+
+The repository owner supplied condensed notes attributed to [MyTower Help — Tower Stats](https://mytower.app/help/tower-stats.md). The full working summary, including attack/defense formulas, numeric rules, hit-resolution order, frame-rate caveats and related pages, is recorded in [Help.md](Help.md#tower-stats--condensed-owner-provided-notes).
+
+**Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live URL was not independently retrieved during this update. This is not a direct page capture or independent gameplay verification. Preserve its formulas and numbers as source-attributed notes; do not substitute SDK/Tower Hub values or use these notes for account-specific save-derived outputs.
