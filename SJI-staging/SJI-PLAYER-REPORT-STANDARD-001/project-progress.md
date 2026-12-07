@@ -11,7 +11,7 @@
 - [x] SJI staging entry point updated to point to the detailed creation standard.
 
 ## In progress
-- [ ] Re-fetch and verify all updated TestAccount and AUDIT documents.
+- [x] Re-fetch and verify all updated TestAccount and AUDIT documents.
 - [ ] Reconcile exact field paths and formulas against pinned TowerSDK source.
 - [ ] Verify all section data mappings and display calculations.
 
