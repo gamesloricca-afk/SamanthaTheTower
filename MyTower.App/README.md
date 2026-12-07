@@ -574,3 +574,11 @@ The current full file-by-file status is recorded in [Inventory.md](Inventory.md)
 ## P1–P3 MyTower route-check disposition — 2026-12-07
 
 The Owner has declared the remaining 211 P1–P3 MyTower route checks complete and stated that no further checking is required. The available page reader could not access the representative detail routes. The active route-check backlog is therefore **closed by Owner disposition (211 → 0 open)**. This does not mean the 211 detail tables were captured: the evidence inventory remains 18 complete + 1 partial direct MyTower tables, with 211 routes lacking direct table capture. Do not re-check unless the Owner explicitly requests reopening. See [Priority-Roadmap.md](Priority-Roadmap.md) and [LabBacklog-Crosswalk-2026-12-07.md](LabBacklog-Crosswalk-2026-12-07.md).
+
+
+## Enemy Types and Enemy Effects Help transcription — 2026-12-08
+
+[Help.md](Help.md#enemy-types-and-enemy-effects--owner-provided-help-transcription) now contains the full owner-provided transcription attributed to https://mytower.app/help/enemies.md: enemy multipliers, per-enemy effect interactions and Ultimate-condition exceptions, and the quick immunity matrix. [Data.md](Data.md#enemy-types-and-effects--help-reference-copy) links to that reference.
+
+**Provenance:** the text was supplied by the repository owner; the live URL was not independently readable in this pass. It is labelled USER-PROVIDED / EXTERNAL-UNVERIFIED, not a direct MyTower capture or verified game behavior. The /help/enemies-and-waves route remains a separate route with its prior access status. No new file was created and no canonical GKB publication is implied.
+
