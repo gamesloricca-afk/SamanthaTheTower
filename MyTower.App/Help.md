@@ -792,3 +792,246 @@ Not in the table: Golden Tower, Golden Bot, Bot Bot, the Fetch, Summon and Scout
 | Shockwave push | Boss, all elites, all fleet leaders |
 
 **Source and verification boundary:** this section records the owner-provided text attributed to MyTower Help. It has not been independently retrieved from the live page in this pass. The stated URL, page equivalence, numeric values, and behavior remain unverified here. Do not silently merge these statements with the separately inspected Ultimate Weapons Help, Tower Hub, or SDK records.
+---
+
+## Tower Stats — condensed owner-provided notes
+
+**Source attribution:** condensed notes supplied by the repository owner, attributed to [MyTower Help — Tower Stats](https://mytower.app/help/tower-stats.md). This is a working summary of key rules, formulas and numbers, not a full copy.
+
+**Verification status:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live source page was not independently retrieved during this update. The notes are not independent gameplay verification. Preserve the source's terminology, numbers, conditions and caveats; do not silently reconcile them with SDK, Tower Hub, other Help pages or game observations. For exact current values, the source note directs readers to the page and MyTower tools. Account-specific outputs depend on the player's save and game version.
+
+**Short forms:** DW = Death Wave; UW = Ultimate Weapon; BH = Black Hole; SW = Second Wind.
+
+### 1. Core idea
+
+- Most stats are products of multiple sources. If every source multiplies, a +10% contribution from any one source is +10% overall; the cheapest +10% is the most efficient. Additive sources such as Defense % and critical chance behave differently.
+- Per-shot attack order: damage × critical multiplier × distance bonus × effects on the enemy.
+- Per-hit defense order: percentage reductions, then Defense Absolute, then wall or tower, then life savers.
+
+### 2. Attack side
+
+#### Tower Damage
+
+Tower Damage is the product of the Damage workshop row, Damage lab, Damage card (plus Mastery and its lab), Cannon module plus Damage+ enhancement, Damage Vault node, relics, perks and Attack Dissonance bonus. Same-stat relics add into one multiplier (for example, two +10% relics produce ×1.2). Listed perk interactions include Damage up; Tower Damage/Boss Health up; and Enemy Damage/Tower Damage halves.
+
+Temporary in-run multipliers:
+- Berserker: up to ×8; up to ×500 after Death Defy with Viking Funeral.
+- Amplifying Strike: ×5 during its window.
+- Project Funding: scales with cash.
+- Demon Revenge.
+- Super Tower card and Demon Mode (×300) multiply each shot.
+
+**Damage Cap Slider (Vault):** caps damage at a fraction of current-wave base enemy health. Dissonance multiplies on top, so the effective cap is higher. It is off during Intro Sprint.
+
+**Infinity Threshold (Generator module):** free upgrades can push in-run Damage, Health and Health Regen past 6,000 levels by 1,000–4,000.
+
+**Attack Dissonance run:** damage is fixed at 1; crits, Damage/Meter, Rend Armor, Multishot, Rapid Fire and Bounce Shot are off.
+
+#### Attack Speed
+
+Attack Speed = (workshop × card × lab × mastery + Cannon substat) × Attack Speed+ enhancement × Vault × (1 + relics).
+
+- It is not shots per second: a hidden reducer lowers the real rate as the stat rises; Rapid Fire has its own reducer. Tools: [Attack Speed curve](https://mytower.app/tools/attack-speed/curve) and [Attack Speed frequency](https://mytower.app/tools/attack-speed/frequency).
+- Without Light Speed Shots lab: at most one shot per rendered frame, so high Attack Speed is wasted at high game speed. With it: all shots due in a frame fire together (up to 1,000), hit instantly and share one crit roll per enemy.
+- Shots fly faster with higher Attack Speed. A shot expected to kill marks its target for up to 2 seconds, so the tower stops aiming at it.
+- Plasma Cannon shots and Energy Net nets travel at a speed set by Attack Speed even with Light Speed Shots.
+
+#### Target priority
+
+Default target is the closest enemy in range, skipping enemies a projectile in flight will kill. Target Priority lab ranks enemy kinds: Closest, Basic, Fast, Tank, Ranged, Boss, Spotlight, Protector, Elites and Fleets. Anything ranked below Closest is never selected. Only the main shot follows this priority; Multishot, bounces, Chain Lightning, UWs and bots choose targets independently. Multishot always skips the closest enemy.
+
+#### Rapid Fire
+
+Each tower firing rolls Rapid Fire (when off, after 0.75 seconds since the last window). Success opens a window lasting 0.9 × Rapid Fire Duration seconds with a boosted fire rate.
+
+#### Multishot
+
+One roll per firing. On success, fires at up to (Multishot Targets − 1) other enemies in range: first found, not nearest; never the closest and never one about to die. Normal projectiles skip Saboteurs. Each extra shot rolls its own crit and Rapid Fire. Targets = 2 at level 0, then +1 per level.
+
+#### Critical hits
+
+- Every shot rolls Critical Chance; 100% or more always crits. A crit = shot × Critical Factor. Only a crit rolls Super Crit Chance; super crit = shot × Critical Factor × Super Crit Mult.
+- Average shot = 1 + c(F − 1) + c × s × F × (M − 1), where c = crit chance, s = super crit chance, F = Critical Factor and M = Super Crit Mult.
+- Critical Chance adds: workshop (level + 1%), card, mastery, Cannon substat, Vault and relics.
+- Critical Factor: (workshop 1.2 + 0.1/level) × lab + substat, then × enhancement × Vault × relics.
+- Super Crit Chance: workshop 0.2/level + lab + mastery + substat + Vault + relics + Being Annihilator (requires the workshop line unlocked or Being Annihilator).
+- Super Crit Mult is a similar product and also × (1 + Super Critical Chance mastery).
+- Being Annihilator (Cannon): after a super crit, the next 5 shots are super crits.
+- Land Mines, Flame Bot, Chain Lightning, Death Wave, Inner Land Mines, Poison Swamp and Smart Missiles do not roll crits; they use average multiplier (1 + c × F) × (1 + c × s × M). Land Mine crit chance in this expression is capped at 100%. Ultimate Crit card gives UWs their own crit roll.
+
+#### Range
+
+Range in meters shown = (1 + 0.02 × Range lab level) × workshop (30 m + 0.5 m/level) × Range card + Cannon substat, then softened: above 80 m a cut grows linearly to 16% at 220 m and remains 16% (220 m raw displays about 185 m).
+
+- Only enemies inside the range circle are targeted.
+- Orbs can be placed between min(range, 60 m) and 1.3 × range (with Workshop Orb Adjuster Vault node or Extra Orb Adjuster lab).
+- Chrono Field Range lab also moves spawns outward and slightly enlarges tower/wall.
+- Attack Dissonance run fixes range at 30 m.
+- Tool: [Range Visualizer](https://mytower.app/tools/range-visualizer).
+
+#### Damage / Meter
+
+Each hit from the tower's own projectiles (bullets, bounces, Light Speed shots) is multiplied by [1 + distance² × Damage/Meter stat × Scout guardian chip bonus], with distance measured in field units at the moment of hit. The distance is squared, so far hits gain much more. Meters do not map to a fixed distance: edge of 30 m range is about 1.6 field units, 60 m about 2.3, 100 m about 3.0; doubling range roughly doubles (not quadruples) the edge bonus.
+
+Damage/Meter stat = (workshop × lab + Cannon substat) × Range card mastery × enhancement × Vault × relics. Very large multipliers are trimmed (×0.98 at 50,000 down to ×0.84 from 100 billion). It does not apply to UWs, orbs, mines or thorns; Spotlight Plus uses the same distance rule.
+
+#### Bounce Shot
+
+After a direct hit, repeated Bounce Shot Chance rolls add hops until a failure or the Bounce Shot Targets limit (level + 1, plus the perk). P(at least k hops) = p^k. Hops target another enemy within Bounce Shot Range of the previous one, never the same enemy twice. Each hop carries full damage and the crit, with Damage/Meter from that enemy's distance, rend, Chain Lightning, knockback and lifesteal. Hops do not bounce again. Astral Deliverance (Cannon) multiplies hop k by (1 + value)^k.
+
+#### Shot trigger sequence
+
+- Main shot rolls crit, Multishot and Rapid Fire on firing; Chain Lightning, knockback and Bounce Shot on hit.
+- A Multishot shot is a full shot but cannot roll Multishot.
+- A bounce hop rolls only Chain Lightning and knockback and carries the source crit.
+- Chain Lightning bolts only roll Smite and add shock.
+
+#### Rend Armor
+
+Each non-killing projectile hit rolls Rend Armor Chance (cap 100%). Success raises that enemy's rend multiplier (starts ×1) by Rend Armor Mult, up to a maximum; it jumps to max once within (Rend Armor Max enhancement value − 1) of it. Applies to bullets, bounces, Light Speed shots, Land Mines and Poison Swamp with Swamp Rend labs.
+
+Max = (1 + Max Rend Armor Multiplier lab + Cannon substat %) × Rend Armor Max enhancement. Havoc Bringer (Cannon) can jump straight to max.
+
+#### How a hit lands
+
+Shot (with crit) × Damage/Meter × enemy damage-taken multipliers × rend. Damage-taken multipliers are raised by Amplify Bot, Spotlight, Energy Net, Chain Lightning shock and Anti-Cube Portal; lowered by a Protector shield. After damage: Chain Lightning, knockback, rend (if alive), then Bounce Shot.
+
+Armored enemies: each hit uses one armor point and deals no damage (Death Wave, Orbital Augment, Plasma Cannon, Nuke and guardian attacks ignore armor). Overkill is wasted, including for lifesteal.
+
+#### Orbs
+
+- Touch kills Basic/Fast/Tank/Ranged outright. Bosses, Tanks in their Ultimate, Ultimate Fast and Ranged lose max health × Orbs Boss Hit lab (nothing without that lab).
+- Protectors, enemies inside a Protector shield, elites and fleet leaders are immune.
+- Under Orb Resistance, a touch removes a share of max health instead.
+- Count = Orbs workshop row + Orbs Vault node + Armor substat + Orbs perk.
+- Extra Orb card adds a second ring (own speed: card 0.3–0.9 + Orbs Speed lab). Extra Extra Orbs lab adds orbs to it but multiplies its speed by 0.94 / 0.88. More workshop orbs make each turn slower.
+- Negative Mass Projector (Armor): touches lower enemy damage. Sentry Protocol (Armor): orbs remain stationary and fire mini-orbs.
+- Defense Dissonance run: no workshop orbs.
+
+#### Land Mines
+
+On enemy death, one Land Mine Chance roll (0.6%/level + Armor substat) drops a mine, up to 50 at once. It detonates on touch or automatically after 25 seconds + Land Mine Decay lab. Blast radius = 0.9 × Land Mine Radius (× Blast Zone mastery).
+
+Damage = tower damage × Land Mine Damage % × average crit × Area of Effect card × enemy damage-taken × rend.
+
+Land Mine Damage % = (100 + 10/level + lab + Armor substat) × enhancement × perk.
+
+Land Mine Stun card: 40% stun chance per victim (all except Bosses and Ultimate Tanks; fleet leaders receive half duration). Mastery Flashbang: stunned enemies may miss attacks.
+
+#### Thorns
+
+Every enemy attack on the tower (melee, ranged, Ray, Overcharge bolt) reflects Thorns % of the attacker's max health, even if blocked or missed. It ignores damage multipliers.
+
+Thorns % = (workshop 1/level + Armor substat) × (1 + Vault %) × relics.
+
+- Half damage versus Bosses, Ultimate Tanks/Protectors/Fast/Ranged, and Rays/Scatters/Vampires in their Ultimate.
+- Fleet leaders take 15% of Thorns % applied to current health.
+- Protectors and shielded enemies take 70% (Protector Damage Reduction lab raises it).
+- Thorns Resistance lowers it.
+- Wall hits reflect only with Wall Thorns lab.
+- Sharp Fortitude (Armor): +1% per earlier thorn hit on that enemy.
+- Vampire drain receives Thorns only with Garlic Thorns lab.
+- Tool: [Thorns Calculator](https://mytower.app/tools/thorns).
+
+#### Knockback
+
+Each non-killing projectile hit rolls Knockback Chance = workshop 1%/level + Armor substat + Vault. Push = Knockback Force / enemy mass, then a 0.13-second lockout.
+
+Immune: Bosses, Rays, Ultimate Tanks, Protectors/shielded enemies during Protector Ultimate, and enemies in a Black Hole. Saboteur/Commander/Overcharge are immune to Light Speed shots. Lifesteal/Knockback Force perk lowers force.
+
+#### Shockwave
+
+A ring every Shockwave Frequency seconds (20 s at level 0, −0.15 s/level, minus Armor substat and Vault, minimum 7 s) pushes enemies outward; Bosses and fleet leaders are not pushed. It deals no damage itself.
+
+Anti-Cube Portal (Armor): touched enemies (Bosses too) take ×10/15/20/25 damage (by rarity) for 7 seconds.
+
+#### Frame rate
+
+Physics steps are fixed in game time, but many events happen once per rendered frame: shots without Light Speed, Vampire drain, orb/Death Ray/Spotlight turning, speed/stop updates and spawn rolls. Spawn roll is 8/s, at most once per frame, so below 8 × game speed FPS, spawns are lost. Frames longer than 1/3 second real time are counted as 1/3 second. Set Simulator Frame Rate to the device's real FPS.
+
+### 3. Defense side
+
+#### Health
+
+Health = Health workshop × card × lab × mastery × relics × Armor module × Health+ enhancement × Vault × Defense Dissonance × Death Wave multiplier × perks (Max Health up; Coins/Max Health and Health Regen/Max Health down).
+
+Death Wave: each kill of an enemy hit by DW adds 0.0005 to a multiplier starting at ×1 each run, up to the Death Wave Health lab cap. Defense Dissonance run fixes max health at 1. Current health retains its fraction when max health changes.
+
+#### Health Regen
+
+Health Regen = product of workshop, card, lab, mastery, (1 + Armor substat %), enhancement, Vault, relics and perks (Enemy Health/Regen + Lifesteal holds it at ×0.1). It heals every second up to max and stops while a Vampire drains. Angel Wings (Second Wind mastery) boosts tower and wall regen for some waves.
+
+#### Damage taken — order for each hit
+
+1. Enemy damage (melee grows ×1.04 per earlier attack; ranged does not).
+2. × (1 − Negative Mass Projector debuff), × (1 − Chain Thunder reduction).
+3. The Dome (new in 30.0): × (1 − current block); counted as Damage Blocked.
+4. If Second Wind or Demon Mode is active, hit deals nothing (still triggers Thorns).
+5. × (1 − Defense %), × cuts from Chrono Field, Flame Bot burn and Black Hole with Primordial Collapse.
+6. Subtract Defense Absolute (floor 0).
+7. Miss chance: Harmony Conductor dodge, then Flashbang.
+8. On the tower, a hit smaller than current health can be absorbed by an Energy Shield charge.
+9. Wall takes it if the enemy attacks the wall, otherwise tower. A hit ≥ current health goes to the life-saving order.
+10. Thorns hit back.
+
+#### Defense %
+
+Defense % adds: workshop 0.5/level + lab + Extra Defense card + mastery + Armor substat + Vault + relics + perk; capped at 98%. Damage taken is (100 − Defense %)%. Going from 90% to 95% halves damage taken. Since 29.2, the perk stops being offered at 98%. Defense Dissonance run sets it to 0.
+
+#### Defense Absolute
+
+Defense Absolute = workshop × lab × enhancement × Fortress card × (1 + Armor substat %) × Vault × relics × perk.
+
+It is subtracted last, so it is more valuable with more percentage reductions (at 90% Defense %, 1,000 Absolute equals 10,000 raw). Strong against many small hits; fades as enemy damage grows.
+
+#### Other reductions
+
+Other sources listed: The Dome (Block %, grows with each activation until a hit costs health), Chrono Field Damage Reduction lab, Flame Bot (boosted by Bot Bot), Primordial Collapse (Core module), Chain Thunder lab (5/3 of the share of max health taken, up to the lab cap), Negative Mass Projector, Harmony Conductor (half chance versus Bosses), Flashbang, and enemy-side labs/Vault nodes/Enemy Attack Level Skip/perks.
+
+#### Wall
+
+- Unlocked by the Wall Health workshop line.
+- Max health share of tower max health = (Wall Health row + lab + Armor substat)% × enhancement × Vault × Sharp Fortitude; all tower health multipliers grow it.
+- While standing, melee enemies attack it and ranged shots hit it. Energy Shield and life savers never act on wall hits.
+- Wall regen = tower Health Regen × Wall Regen lab % × Sharp Fortitude. Wall Fortification lets it heal above max.
+- When broken, enemies reach the tower. Rebuild takes 1,200 s − 2 s per Wall Rebuild level (reduced by lab, substat, relics, Vault and Fortress Walls mastery; minimum 150 s), then 1.25 s to regrow. Wall Invincibility protects during regrow. Second Wind rebuilds it instantly.
+- In tournaments, a broken wall cannot refill past 99% until 2 waves after it broke.
+
+#### Lifesteal
+
+Heals a share of actual projectile damage dealt (no overkill), added once per frame, never above max, and not while a Vampire drains.
+
+Lifesteal % = workshop (requires level 1) × perk × 0.1 if holding Enemy Health/Regen + Lifesteal, + Armor substat. Large heals are trimmed (×0.96 from 100,000 down to ×0.85 from 100 million).
+
+#### Recovery packages
+
+Each wave start rolls Package Chance (workshop + card + lab + Generator substat, cap 100%). Package After Boss lab guarantees one after a boss wave. A package drifts to the tower and heals max health × Recovery Amount, but only up to max health × Max Recovery (starts at ×1.5, above 1, so packages are the only heal above max). Utility Dissonance run sets chance and amount to 0.
+
+#### Life-saving order
+
+Default order: Death Defy, Energy Shield, Second Wind, Demon Mode, Nuke. The Life Saving Ordering Vault node lets the player set a custom order. It triggers when a hit ≥ current health; the first saver that works saves the tower and the hit deals no damage.
+
+- Death Defy: chance = workshop 0.4%/level + Armor substat + Vault, minus Death Defy Down condition; each save multiplies chance against the same enemy by 0.9.
+- Energy Shield: one charge absorbs a hit; charge costs the card's seconds and refills 1 s per game second. It also spends charges on ordinary hits unless Energy Shield Restriction Vault node is on; never absorbs Vampire drain. Mastery Repel pushes enemies back.
+- Second Wind: health to 50%, all damage blocked for the card's seconds, wall rebuilt, optional Second Wind Blast kills a share of enemies; once per run (or recharged with Recharge Second Wind).
+- Demon Mode: acts as saver only with Smart Demon Mode Automation; health to 1, all damage blocked, shots ×300.
+- Nuke: acts as saver only with Smart Nuke Automation; health to 1, tower cannot lose health for 15 s, kills a share of enemies.
+- Tournaments: Second Wind protection maximum 2 waves, Demon Mode 10 waves, spent Energy Shield charge cannot refill for 2 waves.
+
+#### eHP and eRec
+
+Used by the Paths:
+- eHP = health pool × all damage reductions (pool can be tower health, package pool = health × Max Recovery, or wall). Raise it if dying to one hit that is too large.
+- eRec = how fast a source heals (packages, tower regen, wall regen). Raise it if health drains because healing falls behind.
+- The Dome counts toward both.
+- Pages: [eHP resource path](https://mytower.app/paths/resource/lab/ehp) and [eRec resource path](https://mytower.app/paths/resource/lab/erec).
+
+### Related pages
+
+- [Enemies and Waves](https://mytower.app/help/enemies-and-waves.md)
+- [Ultimate Weapons](https://mytower.app/help/ultimate-weapons.md)
+- [Perks](https://mytower.app/help/perks.md)
+- [Known Bugs](https://mytower.app/help/known-bugs.md)
+- [Simulator](https://mytower.app/tools/simulator)
+
+**Account-specific caution:** upgrade costs, next-buy rankings and build/run outcomes depend on the player's save and game version. Do not quote account-specific outputs from memory or from these notes. Use the player's own MyTower save and the site's available tools in the browser.
