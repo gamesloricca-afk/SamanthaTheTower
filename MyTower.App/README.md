@@ -456,3 +456,8 @@ A first-pass coverage register now accounts for all 21 files in this folder. It 
 ## Enemy and tier source refresh — 2026-12-07
 
 Data.md and TowerHub.md now compare the current Tower Hub Enemies and Tiers indexed references with the pinned SDK 0.14.1 enemy/tier source layer. Tower Hub's Tier 16–24 enemy waves are labelled v29.1.2 defaults, server-overridable, with only Tier 18 checked against real runs; its Tiers page lists 24 tiers and static farming Battle Conditions from Tier 14. The current text extract does not expose every table row. MyTower Tournament Heat remains 17 directly indexed condition rows with incomplete full-table coverage; no external value has been relabelled as MyTower evidence.
+
+
+## UW Help cross-source note — 2026-12-07
+
+Help.md now records a version-pinned comparison of MyTower's UW timer/damage explanation with Tower Hub's UW overview and SDK 0.14.1's Effective Paths code. A potential wording ambiguity in the super-critical multiplier is preserved rather than silently normalized: SDK and Tower Hub explicitly include Critical Chance in that term, while MyTower Help says the same average form applies without spelling out the conditional factor.
