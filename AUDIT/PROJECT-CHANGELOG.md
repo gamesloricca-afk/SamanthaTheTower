@@ -830,3 +830,10 @@ Owner authorization received for README alignment across all seven branches and 
 - Verified selected SDK rules while preserving unresolved account/preset/formula mappings as OPEN.
 - Synthetic cases were documented but not executed; no live test or player JSON was used.
 - Updated backlog/checkpoint/progress. Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-07 — SJI synthetic case registry structural validation
+
+- Executed 6 static assertions against the ten synthetic section case registry; 6/6 PASS.
+- Clarified that this is registry structure/coverage validation only, not execution of the cases, SDK, or full ten-section report assembly.
+- Live acceptance remains deferred by Owner and is not a PASS.
