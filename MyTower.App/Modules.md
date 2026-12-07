@@ -454,3 +454,29 @@ Sources:
 - [Tower Hub Sub-Module Effects HTML snapshot](https://www.tower-hub.com/wiki/module/sub-module-effects), last verified 2026-07-29.
 - [Tower Hub current indexed Sub-Module Effects result](https://www.tower-hub.com/wiki/module/sub-module-effects), last verified 2026-10-28.
 - [Pinned SDK substats.ts](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/substats.ts).
+
+
+## Tower Hub ↔ SDK 0.14.1 raw-literal discrepancy recheck — 2026-12-07
+
+A second pass compared the exact 10 visible Tower Hub rows in each family against the pinned SDK literal `src/data/modules/substats.ts` values, rather than relying only on the earlier Critical Chance note. This pass adds several source differences that must remain separate; it does not infer any missing Tower Hub rows.
+
+| Substat | Rarity / scope | Tower Hub visible value | SDK 0.14.1 literal | Disposition |
+|---|---|---:|---:|---|
+| Critical Chance | Epic | +4% | +6% | Existing source mismatch |
+| Critical Chance | Legendary | +6% | +8% | Existing source mismatch |
+| Critical Chance | Mythic | +8% | +10% | Existing source mismatch |
+| Critical Factor | Epic | 6 | +5x | Potential value/source mismatch; retain raw units |
+| Multishot Chance | Common | n/a | +0.3 | Availability/value mismatch; SDK literal has no percent suffix |
+| Golden Tower - Cooldown | Legendary | -5s | -6s | Newly identified one-second source mismatch |
+| Chrono Field - Duration | Legendary | +4s | 43s | Existing malformed-looking SDK literal retained exactly; not silently corrected |
+| Damage / Meter | All six rarities | 0.005 / 0.01 / 0.025 / 0.04 / 0.075 / 0.15 | +3% / +5% / +7% / +14% / +20% / +30% | Unit/scale unresolved; not a direct numeric comparison |
+
+The following visible entries were checked and match at the displayed level after preserving the source's unit conventions: Cannon Attack Speed, Attack Range, Multishot Targets, Rapid Fire Chance/Duration and Bounce Shot Chance; the 10 visible Armor entries; the 10 visible Generator entries; and the other visible Core entries (Golden Tower Bonus/Duration, Black Hole Size/Duration/Cooldown, Spotlight Bonus/Angle and Chrono Field Speed Reduction). This statement applies only to the 40 rows exposed in the retrieved page body.
+
+**Interpretation controls:**
+- Do not choose a winning source for Critical Chance, Critical Factor, Multishot Chance or Golden Tower Cooldown without a version-matched in-game capture.
+- Preserve the raw SDK `43s` Chrono Field Duration literal as a source-data anomaly; the Tower Hub `+4s` value is not permission to rewrite the SDK value.
+- Do not compare Damage / Meter values until the scale/unit convention is established.
+- Tower Hub still exposes only 40 of 73 rows in the retrieved body. The remaining 33 rows are still `NOT OBSERVED`; SDK rows are not substituted into Tower Hub columns.
+
+Sources: [Tower Hub Sub-Module Effects](https://www.tower-hub.com/wiki/module/sub-module-effects), last verified 2026-10-28; [pinned SDK substats.ts](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/substats.ts), SDK 0.14.1 commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
