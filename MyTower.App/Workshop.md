@@ -1238,3 +1238,13 @@ These files complete the **SDK reference-value availability** for the base Works
 - SDK package version 0.14.1 and commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
 
 Do not read the raw-only `Death Defy` key as proof that the SDK's runtime Workshop mapper exposes a normal purchasable route for it. The existing raw-only disposition remains unchanged.
+
+
+## SDK Workshop JSON integrity recheck — 2026-12-07
+
+Both stored SDK reference artifacts were re-fetched from `TestAccount` and parsed as JSON during this audit pass:
+
+- `SDK-Workshop-Catalog-0.14.1.json`: valid JSON; 48 table objects and 31,155 level-keyed records. The raw `Death Defy` object contains 76 rows and remains distinct from the 47 runtime-mapped Workshop definitions.
+- `SDK-Workshop-Enhancement-Costs-0.14.1.json`: valid JSON; 18 cost arrays and 8,360 individual prices.
+
+The parsed counts match the totals already documented above. This is a structural/integrity check of the copied reference artifacts, not a gameplay validator and not evidence that the SDK tables match current MyTower or live in-game values.
