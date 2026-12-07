@@ -3,9 +3,9 @@
 **Pinned source:** `thetowersdk@0.14.1` · commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`  
 **Source files:** `src/data/labs/catalog.data.ts` and `src/data/labs/primary-module-bonus.ts`  
 **Extracted:** 2026-12-07  
-**Coverage:** 234 runtime records · 5,923 positive research levels. The 32 level-0 Mastery baseline rows are intentionally omitted; four Primary Module Bonus records are included from their separate source file.
+**Coverage:** 234 runtime records · 6,043 positive research levels. The 36 level-0 baseline rows in the 230-record literal catalogue are omitted; four Primary Module Bonus records (30 levels each) are included from their separate source file.
 
-> **Provenance and limits:** This is a verbatim-derived software reference from the pinned SDK, not direct game capture and not official-game verification. The SDK source describes `LAB_CATALOG` as hand-owned front-end data with no live lab API; it says cost/time data is checked against the community Effective Paths sheet. Costs are absolute coins. Durations are base research durations, before account-specific Lab Speed, relics, discounts, speedups or gem rushing. Do not overwrite MyTower-observed values with these rows; retain disagreements as source/version differences.
+> **Provenance and limits:** This is a derived reference from the pinned SDK, not direct game capture or official-game verification. The SDK source describes `LAB_CATALOG` as hand-owned front-end data with no live lab API; it says costs/times are checked against the community Effective Paths sheet. Costs are absolute coins. Durations are base research durations, before account-specific Lab Speed, relics, discounts, speedups or gem rushing. Do not overwrite MyTower-observed values with these rows; retain disagreements as source/version differences.
 
 > **Value column:** Numeric linear entries are evaluated only where the SDK schema provides both `base` and numeric `value` (base + increment × level). Per-level maps are looked up by exact level. A dash means the SDK record does not expose a computable level value in this extraction; it is not zero.
 
@@ -177,10 +177,10 @@
 | Modules | Generator Effect Bans | `generator_effect_bans` | 3 | 3 |
 | Modules | Module Coin Cost | `module_coin_cost` | 30 | 30 |
 | Modules | Module Shard Cost | `module_shards_cost` | 30 | 30 |
-| Modules | Primary Module Bonus - Armor | `primary_module_bonus_armor` | -Infinity | 0 |
-| Modules | Primary Module Bonus - Cannon | `primary_module_bonus_cannon` | -Infinity | 0 |
-| Modules | Primary Module Bonus - Core | `primary_module_bonus_core` | -Infinity | 0 |
-| Modules | Primary Module Bonus - Generator | `primary_module_bonus_generator` | -Infinity | 0 |
+| Modules | Primary Module Bonus - Armor | `primary_module_bonus_armor` | 30 | 30 |
+| Modules | Primary Module Bonus - Cannon | `primary_module_bonus_cannon` | 30 | 30 |
+| Modules | Primary Module Bonus - Core | `primary_module_bonus_core` | 30 | 30 |
+| Modules | Primary Module Bonus - Generator | `primary_module_bonus_generator` | 30 | 30 |
 | Modules | Rare Drop Chance | `rare_drop_chance` | 10 | 10 |
 | Modules | Reroll Shards | `reroll_shards` | 100 | 100 |
 | Modules | Shatter Shards | `shatter_shards` | 5 | 5 |
@@ -5756,31 +5756,151 @@ Category: Modules · SDK slug: `module_shards_cost` · max level: 30
 
 ### Primary Module Bonus - Armor
 
-Category: Modules · SDK slug: `primary_module_bonus_armor` · max level: -Infinity
+Category: Modules · SDK slug: `primary_module_bonus_armor` · max level: 30
 
 | Level | Value (SDK model) | Coins (absolute) | Base duration |
 |---:|---:|---:|---|
+| 1 | 1.01 | 100000000000000000000 | 16d 16h 0m |
+| 2 | 1.02 | 150000000000000000000 | 33d 8h 0m |
+| 3 | 1.03 | 225000000000000000000 | 50d 0h 0m |
+| 4 | 1.04 | 337500000000000000000 | 66d 16h 0m |
+| 5 | 1.05 | 506250000000000000000 | 83d 8h 0m |
+| 6 | 1.06 | 759375000000000000000 | 100d 0h 0m |
+| 7 | 1.07 | 1.1390625e+21 | 116d 16h 0m |
+| 8 | 1.08 | 1.70859375e+21 | 133d 8h 0m |
+| 9 | 1.09 | 2.562890625e+21 | 150d 0h 0m |
+| 10 | 1.1 | 3.8443359375e+21 | 166d 16h 0m |
+| 11 | 1.11 | 5.76650390625e+21 | 183d 8h 0m |
+| 12 | 1.12 | 8.649755859375e+21 | 200d 0h 0m |
+| 13 | 1.13 | 1.29746337890625e+22 | 216d 16h 0m |
+| 14 | 1.14 | 1.946195068359375e+22 | 233d 8h 0m |
+| 15 | 1.15 | 2.9192926025390624e+22 | 250d 0h 0m |
+| 16 | 1.16 | 4.378938903808594e+22 | 266d 16h 0m |
+| 17 | 1.17 | 6.568408203125e+22 | 283d 8h 0m |
+| 18 | 1.18 | 9.8526123046875e+22 | 300d 0h 0m |
+| 19 | 1.19 | 1.477891845703125e+23 | 316d 16h 0m |
+| 20 | 1.2 | 2.216837890625e+23 | 333d 8h 0m |
+| 21 | 1.21 | 3.3252568359375e+23 | 350d 0h 0m |
+| 22 | 1.22 | 4.98788525390625e+23 | 366d 16h 0m |
+| 23 | 1.23 | 7.48182763671875e+23 | 383d 8h 0m |
+| 24 | 1.24 | 1.12227412109375e+24 | 400d 0h 0m |
+| 25 | 1.25 | 1.6834111328125e+24 | 416d 16h 0m |
+| 26 | 1.26 | 2.525116796875e+24 | 433d 8h 0m |
+| 27 | 1.27 | 3.787675390625e+24 | 450d 0h 0m |
+| 28 | 1.28 | 5.681512890625e+24 | 466d 16h 0m |
+| 29 | 1.29 | 8.52226953125e+24 | 483d 8h 0m |
+| 30 | 1.3 | 1.278340390625e+25 | 500d 0h 0m |
 
 ### Primary Module Bonus - Cannon
 
-Category: Modules · SDK slug: `primary_module_bonus_cannon` · max level: -Infinity
+Category: Modules · SDK slug: `primary_module_bonus_cannon` · max level: 30
 
 | Level | Value (SDK model) | Coins (absolute) | Base duration |
 |---:|---:|---:|---|
+| 1 | 1.01 | 100000000000000000000 | 16d 16h 0m |
+| 2 | 1.02 | 150000000000000000000 | 33d 8h 0m |
+| 3 | 1.03 | 225000000000000000000 | 50d 0h 0m |
+| 4 | 1.04 | 337500000000000000000 | 66d 16h 0m |
+| 5 | 1.05 | 506250000000000000000 | 83d 8h 0m |
+| 6 | 1.06 | 759375000000000000000 | 100d 0h 0m |
+| 7 | 1.07 | 1.1390625e+21 | 116d 16h 0m |
+| 8 | 1.08 | 1.70859375e+21 | 133d 8h 0m |
+| 9 | 1.09 | 2.562890625e+21 | 150d 0h 0m |
+| 10 | 1.1 | 3.8443359375e+21 | 166d 16h 0m |
+| 11 | 1.11 | 5.76650390625e+21 | 183d 8h 0m |
+| 12 | 1.12 | 8.649755859375e+21 | 200d 0h 0m |
+| 13 | 1.13 | 1.29746337890625e+22 | 216d 16h 0m |
+| 14 | 1.14 | 1.946195068359375e+22 | 233d 8h 0m |
+| 15 | 1.15 | 2.9192926025390624e+22 | 250d 0h 0m |
+| 16 | 1.16 | 4.378938903808594e+22 | 266d 16h 0m |
+| 17 | 1.17 | 6.568408203125e+22 | 283d 8h 0m |
+| 18 | 1.18 | 9.8526123046875e+22 | 300d 0h 0m |
+| 19 | 1.19 | 1.477891845703125e+23 | 316d 16h 0m |
+| 20 | 1.2 | 2.216837890625e+23 | 333d 8h 0m |
+| 21 | 1.21 | 3.3252568359375e+23 | 350d 0h 0m |
+| 22 | 1.22 | 4.98788525390625e+23 | 366d 16h 0m |
+| 23 | 1.23 | 7.48182763671875e+23 | 383d 8h 0m |
+| 24 | 1.24 | 1.12227412109375e+24 | 400d 0h 0m |
+| 25 | 1.25 | 1.6834111328125e+24 | 416d 16h 0m |
+| 26 | 1.26 | 2.525116796875e+24 | 433d 8h 0m |
+| 27 | 1.27 | 3.787675390625e+24 | 450d 0h 0m |
+| 28 | 1.28 | 5.681512890625e+24 | 466d 16h 0m |
+| 29 | 1.29 | 8.52226953125e+24 | 483d 8h 0m |
+| 30 | 1.3 | 1.278340390625e+25 | 500d 0h 0m |
 
 ### Primary Module Bonus - Core
 
-Category: Modules · SDK slug: `primary_module_bonus_core` · max level: -Infinity
+Category: Modules · SDK slug: `primary_module_bonus_core` · max level: 30
 
 | Level | Value (SDK model) | Coins (absolute) | Base duration |
 |---:|---:|---:|---|
+| 1 | 1.01 | 100000000000000000000 | 16d 16h 0m |
+| 2 | 1.02 | 150000000000000000000 | 33d 8h 0m |
+| 3 | 1.03 | 225000000000000000000 | 50d 0h 0m |
+| 4 | 1.04 | 337500000000000000000 | 66d 16h 0m |
+| 5 | 1.05 | 506250000000000000000 | 83d 8h 0m |
+| 6 | 1.06 | 759375000000000000000 | 100d 0h 0m |
+| 7 | 1.07 | 1.1390625e+21 | 116d 16h 0m |
+| 8 | 1.08 | 1.70859375e+21 | 133d 8h 0m |
+| 9 | 1.09 | 2.562890625e+21 | 150d 0h 0m |
+| 10 | 1.1 | 3.8443359375e+21 | 166d 16h 0m |
+| 11 | 1.11 | 5.76650390625e+21 | 183d 8h 0m |
+| 12 | 1.12 | 8.649755859375e+21 | 200d 0h 0m |
+| 13 | 1.13 | 1.29746337890625e+22 | 216d 16h 0m |
+| 14 | 1.14 | 1.946195068359375e+22 | 233d 8h 0m |
+| 15 | 1.15 | 2.9192926025390624e+22 | 250d 0h 0m |
+| 16 | 1.16 | 4.378938903808594e+22 | 266d 16h 0m |
+| 17 | 1.17 | 6.568408203125e+22 | 283d 8h 0m |
+| 18 | 1.18 | 9.8526123046875e+22 | 300d 0h 0m |
+| 19 | 1.19 | 1.477891845703125e+23 | 316d 16h 0m |
+| 20 | 1.2 | 2.216837890625e+23 | 333d 8h 0m |
+| 21 | 1.21 | 3.3252568359375e+23 | 350d 0h 0m |
+| 22 | 1.22 | 4.98788525390625e+23 | 366d 16h 0m |
+| 23 | 1.23 | 7.48182763671875e+23 | 383d 8h 0m |
+| 24 | 1.24 | 1.12227412109375e+24 | 400d 0h 0m |
+| 25 | 1.25 | 1.6834111328125e+24 | 416d 16h 0m |
+| 26 | 1.26 | 2.525116796875e+24 | 433d 8h 0m |
+| 27 | 1.27 | 3.787675390625e+24 | 450d 0h 0m |
+| 28 | 1.28 | 5.681512890625e+24 | 466d 16h 0m |
+| 29 | 1.29 | 8.52226953125e+24 | 483d 8h 0m |
+| 30 | 1.3 | 1.278340390625e+25 | 500d 0h 0m |
 
 ### Primary Module Bonus - Generator
 
-Category: Modules · SDK slug: `primary_module_bonus_generator` · max level: -Infinity
+Category: Modules · SDK slug: `primary_module_bonus_generator` · max level: 30
 
 | Level | Value (SDK model) | Coins (absolute) | Base duration |
 |---:|---:|---:|---|
+| 1 | 1.01 | 100000000000000000000 | 16d 16h 0m |
+| 2 | 1.02 | 150000000000000000000 | 33d 8h 0m |
+| 3 | 1.03 | 225000000000000000000 | 50d 0h 0m |
+| 4 | 1.04 | 337500000000000000000 | 66d 16h 0m |
+| 5 | 1.05 | 506250000000000000000 | 83d 8h 0m |
+| 6 | 1.06 | 759375000000000000000 | 100d 0h 0m |
+| 7 | 1.07 | 1.1390625e+21 | 116d 16h 0m |
+| 8 | 1.08 | 1.70859375e+21 | 133d 8h 0m |
+| 9 | 1.09 | 2.562890625e+21 | 150d 0h 0m |
+| 10 | 1.1 | 3.8443359375e+21 | 166d 16h 0m |
+| 11 | 1.11 | 5.76650390625e+21 | 183d 8h 0m |
+| 12 | 1.12 | 8.649755859375e+21 | 200d 0h 0m |
+| 13 | 1.13 | 1.29746337890625e+22 | 216d 16h 0m |
+| 14 | 1.14 | 1.946195068359375e+22 | 233d 8h 0m |
+| 15 | 1.15 | 2.9192926025390624e+22 | 250d 0h 0m |
+| 16 | 1.16 | 4.378938903808594e+22 | 266d 16h 0m |
+| 17 | 1.17 | 6.568408203125e+22 | 283d 8h 0m |
+| 18 | 1.18 | 9.8526123046875e+22 | 300d 0h 0m |
+| 19 | 1.19 | 1.477891845703125e+23 | 316d 16h 0m |
+| 20 | 1.2 | 2.216837890625e+23 | 333d 8h 0m |
+| 21 | 1.21 | 3.3252568359375e+23 | 350d 0h 0m |
+| 22 | 1.22 | 4.98788525390625e+23 | 366d 16h 0m |
+| 23 | 1.23 | 7.48182763671875e+23 | 383d 8h 0m |
+| 24 | 1.24 | 1.12227412109375e+24 | 400d 0h 0m |
+| 25 | 1.25 | 1.6834111328125e+24 | 416d 16h 0m |
+| 26 | 1.26 | 2.525116796875e+24 | 433d 8h 0m |
+| 27 | 1.27 | 3.787675390625e+24 | 450d 0h 0m |
+| 28 | 1.28 | 5.681512890625e+24 | 466d 16h 0m |
+| 29 | 1.29 | 8.52226953125e+24 | 483d 8h 0m |
+| 30 | 1.3 | 1.278340390625e+25 | 500d 0h 0m |
 
 ### Rare Drop Chance
 
