@@ -612,7 +612,7 @@ This checkpoint records what is complete on the **reference side** versus what r
 | README.md | Version/provenance links | Source index links | Navigation/status document; no numeric catalogue expected |
 | Bots.md | Five-bot and Bot+ data inspected | Five bot pages and overview cross-checked | Direct detail pages remain incomplete; Bot Bot and Thunder source-version conflicts retained |
 | Cards.md | 32 cards, level 1/7 values and mastery metadata | 32 cards, mastery costs and slot economics | Six MyTower detail samples only; full MyTower page catalogue absent |
-| Data.md | Enemy and battle-condition supporting data inspected | Enemy Stats v29 calculator captured | Only Elite Spawns and Tournament Heat direct Data pages confirmed; route inventory incomplete |
+| Data.md | Enemy data plus 30-key generated Battle Condition index and tournament heat formula cross-checked | Enemy Stats v29 calculator captured; separate from BC levels | Only Elite Spawns and Tournament Heat direct Data pages confirmed; 17 MyTower BC rows vs 30 SDK index keys; full MyTower heat-cell extraction incomplete |
 | Farm.md | No directly matching SDK dataset | No directly matching Tower Hub table | Descriptive MyTower farm-tool notes; no external numeric table to import |
 | Help.md | SDK code provides selected mechanics context | UW/card/module pages provide contextual comparisons | Help prose remains MyTower-sourced; not every statement has independent source corroboration |
 | Inventory.md | Source/version counts tracked | Source/version counts tracked | Inventory/navigation artifact, not a game-stat table |
