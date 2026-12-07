@@ -439,3 +439,10 @@ The inaccessible MyTower individual pages were supplemented with complete per-le
 ### Labs timing audit addendum — 2026-12-07
 
 The active Labs review has localized two known cross-source timing discrepancies without merging source versions: Death Wave Cells Bonus now has a first-level comparison between MyTower, pinned SDK 0.14.1 and a separate generated v29.2.0 SDK wiki; Generator Effect Bans has a level-2 duration conflict (SDK 0.14.1 is 37d 12h longer than Tower Hub). Details and provenance are in [Labs.md](Labs.md#version-aware-review-of-material-lab-time-discrepancies--2026-12-07). Direct MyTower coverage remains 18 complete + 1 partial; no candidate count is reduced by external references.
+
+
+## Farm Tracker and Tools comparison update — 2026-12-07
+
+[Farm.md](Farm.md) now compares MyTower's Farm Tracker against TheTowerSDK 0.14.1's BattleHistory reader and Tower Hub's Run Tracker. The SDK source exposes normalized BattleHistory entries and report fields; its run-tracker demo uses illustrative sample rows, while its game-stat coins/hour helper averages the three best eligible runs. Tower Hub states that its tracker separates Farming, Tournament and Dissonant runs. MyTower's complete metric schema, aggregation formulas, tags, archive/share behavior and storage remain unknown.
+
+[Tools.md](Tools.md) now maps the current Tower Hub tool directory to the closest MyTower tool families and clarifies that the SDK calculator registry is not a MyTower implementation catalogue. No Tower Hub or SDK output is relabelled as a MyTower observation.
