@@ -238,3 +238,34 @@ Do not treat a MyTower control label such as Seed, Fill or Generate as evidence 
 - Formula validation remains incomplete for the MyTower Gem Calculator, Enemy Stats — Advanced, Perk Monte Carlo and UW tools.
 
 **Disposition:** the MyTower Tools inventory is expanded at the interface-contract level; internal implementation and result-level verification remain open.
+
+
+## Tower Hub tool-directory cross-check — 2026-12-07
+
+The current Tower Hub Tools directory lists the following tool families relevant to the MyTower tools inventory:
+
+| Tower Hub tool | Stated function | Closest MyTower item already inventoried | Comparison limit |
+|---|---|---|---|
+| Enemy Stats | Enemy health/damage by tier, league and wave | Enemy Stats — Advanced | Similar subject, but MyTower's exact output schema and Tower Hub's formulas are not proven equivalent |
+| Lab Calculator | Coins and research time between levels, with Lab Speed, Labs Coin Discount and relics; 217 labs listed | Lab tables / Lab Planner community lead | Tower Hub exposes a 217-lab calculator; MyTower Lab Planner remains only a community-announcement lead |
+| Run Tracker | Paste battle reports; separate Farming, Tournament and Dissonant runs; compare upgrade changes | Farm Tracker | See [Farm.md](Farm.md) for the three-source schema comparison |
+| Vault Planner | Import game export and plan Keys across three trees | Vault page and Path references | A planner is not the same as MyTower's Vault node catalogue or four directly inspected examples |
+| Pulsar Harvester Calculator | Estimate enemy level reductions and resulting hit-count changes | Advanced Enemy Stats / module references | Formula and inputs are not demonstrated to match MyTower |
+| Thunder Bot / Titan Shock | Bot strike timing, Titan Shock slow, masteries and medal costs | Bots and Help | Related mechanics, not evidence of a MyTower tool with the same interface |
+| Golden Bot / Bot Bot Calculator | Estimate kills, coin gain and medal allocation from a battle report | Bots and Farm | Related analysis; no equivalence to MyTower's Bot pages or run tracker is claimed |
+| Tier List Maker | Rank cards, UWs, modules, perks, labs, relics and enemies | Cards, UWs, Modules, Labs, Relics | User-generated rankings/opinions, not objective game-data tables |
+
+Tower Hub's Tools page also links MyTower as a community calculator/toolkit and describes its offering as save import, public build profiles, automatic farm tracking and calculators. This is directory-level discovery, not a direct inspection of every MyTower route.
+
+### SDK calculator registry scope
+
+The pinned SDK 0.14.1 calculator registry is a selective list of shipped calculations whose outputs are shown to a player or affect a decision. It is not a catalogue of MyTower's UI tools. Its explicit execution table maps known handles to imported functions; this does not establish that MyTower uses the same code or algorithms.
+
+The current comparison therefore remains interface-level:
+- MyTower's Gem Calculator, Enemy Stats — Advanced, Perk Monte Carlo and UW Simulator are documented from MyTower pages/Help.
+- SDK calculator specifications provide relevant game-data and formula functions, but not a one-to-one implementation match.
+- Tower Hub offers overlapping calculators and planners, but its own account/data provenance and input assumptions must be retained.
+
+No calculator output or Tower Hub account statistic is copied into a MyTower-observed value. Exact formulas remain open wherever the relevant MyTower output/algorithm is not visible.
+
+Sources: [Tower Hub Tools](https://www.tower-hub.com/tools) · [Tower Hub Resources](https://www.tower-hub.com/resources) · [SDK calculator registry](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/calculators/registry.ts) · [SDK calculator runner](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/calculators/run.ts).
