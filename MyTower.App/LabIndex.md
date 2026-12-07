@@ -28,6 +28,18 @@ These lab pages already have table data transcribed in [Labs.md](Labs.md):
 - [Shatter Shards](https://mytower.app/labs/Shatter%20Shards)
 - [Thunder Bot - Linger Time](https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time)
 
+## Cross-source reference tables — 2026-12-07
+
+The discovery list remains MyTower-derived. Use these separate references to compare names, level caps, base costs and research durations without treating external rows as MyTower page captures:
+
+- [Complete TheTowerSDK 0.14.1 level catalogue](SDK-Lab-Catalog-0.14.1.md) — 234 runtime records and 6,043 positive level rows, pinned to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. Includes 230 literal catalogue records plus four Primary Module Bonus records from the separate SDK source file.
+- [211-candidate SDK / Tower Hub crosswalk](LabBacklog-Crosswalk-2026-12-07.md) — one row per outstanding MyTower discovery candidate, with SDK identity/slug/category/cap and Tower Hub wiki match disposition.
+- [MyTower direct-table reconciliation](Labs.md#cross-source-reconciliation-for-every-direct-mytower-table--2026-12-07) — compares all 18 complete MyTower tables and the 5/20 Enemy Health Level Skip extract against SDK totals and Tower Hub wiki aggregates.
+- [Tower Hub Labs wiki](https://www.tower-hub.com/wiki/lab) — 230 labs / 6,037 levels, aggregate base-time and coin totals.
+- [Tower Hub Lab Calculator](https://www.tower-hub.com/tools/lab-calculator) — separate 217-lab calculator surface, labelled v29.
+
+**Do not merge source counts:** MyTower discovery = 230 names; SDK runtime catalogue = 234 records; Tower Hub wiki = 230 labs / 6,037 levels; Tower Hub calculator = 217 labs. Two material SDK↔Tower Hub base-time differences remain recorded in Labs.md (Death Wave Cells Bonus and Generator Effect Bans). The 211 direct MyTower page-capture candidates remain open.
+
 ## Analyzed labs shown by MyTower's Lab EHP path
 
 | Lab name | Discovery state |
