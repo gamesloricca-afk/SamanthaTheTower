@@ -11,9 +11,10 @@
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- `GKB` HEAD at the latest preflight check before this tracker correction: `7d5b77b4d9ecf57e2669c8961eba099a7ffd52ce` (includes the persisted MyTower claim, generalized existing preview adapter/workflow, selected batch key, corrected source comparison notes, and final workflow-condition quoting)
-- `TestAccount` HEAD: `b80c577620d9ebb587811cecc3c30ec7154a7a20`
+- `GKB` HEAD at the latest preflight check before this tracker correction: `0ba103b1c114cc348011bc9fea3ee0d3e0866198` (includes the persisted MyTower claim, generalized existing preview adapter/workflow, selected batch key, corrected source comparison notes, and final workflow-condition quoting)
+- `TestAccount` HEAD: `320e79b93b95f12c7891fcbfcb4df678be9aaaeb`
 - `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
+- TestAccount advanced again from `b80c577620d9ebb587811cecc3c30ec7154a7a20` to `320e79b93b95f12c7891fcbfcb4df678be9aaaeb` during final verification; that commit adds only `SJI-staging/SJI-STATIC-FIELD-CATALOG-FORMULA-001/project-progress.md`. Re-fetched MyTower `Data.md` and `Help.md` at the new head; their blobs remain `9186170e45336f8e9b521aa9f5d7b4f664efbf70` and `59291fd58fd61f66d235c2bc1827f30b200075bf` respectively.
 - `main` HEAD last observed: `4dca3d58284c37ddebd7dd18ed6066112c54c152`; not modified.
 - SDK: `thetowersdk@0.14.1`, release commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The exact commit resolves in the upstream repository; TestAccount's package snapshot manifest declares version 0.14.1.
 - GRE Domain 01 source JSON at current TestAccount HEAD: blob `9e254db404a2b4760d6864483b32a7a81a9fa15e`.
